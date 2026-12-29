@@ -28,8 +28,7 @@ Translations into **other languages** go to `lv2<target>-translations/` (such as
 [`lv2es-translations/`](lv2es-translations/) for Spanish), with the same directory structure as `lv-words/`.
 Their files contain only additions to the existing entries. Base-language translations may be put there
 too. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE`, inside it: whoever adds translations
-puts there the licence under which they are shared. The format is described in
-[agent-skills/yaml-format-for-agents.md](agent-skills/yaml-format-for-agents.md#9-languages-and-lv2target-translations).
+puts there the licence under which they are shared.
 
 To write or correct an entry by hand, see the short guide: [yaml-format-for-people.md](yaml-format-for-people.md).
 
