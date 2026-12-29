@@ -17,18 +17,23 @@ Disclaimer: the data may be incorrect!
   attribution, but a mention of Sergejs' work is appreciated.
 - `lv-forms/` — inflection tables. Sources and licence: [lv-forms/NOTICE.md](lv-forms/NOTICE.md).
 
-The application expects this repository next to its own, as `../lv-words-and-forms`.
+## Releases
+
+The release is a database file in the SQLite format. The version is the date and time. 
+
+The latest/newest file is always at
+`https://github.com/sergejskozlovics/lv-words-and-forms/releases/latest/download/dictionary.sqlite`.
 
 ## Releasing the database
 
 Usually, this process is performed by me :)
-However, you may use pull requests to offer changes to data (or, you may use the corresponding links at vardnica.eu), and, perhaps, your suggestions will be included in the next release.
+
+However, you may use pull requests to offer changes to data (or, you may use the corresponding links at vardnica.eu), and, perhaps, your suggestions will be included in the next release. 
+
+The scripts are:
 
 ```sh
 ./release.js             # makes dictionary.sqlite and publishes it as a GitHub release
 ./release.js --dry-run   # makes it, sends nothing
 ```
-
-The version is the date and time. Commit and push the data first. It needs Node.js 22.13 or newer
-and the application repository next to this one. The newest file is always at
-`https://github.com/sergejskozlovics/lv-words-and-forms/releases/latest/download/dictionary.sqlite`.
+Node.js 22.13 or newer is required.
