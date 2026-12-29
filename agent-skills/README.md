@@ -19,7 +19,7 @@ form generator) and `potential-words/` stay there, and the tools were written fo
 | [06-inflections.md](06-inflections.md) | generate and check the inflection tables in `lv-forms/` |
 
 Format specifications: [yaml-format-for-agents.md](yaml-format-for-agents.md) (exact),
-[yaml-format-for-people.md](yaml-format-for-people.md) (short);
+[yaml-format-for-people.md](../yaml-format-for-people.md) (short);
 inflection files: [inflections-format-for-people.md](inflections-format-for-people.md).
 
 ## Schema in one glance

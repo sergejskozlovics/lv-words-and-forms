@@ -60,7 +60,7 @@ In the order they are written. Only `entry` and `part_of_speech` are in every fi
 | `see` | the word to look at instead (this one is only another form or spelling of it) | variants and discouraged forms |
 | `see_also` | related words | where useful |
 | `references` | web addresses that settle a question about the word | rare |
-| `inflections` | at most one file in `lv-forms/<first letter>/` with this word's forms, e.g. "malka{noun}.yaml". Meanings that inflect differently are separate word files, such as `vēlēt[1]` and `vēlēt[2]` ([more](inflections-format-for-people.md#meanings-that-inflect-differently)) | every word |
+| `inflections` | at most one file in `lv-forms/<first letter>/` with this word's forms, e.g. "malka{noun}.yaml". Meanings that inflect differently are separate word files, such as `vēlēt[1]` and `vēlēt[2]` ([more](agent-skills/inflections-format-for-people.md#meanings-that-inflect-differently)) | every word |
 
 In `description`, `examples`, `collocations` and `idioms`, each text is given under its language code:
 `lv`, `en`, `ru` always, then `lt et uk be de fr pl sv`.
@@ -72,7 +72,7 @@ In `description`, `examples`, `collocations` and `idioms`, each text is given un
 * `en`, `ru`, `lt`, `et`, `ltg`, `uk`, `be`, `de`, `fr`, `pl`, `sv`: lists of translations, best first.
 * `extra_info`: a remark in `lv`, `en`, `ru`, e.g. "do not confuse with auskari".
 * `tags`: `sk`, `plural-only`, `singular-only`, `common-gender`, `proscribed` (discouraged form), `vulgar`, `rude`, `indeclinable` (the word does not decline), `TODO` (entry needs further work), `homonym` (the headword is also a form of another word; the senses are different words), `compound` (saliktenis: a single word made of two or more words, e.g. `zirgābols`, `pirmdiena`; not for international, classical Greek/Latin words such as `termodinamika` or `antivīruss`), `ai`, `unsure`.
-* `usage` (register or subject): one English key from [usage-types.yaml](usage-types.yaml), e.g. `usage: "botany"`. That file holds the translations of every key; entries do not repeat them.
+* `usage` (register or subject): one English key from [usage-types.yaml](agent-skills/usage-types.yaml), e.g. `usage: "botany"`. That file holds the translations of every key; entries do not repeat them.
   Common keys: `colloquial`, `slang`, `archaic`, `regional`, `figurative`, `given name`, `surname`, `geography`, `medicine`, `tech`, `botany`, `zoology`, `chemistry`, `math`.
   ```yaml
   usage: "colloquial"
@@ -133,4 +133,4 @@ Not sure the word is real or what it means? Do not guess: leave it out, or ask i
 Base target languages, written in the entry itself: `en ru lt et ltg uk be de fr pl sv`; leave out what cannot be
 translated. Other languages go to `lv2<target>-translations/` with only the additions. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE`, inside it: whoever adds translations
 puts there the licence under which they are shared. See
-[section 9 of the full format](yaml-format-for-agents.md#9-languages-and-lv2target-translations).
+[section 9 of the full format](agent-skills/yaml-format-for-agents.md#9-languages-and-lv2target-translations).

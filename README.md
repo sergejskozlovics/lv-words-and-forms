@@ -31,6 +31,8 @@ too. Each `lv2<target>-translations/` directory has its own licence file, `LICEN
 puts there the licence under which they are shared. The format is described in
 [agent-skills/yaml-format-for-agents.md](agent-skills/yaml-format-for-agents.md#9-languages-and-lv2target-translations).
 
+To write or correct an entry by hand, see the short guide: [yaml-format-for-people.md](yaml-format-for-people.md).
+
 ## Releases
 
 The release is a database file in the SQLite format. The version is the date and time. 

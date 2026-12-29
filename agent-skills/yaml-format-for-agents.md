@@ -5,7 +5,7 @@ description: Complete, exact specification of the .yaml entry format, directory 
 
 # Dictionary entry format – full specification (for agents)
 
-Short guide for human contributors: [yaml-format-for-people.md](yaml-format-for-people.md). Workflow skills: [README.md](README.md). Validator: `python3 agent-skills/check_dictionary.py`.
+Short guide for human contributors: [yaml-format-for-people.md](../yaml-format-for-people.md). Workflow skills: [README.md](README.md). Validator: `python3 agent-skills/check_dictionary.py`.
 
 ## 1. Directory structure and files
 ```
