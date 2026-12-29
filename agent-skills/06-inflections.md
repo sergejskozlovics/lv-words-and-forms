@@ -1,0 +1,136 @@
+---
+name: lv-dict-inflections
+description: Create and check the inflection tables in lv-forms/ (one yaml file per word and part of speech). Use when generating, fixing or displaying grammatical forms of dictionary words.
+---
+
+# Inflection tables (`lv-forms/`)
+
+**The files in `lv-forms/` are now the source: edit them by hand.** The generator in `../lv-pub-dict/tools` was written for the older layout and would overwrite them; do not run it on this repository.
+
+Short guide for people: [inflections-format-for-people.md](inflections-format-for-people.md).
+
+## 1. Input and output
+
+1. Source: all words in `lv-words/`.
+2. **Each entry or meaning names exactly one file** (`inflections:`): `lv-forms/<first letter>/word{part-of-speech}[hint].yaml`, with literal braces: `acs{noun}.yaml`, `kaut{verb}.yaml`, `pa labi{phrase}.yaml`. Senses that inflect alike name the same file; senses that inflect differently have a file each.
+3. Every part of speech gets a file, including indeclinable ones.
+
+## 2. File format
+
+Keys in this order: `entry`, `part-of-speech`, then `conjugation` (verbs), `variant`, `tags`, `tables`. `gender` and `declension` belong to each table, not to the file (only a `substantivized adjective` may have a root `declension`).
+
+* `entry` is the headword exactly as in the `lv-words/` entry, so a file can be referenced without its name.
+* Different words spelled alike get one file each: `word{part-of-speech}[hint].yaml`, with `variant: hint`.
+  The hint is a form that differs (`līst{verb}[lien]`, `[līž]`; `balle{noun}[baļļu]`), or the root (`pariet{verb}[iet]`, `[riet]`).
+* `tables` is an array. Each table has `type` (English id), for nouns `gender` and `declension`, `conjugation` if it belongs to one of two conjugations, and `rows`.
+* The first row is `id: head`; its `values` are the column ids. Every other row has `id` (case, person, tense …) and `values`, one per column.
+* All ids are in English. Several variants of a form go in one cell, comma-separated.
+
+```yaml
+entry: acs
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 6
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - acs
+          - acis
+```
+
+Cases, in order: `nominative genitive dative accusative instrumental locative vocative`. Instrumental cells include `ar` (`ar aci`).
+"Gender columns" below means `masculine singular`, `masculine plural`, `feminine singular`, `feminine plural`.
+
+## 3. Indeclinable words
+
+`tags: [undeclinable]` and **no tables**. Check the `indeclinable` tag in `lv-words/`.
+
+## 4. Bold: uneven and irregular forms
+
+Mark with md `**…**`, the whole word (quote the string in yaml):
+
+* forms with consonant alternation (līdzskaņu mija), stem change, suppletion or an exception: `**benžu**`, `**kāvu**`, `**vairāk**`, `**acu**`;
+* **every form of an irregular word** (`iet`, `pats`).
+
+Helper words (`ar`, `būtu`, `esot`, `lai`, `bija` …) stay plain.
+
+## 5. Tables by part of speech
+
+### Nouns (also substantivized adjectives)
+* `base table` (Pamattabula), columns `singular`, `plural` (only one for plural-only / singular-only words).
+* `diminutive forms` (Pamazināmās formas), if applicable.
+* Common / multi-gender nouns: gender columns in both tables instead of singular and plural.
+
+### Adjectives
+Gender columns. Tables:
+`positive degree, indefinite ending`, `positive degree, definite ending`, `comparative degree, indefinite ending`,
+`comparative degree, definite ending`, `superlative degree`.
+Without degrees (nominalized adjectives, `dzeramais`): `indefinite ending` / `definite ending`, as they exist.
+
+### Participles
+Gender columns. The five degree tables above, and `indefinite ending` / `definite ending` where the participle has no degrees.
+
+### Verbs
+In this order:
+
+| table `type` | columns | rows |
+|---|---|---|
+| `indicative mood` | `present`, `past`, `future` | the six persons (`first person singular` … `third person plural`) |
+| `indicative mood, perfect tenses` | `present perfect, masculine`, `present perfect, feminine`, `past perfect, masculine`, `past perfect, feminine`, `future perfect, masculine`, `future perfect, feminine` | the six persons (`esmu gājis`, `biju gājis`, `būšu gājis`) |
+| `imperative mood` | `imperative` (two conjugations: `second conjugation`, `third conjugation`) | `second person singular`, `first person plural`, `second person plural`, `third person, singular and plural` |
+| `reported mood` | `present`, `future` | `first person, singular and plural`, `second person, singular and plural`, `third person, singular and plural` (same forms in all three) |
+| `reported mood, perfect tenses` | gender columns | `perfect present`, `perfect future` (`esot gājis`, `būšot gājis`) |
+| `conditional mood` | gender columns | `present`, `past` (`ietu`, `būtu gājis`) |
+| `debitive mood` | `form` (or one per conjugation) | `present`, `past`, `future`, `reported`, `conditional` |
+| `participles` | gender columns | `present active`, `partly declinable` (-dams), `indeclinable -ot`, `indeclinable -am`, `past active`, `present passive`, `past passive` |
+
+Gendered forms are `-jis, -uši, -usi, -ušas` (`-is` etc.), one per cell.
+
+Two conjugations (e.g. `2,3`): two tables each for `indicative mood`, `reported mood`, `reported mood, perfect tenses`
+(with `conjugation:`), and `participles (2nd conjugation)` / `participles (3rd conjugation)`; imperative and debitive
+get one column per conjugation. Perfect tenses of the indicative, and the conditional, are written once when the forms are the same.
+
+### Numerals
+`cardinal numeral` (Pamata skaitļa vārds) and `ordinal numeral` (Kārtas skaitļa vārds), gender columns that exist.
+
+### Pronouns
+`base table` (Pamattabula), gender columns.
+
+### Adverbs
+`base table`, columns `positive degree`, `comparative degree`, `superlative degree`, one row `form` (`maz, mazāk, vismazāk`).
+
+## 6. Names in all languages
+
+[inflection-types.yaml](inflection-types.yaml) lists every table type, column id, row id and attribute value, keyed by the English id,
+in `lv en ru lt et ltg uk be de fr pl sv`. A new id is added there with all languages. No id may be left unnamed.
+
+## 7. Doubts
+
+Do not guess. Report to the owner when forms cannot be made for a word, when `declension` / `conjugation` differs from a consulted source, or when a tag looks wrong.
+
+## 8. Verifying forms
+
+Forms may be checked against published sources, within their licences.
+
+Traps found so far:
+* `-ējs` adjectives have no `-aj-` in definite forms: `mūsējam`, `mūsējā` (not `mūsējajam`, `mūsējajā`).
+* 5th declension genitive plural: `bende → benžu`.
+
+## Order of trust between sources
+
+A consulted dictionary, then the rules. For declension and conjugation, the source has priority when its word **means the same** as ours.
+
+## 9. Tools
+
+`check_dictionary.py` checks that every `inflections` name exists. To see a file as tables in the browser:
+`python3 tools/show_forms.py 'lv-forms/a/acs{noun}.yaml' --lang lv` (needs PyYAML).
+
+## 10. Licence
+
+`lv-forms/` is shared under CC BY-SA 4.0; the source to credit is named in [NOTICE.md](../lv-forms/NOTICE.md).

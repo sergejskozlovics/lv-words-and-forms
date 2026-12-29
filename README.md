@@ -13,9 +13,23 @@ to you, you are welcome to buy me a coffee. Thank you!
 Disclaimer: the data may be incorrect! 
 
 - `lv-words/` — one YAML file for each sense of a word. Source: Sergejs' prompts, AI, Sergejs' knowledge, and Sergejs' hard work to define word senses, fix inflections, etc.
-  Licence: public domain, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). CC0 does not require
+  Licence: public domain, [CC0 1.0](lv-words/LICENSE). CC0 does not require
   attribution, but a mention of Sergejs' work is appreciated.
-- `lv-forms/` — inflection tables. Sources and licence: [lv-forms/NOTICE.md](lv-forms/NOTICE.md).
+- `lv-forms/` — inflection tables. Licence: [CC BY-SA 4.0](lv-forms/LICENSE). Sources: [lv-forms/NOTICE.md](lv-forms/NOTICE.md).
+
+## Languages
+
+`en`, `ru`, `lt`, `et`, `ltg`, `uk`, `be`, `de`, `fr`, `pl` and `sv` are the **base target languages**: the
+languages of Latvia's neighbouring countries, and some others chosen by the usage needs at the start of the
+project. They are written in the `lv-words/` files. If a translation into one of them is not possible, it is
+simply left out.
+
+Translations into **other languages** go to `lv2<target>-translations/` (such as
+[`lv2es-translations/`](lv2es-translations/) for Spanish), with the same directory structure as `lv-words/`.
+Their files contain only additions to the existing entries. Base-language translations may be put there
+too. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE`, inside it: whoever adds translations
+puts there the licence under which they are shared. The format is described in
+[agent-skills/yaml-format-for-agents.md](agent-skills/yaml-format-for-agents.md#9-languages-and-lv2target-translations).
 
 ## Releases
 
