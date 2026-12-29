@@ -53,7 +53,7 @@ In the order they are written. Only `entry` and `part_of_speech` are in every fi
 | `tags` | labels from a fixed list (below) | when one applies |
 | `usage` | one register or subject, e.g. "botany" | when it applies |
 | `description` | one sentence saying what the word means | every word |
-| `en`, `ru`, `lt`, `et`, `ltg`, `uk`, `be`, `de`, `fr`, `pl`, `sv` | lists of translations | what can be translated |
+| `en`, `ru`, `lt`, `et`, `ltg`, `uk`, `be`, `de`, `fr`, `pl`, `sv` | lists of translations | where it is possible to provide translations (for some languages, such as Latgalian `ltg`, it may be difficult because there is little data) |
 | `examples` | whole sentences with the word, each with translations | 1–2 |
 | `collocations` | common word groups, each with translations | where useful |
 | `idioms` | set expressions and proverbs, each with the matching expression | where there are any |
