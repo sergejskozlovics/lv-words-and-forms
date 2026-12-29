@@ -10,7 +10,8 @@
  * (../vardnica.eu, or set VARDNICA_WEB to its web/ folder). The GitHub token is taken from
  * GITHUB_TOKEN, or else from what git uses to push.
  */
-import { execFileSync, spawnSync } from 'node:child_process';
+import { execFileSync, spawn, spawnSync } from 'node:child_process';
+import { once } from 'node:events';
 import { existsSync, mkdtempSync, rmSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
@@ -50,28 +51,40 @@ function token() {
 }
 
 async function github(key, method, url, body) {
-  const response = await fetch(url.startsWith('http') ? url : `${API}${url}`, {
-    method,
-    headers: { Authorization: `Bearer ${key}`, Accept: 'application/vnd.github+json' },
-    body: body && JSON.stringify(body),
-  });
+  const send = () =>
+    fetch(url.startsWith('http') ? url : `${API}${url}`, {
+      method,
+      headers: { Authorization: `Bearer ${key}`, Accept: 'application/vnd.github+json' },
+      body: body && JSON.stringify(body),
+    });
+  let response;
+  for (let left = 3; !response; left--) {
+    try {
+      response = await send();
+    } catch (error) {
+      // a second POST could make a second release; the other calls may be repeated
+      if (method === 'POST' || !left) throw new Error(`GitHub: ${method} ${url}: ${error.cause?.message ?? error.message}`);
+      await new Promise((done) => setTimeout(done, 2000));
+    }
+  }
   const text = await response.text();
   if (!response.ok) throw new Error(`GitHub: ${method} ${url}: ${response.status} ${text.slice(0, 300)}`);
   return text ? JSON.parse(text) : null;
 }
 
 /** curl sends the file as it reads it; the token goes to it through its input, not its arguments. */
-function upload(key, url, file) {
-  const { status, stdout } = spawnSync(
+async function upload(key, url, file) {
+  // not spawnSync: while it waits, Node does not see that GitHub closes the connection it keeps
+  const curl = spawn(
     'curl',
     ['--progress-bar', '--fail-with-body', '-X', 'POST', '-H', '@-', '--upload-file', file, url],
-    {
-      input: `Authorization: Bearer ${key}\nContent-Type: application/octet-stream\nContent-Length: ${statSync(file).size}\n`,
-      stdio: ['pipe', 'pipe', 'inherit'],
-      encoding: 'utf8',
-    },
+    { stdio: ['pipe', 'pipe', 'inherit'] },
   );
-  if (status !== 0) throw new Error(`the upload failed: ${stdout.slice(0, 300)}`);
+  let answer = '';
+  curl.stdout.setEncoding('utf8').on('data', (text) => (answer += text));
+  curl.stdin.end(`Authorization: Bearer ${key}\nContent-Type: application/octet-stream\nContent-Length: ${statSync(file).size}\n`);
+  const [status] = await once(curl, 'close');
+  if (status !== 0) throw new Error(`the upload failed: ${answer.slice(0, 300)}`);
 }
 
 function build(file) {
@@ -111,11 +124,16 @@ async function main() {
     });
     try {
       console.log(`uploading ${NAME} (${size}) ...`);
-      upload(key, `${release.upload_url.replace(/\{.*$/, '')}?name=${NAME}`, file);
-      await github(key, 'PATCH', `/repos/${repo}/releases/${release.id}`, { draft: false, make_latest: 'true' });
+      await upload(key, `${release.upload_url.replace(/\{.*$/, '')}?name=${NAME}`, file);
     } catch (error) {
       await github(key, 'DELETE', `/repos/${repo}/releases/${release.id}`).catch(() => {});
       throw error;
+    }
+    try {
+      await github(key, 'PATCH', `/repos/${repo}/releases/${release.id}`, { draft: false, make_latest: 'true' });
+    } catch (error) {
+      // the file is there, so the draft is kept rather than uploaded once more
+      throw new Error(`${error.message}\nThe file is uploaded. Publish the draft ${tag} at https://github.com/${repo}/releases`);
     }
     console.log(`\nreleased ${tag}`);
     console.log(`this version:   https://github.com/${repo}/releases/download/${tag}/${NAME}`);
