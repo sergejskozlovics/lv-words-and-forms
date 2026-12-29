@@ -1,6 +1,6 @@
 # Latvian words and forms
 
-The data of the dictionary Vārdnīca.
+The data of the dictionary [Vārdnīca.eu](https://vardnica.eu).
 
 ## ☕ Support this work
 
@@ -20,6 +20,9 @@ Disclaimer: the data may be incorrect!
 The application expects this repository next to its own, as `../lv-words-and-forms`.
 
 ## Releasing the database
+
+Usually, this process is performed by me :)
+However, you may use pull requests to offer changes to data (or, you may use the corresponding links at vardnica.eu), and, perhaps, your suggestions will be included in the next release.
 
 ```sh
 ./release.js             # makes dictionary.sqlite and publishes it as a GitHub release
