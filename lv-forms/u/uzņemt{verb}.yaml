@@ -1,0 +1,244 @@
+entry: uzņemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - uzņemu
+          - "**uzņēmu**"
+          - uzņemšu
+      - id: second person singular
+        values:
+          - uzņem
+          - "**uzņēmi**"
+          - uzņemsi
+      - id: third person singular
+        values:
+          - uzņem
+          - "**uzņēma**"
+          - uzņems
+      - id: first person plural
+        values:
+          - uzņemam
+          - "**uzņēmām**"
+          - uzņemsim
+      - id: second person plural
+        values:
+          - uzņemat
+          - "**uzņēmāt**"
+          - "uzņemsiet, uzņemsit"
+      - id: third person plural
+        values:
+          - uzņem
+          - "**uzņēma**"
+          - uzņems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzņēmis**"
+          - "esmu **uzņēmusi**"
+          - "biju **uzņēmis**"
+          - "biju **uzņēmusi**"
+          - "būšu **uzņēmis**"
+          - "būšu **uzņēmusi**"
+      - id: second person singular
+        values:
+          - "esi **uzņēmis**"
+          - "esi **uzņēmusi**"
+          - "biji **uzņēmis**"
+          - "biji **uzņēmusi**"
+          - "būsi **uzņēmis**"
+          - "būsi **uzņēmusi**"
+      - id: third person singular
+        values:
+          - "ir **uzņēmis**"
+          - "ir **uzņēmusi**"
+          - "bija **uzņēmis**"
+          - "bija **uzņēmusi**"
+          - "būs **uzņēmis**"
+          - "būs **uzņēmusi**"
+      - id: first person plural
+        values:
+          - "esam **uzņēmuši**"
+          - "esam **uzņēmušas**"
+          - "bijām **uzņēmuši**"
+          - "bijām **uzņēmušas**"
+          - "būsim **uzņēmuši**"
+          - "būsim **uzņēmušas**"
+      - id: second person plural
+        values:
+          - "esat **uzņēmuši**"
+          - "esat **uzņēmušas**"
+          - "bijāt **uzņēmuši**"
+          - "bijāt **uzņēmušas**"
+          - "būsiet **uzņēmuši**, būsit **uzņēmuši**"
+          - "būsiet **uzņēmušas**, būsit **uzņēmušas**"
+      - id: third person plural
+        values:
+          - "ir **uzņēmuši**"
+          - "ir **uzņēmušas**"
+          - "bija **uzņēmuši**"
+          - "bija **uzņēmušas**"
+          - "būs **uzņēmuši**"
+          - "būs **uzņēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uzņem
+      - id: first person plural
+        values:
+          - uzņemsim
+      - id: second person plural
+        values:
+          - uzņemiet
+      - id: third person, singular and plural
+        values:
+          - lai uzņem
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - uzņemot
+          - uzņemšot
+      - id: second person, singular and plural
+        values:
+          - uzņemot
+          - uzņemšot
+      - id: third person, singular and plural
+        values:
+          - uzņemot
+          - uzņemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzņēmis**"
+          - "esot **uzņēmuši**"
+          - "esot **uzņēmusi**"
+          - "esot **uzņēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzņēmis**"
+          - "būšot **uzņēmuši**"
+          - "būšot **uzņēmusi**"
+          - "būšot **uzņēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzņemtu
+          - uzņemtu
+          - uzņemtu
+          - uzņemtu
+      - id: past
+        values:
+          - "būtu **uzņēmis**"
+          - "būtu **uzņēmuši**"
+          - "būtu **uzņēmusi**"
+          - "būtu **uzņēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāuzņem
+      - id: past
+        values:
+          - bija jāuzņem
+      - id: future
+        values:
+          - būs jāuzņem
+      - id: reported
+        values:
+          - esot jāuzņem
+      - id: conditional
+        values:
+          - būtu jāuzņem
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - uzņemošs
+          - uzņemoši
+          - uzņemoša
+          - uzņemošas
+      - id: partly declinable
+        values:
+          - uzņemdams
+          - uzņemdami
+          - uzņemdama
+          - uzņemdamas
+      - id: indeclinable -ot
+        values:
+          - uzņemot
+          - uzņemot
+          - uzņemot
+          - uzņemot
+      - id: indeclinable -am
+        values:
+          - uzņemam
+          - uzņemam
+          - uzņemam
+          - uzņemam
+      - id: past active
+        values:
+          - "**uzņēmis**"
+          - "**uzņēmuši**"
+          - "**uzņēmusi**"
+          - "**uzņēmušas**"
+      - id: present passive
+        values:
+          - uzņemams
+          - uzņemami
+          - uzņemama
+          - uzņemamas
+      - id: past passive
+        values:
+          - uzņemts
+          - uzņemti
+          - uzņemta
+          - uzņemtas

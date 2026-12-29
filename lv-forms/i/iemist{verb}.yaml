@@ -1,0 +1,244 @@
+entry: iemist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iemītu**"
+          - "**iemitu**"
+          - "**iemitīšu**"
+      - id: second person singular
+        values:
+          - "**iemīti**"
+          - "**iemiti**"
+          - "**iemitīsi**"
+      - id: third person singular
+        values:
+          - "**iemīt**"
+          - "**iemita**"
+          - "**iemitīs**"
+      - id: first person plural
+        values:
+          - "**iemītam**"
+          - "**iemitām**"
+          - "**iemitīsim**"
+      - id: second person plural
+        values:
+          - "**iemītat**"
+          - "**iemitāt**"
+          - "**iemitīsiet**, **iemitīsit**"
+      - id: third person plural
+        values:
+          - "**iemīt**"
+          - "**iemita**"
+          - "**iemitīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iemitis**"
+          - "esmu **iemitusi**"
+          - "biju **iemitis**"
+          - "biju **iemitusi**"
+          - "būšu **iemitis**"
+          - "būšu **iemitusi**"
+      - id: second person singular
+        values:
+          - "esi **iemitis**"
+          - "esi **iemitusi**"
+          - "biji **iemitis**"
+          - "biji **iemitusi**"
+          - "būsi **iemitis**"
+          - "būsi **iemitusi**"
+      - id: third person singular
+        values:
+          - "ir **iemitis**"
+          - "ir **iemitusi**"
+          - "bija **iemitis**"
+          - "bija **iemitusi**"
+          - "būs **iemitis**"
+          - "būs **iemitusi**"
+      - id: first person plural
+        values:
+          - "esam **iemituši**"
+          - "esam **iemitušas**"
+          - "bijām **iemituši**"
+          - "bijām **iemitušas**"
+          - "būsim **iemituši**"
+          - "būsim **iemitušas**"
+      - id: second person plural
+        values:
+          - "esat **iemituši**"
+          - "esat **iemitušas**"
+          - "bijāt **iemituši**"
+          - "bijāt **iemitušas**"
+          - "būsiet **iemituši**, būsit **iemituši**"
+          - "būsiet **iemitušas**, būsit **iemitušas**"
+      - id: third person plural
+        values:
+          - "ir **iemituši**"
+          - "ir **iemitušas**"
+          - "bija **iemituši**"
+          - "bija **iemitušas**"
+          - "būs **iemituši**"
+          - "būs **iemitušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iemīti**"
+      - id: first person plural
+        values:
+          - "**iemitīsim**, **iemītam**"
+      - id: second person plural
+        values:
+          - "**iemītiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iemīt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iemītot**"
+          - "**iemitīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**iemītot**"
+          - "**iemitīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**iemītot**"
+          - "**iemitīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iemitis**"
+          - "esot **iemituši**"
+          - "esot **iemitusi**"
+          - "esot **iemitušas**"
+      - id: perfect future
+        values:
+          - "būšot **iemitis**"
+          - "būšot **iemituši**"
+          - "būšot **iemitusi**"
+          - "būšot **iemitušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iemistu
+          - iemistu
+          - iemistu
+          - iemistu
+      - id: past
+        values:
+          - "būtu **iemitis**"
+          - "būtu **iemituši**"
+          - "būtu **iemitusi**"
+          - "būtu **iemitušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiemīt**"
+      - id: past
+        values:
+          - "bija **jāiemīt**"
+      - id: future
+        values:
+          - "būs **jāiemīt**"
+      - id: reported
+        values:
+          - "esot **jāiemīt**"
+      - id: conditional
+        values:
+          - "būtu **jāiemīt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iemītošs**"
+          - "**iemītoši**"
+          - "**iemītoša**"
+          - "**iemītošas**"
+      - id: partly declinable
+        values:
+          - "**iemizdams**"
+          - "**iemizdami**"
+          - "**iemizdama**"
+          - "**iemizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**iemītot**"
+          - "**iemītot**"
+          - "**iemītot**"
+          - "**iemītot**"
+      - id: indeclinable -am
+        values:
+          - "**iemītam**"
+          - "**iemītam**"
+          - "**iemītam**"
+          - "**iemītam**"
+      - id: past active
+        values:
+          - "**iemitis**"
+          - "**iemituši**"
+          - "**iemitusi**"
+          - "**iemitušas**"
+      - id: present passive
+        values:
+          - "**iemītams**"
+          - "**iemītami**"
+          - "**iemītama**"
+          - "**iemītamas**"
+      - id: past passive
+        values:
+          - iemists
+          - iemisti
+          - iemista
+          - iemistas

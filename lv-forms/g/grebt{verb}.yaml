@@ -1,0 +1,244 @@
+entry: grebt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - grebju
+          - grebu
+          - grebšu
+      - id: second person singular
+        values:
+          - greb
+          - grebi
+          - grebsi
+      - id: third person singular
+        values:
+          - grebj
+          - greba
+          - grebs
+      - id: first person plural
+        values:
+          - grebjam
+          - grebām
+          - grebsim
+      - id: second person plural
+        values:
+          - grebjat
+          - grebāt
+          - "grebsiet, grebsit"
+      - id: third person plural
+        values:
+          - grebj
+          - greba
+          - grebs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu grebis
+          - esmu grebusi
+          - biju grebis
+          - biju grebusi
+          - būšu grebis
+          - būšu grebusi
+      - id: second person singular
+        values:
+          - esi grebis
+          - esi grebusi
+          - biji grebis
+          - biji grebusi
+          - būsi grebis
+          - būsi grebusi
+      - id: third person singular
+        values:
+          - ir grebis
+          - ir grebusi
+          - bija grebis
+          - bija grebusi
+          - būs grebis
+          - būs grebusi
+      - id: first person plural
+        values:
+          - esam grebuši
+          - esam grebušas
+          - bijām grebuši
+          - bijām grebušas
+          - būsim grebuši
+          - būsim grebušas
+      - id: second person plural
+        values:
+          - esat grebuši
+          - esat grebušas
+          - bijāt grebuši
+          - bijāt grebušas
+          - "būsiet grebuši, būsit grebuši"
+          - "būsiet grebušas, būsit grebušas"
+      - id: third person plural
+        values:
+          - ir grebuši
+          - ir grebušas
+          - bija grebuši
+          - bija grebušas
+          - būs grebuši
+          - būs grebušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - greb
+      - id: first person plural
+        values:
+          - grebsim
+      - id: second person plural
+        values:
+          - grebiet
+      - id: third person, singular and plural
+        values:
+          - lai grebj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - grebjot
+          - grebšot
+      - id: second person, singular and plural
+        values:
+          - grebjot
+          - grebšot
+      - id: third person, singular and plural
+        values:
+          - grebjot
+          - grebšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot grebis
+          - esot grebuši
+          - esot grebusi
+          - esot grebušas
+      - id: perfect future
+        values:
+          - būšot grebis
+          - būšot grebuši
+          - būšot grebusi
+          - būšot grebušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - grebtu
+          - grebtu
+          - grebtu
+          - grebtu
+      - id: past
+        values:
+          - būtu grebis
+          - būtu grebuši
+          - būtu grebusi
+          - būtu grebušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāgrebj
+      - id: past
+        values:
+          - bija jāgrebj
+      - id: future
+        values:
+          - būs jāgrebj
+      - id: reported
+        values:
+          - esot jāgrebj
+      - id: conditional
+        values:
+          - būtu jāgrebj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - grebjošs
+          - grebjoši
+          - grebjoša
+          - grebjošas
+      - id: partly declinable
+        values:
+          - grebdams
+          - grebdami
+          - grebdama
+          - grebdamas
+      - id: indeclinable -ot
+        values:
+          - grebjot
+          - grebjot
+          - grebjot
+          - grebjot
+      - id: indeclinable -am
+        values:
+          - grebjam
+          - grebjam
+          - grebjam
+          - grebjam
+      - id: past active
+        values:
+          - grebis
+          - grebuši
+          - grebusi
+          - grebušas
+      - id: present passive
+        values:
+          - grebjams
+          - grebjami
+          - grebjama
+          - grebjamas
+      - id: past passive
+        values:
+          - grebts
+          - grebti
+          - grebta
+          - grebtas

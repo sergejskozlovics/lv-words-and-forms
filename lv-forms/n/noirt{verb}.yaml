@@ -1,0 +1,244 @@
+entry: noirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "noiru, noirstu"
+          - "**noīru**, noiru"
+          - noiršu
+      - id: second person singular
+        values:
+          - "noir, noirsti"
+          - "**noīri**, noiri"
+          - noirsi
+      - id: third person singular
+        values:
+          - "noir, noirst"
+          - "**noīra**, noira"
+          - noirs
+      - id: first person plural
+        values:
+          - "noiram, noirstam"
+          - "**noīrām**, noirām"
+          - noirsim
+      - id: second person plural
+        values:
+          - "noirat, noirstat"
+          - "**noīrāt**, noirāt"
+          - "noirsiet, noirsit"
+      - id: third person plural
+        values:
+          - "noir, noirst"
+          - "**noīra**, noira"
+          - noirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noīris**, esmu noiris"
+          - "esmu **noīrusi**, esmu noirusi"
+          - "biju **noīris**, biju noiris"
+          - "biju **noīrusi**, biju noirusi"
+          - "būšu **noīris**, būšu noiris"
+          - "būšu **noīrusi**, būšu noirusi"
+      - id: second person singular
+        values:
+          - "esi **noīris**, esi noiris"
+          - "esi **noīrusi**, esi noirusi"
+          - "biji **noīris**, biji noiris"
+          - "biji **noīrusi**, biji noirusi"
+          - "būsi **noīris**, būsi noiris"
+          - "būsi **noīrusi**, būsi noirusi"
+      - id: third person singular
+        values:
+          - "ir **noīris**, ir noiris"
+          - "ir **noīrusi**, ir noirusi"
+          - "bija **noīris**, bija noiris"
+          - "bija **noīrusi**, bija noirusi"
+          - "būs **noīris**, būs noiris"
+          - "būs **noīrusi**, būs noirusi"
+      - id: first person plural
+        values:
+          - "esam **noīruši**, esam noiruši"
+          - "esam **noīrušas**, esam noirušas"
+          - "bijām **noīruši**, bijām noiruši"
+          - "bijām **noīrušas**, bijām noirušas"
+          - "būsim **noīruši**, būsim noiruši"
+          - "būsim **noīrušas**, būsim noirušas"
+      - id: second person plural
+        values:
+          - "esat **noīruši**, esat noiruši"
+          - "esat **noīrušas**, esat noirušas"
+          - "bijāt **noīruši**, bijāt noiruši"
+          - "bijāt **noīrušas**, bijāt noirušas"
+          - "būsiet **noīruši**, būsiet noiruši, būsit **noīruši**, būsit noiruši"
+          - "būsiet **noīrušas**, būsiet noirušas, būsit **noīrušas**, būsit noirušas"
+      - id: third person plural
+        values:
+          - "ir **noīruši**, ir noiruši"
+          - "ir **noīrušas**, ir noirušas"
+          - "bija **noīruši**, bija noiruši"
+          - "bija **noīrušas**, bija noirušas"
+          - "būs **noīruši**, būs noiruši"
+          - "būs **noīrušas**, būs noirušas"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "noir, noirsti"
+      - id: first person plural
+        values:
+          - "noirsim, noiram, noirstam"
+      - id: second person plural
+        values:
+          - "noiriet, noirstiet"
+      - id: third person, singular and plural
+        values:
+          - "lai noir, lai noirst"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "noirot, noirstot"
+          - noiršot
+      - id: second person, singular and plural
+        values:
+          - "noirot, noirstot"
+          - noiršot
+      - id: third person, singular and plural
+        values:
+          - "noirot, noirstot"
+          - noiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noīris**, esot noiris"
+          - "esot **noīruši**, esot noiruši"
+          - "esot **noīrusi**, esot noirusi"
+          - "esot **noīrušas**, esot noirušas"
+      - id: perfect future
+        values:
+          - "būšot **noīris**, būšot noiris"
+          - "būšot **noīruši**, būšot noiruši"
+          - "būšot **noīrusi**, būšot noirusi"
+          - "būšot **noīrušas**, būšot noirušas"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noirtu
+          - noirtu
+          - noirtu
+          - noirtu
+      - id: past
+        values:
+          - "būtu **noīris**, būtu noiris"
+          - "būtu **noīruši**, būtu noiruši"
+          - "būtu **noīrusi**, būtu noirusi"
+          - "būtu **noīrušas**, būtu noirušas"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "jānoir, jānoirst"
+      - id: past
+        values:
+          - "bija jānoir, bija jānoirst"
+      - id: future
+        values:
+          - "būs jānoir, būs jānoirst"
+      - id: reported
+        values:
+          - "esot jānoir, esot jānoirst"
+      - id: conditional
+        values:
+          - "būtu jānoir, būtu jānoirst"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "noirošs, noirstošs"
+          - "noiroši, noirstoši"
+          - "noiroša, noirstoša"
+          - "noirošas, noirstošas"
+      - id: partly declinable
+        values:
+          - noirdams
+          - noirdami
+          - noirdama
+          - noirdamas
+      - id: indeclinable -ot
+        values:
+          - "noirot, noirstot"
+          - "noirot, noirstot"
+          - "noirot, noirstot"
+          - "noirot, noirstot"
+      - id: indeclinable -am
+        values:
+          - "noiram, noirstam"
+          - "noiram, noirstam"
+          - "noiram, noirstam"
+          - "noiram, noirstam"
+      - id: past active
+        values:
+          - "**noīris**, noiris"
+          - "**noīruši**, noiruši"
+          - "**noīrusi**, noirusi"
+          - "**noīrušas**, noirušas"
+      - id: present passive
+        values:
+          - "noirams, noirstams"
+          - "noirami, noirstami"
+          - "noirama, noirstama"
+          - "noiramas, noirstamas"
+      - id: past passive
+        values:
+          - noirts
+          - noirti
+          - noirta
+          - noirtas

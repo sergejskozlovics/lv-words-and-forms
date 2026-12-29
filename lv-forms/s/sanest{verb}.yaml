@@ -1,0 +1,244 @@
+entry: sanest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sanesu
+          - sanesu
+          - sanesīšu
+      - id: second person singular
+        values:
+          - sanes
+          - sanesi
+          - sanesīsi
+      - id: third person singular
+        values:
+          - sanes
+          - sanesa
+          - sanesīs
+      - id: first person plural
+        values:
+          - sanesam
+          - sanesām
+          - sanesīsim
+      - id: second person plural
+        values:
+          - sanesat
+          - sanesāt
+          - "sanesīsiet, sanesīsit"
+      - id: third person plural
+        values:
+          - sanes
+          - sanesa
+          - sanesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sanesis
+          - esmu sanesusi
+          - biju sanesis
+          - biju sanesusi
+          - būšu sanesis
+          - būšu sanesusi
+      - id: second person singular
+        values:
+          - esi sanesis
+          - esi sanesusi
+          - biji sanesis
+          - biji sanesusi
+          - būsi sanesis
+          - būsi sanesusi
+      - id: third person singular
+        values:
+          - ir sanesis
+          - ir sanesusi
+          - bija sanesis
+          - bija sanesusi
+          - būs sanesis
+          - būs sanesusi
+      - id: first person plural
+        values:
+          - esam sanesuši
+          - esam sanesušas
+          - bijām sanesuši
+          - bijām sanesušas
+          - būsim sanesuši
+          - būsim sanesušas
+      - id: second person plural
+        values:
+          - esat sanesuši
+          - esat sanesušas
+          - bijāt sanesuši
+          - bijāt sanesušas
+          - "būsiet sanesuši, būsit sanesuši"
+          - "būsiet sanesušas, būsit sanesušas"
+      - id: third person plural
+        values:
+          - ir sanesuši
+          - ir sanesušas
+          - bija sanesuši
+          - bija sanesušas
+          - būs sanesuši
+          - būs sanesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sanes
+      - id: first person plural
+        values:
+          - sanesīsim
+      - id: second person plural
+        values:
+          - sanesiet
+      - id: third person, singular and plural
+        values:
+          - lai sanes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sanesot
+          - sanesīšot
+      - id: second person, singular and plural
+        values:
+          - sanesot
+          - sanesīšot
+      - id: third person, singular and plural
+        values:
+          - sanesot
+          - sanesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sanesis
+          - esot sanesuši
+          - esot sanesusi
+          - esot sanesušas
+      - id: perfect future
+        values:
+          - būšot sanesis
+          - būšot sanesuši
+          - būšot sanesusi
+          - būšot sanesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sanestu
+          - sanestu
+          - sanestu
+          - sanestu
+      - id: past
+        values:
+          - būtu sanesis
+          - būtu sanesuši
+          - būtu sanesusi
+          - būtu sanesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsanes
+      - id: past
+        values:
+          - bija jāsanes
+      - id: future
+        values:
+          - būs jāsanes
+      - id: reported
+        values:
+          - esot jāsanes
+      - id: conditional
+        values:
+          - būtu jāsanes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sanesošs
+          - sanesoši
+          - sanesoša
+          - sanesošas
+      - id: partly declinable
+        values:
+          - sanesdams
+          - sanesdami
+          - sanesdama
+          - sanesdamas
+      - id: indeclinable -ot
+        values:
+          - sanesot
+          - sanesot
+          - sanesot
+          - sanesot
+      - id: indeclinable -am
+        values:
+          - sanesam
+          - sanesam
+          - sanesam
+          - sanesam
+      - id: past active
+        values:
+          - sanesis
+          - sanesuši
+          - sanesusi
+          - sanesušas
+      - id: present passive
+        values:
+          - sanesams
+          - sanesami
+          - sanesama
+          - sanesamas
+      - id: past passive
+        values:
+          - sanests
+          - sanesti
+          - sanesta
+          - sanestas

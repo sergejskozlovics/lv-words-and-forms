@@ -1,0 +1,244 @@
+entry: ļauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ļaujos**"
+          - "**ļāvos**"
+          - ļaušos
+      - id: second person singular
+        values:
+          - "**ļaujies**"
+          - "**ļāvies**"
+          - ļausies
+      - id: third person singular
+        values:
+          - "**ļaujas**"
+          - "**ļāvās**"
+          - ļausies
+      - id: first person plural
+        values:
+          - "**ļaujamies**"
+          - "**ļāvāmies**"
+          - ļausimies
+      - id: second person plural
+        values:
+          - "**ļaujaties**"
+          - "**ļāvāties**"
+          - "ļausieties, ļausities"
+      - id: third person plural
+        values:
+          - "**ļaujas**"
+          - "**ļāvās**"
+          - ļausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ļāvies**"
+          - "esmu **ļāvusies**"
+          - "biju **ļāvies**"
+          - "biju **ļāvusies**"
+          - "būšu **ļāvies**"
+          - "būšu **ļāvusies**"
+      - id: second person singular
+        values:
+          - "esi **ļāvies**"
+          - "esi **ļāvusies**"
+          - "biji **ļāvies**"
+          - "biji **ļāvusies**"
+          - "būsi **ļāvies**"
+          - "būsi **ļāvusies**"
+      - id: third person singular
+        values:
+          - "ir **ļāvies**"
+          - "ir **ļāvusies**"
+          - "bija **ļāvies**"
+          - "bija **ļāvusies**"
+          - "būs **ļāvies**"
+          - "būs **ļāvusies**"
+      - id: first person plural
+        values:
+          - "esam **ļāvušies**"
+          - "esam **ļāvušās**"
+          - "bijām **ļāvušies**"
+          - "bijām **ļāvušās**"
+          - "būsim **ļāvušies**"
+          - "būsim **ļāvušās**"
+      - id: second person plural
+        values:
+          - "esat **ļāvušies**"
+          - "esat **ļāvušās**"
+          - "bijāt **ļāvušies**"
+          - "bijāt **ļāvušās**"
+          - "būsiet **ļāvušies**, būsit **ļāvušies**"
+          - "būsiet **ļāvušās**, būsit **ļāvušās**"
+      - id: third person plural
+        values:
+          - "ir **ļāvušies**"
+          - "ir **ļāvušās**"
+          - "bija **ļāvušies**"
+          - "bija **ļāvušās**"
+          - "būs **ļāvušies**"
+          - "būs **ļāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ļaujies**"
+      - id: first person plural
+        values:
+          - ļausimies
+      - id: second person plural
+        values:
+          - "**ļaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ļaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ļaujoties**"
+          - ļaušoties
+      - id: second person, singular and plural
+        values:
+          - "**ļaujoties**"
+          - ļaušoties
+      - id: third person, singular and plural
+        values:
+          - "**ļaujoties**"
+          - ļaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ļāvies**"
+          - "esot **ļāvušies**"
+          - "esot **ļāvusies**"
+          - "esot **ļāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **ļāvies**"
+          - "būšot **ļāvušies**"
+          - "būšot **ļāvusies**"
+          - "būšot **ļāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ļautos
+          - ļautos
+          - ļautos
+          - ļautos
+      - id: past
+        values:
+          - "būtu **ļāvies**"
+          - "būtu **ļāvušies**"
+          - "būtu **ļāvusies**"
+          - "būtu **ļāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāļaujas**"
+      - id: past
+        values:
+          - "bija **jāļaujas**"
+      - id: future
+        values:
+          - "būs **jāļaujas**"
+      - id: reported
+        values:
+          - "esot **jāļaujas**"
+      - id: conditional
+        values:
+          - "būtu **jāļaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ļaujošies**"
+          - "**ļaujošies**"
+          - "**ļaujošās**"
+          - "**ļaujošās**"
+      - id: partly declinable
+        values:
+          - ļaudamies
+          - ļaudamies
+          - ļaudamās
+          - ļaudamās
+      - id: indeclinable -ot
+        values:
+          - "**ļaujoties**"
+          - "**ļaujoties**"
+          - "**ļaujoties**"
+          - "**ļaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**ļaujamies**"
+          - "**ļaujamies**"
+          - "**ļaujamies**"
+          - "**ļaujamies**"
+      - id: past active
+        values:
+          - "**ļāvies**"
+          - "**ļāvušies**"
+          - "**ļāvusies**"
+          - "**ļāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

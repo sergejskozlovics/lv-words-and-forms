@@ -1,0 +1,244 @@
+entry: aizlēkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizlecu**"
+          - "**aizlēcu**"
+          - aizlēkšu
+      - id: second person singular
+        values:
+          - "**aizlec**"
+          - "**aizlēci**"
+          - aizlēksi
+      - id: third person singular
+        values:
+          - "**aizlec**"
+          - "**aizlēca**"
+          - aizlēks
+      - id: first person plural
+        values:
+          - "**aizlecam**"
+          - "**aizlēcām**"
+          - aizlēksim
+      - id: second person plural
+        values:
+          - "**aizlecat**"
+          - "**aizlēcāt**"
+          - "aizlēksiet, aizlēksit"
+      - id: third person plural
+        values:
+          - "**aizlec**"
+          - "**aizlēca**"
+          - aizlēks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizlēcis**"
+          - esmu aizlēkusi
+          - "biju **aizlēcis**"
+          - biju aizlēkusi
+          - "būšu **aizlēcis**"
+          - būšu aizlēkusi
+      - id: second person singular
+        values:
+          - "esi **aizlēcis**"
+          - esi aizlēkusi
+          - "biji **aizlēcis**"
+          - biji aizlēkusi
+          - "būsi **aizlēcis**"
+          - būsi aizlēkusi
+      - id: third person singular
+        values:
+          - "ir **aizlēcis**"
+          - ir aizlēkusi
+          - "bija **aizlēcis**"
+          - bija aizlēkusi
+          - "būs **aizlēcis**"
+          - būs aizlēkusi
+      - id: first person plural
+        values:
+          - esam aizlēkuši
+          - esam aizlēkušas
+          - bijām aizlēkuši
+          - bijām aizlēkušas
+          - būsim aizlēkuši
+          - būsim aizlēkušas
+      - id: second person plural
+        values:
+          - esat aizlēkuši
+          - esat aizlēkušas
+          - bijāt aizlēkuši
+          - bijāt aizlēkušas
+          - "būsiet aizlēkuši, būsit aizlēkuši"
+          - "būsiet aizlēkušas, būsit aizlēkušas"
+      - id: third person plural
+        values:
+          - ir aizlēkuši
+          - ir aizlēkušas
+          - bija aizlēkuši
+          - bija aizlēkušas
+          - būs aizlēkuši
+          - būs aizlēkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizlec**"
+      - id: first person plural
+        values:
+          - "aizlēksim, **aizlecam**"
+      - id: second person plural
+        values:
+          - "**aizleciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizlec**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizlecot**"
+          - aizlēkšot
+      - id: second person, singular and plural
+        values:
+          - "**aizlecot**"
+          - aizlēkšot
+      - id: third person, singular and plural
+        values:
+          - "**aizlecot**"
+          - aizlēkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizlēcis**"
+          - esot aizlēkuši
+          - esot aizlēkusi
+          - esot aizlēkušas
+      - id: perfect future
+        values:
+          - "būšot **aizlēcis**"
+          - būšot aizlēkuši
+          - būšot aizlēkusi
+          - būšot aizlēkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizlēktu
+          - aizlēktu
+          - aizlēktu
+          - aizlēktu
+      - id: past
+        values:
+          - "būtu **aizlēcis**"
+          - būtu aizlēkuši
+          - būtu aizlēkusi
+          - būtu aizlēkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizlec**"
+      - id: past
+        values:
+          - "bija **jāaizlec**"
+      - id: future
+        values:
+          - "būs **jāaizlec**"
+      - id: reported
+        values:
+          - "esot **jāaizlec**"
+      - id: conditional
+        values:
+          - "būtu **jāaizlec**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizlecošs**"
+          - "**aizlecoši**"
+          - "**aizlecoša**"
+          - "**aizlecošas**"
+      - id: partly declinable
+        values:
+          - aizlēkdams
+          - aizlēkdami
+          - aizlēkdama
+          - aizlēkdamas
+      - id: indeclinable -ot
+        values:
+          - "**aizlecot**"
+          - "**aizlecot**"
+          - "**aizlecot**"
+          - "**aizlecot**"
+      - id: indeclinable -am
+        values:
+          - "**aizlecam**"
+          - "**aizlecam**"
+          - "**aizlecam**"
+          - "**aizlecam**"
+      - id: past active
+        values:
+          - "**aizlēcis**"
+          - aizlēkuši
+          - aizlēkusi
+          - aizlēkušas
+      - id: present passive
+        values:
+          - "**aizlecams**"
+          - "**aizlecami**"
+          - "**aizlecama**"
+          - "**aizlecamas**"
+      - id: past passive
+        values:
+          - aizlēkts
+          - aizlēkti
+          - aizlēkta
+          - aizlēktas

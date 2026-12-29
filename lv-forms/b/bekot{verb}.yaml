@@ -1,0 +1,244 @@
+entry: bekot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bekoju
+          - bekoju
+          - bekošu
+      - id: second person singular
+        values:
+          - beko
+          - bekoji
+          - bekosi
+      - id: third person singular
+        values:
+          - beko
+          - bekoja
+          - bekos
+      - id: first person plural
+        values:
+          - bekojam
+          - bekojām
+          - bekosim
+      - id: second person plural
+        values:
+          - bekojat
+          - bekojāt
+          - "bekosiet, bekosit"
+      - id: third person plural
+        values:
+          - beko
+          - bekoja
+          - bekos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu bekojis
+          - esmu bekojusi
+          - biju bekojis
+          - biju bekojusi
+          - būšu bekojis
+          - būšu bekojusi
+      - id: second person singular
+        values:
+          - esi bekojis
+          - esi bekojusi
+          - biji bekojis
+          - biji bekojusi
+          - būsi bekojis
+          - būsi bekojusi
+      - id: third person singular
+        values:
+          - ir bekojis
+          - ir bekojusi
+          - bija bekojis
+          - bija bekojusi
+          - būs bekojis
+          - būs bekojusi
+      - id: first person plural
+        values:
+          - esam bekojuši
+          - esam bekojušas
+          - bijām bekojuši
+          - bijām bekojušas
+          - būsim bekojuši
+          - būsim bekojušas
+      - id: second person plural
+        values:
+          - esat bekojuši
+          - esat bekojušas
+          - bijāt bekojuši
+          - bijāt bekojušas
+          - "būsiet bekojuši, būsit bekojuši"
+          - "būsiet bekojušas, būsit bekojušas"
+      - id: third person plural
+        values:
+          - ir bekojuši
+          - ir bekojušas
+          - bija bekojuši
+          - bija bekojušas
+          - būs bekojuši
+          - būs bekojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - beko
+      - id: first person plural
+        values:
+          - "bekosim, bekojam"
+      - id: second person plural
+        values:
+          - bekojiet
+      - id: third person, singular and plural
+        values:
+          - lai beko
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - bekojot
+          - bekošot
+      - id: second person, singular and plural
+        values:
+          - bekojot
+          - bekošot
+      - id: third person, singular and plural
+        values:
+          - bekojot
+          - bekošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot bekojis
+          - esot bekojuši
+          - esot bekojusi
+          - esot bekojušas
+      - id: perfect future
+        values:
+          - būšot bekojis
+          - būšot bekojuši
+          - būšot bekojusi
+          - būšot bekojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bekotu
+          - bekotu
+          - bekotu
+          - bekotu
+      - id: past
+        values:
+          - būtu bekojis
+          - būtu bekojuši
+          - būtu bekojusi
+          - būtu bekojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jābeko
+      - id: past
+        values:
+          - bija jābeko
+      - id: future
+        values:
+          - būs jābeko
+      - id: reported
+        values:
+          - esot jābeko
+      - id: conditional
+        values:
+          - būtu jābeko
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bekojošs
+          - bekojoši
+          - bekojoša
+          - bekojošas
+      - id: partly declinable
+        values:
+          - bekodams
+          - bekodami
+          - bekodama
+          - bekodamas
+      - id: indeclinable -ot
+        values:
+          - bekojot
+          - bekojot
+          - bekojot
+          - bekojot
+      - id: indeclinable -am
+        values:
+          - bekojam
+          - bekojam
+          - bekojam
+          - bekojam
+      - id: past active
+        values:
+          - bekojis
+          - bekojuši
+          - bekojusi
+          - bekojušas
+      - id: present passive
+        values:
+          - bekojams
+          - bekojami
+          - bekojama
+          - bekojamas
+      - id: past passive
+        values:
+          - bekots
+          - bekoti
+          - bekota
+          - bekotas

@@ -1,0 +1,244 @@
+entry: iznest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iznesu
+          - iznesu
+          - iznesīšu
+      - id: second person singular
+        values:
+          - iznes
+          - iznesi
+          - iznesīsi
+      - id: third person singular
+        values:
+          - iznes
+          - iznesa
+          - iznesīs
+      - id: first person plural
+        values:
+          - iznesam
+          - iznesām
+          - iznesīsim
+      - id: second person plural
+        values:
+          - iznesat
+          - iznesāt
+          - "iznesīsiet, iznesīsit"
+      - id: third person plural
+        values:
+          - iznes
+          - iznesa
+          - iznesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu iznesis
+          - esmu iznesusi
+          - biju iznesis
+          - biju iznesusi
+          - būšu iznesis
+          - būšu iznesusi
+      - id: second person singular
+        values:
+          - esi iznesis
+          - esi iznesusi
+          - biji iznesis
+          - biji iznesusi
+          - būsi iznesis
+          - būsi iznesusi
+      - id: third person singular
+        values:
+          - ir iznesis
+          - ir iznesusi
+          - bija iznesis
+          - bija iznesusi
+          - būs iznesis
+          - būs iznesusi
+      - id: first person plural
+        values:
+          - esam iznesuši
+          - esam iznesušas
+          - bijām iznesuši
+          - bijām iznesušas
+          - būsim iznesuši
+          - būsim iznesušas
+      - id: second person plural
+        values:
+          - esat iznesuši
+          - esat iznesušas
+          - bijāt iznesuši
+          - bijāt iznesušas
+          - "būsiet iznesuši, būsit iznesuši"
+          - "būsiet iznesušas, būsit iznesušas"
+      - id: third person plural
+        values:
+          - ir iznesuši
+          - ir iznesušas
+          - bija iznesuši
+          - bija iznesušas
+          - būs iznesuši
+          - būs iznesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iznes
+      - id: first person plural
+        values:
+          - iznesīsim
+      - id: second person plural
+        values:
+          - iznesiet
+      - id: third person, singular and plural
+        values:
+          - lai iznes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iznesot
+          - iznesīšot
+      - id: second person, singular and plural
+        values:
+          - iznesot
+          - iznesīšot
+      - id: third person, singular and plural
+        values:
+          - iznesot
+          - iznesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot iznesis
+          - esot iznesuši
+          - esot iznesusi
+          - esot iznesušas
+      - id: perfect future
+        values:
+          - būšot iznesis
+          - būšot iznesuši
+          - būšot iznesusi
+          - būšot iznesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iznestu
+          - iznestu
+          - iznestu
+          - iznestu
+      - id: past
+        values:
+          - būtu iznesis
+          - būtu iznesuši
+          - būtu iznesusi
+          - būtu iznesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiznes
+      - id: past
+        values:
+          - bija jāiznes
+      - id: future
+        values:
+          - būs jāiznes
+      - id: reported
+        values:
+          - esot jāiznes
+      - id: conditional
+        values:
+          - būtu jāiznes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iznesošs
+          - iznesoši
+          - iznesoša
+          - iznesošas
+      - id: partly declinable
+        values:
+          - iznesdams
+          - iznesdami
+          - iznesdama
+          - iznesdamas
+      - id: indeclinable -ot
+        values:
+          - iznesot
+          - iznesot
+          - iznesot
+          - iznesot
+      - id: indeclinable -am
+        values:
+          - iznesam
+          - iznesam
+          - iznesam
+          - iznesam
+      - id: past active
+        values:
+          - iznesis
+          - iznesuši
+          - iznesusi
+          - iznesušas
+      - id: present passive
+        values:
+          - iznesams
+          - iznesami
+          - iznesama
+          - iznesamas
+      - id: past passive
+        values:
+          - iznests
+          - iznesti
+          - iznesta
+          - iznestas

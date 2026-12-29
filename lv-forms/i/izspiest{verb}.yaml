@@ -1,0 +1,244 @@
+entry: izspiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izspiežu**"
+          - "**izspiedu**"
+          - "**izspiedīšu**"
+      - id: second person singular
+        values:
+          - "**izspied**"
+          - "**izspiedi**"
+          - "**izspiedīsi**"
+      - id: third person singular
+        values:
+          - "**izspiež**"
+          - "**izspieda**"
+          - "**izspiedīs**"
+      - id: first person plural
+        values:
+          - "**izspiežam**"
+          - "**izspiedām**"
+          - "**izspiedīsim**"
+      - id: second person plural
+        values:
+          - "**izspiežat**"
+          - "**izspiedāt**"
+          - "**izspiedīsiet**, **izspiedīsit**"
+      - id: third person plural
+        values:
+          - "**izspiež**"
+          - "**izspieda**"
+          - "**izspiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izspiedis**"
+          - "esmu **izspiedusi**"
+          - "biju **izspiedis**"
+          - "biju **izspiedusi**"
+          - "būšu **izspiedis**"
+          - "būšu **izspiedusi**"
+      - id: second person singular
+        values:
+          - "esi **izspiedis**"
+          - "esi **izspiedusi**"
+          - "biji **izspiedis**"
+          - "biji **izspiedusi**"
+          - "būsi **izspiedis**"
+          - "būsi **izspiedusi**"
+      - id: third person singular
+        values:
+          - "ir **izspiedis**"
+          - "ir **izspiedusi**"
+          - "bija **izspiedis**"
+          - "bija **izspiedusi**"
+          - "būs **izspiedis**"
+          - "būs **izspiedusi**"
+      - id: first person plural
+        values:
+          - "esam **izspieduši**"
+          - "esam **izspiedušas**"
+          - "bijām **izspieduši**"
+          - "bijām **izspiedušas**"
+          - "būsim **izspieduši**"
+          - "būsim **izspiedušas**"
+      - id: second person plural
+        values:
+          - "esat **izspieduši**"
+          - "esat **izspiedušas**"
+          - "bijāt **izspieduši**"
+          - "bijāt **izspiedušas**"
+          - "būsiet **izspieduši**, būsit **izspieduši**"
+          - "būsiet **izspiedušas**, būsit **izspiedušas**"
+      - id: third person plural
+        values:
+          - "ir **izspieduši**"
+          - "ir **izspiedušas**"
+          - "bija **izspieduši**"
+          - "bija **izspiedušas**"
+          - "būs **izspieduši**"
+          - "būs **izspiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izspied**"
+      - id: first person plural
+        values:
+          - "**izspiedīsim**"
+      - id: second person plural
+        values:
+          - "**izspiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izspiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izspiežot**"
+          - "**izspiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izspiežot**"
+          - "**izspiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izspiežot**"
+          - "**izspiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izspiedis**"
+          - "esot **izspieduši**"
+          - "esot **izspiedusi**"
+          - "esot **izspiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **izspiedis**"
+          - "būšot **izspieduši**"
+          - "būšot **izspiedusi**"
+          - "būšot **izspiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izspiestu
+          - izspiestu
+          - izspiestu
+          - izspiestu
+      - id: past
+        values:
+          - "būtu **izspiedis**"
+          - "būtu **izspieduši**"
+          - "būtu **izspiedusi**"
+          - "būtu **izspiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizspiež**"
+      - id: past
+        values:
+          - "bija **jāizspiež**"
+      - id: future
+        values:
+          - "būs **jāizspiež**"
+      - id: reported
+        values:
+          - "esot **jāizspiež**"
+      - id: conditional
+        values:
+          - "būtu **jāizspiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izspiežošs**"
+          - "**izspiežoši**"
+          - "**izspiežoša**"
+          - "**izspiežošas**"
+      - id: partly declinable
+        values:
+          - "**izspiezdams**"
+          - "**izspiezdami**"
+          - "**izspiezdama**"
+          - "**izspiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izspiežot**"
+          - "**izspiežot**"
+          - "**izspiežot**"
+          - "**izspiežot**"
+      - id: indeclinable -am
+        values:
+          - "**izspiežam**"
+          - "**izspiežam**"
+          - "**izspiežam**"
+          - "**izspiežam**"
+      - id: past active
+        values:
+          - "**izspiedis**"
+          - "**izspieduši**"
+          - "**izspiedusi**"
+          - "**izspiedušas**"
+      - id: present passive
+        values:
+          - "**izspiežams**"
+          - "**izspiežami**"
+          - "**izspiežama**"
+          - "**izspiežamas**"
+      - id: past passive
+        values:
+          - izspiests
+          - izspiesti
+          - izspiesta
+          - izspiestas

@@ -1,0 +1,244 @@
+entry: sasmieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sasmejos**"
+          - "**sasmējos**"
+          - sasmiešos
+      - id: second person singular
+        values:
+          - "**sasmejies**"
+          - "**sasmējies**"
+          - sasmiesies
+      - id: third person singular
+        values:
+          - "**sasmejas**"
+          - "**sasmējās**"
+          - sasmiesies
+      - id: first person plural
+        values:
+          - "**sasmejamies**"
+          - "**sasmējāmies**"
+          - sasmiesimies
+      - id: second person plural
+        values:
+          - "**sasmejaties**"
+          - "**sasmējāties**"
+          - "sasmiesieties, sasmiesities"
+      - id: third person plural
+        values:
+          - "**sasmejas**"
+          - "**sasmējās**"
+          - sasmiesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sasmējies**"
+          - "esmu **sasmējusies**"
+          - "biju **sasmējies**"
+          - "biju **sasmējusies**"
+          - "būšu **sasmējies**"
+          - "būšu **sasmējusies**"
+      - id: second person singular
+        values:
+          - "esi **sasmējies**"
+          - "esi **sasmējusies**"
+          - "biji **sasmējies**"
+          - "biji **sasmējusies**"
+          - "būsi **sasmējies**"
+          - "būsi **sasmējusies**"
+      - id: third person singular
+        values:
+          - "ir **sasmējies**"
+          - "ir **sasmējusies**"
+          - "bija **sasmējies**"
+          - "bija **sasmējusies**"
+          - "būs **sasmējies**"
+          - "būs **sasmējusies**"
+      - id: first person plural
+        values:
+          - "esam **sasmējušies**"
+          - "esam **sasmējušās**"
+          - "bijām **sasmējušies**"
+          - "bijām **sasmējušās**"
+          - "būsim **sasmējušies**"
+          - "būsim **sasmējušās**"
+      - id: second person plural
+        values:
+          - "esat **sasmējušies**"
+          - "esat **sasmējušās**"
+          - "bijāt **sasmējušies**"
+          - "bijāt **sasmējušās**"
+          - "būsiet **sasmējušies**, būsit **sasmējušies**"
+          - "būsiet **sasmējušās**, būsit **sasmējušās**"
+      - id: third person plural
+        values:
+          - "ir **sasmējušies**"
+          - "ir **sasmējušās**"
+          - "bija **sasmējušies**"
+          - "bija **sasmējušās**"
+          - "būs **sasmējušies**"
+          - "būs **sasmējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sasmejies**"
+      - id: first person plural
+        values:
+          - "sasmiesimies, **sasmejamies**"
+      - id: second person plural
+        values:
+          - "**sasmejieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sasmejas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sasmejoties**"
+          - sasmiešoties
+      - id: second person, singular and plural
+        values:
+          - "**sasmejoties**"
+          - sasmiešoties
+      - id: third person, singular and plural
+        values:
+          - "**sasmejoties**"
+          - sasmiešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sasmējies**"
+          - "esot **sasmējušies**"
+          - "esot **sasmējusies**"
+          - "esot **sasmējušās**"
+      - id: perfect future
+        values:
+          - "būšot **sasmējies**"
+          - "būšot **sasmējušies**"
+          - "būšot **sasmējusies**"
+          - "būšot **sasmējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sasmietos
+          - sasmietos
+          - sasmietos
+          - sasmietos
+      - id: past
+        values:
+          - "būtu **sasmējies**"
+          - "būtu **sasmējušies**"
+          - "būtu **sasmējusies**"
+          - "būtu **sasmējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsasmejas**"
+      - id: past
+        values:
+          - "bija **jāsasmejas**"
+      - id: future
+        values:
+          - "būs **jāsasmejas**"
+      - id: reported
+        values:
+          - "esot **jāsasmejas**"
+      - id: conditional
+        values:
+          - "būtu **jāsasmejas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sasmejošies**"
+          - "**sasmejošies**"
+          - "**sasmejošās**"
+          - "**sasmejošās**"
+      - id: partly declinable
+        values:
+          - sasmiedamies
+          - sasmiedamies
+          - sasmiedamās
+          - sasmiedamās
+      - id: indeclinable -ot
+        values:
+          - "**sasmejoties**"
+          - "**sasmejoties**"
+          - "**sasmejoties**"
+          - "**sasmejoties**"
+      - id: indeclinable -am
+        values:
+          - "**sasmejamies**"
+          - "**sasmejamies**"
+          - "**sasmejamies**"
+          - "**sasmejamies**"
+      - id: past active
+        values:
+          - "**sasmējies**"
+          - "**sasmējušies**"
+          - "**sasmējusies**"
+          - "**sasmējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

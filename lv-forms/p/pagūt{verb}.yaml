@@ -1,0 +1,244 @@
+entry: pagūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pagūstu
+          - "**paguvu**"
+          - pagūšu
+      - id: second person singular
+        values:
+          - pagūsti
+          - "**paguvi**"
+          - pagūsi
+      - id: third person singular
+        values:
+          - pagūst
+          - "**paguva**"
+          - pagūs
+      - id: first person plural
+        values:
+          - pagūstam
+          - "**paguvām**"
+          - pagūsim
+      - id: second person plural
+        values:
+          - pagūstat
+          - "**paguvāt**"
+          - "pagūsiet, pagūsit"
+      - id: third person plural
+        values:
+          - pagūst
+          - "**paguva**"
+          - pagūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paguvis**"
+          - "esmu **paguvusi**"
+          - "biju **paguvis**"
+          - "biju **paguvusi**"
+          - "būšu **paguvis**"
+          - "būšu **paguvusi**"
+      - id: second person singular
+        values:
+          - "esi **paguvis**"
+          - "esi **paguvusi**"
+          - "biji **paguvis**"
+          - "biji **paguvusi**"
+          - "būsi **paguvis**"
+          - "būsi **paguvusi**"
+      - id: third person singular
+        values:
+          - "ir **paguvis**"
+          - "ir **paguvusi**"
+          - "bija **paguvis**"
+          - "bija **paguvusi**"
+          - "būs **paguvis**"
+          - "būs **paguvusi**"
+      - id: first person plural
+        values:
+          - "esam **paguvuši**"
+          - "esam **paguvušas**"
+          - "bijām **paguvuši**"
+          - "bijām **paguvušas**"
+          - "būsim **paguvuši**"
+          - "būsim **paguvušas**"
+      - id: second person plural
+        values:
+          - "esat **paguvuši**"
+          - "esat **paguvušas**"
+          - "bijāt **paguvuši**"
+          - "bijāt **paguvušas**"
+          - "būsiet **paguvuši**, būsit **paguvuši**"
+          - "būsiet **paguvušas**, būsit **paguvušas**"
+      - id: third person plural
+        values:
+          - "ir **paguvuši**"
+          - "ir **paguvušas**"
+          - "bija **paguvuši**"
+          - "bija **paguvušas**"
+          - "būs **paguvuši**"
+          - "būs **paguvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pagūsti
+      - id: first person plural
+        values:
+          - pagūsim
+      - id: second person plural
+        values:
+          - pagūstiet
+      - id: third person, singular and plural
+        values:
+          - lai pagūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pagūstot
+          - pagūšot
+      - id: second person, singular and plural
+        values:
+          - pagūstot
+          - pagūšot
+      - id: third person, singular and plural
+        values:
+          - pagūstot
+          - pagūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paguvis**"
+          - "esot **paguvuši**"
+          - "esot **paguvusi**"
+          - "esot **paguvušas**"
+      - id: perfect future
+        values:
+          - "būšot **paguvis**"
+          - "būšot **paguvuši**"
+          - "būšot **paguvusi**"
+          - "būšot **paguvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pagūtu
+          - pagūtu
+          - pagūtu
+          - pagūtu
+      - id: past
+        values:
+          - "būtu **paguvis**"
+          - "būtu **paguvuši**"
+          - "būtu **paguvusi**"
+          - "būtu **paguvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpagūst
+      - id: past
+        values:
+          - bija jāpagūst
+      - id: future
+        values:
+          - būs jāpagūst
+      - id: reported
+        values:
+          - esot jāpagūst
+      - id: conditional
+        values:
+          - būtu jāpagūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pagūstošs
+          - pagūstoši
+          - pagūstoša
+          - pagūstošas
+      - id: partly declinable
+        values:
+          - pagūdams
+          - pagūdami
+          - pagūdama
+          - pagūdamas
+      - id: indeclinable -ot
+        values:
+          - pagūstot
+          - pagūstot
+          - pagūstot
+          - pagūstot
+      - id: indeclinable -am
+        values:
+          - pagūstam
+          - pagūstam
+          - pagūstam
+          - pagūstam
+      - id: past active
+        values:
+          - "**paguvis**"
+          - "**paguvuši**"
+          - "**paguvusi**"
+          - "**paguvušas**"
+      - id: present passive
+        values:
+          - pagūstams
+          - pagūstami
+          - pagūstama
+          - pagūstamas
+      - id: past passive
+        values:
+          - pagūts
+          - pagūti
+          - pagūta
+          - pagūtas

@@ -1,0 +1,39 @@
+entry: audience
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - audience
+          - audiences
+      - id: genitive
+        values:
+          - audiences
+          - "**audienču**"
+      - id: dative
+        values:
+          - audiencei
+          - audiencēm
+      - id: accusative
+        values:
+          - audienci
+          - audiences
+      - id: instrumental
+        values:
+          - ar audienci
+          - ar audiencēm
+      - id: locative
+        values:
+          - audiencē
+          - audiencēs
+      - id: vocative
+        values:
+          - "audience, audienc"
+          - audiences

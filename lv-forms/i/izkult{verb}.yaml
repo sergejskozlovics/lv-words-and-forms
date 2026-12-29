@@ -1,0 +1,244 @@
+entry: izkult
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izkuļu**"
+          - "**izkūlu**"
+          - izkulšu
+      - id: second person singular
+        values:
+          - izkul
+          - "**izkūli**"
+          - izkulsi
+      - id: third person singular
+        values:
+          - "**izkuļ**"
+          - "**izkūla**"
+          - izkuls
+      - id: first person plural
+        values:
+          - "**izkuļam**"
+          - "**izkūlām**"
+          - izkulsim
+      - id: second person plural
+        values:
+          - "**izkuļat**"
+          - "**izkūlāt**"
+          - "izkulsiet, izkulsit"
+      - id: third person plural
+        values:
+          - "**izkuļ**"
+          - "**izkūla**"
+          - izkuls
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izkūlis**"
+          - "esmu **izkūlusi**"
+          - "biju **izkūlis**"
+          - "biju **izkūlusi**"
+          - "būšu **izkūlis**"
+          - "būšu **izkūlusi**"
+      - id: second person singular
+        values:
+          - "esi **izkūlis**"
+          - "esi **izkūlusi**"
+          - "biji **izkūlis**"
+          - "biji **izkūlusi**"
+          - "būsi **izkūlis**"
+          - "būsi **izkūlusi**"
+      - id: third person singular
+        values:
+          - "ir **izkūlis**"
+          - "ir **izkūlusi**"
+          - "bija **izkūlis**"
+          - "bija **izkūlusi**"
+          - "būs **izkūlis**"
+          - "būs **izkūlusi**"
+      - id: first person plural
+        values:
+          - "esam **izkūluši**"
+          - "esam **izkūlušas**"
+          - "bijām **izkūluši**"
+          - "bijām **izkūlušas**"
+          - "būsim **izkūluši**"
+          - "būsim **izkūlušas**"
+      - id: second person plural
+        values:
+          - "esat **izkūluši**"
+          - "esat **izkūlušas**"
+          - "bijāt **izkūluši**"
+          - "bijāt **izkūlušas**"
+          - "būsiet **izkūluši**, būsit **izkūluši**"
+          - "būsiet **izkūlušas**, būsit **izkūlušas**"
+      - id: third person plural
+        values:
+          - "ir **izkūluši**"
+          - "ir **izkūlušas**"
+          - "bija **izkūluši**"
+          - "bija **izkūlušas**"
+          - "būs **izkūluši**"
+          - "būs **izkūlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izkul
+      - id: first person plural
+        values:
+          - izkulsim
+      - id: second person plural
+        values:
+          - izkuliet
+      - id: third person, singular and plural
+        values:
+          - "lai **izkuļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izkuļot**"
+          - izkulšot
+      - id: second person, singular and plural
+        values:
+          - "**izkuļot**"
+          - izkulšot
+      - id: third person, singular and plural
+        values:
+          - "**izkuļot**"
+          - izkulšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izkūlis**"
+          - "esot **izkūluši**"
+          - "esot **izkūlusi**"
+          - "esot **izkūlušas**"
+      - id: perfect future
+        values:
+          - "būšot **izkūlis**"
+          - "būšot **izkūluši**"
+          - "būšot **izkūlusi**"
+          - "būšot **izkūlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izkultu
+          - izkultu
+          - izkultu
+          - izkultu
+      - id: past
+        values:
+          - "būtu **izkūlis**"
+          - "būtu **izkūluši**"
+          - "būtu **izkūlusi**"
+          - "būtu **izkūlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizkuļ**"
+      - id: past
+        values:
+          - "bija **jāizkuļ**"
+      - id: future
+        values:
+          - "būs **jāizkuļ**"
+      - id: reported
+        values:
+          - "esot **jāizkuļ**"
+      - id: conditional
+        values:
+          - "būtu **jāizkuļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izkuļošs**"
+          - "**izkuļoši**"
+          - "**izkuļoša**"
+          - "**izkuļošas**"
+      - id: partly declinable
+        values:
+          - izkuldams
+          - izkuldami
+          - izkuldama
+          - izkuldamas
+      - id: indeclinable -ot
+        values:
+          - "**izkuļot**"
+          - "**izkuļot**"
+          - "**izkuļot**"
+          - "**izkuļot**"
+      - id: indeclinable -am
+        values:
+          - "**izkuļam**"
+          - "**izkuļam**"
+          - "**izkuļam**"
+          - "**izkuļam**"
+      - id: past active
+        values:
+          - "**izkūlis**"
+          - "**izkūluši**"
+          - "**izkūlusi**"
+          - "**izkūlušas**"
+      - id: present passive
+        values:
+          - "**izkuļams**"
+          - "**izkuļami**"
+          - "**izkuļama**"
+          - "**izkuļamas**"
+      - id: past passive
+        values:
+          - izkults
+          - izkulti
+          - izkulta
+          - izkultas

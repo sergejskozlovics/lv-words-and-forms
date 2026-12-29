@@ -1,0 +1,244 @@
+entry: parēt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - paru
+          - parēju
+          - parēšu
+      - id: second person singular
+        values:
+          - pari
+          - parēji
+          - parēsi
+      - id: third person singular
+        values:
+          - par
+          - parēja
+          - parēs
+      - id: first person plural
+        values:
+          - param
+          - parējām
+          - parēsim
+      - id: second person plural
+        values:
+          - parat
+          - parējāt
+          - "parēsiet, parēsit"
+      - id: third person plural
+        values:
+          - par
+          - parēja
+          - parēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu parējis
+          - esmu parējusi
+          - biju parējis
+          - biju parējusi
+          - būšu parējis
+          - būšu parējusi
+      - id: second person singular
+        values:
+          - esi parējis
+          - esi parējusi
+          - biji parējis
+          - biji parējusi
+          - būsi parējis
+          - būsi parējusi
+      - id: third person singular
+        values:
+          - ir parējis
+          - ir parējusi
+          - bija parējis
+          - bija parējusi
+          - būs parējis
+          - būs parējusi
+      - id: first person plural
+        values:
+          - esam parējuši
+          - esam parējušas
+          - bijām parējuši
+          - bijām parējušas
+          - būsim parējuši
+          - būsim parējušas
+      - id: second person plural
+        values:
+          - esat parējuši
+          - esat parējušas
+          - bijāt parējuši
+          - bijāt parējušas
+          - "būsiet parējuši, būsit parējuši"
+          - "būsiet parējušas, būsit parējušas"
+      - id: third person plural
+        values:
+          - ir parējuši
+          - ir parējušas
+          - bija parējuši
+          - bija parējušas
+          - būs parējuši
+          - būs parējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pari
+      - id: first person plural
+        values:
+          - "parēsim, param"
+      - id: second person plural
+        values:
+          - pariet
+      - id: third person, singular and plural
+        values:
+          - lai par
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - parot
+          - parēšot
+      - id: second person, singular and plural
+        values:
+          - parot
+          - parēšot
+      - id: third person, singular and plural
+        values:
+          - parot
+          - parēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot parējis
+          - esot parējuši
+          - esot parējusi
+          - esot parējušas
+      - id: perfect future
+        values:
+          - būšot parējis
+          - būšot parējuši
+          - būšot parējusi
+          - būšot parējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - parētu
+          - parētu
+          - parētu
+          - parētu
+      - id: past
+        values:
+          - būtu parējis
+          - būtu parējuši
+          - būtu parējusi
+          - būtu parējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpar
+      - id: past
+        values:
+          - bija jāpar
+      - id: future
+        values:
+          - būs jāpar
+      - id: reported
+        values:
+          - esot jāpar
+      - id: conditional
+        values:
+          - būtu jāpar
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - parošs
+          - paroši
+          - paroša
+          - parošas
+      - id: partly declinable
+        values:
+          - parēdams
+          - parēdami
+          - parēdama
+          - parēdamas
+      - id: indeclinable -ot
+        values:
+          - parot
+          - parot
+          - parot
+          - parot
+      - id: indeclinable -am
+        values:
+          - param
+          - param
+          - param
+          - param
+      - id: past active
+        values:
+          - parējis
+          - parējuši
+          - parējusi
+          - parējušas
+      - id: present passive
+        values:
+          - params
+          - parami
+          - parama
+          - paramas
+      - id: past passive
+        values:
+          - parēts
+          - parēti
+          - parēta
+          - parētas

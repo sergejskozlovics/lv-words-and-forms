@@ -1,0 +1,244 @@
+entry: būt
+part-of-speech: verb
+conjugation: irregular
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**esmu**"
+          - "**biju**"
+          - "**būšu**"
+      - id: second person singular
+        values:
+          - "**esi**"
+          - "**biji**"
+          - "**būsi**"
+      - id: third person singular
+        values:
+          - "**ir**"
+          - "**bija**, **bij**"
+          - "**būs**"
+      - id: first person plural
+        values:
+          - "**esam**"
+          - "**bijām**"
+          - "**būsim**"
+      - id: second person plural
+        values:
+          - "**esat**"
+          - "**bijāt**"
+          - "**būsiet**, **būsit**"
+      - id: third person plural
+        values:
+          - "**ir**"
+          - "**bija**, **bij**"
+          - "**būs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **bijis**"
+          - "esmu **bijusi**"
+          - "biju **bijis**"
+          - "biju **bijusi**"
+          - "būšu **bijis**"
+          - "būšu **bijusi**"
+      - id: second person singular
+        values:
+          - "esi **bijis**"
+          - "esi **bijusi**"
+          - "biji **bijis**"
+          - "biji **bijusi**"
+          - "būsi **bijis**"
+          - "būsi **bijusi**"
+      - id: third person singular
+        values:
+          - "ir **bijis**"
+          - "ir **bijusi**"
+          - "bija **bijis**"
+          - "bija **bijusi**"
+          - "būs **bijis**"
+          - "būs **bijusi**"
+      - id: first person plural
+        values:
+          - "esam **bijuši**"
+          - "esam **bijušas**"
+          - "bijām **bijuši**"
+          - "bijām **bijušas**"
+          - "būsim **bijuši**"
+          - "būsim **bijušas**"
+      - id: second person plural
+        values:
+          - "esat **bijuši**"
+          - "esat **bijušas**"
+          - "bijāt **bijuši**"
+          - "bijāt **bijušas**"
+          - "būsiet **bijuši**, būsit **bijuši**"
+          - "būsiet **bijušas**, būsit **bijušas**"
+      - id: third person plural
+        values:
+          - "ir **bijuši**"
+          - "ir **bijušas**"
+          - "bija **bijuši**"
+          - "bija **bijušas**"
+          - "būs **bijuši**"
+          - "būs **bijušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**esi**"
+      - id: first person plural
+        values:
+          - "**būsim**"
+      - id: second person plural
+        values:
+          - "**esiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ir**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**esot**"
+          - "**būšot**"
+      - id: second person, singular and plural
+        values:
+          - "**esot**"
+          - "**būšot**"
+      - id: third person, singular and plural
+        values:
+          - "**esot**"
+          - "**būšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **bijis**"
+          - "esot **bijuši**"
+          - "esot **bijusi**"
+          - "esot **bijušas**"
+      - id: perfect future
+        values:
+          - "būšot **bijis**"
+          - "būšot **bijuši**"
+          - "būšot **bijusi**"
+          - "būšot **bijušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**būtu**"
+          - "**būtu**"
+          - "**būtu**"
+          - "**būtu**"
+      - id: past
+        values:
+          - "būtu **bijis**"
+          - "būtu **bijuši**"
+          - "būtu **bijusi**"
+          - "būtu **bijušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jābūt**"
+      - id: past
+        values:
+          - "bija **jābūt**"
+      - id: future
+        values:
+          - "būs **jābūt**"
+      - id: reported
+        values:
+          - "esot **jābūt**"
+      - id: conditional
+        values:
+          - "būtu **jābūt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**esošs**"
+          - "**esoši**"
+          - "**esoša**"
+          - "**esošas**"
+      - id: partly declinable
+        values:
+          - "**būdams**"
+          - "**būdami**"
+          - "**būdama**"
+          - "**būdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**esot**"
+          - "**esot**"
+          - "**esot**"
+          - "**esot**"
+      - id: indeclinable -am
+        values:
+          - "**esam**"
+          - "**esam**"
+          - "**esam**"
+          - "**esam**"
+      - id: past active
+        values:
+          - "**bijis**"
+          - "**bijuši**"
+          - "**bijusi**"
+          - "**bijušas**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "**būts**"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: uzkulties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzkuļos**"
+          - "**uzkūlos**"
+          - uzkulšos
+      - id: second person singular
+        values:
+          - uzkulies
+          - "**uzkūlies**"
+          - uzkulsies
+      - id: third person singular
+        values:
+          - "**uzkuļas**"
+          - "**uzkūlās**"
+          - uzkulsies
+      - id: first person plural
+        values:
+          - "**uzkuļamies**"
+          - "**uzkūlāmies**"
+          - uzkulsimies
+      - id: second person plural
+        values:
+          - "**uzkuļaties**"
+          - "**uzkūlāties**"
+          - "uzkulsieties, uzkulsities"
+      - id: third person plural
+        values:
+          - "**uzkuļas**"
+          - "**uzkūlās**"
+          - uzkulsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzkūlies**"
+          - "esmu **uzkūlusies**"
+          - "biju **uzkūlies**"
+          - "biju **uzkūlusies**"
+          - "būšu **uzkūlies**"
+          - "būšu **uzkūlusies**"
+      - id: second person singular
+        values:
+          - "esi **uzkūlies**"
+          - "esi **uzkūlusies**"
+          - "biji **uzkūlies**"
+          - "biji **uzkūlusies**"
+          - "būsi **uzkūlies**"
+          - "būsi **uzkūlusies**"
+      - id: third person singular
+        values:
+          - "ir **uzkūlies**"
+          - "ir **uzkūlusies**"
+          - "bija **uzkūlies**"
+          - "bija **uzkūlusies**"
+          - "būs **uzkūlies**"
+          - "būs **uzkūlusies**"
+      - id: first person plural
+        values:
+          - "esam **uzkūlušies**"
+          - "esam **uzkūlušās**"
+          - "bijām **uzkūlušies**"
+          - "bijām **uzkūlušās**"
+          - "būsim **uzkūlušies**"
+          - "būsim **uzkūlušās**"
+      - id: second person plural
+        values:
+          - "esat **uzkūlušies**"
+          - "esat **uzkūlušās**"
+          - "bijāt **uzkūlušies**"
+          - "bijāt **uzkūlušās**"
+          - "būsiet **uzkūlušies**, būsit **uzkūlušies**"
+          - "būsiet **uzkūlušās**, būsit **uzkūlušās**"
+      - id: third person plural
+        values:
+          - "ir **uzkūlušies**"
+          - "ir **uzkūlušās**"
+          - "bija **uzkūlušies**"
+          - "bija **uzkūlušās**"
+          - "būs **uzkūlušies**"
+          - "būs **uzkūlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uzkulies
+      - id: first person plural
+        values:
+          - uzkulsimies
+      - id: second person plural
+        values:
+          - uzkulieties
+      - id: third person, singular and plural
+        values:
+          - "lai **uzkuļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzkuļoties**"
+          - uzkulšoties
+      - id: second person, singular and plural
+        values:
+          - "**uzkuļoties**"
+          - uzkulšoties
+      - id: third person, singular and plural
+        values:
+          - "**uzkuļoties**"
+          - uzkulšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzkūlies**"
+          - "esot **uzkūlušies**"
+          - "esot **uzkūlusies**"
+          - "esot **uzkūlušās**"
+      - id: perfect future
+        values:
+          - "būšot **uzkūlies**"
+          - "būšot **uzkūlušies**"
+          - "būšot **uzkūlusies**"
+          - "būšot **uzkūlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzkultos
+          - uzkultos
+          - uzkultos
+          - uzkultos
+      - id: past
+        values:
+          - "būtu **uzkūlies**"
+          - "būtu **uzkūlušies**"
+          - "būtu **uzkūlusies**"
+          - "būtu **uzkūlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzkuļas**"
+      - id: past
+        values:
+          - "bija **jāuzkuļas**"
+      - id: future
+        values:
+          - "būs **jāuzkuļas**"
+      - id: reported
+        values:
+          - "esot **jāuzkuļas**"
+      - id: conditional
+        values:
+          - "būtu **jāuzkuļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzkuļošies**"
+          - "**uzkuļošies**"
+          - "**uzkuļošās**"
+          - "**uzkuļošās**"
+      - id: partly declinable
+        values:
+          - uzkuldamies
+          - uzkuldamies
+          - uzkuldamās
+          - uzkuldamās
+      - id: indeclinable -ot
+        values:
+          - "**uzkuļoties**"
+          - "**uzkuļoties**"
+          - "**uzkuļoties**"
+          - "**uzkuļoties**"
+      - id: indeclinable -am
+        values:
+          - "**uzkuļamies**"
+          - "**uzkuļamies**"
+          - "**uzkuļamies**"
+          - "**uzkuļamies**"
+      - id: past active
+        values:
+          - "**uzkūlies**"
+          - "**uzkūlušies**"
+          - "**uzkūlusies**"
+          - "**uzkūlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

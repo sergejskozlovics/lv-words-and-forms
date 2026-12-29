@@ -1,0 +1,244 @@
+entry: smiet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**smeju**"
+          - "**smēju**"
+          - smiešu
+      - id: second person singular
+        values:
+          - "**smej**"
+          - "**smēji**"
+          - smiesi
+      - id: third person singular
+        values:
+          - "**smej**"
+          - "**smēja**"
+          - smies
+      - id: first person plural
+        values:
+          - "**smejam**"
+          - "**smējām**"
+          - smiesim
+      - id: second person plural
+        values:
+          - "**smejat**"
+          - "**smējāt**"
+          - "smiesiet, smiesit"
+      - id: third person plural
+        values:
+          - "**smej**"
+          - "**smēja**"
+          - smies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **smējis**"
+          - "esmu **smējusi**"
+          - "biju **smējis**"
+          - "biju **smējusi**"
+          - "būšu **smējis**"
+          - "būšu **smējusi**"
+      - id: second person singular
+        values:
+          - "esi **smējis**"
+          - "esi **smējusi**"
+          - "biji **smējis**"
+          - "biji **smējusi**"
+          - "būsi **smējis**"
+          - "būsi **smējusi**"
+      - id: third person singular
+        values:
+          - "ir **smējis**"
+          - "ir **smējusi**"
+          - "bija **smējis**"
+          - "bija **smējusi**"
+          - "būs **smējis**"
+          - "būs **smējusi**"
+      - id: first person plural
+        values:
+          - "esam **smējuši**"
+          - "esam **smējušas**"
+          - "bijām **smējuši**"
+          - "bijām **smējušas**"
+          - "būsim **smējuši**"
+          - "būsim **smējušas**"
+      - id: second person plural
+        values:
+          - "esat **smējuši**"
+          - "esat **smējušas**"
+          - "bijāt **smējuši**"
+          - "bijāt **smējušas**"
+          - "būsiet **smējuši**, būsit **smējuši**"
+          - "būsiet **smējušas**, būsit **smējušas**"
+      - id: third person plural
+        values:
+          - "ir **smējuši**"
+          - "ir **smējušas**"
+          - "bija **smējuši**"
+          - "bija **smējušas**"
+          - "būs **smējuši**"
+          - "būs **smējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**smej**"
+      - id: first person plural
+        values:
+          - smiesim
+      - id: second person plural
+        values:
+          - "**smejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **smej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**smejot**"
+          - smiešot
+      - id: second person, singular and plural
+        values:
+          - "**smejot**"
+          - smiešot
+      - id: third person, singular and plural
+        values:
+          - "**smejot**"
+          - smiešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **smējis**"
+          - "esot **smējuši**"
+          - "esot **smējusi**"
+          - "esot **smējušas**"
+      - id: perfect future
+        values:
+          - "būšot **smējis**"
+          - "būšot **smējuši**"
+          - "būšot **smējusi**"
+          - "būšot **smējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - smietu
+          - smietu
+          - smietu
+          - smietu
+      - id: past
+        values:
+          - "būtu **smējis**"
+          - "būtu **smējuši**"
+          - "būtu **smējusi**"
+          - "būtu **smējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsmej**"
+      - id: past
+        values:
+          - "bija **jāsmej**"
+      - id: future
+        values:
+          - "būs **jāsmej**"
+      - id: reported
+        values:
+          - "esot **jāsmej**"
+      - id: conditional
+        values:
+          - "būtu **jāsmej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**smejošs**"
+          - "**smejoši**"
+          - "**smejoša**"
+          - "**smejošas**"
+      - id: partly declinable
+        values:
+          - smiedams
+          - smiedami
+          - smiedama
+          - smiedamas
+      - id: indeclinable -ot
+        values:
+          - "**smejot**"
+          - "**smejot**"
+          - "**smejot**"
+          - "**smejot**"
+      - id: indeclinable -am
+        values:
+          - "**smejam**"
+          - "**smejam**"
+          - "**smejam**"
+          - "**smejam**"
+      - id: past active
+        values:
+          - "**smējis**"
+          - "**smējuši**"
+          - "**smējusi**"
+          - "**smējušas**"
+      - id: present passive
+        values:
+          - "**smejams**"
+          - "**smejami**"
+          - "**smejama**"
+          - "**smejamas**"
+      - id: past passive
+        values:
+          - smiets
+          - smieti
+          - smieta
+          - smietas

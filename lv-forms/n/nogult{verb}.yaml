@@ -1,0 +1,244 @@
+entry: nogult
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nogulstu
+          - "**nogūlu**, nogulu"
+          - nogulšu
+      - id: second person singular
+        values:
+          - nogulsti
+          - "**nogūli**, noguli"
+          - nogulsi
+      - id: third person singular
+        values:
+          - nogulst
+          - "**nogūla**, nogula"
+          - noguls
+      - id: first person plural
+        values:
+          - nogulstam
+          - "**nogūlām**, nogulām"
+          - nogulsim
+      - id: second person plural
+        values:
+          - nogulstat
+          - "**nogūlāt**, nogulāt"
+          - "nogulsiet, nogulsit"
+      - id: third person plural
+        values:
+          - nogulst
+          - "**nogūla**, nogula"
+          - noguls
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nogūlis**, esmu nogulis"
+          - "esmu **nogūlusi**, esmu nogulusi"
+          - "biju **nogūlis**, biju nogulis"
+          - "biju **nogūlusi**, biju nogulusi"
+          - "būšu **nogūlis**, būšu nogulis"
+          - "būšu **nogūlusi**, būšu nogulusi"
+      - id: second person singular
+        values:
+          - "esi **nogūlis**, esi nogulis"
+          - "esi **nogūlusi**, esi nogulusi"
+          - "biji **nogūlis**, biji nogulis"
+          - "biji **nogūlusi**, biji nogulusi"
+          - "būsi **nogūlis**, būsi nogulis"
+          - "būsi **nogūlusi**, būsi nogulusi"
+      - id: third person singular
+        values:
+          - "ir **nogūlis**, ir nogulis"
+          - "ir **nogūlusi**, ir nogulusi"
+          - "bija **nogūlis**, bija nogulis"
+          - "bija **nogūlusi**, bija nogulusi"
+          - "būs **nogūlis**, būs nogulis"
+          - "būs **nogūlusi**, būs nogulusi"
+      - id: first person plural
+        values:
+          - "esam **nogūluši**, esam noguluši"
+          - "esam **nogūlušas**, esam nogulušas"
+          - "bijām **nogūluši**, bijām noguluši"
+          - "bijām **nogūlušas**, bijām nogulušas"
+          - "būsim **nogūluši**, būsim noguluši"
+          - "būsim **nogūlušas**, būsim nogulušas"
+      - id: second person plural
+        values:
+          - "esat **nogūluši**, esat noguluši"
+          - "esat **nogūlušas**, esat nogulušas"
+          - "bijāt **nogūluši**, bijāt noguluši"
+          - "bijāt **nogūlušas**, bijāt nogulušas"
+          - "būsiet **nogūluši**, būsiet noguluši, būsit **nogūluši**, būsit noguluši"
+          - "būsiet **nogūlušas**, būsiet nogulušas, būsit **nogūlušas**, būsit nogulušas"
+      - id: third person plural
+        values:
+          - "ir **nogūluši**, ir noguluši"
+          - "ir **nogūlušas**, ir nogulušas"
+          - "bija **nogūluši**, bija noguluši"
+          - "bija **nogūlušas**, bija nogulušas"
+          - "būs **nogūluši**, būs noguluši"
+          - "būs **nogūlušas**, būs nogulušas"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nogulsti
+      - id: first person plural
+        values:
+          - nogulsim
+      - id: second person plural
+        values:
+          - nogulstiet
+      - id: third person, singular and plural
+        values:
+          - lai nogulst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nogulstot
+          - nogulšot
+      - id: second person, singular and plural
+        values:
+          - nogulstot
+          - nogulšot
+      - id: third person, singular and plural
+        values:
+          - nogulstot
+          - nogulšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nogūlis**, esot nogulis"
+          - "esot **nogūluši**, esot noguluši"
+          - "esot **nogūlusi**, esot nogulusi"
+          - "esot **nogūlušas**, esot nogulušas"
+      - id: perfect future
+        values:
+          - "būšot **nogūlis**, būšot nogulis"
+          - "būšot **nogūluši**, būšot noguluši"
+          - "būšot **nogūlusi**, būšot nogulusi"
+          - "būšot **nogūlušas**, būšot nogulušas"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nogultu
+          - nogultu
+          - nogultu
+          - nogultu
+      - id: past
+        values:
+          - "būtu **nogūlis**, būtu nogulis"
+          - "būtu **nogūluši**, būtu noguluši"
+          - "būtu **nogūlusi**, būtu nogulusi"
+          - "būtu **nogūlušas**, būtu nogulušas"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānogulst
+      - id: past
+        values:
+          - bija jānogulst
+      - id: future
+        values:
+          - būs jānogulst
+      - id: reported
+        values:
+          - esot jānogulst
+      - id: conditional
+        values:
+          - būtu jānogulst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nogulstošs
+          - nogulstoši
+          - nogulstoša
+          - nogulstošas
+      - id: partly declinable
+        values:
+          - noguldams
+          - noguldami
+          - noguldama
+          - noguldamas
+      - id: indeclinable -ot
+        values:
+          - nogulstot
+          - nogulstot
+          - nogulstot
+          - nogulstot
+      - id: indeclinable -am
+        values:
+          - nogulstam
+          - nogulstam
+          - nogulstam
+          - nogulstam
+      - id: past active
+        values:
+          - "**nogūlis**, nogulis"
+          - "**nogūluši**, noguluši"
+          - "**nogūlusi**, nogulusi"
+          - "**nogūlušas**, nogulušas"
+      - id: present passive
+        values:
+          - nogulstams
+          - nogulstami
+          - nogulstama
+          - nogulstamas
+      - id: past passive
+        values:
+          - nogults
+          - nogulti
+          - nogulta
+          - nogultas

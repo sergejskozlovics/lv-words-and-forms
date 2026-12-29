@@ -1,0 +1,244 @@
+entry: pārliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pārleju**"
+          - "**pārlēju**"
+          - pārliešu
+      - id: second person singular
+        values:
+          - "**pārlej**"
+          - "**pārlēji**"
+          - pārliesi
+      - id: third person singular
+        values:
+          - "**pārlej**"
+          - "**pārlēja**"
+          - pārlies
+      - id: first person plural
+        values:
+          - "**pārlejam**"
+          - "**pārlējām**"
+          - pārliesim
+      - id: second person plural
+        values:
+          - "**pārlejat**"
+          - "**pārlējāt**"
+          - "pārliesiet, pārliesit"
+      - id: third person plural
+        values:
+          - "**pārlej**"
+          - "**pārlēja**"
+          - pārlies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārlējis**"
+          - "esmu **pārlējusi**"
+          - "biju **pārlējis**"
+          - "biju **pārlējusi**"
+          - "būšu **pārlējis**"
+          - "būšu **pārlējusi**"
+      - id: second person singular
+        values:
+          - "esi **pārlējis**"
+          - "esi **pārlējusi**"
+          - "biji **pārlējis**"
+          - "biji **pārlējusi**"
+          - "būsi **pārlējis**"
+          - "būsi **pārlējusi**"
+      - id: third person singular
+        values:
+          - "ir **pārlējis**"
+          - "ir **pārlējusi**"
+          - "bija **pārlējis**"
+          - "bija **pārlējusi**"
+          - "būs **pārlējis**"
+          - "būs **pārlējusi**"
+      - id: first person plural
+        values:
+          - "esam **pārlējuši**"
+          - "esam **pārlējušas**"
+          - "bijām **pārlējuši**"
+          - "bijām **pārlējušas**"
+          - "būsim **pārlējuši**"
+          - "būsim **pārlējušas**"
+      - id: second person plural
+        values:
+          - "esat **pārlējuši**"
+          - "esat **pārlējušas**"
+          - "bijāt **pārlējuši**"
+          - "bijāt **pārlējušas**"
+          - "būsiet **pārlējuši**, būsit **pārlējuši**"
+          - "būsiet **pārlējušas**, būsit **pārlējušas**"
+      - id: third person plural
+        values:
+          - "ir **pārlējuši**"
+          - "ir **pārlējušas**"
+          - "bija **pārlējuši**"
+          - "bija **pārlējušas**"
+          - "būs **pārlējuši**"
+          - "būs **pārlējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pārlej**"
+      - id: first person plural
+        values:
+          - pārliesim
+      - id: second person plural
+        values:
+          - "**pārlejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pārlej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pārlejot**"
+          - pārliešot
+      - id: second person, singular and plural
+        values:
+          - "**pārlejot**"
+          - pārliešot
+      - id: third person, singular and plural
+        values:
+          - "**pārlejot**"
+          - pārliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārlējis**"
+          - "esot **pārlējuši**"
+          - "esot **pārlējusi**"
+          - "esot **pārlējušas**"
+      - id: perfect future
+        values:
+          - "būšot **pārlējis**"
+          - "būšot **pārlējuši**"
+          - "būšot **pārlējusi**"
+          - "būšot **pārlējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārlietu
+          - pārlietu
+          - pārlietu
+          - pārlietu
+      - id: past
+        values:
+          - "būtu **pārlējis**"
+          - "būtu **pārlējuši**"
+          - "būtu **pārlējusi**"
+          - "būtu **pārlējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpārlej**"
+      - id: past
+        values:
+          - "bija **jāpārlej**"
+      - id: future
+        values:
+          - "būs **jāpārlej**"
+      - id: reported
+        values:
+          - "esot **jāpārlej**"
+      - id: conditional
+        values:
+          - "būtu **jāpārlej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pārlejošs**"
+          - "**pārlejoši**"
+          - "**pārlejoša**"
+          - "**pārlejošas**"
+      - id: partly declinable
+        values:
+          - pārliedams
+          - pārliedami
+          - pārliedama
+          - pārliedamas
+      - id: indeclinable -ot
+        values:
+          - "**pārlejot**"
+          - "**pārlejot**"
+          - "**pārlejot**"
+          - "**pārlejot**"
+      - id: indeclinable -am
+        values:
+          - "**pārlejam**"
+          - "**pārlejam**"
+          - "**pārlejam**"
+          - "**pārlejam**"
+      - id: past active
+        values:
+          - "**pārlējis**"
+          - "**pārlējuši**"
+          - "**pārlējusi**"
+          - "**pārlējušas**"
+      - id: present passive
+        values:
+          - "**pārlejams**"
+          - "**pārlejami**"
+          - "**pārlejama**"
+          - "**pārlejamas**"
+      - id: past passive
+        values:
+          - pārliets
+          - pārlieti
+          - pārlieta
+          - pārlietas

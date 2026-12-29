@@ -1,0 +1,244 @@
+entry: izrakties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izrokos**"
+          - izrakos
+          - izrakšos
+      - id: second person singular
+        values:
+          - "**izrocies**"
+          - izrakies
+          - izraksies
+      - id: third person singular
+        values:
+          - "**izrokas**"
+          - izrakās
+          - izraksies
+      - id: first person plural
+        values:
+          - "**izrokamies**"
+          - izrakāmies
+          - izraksimies
+      - id: second person plural
+        values:
+          - "**izrokaties**"
+          - izrakāties
+          - "izraksieties, izraksities"
+      - id: third person plural
+        values:
+          - "**izrokas**"
+          - izrakās
+          - izraksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izracies**"
+          - esmu izrakusies
+          - "biju **izracies**"
+          - biju izrakusies
+          - "būšu **izracies**"
+          - būšu izrakusies
+      - id: second person singular
+        values:
+          - "esi **izracies**"
+          - esi izrakusies
+          - "biji **izracies**"
+          - biji izrakusies
+          - "būsi **izracies**"
+          - būsi izrakusies
+      - id: third person singular
+        values:
+          - "ir **izracies**"
+          - ir izrakusies
+          - "bija **izracies**"
+          - bija izrakusies
+          - "būs **izracies**"
+          - būs izrakusies
+      - id: first person plural
+        values:
+          - esam izrakušies
+          - esam izrakušās
+          - bijām izrakušies
+          - bijām izrakušās
+          - būsim izrakušies
+          - būsim izrakušās
+      - id: second person plural
+        values:
+          - esat izrakušies
+          - esat izrakušās
+          - bijāt izrakušies
+          - bijāt izrakušās
+          - "būsiet izrakušies, būsit izrakušies"
+          - "būsiet izrakušās, būsit izrakušās"
+      - id: third person plural
+        values:
+          - ir izrakušies
+          - ir izrakušās
+          - bija izrakušies
+          - bija izrakušās
+          - būs izrakušies
+          - būs izrakušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izrocies**"
+      - id: first person plural
+        values:
+          - izraksimies
+      - id: second person plural
+        values:
+          - "**izrocieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izrokas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izrokoties**"
+          - izrakšoties
+      - id: second person, singular and plural
+        values:
+          - "**izrokoties**"
+          - izrakšoties
+      - id: third person, singular and plural
+        values:
+          - "**izrokoties**"
+          - izrakšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izracies**"
+          - esot izrakušies
+          - esot izrakusies
+          - esot izrakušās
+      - id: perfect future
+        values:
+          - "būšot **izracies**"
+          - būšot izrakušies
+          - būšot izrakusies
+          - būšot izrakušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izraktos
+          - izraktos
+          - izraktos
+          - izraktos
+      - id: past
+        values:
+          - "būtu **izracies**"
+          - būtu izrakušies
+          - būtu izrakusies
+          - būtu izrakušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizrokas**"
+      - id: past
+        values:
+          - "bija **jāizrokas**"
+      - id: future
+        values:
+          - "būs **jāizrokas**"
+      - id: reported
+        values:
+          - "esot **jāizrokas**"
+      - id: conditional
+        values:
+          - "būtu **jāizrokas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izrokošies**"
+          - "**izrokošies**"
+          - "**izrokošās**"
+          - "**izrokošās**"
+      - id: partly declinable
+        values:
+          - izrakdamies
+          - izrakdamies
+          - izrakdamās
+          - izrakdamās
+      - id: indeclinable -ot
+        values:
+          - "**izrokoties**"
+          - "**izrokoties**"
+          - "**izrokoties**"
+          - "**izrokoties**"
+      - id: indeclinable -am
+        values:
+          - "**izrokamies**"
+          - "**izrokamies**"
+          - "**izrokamies**"
+          - "**izrokamies**"
+      - id: past active
+        values:
+          - "**izracies**"
+          - izrakušies
+          - izrakusies
+          - izrakušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

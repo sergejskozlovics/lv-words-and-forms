@@ -1,0 +1,244 @@
+entry: izzust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izzūdu**"
+          - "**izzudu**"
+          - "**izzudīšu**"
+      - id: second person singular
+        values:
+          - "**izzūdi**"
+          - "**izzudi**"
+          - "**izzudīsi**"
+      - id: third person singular
+        values:
+          - "**izzūd**"
+          - "**izzuda**"
+          - "**izzudīs**"
+      - id: first person plural
+        values:
+          - "**izzūdam**"
+          - "**izzudām**"
+          - "**izzudīsim**"
+      - id: second person plural
+        values:
+          - "**izzūdat**"
+          - "**izzudāt**"
+          - "**izzudīsiet**, **izzudīsit**"
+      - id: third person plural
+        values:
+          - "**izzūd**"
+          - "**izzuda**"
+          - "**izzudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izzudis**"
+          - "esmu **izzudusi**"
+          - "biju **izzudis**"
+          - "biju **izzudusi**"
+          - "būšu **izzudis**"
+          - "būšu **izzudusi**"
+      - id: second person singular
+        values:
+          - "esi **izzudis**"
+          - "esi **izzudusi**"
+          - "biji **izzudis**"
+          - "biji **izzudusi**"
+          - "būsi **izzudis**"
+          - "būsi **izzudusi**"
+      - id: third person singular
+        values:
+          - "ir **izzudis**"
+          - "ir **izzudusi**"
+          - "bija **izzudis**"
+          - "bija **izzudusi**"
+          - "būs **izzudis**"
+          - "būs **izzudusi**"
+      - id: first person plural
+        values:
+          - "esam **izzuduši**"
+          - "esam **izzudušas**"
+          - "bijām **izzuduši**"
+          - "bijām **izzudušas**"
+          - "būsim **izzuduši**"
+          - "būsim **izzudušas**"
+      - id: second person plural
+        values:
+          - "esat **izzuduši**"
+          - "esat **izzudušas**"
+          - "bijāt **izzuduši**"
+          - "bijāt **izzudušas**"
+          - "būsiet **izzuduši**, būsit **izzuduši**"
+          - "būsiet **izzudušas**, būsit **izzudušas**"
+      - id: third person plural
+        values:
+          - "ir **izzuduši**"
+          - "ir **izzudušas**"
+          - "bija **izzuduši**"
+          - "bija **izzudušas**"
+          - "būs **izzuduši**"
+          - "būs **izzudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izzūdi**"
+      - id: first person plural
+        values:
+          - "**izzudīsim**"
+      - id: second person plural
+        values:
+          - "**izzūdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izzūd**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izzūdot**"
+          - "**izzudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izzūdot**"
+          - "**izzudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izzūdot**"
+          - "**izzudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izzudis**"
+          - "esot **izzuduši**"
+          - "esot **izzudusi**"
+          - "esot **izzudušas**"
+      - id: perfect future
+        values:
+          - "būšot **izzudis**"
+          - "būšot **izzuduši**"
+          - "būšot **izzudusi**"
+          - "būšot **izzudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izzustu
+          - izzustu
+          - izzustu
+          - izzustu
+      - id: past
+        values:
+          - "būtu **izzudis**"
+          - "būtu **izzuduši**"
+          - "būtu **izzudusi**"
+          - "būtu **izzudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizzūd**"
+      - id: past
+        values:
+          - "bija **jāizzūd**"
+      - id: future
+        values:
+          - "būs **jāizzūd**"
+      - id: reported
+        values:
+          - "esot **jāizzūd**"
+      - id: conditional
+        values:
+          - "būtu **jāizzūd**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izzūdošs**"
+          - "**izzūdoši**"
+          - "**izzūdoša**"
+          - "**izzūdošas**"
+      - id: partly declinable
+        values:
+          - "**izzuzdams**"
+          - "**izzuzdami**"
+          - "**izzuzdama**"
+          - "**izzuzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izzūdot**"
+          - "**izzūdot**"
+          - "**izzūdot**"
+          - "**izzūdot**"
+      - id: indeclinable -am
+        values:
+          - "**izzūdam**"
+          - "**izzūdam**"
+          - "**izzūdam**"
+          - "**izzūdam**"
+      - id: past active
+        values:
+          - "**izzudis**"
+          - "**izzuduši**"
+          - "**izzudusi**"
+          - "**izzudušas**"
+      - id: present passive
+        values:
+          - "**izzūdams**"
+          - "**izzūdami**"
+          - "**izzūdama**"
+          - "**izzūdamas**"
+      - id: past passive
+        values:
+          - izzusts
+          - izzusti
+          - izzusta
+          - izzustas

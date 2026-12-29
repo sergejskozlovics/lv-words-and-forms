@@ -1,0 +1,244 @@
+entry: nograut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nograuju**"
+          - "**nogrāvu**"
+          - nograušu
+      - id: second person singular
+        values:
+          - "**nograuj**"
+          - "**nogrāvi**"
+          - nograusi
+      - id: third person singular
+        values:
+          - "**nograuj**"
+          - "**nogrāva**"
+          - nograus
+      - id: first person plural
+        values:
+          - "**nograujam**"
+          - "**nogrāvām**"
+          - nograusim
+      - id: second person plural
+        values:
+          - "**nograujat**"
+          - "**nogrāvāt**"
+          - "nograusiet, nograusit"
+      - id: third person plural
+        values:
+          - "**nograuj**"
+          - "**nogrāva**"
+          - nograus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nogrāvis**"
+          - "esmu **nogrāvusi**"
+          - "biju **nogrāvis**"
+          - "biju **nogrāvusi**"
+          - "būšu **nogrāvis**"
+          - "būšu **nogrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **nogrāvis**"
+          - "esi **nogrāvusi**"
+          - "biji **nogrāvis**"
+          - "biji **nogrāvusi**"
+          - "būsi **nogrāvis**"
+          - "būsi **nogrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **nogrāvis**"
+          - "ir **nogrāvusi**"
+          - "bija **nogrāvis**"
+          - "bija **nogrāvusi**"
+          - "būs **nogrāvis**"
+          - "būs **nogrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **nogrāvuši**"
+          - "esam **nogrāvušas**"
+          - "bijām **nogrāvuši**"
+          - "bijām **nogrāvušas**"
+          - "būsim **nogrāvuši**"
+          - "būsim **nogrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **nogrāvuši**"
+          - "esat **nogrāvušas**"
+          - "bijāt **nogrāvuši**"
+          - "bijāt **nogrāvušas**"
+          - "būsiet **nogrāvuši**, būsit **nogrāvuši**"
+          - "būsiet **nogrāvušas**, būsit **nogrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **nogrāvuši**"
+          - "ir **nogrāvušas**"
+          - "bija **nogrāvuši**"
+          - "bija **nogrāvušas**"
+          - "būs **nogrāvuši**"
+          - "būs **nogrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nograuj**"
+      - id: first person plural
+        values:
+          - "nograusim, **nograujam**"
+      - id: second person plural
+        values:
+          - "**nograujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nograuj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nograujot**"
+          - nograušot
+      - id: second person, singular and plural
+        values:
+          - "**nograujot**"
+          - nograušot
+      - id: third person, singular and plural
+        values:
+          - "**nograujot**"
+          - nograušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nogrāvis**"
+          - "esot **nogrāvuši**"
+          - "esot **nogrāvusi**"
+          - "esot **nogrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **nogrāvis**"
+          - "būšot **nogrāvuši**"
+          - "būšot **nogrāvusi**"
+          - "būšot **nogrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nograutu
+          - nograutu
+          - nograutu
+          - nograutu
+      - id: past
+        values:
+          - "būtu **nogrāvis**"
+          - "būtu **nogrāvuši**"
+          - "būtu **nogrāvusi**"
+          - "būtu **nogrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānograuj**"
+      - id: past
+        values:
+          - "bija **jānograuj**"
+      - id: future
+        values:
+          - "būs **jānograuj**"
+      - id: reported
+        values:
+          - "esot **jānograuj**"
+      - id: conditional
+        values:
+          - "būtu **jānograuj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nograujošs**"
+          - "**nograujoši**"
+          - "**nograujoša**"
+          - "**nograujošas**"
+      - id: partly declinable
+        values:
+          - nograudams
+          - nograudami
+          - nograudama
+          - nograudamas
+      - id: indeclinable -ot
+        values:
+          - "**nograujot**"
+          - "**nograujot**"
+          - "**nograujot**"
+          - "**nograujot**"
+      - id: indeclinable -am
+        values:
+          - "**nograujam**"
+          - "**nograujam**"
+          - "**nograujam**"
+          - "**nograujam**"
+      - id: past active
+        values:
+          - "**nogrāvis**"
+          - "**nogrāvuši**"
+          - "**nogrāvusi**"
+          - "**nogrāvušas**"
+      - id: present passive
+        values:
+          - "**nograujams**"
+          - "**nograujami**"
+          - "**nograujama**"
+          - "**nograujamas**"
+      - id: past passive
+        values:
+          - nograuts
+          - nograuti
+          - nograuta
+          - nograutas

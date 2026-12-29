@@ -1,0 +1,244 @@
+entry: stumt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - stumju
+          - "**stūmu**"
+          - stumšu
+      - id: second person singular
+        values:
+          - stum
+          - "**stūmi**"
+          - stumsi
+      - id: third person singular
+        values:
+          - stumj
+          - "**stūma**"
+          - stums
+      - id: first person plural
+        values:
+          - stumjam
+          - "**stūmām**"
+          - stumsim
+      - id: second person plural
+        values:
+          - stumjat
+          - "**stūmāt**"
+          - "stumsiet, stumsit"
+      - id: third person plural
+        values:
+          - stumj
+          - "**stūma**"
+          - stums
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **stūmis**"
+          - "esmu **stūmusi**"
+          - "biju **stūmis**"
+          - "biju **stūmusi**"
+          - "būšu **stūmis**"
+          - "būšu **stūmusi**"
+      - id: second person singular
+        values:
+          - "esi **stūmis**"
+          - "esi **stūmusi**"
+          - "biji **stūmis**"
+          - "biji **stūmusi**"
+          - "būsi **stūmis**"
+          - "būsi **stūmusi**"
+      - id: third person singular
+        values:
+          - "ir **stūmis**"
+          - "ir **stūmusi**"
+          - "bija **stūmis**"
+          - "bija **stūmusi**"
+          - "būs **stūmis**"
+          - "būs **stūmusi**"
+      - id: first person plural
+        values:
+          - "esam **stūmuši**"
+          - "esam **stūmušas**"
+          - "bijām **stūmuši**"
+          - "bijām **stūmušas**"
+          - "būsim **stūmuši**"
+          - "būsim **stūmušas**"
+      - id: second person plural
+        values:
+          - "esat **stūmuši**"
+          - "esat **stūmušas**"
+          - "bijāt **stūmuši**"
+          - "bijāt **stūmušas**"
+          - "būsiet **stūmuši**, būsit **stūmuši**"
+          - "būsiet **stūmušas**, būsit **stūmušas**"
+      - id: third person plural
+        values:
+          - "ir **stūmuši**"
+          - "ir **stūmušas**"
+          - "bija **stūmuši**"
+          - "bija **stūmušas**"
+          - "būs **stūmuši**"
+          - "būs **stūmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - stum
+      - id: first person plural
+        values:
+          - stumsim
+      - id: second person plural
+        values:
+          - stumiet
+      - id: third person, singular and plural
+        values:
+          - lai stumj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - stumjot
+          - stumšot
+      - id: second person, singular and plural
+        values:
+          - stumjot
+          - stumšot
+      - id: third person, singular and plural
+        values:
+          - stumjot
+          - stumšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **stūmis**"
+          - "esot **stūmuši**"
+          - "esot **stūmusi**"
+          - "esot **stūmušas**"
+      - id: perfect future
+        values:
+          - "būšot **stūmis**"
+          - "būšot **stūmuši**"
+          - "būšot **stūmusi**"
+          - "būšot **stūmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - stumtu
+          - stumtu
+          - stumtu
+          - stumtu
+      - id: past
+        values:
+          - "būtu **stūmis**"
+          - "būtu **stūmuši**"
+          - "būtu **stūmusi**"
+          - "būtu **stūmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāstumj
+      - id: past
+        values:
+          - bija jāstumj
+      - id: future
+        values:
+          - būs jāstumj
+      - id: reported
+        values:
+          - esot jāstumj
+      - id: conditional
+        values:
+          - būtu jāstumj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - stumjošs
+          - stumjoši
+          - stumjoša
+          - stumjošas
+      - id: partly declinable
+        values:
+          - stumdams
+          - stumdami
+          - stumdama
+          - stumdamas
+      - id: indeclinable -ot
+        values:
+          - stumjot
+          - stumjot
+          - stumjot
+          - stumjot
+      - id: indeclinable -am
+        values:
+          - stumjam
+          - stumjam
+          - stumjam
+          - stumjam
+      - id: past active
+        values:
+          - "**stūmis**"
+          - "**stūmuši**"
+          - "**stūmusi**"
+          - "**stūmušas**"
+      - id: present passive
+        values:
+          - stumjams
+          - stumjami
+          - stumjama
+          - stumjamas
+      - id: past passive
+        values:
+          - stumts
+          - stumti
+          - stumta
+          - stumtas

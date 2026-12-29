@@ -1,0 +1,244 @@
+entry: ieilgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ieilgstu
+          - ieilgu
+          - ieilgšu
+      - id: second person singular
+        values:
+          - ieilgsti
+          - ieilgi
+          - ieilgsi
+      - id: third person singular
+        values:
+          - ieilgst
+          - ieilga
+          - ieilgs
+      - id: first person plural
+        values:
+          - ieilgstam
+          - ieilgām
+          - ieilgsim
+      - id: second person plural
+        values:
+          - ieilgstat
+          - ieilgāt
+          - "ieilgsiet, ieilgsit"
+      - id: third person plural
+        values:
+          - ieilgst
+          - ieilga
+          - ieilgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieildzis**"
+          - esmu ieilgusi
+          - "biju **ieildzis**"
+          - biju ieilgusi
+          - "būšu **ieildzis**"
+          - būšu ieilgusi
+      - id: second person singular
+        values:
+          - "esi **ieildzis**"
+          - esi ieilgusi
+          - "biji **ieildzis**"
+          - biji ieilgusi
+          - "būsi **ieildzis**"
+          - būsi ieilgusi
+      - id: third person singular
+        values:
+          - "ir **ieildzis**"
+          - ir ieilgusi
+          - "bija **ieildzis**"
+          - bija ieilgusi
+          - "būs **ieildzis**"
+          - būs ieilgusi
+      - id: first person plural
+        values:
+          - esam ieilguši
+          - esam ieilgušas
+          - bijām ieilguši
+          - bijām ieilgušas
+          - būsim ieilguši
+          - būsim ieilgušas
+      - id: second person plural
+        values:
+          - esat ieilguši
+          - esat ieilgušas
+          - bijāt ieilguši
+          - bijāt ieilgušas
+          - "būsiet ieilguši, būsit ieilguši"
+          - "būsiet ieilgušas, būsit ieilgušas"
+      - id: third person plural
+        values:
+          - ir ieilguši
+          - ir ieilgušas
+          - bija ieilguši
+          - bija ieilgušas
+          - būs ieilguši
+          - būs ieilgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ieilgsti
+      - id: first person plural
+        values:
+          - ieilgsim
+      - id: second person plural
+        values:
+          - ieilgstiet
+      - id: third person, singular and plural
+        values:
+          - lai ieilgst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ieilgstot
+          - ieilgšot
+      - id: second person, singular and plural
+        values:
+          - ieilgstot
+          - ieilgšot
+      - id: third person, singular and plural
+        values:
+          - ieilgstot
+          - ieilgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieildzis**"
+          - esot ieilguši
+          - esot ieilgusi
+          - esot ieilgušas
+      - id: perfect future
+        values:
+          - "būšot **ieildzis**"
+          - būšot ieilguši
+          - būšot ieilgusi
+          - būšot ieilgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieilgtu
+          - ieilgtu
+          - ieilgtu
+          - ieilgtu
+      - id: past
+        values:
+          - "būtu **ieildzis**"
+          - būtu ieilguši
+          - būtu ieilgusi
+          - būtu ieilgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāieilgst
+      - id: past
+        values:
+          - bija jāieilgst
+      - id: future
+        values:
+          - būs jāieilgst
+      - id: reported
+        values:
+          - esot jāieilgst
+      - id: conditional
+        values:
+          - būtu jāieilgst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ieilgstošs
+          - ieilgstoši
+          - ieilgstoša
+          - ieilgstošas
+      - id: partly declinable
+        values:
+          - ieilgdams
+          - ieilgdami
+          - ieilgdama
+          - ieilgdamas
+      - id: indeclinable -ot
+        values:
+          - ieilgstot
+          - ieilgstot
+          - ieilgstot
+          - ieilgstot
+      - id: indeclinable -am
+        values:
+          - ieilgstam
+          - ieilgstam
+          - ieilgstam
+          - ieilgstam
+      - id: past active
+        values:
+          - "**ieildzis**"
+          - ieilguši
+          - ieilgusi
+          - ieilgušas
+      - id: present passive
+        values:
+          - ieilgstams
+          - ieilgstami
+          - ieilgstama
+          - ieilgstamas
+      - id: past passive
+        values:
+          - ieilgts
+          - ieilgti
+          - ieilgta
+          - ieilgtas

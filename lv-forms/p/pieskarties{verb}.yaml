@@ -1,0 +1,244 @@
+entry: pieskarties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pieskaros
+          - "**pieskāros**"
+          - pieskaršos
+      - id: second person singular
+        values:
+          - pieskaries
+          - "**pieskāries**"
+          - pieskarsies
+      - id: third person singular
+        values:
+          - pieskaras
+          - "**pieskārās**"
+          - pieskarsies
+      - id: first person plural
+        values:
+          - pieskaramies
+          - "**pieskārāmies**"
+          - pieskarsimies
+      - id: second person plural
+        values:
+          - pieskaraties
+          - "**pieskārāties**"
+          - "pieskarsieties, pieskarsities"
+      - id: third person plural
+        values:
+          - pieskaras
+          - "**pieskārās**"
+          - pieskarsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pieskāries**"
+          - "esmu **pieskārusies**"
+          - "biju **pieskāries**"
+          - "biju **pieskārusies**"
+          - "būšu **pieskāries**"
+          - "būšu **pieskārusies**"
+      - id: second person singular
+        values:
+          - "esi **pieskāries**"
+          - "esi **pieskārusies**"
+          - "biji **pieskāries**"
+          - "biji **pieskārusies**"
+          - "būsi **pieskāries**"
+          - "būsi **pieskārusies**"
+      - id: third person singular
+        values:
+          - "ir **pieskāries**"
+          - "ir **pieskārusies**"
+          - "bija **pieskāries**"
+          - "bija **pieskārusies**"
+          - "būs **pieskāries**"
+          - "būs **pieskārusies**"
+      - id: first person plural
+        values:
+          - "esam **pieskārušies**"
+          - "esam **pieskārušās**"
+          - "bijām **pieskārušies**"
+          - "bijām **pieskārušās**"
+          - "būsim **pieskārušies**"
+          - "būsim **pieskārušās**"
+      - id: second person plural
+        values:
+          - "esat **pieskārušies**"
+          - "esat **pieskārušās**"
+          - "bijāt **pieskārušies**"
+          - "bijāt **pieskārušās**"
+          - "būsiet **pieskārušies**, būsit **pieskārušies**"
+          - "būsiet **pieskārušās**, būsit **pieskārušās**"
+      - id: third person plural
+        values:
+          - "ir **pieskārušies**"
+          - "ir **pieskārušās**"
+          - "bija **pieskārušies**"
+          - "bija **pieskārušās**"
+          - "būs **pieskārušies**"
+          - "būs **pieskārušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pieskaries
+      - id: first person plural
+        values:
+          - pieskarsimies
+      - id: second person plural
+        values:
+          - pieskarieties
+      - id: third person, singular and plural
+        values:
+          - lai pieskaras
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pieskaroties
+          - pieskaršoties
+      - id: second person, singular and plural
+        values:
+          - pieskaroties
+          - pieskaršoties
+      - id: third person, singular and plural
+        values:
+          - pieskaroties
+          - pieskaršoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pieskāries**"
+          - "esot **pieskārušies**"
+          - "esot **pieskārusies**"
+          - "esot **pieskārušās**"
+      - id: perfect future
+        values:
+          - "būšot **pieskāries**"
+          - "būšot **pieskārušies**"
+          - "būšot **pieskārusies**"
+          - "būšot **pieskārušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieskartos
+          - pieskartos
+          - pieskartos
+          - pieskartos
+      - id: past
+        values:
+          - "būtu **pieskāries**"
+          - "būtu **pieskārušies**"
+          - "būtu **pieskārusies**"
+          - "būtu **pieskārušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpieskaras
+      - id: past
+        values:
+          - bija jāpieskaras
+      - id: future
+        values:
+          - būs jāpieskaras
+      - id: reported
+        values:
+          - esot jāpieskaras
+      - id: conditional
+        values:
+          - būtu jāpieskaras
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pieskarošies
+          - pieskarošies
+          - pieskarošās
+          - pieskarošās
+      - id: partly declinable
+        values:
+          - pieskardamies
+          - pieskardamies
+          - pieskardamās
+          - pieskardamās
+      - id: indeclinable -ot
+        values:
+          - pieskaroties
+          - pieskaroties
+          - pieskaroties
+          - pieskaroties
+      - id: indeclinable -am
+        values:
+          - pieskaramies
+          - pieskaramies
+          - pieskaramies
+          - pieskaramies
+      - id: past active
+        values:
+          - "**pieskāries**"
+          - "**pieskārušies**"
+          - "**pieskārusies**"
+          - "**pieskārušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

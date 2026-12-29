@@ -1,0 +1,244 @@
+entry: blenzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**blenžu**"
+          - blenzu
+          - blenzīšu
+      - id: second person singular
+        values:
+          - blenz
+          - blenzi
+          - blenzīsi
+      - id: third person singular
+        values:
+          - "**blenž**"
+          - blenza
+          - blenzīs
+      - id: first person plural
+        values:
+          - "**blenžam**"
+          - blenzām
+          - blenzīsim
+      - id: second person plural
+        values:
+          - "**blenžat**"
+          - blenzāt
+          - "blenzīsiet, blenzīsit"
+      - id: third person plural
+        values:
+          - "**blenž**"
+          - blenza
+          - blenzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu blenzis
+          - esmu blenzusi
+          - biju blenzis
+          - biju blenzusi
+          - būšu blenzis
+          - būšu blenzusi
+      - id: second person singular
+        values:
+          - esi blenzis
+          - esi blenzusi
+          - biji blenzis
+          - biji blenzusi
+          - būsi blenzis
+          - būsi blenzusi
+      - id: third person singular
+        values:
+          - ir blenzis
+          - ir blenzusi
+          - bija blenzis
+          - bija blenzusi
+          - būs blenzis
+          - būs blenzusi
+      - id: first person plural
+        values:
+          - esam blenzuši
+          - esam blenzušas
+          - bijām blenzuši
+          - bijām blenzušas
+          - būsim blenzuši
+          - būsim blenzušas
+      - id: second person plural
+        values:
+          - esat blenzuši
+          - esat blenzušas
+          - bijāt blenzuši
+          - bijāt blenzušas
+          - "būsiet blenzuši, būsit blenzuši"
+          - "būsiet blenzušas, būsit blenzušas"
+      - id: third person plural
+        values:
+          - ir blenzuši
+          - ir blenzušas
+          - bija blenzuši
+          - bija blenzušas
+          - būs blenzuši
+          - būs blenzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - blenz
+      - id: first person plural
+        values:
+          - "blenzīsim, **blenžam**"
+      - id: second person plural
+        values:
+          - blenziet
+      - id: third person, singular and plural
+        values:
+          - "lai **blenž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**blenžot**"
+          - blenzīšot
+      - id: second person, singular and plural
+        values:
+          - "**blenžot**"
+          - blenzīšot
+      - id: third person, singular and plural
+        values:
+          - "**blenžot**"
+          - blenzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot blenzis
+          - esot blenzuši
+          - esot blenzusi
+          - esot blenzušas
+      - id: perfect future
+        values:
+          - būšot blenzis
+          - būšot blenzuši
+          - būšot blenzusi
+          - būšot blenzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - blenztu
+          - blenztu
+          - blenztu
+          - blenztu
+      - id: past
+        values:
+          - būtu blenzis
+          - būtu blenzuši
+          - būtu blenzusi
+          - būtu blenzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāblenž**"
+      - id: past
+        values:
+          - "bija **jāblenž**"
+      - id: future
+        values:
+          - "būs **jāblenž**"
+      - id: reported
+        values:
+          - "esot **jāblenž**"
+      - id: conditional
+        values:
+          - "būtu **jāblenž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**blenžošs**"
+          - "**blenžoši**"
+          - "**blenžoša**"
+          - "**blenžošas**"
+      - id: partly declinable
+        values:
+          - blenzdams
+          - blenzdami
+          - blenzdama
+          - blenzdamas
+      - id: indeclinable -ot
+        values:
+          - "**blenžot**"
+          - "**blenžot**"
+          - "**blenžot**"
+          - "**blenžot**"
+      - id: indeclinable -am
+        values:
+          - "**blenžam**"
+          - "**blenžam**"
+          - "**blenžam**"
+          - "**blenžam**"
+      - id: past active
+        values:
+          - blenzis
+          - blenzuši
+          - blenzusi
+          - blenzušas
+      - id: present passive
+        values:
+          - "**blenžams**"
+          - "**blenžami**"
+          - "**blenžama**"
+          - "**blenžamas**"
+      - id: past passive
+        values:
+          - blenzts
+          - blenzti
+          - blenzta
+          - blenztas

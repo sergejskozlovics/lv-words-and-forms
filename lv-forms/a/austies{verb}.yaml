@@ -1,0 +1,244 @@
+entry: austies
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aužos**"
+          - "**audos**"
+          - "**audīšos**"
+      - id: second person singular
+        values:
+          - "**audies**"
+          - "**audies**"
+          - "**audīsies**"
+      - id: third person singular
+        values:
+          - "**aužas**"
+          - "**audās**"
+          - "**audīsies**"
+      - id: first person plural
+        values:
+          - "**aužamies**"
+          - "**audāmies**"
+          - "**audīsimies**"
+      - id: second person plural
+        values:
+          - "**aužaties**"
+          - "**audāties**"
+          - "**audīsieties**, **audīsities**"
+      - id: third person plural
+        values:
+          - "**aužas**"
+          - "**audās**"
+          - "**audīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **audies**"
+          - "esmu **audusies**"
+          - "biju **audies**"
+          - "biju **audusies**"
+          - "būšu **audies**"
+          - "būšu **audusies**"
+      - id: second person singular
+        values:
+          - "esi **audies**"
+          - "esi **audusies**"
+          - "biji **audies**"
+          - "biji **audusies**"
+          - "būsi **audies**"
+          - "būsi **audusies**"
+      - id: third person singular
+        values:
+          - "ir **audies**"
+          - "ir **audusies**"
+          - "bija **audies**"
+          - "bija **audusies**"
+          - "būs **audies**"
+          - "būs **audusies**"
+      - id: first person plural
+        values:
+          - "esam **audušies**"
+          - "esam **audušās**"
+          - "bijām **audušies**"
+          - "bijām **audušās**"
+          - "būsim **audušies**"
+          - "būsim **audušās**"
+      - id: second person plural
+        values:
+          - "esat **audušies**"
+          - "esat **audušās**"
+          - "bijāt **audušies**"
+          - "bijāt **audušās**"
+          - "būsiet **audušies**, būsit **audušies**"
+          - "būsiet **audušās**, būsit **audušās**"
+      - id: third person plural
+        values:
+          - "ir **audušies**"
+          - "ir **audušās**"
+          - "bija **audušies**"
+          - "bija **audušās**"
+          - "būs **audušies**"
+          - "būs **audušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**audies**"
+      - id: first person plural
+        values:
+          - "**audīsimies**, **aužamies**"
+      - id: second person plural
+        values:
+          - "**audieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aužas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aužoties**"
+          - "**audīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**aužoties**"
+          - "**audīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**aužoties**"
+          - "**audīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **audies**"
+          - "esot **audušies**"
+          - "esot **audusies**"
+          - "esot **audušās**"
+      - id: perfect future
+        values:
+          - "būšot **audies**"
+          - "būšot **audušies**"
+          - "būšot **audusies**"
+          - "būšot **audušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - austos
+          - austos
+          - austos
+          - austos
+      - id: past
+        values:
+          - "būtu **audies**"
+          - "būtu **audušies**"
+          - "būtu **audusies**"
+          - "būtu **audušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaužas**"
+      - id: past
+        values:
+          - "bija **jāaužas**"
+      - id: future
+        values:
+          - "būs **jāaužas**"
+      - id: reported
+        values:
+          - "esot **jāaužas**"
+      - id: conditional
+        values:
+          - "būtu **jāaužas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aužošies**"
+          - "**aužošies**"
+          - "**aužošās**"
+          - "**aužošās**"
+      - id: partly declinable
+        values:
+          - "**auzdamies**"
+          - "**auzdamies**"
+          - "**auzdamās**"
+          - "**auzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**aužoties**"
+          - "**aužoties**"
+          - "**aužoties**"
+          - "**aužoties**"
+      - id: indeclinable -am
+        values:
+          - "**aužamies**"
+          - "**aužamies**"
+          - "**aužamies**"
+          - "**aužamies**"
+      - id: past active
+        values:
+          - "**audies**"
+          - "**audušies**"
+          - "**audusies**"
+          - "**audušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

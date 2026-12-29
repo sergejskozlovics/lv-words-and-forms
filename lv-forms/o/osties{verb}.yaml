@@ -1,0 +1,244 @@
+entry: osties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ožos**"
+          - "**odos**"
+          - "**odīšos**"
+      - id: second person singular
+        values:
+          - "**odies**"
+          - "**odies**"
+          - "**odīsies**"
+      - id: third person singular
+        values:
+          - "**ožas**"
+          - "**odās**"
+          - "**odīsies**"
+      - id: first person plural
+        values:
+          - "**ožamies**"
+          - "**odāmies**"
+          - "**odīsimies**"
+      - id: second person plural
+        values:
+          - "**ožaties**"
+          - "**odāties**"
+          - "**odīsieties**, **odīsities**"
+      - id: third person plural
+        values:
+          - "**ožas**"
+          - "**odās**"
+          - "**odīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **odies**"
+          - "esmu **odusies**"
+          - "biju **odies**"
+          - "biju **odusies**"
+          - "būšu **odies**"
+          - "būšu **odusies**"
+      - id: second person singular
+        values:
+          - "esi **odies**"
+          - "esi **odusies**"
+          - "biji **odies**"
+          - "biji **odusies**"
+          - "būsi **odies**"
+          - "būsi **odusies**"
+      - id: third person singular
+        values:
+          - "ir **odies**"
+          - "ir **odusies**"
+          - "bija **odies**"
+          - "bija **odusies**"
+          - "būs **odies**"
+          - "būs **odusies**"
+      - id: first person plural
+        values:
+          - "esam **odušies**"
+          - "esam **odušās**"
+          - "bijām **odušies**"
+          - "bijām **odušās**"
+          - "būsim **odušies**"
+          - "būsim **odušās**"
+      - id: second person plural
+        values:
+          - "esat **odušies**"
+          - "esat **odušās**"
+          - "bijāt **odušies**"
+          - "bijāt **odušās**"
+          - "būsiet **odušies**, būsit **odušies**"
+          - "būsiet **odušās**, būsit **odušās**"
+      - id: third person plural
+        values:
+          - "ir **odušies**"
+          - "ir **odušās**"
+          - "bija **odušies**"
+          - "bija **odušās**"
+          - "būs **odušies**"
+          - "būs **odušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**odies**"
+      - id: first person plural
+        values:
+          - "**odīsimies**, **ožamies**"
+      - id: second person plural
+        values:
+          - "**odieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ožas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ožoties**"
+          - "**odīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**ožoties**"
+          - "**odīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**ožoties**"
+          - "**odīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **odies**"
+          - "esot **odušies**"
+          - "esot **odusies**"
+          - "esot **odušās**"
+      - id: perfect future
+        values:
+          - "būšot **odies**"
+          - "būšot **odušies**"
+          - "būšot **odusies**"
+          - "būšot **odušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ostos
+          - ostos
+          - ostos
+          - ostos
+      - id: past
+        values:
+          - "būtu **odies**"
+          - "būtu **odušies**"
+          - "būtu **odusies**"
+          - "būtu **odušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāožas**"
+      - id: past
+        values:
+          - "bija **jāožas**"
+      - id: future
+        values:
+          - "būs **jāožas**"
+      - id: reported
+        values:
+          - "esot **jāožas**"
+      - id: conditional
+        values:
+          - "būtu **jāožas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ožošies**"
+          - "**ožošies**"
+          - "**ožošās**"
+          - "**ožošās**"
+      - id: partly declinable
+        values:
+          - "**ozdamies**"
+          - "**ozdamies**"
+          - "**ozdamās**"
+          - "**ozdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**ožoties**"
+          - "**ožoties**"
+          - "**ožoties**"
+          - "**ožoties**"
+      - id: indeclinable -am
+        values:
+          - "**ožamies**"
+          - "**ožamies**"
+          - "**ožamies**"
+          - "**ožamies**"
+      - id: past active
+        values:
+          - "**odies**"
+          - "**odušies**"
+          - "**odusies**"
+          - "**odušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

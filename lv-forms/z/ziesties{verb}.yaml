@@ -1,0 +1,244 @@
+entry: ziesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ziežos**"
+          - "**ziedos**"
+          - "**ziedīšos**"
+      - id: second person singular
+        values:
+          - "**ziedies**"
+          - "**ziedies**"
+          - "**ziedīsies**"
+      - id: third person singular
+        values:
+          - "**ziežas**"
+          - "**ziedās**"
+          - "**ziedīsies**"
+      - id: first person plural
+        values:
+          - "**ziežamies**"
+          - "**ziedāmies**"
+          - "**ziedīsimies**"
+      - id: second person plural
+        values:
+          - "**ziežaties**"
+          - "**ziedāties**"
+          - "**ziedīsieties**, **ziedīsities**"
+      - id: third person plural
+        values:
+          - "**ziežas**"
+          - "**ziedās**"
+          - "**ziedīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ziedies**"
+          - "esmu **ziedusies**"
+          - "biju **ziedies**"
+          - "biju **ziedusies**"
+          - "būšu **ziedies**"
+          - "būšu **ziedusies**"
+      - id: second person singular
+        values:
+          - "esi **ziedies**"
+          - "esi **ziedusies**"
+          - "biji **ziedies**"
+          - "biji **ziedusies**"
+          - "būsi **ziedies**"
+          - "būsi **ziedusies**"
+      - id: third person singular
+        values:
+          - "ir **ziedies**"
+          - "ir **ziedusies**"
+          - "bija **ziedies**"
+          - "bija **ziedusies**"
+          - "būs **ziedies**"
+          - "būs **ziedusies**"
+      - id: first person plural
+        values:
+          - "esam **ziedušies**"
+          - "esam **ziedušās**"
+          - "bijām **ziedušies**"
+          - "bijām **ziedušās**"
+          - "būsim **ziedušies**"
+          - "būsim **ziedušās**"
+      - id: second person plural
+        values:
+          - "esat **ziedušies**"
+          - "esat **ziedušās**"
+          - "bijāt **ziedušies**"
+          - "bijāt **ziedušās**"
+          - "būsiet **ziedušies**, būsit **ziedušies**"
+          - "būsiet **ziedušās**, būsit **ziedušās**"
+      - id: third person plural
+        values:
+          - "ir **ziedušies**"
+          - "ir **ziedušās**"
+          - "bija **ziedušies**"
+          - "bija **ziedušās**"
+          - "būs **ziedušies**"
+          - "būs **ziedušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ziedies**"
+      - id: first person plural
+        values:
+          - "**ziedīsimies**, **ziežamies**"
+      - id: second person plural
+        values:
+          - "**ziedieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ziežas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ziežoties**"
+          - "**ziedīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**ziežoties**"
+          - "**ziedīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**ziežoties**"
+          - "**ziedīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ziedies**"
+          - "esot **ziedušies**"
+          - "esot **ziedusies**"
+          - "esot **ziedušās**"
+      - id: perfect future
+        values:
+          - "būšot **ziedies**"
+          - "būšot **ziedušies**"
+          - "būšot **ziedusies**"
+          - "būšot **ziedušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ziestos
+          - ziestos
+          - ziestos
+          - ziestos
+      - id: past
+        values:
+          - "būtu **ziedies**"
+          - "būtu **ziedušies**"
+          - "būtu **ziedusies**"
+          - "būtu **ziedušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāziežas**"
+      - id: past
+        values:
+          - "bija **jāziežas**"
+      - id: future
+        values:
+          - "būs **jāziežas**"
+      - id: reported
+        values:
+          - "esot **jāziežas**"
+      - id: conditional
+        values:
+          - "būtu **jāziežas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ziežošies**"
+          - "**ziežošies**"
+          - "**ziežošās**"
+          - "**ziežošās**"
+      - id: partly declinable
+        values:
+          - "**ziezdamies**"
+          - "**ziezdamies**"
+          - "**ziezdamās**"
+          - "**ziezdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**ziežoties**"
+          - "**ziežoties**"
+          - "**ziežoties**"
+          - "**ziežoties**"
+      - id: indeclinable -am
+        values:
+          - "**ziežamies**"
+          - "**ziežamies**"
+          - "**ziežamies**"
+          - "**ziežamies**"
+      - id: past active
+        values:
+          - "**ziedies**"
+          - "**ziedušies**"
+          - "**ziedusies**"
+          - "**ziedušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

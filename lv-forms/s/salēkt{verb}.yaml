@@ -1,0 +1,244 @@
+entry: salēkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**salecu**"
+          - "**salēcu**"
+          - salēkšu
+      - id: second person singular
+        values:
+          - "**salec**"
+          - "**salēci**"
+          - salēksi
+      - id: third person singular
+        values:
+          - "**salec**"
+          - "**salēca**"
+          - salēks
+      - id: first person plural
+        values:
+          - "**salecam**"
+          - "**salēcām**"
+          - salēksim
+      - id: second person plural
+        values:
+          - "**salecat**"
+          - "**salēcāt**"
+          - "salēksiet, salēksit"
+      - id: third person plural
+        values:
+          - "**salec**"
+          - "**salēca**"
+          - salēks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **salēcis**"
+          - esmu salēkusi
+          - "biju **salēcis**"
+          - biju salēkusi
+          - "būšu **salēcis**"
+          - būšu salēkusi
+      - id: second person singular
+        values:
+          - "esi **salēcis**"
+          - esi salēkusi
+          - "biji **salēcis**"
+          - biji salēkusi
+          - "būsi **salēcis**"
+          - būsi salēkusi
+      - id: third person singular
+        values:
+          - "ir **salēcis**"
+          - ir salēkusi
+          - "bija **salēcis**"
+          - bija salēkusi
+          - "būs **salēcis**"
+          - būs salēkusi
+      - id: first person plural
+        values:
+          - esam salēkuši
+          - esam salēkušas
+          - bijām salēkuši
+          - bijām salēkušas
+          - būsim salēkuši
+          - būsim salēkušas
+      - id: second person plural
+        values:
+          - esat salēkuši
+          - esat salēkušas
+          - bijāt salēkuši
+          - bijāt salēkušas
+          - "būsiet salēkuši, būsit salēkuši"
+          - "būsiet salēkušas, būsit salēkušas"
+      - id: third person plural
+        values:
+          - ir salēkuši
+          - ir salēkušas
+          - bija salēkuši
+          - bija salēkušas
+          - būs salēkuši
+          - būs salēkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**salec**"
+      - id: first person plural
+        values:
+          - salēksim
+      - id: second person plural
+        values:
+          - "**saleciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **salec**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**salecot**"
+          - salēkšot
+      - id: second person, singular and plural
+        values:
+          - "**salecot**"
+          - salēkšot
+      - id: third person, singular and plural
+        values:
+          - "**salecot**"
+          - salēkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **salēcis**"
+          - esot salēkuši
+          - esot salēkusi
+          - esot salēkušas
+      - id: perfect future
+        values:
+          - "būšot **salēcis**"
+          - būšot salēkuši
+          - būšot salēkusi
+          - būšot salēkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - salēktu
+          - salēktu
+          - salēktu
+          - salēktu
+      - id: past
+        values:
+          - "būtu **salēcis**"
+          - būtu salēkuši
+          - būtu salēkusi
+          - būtu salēkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsalec**"
+      - id: past
+        values:
+          - "bija **jāsalec**"
+      - id: future
+        values:
+          - "būs **jāsalec**"
+      - id: reported
+        values:
+          - "esot **jāsalec**"
+      - id: conditional
+        values:
+          - "būtu **jāsalec**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**salecošs**"
+          - "**salecoši**"
+          - "**salecoša**"
+          - "**salecošas**"
+      - id: partly declinable
+        values:
+          - salēkdams
+          - salēkdami
+          - salēkdama
+          - salēkdamas
+      - id: indeclinable -ot
+        values:
+          - "**salecot**"
+          - "**salecot**"
+          - "**salecot**"
+          - "**salecot**"
+      - id: indeclinable -am
+        values:
+          - "**salecam**"
+          - "**salecam**"
+          - "**salecam**"
+          - "**salecam**"
+      - id: past active
+        values:
+          - "**salēcis**"
+          - salēkuši
+          - salēkusi
+          - salēkušas
+      - id: present passive
+        values:
+          - "**salecams**"
+          - "**salecami**"
+          - "**salecama**"
+          - "**salecamas**"
+      - id: past passive
+        values:
+          - salēkts
+          - salēkti
+          - salēkta
+          - salēktas

@@ -1,0 +1,244 @@
+entry: apsēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apsēžu**, apsēstu"
+          - "**apsēdu**"
+          - "**apsēdīšu**"
+      - id: second person singular
+        values:
+          - "**apsēd**, apsēsti"
+          - "**apsēdi**"
+          - "**apsēdīsi**"
+      - id: third person singular
+        values:
+          - "**apsēž**, apsēst"
+          - "**apsēda**"
+          - "**apsēdīs**"
+      - id: first person plural
+        values:
+          - "**apsēžam**, apsēstam"
+          - "**apsēdām**"
+          - "**apsēdīsim**"
+      - id: second person plural
+        values:
+          - "**apsēžat**, apsēstat"
+          - "**apsēdāt**"
+          - "**apsēdīsiet**, **apsēdīsit**"
+      - id: third person plural
+        values:
+          - "**apsēž**, apsēst"
+          - "**apsēda**"
+          - "**apsēdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apsēdis**"
+          - "esmu **apsēdusi**"
+          - "biju **apsēdis**"
+          - "biju **apsēdusi**"
+          - "būšu **apsēdis**"
+          - "būšu **apsēdusi**"
+      - id: second person singular
+        values:
+          - "esi **apsēdis**"
+          - "esi **apsēdusi**"
+          - "biji **apsēdis**"
+          - "biji **apsēdusi**"
+          - "būsi **apsēdis**"
+          - "būsi **apsēdusi**"
+      - id: third person singular
+        values:
+          - "ir **apsēdis**"
+          - "ir **apsēdusi**"
+          - "bija **apsēdis**"
+          - "bija **apsēdusi**"
+          - "būs **apsēdis**"
+          - "būs **apsēdusi**"
+      - id: first person plural
+        values:
+          - "esam **apsēduši**"
+          - "esam **apsēdušas**"
+          - "bijām **apsēduši**"
+          - "bijām **apsēdušas**"
+          - "būsim **apsēduši**"
+          - "būsim **apsēdušas**"
+      - id: second person plural
+        values:
+          - "esat **apsēduši**"
+          - "esat **apsēdušas**"
+          - "bijāt **apsēduši**"
+          - "bijāt **apsēdušas**"
+          - "būsiet **apsēduši**, būsit **apsēduši**"
+          - "būsiet **apsēdušas**, būsit **apsēdušas**"
+      - id: third person plural
+        values:
+          - "ir **apsēduši**"
+          - "ir **apsēdušas**"
+          - "bija **apsēduši**"
+          - "bija **apsēdušas**"
+          - "būs **apsēduši**"
+          - "būs **apsēdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apsēd**, apsēsti"
+      - id: first person plural
+        values:
+          - "**apsēdīsim**, **apsēžam**, apsēstam"
+      - id: second person plural
+        values:
+          - "**apsēdiet**, apsēstiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **apsēž**, lai apsēst"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apsēžot**, apsēstot"
+          - "**apsēdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**apsēžot**, apsēstot"
+          - "**apsēdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**apsēžot**, apsēstot"
+          - "**apsēdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apsēdis**"
+          - "esot **apsēduši**"
+          - "esot **apsēdusi**"
+          - "esot **apsēdušas**"
+      - id: perfect future
+        values:
+          - "būšot **apsēdis**"
+          - "būšot **apsēduši**"
+          - "būšot **apsēdusi**"
+          - "būšot **apsēdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apsēstu
+          - apsēstu
+          - apsēstu
+          - apsēstu
+      - id: past
+        values:
+          - "būtu **apsēdis**"
+          - "būtu **apsēduši**"
+          - "būtu **apsēdusi**"
+          - "būtu **apsēdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapsēž**, jāapsēst"
+      - id: past
+        values:
+          - "bija **jāapsēž**, bija jāapsēst"
+      - id: future
+        values:
+          - "būs **jāapsēž**, būs jāapsēst"
+      - id: reported
+        values:
+          - "esot **jāapsēž**, esot jāapsēst"
+      - id: conditional
+        values:
+          - "būtu **jāapsēž**, būtu jāapsēst"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apsēžošs**, apsēstošs"
+          - "**apsēžoši**, apsēstoši"
+          - "**apsēžoša**, apsēstoša"
+          - "**apsēžošas**, apsēstošas"
+      - id: partly declinable
+        values:
+          - "**apsēzdams**"
+          - "**apsēzdami**"
+          - "**apsēzdama**"
+          - "**apsēzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**apsēžot**, apsēstot"
+          - "**apsēžot**, apsēstot"
+          - "**apsēžot**, apsēstot"
+          - "**apsēžot**, apsēstot"
+      - id: indeclinable -am
+        values:
+          - "**apsēžam**, apsēstam"
+          - "**apsēžam**, apsēstam"
+          - "**apsēžam**, apsēstam"
+          - "**apsēžam**, apsēstam"
+      - id: past active
+        values:
+          - "**apsēdis**"
+          - "**apsēduši**"
+          - "**apsēdusi**"
+          - "**apsēdušas**"
+      - id: present passive
+        values:
+          - "**apsēžams**, apsēstams"
+          - "**apsēžami**, apsēstami"
+          - "**apsēžama**, apsēstama"
+          - "**apsēžamas**, apsēstamas"
+      - id: past passive
+        values:
+          - apsēsts
+          - apsēsti
+          - apsēsta
+          - apsēstas

@@ -1,0 +1,364 @@
+entry: pabalēt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pabalu
+          - pabalēju
+          - pabalēšu
+      - id: second person singular
+        values:
+          - pabali
+          - pabalēji
+          - pabalēsi
+      - id: third person singular
+        values:
+          - pabal
+          - pabalēja
+          - pabalēs
+      - id: first person plural
+        values:
+          - pabalam
+          - pabalējām
+          - pabalēsim
+      - id: second person plural
+        values:
+          - pabalat
+          - pabalējāt
+          - "pabalēsiet, pabalēsit"
+      - id: third person plural
+        values:
+          - pabal
+          - pabalēja
+          - pabalēs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pabalēju
+          - pabalēju
+          - pabalēšu
+      - id: second person singular
+        values:
+          - pabalē
+          - pabalēji
+          - pabalēsi
+      - id: third person singular
+        values:
+          - pabalē
+          - pabalēja
+          - pabalēs
+      - id: first person plural
+        values:
+          - pabalējam
+          - pabalējām
+          - pabalēsim
+      - id: second person plural
+        values:
+          - pabalējat
+          - pabalējāt
+          - "pabalēsiet, pabalēsit"
+      - id: third person plural
+        values:
+          - pabalē
+          - pabalēja
+          - pabalēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pabalējis
+          - esmu pabalējusi
+          - biju pabalējis
+          - biju pabalējusi
+          - būšu pabalējis
+          - būšu pabalējusi
+      - id: second person singular
+        values:
+          - esi pabalējis
+          - esi pabalējusi
+          - biji pabalējis
+          - biji pabalējusi
+          - būsi pabalējis
+          - būsi pabalējusi
+      - id: third person singular
+        values:
+          - ir pabalējis
+          - ir pabalējusi
+          - bija pabalējis
+          - bija pabalējusi
+          - būs pabalējis
+          - būs pabalējusi
+      - id: first person plural
+        values:
+          - esam pabalējuši
+          - esam pabalējušas
+          - bijām pabalējuši
+          - bijām pabalējušas
+          - būsim pabalējuši
+          - būsim pabalējušas
+      - id: second person plural
+        values:
+          - esat pabalējuši
+          - esat pabalējušas
+          - bijāt pabalējuši
+          - bijāt pabalējušas
+          - "būsiet pabalējuši, būsit pabalējuši"
+          - "būsiet pabalējušas, būsit pabalējušas"
+      - id: third person plural
+        values:
+          - ir pabalējuši
+          - ir pabalējušas
+          - bija pabalējuši
+          - bija pabalējušas
+          - būs pabalējuši
+          - būs pabalējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - pabali
+          - pabalē
+      - id: first person plural
+        values:
+          - "pabalēsim, pabalam"
+          - "pabalēsim, pabalējam"
+      - id: second person plural
+        values:
+          - pabaliet
+          - pabalējiet
+      - id: third person, singular and plural
+        values:
+          - lai pabal
+          - lai pabalē
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pabalot
+          - pabalēšot
+      - id: second person, singular and plural
+        values:
+          - pabalot
+          - pabalēšot
+      - id: third person, singular and plural
+        values:
+          - pabalot
+          - pabalēšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pabalējot
+          - pabalēšot
+      - id: second person, singular and plural
+        values:
+          - pabalējot
+          - pabalēšot
+      - id: third person, singular and plural
+        values:
+          - pabalējot
+          - pabalēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pabalējis
+          - esot pabalējuši
+          - esot pabalējusi
+          - esot pabalējušas
+      - id: perfect future
+        values:
+          - būšot pabalējis
+          - būšot pabalējuši
+          - būšot pabalējusi
+          - būšot pabalējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pabalētu
+          - pabalētu
+          - pabalētu
+          - pabalētu
+      - id: past
+        values:
+          - būtu pabalējis
+          - būtu pabalējuši
+          - būtu pabalējusi
+          - būtu pabalējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāpabal
+          - jāpabalē
+      - id: past
+        values:
+          - bija jāpabal
+          - bija jāpabalē
+      - id: future
+        values:
+          - būs jāpabal
+          - būs jāpabalē
+      - id: reported
+        values:
+          - esot jāpabal
+          - esot jāpabalē
+      - id: conditional
+        values:
+          - būtu jāpabal
+          - būtu jāpabalē
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pabalošs
+          - pabaloši
+          - pabaloša
+          - pabalošas
+      - id: partly declinable
+        values:
+          - pabalēdams
+          - pabalēdami
+          - pabalēdama
+          - pabalēdamas
+      - id: indeclinable -ot
+        values:
+          - pabalot
+          - pabalot
+          - pabalot
+          - pabalot
+      - id: indeclinable -am
+        values:
+          - pabalam
+          - pabalam
+          - pabalam
+          - pabalam
+      - id: past active
+        values:
+          - pabalējis
+          - pabalējuši
+          - pabalējusi
+          - pabalējušas
+      - id: present passive
+        values:
+          - pabalams
+          - pabalami
+          - pabalama
+          - pabalamas
+      - id: past passive
+        values:
+          - pabalēts
+          - pabalēti
+          - pabalēta
+          - pabalētas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pabalējošs
+          - pabalējoši
+          - pabalējoša
+          - pabalējošas
+      - id: partly declinable
+        values:
+          - pabalēdams
+          - pabalēdami
+          - pabalēdama
+          - pabalēdamas
+      - id: indeclinable -ot
+        values:
+          - pabalējot
+          - pabalējot
+          - pabalējot
+          - pabalējot
+      - id: indeclinable -am
+        values:
+          - pabalējam
+          - pabalējam
+          - pabalējam
+          - pabalējam
+      - id: past active
+        values:
+          - pabalējis
+          - pabalējuši
+          - pabalējusi
+          - pabalējušas
+      - id: present passive
+        values:
+          - pabalējams
+          - pabalējami
+          - pabalējama
+          - pabalējamas
+      - id: past passive
+        values:
+          - pabalēts
+          - pabalēti
+          - pabalēta
+          - pabalētas

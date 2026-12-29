@@ -1,0 +1,244 @@
+entry: ilgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ilgstu
+          - ilgu
+          - ilgšu
+      - id: second person singular
+        values:
+          - ilgsti
+          - ilgi
+          - ilgsi
+      - id: third person singular
+        values:
+          - ilgst
+          - ilga
+          - ilgs
+      - id: first person plural
+        values:
+          - ilgstam
+          - ilgām
+          - ilgsim
+      - id: second person plural
+        values:
+          - ilgstat
+          - ilgāt
+          - "ilgsiet, ilgsit"
+      - id: third person plural
+        values:
+          - ilgst
+          - ilga
+          - ilgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ildzis**"
+          - esmu ilgusi
+          - "biju **ildzis**"
+          - biju ilgusi
+          - "būšu **ildzis**"
+          - būšu ilgusi
+      - id: second person singular
+        values:
+          - "esi **ildzis**"
+          - esi ilgusi
+          - "biji **ildzis**"
+          - biji ilgusi
+          - "būsi **ildzis**"
+          - būsi ilgusi
+      - id: third person singular
+        values:
+          - "ir **ildzis**"
+          - ir ilgusi
+          - "bija **ildzis**"
+          - bija ilgusi
+          - "būs **ildzis**"
+          - būs ilgusi
+      - id: first person plural
+        values:
+          - esam ilguši
+          - esam ilgušas
+          - bijām ilguši
+          - bijām ilgušas
+          - būsim ilguši
+          - būsim ilgušas
+      - id: second person plural
+        values:
+          - esat ilguši
+          - esat ilgušas
+          - bijāt ilguši
+          - bijāt ilgušas
+          - "būsiet ilguši, būsit ilguši"
+          - "būsiet ilgušas, būsit ilgušas"
+      - id: third person plural
+        values:
+          - ir ilguši
+          - ir ilgušas
+          - bija ilguši
+          - bija ilgušas
+          - būs ilguši
+          - būs ilgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ilgsti
+      - id: first person plural
+        values:
+          - ilgsim
+      - id: second person plural
+        values:
+          - ilgstiet
+      - id: third person, singular and plural
+        values:
+          - lai ilgst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ilgstot
+          - ilgšot
+      - id: second person, singular and plural
+        values:
+          - ilgstot
+          - ilgšot
+      - id: third person, singular and plural
+        values:
+          - ilgstot
+          - ilgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ildzis**"
+          - esot ilguši
+          - esot ilgusi
+          - esot ilgušas
+      - id: perfect future
+        values:
+          - "būšot **ildzis**"
+          - būšot ilguši
+          - būšot ilgusi
+          - būšot ilgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ilgtu
+          - ilgtu
+          - ilgtu
+          - ilgtu
+      - id: past
+        values:
+          - "būtu **ildzis**"
+          - būtu ilguši
+          - būtu ilgusi
+          - būtu ilgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāilgst
+      - id: past
+        values:
+          - bija jāilgst
+      - id: future
+        values:
+          - būs jāilgst
+      - id: reported
+        values:
+          - esot jāilgst
+      - id: conditional
+        values:
+          - būtu jāilgst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ilgstošs
+          - ilgstoši
+          - ilgstoša
+          - ilgstošas
+      - id: partly declinable
+        values:
+          - ilgdams
+          - ilgdami
+          - ilgdama
+          - ilgdamas
+      - id: indeclinable -ot
+        values:
+          - ilgstot
+          - ilgstot
+          - ilgstot
+          - ilgstot
+      - id: indeclinable -am
+        values:
+          - ilgstam
+          - ilgstam
+          - ilgstam
+          - ilgstam
+      - id: past active
+        values:
+          - "**ildzis**"
+          - ilguši
+          - ilgusi
+          - ilgušas
+      - id: present passive
+        values:
+          - ilgstams
+          - ilgstami
+          - ilgstama
+          - ilgstamas
+      - id: past passive
+        values:
+          - ilgts
+          - ilgti
+          - ilgta
+          - ilgtas

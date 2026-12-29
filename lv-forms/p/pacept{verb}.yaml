@@ -1,0 +1,244 @@
+entry: pacept
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pacepu
+          - pacepu
+          - pacepšu
+      - id: second person singular
+        values:
+          - pacep
+          - pacepi
+          - pacepsi
+      - id: third person singular
+        values:
+          - pacep
+          - pacepa
+          - paceps
+      - id: first person plural
+        values:
+          - pacepam
+          - pacepām
+          - pacepsim
+      - id: second person plural
+        values:
+          - pacepat
+          - pacepāt
+          - "pacepsiet, pacepsit"
+      - id: third person plural
+        values:
+          - pacep
+          - pacepa
+          - paceps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pacepis
+          - esmu pacepusi
+          - biju pacepis
+          - biju pacepusi
+          - būšu pacepis
+          - būšu pacepusi
+      - id: second person singular
+        values:
+          - esi pacepis
+          - esi pacepusi
+          - biji pacepis
+          - biji pacepusi
+          - būsi pacepis
+          - būsi pacepusi
+      - id: third person singular
+        values:
+          - ir pacepis
+          - ir pacepusi
+          - bija pacepis
+          - bija pacepusi
+          - būs pacepis
+          - būs pacepusi
+      - id: first person plural
+        values:
+          - esam pacepuši
+          - esam pacepušas
+          - bijām pacepuši
+          - bijām pacepušas
+          - būsim pacepuši
+          - būsim pacepušas
+      - id: second person plural
+        values:
+          - esat pacepuši
+          - esat pacepušas
+          - bijāt pacepuši
+          - bijāt pacepušas
+          - "būsiet pacepuši, būsit pacepuši"
+          - "būsiet pacepušas, būsit pacepušas"
+      - id: third person plural
+        values:
+          - ir pacepuši
+          - ir pacepušas
+          - bija pacepuši
+          - bija pacepušas
+          - būs pacepuši
+          - būs pacepušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pacep
+      - id: first person plural
+        values:
+          - pacepsim
+      - id: second person plural
+        values:
+          - pacepiet
+      - id: third person, singular and plural
+        values:
+          - lai pacep
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pacepot
+          - pacepšot
+      - id: second person, singular and plural
+        values:
+          - pacepot
+          - pacepšot
+      - id: third person, singular and plural
+        values:
+          - pacepot
+          - pacepšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pacepis
+          - esot pacepuši
+          - esot pacepusi
+          - esot pacepušas
+      - id: perfect future
+        values:
+          - būšot pacepis
+          - būšot pacepuši
+          - būšot pacepusi
+          - būšot pacepušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paceptu
+          - paceptu
+          - paceptu
+          - paceptu
+      - id: past
+        values:
+          - būtu pacepis
+          - būtu pacepuši
+          - būtu pacepusi
+          - būtu pacepušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpacep
+      - id: past
+        values:
+          - bija jāpacep
+      - id: future
+        values:
+          - būs jāpacep
+      - id: reported
+        values:
+          - esot jāpacep
+      - id: conditional
+        values:
+          - būtu jāpacep
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pacepošs
+          - pacepoši
+          - pacepoša
+          - pacepošas
+      - id: partly declinable
+        values:
+          - pacepdams
+          - pacepdami
+          - pacepdama
+          - pacepdamas
+      - id: indeclinable -ot
+        values:
+          - pacepot
+          - pacepot
+          - pacepot
+          - pacepot
+      - id: indeclinable -am
+        values:
+          - pacepam
+          - pacepam
+          - pacepam
+          - pacepam
+      - id: past active
+        values:
+          - pacepis
+          - pacepuši
+          - pacepusi
+          - pacepušas
+      - id: present passive
+        values:
+          - pacepams
+          - pacepami
+          - pacepama
+          - pacepamas
+      - id: past passive
+        values:
+          - pacepts
+          - pacepti
+          - pacepta
+          - paceptas

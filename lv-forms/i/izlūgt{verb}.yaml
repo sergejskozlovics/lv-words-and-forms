@@ -1,0 +1,244 @@
+entry: izlūgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izlūdzu**"
+          - "**izlūdzu**"
+          - izlūgšu
+      - id: second person singular
+        values:
+          - "**izlūdz**"
+          - "**izlūdzi**"
+          - izlūgsi
+      - id: third person singular
+        values:
+          - "**izlūdz**"
+          - "**izlūdza**"
+          - izlūgs
+      - id: first person plural
+        values:
+          - "**izlūdzam**"
+          - "**izlūdzām**"
+          - izlūgsim
+      - id: second person plural
+        values:
+          - "**izlūdzat**"
+          - "**izlūdzāt**"
+          - "izlūgsiet, izlūgsit"
+      - id: third person plural
+        values:
+          - "**izlūdz**"
+          - "**izlūdza**"
+          - izlūgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izlūdzis**"
+          - esmu izlūgusi
+          - "biju **izlūdzis**"
+          - biju izlūgusi
+          - "būšu **izlūdzis**"
+          - būšu izlūgusi
+      - id: second person singular
+        values:
+          - "esi **izlūdzis**"
+          - esi izlūgusi
+          - "biji **izlūdzis**"
+          - biji izlūgusi
+          - "būsi **izlūdzis**"
+          - būsi izlūgusi
+      - id: third person singular
+        values:
+          - "ir **izlūdzis**"
+          - ir izlūgusi
+          - "bija **izlūdzis**"
+          - bija izlūgusi
+          - "būs **izlūdzis**"
+          - būs izlūgusi
+      - id: first person plural
+        values:
+          - esam izlūguši
+          - esam izlūgušas
+          - bijām izlūguši
+          - bijām izlūgušas
+          - būsim izlūguši
+          - būsim izlūgušas
+      - id: second person plural
+        values:
+          - esat izlūguši
+          - esat izlūgušas
+          - bijāt izlūguši
+          - bijāt izlūgušas
+          - "būsiet izlūguši, būsit izlūguši"
+          - "būsiet izlūgušas, būsit izlūgušas"
+      - id: third person plural
+        values:
+          - ir izlūguši
+          - ir izlūgušas
+          - bija izlūguši
+          - bija izlūgušas
+          - būs izlūguši
+          - būs izlūgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izlūdz**"
+      - id: first person plural
+        values:
+          - izlūgsim
+      - id: second person plural
+        values:
+          - "**izlūdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izlūdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izlūdzot**"
+          - izlūgšot
+      - id: second person, singular and plural
+        values:
+          - "**izlūdzot**"
+          - izlūgšot
+      - id: third person, singular and plural
+        values:
+          - "**izlūdzot**"
+          - izlūgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izlūdzis**"
+          - esot izlūguši
+          - esot izlūgusi
+          - esot izlūgušas
+      - id: perfect future
+        values:
+          - "būšot **izlūdzis**"
+          - būšot izlūguši
+          - būšot izlūgusi
+          - būšot izlūgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izlūgtu
+          - izlūgtu
+          - izlūgtu
+          - izlūgtu
+      - id: past
+        values:
+          - "būtu **izlūdzis**"
+          - būtu izlūguši
+          - būtu izlūgusi
+          - būtu izlūgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizlūdz**"
+      - id: past
+        values:
+          - "bija **jāizlūdz**"
+      - id: future
+        values:
+          - "būs **jāizlūdz**"
+      - id: reported
+        values:
+          - "esot **jāizlūdz**"
+      - id: conditional
+        values:
+          - "būtu **jāizlūdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izlūdzošs**"
+          - "**izlūdzoši**"
+          - "**izlūdzoša**"
+          - "**izlūdzošas**"
+      - id: partly declinable
+        values:
+          - izlūgdams
+          - izlūgdami
+          - izlūgdama
+          - izlūgdamas
+      - id: indeclinable -ot
+        values:
+          - "**izlūdzot**"
+          - "**izlūdzot**"
+          - "**izlūdzot**"
+          - "**izlūdzot**"
+      - id: indeclinable -am
+        values:
+          - "**izlūdzam**"
+          - "**izlūdzam**"
+          - "**izlūdzam**"
+          - "**izlūdzam**"
+      - id: past active
+        values:
+          - "**izlūdzis**"
+          - izlūguši
+          - izlūgusi
+          - izlūgušas
+      - id: present passive
+        values:
+          - "**izlūdzams**"
+          - "**izlūdzami**"
+          - "**izlūdzama**"
+          - "**izlūdzamas**"
+      - id: past passive
+        values:
+          - izlūgts
+          - izlūgti
+          - izlūgta
+          - izlūgtas

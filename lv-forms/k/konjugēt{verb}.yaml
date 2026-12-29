@@ -1,0 +1,244 @@
+entry: konjugēt
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - konjugēju
+          - konjugēju
+          - konjugēšu
+      - id: second person singular
+        values:
+          - konjugē
+          - konjugēji
+          - konjugēsi
+      - id: third person singular
+        values:
+          - konjugē
+          - konjugēja
+          - konjugēs
+      - id: first person plural
+        values:
+          - konjugējam
+          - konjugējām
+          - konjugēsim
+      - id: second person plural
+        values:
+          - konjugējat
+          - konjugējāt
+          - "konjugēsiet, konjugēsit"
+      - id: third person plural
+        values:
+          - konjugē
+          - konjugēja
+          - konjugēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu konjugējis
+          - esmu konjugējusi
+          - biju konjugējis
+          - biju konjugējusi
+          - būšu konjugējis
+          - būšu konjugējusi
+      - id: second person singular
+        values:
+          - esi konjugējis
+          - esi konjugējusi
+          - biji konjugējis
+          - biji konjugējusi
+          - būsi konjugējis
+          - būsi konjugējusi
+      - id: third person singular
+        values:
+          - ir konjugējis
+          - ir konjugējusi
+          - bija konjugējis
+          - bija konjugējusi
+          - būs konjugējis
+          - būs konjugējusi
+      - id: first person plural
+        values:
+          - esam konjugējuši
+          - esam konjugējušas
+          - bijām konjugējuši
+          - bijām konjugējušas
+          - būsim konjugējuši
+          - būsim konjugējušas
+      - id: second person plural
+        values:
+          - esat konjugējuši
+          - esat konjugējušas
+          - bijāt konjugējuši
+          - bijāt konjugējušas
+          - "būsiet konjugējuši, būsit konjugējuši"
+          - "būsiet konjugējušas, būsit konjugējušas"
+      - id: third person plural
+        values:
+          - ir konjugējuši
+          - ir konjugējušas
+          - bija konjugējuši
+          - bija konjugējušas
+          - būs konjugējuši
+          - būs konjugējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - konjugē
+      - id: first person plural
+        values:
+          - "konjugēsim, konjugējam"
+      - id: second person plural
+        values:
+          - konjugējiet
+      - id: third person, singular and plural
+        values:
+          - lai konjugē
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - konjugējot
+          - konjugēšot
+      - id: second person, singular and plural
+        values:
+          - konjugējot
+          - konjugēšot
+      - id: third person, singular and plural
+        values:
+          - konjugējot
+          - konjugēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot konjugējis
+          - esot konjugējuši
+          - esot konjugējusi
+          - esot konjugējušas
+      - id: perfect future
+        values:
+          - būšot konjugējis
+          - būšot konjugējuši
+          - būšot konjugējusi
+          - būšot konjugējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - konjugētu
+          - konjugētu
+          - konjugētu
+          - konjugētu
+      - id: past
+        values:
+          - būtu konjugējis
+          - būtu konjugējuši
+          - būtu konjugējusi
+          - būtu konjugējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jākonjugē
+      - id: past
+        values:
+          - bija jākonjugē
+      - id: future
+        values:
+          - būs jākonjugē
+      - id: reported
+        values:
+          - esot jākonjugē
+      - id: conditional
+        values:
+          - būtu jākonjugē
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - konjugējošs
+          - konjugējoši
+          - konjugējoša
+          - konjugējošas
+      - id: partly declinable
+        values:
+          - konjugēdams
+          - konjugēdami
+          - konjugēdama
+          - konjugēdamas
+      - id: indeclinable -ot
+        values:
+          - konjugējot
+          - konjugējot
+          - konjugējot
+          - konjugējot
+      - id: indeclinable -am
+        values:
+          - konjugējam
+          - konjugējam
+          - konjugējam
+          - konjugējam
+      - id: past active
+        values:
+          - konjugējis
+          - konjugējuši
+          - konjugējusi
+          - konjugējušas
+      - id: present passive
+        values:
+          - konjugējams
+          - konjugējami
+          - konjugējama
+          - konjugējamas
+      - id: past passive
+        values:
+          - konjugēts
+          - konjugēti
+          - konjugēta
+          - konjugētas

@@ -1,0 +1,244 @@
+entry: karst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - karstu
+          - karsu
+          - karsīšu
+      - id: second person singular
+        values:
+          - karsti
+          - karsi
+          - karsīsi
+      - id: third person singular
+        values:
+          - karst
+          - karsa
+          - karsīs
+      - id: first person plural
+        values:
+          - karstam
+          - karsām
+          - karsīsim
+      - id: second person plural
+        values:
+          - karstat
+          - karsāt
+          - "karsīsiet, karsīsit"
+      - id: third person plural
+        values:
+          - karst
+          - karsa
+          - karsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu karsis
+          - esmu karsusi
+          - biju karsis
+          - biju karsusi
+          - būšu karsis
+          - būšu karsusi
+      - id: second person singular
+        values:
+          - esi karsis
+          - esi karsusi
+          - biji karsis
+          - biji karsusi
+          - būsi karsis
+          - būsi karsusi
+      - id: third person singular
+        values:
+          - ir karsis
+          - ir karsusi
+          - bija karsis
+          - bija karsusi
+          - būs karsis
+          - būs karsusi
+      - id: first person plural
+        values:
+          - esam karsuši
+          - esam karsušas
+          - bijām karsuši
+          - bijām karsušas
+          - būsim karsuši
+          - būsim karsušas
+      - id: second person plural
+        values:
+          - esat karsuši
+          - esat karsušas
+          - bijāt karsuši
+          - bijāt karsušas
+          - "būsiet karsuši, būsit karsuši"
+          - "būsiet karsušas, būsit karsušas"
+      - id: third person plural
+        values:
+          - ir karsuši
+          - ir karsušas
+          - bija karsuši
+          - bija karsušas
+          - būs karsuši
+          - būs karsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - karsti
+      - id: first person plural
+        values:
+          - karsīsim
+      - id: second person plural
+        values:
+          - karstiet
+      - id: third person, singular and plural
+        values:
+          - lai karst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - karstot
+          - karsīšot
+      - id: second person, singular and plural
+        values:
+          - karstot
+          - karsīšot
+      - id: third person, singular and plural
+        values:
+          - karstot
+          - karsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot karsis
+          - esot karsuši
+          - esot karsusi
+          - esot karsušas
+      - id: perfect future
+        values:
+          - būšot karsis
+          - būšot karsuši
+          - būšot karsusi
+          - būšot karsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - karstu
+          - karstu
+          - karstu
+          - karstu
+      - id: past
+        values:
+          - būtu karsis
+          - būtu karsuši
+          - būtu karsusi
+          - būtu karsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jākarst
+      - id: past
+        values:
+          - bija jākarst
+      - id: future
+        values:
+          - būs jākarst
+      - id: reported
+        values:
+          - esot jākarst
+      - id: conditional
+        values:
+          - būtu jākarst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - karstošs
+          - karstoši
+          - karstoša
+          - karstošas
+      - id: partly declinable
+        values:
+          - karsdams
+          - karsdami
+          - karsdama
+          - karsdamas
+      - id: indeclinable -ot
+        values:
+          - karstot
+          - karstot
+          - karstot
+          - karstot
+      - id: indeclinable -am
+        values:
+          - karstam
+          - karstam
+          - karstam
+          - karstam
+      - id: past active
+        values:
+          - karsis
+          - karsuši
+          - karsusi
+          - karsušas
+      - id: present passive
+        values:
+          - karstams
+          - karstami
+          - karstama
+          - karstamas
+      - id: past passive
+        values:
+          - karsts
+          - karsti
+          - karsta
+          - karstas

@@ -1,0 +1,244 @@
+entry: precēt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - precu
+          - precēju
+          - precēšu
+      - id: second person singular
+        values:
+          - preci
+          - precēji
+          - precēsi
+      - id: third person singular
+        values:
+          - prec
+          - precēja
+          - precēs
+      - id: first person plural
+        values:
+          - precam
+          - precējām
+          - precēsim
+      - id: second person plural
+        values:
+          - precat
+          - precējāt
+          - "precēsiet, precēsit"
+      - id: third person plural
+        values:
+          - prec
+          - precēja
+          - precēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu precējis
+          - esmu precējusi
+          - biju precējis
+          - biju precējusi
+          - būšu precējis
+          - būšu precējusi
+      - id: second person singular
+        values:
+          - esi precējis
+          - esi precējusi
+          - biji precējis
+          - biji precējusi
+          - būsi precējis
+          - būsi precējusi
+      - id: third person singular
+        values:
+          - ir precējis
+          - ir precējusi
+          - bija precējis
+          - bija precējusi
+          - būs precējis
+          - būs precējusi
+      - id: first person plural
+        values:
+          - esam precējuši
+          - esam precējušas
+          - bijām precējuši
+          - bijām precējušas
+          - būsim precējuši
+          - būsim precējušas
+      - id: second person plural
+        values:
+          - esat precējuši
+          - esat precējušas
+          - bijāt precējuši
+          - bijāt precējušas
+          - "būsiet precējuši, būsit precējuši"
+          - "būsiet precējušas, būsit precējušas"
+      - id: third person plural
+        values:
+          - ir precējuši
+          - ir precējušas
+          - bija precējuši
+          - bija precējušas
+          - būs precējuši
+          - būs precējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - preci
+      - id: first person plural
+        values:
+          - precēsim
+      - id: second person plural
+        values:
+          - preciet
+      - id: third person, singular and plural
+        values:
+          - lai prec
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - precot
+          - precēšot
+      - id: second person, singular and plural
+        values:
+          - precot
+          - precēšot
+      - id: third person, singular and plural
+        values:
+          - precot
+          - precēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot precējis
+          - esot precējuši
+          - esot precējusi
+          - esot precējušas
+      - id: perfect future
+        values:
+          - būšot precējis
+          - būšot precējuši
+          - būšot precējusi
+          - būšot precējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - precētu
+          - precētu
+          - precētu
+          - precētu
+      - id: past
+        values:
+          - būtu precējis
+          - būtu precējuši
+          - būtu precējusi
+          - būtu precējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāprec
+      - id: past
+        values:
+          - bija jāprec
+      - id: future
+        values:
+          - būs jāprec
+      - id: reported
+        values:
+          - esot jāprec
+      - id: conditional
+        values:
+          - būtu jāprec
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - precošs
+          - precoši
+          - precoša
+          - precošas
+      - id: partly declinable
+        values:
+          - precēdams
+          - precēdami
+          - precēdama
+          - precēdamas
+      - id: indeclinable -ot
+        values:
+          - precot
+          - precot
+          - precot
+          - precot
+      - id: indeclinable -am
+        values:
+          - precam
+          - precam
+          - precam
+          - precam
+      - id: past active
+        values:
+          - precējis
+          - precējuši
+          - precējusi
+          - precējušas
+      - id: present passive
+        values:
+          - precams
+          - precami
+          - precama
+          - precamas
+      - id: past passive
+        values:
+          - precēts
+          - precēti
+          - precēta
+          - precētas

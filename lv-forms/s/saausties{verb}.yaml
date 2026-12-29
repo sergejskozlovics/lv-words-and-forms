@@ -1,0 +1,244 @@
+entry: saausties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saaužos**"
+          - "**saaudos**"
+          - "**saaudīšos**"
+      - id: second person singular
+        values:
+          - "**saaudies**"
+          - "**saaudies**"
+          - "**saaudīsies**"
+      - id: third person singular
+        values:
+          - "**saaužas**"
+          - "**saaudās**"
+          - "**saaudīsies**"
+      - id: first person plural
+        values:
+          - "**saaužamies**"
+          - "**saaudāmies**"
+          - "**saaudīsimies**"
+      - id: second person plural
+        values:
+          - "**saaužaties**"
+          - "**saaudāties**"
+          - "**saaudīsieties**, **saaudīsities**"
+      - id: third person plural
+        values:
+          - "**saaužas**"
+          - "**saaudās**"
+          - "**saaudīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saaudies**"
+          - "esmu **saaudusies**"
+          - "biju **saaudies**"
+          - "biju **saaudusies**"
+          - "būšu **saaudies**"
+          - "būšu **saaudusies**"
+      - id: second person singular
+        values:
+          - "esi **saaudies**"
+          - "esi **saaudusies**"
+          - "biji **saaudies**"
+          - "biji **saaudusies**"
+          - "būsi **saaudies**"
+          - "būsi **saaudusies**"
+      - id: third person singular
+        values:
+          - "ir **saaudies**"
+          - "ir **saaudusies**"
+          - "bija **saaudies**"
+          - "bija **saaudusies**"
+          - "būs **saaudies**"
+          - "būs **saaudusies**"
+      - id: first person plural
+        values:
+          - "esam **saaudušies**"
+          - "esam **saaudušās**"
+          - "bijām **saaudušies**"
+          - "bijām **saaudušās**"
+          - "būsim **saaudušies**"
+          - "būsim **saaudušās**"
+      - id: second person plural
+        values:
+          - "esat **saaudušies**"
+          - "esat **saaudušās**"
+          - "bijāt **saaudušies**"
+          - "bijāt **saaudušās**"
+          - "būsiet **saaudušies**, būsit **saaudušies**"
+          - "būsiet **saaudušās**, būsit **saaudušās**"
+      - id: third person plural
+        values:
+          - "ir **saaudušies**"
+          - "ir **saaudušās**"
+          - "bija **saaudušies**"
+          - "bija **saaudušās**"
+          - "būs **saaudušies**"
+          - "būs **saaudušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saaudies**"
+      - id: first person plural
+        values:
+          - "**saaudīsimies**, **saaužamies**"
+      - id: second person plural
+        values:
+          - "**saaudieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **saaužas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saaužoties**"
+          - "**saaudīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**saaužoties**"
+          - "**saaudīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**saaužoties**"
+          - "**saaudīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saaudies**"
+          - "esot **saaudušies**"
+          - "esot **saaudusies**"
+          - "esot **saaudušās**"
+      - id: perfect future
+        values:
+          - "būšot **saaudies**"
+          - "būšot **saaudušies**"
+          - "būšot **saaudusies**"
+          - "būšot **saaudušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saaustos
+          - saaustos
+          - saaustos
+          - saaustos
+      - id: past
+        values:
+          - "būtu **saaudies**"
+          - "būtu **saaudušies**"
+          - "būtu **saaudusies**"
+          - "būtu **saaudušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaaužas**"
+      - id: past
+        values:
+          - "bija **jāsaaužas**"
+      - id: future
+        values:
+          - "būs **jāsaaužas**"
+      - id: reported
+        values:
+          - "esot **jāsaaužas**"
+      - id: conditional
+        values:
+          - "būtu **jāsaaužas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saaužošies**"
+          - "**saaužošies**"
+          - "**saaužošās**"
+          - "**saaužošās**"
+      - id: partly declinable
+        values:
+          - "**saauzdamies**"
+          - "**saauzdamies**"
+          - "**saauzdamās**"
+          - "**saauzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**saaužoties**"
+          - "**saaužoties**"
+          - "**saaužoties**"
+          - "**saaužoties**"
+      - id: indeclinable -am
+        values:
+          - "**saaužamies**"
+          - "**saaužamies**"
+          - "**saaužamies**"
+          - "**saaužamies**"
+      - id: past active
+        values:
+          - "**saaudies**"
+          - "**saaudušies**"
+          - "**saaudusies**"
+          - "**saaudušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,364 @@
+entry: nomērīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nomēru
+          - nomērīju
+          - nomērīšu
+      - id: second person singular
+        values:
+          - nomēri
+          - nomērīji
+          - nomērīsi
+      - id: third person singular
+        values:
+          - nomēra
+          - nomērīja
+          - nomērīs
+      - id: first person plural
+        values:
+          - nomērām
+          - nomērījām
+          - nomērīsim
+      - id: second person plural
+        values:
+          - nomērāt
+          - nomērījāt
+          - "nomērīsiet, nomērīsit"
+      - id: third person plural
+        values:
+          - nomēra
+          - nomērīja
+          - nomērīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nomērīju
+          - nomērīju
+          - nomērīšu
+      - id: second person singular
+        values:
+          - nomērī
+          - nomērīji
+          - nomērīsi
+      - id: third person singular
+        values:
+          - nomērī
+          - nomērīja
+          - nomērīs
+      - id: first person plural
+        values:
+          - nomērījam
+          - nomērījām
+          - nomērīsim
+      - id: second person plural
+        values:
+          - nomērījat
+          - nomērījāt
+          - "nomērīsiet, nomērīsit"
+      - id: third person plural
+        values:
+          - nomērī
+          - nomērīja
+          - nomērīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nomērījis
+          - esmu nomērījusi
+          - biju nomērījis
+          - biju nomērījusi
+          - būšu nomērījis
+          - būšu nomērījusi
+      - id: second person singular
+        values:
+          - esi nomērījis
+          - esi nomērījusi
+          - biji nomērījis
+          - biji nomērījusi
+          - būsi nomērījis
+          - būsi nomērījusi
+      - id: third person singular
+        values:
+          - ir nomērījis
+          - ir nomērījusi
+          - bija nomērījis
+          - bija nomērījusi
+          - būs nomērījis
+          - būs nomērījusi
+      - id: first person plural
+        values:
+          - esam nomērījuši
+          - esam nomērījušas
+          - bijām nomērījuši
+          - bijām nomērījušas
+          - būsim nomērījuši
+          - būsim nomērījušas
+      - id: second person plural
+        values:
+          - esat nomērījuši
+          - esat nomērījušas
+          - bijāt nomērījuši
+          - bijāt nomērījušas
+          - "būsiet nomērījuši, būsit nomērījuši"
+          - "būsiet nomērījušas, būsit nomērījušas"
+      - id: third person plural
+        values:
+          - ir nomērījuši
+          - ir nomērījušas
+          - bija nomērījuši
+          - bija nomērījušas
+          - būs nomērījuši
+          - būs nomērījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - nomēri
+          - nomērī
+      - id: first person plural
+        values:
+          - "nomērīsim, nomērām"
+          - "nomērīsim, nomērījam"
+      - id: second person plural
+        values:
+          - nomēriet
+          - nomērījiet
+      - id: third person, singular and plural
+        values:
+          - lai nomēra
+          - lai nomērī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nomērot
+          - nomērīšot
+      - id: second person, singular and plural
+        values:
+          - nomērot
+          - nomērīšot
+      - id: third person, singular and plural
+        values:
+          - nomērot
+          - nomērīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nomērījot
+          - nomērīšot
+      - id: second person, singular and plural
+        values:
+          - nomērījot
+          - nomērīšot
+      - id: third person, singular and plural
+        values:
+          - nomērījot
+          - nomērīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nomērījis
+          - esot nomērījuši
+          - esot nomērījusi
+          - esot nomērījušas
+      - id: perfect future
+        values:
+          - būšot nomērījis
+          - būšot nomērījuši
+          - būšot nomērījusi
+          - būšot nomērījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nomērītu
+          - nomērītu
+          - nomērītu
+          - nomērītu
+      - id: past
+        values:
+          - būtu nomērījis
+          - būtu nomērījuši
+          - būtu nomērījusi
+          - būtu nomērījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jānomēra
+          - jānomērī
+      - id: past
+        values:
+          - bija jānomēra
+          - bija jānomērī
+      - id: future
+        values:
+          - būs jānomēra
+          - būs jānomērī
+      - id: reported
+        values:
+          - esot jānomēra
+          - esot jānomērī
+      - id: conditional
+        values:
+          - būtu jānomēra
+          - būtu jānomērī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nomērošs
+          - nomēroši
+          - nomēroša
+          - nomērošas
+      - id: partly declinable
+        values:
+          - nomērīdams
+          - nomērīdami
+          - nomērīdama
+          - nomērīdamas
+      - id: indeclinable -ot
+        values:
+          - nomērot
+          - nomērot
+          - nomērot
+          - nomērot
+      - id: indeclinable -am
+        values:
+          - nomērām
+          - nomērām
+          - nomērām
+          - nomērām
+      - id: past active
+        values:
+          - nomērījis
+          - nomērījuši
+          - nomērījusi
+          - nomērījušas
+      - id: present passive
+        values:
+          - nomērāms
+          - nomērāmi
+          - nomērāma
+          - nomērāmas
+      - id: past passive
+        values:
+          - nomērīts
+          - nomērīti
+          - nomērīta
+          - nomērītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nomērījošs
+          - nomērījoši
+          - nomērījoša
+          - nomērījošas
+      - id: partly declinable
+        values:
+          - nomērīdams
+          - nomērīdami
+          - nomērīdama
+          - nomērīdamas
+      - id: indeclinable -ot
+        values:
+          - nomērījot
+          - nomērījot
+          - nomērījot
+          - nomērījot
+      - id: indeclinable -am
+        values:
+          - nomērījam
+          - nomērījam
+          - nomērījam
+          - nomērījam
+      - id: past active
+        values:
+          - nomērījis
+          - nomērījuši
+          - nomērījusi
+          - nomērījušas
+      - id: present passive
+        values:
+          - nomērījams
+          - nomērījami
+          - nomērījama
+          - nomērījamas
+      - id: past passive
+        values:
+          - nomērīts
+          - nomērīti
+          - nomērīta
+          - nomērītas

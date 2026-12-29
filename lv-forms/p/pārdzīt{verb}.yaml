@@ -1,0 +1,244 @@
+entry: pārdzīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pārdzenu**"
+          - "**pārdzinu**"
+          - pārdzīšu
+      - id: second person singular
+        values:
+          - "**pārdzen**"
+          - "**pārdzini**"
+          - pārdzīsi
+      - id: third person singular
+        values:
+          - "**pārdzen**"
+          - "**pārdzina**"
+          - pārdzīs
+      - id: first person plural
+        values:
+          - "**pārdzenam**"
+          - "**pārdzinām**"
+          - pārdzīsim
+      - id: second person plural
+        values:
+          - "**pārdzenat**"
+          - "**pārdzināt**"
+          - "pārdzīsiet, pārdzīsit"
+      - id: third person plural
+        values:
+          - "**pārdzen**"
+          - "**pārdzina**"
+          - pārdzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārdzinis**"
+          - "esmu **pārdzinusi**"
+          - "biju **pārdzinis**"
+          - "biju **pārdzinusi**"
+          - "būšu **pārdzinis**"
+          - "būšu **pārdzinusi**"
+      - id: second person singular
+        values:
+          - "esi **pārdzinis**"
+          - "esi **pārdzinusi**"
+          - "biji **pārdzinis**"
+          - "biji **pārdzinusi**"
+          - "būsi **pārdzinis**"
+          - "būsi **pārdzinusi**"
+      - id: third person singular
+        values:
+          - "ir **pārdzinis**"
+          - "ir **pārdzinusi**"
+          - "bija **pārdzinis**"
+          - "bija **pārdzinusi**"
+          - "būs **pārdzinis**"
+          - "būs **pārdzinusi**"
+      - id: first person plural
+        values:
+          - "esam **pārdzinuši**"
+          - "esam **pārdzinušas**"
+          - "bijām **pārdzinuši**"
+          - "bijām **pārdzinušas**"
+          - "būsim **pārdzinuši**"
+          - "būsim **pārdzinušas**"
+      - id: second person plural
+        values:
+          - "esat **pārdzinuši**"
+          - "esat **pārdzinušas**"
+          - "bijāt **pārdzinuši**"
+          - "bijāt **pārdzinušas**"
+          - "būsiet **pārdzinuši**, būsit **pārdzinuši**"
+          - "būsiet **pārdzinušas**, būsit **pārdzinušas**"
+      - id: third person plural
+        values:
+          - "ir **pārdzinuši**"
+          - "ir **pārdzinušas**"
+          - "bija **pārdzinuši**"
+          - "bija **pārdzinušas**"
+          - "būs **pārdzinuši**"
+          - "būs **pārdzinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pārdzen**"
+      - id: first person plural
+        values:
+          - pārdzīsim
+      - id: second person plural
+        values:
+          - "**pārdzeniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pārdzen**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pārdzenot**"
+          - pārdzīšot
+      - id: second person, singular and plural
+        values:
+          - "**pārdzenot**"
+          - pārdzīšot
+      - id: third person, singular and plural
+        values:
+          - "**pārdzenot**"
+          - pārdzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārdzinis**"
+          - "esot **pārdzinuši**"
+          - "esot **pārdzinusi**"
+          - "esot **pārdzinušas**"
+      - id: perfect future
+        values:
+          - "būšot **pārdzinis**"
+          - "būšot **pārdzinuši**"
+          - "būšot **pārdzinusi**"
+          - "būšot **pārdzinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārdzītu
+          - pārdzītu
+          - pārdzītu
+          - pārdzītu
+      - id: past
+        values:
+          - "būtu **pārdzinis**"
+          - "būtu **pārdzinuši**"
+          - "būtu **pārdzinusi**"
+          - "būtu **pārdzinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpārdzen**"
+      - id: past
+        values:
+          - "bija **jāpārdzen**"
+      - id: future
+        values:
+          - "būs **jāpārdzen**"
+      - id: reported
+        values:
+          - "esot **jāpārdzen**"
+      - id: conditional
+        values:
+          - "būtu **jāpārdzen**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pārdzenošs**"
+          - "**pārdzenoši**"
+          - "**pārdzenoša**"
+          - "**pārdzenošas**"
+      - id: partly declinable
+        values:
+          - pārdzīdams
+          - pārdzīdami
+          - pārdzīdama
+          - pārdzīdamas
+      - id: indeclinable -ot
+        values:
+          - "**pārdzenot**"
+          - "**pārdzenot**"
+          - "**pārdzenot**"
+          - "**pārdzenot**"
+      - id: indeclinable -am
+        values:
+          - "**pārdzenam**"
+          - "**pārdzenam**"
+          - "**pārdzenam**"
+          - "**pārdzenam**"
+      - id: past active
+        values:
+          - "**pārdzinis**"
+          - "**pārdzinuši**"
+          - "**pārdzinusi**"
+          - "**pārdzinušas**"
+      - id: present passive
+        values:
+          - "**pārdzenams**"
+          - "**pārdzenami**"
+          - "**pārdzenama**"
+          - "**pārdzenamas**"
+      - id: past passive
+        values:
+          - pārdzīts
+          - pārdzīti
+          - pārdzīta
+          - pārdzītas

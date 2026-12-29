@@ -1,0 +1,244 @@
+entry: apaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apaunu**, apauju"
+          - "**apāvu**"
+          - apaušu
+      - id: second person singular
+        values:
+          - "**apaun**, apauj"
+          - "**apāvi**"
+          - apausi
+      - id: third person singular
+        values:
+          - "**apaun**, apauj"
+          - "**apāva**"
+          - apaus
+      - id: first person plural
+        values:
+          - "**apaunam**, apaujam"
+          - "**apāvām**"
+          - apausim
+      - id: second person plural
+        values:
+          - "**apaunat**, apaujat"
+          - "**apāvāt**"
+          - "apausiet, apausit"
+      - id: third person plural
+        values:
+          - "**apaun**, apauj"
+          - "**apāva**"
+          - apaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apāvis**"
+          - "esmu **apāvusi**"
+          - "biju **apāvis**"
+          - "biju **apāvusi**"
+          - "būšu **apāvis**"
+          - "būšu **apāvusi**"
+      - id: second person singular
+        values:
+          - "esi **apāvis**"
+          - "esi **apāvusi**"
+          - "biji **apāvis**"
+          - "biji **apāvusi**"
+          - "būsi **apāvis**"
+          - "būsi **apāvusi**"
+      - id: third person singular
+        values:
+          - "ir **apāvis**"
+          - "ir **apāvusi**"
+          - "bija **apāvis**"
+          - "bija **apāvusi**"
+          - "būs **apāvis**"
+          - "būs **apāvusi**"
+      - id: first person plural
+        values:
+          - "esam **apāvuši**"
+          - "esam **apāvušas**"
+          - "bijām **apāvuši**"
+          - "bijām **apāvušas**"
+          - "būsim **apāvuši**"
+          - "būsim **apāvušas**"
+      - id: second person plural
+        values:
+          - "esat **apāvuši**"
+          - "esat **apāvušas**"
+          - "bijāt **apāvuši**"
+          - "bijāt **apāvušas**"
+          - "būsiet **apāvuši**, būsit **apāvuši**"
+          - "būsiet **apāvušas**, būsit **apāvušas**"
+      - id: third person plural
+        values:
+          - "ir **apāvuši**"
+          - "ir **apāvušas**"
+          - "bija **apāvuši**"
+          - "bija **apāvušas**"
+          - "būs **apāvuši**"
+          - "būs **apāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apaun**, apauj"
+      - id: first person plural
+        values:
+          - "apausim, **apaunam**, apaujam"
+      - id: second person plural
+        values:
+          - "**apauniet**, apaujiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **apaun**, lai apauj"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apaunot**, apaujot"
+          - apaušot
+      - id: second person, singular and plural
+        values:
+          - "**apaunot**, apaujot"
+          - apaušot
+      - id: third person, singular and plural
+        values:
+          - "**apaunot**, apaujot"
+          - apaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apāvis**"
+          - "esot **apāvuši**"
+          - "esot **apāvusi**"
+          - "esot **apāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **apāvis**"
+          - "būšot **apāvuši**"
+          - "būšot **apāvusi**"
+          - "būšot **apāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apautu
+          - apautu
+          - apautu
+          - apautu
+      - id: past
+        values:
+          - "būtu **apāvis**"
+          - "būtu **apāvuši**"
+          - "būtu **apāvusi**"
+          - "būtu **apāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapaun**, jāapauj"
+      - id: past
+        values:
+          - "bija **jāapaun**, bija jāapauj"
+      - id: future
+        values:
+          - "būs **jāapaun**, būs jāapauj"
+      - id: reported
+        values:
+          - "esot **jāapaun**, esot jāapauj"
+      - id: conditional
+        values:
+          - "būtu **jāapaun**, būtu jāapauj"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apaunošs**, apaujošs"
+          - "**apaunoši**, apaujoši"
+          - "**apaunoša**, apaujoša"
+          - "**apaunošas**, apaujošas"
+      - id: partly declinable
+        values:
+          - apaudams
+          - apaudami
+          - apaudama
+          - apaudamas
+      - id: indeclinable -ot
+        values:
+          - "**apaunot**, apaujot"
+          - "**apaunot**, apaujot"
+          - "**apaunot**, apaujot"
+          - "**apaunot**, apaujot"
+      - id: indeclinable -am
+        values:
+          - "**apaunam**, apaujam"
+          - "**apaunam**, apaujam"
+          - "**apaunam**, apaujam"
+          - "**apaunam**, apaujam"
+      - id: past active
+        values:
+          - "**apāvis**"
+          - "**apāvuši**"
+          - "**apāvusi**"
+          - "**apāvušas**"
+      - id: present passive
+        values:
+          - "**apaunams**, apaujams"
+          - "**apaunami**, apaujami"
+          - "**apaunama**, apaujama"
+          - "**apaunamas**, apaujamas"
+      - id: past passive
+        values:
+          - apauts
+          - apauti
+          - apauta
+          - apautas

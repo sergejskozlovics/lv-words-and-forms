@@ -1,0 +1,244 @@
+entry: ierasties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ierodos**"
+          - "**ierados**"
+          - "**ieradīšos**"
+      - id: second person singular
+        values:
+          - "**ierodies**"
+          - "**ieradies**"
+          - "**ieradīsies**"
+      - id: third person singular
+        values:
+          - "**ierodas**"
+          - "**ieradās**"
+          - "**ieradīsies**"
+      - id: first person plural
+        values:
+          - "**ierodamies**"
+          - "**ieradāmies**"
+          - "**ieradīsimies**"
+      - id: second person plural
+        values:
+          - "**ierodaties**"
+          - "**ieradāties**"
+          - "**ieradīsieties**, **ieradīsities**"
+      - id: third person plural
+        values:
+          - "**ierodas**"
+          - "**ieradās**"
+          - "**ieradīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieradies**"
+          - "esmu **ieradusies**"
+          - "biju **ieradies**"
+          - "biju **ieradusies**"
+          - "būšu **ieradies**"
+          - "būšu **ieradusies**"
+      - id: second person singular
+        values:
+          - "esi **ieradies**"
+          - "esi **ieradusies**"
+          - "biji **ieradies**"
+          - "biji **ieradusies**"
+          - "būsi **ieradies**"
+          - "būsi **ieradusies**"
+      - id: third person singular
+        values:
+          - "ir **ieradies**"
+          - "ir **ieradusies**"
+          - "bija **ieradies**"
+          - "bija **ieradusies**"
+          - "būs **ieradies**"
+          - "būs **ieradusies**"
+      - id: first person plural
+        values:
+          - "esam **ieradušies**"
+          - "esam **ieradušās**"
+          - "bijām **ieradušies**"
+          - "bijām **ieradušās**"
+          - "būsim **ieradušies**"
+          - "būsim **ieradušās**"
+      - id: second person plural
+        values:
+          - "esat **ieradušies**"
+          - "esat **ieradušās**"
+          - "bijāt **ieradušies**"
+          - "bijāt **ieradušās**"
+          - "būsiet **ieradušies**, būsit **ieradušies**"
+          - "būsiet **ieradušās**, būsit **ieradušās**"
+      - id: third person plural
+        values:
+          - "ir **ieradušies**"
+          - "ir **ieradušās**"
+          - "bija **ieradušies**"
+          - "bija **ieradušās**"
+          - "būs **ieradušies**"
+          - "būs **ieradušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ierodies**"
+      - id: first person plural
+        values:
+          - "**ieradīsimies**, **ierodamies**"
+      - id: second person plural
+        values:
+          - "**ierodieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ierodas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ierodoties**"
+          - "**ieradīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**ierodoties**"
+          - "**ieradīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**ierodoties**"
+          - "**ieradīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieradies**"
+          - "esot **ieradušies**"
+          - "esot **ieradusies**"
+          - "esot **ieradušās**"
+      - id: perfect future
+        values:
+          - "būšot **ieradies**"
+          - "būšot **ieradušies**"
+          - "būšot **ieradusies**"
+          - "būšot **ieradušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ierastos
+          - ierastos
+          - ierastos
+          - ierastos
+      - id: past
+        values:
+          - "būtu **ieradies**"
+          - "būtu **ieradušies**"
+          - "būtu **ieradusies**"
+          - "būtu **ieradušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāierodas**"
+      - id: past
+        values:
+          - "bija **jāierodas**"
+      - id: future
+        values:
+          - "būs **jāierodas**"
+      - id: reported
+        values:
+          - "esot **jāierodas**"
+      - id: conditional
+        values:
+          - "būtu **jāierodas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ierodošies**"
+          - "**ierodošies**"
+          - "**ierodošās**"
+          - "**ierodošās**"
+      - id: partly declinable
+        values:
+          - "**ierazdamies**"
+          - "**ierazdamies**"
+          - "**ierazdamās**"
+          - "**ierazdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**ierodoties**"
+          - "**ierodoties**"
+          - "**ierodoties**"
+          - "**ierodoties**"
+      - id: indeclinable -am
+        values:
+          - "**ierodamies**"
+          - "**ierodamies**"
+          - "**ierodamies**"
+          - "**ierodamies**"
+      - id: past active
+        values:
+          - "**ieradies**"
+          - "**ieradušies**"
+          - "**ieradusies**"
+          - "**ieradušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

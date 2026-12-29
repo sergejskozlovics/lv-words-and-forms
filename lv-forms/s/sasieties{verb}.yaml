@@ -1,0 +1,244 @@
+entry: sasieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sasienos**"
+          - "**sasējos**"
+          - sasiešos
+      - id: second person singular
+        values:
+          - "**sasienies**"
+          - "**sasējies**"
+          - sasiesies
+      - id: third person singular
+        values:
+          - "**sasienas**"
+          - "**sasējās**"
+          - sasiesies
+      - id: first person plural
+        values:
+          - "**sasienamies**"
+          - "**sasējāmies**"
+          - sasiesimies
+      - id: second person plural
+        values:
+          - "**sasienaties**"
+          - "**sasējāties**"
+          - "sasiesieties, sasiesities"
+      - id: third person plural
+        values:
+          - "**sasienas**"
+          - "**sasējās**"
+          - sasiesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sasējies**"
+          - "esmu **sasējusies**"
+          - "biju **sasējies**"
+          - "biju **sasējusies**"
+          - "būšu **sasējies**"
+          - "būšu **sasējusies**"
+      - id: second person singular
+        values:
+          - "esi **sasējies**"
+          - "esi **sasējusies**"
+          - "biji **sasējies**"
+          - "biji **sasējusies**"
+          - "būsi **sasējies**"
+          - "būsi **sasējusies**"
+      - id: third person singular
+        values:
+          - "ir **sasējies**"
+          - "ir **sasējusies**"
+          - "bija **sasējies**"
+          - "bija **sasējusies**"
+          - "būs **sasējies**"
+          - "būs **sasējusies**"
+      - id: first person plural
+        values:
+          - "esam **sasējušies**"
+          - "esam **sasējušās**"
+          - "bijām **sasējušies**"
+          - "bijām **sasējušās**"
+          - "būsim **sasējušies**"
+          - "būsim **sasējušās**"
+      - id: second person plural
+        values:
+          - "esat **sasējušies**"
+          - "esat **sasējušās**"
+          - "bijāt **sasējušies**"
+          - "bijāt **sasējušās**"
+          - "būsiet **sasējušies**, būsit **sasējušies**"
+          - "būsiet **sasējušās**, būsit **sasējušās**"
+      - id: third person plural
+        values:
+          - "ir **sasējušies**"
+          - "ir **sasējušās**"
+          - "bija **sasējušies**"
+          - "bija **sasējušās**"
+          - "būs **sasējušies**"
+          - "būs **sasējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sasienies**"
+      - id: first person plural
+        values:
+          - sasiesimies
+      - id: second person plural
+        values:
+          - "**sasienieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sasienas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sasienoties**"
+          - sasiešoties
+      - id: second person, singular and plural
+        values:
+          - "**sasienoties**"
+          - sasiešoties
+      - id: third person, singular and plural
+        values:
+          - "**sasienoties**"
+          - sasiešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sasējies**"
+          - "esot **sasējušies**"
+          - "esot **sasējusies**"
+          - "esot **sasējušās**"
+      - id: perfect future
+        values:
+          - "būšot **sasējies**"
+          - "būšot **sasējušies**"
+          - "būšot **sasējusies**"
+          - "būšot **sasējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sasietos
+          - sasietos
+          - sasietos
+          - sasietos
+      - id: past
+        values:
+          - "būtu **sasējies**"
+          - "būtu **sasējušies**"
+          - "būtu **sasējusies**"
+          - "būtu **sasējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsasienas**"
+      - id: past
+        values:
+          - "bija **jāsasienas**"
+      - id: future
+        values:
+          - "būs **jāsasienas**"
+      - id: reported
+        values:
+          - "esot **jāsasienas**"
+      - id: conditional
+        values:
+          - "būtu **jāsasienas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sasienošies**"
+          - "**sasienošies**"
+          - "**sasienošās**"
+          - "**sasienošās**"
+      - id: partly declinable
+        values:
+          - sasiedamies
+          - sasiedamies
+          - sasiedamās
+          - sasiedamās
+      - id: indeclinable -ot
+        values:
+          - "**sasienoties**"
+          - "**sasienoties**"
+          - "**sasienoties**"
+          - "**sasienoties**"
+      - id: indeclinable -am
+        values:
+          - "**sasienamies**"
+          - "**sasienamies**"
+          - "**sasienamies**"
+          - "**sasienamies**"
+      - id: past active
+        values:
+          - "**sasējies**"
+          - "**sasējušies**"
+          - "**sasējusies**"
+          - "**sasējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

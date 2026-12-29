@@ -1,0 +1,244 @@
+entry: palaisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**palaižos**"
+          - "**palaidos**"
+          - "**palaidīšos**"
+      - id: second person singular
+        values:
+          - "**palaidies**"
+          - "**palaidies**"
+          - "**palaidīsies**"
+      - id: third person singular
+        values:
+          - "**palaižas**"
+          - "**palaidās**"
+          - "**palaidīsies**"
+      - id: first person plural
+        values:
+          - "**palaižamies**"
+          - "**palaidāmies**"
+          - "**palaidīsimies**"
+      - id: second person plural
+        values:
+          - "**palaižaties**"
+          - "**palaidāties**"
+          - "**palaidīsieties**, **palaidīsities**"
+      - id: third person plural
+        values:
+          - "**palaižas**"
+          - "**palaidās**"
+          - "**palaidīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **palaidies**"
+          - "esmu **palaidusies**"
+          - "biju **palaidies**"
+          - "biju **palaidusies**"
+          - "būšu **palaidies**"
+          - "būšu **palaidusies**"
+      - id: second person singular
+        values:
+          - "esi **palaidies**"
+          - "esi **palaidusies**"
+          - "biji **palaidies**"
+          - "biji **palaidusies**"
+          - "būsi **palaidies**"
+          - "būsi **palaidusies**"
+      - id: third person singular
+        values:
+          - "ir **palaidies**"
+          - "ir **palaidusies**"
+          - "bija **palaidies**"
+          - "bija **palaidusies**"
+          - "būs **palaidies**"
+          - "būs **palaidusies**"
+      - id: first person plural
+        values:
+          - "esam **palaidušies**"
+          - "esam **palaidušās**"
+          - "bijām **palaidušies**"
+          - "bijām **palaidušās**"
+          - "būsim **palaidušies**"
+          - "būsim **palaidušās**"
+      - id: second person plural
+        values:
+          - "esat **palaidušies**"
+          - "esat **palaidušās**"
+          - "bijāt **palaidušies**"
+          - "bijāt **palaidušās**"
+          - "būsiet **palaidušies**, būsit **palaidušies**"
+          - "būsiet **palaidušās**, būsit **palaidušās**"
+      - id: third person plural
+        values:
+          - "ir **palaidušies**"
+          - "ir **palaidušās**"
+          - "bija **palaidušies**"
+          - "bija **palaidušās**"
+          - "būs **palaidušies**"
+          - "būs **palaidušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**palaidies**"
+      - id: first person plural
+        values:
+          - "**palaidīsimies**, **palaižamies**"
+      - id: second person plural
+        values:
+          - "**palaidieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **palaižas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**palaižoties**"
+          - "**palaidīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**palaižoties**"
+          - "**palaidīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**palaižoties**"
+          - "**palaidīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **palaidies**"
+          - "esot **palaidušies**"
+          - "esot **palaidusies**"
+          - "esot **palaidušās**"
+      - id: perfect future
+        values:
+          - "būšot **palaidies**"
+          - "būšot **palaidušies**"
+          - "būšot **palaidusies**"
+          - "būšot **palaidušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - palaistos
+          - palaistos
+          - palaistos
+          - palaistos
+      - id: past
+        values:
+          - "būtu **palaidies**"
+          - "būtu **palaidušies**"
+          - "būtu **palaidusies**"
+          - "būtu **palaidušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpalaižas**"
+      - id: past
+        values:
+          - "bija **jāpalaižas**"
+      - id: future
+        values:
+          - "būs **jāpalaižas**"
+      - id: reported
+        values:
+          - "esot **jāpalaižas**"
+      - id: conditional
+        values:
+          - "būtu **jāpalaižas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**palaižošies**"
+          - "**palaižošies**"
+          - "**palaižošās**"
+          - "**palaižošās**"
+      - id: partly declinable
+        values:
+          - "**palaizdamies**"
+          - "**palaizdamies**"
+          - "**palaizdamās**"
+          - "**palaizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**palaižoties**"
+          - "**palaižoties**"
+          - "**palaižoties**"
+          - "**palaižoties**"
+      - id: indeclinable -am
+        values:
+          - "**palaižamies**"
+          - "**palaižamies**"
+          - "**palaižamies**"
+          - "**palaižamies**"
+      - id: past active
+        values:
+          - "**palaidies**"
+          - "**palaidušies**"
+          - "**palaidusies**"
+          - "**palaidušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

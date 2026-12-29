@@ -1,0 +1,244 @@
+entry: noziest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noziežu**"
+          - "**noziedu**"
+          - "**noziedīšu**"
+      - id: second person singular
+        values:
+          - "**nozied**"
+          - "**noziedi**"
+          - "**noziedīsi**"
+      - id: third person singular
+        values:
+          - "**noziež**"
+          - "**nozieda**"
+          - "**noziedīs**"
+      - id: first person plural
+        values:
+          - "**noziežam**"
+          - "**noziedām**"
+          - "**noziedīsim**"
+      - id: second person plural
+        values:
+          - "**noziežat**"
+          - "**noziedāt**"
+          - "**noziedīsiet**, **noziedīsit**"
+      - id: third person plural
+        values:
+          - "**noziež**"
+          - "**nozieda**"
+          - "**noziedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noziedis**"
+          - "esmu **noziedusi**"
+          - "biju **noziedis**"
+          - "biju **noziedusi**"
+          - "būšu **noziedis**"
+          - "būšu **noziedusi**"
+      - id: second person singular
+        values:
+          - "esi **noziedis**"
+          - "esi **noziedusi**"
+          - "biji **noziedis**"
+          - "biji **noziedusi**"
+          - "būsi **noziedis**"
+          - "būsi **noziedusi**"
+      - id: third person singular
+        values:
+          - "ir **noziedis**"
+          - "ir **noziedusi**"
+          - "bija **noziedis**"
+          - "bija **noziedusi**"
+          - "būs **noziedis**"
+          - "būs **noziedusi**"
+      - id: first person plural
+        values:
+          - "esam **nozieduši**"
+          - "esam **noziedušas**"
+          - "bijām **nozieduši**"
+          - "bijām **noziedušas**"
+          - "būsim **nozieduši**"
+          - "būsim **noziedušas**"
+      - id: second person plural
+        values:
+          - "esat **nozieduši**"
+          - "esat **noziedušas**"
+          - "bijāt **nozieduši**"
+          - "bijāt **noziedušas**"
+          - "būsiet **nozieduši**, būsit **nozieduši**"
+          - "būsiet **noziedušas**, būsit **noziedušas**"
+      - id: third person plural
+        values:
+          - "ir **nozieduši**"
+          - "ir **noziedušas**"
+          - "bija **nozieduši**"
+          - "bija **noziedušas**"
+          - "būs **nozieduši**"
+          - "būs **noziedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nozied**"
+      - id: first person plural
+        values:
+          - "**noziedīsim**, **noziežam**"
+      - id: second person plural
+        values:
+          - "**noziediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **noziež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noziežot**"
+          - "**noziedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**noziežot**"
+          - "**noziedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**noziežot**"
+          - "**noziedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noziedis**"
+          - "esot **nozieduši**"
+          - "esot **noziedusi**"
+          - "esot **noziedušas**"
+      - id: perfect future
+        values:
+          - "būšot **noziedis**"
+          - "būšot **nozieduši**"
+          - "būšot **noziedusi**"
+          - "būšot **noziedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noziestu
+          - noziestu
+          - noziestu
+          - noziestu
+      - id: past
+        values:
+          - "būtu **noziedis**"
+          - "būtu **nozieduši**"
+          - "būtu **noziedusi**"
+          - "būtu **noziedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoziež**"
+      - id: past
+        values:
+          - "bija **jānoziež**"
+      - id: future
+        values:
+          - "būs **jānoziež**"
+      - id: reported
+        values:
+          - "esot **jānoziež**"
+      - id: conditional
+        values:
+          - "būtu **jānoziež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noziežošs**"
+          - "**noziežoši**"
+          - "**noziežoša**"
+          - "**noziežošas**"
+      - id: partly declinable
+        values:
+          - "**noziezdams**"
+          - "**noziezdami**"
+          - "**noziezdama**"
+          - "**noziezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**noziežot**"
+          - "**noziežot**"
+          - "**noziežot**"
+          - "**noziežot**"
+      - id: indeclinable -am
+        values:
+          - "**noziežam**"
+          - "**noziežam**"
+          - "**noziežam**"
+          - "**noziežam**"
+      - id: past active
+        values:
+          - "**noziedis**"
+          - "**nozieduši**"
+          - "**noziedusi**"
+          - "**noziedušas**"
+      - id: present passive
+        values:
+          - "**noziežams**"
+          - "**noziežami**"
+          - "**noziežama**"
+          - "**noziežamas**"
+      - id: past passive
+        values:
+          - noziests
+          - noziesti
+          - noziesta
+          - noziestas

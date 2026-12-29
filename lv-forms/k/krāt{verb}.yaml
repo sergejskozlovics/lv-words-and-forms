@@ -1,0 +1,244 @@
+entry: krāt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**krāju**"
+          - "**krāju**"
+          - krāšu
+      - id: second person singular
+        values:
+          - "**krāj**"
+          - "**krāji**"
+          - krāsi
+      - id: third person singular
+        values:
+          - "**krāj**"
+          - "**krāja**"
+          - krās
+      - id: first person plural
+        values:
+          - "**krājam**"
+          - "**krājām**"
+          - krāsim
+      - id: second person plural
+        values:
+          - "**krājat**"
+          - "**krājāt**"
+          - "krāsiet, krāsit"
+      - id: third person plural
+        values:
+          - "**krāj**"
+          - "**krāja**"
+          - krās
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **krājis**"
+          - "esmu **krājusi**"
+          - "biju **krājis**"
+          - "biju **krājusi**"
+          - "būšu **krājis**"
+          - "būšu **krājusi**"
+      - id: second person singular
+        values:
+          - "esi **krājis**"
+          - "esi **krājusi**"
+          - "biji **krājis**"
+          - "biji **krājusi**"
+          - "būsi **krājis**"
+          - "būsi **krājusi**"
+      - id: third person singular
+        values:
+          - "ir **krājis**"
+          - "ir **krājusi**"
+          - "bija **krājis**"
+          - "bija **krājusi**"
+          - "būs **krājis**"
+          - "būs **krājusi**"
+      - id: first person plural
+        values:
+          - "esam **krājuši**"
+          - "esam **krājušas**"
+          - "bijām **krājuši**"
+          - "bijām **krājušas**"
+          - "būsim **krājuši**"
+          - "būsim **krājušas**"
+      - id: second person plural
+        values:
+          - "esat **krājuši**"
+          - "esat **krājušas**"
+          - "bijāt **krājuši**"
+          - "bijāt **krājušas**"
+          - "būsiet **krājuši**, būsit **krājuši**"
+          - "būsiet **krājušas**, būsit **krājušas**"
+      - id: third person plural
+        values:
+          - "ir **krājuši**"
+          - "ir **krājušas**"
+          - "bija **krājuši**"
+          - "bija **krājušas**"
+          - "būs **krājuši**"
+          - "būs **krājušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**krāj**"
+      - id: first person plural
+        values:
+          - krāsim
+      - id: second person plural
+        values:
+          - "**krājiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **krāj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**krājot**"
+          - krāšot
+      - id: second person, singular and plural
+        values:
+          - "**krājot**"
+          - krāšot
+      - id: third person, singular and plural
+        values:
+          - "**krājot**"
+          - krāšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **krājis**"
+          - "esot **krājuši**"
+          - "esot **krājusi**"
+          - "esot **krājušas**"
+      - id: perfect future
+        values:
+          - "būšot **krājis**"
+          - "būšot **krājuši**"
+          - "būšot **krājusi**"
+          - "būšot **krājušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - krātu
+          - krātu
+          - krātu
+          - krātu
+      - id: past
+        values:
+          - "būtu **krājis**"
+          - "būtu **krājuši**"
+          - "būtu **krājusi**"
+          - "būtu **krājušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākrāj**"
+      - id: past
+        values:
+          - "bija **jākrāj**"
+      - id: future
+        values:
+          - "būs **jākrāj**"
+      - id: reported
+        values:
+          - "esot **jākrāj**"
+      - id: conditional
+        values:
+          - "būtu **jākrāj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**krājošs**"
+          - "**krājoši**"
+          - "**krājoša**"
+          - "**krājošas**"
+      - id: partly declinable
+        values:
+          - krādams
+          - krādami
+          - krādama
+          - krādamas
+      - id: indeclinable -ot
+        values:
+          - "**krājot**"
+          - "**krājot**"
+          - "**krājot**"
+          - "**krājot**"
+      - id: indeclinable -am
+        values:
+          - "**krājam**"
+          - "**krājam**"
+          - "**krājam**"
+          - "**krājam**"
+      - id: past active
+        values:
+          - "**krājis**"
+          - "**krājuši**"
+          - "**krājusi**"
+          - "**krājušas**"
+      - id: present passive
+        values:
+          - "**krājams**"
+          - "**krājami**"
+          - "**krājama**"
+          - "**krājamas**"
+      - id: past passive
+        values:
+          - krāts
+          - krāti
+          - krāta
+          - krātas

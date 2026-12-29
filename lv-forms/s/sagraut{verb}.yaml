@@ -1,0 +1,244 @@
+entry: sagraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sagrauju**"
+          - "**sagrāvu**"
+          - sagraušu
+      - id: second person singular
+        values:
+          - "**sagrauj**"
+          - "**sagrāvi**"
+          - sagrausi
+      - id: third person singular
+        values:
+          - "**sagrauj**"
+          - "**sagrāva**"
+          - sagraus
+      - id: first person plural
+        values:
+          - "**sagraujam**"
+          - "**sagrāvām**"
+          - sagrausim
+      - id: second person plural
+        values:
+          - "**sagraujat**"
+          - "**sagrāvāt**"
+          - "sagrausiet, sagrausit"
+      - id: third person plural
+        values:
+          - "**sagrauj**"
+          - "**sagrāva**"
+          - sagraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sagrāvis**"
+          - "esmu **sagrāvusi**"
+          - "biju **sagrāvis**"
+          - "biju **sagrāvusi**"
+          - "būšu **sagrāvis**"
+          - "būšu **sagrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **sagrāvis**"
+          - "esi **sagrāvusi**"
+          - "biji **sagrāvis**"
+          - "biji **sagrāvusi**"
+          - "būsi **sagrāvis**"
+          - "būsi **sagrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **sagrāvis**"
+          - "ir **sagrāvusi**"
+          - "bija **sagrāvis**"
+          - "bija **sagrāvusi**"
+          - "būs **sagrāvis**"
+          - "būs **sagrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **sagrāvuši**"
+          - "esam **sagrāvušas**"
+          - "bijām **sagrāvuši**"
+          - "bijām **sagrāvušas**"
+          - "būsim **sagrāvuši**"
+          - "būsim **sagrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **sagrāvuši**"
+          - "esat **sagrāvušas**"
+          - "bijāt **sagrāvuši**"
+          - "bijāt **sagrāvušas**"
+          - "būsiet **sagrāvuši**, būsit **sagrāvuši**"
+          - "būsiet **sagrāvušas**, būsit **sagrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **sagrāvuši**"
+          - "ir **sagrāvušas**"
+          - "bija **sagrāvuši**"
+          - "bija **sagrāvušas**"
+          - "būs **sagrāvuši**"
+          - "būs **sagrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sagrauj**"
+      - id: first person plural
+        values:
+          - sagrausim
+      - id: second person plural
+        values:
+          - "**sagraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sagrauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sagraujot**"
+          - sagraušot
+      - id: second person, singular and plural
+        values:
+          - "**sagraujot**"
+          - sagraušot
+      - id: third person, singular and plural
+        values:
+          - "**sagraujot**"
+          - sagraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sagrāvis**"
+          - "esot **sagrāvuši**"
+          - "esot **sagrāvusi**"
+          - "esot **sagrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **sagrāvis**"
+          - "būšot **sagrāvuši**"
+          - "būšot **sagrāvusi**"
+          - "būšot **sagrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sagrautu
+          - sagrautu
+          - sagrautu
+          - sagrautu
+      - id: past
+        values:
+          - "būtu **sagrāvis**"
+          - "būtu **sagrāvuši**"
+          - "būtu **sagrāvusi**"
+          - "būtu **sagrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsagrauj**"
+      - id: past
+        values:
+          - "bija **jāsagrauj**"
+      - id: future
+        values:
+          - "būs **jāsagrauj**"
+      - id: reported
+        values:
+          - "esot **jāsagrauj**"
+      - id: conditional
+        values:
+          - "būtu **jāsagrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sagraujošs**"
+          - "**sagraujoši**"
+          - "**sagraujoša**"
+          - "**sagraujošas**"
+      - id: partly declinable
+        values:
+          - sagraudams
+          - sagraudami
+          - sagraudama
+          - sagraudamas
+      - id: indeclinable -ot
+        values:
+          - "**sagraujot**"
+          - "**sagraujot**"
+          - "**sagraujot**"
+          - "**sagraujot**"
+      - id: indeclinable -am
+        values:
+          - "**sagraujam**"
+          - "**sagraujam**"
+          - "**sagraujam**"
+          - "**sagraujam**"
+      - id: past active
+        values:
+          - "**sagrāvis**"
+          - "**sagrāvuši**"
+          - "**sagrāvusi**"
+          - "**sagrāvušas**"
+      - id: present passive
+        values:
+          - "**sagraujams**"
+          - "**sagraujami**"
+          - "**sagraujama**"
+          - "**sagraujamas**"
+      - id: past passive
+        values:
+          - sagrauts
+          - sagrauti
+          - sagrauta
+          - sagrautas

@@ -1,0 +1,244 @@
+entry: pogot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pogoju
+          - pogoju
+          - pogošu
+      - id: second person singular
+        values:
+          - pogo
+          - pogoji
+          - pogosi
+      - id: third person singular
+        values:
+          - pogo
+          - pogoja
+          - pogos
+      - id: first person plural
+        values:
+          - pogojam
+          - pogojām
+          - pogosim
+      - id: second person plural
+        values:
+          - pogojat
+          - pogojāt
+          - "pogosiet, pogosit"
+      - id: third person plural
+        values:
+          - pogo
+          - pogoja
+          - pogos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pogojis
+          - esmu pogojusi
+          - biju pogojis
+          - biju pogojusi
+          - būšu pogojis
+          - būšu pogojusi
+      - id: second person singular
+        values:
+          - esi pogojis
+          - esi pogojusi
+          - biji pogojis
+          - biji pogojusi
+          - būsi pogojis
+          - būsi pogojusi
+      - id: third person singular
+        values:
+          - ir pogojis
+          - ir pogojusi
+          - bija pogojis
+          - bija pogojusi
+          - būs pogojis
+          - būs pogojusi
+      - id: first person plural
+        values:
+          - esam pogojuši
+          - esam pogojušas
+          - bijām pogojuši
+          - bijām pogojušas
+          - būsim pogojuši
+          - būsim pogojušas
+      - id: second person plural
+        values:
+          - esat pogojuši
+          - esat pogojušas
+          - bijāt pogojuši
+          - bijāt pogojušas
+          - "būsiet pogojuši, būsit pogojuši"
+          - "būsiet pogojušas, būsit pogojušas"
+      - id: third person plural
+        values:
+          - ir pogojuši
+          - ir pogojušas
+          - bija pogojuši
+          - bija pogojušas
+          - būs pogojuši
+          - būs pogojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pogo
+      - id: first person plural
+        values:
+          - "pogosim, pogojam"
+      - id: second person plural
+        values:
+          - pogojiet
+      - id: third person, singular and plural
+        values:
+          - lai pogo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pogojot
+          - pogošot
+      - id: second person, singular and plural
+        values:
+          - pogojot
+          - pogošot
+      - id: third person, singular and plural
+        values:
+          - pogojot
+          - pogošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pogojis
+          - esot pogojuši
+          - esot pogojusi
+          - esot pogojušas
+      - id: perfect future
+        values:
+          - būšot pogojis
+          - būšot pogojuši
+          - būšot pogojusi
+          - būšot pogojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pogotu
+          - pogotu
+          - pogotu
+          - pogotu
+      - id: past
+        values:
+          - būtu pogojis
+          - būtu pogojuši
+          - būtu pogojusi
+          - būtu pogojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpogo
+      - id: past
+        values:
+          - bija jāpogo
+      - id: future
+        values:
+          - būs jāpogo
+      - id: reported
+        values:
+          - esot jāpogo
+      - id: conditional
+        values:
+          - būtu jāpogo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pogojošs
+          - pogojoši
+          - pogojoša
+          - pogojošas
+      - id: partly declinable
+        values:
+          - pogodams
+          - pogodami
+          - pogodama
+          - pogodamas
+      - id: indeclinable -ot
+        values:
+          - pogojot
+          - pogojot
+          - pogojot
+          - pogojot
+      - id: indeclinable -am
+        values:
+          - pogojam
+          - pogojam
+          - pogojam
+          - pogojam
+      - id: past active
+        values:
+          - pogojis
+          - pogojuši
+          - pogojusi
+          - pogojušas
+      - id: present passive
+        values:
+          - pogojams
+          - pogojami
+          - pogojama
+          - pogojamas
+      - id: past passive
+        values:
+          - pogots
+          - pogoti
+          - pogota
+          - pogotas

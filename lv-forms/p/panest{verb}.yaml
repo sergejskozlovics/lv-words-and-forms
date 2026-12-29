@@ -1,0 +1,244 @@
+entry: panest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - panesu
+          - panesu
+          - panesīšu
+      - id: second person singular
+        values:
+          - panes
+          - panesi
+          - panesīsi
+      - id: third person singular
+        values:
+          - panes
+          - panesa
+          - panesīs
+      - id: first person plural
+        values:
+          - panesam
+          - panesām
+          - panesīsim
+      - id: second person plural
+        values:
+          - panesat
+          - panesāt
+          - "panesīsiet, panesīsit"
+      - id: third person plural
+        values:
+          - panes
+          - panesa
+          - panesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu panesis
+          - esmu panesusi
+          - biju panesis
+          - biju panesusi
+          - būšu panesis
+          - būšu panesusi
+      - id: second person singular
+        values:
+          - esi panesis
+          - esi panesusi
+          - biji panesis
+          - biji panesusi
+          - būsi panesis
+          - būsi panesusi
+      - id: third person singular
+        values:
+          - ir panesis
+          - ir panesusi
+          - bija panesis
+          - bija panesusi
+          - būs panesis
+          - būs panesusi
+      - id: first person plural
+        values:
+          - esam panesuši
+          - esam panesušas
+          - bijām panesuši
+          - bijām panesušas
+          - būsim panesuši
+          - būsim panesušas
+      - id: second person plural
+        values:
+          - esat panesuši
+          - esat panesušas
+          - bijāt panesuši
+          - bijāt panesušas
+          - "būsiet panesuši, būsit panesuši"
+          - "būsiet panesušas, būsit panesušas"
+      - id: third person plural
+        values:
+          - ir panesuši
+          - ir panesušas
+          - bija panesuši
+          - bija panesušas
+          - būs panesuši
+          - būs panesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - panes
+      - id: first person plural
+        values:
+          - panesīsim
+      - id: second person plural
+        values:
+          - panesiet
+      - id: third person, singular and plural
+        values:
+          - lai panes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - panesot
+          - panesīšot
+      - id: second person, singular and plural
+        values:
+          - panesot
+          - panesīšot
+      - id: third person, singular and plural
+        values:
+          - panesot
+          - panesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot panesis
+          - esot panesuši
+          - esot panesusi
+          - esot panesušas
+      - id: perfect future
+        values:
+          - būšot panesis
+          - būšot panesuši
+          - būšot panesusi
+          - būšot panesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - panestu
+          - panestu
+          - panestu
+          - panestu
+      - id: past
+        values:
+          - būtu panesis
+          - būtu panesuši
+          - būtu panesusi
+          - būtu panesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpanes
+      - id: past
+        values:
+          - bija jāpanes
+      - id: future
+        values:
+          - būs jāpanes
+      - id: reported
+        values:
+          - esot jāpanes
+      - id: conditional
+        values:
+          - būtu jāpanes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - panesošs
+          - panesoši
+          - panesoša
+          - panesošas
+      - id: partly declinable
+        values:
+          - panesdams
+          - panesdami
+          - panesdama
+          - panesdamas
+      - id: indeclinable -ot
+        values:
+          - panesot
+          - panesot
+          - panesot
+          - panesot
+      - id: indeclinable -am
+        values:
+          - panesam
+          - panesam
+          - panesam
+          - panesam
+      - id: past active
+        values:
+          - panesis
+          - panesuši
+          - panesusi
+          - panesušas
+      - id: present passive
+        values:
+          - panesams
+          - panesami
+          - panesama
+          - panesamas
+      - id: past passive
+        values:
+          - panests
+          - panesti
+          - panesta
+          - panestas

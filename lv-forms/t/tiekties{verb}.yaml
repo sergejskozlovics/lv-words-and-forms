@@ -1,0 +1,244 @@
+entry: tiekties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**tiecos**"
+          - "**tiecos**"
+          - tiekšos
+      - id: second person singular
+        values:
+          - "**tiecies**"
+          - "**tiecies**"
+          - tieksies
+      - id: third person singular
+        values:
+          - "**tiecas**"
+          - "**tiecās**"
+          - tieksies
+      - id: first person plural
+        values:
+          - "**tiecamies**"
+          - "**tiecāmies**"
+          - tieksimies
+      - id: second person plural
+        values:
+          - "**tiecaties**"
+          - "**tiecāties**"
+          - "tieksieties, tieksities"
+      - id: third person plural
+        values:
+          - "**tiecas**"
+          - "**tiecās**"
+          - tieksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **tiecies**"
+          - esmu tiekusies
+          - "biju **tiecies**"
+          - biju tiekusies
+          - "būšu **tiecies**"
+          - būšu tiekusies
+      - id: second person singular
+        values:
+          - "esi **tiecies**"
+          - esi tiekusies
+          - "biji **tiecies**"
+          - biji tiekusies
+          - "būsi **tiecies**"
+          - būsi tiekusies
+      - id: third person singular
+        values:
+          - "ir **tiecies**"
+          - ir tiekusies
+          - "bija **tiecies**"
+          - bija tiekusies
+          - "būs **tiecies**"
+          - būs tiekusies
+      - id: first person plural
+        values:
+          - esam tiekušies
+          - esam tiekušās
+          - bijām tiekušies
+          - bijām tiekušās
+          - būsim tiekušies
+          - būsim tiekušās
+      - id: second person plural
+        values:
+          - esat tiekušies
+          - esat tiekušās
+          - bijāt tiekušies
+          - bijāt tiekušās
+          - "būsiet tiekušies, būsit tiekušies"
+          - "būsiet tiekušās, būsit tiekušās"
+      - id: third person plural
+        values:
+          - ir tiekušies
+          - ir tiekušās
+          - bija tiekušies
+          - bija tiekušās
+          - būs tiekušies
+          - būs tiekušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**tiecies**"
+      - id: first person plural
+        values:
+          - tieksimies
+      - id: second person plural
+        values:
+          - "**tiecieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **tiecas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**tiecoties**"
+          - tiekšoties
+      - id: second person, singular and plural
+        values:
+          - "**tiecoties**"
+          - tiekšoties
+      - id: third person, singular and plural
+        values:
+          - "**tiecoties**"
+          - tiekšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **tiecies**"
+          - esot tiekušies
+          - esot tiekusies
+          - esot tiekušās
+      - id: perfect future
+        values:
+          - "būšot **tiecies**"
+          - būšot tiekušies
+          - būšot tiekusies
+          - būšot tiekušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tiektos
+          - tiektos
+          - tiektos
+          - tiektos
+      - id: past
+        values:
+          - "būtu **tiecies**"
+          - būtu tiekušies
+          - būtu tiekusies
+          - būtu tiekušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jātiecas**"
+      - id: past
+        values:
+          - "bija **jātiecas**"
+      - id: future
+        values:
+          - "būs **jātiecas**"
+      - id: reported
+        values:
+          - "esot **jātiecas**"
+      - id: conditional
+        values:
+          - "būtu **jātiecas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**tiecošies**"
+          - "**tiecošies**"
+          - "**tiecošās**"
+          - "**tiecošās**"
+      - id: partly declinable
+        values:
+          - tiekdamies
+          - tiekdamies
+          - tiekdamās
+          - tiekdamās
+      - id: indeclinable -ot
+        values:
+          - "**tiecoties**"
+          - "**tiecoties**"
+          - "**tiecoties**"
+          - "**tiecoties**"
+      - id: indeclinable -am
+        values:
+          - "**tiecamies**"
+          - "**tiecamies**"
+          - "**tiecamies**"
+          - "**tiecamies**"
+      - id: past active
+        values:
+          - "**tiecies**"
+          - tiekušies
+          - tiekusies
+          - tiekušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

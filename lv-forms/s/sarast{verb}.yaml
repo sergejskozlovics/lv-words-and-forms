@@ -1,0 +1,244 @@
+entry: sarast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sarodu**"
+          - "**saradu**"
+          - "**saradīšu**"
+      - id: second person singular
+        values:
+          - "**sarodi**"
+          - "**saradi**"
+          - "**saradīsi**"
+      - id: third person singular
+        values:
+          - "**sarod**"
+          - "**sarada**"
+          - "**saradīs**"
+      - id: first person plural
+        values:
+          - "**sarodam**"
+          - "**saradām**"
+          - "**saradīsim**"
+      - id: second person plural
+        values:
+          - "**sarodat**"
+          - "**saradāt**"
+          - "**saradīsiet**, **saradīsit**"
+      - id: third person plural
+        values:
+          - "**sarod**"
+          - "**sarada**"
+          - "**saradīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saradis**"
+          - "esmu **saradusi**"
+          - "biju **saradis**"
+          - "biju **saradusi**"
+          - "būšu **saradis**"
+          - "būšu **saradusi**"
+      - id: second person singular
+        values:
+          - "esi **saradis**"
+          - "esi **saradusi**"
+          - "biji **saradis**"
+          - "biji **saradusi**"
+          - "būsi **saradis**"
+          - "būsi **saradusi**"
+      - id: third person singular
+        values:
+          - "ir **saradis**"
+          - "ir **saradusi**"
+          - "bija **saradis**"
+          - "bija **saradusi**"
+          - "būs **saradis**"
+          - "būs **saradusi**"
+      - id: first person plural
+        values:
+          - "esam **saraduši**"
+          - "esam **saradušas**"
+          - "bijām **saraduši**"
+          - "bijām **saradušas**"
+          - "būsim **saraduši**"
+          - "būsim **saradušas**"
+      - id: second person plural
+        values:
+          - "esat **saraduši**"
+          - "esat **saradušas**"
+          - "bijāt **saraduši**"
+          - "bijāt **saradušas**"
+          - "būsiet **saraduši**, būsit **saraduši**"
+          - "būsiet **saradušas**, būsit **saradušas**"
+      - id: third person plural
+        values:
+          - "ir **saraduši**"
+          - "ir **saradušas**"
+          - "bija **saraduši**"
+          - "bija **saradušas**"
+          - "būs **saraduši**"
+          - "būs **saradušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sarodi**"
+      - id: first person plural
+        values:
+          - "**saradīsim**"
+      - id: second person plural
+        values:
+          - "**sarodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sarod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sarodot**"
+          - "**saradīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sarodot**"
+          - "**saradīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sarodot**"
+          - "**saradīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saradis**"
+          - "esot **saraduši**"
+          - "esot **saradusi**"
+          - "esot **saradušas**"
+      - id: perfect future
+        values:
+          - "būšot **saradis**"
+          - "būšot **saraduši**"
+          - "būšot **saradusi**"
+          - "būšot **saradušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sarastu
+          - sarastu
+          - sarastu
+          - sarastu
+      - id: past
+        values:
+          - "būtu **saradis**"
+          - "būtu **saraduši**"
+          - "būtu **saradusi**"
+          - "būtu **saradušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsarod**"
+      - id: past
+        values:
+          - "bija **jāsarod**"
+      - id: future
+        values:
+          - "būs **jāsarod**"
+      - id: reported
+        values:
+          - "esot **jāsarod**"
+      - id: conditional
+        values:
+          - "būtu **jāsarod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sarodošs**"
+          - "**sarodoši**"
+          - "**sarodoša**"
+          - "**sarodošas**"
+      - id: partly declinable
+        values:
+          - "**sarazdams**"
+          - "**sarazdami**"
+          - "**sarazdama**"
+          - "**sarazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sarodot**"
+          - "**sarodot**"
+          - "**sarodot**"
+          - "**sarodot**"
+      - id: indeclinable -am
+        values:
+          - "**sarodam**"
+          - "**sarodam**"
+          - "**sarodam**"
+          - "**sarodam**"
+      - id: past active
+        values:
+          - "**saradis**"
+          - "**saraduši**"
+          - "**saradusi**"
+          - "**saradušas**"
+      - id: present passive
+        values:
+          - "**sarodams**"
+          - "**sarodami**"
+          - "**sarodama**"
+          - "**sarodamas**"
+      - id: past passive
+        values:
+          - sarasts
+          - sarasti
+          - sarasta
+          - sarastas

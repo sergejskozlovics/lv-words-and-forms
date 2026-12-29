@@ -1,0 +1,244 @@
+entry: grauzties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**graužos**"
+          - grauzos
+          - grauzīšos
+      - id: second person singular
+        values:
+          - grauzies
+          - grauzies
+          - grauzīsies
+      - id: third person singular
+        values:
+          - "**graužas**"
+          - grauzās
+          - grauzīsies
+      - id: first person plural
+        values:
+          - "**graužamies**"
+          - grauzāmies
+          - grauzīsimies
+      - id: second person plural
+        values:
+          - "**graužaties**"
+          - grauzāties
+          - "grauzīsieties, grauzīsities"
+      - id: third person plural
+        values:
+          - "**graužas**"
+          - grauzās
+          - grauzīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu grauzies
+          - esmu grauzusies
+          - biju grauzies
+          - biju grauzusies
+          - būšu grauzies
+          - būšu grauzusies
+      - id: second person singular
+        values:
+          - esi grauzies
+          - esi grauzusies
+          - biji grauzies
+          - biji grauzusies
+          - būsi grauzies
+          - būsi grauzusies
+      - id: third person singular
+        values:
+          - ir grauzies
+          - ir grauzusies
+          - bija grauzies
+          - bija grauzusies
+          - būs grauzies
+          - būs grauzusies
+      - id: first person plural
+        values:
+          - esam grauzušies
+          - esam grauzušās
+          - bijām grauzušies
+          - bijām grauzušās
+          - būsim grauzušies
+          - būsim grauzušās
+      - id: second person plural
+        values:
+          - esat grauzušies
+          - esat grauzušās
+          - bijāt grauzušies
+          - bijāt grauzušās
+          - "būsiet grauzušies, būsit grauzušies"
+          - "būsiet grauzušās, būsit grauzušās"
+      - id: third person plural
+        values:
+          - ir grauzušies
+          - ir grauzušās
+          - bija grauzušies
+          - bija grauzušās
+          - būs grauzušies
+          - būs grauzušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - grauzies
+      - id: first person plural
+        values:
+          - "grauzīsimies, **graužamies**"
+      - id: second person plural
+        values:
+          - grauzieties
+      - id: third person, singular and plural
+        values:
+          - "lai **graužas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**graužoties**"
+          - grauzīšoties
+      - id: second person, singular and plural
+        values:
+          - "**graužoties**"
+          - grauzīšoties
+      - id: third person, singular and plural
+        values:
+          - "**graužoties**"
+          - grauzīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot grauzies
+          - esot grauzušies
+          - esot grauzusies
+          - esot grauzušās
+      - id: perfect future
+        values:
+          - būšot grauzies
+          - būšot grauzušies
+          - būšot grauzusies
+          - būšot grauzušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - grauztos
+          - grauztos
+          - grauztos
+          - grauztos
+      - id: past
+        values:
+          - būtu grauzies
+          - būtu grauzušies
+          - būtu grauzusies
+          - būtu grauzušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāgraužas**"
+      - id: past
+        values:
+          - "bija **jāgraužas**"
+      - id: future
+        values:
+          - "būs **jāgraužas**"
+      - id: reported
+        values:
+          - "esot **jāgraužas**"
+      - id: conditional
+        values:
+          - "būtu **jāgraužas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**graužošies**"
+          - "**graužošies**"
+          - "**graužošās**"
+          - "**graužošās**"
+      - id: partly declinable
+        values:
+          - grauzdamies
+          - grauzdamies
+          - grauzdamās
+          - grauzdamās
+      - id: indeclinable -ot
+        values:
+          - "**graužoties**"
+          - "**graužoties**"
+          - "**graužoties**"
+          - "**graužoties**"
+      - id: indeclinable -am
+        values:
+          - "**graužamies**"
+          - "**graužamies**"
+          - "**graužamies**"
+          - "**graužamies**"
+      - id: past active
+        values:
+          - grauzies
+          - grauzušies
+          - grauzusies
+          - grauzušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

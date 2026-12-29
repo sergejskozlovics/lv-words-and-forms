@@ -1,0 +1,244 @@
+entry: skriet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**skrienu**, **skreju**"
+          - "**skrēju**"
+          - skriešu
+      - id: second person singular
+        values:
+          - "**skrien**, **skrej**"
+          - "**skrēji**"
+          - skriesi
+      - id: third person singular
+        values:
+          - "**skrien**, **skrej**"
+          - "**skrēja**"
+          - skries
+      - id: first person plural
+        values:
+          - "**skrienam**, **skrejam**"
+          - "**skrējām**"
+          - skriesim
+      - id: second person plural
+        values:
+          - "**skrienat**, **skrejat**"
+          - "**skrējāt**"
+          - "skriesiet, skriesit"
+      - id: third person plural
+        values:
+          - "**skrien**, **skrej**"
+          - "**skrēja**"
+          - skries
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **skrējis**"
+          - "esmu **skrējusi**"
+          - "biju **skrējis**"
+          - "biju **skrējusi**"
+          - "būšu **skrējis**"
+          - "būšu **skrējusi**"
+      - id: second person singular
+        values:
+          - "esi **skrējis**"
+          - "esi **skrējusi**"
+          - "biji **skrējis**"
+          - "biji **skrējusi**"
+          - "būsi **skrējis**"
+          - "būsi **skrējusi**"
+      - id: third person singular
+        values:
+          - "ir **skrējis**"
+          - "ir **skrējusi**"
+          - "bija **skrējis**"
+          - "bija **skrējusi**"
+          - "būs **skrējis**"
+          - "būs **skrējusi**"
+      - id: first person plural
+        values:
+          - "esam **skrējuši**"
+          - "esam **skrējušas**"
+          - "bijām **skrējuši**"
+          - "bijām **skrējušas**"
+          - "būsim **skrējuši**"
+          - "būsim **skrējušas**"
+      - id: second person plural
+        values:
+          - "esat **skrējuši**"
+          - "esat **skrējušas**"
+          - "bijāt **skrējuši**"
+          - "bijāt **skrējušas**"
+          - "būsiet **skrējuši**, būsit **skrējuši**"
+          - "būsiet **skrējušas**, būsit **skrējušas**"
+      - id: third person plural
+        values:
+          - "ir **skrējuši**"
+          - "ir **skrējušas**"
+          - "bija **skrējuši**"
+          - "bija **skrējušas**"
+          - "būs **skrējuši**"
+          - "būs **skrējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**skrien**, **skrej**"
+      - id: first person plural
+        values:
+          - skriesim
+      - id: second person plural
+        values:
+          - "**skrieniet**, **skrejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **skrien**, lai **skrej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**skrienot**, **skrejot**"
+          - skriešot
+      - id: second person, singular and plural
+        values:
+          - "**skrienot**, **skrejot**"
+          - skriešot
+      - id: third person, singular and plural
+        values:
+          - "**skrienot**, **skrejot**"
+          - skriešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **skrējis**"
+          - "esot **skrējuši**"
+          - "esot **skrējusi**"
+          - "esot **skrējušas**"
+      - id: perfect future
+        values:
+          - "būšot **skrējis**"
+          - "būšot **skrējuši**"
+          - "būšot **skrējusi**"
+          - "būšot **skrējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - skrietu
+          - skrietu
+          - skrietu
+          - skrietu
+      - id: past
+        values:
+          - "būtu **skrējis**"
+          - "būtu **skrējuši**"
+          - "būtu **skrējusi**"
+          - "būtu **skrējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāskrien**, **jāskrej**"
+      - id: past
+        values:
+          - "bija **jāskrien**, bija **jāskrej**"
+      - id: future
+        values:
+          - "būs **jāskrien**, būs **jāskrej**"
+      - id: reported
+        values:
+          - "esot **jāskrien**, esot **jāskrej**"
+      - id: conditional
+        values:
+          - "būtu **jāskrien**, būtu **jāskrej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**skrienošs**, **skrejošs**"
+          - "**skrienoši**, **skrejoši**"
+          - "**skrienoša**, **skrejoša**"
+          - "**skrienošas**, **skrejošas**"
+      - id: partly declinable
+        values:
+          - skriedams
+          - skriedami
+          - skriedama
+          - skriedamas
+      - id: indeclinable -ot
+        values:
+          - "**skrienot**, **skrejot**"
+          - "**skrienot**, **skrejot**"
+          - "**skrienot**, **skrejot**"
+          - "**skrienot**, **skrejot**"
+      - id: indeclinable -am
+        values:
+          - "**skrienam**, **skrejam**"
+          - "**skrienam**, **skrejam**"
+          - "**skrienam**, **skrejam**"
+          - "**skrienam**, **skrejam**"
+      - id: past active
+        values:
+          - "**skrējis**"
+          - "**skrējuši**"
+          - "**skrējusi**"
+          - "**skrējušas**"
+      - id: present passive
+        values:
+          - "**skrienams**, **skrejams**"
+          - "**skrienami**, **skrejami**"
+          - "**skrienama**, **skrejama**"
+          - "**skrienamas**, **skrejamas**"
+      - id: past passive
+        values:
+          - skriets
+          - skrieti
+          - skrieta
+          - skrietas

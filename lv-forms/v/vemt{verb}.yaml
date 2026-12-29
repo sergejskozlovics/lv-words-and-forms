@@ -1,0 +1,244 @@
+entry: vemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vemju
+          - "**vēmu**"
+          - vemšu
+      - id: second person singular
+        values:
+          - vem
+          - "**vēmi**"
+          - vemsi
+      - id: third person singular
+        values:
+          - vemj
+          - "**vēma**"
+          - vems
+      - id: first person plural
+        values:
+          - vemjam
+          - "**vēmām**"
+          - vemsim
+      - id: second person plural
+        values:
+          - vemjat
+          - "**vēmāt**"
+          - "vemsiet, vemsit"
+      - id: third person plural
+        values:
+          - vemj
+          - "**vēma**"
+          - vems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vēmis**"
+          - "esmu **vēmusi**"
+          - "biju **vēmis**"
+          - "biju **vēmusi**"
+          - "būšu **vēmis**"
+          - "būšu **vēmusi**"
+      - id: second person singular
+        values:
+          - "esi **vēmis**"
+          - "esi **vēmusi**"
+          - "biji **vēmis**"
+          - "biji **vēmusi**"
+          - "būsi **vēmis**"
+          - "būsi **vēmusi**"
+      - id: third person singular
+        values:
+          - "ir **vēmis**"
+          - "ir **vēmusi**"
+          - "bija **vēmis**"
+          - "bija **vēmusi**"
+          - "būs **vēmis**"
+          - "būs **vēmusi**"
+      - id: first person plural
+        values:
+          - "esam **vēmuši**"
+          - "esam **vēmušas**"
+          - "bijām **vēmuši**"
+          - "bijām **vēmušas**"
+          - "būsim **vēmuši**"
+          - "būsim **vēmušas**"
+      - id: second person plural
+        values:
+          - "esat **vēmuši**"
+          - "esat **vēmušas**"
+          - "bijāt **vēmuši**"
+          - "bijāt **vēmušas**"
+          - "būsiet **vēmuši**, būsit **vēmuši**"
+          - "būsiet **vēmušas**, būsit **vēmušas**"
+      - id: third person plural
+        values:
+          - "ir **vēmuši**"
+          - "ir **vēmušas**"
+          - "bija **vēmuši**"
+          - "bija **vēmušas**"
+          - "būs **vēmuši**"
+          - "būs **vēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vem
+      - id: first person plural
+        values:
+          - vemsim
+      - id: second person plural
+        values:
+          - vemiet
+      - id: third person, singular and plural
+        values:
+          - lai vemj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vemjot
+          - vemšot
+      - id: second person, singular and plural
+        values:
+          - vemjot
+          - vemšot
+      - id: third person, singular and plural
+        values:
+          - vemjot
+          - vemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vēmis**"
+          - "esot **vēmuši**"
+          - "esot **vēmusi**"
+          - "esot **vēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **vēmis**"
+          - "būšot **vēmuši**"
+          - "būšot **vēmusi**"
+          - "būšot **vēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vemtu
+          - vemtu
+          - vemtu
+          - vemtu
+      - id: past
+        values:
+          - "būtu **vēmis**"
+          - "būtu **vēmuši**"
+          - "būtu **vēmusi**"
+          - "būtu **vēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāvemj
+      - id: past
+        values:
+          - bija jāvemj
+      - id: future
+        values:
+          - būs jāvemj
+      - id: reported
+        values:
+          - esot jāvemj
+      - id: conditional
+        values:
+          - būtu jāvemj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vemjošs
+          - vemjoši
+          - vemjoša
+          - vemjošas
+      - id: partly declinable
+        values:
+          - vemdams
+          - vemdami
+          - vemdama
+          - vemdamas
+      - id: indeclinable -ot
+        values:
+          - vemjot
+          - vemjot
+          - vemjot
+          - vemjot
+      - id: indeclinable -am
+        values:
+          - vemjam
+          - vemjam
+          - vemjam
+          - vemjam
+      - id: past active
+        values:
+          - "**vēmis**"
+          - "**vēmuši**"
+          - "**vēmusi**"
+          - "**vēmušas**"
+      - id: present passive
+        values:
+          - vemjams
+          - vemjami
+          - vemjama
+          - vemjamas
+      - id: past passive
+        values:
+          - vemts
+          - vemti
+          - vemta
+          - vemtas

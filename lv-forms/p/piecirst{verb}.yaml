@@ -1,0 +1,244 @@
+entry: piecirst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piecērtu**"
+          - "**piecirtu**"
+          - "**piecirtīšu**"
+      - id: second person singular
+        values:
+          - "**piecērt**"
+          - "**piecirti**"
+          - "**piecirtīsi**"
+      - id: third person singular
+        values:
+          - "**piecērt**"
+          - "**piecirta**"
+          - "**piecirtīs**"
+      - id: first person plural
+        values:
+          - "**piecērtam**"
+          - "**piecirtām**"
+          - "**piecirtīsim**"
+      - id: second person plural
+        values:
+          - "**piecērtat**"
+          - "**piecirtāt**"
+          - "**piecirtīsiet**, **piecirtīsit**"
+      - id: third person plural
+        values:
+          - "**piecērt**"
+          - "**piecirta**"
+          - "**piecirtīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piecirtis**"
+          - "esmu **piecirtusi**"
+          - "biju **piecirtis**"
+          - "biju **piecirtusi**"
+          - "būšu **piecirtis**"
+          - "būšu **piecirtusi**"
+      - id: second person singular
+        values:
+          - "esi **piecirtis**"
+          - "esi **piecirtusi**"
+          - "biji **piecirtis**"
+          - "biji **piecirtusi**"
+          - "būsi **piecirtis**"
+          - "būsi **piecirtusi**"
+      - id: third person singular
+        values:
+          - "ir **piecirtis**"
+          - "ir **piecirtusi**"
+          - "bija **piecirtis**"
+          - "bija **piecirtusi**"
+          - "būs **piecirtis**"
+          - "būs **piecirtusi**"
+      - id: first person plural
+        values:
+          - "esam **piecirtuši**"
+          - "esam **piecirtušas**"
+          - "bijām **piecirtuši**"
+          - "bijām **piecirtušas**"
+          - "būsim **piecirtuši**"
+          - "būsim **piecirtušas**"
+      - id: second person plural
+        values:
+          - "esat **piecirtuši**"
+          - "esat **piecirtušas**"
+          - "bijāt **piecirtuši**"
+          - "bijāt **piecirtušas**"
+          - "būsiet **piecirtuši**, būsit **piecirtuši**"
+          - "būsiet **piecirtušas**, būsit **piecirtušas**"
+      - id: third person plural
+        values:
+          - "ir **piecirtuši**"
+          - "ir **piecirtušas**"
+          - "bija **piecirtuši**"
+          - "bija **piecirtušas**"
+          - "būs **piecirtuši**"
+          - "būs **piecirtušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piecērt**"
+      - id: first person plural
+        values:
+          - "**piecirtīsim**, **piecērtam**"
+      - id: second person plural
+        values:
+          - "**piecērtiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piecērt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piecērtot**"
+          - "**piecirtīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**piecērtot**"
+          - "**piecirtīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**piecērtot**"
+          - "**piecirtīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piecirtis**"
+          - "esot **piecirtuši**"
+          - "esot **piecirtusi**"
+          - "esot **piecirtušas**"
+      - id: perfect future
+        values:
+          - "būšot **piecirtis**"
+          - "būšot **piecirtuši**"
+          - "būšot **piecirtusi**"
+          - "būšot **piecirtušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piecirstu
+          - piecirstu
+          - piecirstu
+          - piecirstu
+      - id: past
+        values:
+          - "būtu **piecirtis**"
+          - "būtu **piecirtuši**"
+          - "būtu **piecirtusi**"
+          - "būtu **piecirtušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiecērt**"
+      - id: past
+        values:
+          - "bija **jāpiecērt**"
+      - id: future
+        values:
+          - "būs **jāpiecērt**"
+      - id: reported
+        values:
+          - "esot **jāpiecērt**"
+      - id: conditional
+        values:
+          - "būtu **jāpiecērt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piecērtošs**"
+          - "**piecērtoši**"
+          - "**piecērtoša**"
+          - "**piecērtošas**"
+      - id: partly declinable
+        values:
+          - "**piecirzdams**"
+          - "**piecirzdami**"
+          - "**piecirzdama**"
+          - "**piecirzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**piecērtot**"
+          - "**piecērtot**"
+          - "**piecērtot**"
+          - "**piecērtot**"
+      - id: indeclinable -am
+        values:
+          - "**piecērtam**"
+          - "**piecērtam**"
+          - "**piecērtam**"
+          - "**piecērtam**"
+      - id: past active
+        values:
+          - "**piecirtis**"
+          - "**piecirtuši**"
+          - "**piecirtusi**"
+          - "**piecirtušas**"
+      - id: present passive
+        values:
+          - "**piecērtams**"
+          - "**piecērtami**"
+          - "**piecērtama**"
+          - "**piecērtamas**"
+      - id: past passive
+        values:
+          - piecirsts
+          - piecirsti
+          - piecirsta
+          - piecirstas

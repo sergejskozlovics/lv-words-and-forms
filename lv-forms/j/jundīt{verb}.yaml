@@ -1,0 +1,364 @@
+entry: jundīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - jundu
+          - jundīju
+          - jundīšu
+      - id: second person singular
+        values:
+          - jundi
+          - jundīji
+          - jundīsi
+      - id: third person singular
+        values:
+          - junda
+          - jundīja
+          - jundīs
+      - id: first person plural
+        values:
+          - jundām
+          - jundījām
+          - jundīsim
+      - id: second person plural
+        values:
+          - jundāt
+          - jundījāt
+          - "jundīsiet, jundīsit"
+      - id: third person plural
+        values:
+          - junda
+          - jundīja
+          - jundīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - jundīju
+          - jundīju
+          - jundīšu
+      - id: second person singular
+        values:
+          - jundī
+          - jundīji
+          - jundīsi
+      - id: third person singular
+        values:
+          - jundī
+          - jundīja
+          - jundīs
+      - id: first person plural
+        values:
+          - jundījam
+          - jundījām
+          - jundīsim
+      - id: second person plural
+        values:
+          - jundījat
+          - jundījāt
+          - "jundīsiet, jundīsit"
+      - id: third person plural
+        values:
+          - jundī
+          - jundīja
+          - jundīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu jundījis
+          - esmu jundījusi
+          - biju jundījis
+          - biju jundījusi
+          - būšu jundījis
+          - būšu jundījusi
+      - id: second person singular
+        values:
+          - esi jundījis
+          - esi jundījusi
+          - biji jundījis
+          - biji jundījusi
+          - būsi jundījis
+          - būsi jundījusi
+      - id: third person singular
+        values:
+          - ir jundījis
+          - ir jundījusi
+          - bija jundījis
+          - bija jundījusi
+          - būs jundījis
+          - būs jundījusi
+      - id: first person plural
+        values:
+          - esam jundījuši
+          - esam jundījušas
+          - bijām jundījuši
+          - bijām jundījušas
+          - būsim jundījuši
+          - būsim jundījušas
+      - id: second person plural
+        values:
+          - esat jundījuši
+          - esat jundījušas
+          - bijāt jundījuši
+          - bijāt jundījušas
+          - "būsiet jundījuši, būsit jundījuši"
+          - "būsiet jundījušas, būsit jundījušas"
+      - id: third person plural
+        values:
+          - ir jundījuši
+          - ir jundījušas
+          - bija jundījuši
+          - bija jundījušas
+          - būs jundījuši
+          - būs jundījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - jundi
+          - jundī
+      - id: first person plural
+        values:
+          - jundīsim
+          - jundīsim
+      - id: second person plural
+        values:
+          - jundiet
+          - jundījiet
+      - id: third person, singular and plural
+        values:
+          - lai junda
+          - lai jundī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - jundot
+          - jundīšot
+      - id: second person, singular and plural
+        values:
+          - jundot
+          - jundīšot
+      - id: third person, singular and plural
+        values:
+          - jundot
+          - jundīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - jundījot
+          - jundīšot
+      - id: second person, singular and plural
+        values:
+          - jundījot
+          - jundīšot
+      - id: third person, singular and plural
+        values:
+          - jundījot
+          - jundīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot jundījis
+          - esot jundījuši
+          - esot jundījusi
+          - esot jundījušas
+      - id: perfect future
+        values:
+          - būšot jundījis
+          - būšot jundījuši
+          - būšot jundījusi
+          - būšot jundījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - jundītu
+          - jundītu
+          - jundītu
+          - jundītu
+      - id: past
+        values:
+          - būtu jundījis
+          - būtu jundījuši
+          - būtu jundījusi
+          - būtu jundījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jājunda
+          - jājundī
+      - id: past
+        values:
+          - bija jājunda
+          - bija jājundī
+      - id: future
+        values:
+          - būs jājunda
+          - būs jājundī
+      - id: reported
+        values:
+          - esot jājunda
+          - esot jājundī
+      - id: conditional
+        values:
+          - būtu jājunda
+          - būtu jājundī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - jundošs
+          - jundoši
+          - jundoša
+          - jundošas
+      - id: partly declinable
+        values:
+          - jundīdams
+          - jundīdami
+          - jundīdama
+          - jundīdamas
+      - id: indeclinable -ot
+        values:
+          - jundot
+          - jundot
+          - jundot
+          - jundot
+      - id: indeclinable -am
+        values:
+          - jundām
+          - jundām
+          - jundām
+          - jundām
+      - id: past active
+        values:
+          - jundījis
+          - jundījuši
+          - jundījusi
+          - jundījušas
+      - id: present passive
+        values:
+          - jundāms
+          - jundāmi
+          - jundāma
+          - jundāmas
+      - id: past passive
+        values:
+          - jundīts
+          - jundīti
+          - jundīta
+          - jundītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - jundījošs
+          - jundījoši
+          - jundījoša
+          - jundījošas
+      - id: partly declinable
+        values:
+          - jundīdams
+          - jundīdami
+          - jundīdama
+          - jundīdamas
+      - id: indeclinable -ot
+        values:
+          - jundījot
+          - jundījot
+          - jundījot
+          - jundījot
+      - id: indeclinable -am
+        values:
+          - jundījam
+          - jundījam
+          - jundījam
+          - jundījam
+      - id: past active
+        values:
+          - jundījis
+          - jundījuši
+          - jundījusi
+          - jundījušas
+      - id: present passive
+        values:
+          - jundījams
+          - jundījami
+          - jundījama
+          - jundījamas
+      - id: past passive
+        values:
+          - jundīts
+          - jundīti
+          - jundīta
+          - jundītas

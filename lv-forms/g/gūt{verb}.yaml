@@ -1,0 +1,244 @@
+entry: gūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gūstu
+          - "**guvu**"
+          - gūšu
+      - id: second person singular
+        values:
+          - gūsti
+          - "**guvi**"
+          - gūsi
+      - id: third person singular
+        values:
+          - gūst
+          - "**guva**"
+          - gūs
+      - id: first person plural
+        values:
+          - gūstam
+          - "**guvām**"
+          - gūsim
+      - id: second person plural
+        values:
+          - gūstat
+          - "**guvāt**"
+          - "gūsiet, gūsit"
+      - id: third person plural
+        values:
+          - gūst
+          - "**guva**"
+          - gūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **guvis**"
+          - "esmu **guvusi**"
+          - "biju **guvis**"
+          - "biju **guvusi**"
+          - "būšu **guvis**"
+          - "būšu **guvusi**"
+      - id: second person singular
+        values:
+          - "esi **guvis**"
+          - "esi **guvusi**"
+          - "biji **guvis**"
+          - "biji **guvusi**"
+          - "būsi **guvis**"
+          - "būsi **guvusi**"
+      - id: third person singular
+        values:
+          - "ir **guvis**"
+          - "ir **guvusi**"
+          - "bija **guvis**"
+          - "bija **guvusi**"
+          - "būs **guvis**"
+          - "būs **guvusi**"
+      - id: first person plural
+        values:
+          - "esam **guvuši**"
+          - "esam **guvušas**"
+          - "bijām **guvuši**"
+          - "bijām **guvušas**"
+          - "būsim **guvuši**"
+          - "būsim **guvušas**"
+      - id: second person plural
+        values:
+          - "esat **guvuši**"
+          - "esat **guvušas**"
+          - "bijāt **guvuši**"
+          - "bijāt **guvušas**"
+          - "būsiet **guvuši**, būsit **guvuši**"
+          - "būsiet **guvušas**, būsit **guvušas**"
+      - id: third person plural
+        values:
+          - "ir **guvuši**"
+          - "ir **guvušas**"
+          - "bija **guvuši**"
+          - "bija **guvušas**"
+          - "būs **guvuši**"
+          - "būs **guvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - gūsti
+      - id: first person plural
+        values:
+          - gūsim
+      - id: second person plural
+        values:
+          - gūstiet
+      - id: third person, singular and plural
+        values:
+          - lai gūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - gūstot
+          - gūšot
+      - id: second person, singular and plural
+        values:
+          - gūstot
+          - gūšot
+      - id: third person, singular and plural
+        values:
+          - gūstot
+          - gūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **guvis**"
+          - "esot **guvuši**"
+          - "esot **guvusi**"
+          - "esot **guvušas**"
+      - id: perfect future
+        values:
+          - "būšot **guvis**"
+          - "būšot **guvuši**"
+          - "būšot **guvusi**"
+          - "būšot **guvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gūtu
+          - gūtu
+          - gūtu
+          - gūtu
+      - id: past
+        values:
+          - "būtu **guvis**"
+          - "būtu **guvuši**"
+          - "būtu **guvusi**"
+          - "būtu **guvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāgūst
+      - id: past
+        values:
+          - bija jāgūst
+      - id: future
+        values:
+          - būs jāgūst
+      - id: reported
+        values:
+          - esot jāgūst
+      - id: conditional
+        values:
+          - būtu jāgūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gūstošs
+          - gūstoši
+          - gūstoša
+          - gūstošas
+      - id: partly declinable
+        values:
+          - gūdams
+          - gūdami
+          - gūdama
+          - gūdamas
+      - id: indeclinable -ot
+        values:
+          - gūstot
+          - gūstot
+          - gūstot
+          - gūstot
+      - id: indeclinable -am
+        values:
+          - gūstam
+          - gūstam
+          - gūstam
+          - gūstam
+      - id: past active
+        values:
+          - "**guvis**"
+          - "**guvuši**"
+          - "**guvusi**"
+          - "**guvušas**"
+      - id: present passive
+        values:
+          - gūstams
+          - gūstami
+          - gūstama
+          - gūstamas
+      - id: past passive
+        values:
+          - gūts
+          - gūti
+          - gūta
+          - gūtas

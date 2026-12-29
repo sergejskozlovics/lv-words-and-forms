@@ -1,0 +1,244 @@
+entry: seglot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - segloju
+          - segloju
+          - seglošu
+      - id: second person singular
+        values:
+          - seglo
+          - segloji
+          - seglosi
+      - id: third person singular
+        values:
+          - seglo
+          - segloja
+          - seglos
+      - id: first person plural
+        values:
+          - seglojam
+          - seglojām
+          - seglosim
+      - id: second person plural
+        values:
+          - seglojat
+          - seglojāt
+          - "seglosiet, seglosit"
+      - id: third person plural
+        values:
+          - seglo
+          - segloja
+          - seglos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu seglojis
+          - esmu seglojusi
+          - biju seglojis
+          - biju seglojusi
+          - būšu seglojis
+          - būšu seglojusi
+      - id: second person singular
+        values:
+          - esi seglojis
+          - esi seglojusi
+          - biji seglojis
+          - biji seglojusi
+          - būsi seglojis
+          - būsi seglojusi
+      - id: third person singular
+        values:
+          - ir seglojis
+          - ir seglojusi
+          - bija seglojis
+          - bija seglojusi
+          - būs seglojis
+          - būs seglojusi
+      - id: first person plural
+        values:
+          - esam seglojuši
+          - esam seglojušas
+          - bijām seglojuši
+          - bijām seglojušas
+          - būsim seglojuši
+          - būsim seglojušas
+      - id: second person plural
+        values:
+          - esat seglojuši
+          - esat seglojušas
+          - bijāt seglojuši
+          - bijāt seglojušas
+          - "būsiet seglojuši, būsit seglojuši"
+          - "būsiet seglojušas, būsit seglojušas"
+      - id: third person plural
+        values:
+          - ir seglojuši
+          - ir seglojušas
+          - bija seglojuši
+          - bija seglojušas
+          - būs seglojuši
+          - būs seglojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - seglo
+      - id: first person plural
+        values:
+          - seglosim
+      - id: second person plural
+        values:
+          - seglojiet
+      - id: third person, singular and plural
+        values:
+          - lai seglo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - seglojot
+          - seglošot
+      - id: second person, singular and plural
+        values:
+          - seglojot
+          - seglošot
+      - id: third person, singular and plural
+        values:
+          - seglojot
+          - seglošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot seglojis
+          - esot seglojuši
+          - esot seglojusi
+          - esot seglojušas
+      - id: perfect future
+        values:
+          - būšot seglojis
+          - būšot seglojuši
+          - būšot seglojusi
+          - būšot seglojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - seglotu
+          - seglotu
+          - seglotu
+          - seglotu
+      - id: past
+        values:
+          - būtu seglojis
+          - būtu seglojuši
+          - būtu seglojusi
+          - būtu seglojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāseglo
+      - id: past
+        values:
+          - bija jāseglo
+      - id: future
+        values:
+          - būs jāseglo
+      - id: reported
+        values:
+          - esot jāseglo
+      - id: conditional
+        values:
+          - būtu jāseglo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - seglojošs
+          - seglojoši
+          - seglojoša
+          - seglojošas
+      - id: partly declinable
+        values:
+          - seglodams
+          - seglodami
+          - seglodama
+          - seglodamas
+      - id: indeclinable -ot
+        values:
+          - seglojot
+          - seglojot
+          - seglojot
+          - seglojot
+      - id: indeclinable -am
+        values:
+          - seglojam
+          - seglojam
+          - seglojam
+          - seglojam
+      - id: past active
+        values:
+          - seglojis
+          - seglojuši
+          - seglojusi
+          - seglojušas
+      - id: present passive
+        values:
+          - seglojams
+          - seglojami
+          - seglojama
+          - seglojamas
+      - id: past passive
+        values:
+          - seglots
+          - segloti
+          - seglota
+          - seglotas

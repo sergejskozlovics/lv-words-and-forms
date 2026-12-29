@@ -1,0 +1,39 @@
+entry: operands
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - operands
+          - operandi
+      - id: genitive
+        values:
+          - operanda
+          - operandu
+      - id: dative
+        values:
+          - operandam
+          - operandiem
+      - id: accusative
+        values:
+          - operandu
+          - operandus
+      - id: instrumental
+        values:
+          - ar operandu
+          - ar operandiem
+      - id: locative
+        values:
+          - operandā
+          - operandos
+      - id: vocative
+        values:
+          - "operands, operand"
+          - operandi

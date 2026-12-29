@@ -1,0 +1,364 @@
+entry: pelnīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pelnu
+          - pelnīju
+          - pelnīšu
+      - id: second person singular
+        values:
+          - pelni
+          - pelnīji
+          - pelnīsi
+      - id: third person singular
+        values:
+          - pelna
+          - pelnīja
+          - pelnīs
+      - id: first person plural
+        values:
+          - pelnām
+          - pelnījām
+          - pelnīsim
+      - id: second person plural
+        values:
+          - pelnāt
+          - pelnījāt
+          - "pelnīsiet, pelnīsit"
+      - id: third person plural
+        values:
+          - pelna
+          - pelnīja
+          - pelnīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pelnīju
+          - pelnīju
+          - pelnīšu
+      - id: second person singular
+        values:
+          - pelnī
+          - pelnīji
+          - pelnīsi
+      - id: third person singular
+        values:
+          - pelnī
+          - pelnīja
+          - pelnīs
+      - id: first person plural
+        values:
+          - pelnījam
+          - pelnījām
+          - pelnīsim
+      - id: second person plural
+        values:
+          - pelnījat
+          - pelnījāt
+          - "pelnīsiet, pelnīsit"
+      - id: third person plural
+        values:
+          - pelnī
+          - pelnīja
+          - pelnīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pelnījis
+          - esmu pelnījusi
+          - biju pelnījis
+          - biju pelnījusi
+          - būšu pelnījis
+          - būšu pelnījusi
+      - id: second person singular
+        values:
+          - esi pelnījis
+          - esi pelnījusi
+          - biji pelnījis
+          - biji pelnījusi
+          - būsi pelnījis
+          - būsi pelnījusi
+      - id: third person singular
+        values:
+          - ir pelnījis
+          - ir pelnījusi
+          - bija pelnījis
+          - bija pelnījusi
+          - būs pelnījis
+          - būs pelnījusi
+      - id: first person plural
+        values:
+          - esam pelnījuši
+          - esam pelnījušas
+          - bijām pelnījuši
+          - bijām pelnījušas
+          - būsim pelnījuši
+          - būsim pelnījušas
+      - id: second person plural
+        values:
+          - esat pelnījuši
+          - esat pelnījušas
+          - bijāt pelnījuši
+          - bijāt pelnījušas
+          - "būsiet pelnījuši, būsit pelnījuši"
+          - "būsiet pelnījušas, būsit pelnījušas"
+      - id: third person plural
+        values:
+          - ir pelnījuši
+          - ir pelnījušas
+          - bija pelnījuši
+          - bija pelnījušas
+          - būs pelnījuši
+          - būs pelnījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - pelni
+          - pelnī
+      - id: first person plural
+        values:
+          - pelnīsim
+          - pelnīsim
+      - id: second person plural
+        values:
+          - pelniet
+          - pelnījiet
+      - id: third person, singular and plural
+        values:
+          - lai pelna
+          - lai pelnī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pelnot
+          - pelnīšot
+      - id: second person, singular and plural
+        values:
+          - pelnot
+          - pelnīšot
+      - id: third person, singular and plural
+        values:
+          - pelnot
+          - pelnīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pelnījot
+          - pelnīšot
+      - id: second person, singular and plural
+        values:
+          - pelnījot
+          - pelnīšot
+      - id: third person, singular and plural
+        values:
+          - pelnījot
+          - pelnīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pelnījis
+          - esot pelnījuši
+          - esot pelnījusi
+          - esot pelnījušas
+      - id: perfect future
+        values:
+          - būšot pelnījis
+          - būšot pelnījuši
+          - būšot pelnījusi
+          - būšot pelnījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pelnītu
+          - pelnītu
+          - pelnītu
+          - pelnītu
+      - id: past
+        values:
+          - būtu pelnījis
+          - būtu pelnījuši
+          - būtu pelnījusi
+          - būtu pelnījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāpelna
+          - jāpelnī
+      - id: past
+        values:
+          - bija jāpelna
+          - bija jāpelnī
+      - id: future
+        values:
+          - būs jāpelna
+          - būs jāpelnī
+      - id: reported
+        values:
+          - esot jāpelna
+          - esot jāpelnī
+      - id: conditional
+        values:
+          - būtu jāpelna
+          - būtu jāpelnī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pelnošs
+          - pelnoši
+          - pelnoša
+          - pelnošas
+      - id: partly declinable
+        values:
+          - pelnīdams
+          - pelnīdami
+          - pelnīdama
+          - pelnīdamas
+      - id: indeclinable -ot
+        values:
+          - pelnot
+          - pelnot
+          - pelnot
+          - pelnot
+      - id: indeclinable -am
+        values:
+          - pelnām
+          - pelnām
+          - pelnām
+          - pelnām
+      - id: past active
+        values:
+          - pelnījis
+          - pelnījuši
+          - pelnījusi
+          - pelnījušas
+      - id: present passive
+        values:
+          - pelnāms
+          - pelnāmi
+          - pelnāma
+          - pelnāmas
+      - id: past passive
+        values:
+          - pelnīts
+          - pelnīti
+          - pelnīta
+          - pelnītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pelnījošs
+          - pelnījoši
+          - pelnījoša
+          - pelnījošas
+      - id: partly declinable
+        values:
+          - pelnīdams
+          - pelnīdami
+          - pelnīdama
+          - pelnīdamas
+      - id: indeclinable -ot
+        values:
+          - pelnījot
+          - pelnījot
+          - pelnījot
+          - pelnījot
+      - id: indeclinable -am
+        values:
+          - pelnījam
+          - pelnījam
+          - pelnījam
+          - pelnījam
+      - id: past active
+        values:
+          - pelnījis
+          - pelnījuši
+          - pelnījusi
+          - pelnījušas
+      - id: present passive
+        values:
+          - pelnījams
+          - pelnījami
+          - pelnījama
+          - pelnījamas
+      - id: past passive
+        values:
+          - pelnīts
+          - pelnīti
+          - pelnīta
+          - pelnītas

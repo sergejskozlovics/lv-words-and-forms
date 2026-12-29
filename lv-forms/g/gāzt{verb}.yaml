@@ -1,0 +1,244 @@
+entry: gāzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**gāžu**"
+          - gāzu
+          - gāzīšu
+      - id: second person singular
+        values:
+          - gāz
+          - gāzi
+          - gāzīsi
+      - id: third person singular
+        values:
+          - "**gāž**"
+          - gāza
+          - gāzīs
+      - id: first person plural
+        values:
+          - "**gāžam**"
+          - gāzām
+          - gāzīsim
+      - id: second person plural
+        values:
+          - "**gāžat**"
+          - gāzāt
+          - "gāzīsiet, gāzīsit"
+      - id: third person plural
+        values:
+          - "**gāž**"
+          - gāza
+          - gāzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu gāzis
+          - esmu gāzusi
+          - biju gāzis
+          - biju gāzusi
+          - būšu gāzis
+          - būšu gāzusi
+      - id: second person singular
+        values:
+          - esi gāzis
+          - esi gāzusi
+          - biji gāzis
+          - biji gāzusi
+          - būsi gāzis
+          - būsi gāzusi
+      - id: third person singular
+        values:
+          - ir gāzis
+          - ir gāzusi
+          - bija gāzis
+          - bija gāzusi
+          - būs gāzis
+          - būs gāzusi
+      - id: first person plural
+        values:
+          - esam gāzuši
+          - esam gāzušas
+          - bijām gāzuši
+          - bijām gāzušas
+          - būsim gāzuši
+          - būsim gāzušas
+      - id: second person plural
+        values:
+          - esat gāzuši
+          - esat gāzušas
+          - bijāt gāzuši
+          - bijāt gāzušas
+          - "būsiet gāzuši, būsit gāzuši"
+          - "būsiet gāzušas, būsit gāzušas"
+      - id: third person plural
+        values:
+          - ir gāzuši
+          - ir gāzušas
+          - bija gāzuši
+          - bija gāzušas
+          - būs gāzuši
+          - būs gāzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - gāz
+      - id: first person plural
+        values:
+          - gāzīsim
+      - id: second person plural
+        values:
+          - gāziet
+      - id: third person, singular and plural
+        values:
+          - "lai **gāž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**gāžot**"
+          - gāzīšot
+      - id: second person, singular and plural
+        values:
+          - "**gāžot**"
+          - gāzīšot
+      - id: third person, singular and plural
+        values:
+          - "**gāžot**"
+          - gāzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot gāzis
+          - esot gāzuši
+          - esot gāzusi
+          - esot gāzušas
+      - id: perfect future
+        values:
+          - būšot gāzis
+          - būšot gāzuši
+          - būšot gāzusi
+          - būšot gāzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gāztu
+          - gāztu
+          - gāztu
+          - gāztu
+      - id: past
+        values:
+          - būtu gāzis
+          - būtu gāzuši
+          - būtu gāzusi
+          - būtu gāzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāgāž**"
+      - id: past
+        values:
+          - "bija **jāgāž**"
+      - id: future
+        values:
+          - "būs **jāgāž**"
+      - id: reported
+        values:
+          - "esot **jāgāž**"
+      - id: conditional
+        values:
+          - "būtu **jāgāž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**gāžošs**"
+          - "**gāžoši**"
+          - "**gāžoša**"
+          - "**gāžošas**"
+      - id: partly declinable
+        values:
+          - gāzdams
+          - gāzdami
+          - gāzdama
+          - gāzdamas
+      - id: indeclinable -ot
+        values:
+          - "**gāžot**"
+          - "**gāžot**"
+          - "**gāžot**"
+          - "**gāžot**"
+      - id: indeclinable -am
+        values:
+          - "**gāžam**"
+          - "**gāžam**"
+          - "**gāžam**"
+          - "**gāžam**"
+      - id: past active
+        values:
+          - gāzis
+          - gāzuši
+          - gāzusi
+          - gāzušas
+      - id: present passive
+        values:
+          - "**gāžams**"
+          - "**gāžami**"
+          - "**gāžama**"
+          - "**gāžamas**"
+      - id: past passive
+        values:
+          - gāzts
+          - gāzti
+          - gāzta
+          - gāztas

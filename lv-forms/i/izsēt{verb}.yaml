@@ -1,0 +1,244 @@
+entry: izsēt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izsēju**"
+          - "**izsēju**"
+          - izsēšu
+      - id: second person singular
+        values:
+          - "**izsēj**"
+          - "**izsēji**"
+          - izsēsi
+      - id: third person singular
+        values:
+          - "**izsēj**"
+          - "**izsēja**"
+          - izsēs
+      - id: first person plural
+        values:
+          - "**izsējam**"
+          - "**izsējām**"
+          - izsēsim
+      - id: second person plural
+        values:
+          - "**izsējat**"
+          - "**izsējāt**"
+          - "izsēsiet, izsēsit"
+      - id: third person plural
+        values:
+          - "**izsēj**"
+          - "**izsēja**"
+          - izsēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izsējis**"
+          - "esmu **izsējusi**"
+          - "biju **izsējis**"
+          - "biju **izsējusi**"
+          - "būšu **izsējis**"
+          - "būšu **izsējusi**"
+      - id: second person singular
+        values:
+          - "esi **izsējis**"
+          - "esi **izsējusi**"
+          - "biji **izsējis**"
+          - "biji **izsējusi**"
+          - "būsi **izsējis**"
+          - "būsi **izsējusi**"
+      - id: third person singular
+        values:
+          - "ir **izsējis**"
+          - "ir **izsējusi**"
+          - "bija **izsējis**"
+          - "bija **izsējusi**"
+          - "būs **izsējis**"
+          - "būs **izsējusi**"
+      - id: first person plural
+        values:
+          - "esam **izsējuši**"
+          - "esam **izsējušas**"
+          - "bijām **izsējuši**"
+          - "bijām **izsējušas**"
+          - "būsim **izsējuši**"
+          - "būsim **izsējušas**"
+      - id: second person plural
+        values:
+          - "esat **izsējuši**"
+          - "esat **izsējušas**"
+          - "bijāt **izsējuši**"
+          - "bijāt **izsējušas**"
+          - "būsiet **izsējuši**, būsit **izsējuši**"
+          - "būsiet **izsējušas**, būsit **izsējušas**"
+      - id: third person plural
+        values:
+          - "ir **izsējuši**"
+          - "ir **izsējušas**"
+          - "bija **izsējuši**"
+          - "bija **izsējušas**"
+          - "būs **izsējuši**"
+          - "būs **izsējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izsēj**"
+      - id: first person plural
+        values:
+          - "izsēsim, **izsējam**"
+      - id: second person plural
+        values:
+          - "**izsējiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izsēj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izsējot**"
+          - izsēšot
+      - id: second person, singular and plural
+        values:
+          - "**izsējot**"
+          - izsēšot
+      - id: third person, singular and plural
+        values:
+          - "**izsējot**"
+          - izsēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izsējis**"
+          - "esot **izsējuši**"
+          - "esot **izsējusi**"
+          - "esot **izsējušas**"
+      - id: perfect future
+        values:
+          - "būšot **izsējis**"
+          - "būšot **izsējuši**"
+          - "būšot **izsējusi**"
+          - "būšot **izsējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izsētu
+          - izsētu
+          - izsētu
+          - izsētu
+      - id: past
+        values:
+          - "būtu **izsējis**"
+          - "būtu **izsējuši**"
+          - "būtu **izsējusi**"
+          - "būtu **izsējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizsēj**"
+      - id: past
+        values:
+          - "bija **jāizsēj**"
+      - id: future
+        values:
+          - "būs **jāizsēj**"
+      - id: reported
+        values:
+          - "esot **jāizsēj**"
+      - id: conditional
+        values:
+          - "būtu **jāizsēj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izsējošs**"
+          - "**izsējoši**"
+          - "**izsējoša**"
+          - "**izsējošas**"
+      - id: partly declinable
+        values:
+          - izsēdams
+          - izsēdami
+          - izsēdama
+          - izsēdamas
+      - id: indeclinable -ot
+        values:
+          - "**izsējot**"
+          - "**izsējot**"
+          - "**izsējot**"
+          - "**izsējot**"
+      - id: indeclinable -am
+        values:
+          - "**izsējam**"
+          - "**izsējam**"
+          - "**izsējam**"
+          - "**izsējam**"
+      - id: past active
+        values:
+          - "**izsējis**"
+          - "**izsējuši**"
+          - "**izsējusi**"
+          - "**izsējušas**"
+      - id: present passive
+        values:
+          - "**izsējams**"
+          - "**izsējami**"
+          - "**izsējama**"
+          - "**izsējamas**"
+      - id: past passive
+        values:
+          - izsēts
+          - izsēti
+          - izsēta
+          - izsētas

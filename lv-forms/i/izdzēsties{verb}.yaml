@@ -1,0 +1,244 @@
+entry: izdzēsties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izdzēšos**"
+          - izdzēsos
+          - izdzēsīšos
+      - id: second person singular
+        values:
+          - izdzēsies
+          - izdzēsies
+          - izdzēsīsies
+      - id: third person singular
+        values:
+          - "**izdzēšas**"
+          - izdzēsās
+          - izdzēsīsies
+      - id: first person plural
+        values:
+          - "**izdzēšamies**"
+          - izdzēsāmies
+          - izdzēsīsimies
+      - id: second person plural
+        values:
+          - "**izdzēšaties**"
+          - izdzēsāties
+          - "izdzēsīsieties, izdzēsīsities"
+      - id: third person plural
+        values:
+          - "**izdzēšas**"
+          - izdzēsās
+          - izdzēsīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izdzēsies
+          - esmu izdzēsusies
+          - biju izdzēsies
+          - biju izdzēsusies
+          - būšu izdzēsies
+          - būšu izdzēsusies
+      - id: second person singular
+        values:
+          - esi izdzēsies
+          - esi izdzēsusies
+          - biji izdzēsies
+          - biji izdzēsusies
+          - būsi izdzēsies
+          - būsi izdzēsusies
+      - id: third person singular
+        values:
+          - ir izdzēsies
+          - ir izdzēsusies
+          - bija izdzēsies
+          - bija izdzēsusies
+          - būs izdzēsies
+          - būs izdzēsusies
+      - id: first person plural
+        values:
+          - esam izdzēsušies
+          - esam izdzēsušās
+          - bijām izdzēsušies
+          - bijām izdzēsušās
+          - būsim izdzēsušies
+          - būsim izdzēsušās
+      - id: second person plural
+        values:
+          - esat izdzēsušies
+          - esat izdzēsušās
+          - bijāt izdzēsušies
+          - bijāt izdzēsušās
+          - "būsiet izdzēsušies, būsit izdzēsušies"
+          - "būsiet izdzēsušās, būsit izdzēsušās"
+      - id: third person plural
+        values:
+          - ir izdzēsušies
+          - ir izdzēsušās
+          - bija izdzēsušies
+          - bija izdzēsušās
+          - būs izdzēsušies
+          - būs izdzēsušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izdzēsies
+      - id: first person plural
+        values:
+          - "izdzēsīsimies, **izdzēšamies**"
+      - id: second person plural
+        values:
+          - izdzēsieties
+      - id: third person, singular and plural
+        values:
+          - "lai **izdzēšas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izdzēšoties**"
+          - izdzēsīšoties
+      - id: second person, singular and plural
+        values:
+          - "**izdzēšoties**"
+          - izdzēsīšoties
+      - id: third person, singular and plural
+        values:
+          - "**izdzēšoties**"
+          - izdzēsīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izdzēsies
+          - esot izdzēsušies
+          - esot izdzēsusies
+          - esot izdzēsušās
+      - id: perfect future
+        values:
+          - būšot izdzēsies
+          - būšot izdzēsušies
+          - būšot izdzēsusies
+          - būšot izdzēsušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izdzēstos
+          - izdzēstos
+          - izdzēstos
+          - izdzēstos
+      - id: past
+        values:
+          - būtu izdzēsies
+          - būtu izdzēsušies
+          - būtu izdzēsusies
+          - būtu izdzēsušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizdzēšas**"
+      - id: past
+        values:
+          - "bija **jāizdzēšas**"
+      - id: future
+        values:
+          - "būs **jāizdzēšas**"
+      - id: reported
+        values:
+          - "esot **jāizdzēšas**"
+      - id: conditional
+        values:
+          - "būtu **jāizdzēšas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izdzēšošies**"
+          - "**izdzēšošies**"
+          - "**izdzēšošās**"
+          - "**izdzēšošās**"
+      - id: partly declinable
+        values:
+          - "**izdzēzdamies**"
+          - "**izdzēzdamies**"
+          - "**izdzēzdamās**"
+          - "**izdzēzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**izdzēšoties**"
+          - "**izdzēšoties**"
+          - "**izdzēšoties**"
+          - "**izdzēšoties**"
+      - id: indeclinable -am
+        values:
+          - "**izdzēšamies**"
+          - "**izdzēšamies**"
+          - "**izdzēšamies**"
+          - "**izdzēšamies**"
+      - id: past active
+        values:
+          - izdzēsies
+          - izdzēsušies
+          - izdzēsusies
+          - izdzēsušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

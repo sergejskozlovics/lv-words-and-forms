@@ -1,0 +1,244 @@
+entry: pikot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pikoju
+          - pikoju
+          - pikošu
+      - id: second person singular
+        values:
+          - piko
+          - pikoji
+          - pikosi
+      - id: third person singular
+        values:
+          - piko
+          - pikoja
+          - pikos
+      - id: first person plural
+        values:
+          - pikojam
+          - pikojām
+          - pikosim
+      - id: second person plural
+        values:
+          - pikojat
+          - pikojāt
+          - "pikosiet, pikosit"
+      - id: third person plural
+        values:
+          - piko
+          - pikoja
+          - pikos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pikojis
+          - esmu pikojusi
+          - biju pikojis
+          - biju pikojusi
+          - būšu pikojis
+          - būšu pikojusi
+      - id: second person singular
+        values:
+          - esi pikojis
+          - esi pikojusi
+          - biji pikojis
+          - biji pikojusi
+          - būsi pikojis
+          - būsi pikojusi
+      - id: third person singular
+        values:
+          - ir pikojis
+          - ir pikojusi
+          - bija pikojis
+          - bija pikojusi
+          - būs pikojis
+          - būs pikojusi
+      - id: first person plural
+        values:
+          - esam pikojuši
+          - esam pikojušas
+          - bijām pikojuši
+          - bijām pikojušas
+          - būsim pikojuši
+          - būsim pikojušas
+      - id: second person plural
+        values:
+          - esat pikojuši
+          - esat pikojušas
+          - bijāt pikojuši
+          - bijāt pikojušas
+          - "būsiet pikojuši, būsit pikojuši"
+          - "būsiet pikojušas, būsit pikojušas"
+      - id: third person plural
+        values:
+          - ir pikojuši
+          - ir pikojušas
+          - bija pikojuši
+          - bija pikojušas
+          - būs pikojuši
+          - būs pikojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piko
+      - id: first person plural
+        values:
+          - "pikosim, pikojam"
+      - id: second person plural
+        values:
+          - pikojiet
+      - id: third person, singular and plural
+        values:
+          - lai piko
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pikojot
+          - pikošot
+      - id: second person, singular and plural
+        values:
+          - pikojot
+          - pikošot
+      - id: third person, singular and plural
+        values:
+          - pikojot
+          - pikošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pikojis
+          - esot pikojuši
+          - esot pikojusi
+          - esot pikojušas
+      - id: perfect future
+        values:
+          - būšot pikojis
+          - būšot pikojuši
+          - būšot pikojusi
+          - būšot pikojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pikotu
+          - pikotu
+          - pikotu
+          - pikotu
+      - id: past
+        values:
+          - būtu pikojis
+          - būtu pikojuši
+          - būtu pikojusi
+          - būtu pikojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiko
+      - id: past
+        values:
+          - bija jāpiko
+      - id: future
+        values:
+          - būs jāpiko
+      - id: reported
+        values:
+          - esot jāpiko
+      - id: conditional
+        values:
+          - būtu jāpiko
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pikojošs
+          - pikojoši
+          - pikojoša
+          - pikojošas
+      - id: partly declinable
+        values:
+          - pikodams
+          - pikodami
+          - pikodama
+          - pikodamas
+      - id: indeclinable -ot
+        values:
+          - pikojot
+          - pikojot
+          - pikojot
+          - pikojot
+      - id: indeclinable -am
+        values:
+          - pikojam
+          - pikojam
+          - pikojam
+          - pikojam
+      - id: past active
+        values:
+          - pikojis
+          - pikojuši
+          - pikojusi
+          - pikojušas
+      - id: present passive
+        values:
+          - pikojams
+          - pikojami
+          - pikojama
+          - pikojamas
+      - id: past passive
+        values:
+          - pikots
+          - pikoti
+          - pikota
+          - pikotas

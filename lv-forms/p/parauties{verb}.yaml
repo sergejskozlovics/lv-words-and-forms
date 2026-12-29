@@ -1,0 +1,244 @@
+entry: parauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - paraujos
+          - "**parāvos**"
+          - paraušos
+      - id: second person singular
+        values:
+          - paraujies
+          - "**parāvies**"
+          - parausies
+      - id: third person singular
+        values:
+          - paraujas
+          - "**parāvās**"
+          - parausies
+      - id: first person plural
+        values:
+          - paraujamies
+          - "**parāvāmies**"
+          - parausimies
+      - id: second person plural
+        values:
+          - paraujaties
+          - "**parāvāties**"
+          - "parausieties, parausities"
+      - id: third person plural
+        values:
+          - paraujas
+          - "**parāvās**"
+          - parausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **parāvies**"
+          - "esmu **parāvusies**"
+          - "biju **parāvies**"
+          - "biju **parāvusies**"
+          - "būšu **parāvies**"
+          - "būšu **parāvusies**"
+      - id: second person singular
+        values:
+          - "esi **parāvies**"
+          - "esi **parāvusies**"
+          - "biji **parāvies**"
+          - "biji **parāvusies**"
+          - "būsi **parāvies**"
+          - "būsi **parāvusies**"
+      - id: third person singular
+        values:
+          - "ir **parāvies**"
+          - "ir **parāvusies**"
+          - "bija **parāvies**"
+          - "bija **parāvusies**"
+          - "būs **parāvies**"
+          - "būs **parāvusies**"
+      - id: first person plural
+        values:
+          - "esam **parāvušies**"
+          - "esam **parāvušās**"
+          - "bijām **parāvušies**"
+          - "bijām **parāvušās**"
+          - "būsim **parāvušies**"
+          - "būsim **parāvušās**"
+      - id: second person plural
+        values:
+          - "esat **parāvušies**"
+          - "esat **parāvušās**"
+          - "bijāt **parāvušies**"
+          - "bijāt **parāvušās**"
+          - "būsiet **parāvušies**, būsit **parāvušies**"
+          - "būsiet **parāvušās**, būsit **parāvušās**"
+      - id: third person plural
+        values:
+          - "ir **parāvušies**"
+          - "ir **parāvušās**"
+          - "bija **parāvušies**"
+          - "bija **parāvušās**"
+          - "būs **parāvušies**"
+          - "būs **parāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - paraujies
+      - id: first person plural
+        values:
+          - "parausimies, paraujamies"
+      - id: second person plural
+        values:
+          - paraujieties
+      - id: third person, singular and plural
+        values:
+          - lai paraujas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - paraujoties
+          - paraušoties
+      - id: second person, singular and plural
+        values:
+          - paraujoties
+          - paraušoties
+      - id: third person, singular and plural
+        values:
+          - paraujoties
+          - paraušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **parāvies**"
+          - "esot **parāvušies**"
+          - "esot **parāvusies**"
+          - "esot **parāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **parāvies**"
+          - "būšot **parāvušies**"
+          - "būšot **parāvusies**"
+          - "būšot **parāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - parautos
+          - parautos
+          - parautos
+          - parautos
+      - id: past
+        values:
+          - "būtu **parāvies**"
+          - "būtu **parāvušies**"
+          - "būtu **parāvusies**"
+          - "būtu **parāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāparaujas
+      - id: past
+        values:
+          - bija jāparaujas
+      - id: future
+        values:
+          - būs jāparaujas
+      - id: reported
+        values:
+          - esot jāparaujas
+      - id: conditional
+        values:
+          - būtu jāparaujas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paraunošies**"
+          - "**paraunošies**"
+          - "**paraunošās**"
+          - "**paraunošās**"
+      - id: partly declinable
+        values:
+          - paraudamies
+          - paraudamies
+          - paraudamās
+          - paraudamās
+      - id: indeclinable -ot
+        values:
+          - paraujoties
+          - paraujoties
+          - paraujoties
+          - paraujoties
+      - id: indeclinable -am
+        values:
+          - paraujamies
+          - paraujamies
+          - paraujamies
+          - paraujamies
+      - id: past active
+        values:
+          - "**parāvies**"
+          - "**parāvušies**"
+          - "**parāvusies**"
+          - "**parāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

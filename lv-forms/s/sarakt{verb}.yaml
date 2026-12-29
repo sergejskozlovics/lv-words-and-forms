@@ -1,0 +1,244 @@
+entry: sarakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saroku**"
+          - saraku
+          - sarakšu
+      - id: second person singular
+        values:
+          - "**saroc**"
+          - saraki
+          - saraksi
+      - id: third person singular
+        values:
+          - "**sarok**"
+          - saraka
+          - saraks
+      - id: first person plural
+        values:
+          - "**sarokam**"
+          - sarakām
+          - saraksim
+      - id: second person plural
+        values:
+          - "**sarokat**"
+          - sarakāt
+          - "saraksiet, saraksit"
+      - id: third person plural
+        values:
+          - "**sarok**"
+          - saraka
+          - saraks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saracis**"
+          - esmu sarakusi
+          - "biju **saracis**"
+          - biju sarakusi
+          - "būšu **saracis**"
+          - būšu sarakusi
+      - id: second person singular
+        values:
+          - "esi **saracis**"
+          - esi sarakusi
+          - "biji **saracis**"
+          - biji sarakusi
+          - "būsi **saracis**"
+          - būsi sarakusi
+      - id: third person singular
+        values:
+          - "ir **saracis**"
+          - ir sarakusi
+          - "bija **saracis**"
+          - bija sarakusi
+          - "būs **saracis**"
+          - būs sarakusi
+      - id: first person plural
+        values:
+          - esam sarakuši
+          - esam sarakušas
+          - bijām sarakuši
+          - bijām sarakušas
+          - būsim sarakuši
+          - būsim sarakušas
+      - id: second person plural
+        values:
+          - esat sarakuši
+          - esat sarakušas
+          - bijāt sarakuši
+          - bijāt sarakušas
+          - "būsiet sarakuši, būsit sarakuši"
+          - "būsiet sarakušas, būsit sarakušas"
+      - id: third person plural
+        values:
+          - ir sarakuši
+          - ir sarakušas
+          - bija sarakuši
+          - bija sarakušas
+          - būs sarakuši
+          - būs sarakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saroc**"
+      - id: first person plural
+        values:
+          - saraksim
+      - id: second person plural
+        values:
+          - "**sarociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sarok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sarokot**"
+          - sarakšot
+      - id: second person, singular and plural
+        values:
+          - "**sarokot**"
+          - sarakšot
+      - id: third person, singular and plural
+        values:
+          - "**sarokot**"
+          - sarakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saracis**"
+          - esot sarakuši
+          - esot sarakusi
+          - esot sarakušas
+      - id: perfect future
+        values:
+          - "būšot **saracis**"
+          - būšot sarakuši
+          - būšot sarakusi
+          - būšot sarakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saraktu
+          - saraktu
+          - saraktu
+          - saraktu
+      - id: past
+        values:
+          - "būtu **saracis**"
+          - būtu sarakuši
+          - būtu sarakusi
+          - būtu sarakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsarok**"
+      - id: past
+        values:
+          - "bija **jāsarok**"
+      - id: future
+        values:
+          - "būs **jāsarok**"
+      - id: reported
+        values:
+          - "esot **jāsarok**"
+      - id: conditional
+        values:
+          - "būtu **jāsarok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sarokošs**"
+          - "**sarokoši**"
+          - "**sarokoša**"
+          - "**sarokošas**"
+      - id: partly declinable
+        values:
+          - sarakdams
+          - sarakdami
+          - sarakdama
+          - sarakdamas
+      - id: indeclinable -ot
+        values:
+          - "**sarokot**"
+          - "**sarokot**"
+          - "**sarokot**"
+          - "**sarokot**"
+      - id: indeclinable -am
+        values:
+          - "**sarokam**"
+          - "**sarokam**"
+          - "**sarokam**"
+          - "**sarokam**"
+      - id: past active
+        values:
+          - "**saracis**"
+          - sarakuši
+          - sarakusi
+          - sarakušas
+      - id: present passive
+        values:
+          - "**sarokams**"
+          - "**sarokami**"
+          - "**sarokama**"
+          - "**sarokamas**"
+      - id: past passive
+        values:
+          - sarakts
+          - sarakti
+          - sarakta
+          - saraktas

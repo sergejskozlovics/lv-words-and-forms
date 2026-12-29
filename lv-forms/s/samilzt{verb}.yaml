@@ -1,0 +1,244 @@
+entry: samilzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**samilstu**"
+          - samilzu
+          - samilzīšu
+      - id: second person singular
+        values:
+          - "**samilsti**"
+          - samilzi
+          - samilzīsi
+      - id: third person singular
+        values:
+          - "**samilst**"
+          - samilza
+          - samilzīs
+      - id: first person plural
+        values:
+          - "**samilstam**"
+          - samilzām
+          - samilzīsim
+      - id: second person plural
+        values:
+          - "**samilstat**"
+          - samilzāt
+          - "samilzīsiet, samilzīsit"
+      - id: third person plural
+        values:
+          - "**samilst**"
+          - samilza
+          - samilzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu samilzis
+          - esmu samilzusi
+          - biju samilzis
+          - biju samilzusi
+          - būšu samilzis
+          - būšu samilzusi
+      - id: second person singular
+        values:
+          - esi samilzis
+          - esi samilzusi
+          - biji samilzis
+          - biji samilzusi
+          - būsi samilzis
+          - būsi samilzusi
+      - id: third person singular
+        values:
+          - ir samilzis
+          - ir samilzusi
+          - bija samilzis
+          - bija samilzusi
+          - būs samilzis
+          - būs samilzusi
+      - id: first person plural
+        values:
+          - esam samilzuši
+          - esam samilzušas
+          - bijām samilzuši
+          - bijām samilzušas
+          - būsim samilzuši
+          - būsim samilzušas
+      - id: second person plural
+        values:
+          - esat samilzuši
+          - esat samilzušas
+          - bijāt samilzuši
+          - bijāt samilzušas
+          - "būsiet samilzuši, būsit samilzuši"
+          - "būsiet samilzušas, būsit samilzušas"
+      - id: third person plural
+        values:
+          - ir samilzuši
+          - ir samilzušas
+          - bija samilzuši
+          - bija samilzušas
+          - būs samilzuši
+          - būs samilzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**samilsti**"
+      - id: first person plural
+        values:
+          - "samilzīsim, **samilstam**"
+      - id: second person plural
+        values:
+          - "**samilstiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **samilst**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**samilstot**"
+          - samilzīšot
+      - id: second person, singular and plural
+        values:
+          - "**samilstot**"
+          - samilzīšot
+      - id: third person, singular and plural
+        values:
+          - "**samilstot**"
+          - samilzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot samilzis
+          - esot samilzuši
+          - esot samilzusi
+          - esot samilzušas
+      - id: perfect future
+        values:
+          - būšot samilzis
+          - būšot samilzuši
+          - būšot samilzusi
+          - būšot samilzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - samilztu
+          - samilztu
+          - samilztu
+          - samilztu
+      - id: past
+        values:
+          - būtu samilzis
+          - būtu samilzuši
+          - būtu samilzusi
+          - būtu samilzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsamilst**"
+      - id: past
+        values:
+          - "bija **jāsamilst**"
+      - id: future
+        values:
+          - "būs **jāsamilst**"
+      - id: reported
+        values:
+          - "esot **jāsamilst**"
+      - id: conditional
+        values:
+          - "būtu **jāsamilst**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**samilstošs**"
+          - "**samilstoši**"
+          - "**samilstoša**"
+          - "**samilstošas**"
+      - id: partly declinable
+        values:
+          - samilzdams
+          - samilzdami
+          - samilzdama
+          - samilzdamas
+      - id: indeclinable -ot
+        values:
+          - "**samilstot**"
+          - "**samilstot**"
+          - "**samilstot**"
+          - "**samilstot**"
+      - id: indeclinable -am
+        values:
+          - "**samilstam**"
+          - "**samilstam**"
+          - "**samilstam**"
+          - "**samilstam**"
+      - id: past active
+        values:
+          - samilzis
+          - samilzuši
+          - samilzusi
+          - samilzušas
+      - id: present passive
+        values:
+          - "**samilstams**"
+          - "**samilstami**"
+          - "**samilstama**"
+          - "**samilstamas**"
+      - id: past passive
+        values:
+          - samilzts
+          - samilzti
+          - samilzta
+          - samilztas

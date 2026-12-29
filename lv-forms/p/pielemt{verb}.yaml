@@ -1,0 +1,244 @@
+entry: pielemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pielemju
+          - "**pielēmu**"
+          - pielemšu
+      - id: second person singular
+        values:
+          - pielem
+          - "**pielēmi**"
+          - pielemsi
+      - id: third person singular
+        values:
+          - pielemj
+          - "**pielēma**"
+          - pielems
+      - id: first person plural
+        values:
+          - pielemjam
+          - "**pielēmām**"
+          - pielemsim
+      - id: second person plural
+        values:
+          - pielemjat
+          - "**pielēmāt**"
+          - "pielemsiet, pielemsit"
+      - id: third person plural
+        values:
+          - pielemj
+          - "**pielēma**"
+          - pielems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pielēmis**"
+          - "esmu **pielēmusi**"
+          - "biju **pielēmis**"
+          - "biju **pielēmusi**"
+          - "būšu **pielēmis**"
+          - "būšu **pielēmusi**"
+      - id: second person singular
+        values:
+          - "esi **pielēmis**"
+          - "esi **pielēmusi**"
+          - "biji **pielēmis**"
+          - "biji **pielēmusi**"
+          - "būsi **pielēmis**"
+          - "būsi **pielēmusi**"
+      - id: third person singular
+        values:
+          - "ir **pielēmis**"
+          - "ir **pielēmusi**"
+          - "bija **pielēmis**"
+          - "bija **pielēmusi**"
+          - "būs **pielēmis**"
+          - "būs **pielēmusi**"
+      - id: first person plural
+        values:
+          - "esam **pielēmuši**"
+          - "esam **pielēmušas**"
+          - "bijām **pielēmuši**"
+          - "bijām **pielēmušas**"
+          - "būsim **pielēmuši**"
+          - "būsim **pielēmušas**"
+      - id: second person plural
+        values:
+          - "esat **pielēmuši**"
+          - "esat **pielēmušas**"
+          - "bijāt **pielēmuši**"
+          - "bijāt **pielēmušas**"
+          - "būsiet **pielēmuši**, būsit **pielēmuši**"
+          - "būsiet **pielēmušas**, būsit **pielēmušas**"
+      - id: third person plural
+        values:
+          - "ir **pielēmuši**"
+          - "ir **pielēmušas**"
+          - "bija **pielēmuši**"
+          - "bija **pielēmušas**"
+          - "būs **pielēmuši**"
+          - "būs **pielēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pielem
+      - id: first person plural
+        values:
+          - "pielemsim, pielemjam"
+      - id: second person plural
+        values:
+          - pielemiet
+      - id: third person, singular and plural
+        values:
+          - lai pielemj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pielemjot
+          - pielemšot
+      - id: second person, singular and plural
+        values:
+          - pielemjot
+          - pielemšot
+      - id: third person, singular and plural
+        values:
+          - pielemjot
+          - pielemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pielēmis**"
+          - "esot **pielēmuši**"
+          - "esot **pielēmusi**"
+          - "esot **pielēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **pielēmis**"
+          - "būšot **pielēmuši**"
+          - "būšot **pielēmusi**"
+          - "būšot **pielēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pielemtu
+          - pielemtu
+          - pielemtu
+          - pielemtu
+      - id: past
+        values:
+          - "būtu **pielēmis**"
+          - "būtu **pielēmuši**"
+          - "būtu **pielēmusi**"
+          - "būtu **pielēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpielemj
+      - id: past
+        values:
+          - bija jāpielemj
+      - id: future
+        values:
+          - būs jāpielemj
+      - id: reported
+        values:
+          - esot jāpielemj
+      - id: conditional
+        values:
+          - būtu jāpielemj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pielemjošs
+          - pielemjoši
+          - pielemjoša
+          - pielemjošas
+      - id: partly declinable
+        values:
+          - pielemdams
+          - pielemdami
+          - pielemdama
+          - pielemdamas
+      - id: indeclinable -ot
+        values:
+          - pielemjot
+          - pielemjot
+          - pielemjot
+          - pielemjot
+      - id: indeclinable -am
+        values:
+          - pielemjam
+          - pielemjam
+          - pielemjam
+          - pielemjam
+      - id: past active
+        values:
+          - "**pielēmis**"
+          - "**pielēmuši**"
+          - "**pielēmusi**"
+          - "**pielēmušas**"
+      - id: present passive
+        values:
+          - pielemjams
+          - pielemjami
+          - pielemjama
+          - pielemjamas
+      - id: past passive
+        values:
+          - pielemts
+          - pielemti
+          - pielemta
+          - pielemtas

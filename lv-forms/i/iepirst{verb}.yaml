@@ -1,0 +1,244 @@
+entry: iepirst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iepiržu**"
+          - "**iepirdu**"
+          - "**iepirdīšu**"
+      - id: second person singular
+        values:
+          - "**iepird**"
+          - "**iepirdi**"
+          - "**iepirdīsi**"
+      - id: third person singular
+        values:
+          - "**iepirž**"
+          - "**iepirda**"
+          - "**iepirdīs**"
+      - id: first person plural
+        values:
+          - "**iepiržam**"
+          - "**iepirdām**"
+          - "**iepirdīsim**"
+      - id: second person plural
+        values:
+          - "**iepiržat**"
+          - "**iepirdāt**"
+          - "**iepirdīsiet**, **iepirdīsit**"
+      - id: third person plural
+        values:
+          - "**iepirž**"
+          - "**iepirda**"
+          - "**iepirdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iepirdis**"
+          - "esmu **iepirdusi**"
+          - "biju **iepirdis**"
+          - "biju **iepirdusi**"
+          - "būšu **iepirdis**"
+          - "būšu **iepirdusi**"
+      - id: second person singular
+        values:
+          - "esi **iepirdis**"
+          - "esi **iepirdusi**"
+          - "biji **iepirdis**"
+          - "biji **iepirdusi**"
+          - "būsi **iepirdis**"
+          - "būsi **iepirdusi**"
+      - id: third person singular
+        values:
+          - "ir **iepirdis**"
+          - "ir **iepirdusi**"
+          - "bija **iepirdis**"
+          - "bija **iepirdusi**"
+          - "būs **iepirdis**"
+          - "būs **iepirdusi**"
+      - id: first person plural
+        values:
+          - "esam **iepirduši**"
+          - "esam **iepirdušas**"
+          - "bijām **iepirduši**"
+          - "bijām **iepirdušas**"
+          - "būsim **iepirduši**"
+          - "būsim **iepirdušas**"
+      - id: second person plural
+        values:
+          - "esat **iepirduši**"
+          - "esat **iepirdušas**"
+          - "bijāt **iepirduši**"
+          - "bijāt **iepirdušas**"
+          - "būsiet **iepirduši**, būsit **iepirduši**"
+          - "būsiet **iepirdušas**, būsit **iepirdušas**"
+      - id: third person plural
+        values:
+          - "ir **iepirduši**"
+          - "ir **iepirdušas**"
+          - "bija **iepirduši**"
+          - "bija **iepirdušas**"
+          - "būs **iepirduši**"
+          - "būs **iepirdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iepird**"
+      - id: first person plural
+        values:
+          - "**iepirdīsim**, **iepiržam**"
+      - id: second person plural
+        values:
+          - "**iepirdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iepirž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iepiržot**"
+          - "**iepirdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**iepiržot**"
+          - "**iepirdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**iepiržot**"
+          - "**iepirdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iepirdis**"
+          - "esot **iepirduši**"
+          - "esot **iepirdusi**"
+          - "esot **iepirdušas**"
+      - id: perfect future
+        values:
+          - "būšot **iepirdis**"
+          - "būšot **iepirduši**"
+          - "būšot **iepirdusi**"
+          - "būšot **iepirdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iepirstu
+          - iepirstu
+          - iepirstu
+          - iepirstu
+      - id: past
+        values:
+          - "būtu **iepirdis**"
+          - "būtu **iepirduši**"
+          - "būtu **iepirdusi**"
+          - "būtu **iepirdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiepirž**"
+      - id: past
+        values:
+          - "bija **jāiepirž**"
+      - id: future
+        values:
+          - "būs **jāiepirž**"
+      - id: reported
+        values:
+          - "esot **jāiepirž**"
+      - id: conditional
+        values:
+          - "būtu **jāiepirž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iepiržošs**"
+          - "**iepiržoši**"
+          - "**iepiržoša**"
+          - "**iepiržošas**"
+      - id: partly declinable
+        values:
+          - "**iepirzdams**"
+          - "**iepirzdami**"
+          - "**iepirzdama**"
+          - "**iepirzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**iepiržot**"
+          - "**iepiržot**"
+          - "**iepiržot**"
+          - "**iepiržot**"
+      - id: indeclinable -am
+        values:
+          - "**iepiržam**"
+          - "**iepiržam**"
+          - "**iepiržam**"
+          - "**iepiržam**"
+      - id: past active
+        values:
+          - "**iepirdis**"
+          - "**iepirduši**"
+          - "**iepirdusi**"
+          - "**iepirdušas**"
+      - id: present passive
+        values:
+          - "**iepiržams**"
+          - "**iepiržami**"
+          - "**iepiržama**"
+          - "**iepiržamas**"
+      - id: past passive
+        values:
+          - iepirsts
+          - iepirsti
+          - iepirsta
+          - iepirstas

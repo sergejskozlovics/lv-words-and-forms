@@ -1,0 +1,244 @@
+entry: aut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aunu**, auju"
+          - "**āvu**"
+          - aušu
+      - id: second person singular
+        values:
+          - "**aun**, auj"
+          - "**āvi**"
+          - ausi
+      - id: third person singular
+        values:
+          - "**aun**, auj"
+          - "**āva**"
+          - aus
+      - id: first person plural
+        values:
+          - "**aunam**, aujam"
+          - "**āvām**"
+          - ausim
+      - id: second person plural
+        values:
+          - "**aunat**, aujat"
+          - "**āvāt**"
+          - "ausiet, ausit"
+      - id: third person plural
+        values:
+          - "**aun**, auj"
+          - "**āva**"
+          - aus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **āvis**"
+          - "esmu **āvusi**"
+          - "biju **āvis**"
+          - "biju **āvusi**"
+          - "būšu **āvis**"
+          - "būšu **āvusi**"
+      - id: second person singular
+        values:
+          - "esi **āvis**"
+          - "esi **āvusi**"
+          - "biji **āvis**"
+          - "biji **āvusi**"
+          - "būsi **āvis**"
+          - "būsi **āvusi**"
+      - id: third person singular
+        values:
+          - "ir **āvis**"
+          - "ir **āvusi**"
+          - "bija **āvis**"
+          - "bija **āvusi**"
+          - "būs **āvis**"
+          - "būs **āvusi**"
+      - id: first person plural
+        values:
+          - "esam **āvuši**"
+          - "esam **āvušas**"
+          - "bijām **āvuši**"
+          - "bijām **āvušas**"
+          - "būsim **āvuši**"
+          - "būsim **āvušas**"
+      - id: second person plural
+        values:
+          - "esat **āvuši**"
+          - "esat **āvušas**"
+          - "bijāt **āvuši**"
+          - "bijāt **āvušas**"
+          - "būsiet **āvuši**, būsit **āvuši**"
+          - "būsiet **āvušas**, būsit **āvušas**"
+      - id: third person plural
+        values:
+          - "ir **āvuši**"
+          - "ir **āvušas**"
+          - "bija **āvuši**"
+          - "bija **āvušas**"
+          - "būs **āvuši**"
+          - "būs **āvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aun**, auj"
+      - id: first person plural
+        values:
+          - ausim
+      - id: second person plural
+        values:
+          - "**auniet**, aujiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **aun**, lai auj"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aunot**, aujot"
+          - aušot
+      - id: second person, singular and plural
+        values:
+          - "**aunot**, aujot"
+          - aušot
+      - id: third person, singular and plural
+        values:
+          - "**aunot**, aujot"
+          - aušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **āvis**"
+          - "esot **āvuši**"
+          - "esot **āvusi**"
+          - "esot **āvušas**"
+      - id: perfect future
+        values:
+          - "būšot **āvis**"
+          - "būšot **āvuši**"
+          - "būšot **āvusi**"
+          - "būšot **āvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - autu
+          - autu
+          - autu
+          - autu
+      - id: past
+        values:
+          - "būtu **āvis**"
+          - "būtu **āvuši**"
+          - "būtu **āvusi**"
+          - "būtu **āvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaun**, jāauj"
+      - id: past
+        values:
+          - "bija **jāaun**, bija jāauj"
+      - id: future
+        values:
+          - "būs **jāaun**, būs jāauj"
+      - id: reported
+        values:
+          - "esot **jāaun**, esot jāauj"
+      - id: conditional
+        values:
+          - "būtu **jāaun**, būtu jāauj"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aunošs**, aujošs"
+          - "**aunoši**, aujoši"
+          - "**aunoša**, aujoša"
+          - "**aunošas**, aujošas"
+      - id: partly declinable
+        values:
+          - audams
+          - audami
+          - audama
+          - audamas
+      - id: indeclinable -ot
+        values:
+          - "**aunot**, aujot"
+          - "**aunot**, aujot"
+          - "**aunot**, aujot"
+          - "**aunot**, aujot"
+      - id: indeclinable -am
+        values:
+          - "**aunam**, aujam"
+          - "**aunam**, aujam"
+          - "**aunam**, aujam"
+          - "**aunam**, aujam"
+      - id: past active
+        values:
+          - "**āvis**"
+          - "**āvuši**"
+          - "**āvusi**"
+          - "**āvušas**"
+      - id: present passive
+        values:
+          - "**aunams**, aujams"
+          - "**aunami**, aujami"
+          - "**aunama**, aujama"
+          - "**aunamas**, aujamas"
+      - id: past passive
+        values:
+          - auts
+          - auti
+          - auta
+          - autas

@@ -1,0 +1,244 @@
+entry: izstumt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izstumju
+          - "**izstūmu**"
+          - izstumšu
+      - id: second person singular
+        values:
+          - izstum
+          - "**izstūmi**"
+          - izstumsi
+      - id: third person singular
+        values:
+          - izstumj
+          - "**izstūma**"
+          - izstums
+      - id: first person plural
+        values:
+          - izstumjam
+          - "**izstūmām**"
+          - izstumsim
+      - id: second person plural
+        values:
+          - izstumjat
+          - "**izstūmāt**"
+          - "izstumsiet, izstumsit"
+      - id: third person plural
+        values:
+          - izstumj
+          - "**izstūma**"
+          - izstums
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izstūmis**"
+          - "esmu **izstūmusi**"
+          - "biju **izstūmis**"
+          - "biju **izstūmusi**"
+          - "būšu **izstūmis**"
+          - "būšu **izstūmusi**"
+      - id: second person singular
+        values:
+          - "esi **izstūmis**"
+          - "esi **izstūmusi**"
+          - "biji **izstūmis**"
+          - "biji **izstūmusi**"
+          - "būsi **izstūmis**"
+          - "būsi **izstūmusi**"
+      - id: third person singular
+        values:
+          - "ir **izstūmis**"
+          - "ir **izstūmusi**"
+          - "bija **izstūmis**"
+          - "bija **izstūmusi**"
+          - "būs **izstūmis**"
+          - "būs **izstūmusi**"
+      - id: first person plural
+        values:
+          - "esam **izstūmuši**"
+          - "esam **izstūmušas**"
+          - "bijām **izstūmuši**"
+          - "bijām **izstūmušas**"
+          - "būsim **izstūmuši**"
+          - "būsim **izstūmušas**"
+      - id: second person plural
+        values:
+          - "esat **izstūmuši**"
+          - "esat **izstūmušas**"
+          - "bijāt **izstūmuši**"
+          - "bijāt **izstūmušas**"
+          - "būsiet **izstūmuši**, būsit **izstūmuši**"
+          - "būsiet **izstūmušas**, būsit **izstūmušas**"
+      - id: third person plural
+        values:
+          - "ir **izstūmuši**"
+          - "ir **izstūmušas**"
+          - "bija **izstūmuši**"
+          - "bija **izstūmušas**"
+          - "būs **izstūmuši**"
+          - "būs **izstūmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izstum
+      - id: first person plural
+        values:
+          - "izstumsim, izstumjam"
+      - id: second person plural
+        values:
+          - izstumiet
+      - id: third person, singular and plural
+        values:
+          - lai izstumj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izstumjot
+          - izstumšot
+      - id: second person, singular and plural
+        values:
+          - izstumjot
+          - izstumšot
+      - id: third person, singular and plural
+        values:
+          - izstumjot
+          - izstumšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izstūmis**"
+          - "esot **izstūmuši**"
+          - "esot **izstūmusi**"
+          - "esot **izstūmušas**"
+      - id: perfect future
+        values:
+          - "būšot **izstūmis**"
+          - "būšot **izstūmuši**"
+          - "būšot **izstūmusi**"
+          - "būšot **izstūmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izstumtu
+          - izstumtu
+          - izstumtu
+          - izstumtu
+      - id: past
+        values:
+          - "būtu **izstūmis**"
+          - "būtu **izstūmuši**"
+          - "būtu **izstūmusi**"
+          - "būtu **izstūmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizstumj
+      - id: past
+        values:
+          - bija jāizstumj
+      - id: future
+        values:
+          - būs jāizstumj
+      - id: reported
+        values:
+          - esot jāizstumj
+      - id: conditional
+        values:
+          - būtu jāizstumj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izstumjošs
+          - izstumjoši
+          - izstumjoša
+          - izstumjošas
+      - id: partly declinable
+        values:
+          - izstumdams
+          - izstumdami
+          - izstumdama
+          - izstumdamas
+      - id: indeclinable -ot
+        values:
+          - izstumjot
+          - izstumjot
+          - izstumjot
+          - izstumjot
+      - id: indeclinable -am
+        values:
+          - izstumjam
+          - izstumjam
+          - izstumjam
+          - izstumjam
+      - id: past active
+        values:
+          - "**izstūmis**"
+          - "**izstūmuši**"
+          - "**izstūmusi**"
+          - "**izstūmušas**"
+      - id: present passive
+        values:
+          - izstumjams
+          - izstumjami
+          - izstumjama
+          - izstumjamas
+      - id: past passive
+        values:
+          - izstumts
+          - izstumti
+          - izstumta
+          - izstumtas

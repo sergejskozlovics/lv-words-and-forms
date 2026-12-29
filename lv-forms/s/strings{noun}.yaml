@@ -1,0 +1,39 @@
+entry: strings
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - strings
+          - stringi
+      - id: genitive
+        values:
+          - stringa
+          - stringu
+      - id: dative
+        values:
+          - stringam
+          - stringiem
+      - id: accusative
+        values:
+          - stringu
+          - stringus
+      - id: instrumental
+        values:
+          - ar stringu
+          - ar stringiem
+      - id: locative
+        values:
+          - stringā
+          - stringos
+      - id: vocative
+        values:
+          - "strings, string"
+          - stringi

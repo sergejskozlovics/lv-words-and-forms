@@ -1,0 +1,244 @@
+entry: žūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - žūstu
+          - "**žuvu**"
+          - žūšu
+      - id: second person singular
+        values:
+          - žūsti
+          - "**žuvi**"
+          - žūsi
+      - id: third person singular
+        values:
+          - žūst
+          - "**žuva**"
+          - žūs
+      - id: first person plural
+        values:
+          - žūstam
+          - "**žuvām**"
+          - žūsim
+      - id: second person plural
+        values:
+          - žūstat
+          - "**žuvāt**"
+          - "žūsiet, žūsit"
+      - id: third person plural
+        values:
+          - žūst
+          - "**žuva**"
+          - žūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **žuvis**"
+          - "esmu **žuvusi**"
+          - "biju **žuvis**"
+          - "biju **žuvusi**"
+          - "būšu **žuvis**"
+          - "būšu **žuvusi**"
+      - id: second person singular
+        values:
+          - "esi **žuvis**"
+          - "esi **žuvusi**"
+          - "biji **žuvis**"
+          - "biji **žuvusi**"
+          - "būsi **žuvis**"
+          - "būsi **žuvusi**"
+      - id: third person singular
+        values:
+          - "ir **žuvis**"
+          - "ir **žuvusi**"
+          - "bija **žuvis**"
+          - "bija **žuvusi**"
+          - "būs **žuvis**"
+          - "būs **žuvusi**"
+      - id: first person plural
+        values:
+          - "esam **žuvuši**"
+          - "esam **žuvušas**"
+          - "bijām **žuvuši**"
+          - "bijām **žuvušas**"
+          - "būsim **žuvuši**"
+          - "būsim **žuvušas**"
+      - id: second person plural
+        values:
+          - "esat **žuvuši**"
+          - "esat **žuvušas**"
+          - "bijāt **žuvuši**"
+          - "bijāt **žuvušas**"
+          - "būsiet **žuvuši**, būsit **žuvuši**"
+          - "būsiet **žuvušas**, būsit **žuvušas**"
+      - id: third person plural
+        values:
+          - "ir **žuvuši**"
+          - "ir **žuvušas**"
+          - "bija **žuvuši**"
+          - "bija **žuvušas**"
+          - "būs **žuvuši**"
+          - "būs **žuvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - žūsti
+      - id: first person plural
+        values:
+          - "žūsim, žūstam"
+      - id: second person plural
+        values:
+          - žūstiet
+      - id: third person, singular and plural
+        values:
+          - lai žūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - žūstot
+          - žūšot
+      - id: second person, singular and plural
+        values:
+          - žūstot
+          - žūšot
+      - id: third person, singular and plural
+        values:
+          - žūstot
+          - žūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **žuvis**"
+          - "esot **žuvuši**"
+          - "esot **žuvusi**"
+          - "esot **žuvušas**"
+      - id: perfect future
+        values:
+          - "būšot **žuvis**"
+          - "būšot **žuvuši**"
+          - "būšot **žuvusi**"
+          - "būšot **žuvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - žūtu
+          - žūtu
+          - žūtu
+          - žūtu
+      - id: past
+        values:
+          - "būtu **žuvis**"
+          - "būtu **žuvuši**"
+          - "būtu **žuvusi**"
+          - "būtu **žuvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāžūst
+      - id: past
+        values:
+          - bija jāžūst
+      - id: future
+        values:
+          - būs jāžūst
+      - id: reported
+        values:
+          - esot jāžūst
+      - id: conditional
+        values:
+          - būtu jāžūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - žūstošs
+          - žūstoši
+          - žūstoša
+          - žūstošas
+      - id: partly declinable
+        values:
+          - žūdams
+          - žūdami
+          - žūdama
+          - žūdamas
+      - id: indeclinable -ot
+        values:
+          - žūstot
+          - žūstot
+          - žūstot
+          - žūstot
+      - id: indeclinable -am
+        values:
+          - žūstam
+          - žūstam
+          - žūstam
+          - žūstam
+      - id: past active
+        values:
+          - "**žuvis**"
+          - "**žuvuši**"
+          - "**žuvusi**"
+          - "**žuvušas**"
+      - id: present passive
+        values:
+          - žūstams
+          - žūstami
+          - žūstama
+          - žūstamas
+      - id: past passive
+        values:
+          - žūts
+          - žūti
+          - žūta
+          - žūtas

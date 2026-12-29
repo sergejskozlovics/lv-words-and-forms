@@ -1,0 +1,244 @@
+entry: patverties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - patveros
+          - "**patvēros**"
+          - patveršos
+      - id: second person singular
+        values:
+          - patveries
+          - "**patvēries**"
+          - patversies
+      - id: third person singular
+        values:
+          - patveras
+          - "**patvērās**"
+          - patversies
+      - id: first person plural
+        values:
+          - patveramies
+          - "**patvērāmies**"
+          - patversimies
+      - id: second person plural
+        values:
+          - patveraties
+          - "**patvērāties**"
+          - "patversieties, patversities"
+      - id: third person plural
+        values:
+          - patveras
+          - "**patvērās**"
+          - patversies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **patvēries**"
+          - "esmu **patvērusies**"
+          - "biju **patvēries**"
+          - "biju **patvērusies**"
+          - "būšu **patvēries**"
+          - "būšu **patvērusies**"
+      - id: second person singular
+        values:
+          - "esi **patvēries**"
+          - "esi **patvērusies**"
+          - "biji **patvēries**"
+          - "biji **patvērusies**"
+          - "būsi **patvēries**"
+          - "būsi **patvērusies**"
+      - id: third person singular
+        values:
+          - "ir **patvēries**"
+          - "ir **patvērusies**"
+          - "bija **patvēries**"
+          - "bija **patvērusies**"
+          - "būs **patvēries**"
+          - "būs **patvērusies**"
+      - id: first person plural
+        values:
+          - "esam **patvērušies**"
+          - "esam **patvērušās**"
+          - "bijām **patvērušies**"
+          - "bijām **patvērušās**"
+          - "būsim **patvērušies**"
+          - "būsim **patvērušās**"
+      - id: second person plural
+        values:
+          - "esat **patvērušies**"
+          - "esat **patvērušās**"
+          - "bijāt **patvērušies**"
+          - "bijāt **patvērušās**"
+          - "būsiet **patvērušies**, būsit **patvērušies**"
+          - "būsiet **patvērušās**, būsit **patvērušās**"
+      - id: third person plural
+        values:
+          - "ir **patvērušies**"
+          - "ir **patvērušās**"
+          - "bija **patvērušies**"
+          - "bija **patvērušās**"
+          - "būs **patvērušies**"
+          - "būs **patvērušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - patveries
+      - id: first person plural
+        values:
+          - "patversimies, patveramies"
+      - id: second person plural
+        values:
+          - patverieties
+      - id: third person, singular and plural
+        values:
+          - lai patveras
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - patveroties
+          - patveršoties
+      - id: second person, singular and plural
+        values:
+          - patveroties
+          - patveršoties
+      - id: third person, singular and plural
+        values:
+          - patveroties
+          - patveršoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **patvēries**"
+          - "esot **patvērušies**"
+          - "esot **patvērusies**"
+          - "esot **patvērušās**"
+      - id: perfect future
+        values:
+          - "būšot **patvēries**"
+          - "būšot **patvērušies**"
+          - "būšot **patvērusies**"
+          - "būšot **patvērušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - patvertos
+          - patvertos
+          - patvertos
+          - patvertos
+      - id: past
+        values:
+          - "būtu **patvēries**"
+          - "būtu **patvērušies**"
+          - "būtu **patvērusies**"
+          - "būtu **patvērušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpatveras
+      - id: past
+        values:
+          - bija jāpatveras
+      - id: future
+        values:
+          - būs jāpatveras
+      - id: reported
+        values:
+          - esot jāpatveras
+      - id: conditional
+        values:
+          - būtu jāpatveras
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - patverošies
+          - patverošies
+          - patverošās
+          - patverošās
+      - id: partly declinable
+        values:
+          - patverdamies
+          - patverdamies
+          - patverdamās
+          - patverdamās
+      - id: indeclinable -ot
+        values:
+          - patveroties
+          - patveroties
+          - patveroties
+          - patveroties
+      - id: indeclinable -am
+        values:
+          - patveramies
+          - patveramies
+          - patveramies
+          - patveramies
+      - id: past active
+        values:
+          - "**patvēries**"
+          - "**patvērušies**"
+          - "**patvērusies**"
+          - "**patvērušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

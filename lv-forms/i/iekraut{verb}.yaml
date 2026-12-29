@@ -1,0 +1,244 @@
+entry: iekraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iekrauju**"
+          - "**iekrāvu**"
+          - iekraušu
+      - id: second person singular
+        values:
+          - "**iekrauj**"
+          - "**iekrāvi**"
+          - iekrausi
+      - id: third person singular
+        values:
+          - "**iekrauj**"
+          - "**iekrāva**"
+          - iekraus
+      - id: first person plural
+        values:
+          - "**iekraujam**"
+          - "**iekrāvām**"
+          - iekrausim
+      - id: second person plural
+        values:
+          - "**iekraujat**"
+          - "**iekrāvāt**"
+          - "iekrausiet, iekrausit"
+      - id: third person plural
+        values:
+          - "**iekrauj**"
+          - "**iekrāva**"
+          - iekraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iekrāvis**"
+          - "esmu **iekrāvusi**"
+          - "biju **iekrāvis**"
+          - "biju **iekrāvusi**"
+          - "būšu **iekrāvis**"
+          - "būšu **iekrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **iekrāvis**"
+          - "esi **iekrāvusi**"
+          - "biji **iekrāvis**"
+          - "biji **iekrāvusi**"
+          - "būsi **iekrāvis**"
+          - "būsi **iekrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **iekrāvis**"
+          - "ir **iekrāvusi**"
+          - "bija **iekrāvis**"
+          - "bija **iekrāvusi**"
+          - "būs **iekrāvis**"
+          - "būs **iekrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **iekrāvuši**"
+          - "esam **iekrāvušas**"
+          - "bijām **iekrāvuši**"
+          - "bijām **iekrāvušas**"
+          - "būsim **iekrāvuši**"
+          - "būsim **iekrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **iekrāvuši**"
+          - "esat **iekrāvušas**"
+          - "bijāt **iekrāvuši**"
+          - "bijāt **iekrāvušas**"
+          - "būsiet **iekrāvuši**, būsit **iekrāvuši**"
+          - "būsiet **iekrāvušas**, būsit **iekrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **iekrāvuši**"
+          - "ir **iekrāvušas**"
+          - "bija **iekrāvuši**"
+          - "bija **iekrāvušas**"
+          - "būs **iekrāvuši**"
+          - "būs **iekrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iekrauj**"
+      - id: first person plural
+        values:
+          - iekrausim
+      - id: second person plural
+        values:
+          - "**iekraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iekrauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iekraujot**"
+          - iekraušot
+      - id: second person, singular and plural
+        values:
+          - "**iekraujot**"
+          - iekraušot
+      - id: third person, singular and plural
+        values:
+          - "**iekraujot**"
+          - iekraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iekrāvis**"
+          - "esot **iekrāvuši**"
+          - "esot **iekrāvusi**"
+          - "esot **iekrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **iekrāvis**"
+          - "būšot **iekrāvuši**"
+          - "būšot **iekrāvusi**"
+          - "būšot **iekrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iekrautu
+          - iekrautu
+          - iekrautu
+          - iekrautu
+      - id: past
+        values:
+          - "būtu **iekrāvis**"
+          - "būtu **iekrāvuši**"
+          - "būtu **iekrāvusi**"
+          - "būtu **iekrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiekrauj**"
+      - id: past
+        values:
+          - "bija **jāiekrauj**"
+      - id: future
+        values:
+          - "būs **jāiekrauj**"
+      - id: reported
+        values:
+          - "esot **jāiekrauj**"
+      - id: conditional
+        values:
+          - "būtu **jāiekrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iekraujošs**"
+          - "**iekraujoši**"
+          - "**iekraujoša**"
+          - "**iekraujošas**"
+      - id: partly declinable
+        values:
+          - iekraudams
+          - iekraudami
+          - iekraudama
+          - iekraudamas
+      - id: indeclinable -ot
+        values:
+          - "**iekraujot**"
+          - "**iekraujot**"
+          - "**iekraujot**"
+          - "**iekraujot**"
+      - id: indeclinable -am
+        values:
+          - "**iekraujam**"
+          - "**iekraujam**"
+          - "**iekraujam**"
+          - "**iekraujam**"
+      - id: past active
+        values:
+          - "**iekrāvis**"
+          - "**iekrāvuši**"
+          - "**iekrāvusi**"
+          - "**iekrāvušas**"
+      - id: present passive
+        values:
+          - "**iekraujams**"
+          - "**iekraujami**"
+          - "**iekraujama**"
+          - "**iekraujamas**"
+      - id: past passive
+        values:
+          - iekrauts
+          - iekrauti
+          - iekrauta
+          - iekrautas

@@ -1,0 +1,244 @@
+entry: ieieties
+part-of-speech: verb
+conjugation: irregular
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ieejos**"
+          - "**iegājos**"
+          - "**ieiešos**"
+      - id: second person singular
+        values:
+          - "**ieejies**"
+          - "**iegājies**"
+          - "**ieiesies**"
+      - id: third person singular
+        values:
+          - "**ieietas**"
+          - "**iegājās**"
+          - "**ieiesies**"
+      - id: first person plural
+        values:
+          - "**ieejamies**"
+          - "**iegājāmies**"
+          - "**ieiesimies**"
+      - id: second person plural
+        values:
+          - "**ieejaties**"
+          - "**iegājāties**"
+          - "**ieiesieties**, **ieiesities**"
+      - id: third person plural
+        values:
+          - "**ieietas**"
+          - "**iegājās**"
+          - "**ieiesies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iegājies**"
+          - "esmu **iegājusies**"
+          - "biju **iegājies**"
+          - "biju **iegājusies**"
+          - "būšu **iegājies**"
+          - "būšu **iegājusies**"
+      - id: second person singular
+        values:
+          - "esi **iegājies**"
+          - "esi **iegājusies**"
+          - "biji **iegājies**"
+          - "biji **iegājusies**"
+          - "būsi **iegājies**"
+          - "būsi **iegājusies**"
+      - id: third person singular
+        values:
+          - "ir **iegājies**"
+          - "ir **iegājusies**"
+          - "bija **iegājies**"
+          - "bija **iegājusies**"
+          - "būs **iegājies**"
+          - "būs **iegājusies**"
+      - id: first person plural
+        values:
+          - "esam **iegājušies**"
+          - "esam **iegājušās**"
+          - "bijām **iegājušies**"
+          - "bijām **iegājušās**"
+          - "būsim **iegājušies**"
+          - "būsim **iegājušās**"
+      - id: second person plural
+        values:
+          - "esat **iegājušies**"
+          - "esat **iegājušās**"
+          - "bijāt **iegājušies**"
+          - "bijāt **iegājušās**"
+          - "būsiet **iegājušies**, būsit **iegājušies**"
+          - "būsiet **iegājušās**, būsit **iegājušās**"
+      - id: third person plural
+        values:
+          - "ir **iegājušies**"
+          - "ir **iegājušās**"
+          - "bija **iegājušies**"
+          - "bija **iegājušās**"
+          - "būs **iegājušies**"
+          - "būs **iegājušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ieejies**"
+      - id: first person plural
+        values:
+          - "**ieiesimies**, **ieejamies**"
+      - id: second person plural
+        values:
+          - "**ieejieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ieietas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ieejoties**"
+          - "**ieiešoties**"
+      - id: second person, singular and plural
+        values:
+          - "**ieejoties**"
+          - "**ieiešoties**"
+      - id: third person, singular and plural
+        values:
+          - "**ieejoties**"
+          - "**ieiešoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iegājies**"
+          - "esot **iegājušies**"
+          - "esot **iegājusies**"
+          - "esot **iegājušās**"
+      - id: perfect future
+        values:
+          - "būšot **iegājies**"
+          - "būšot **iegājušies**"
+          - "būšot **iegājusies**"
+          - "būšot **iegājušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**ieietos**"
+          - "**ieietos**"
+          - "**ieietos**"
+          - "**ieietos**"
+      - id: past
+        values:
+          - "būtu **iegājies**"
+          - "būtu **iegājušies**"
+          - "būtu **iegājusies**"
+          - "būtu **iegājušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāieietas**"
+      - id: past
+        values:
+          - "bija **jāieietas**"
+      - id: future
+        values:
+          - "būs **jāieietas**"
+      - id: reported
+        values:
+          - "esot **jāieietas**"
+      - id: conditional
+        values:
+          - "būtu **jāieietas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ieejošies**"
+          - "**ieejošies**"
+          - "**ieejošās**"
+          - "**ieejošās**"
+      - id: partly declinable
+        values:
+          - "**ieiedamies**"
+          - "**ieiedamies**"
+          - "**ieiedamās**"
+          - "**ieiedamās**"
+      - id: indeclinable -ot
+        values:
+          - "**ieejoties**"
+          - "**ieejoties**"
+          - "**ieejoties**"
+          - "**ieejoties**"
+      - id: indeclinable -am
+        values:
+          - "**ieejamies**"
+          - "**ieejamies**"
+          - "**ieejamies**"
+          - "**ieejamies**"
+      - id: past active
+        values:
+          - "**iegājies**"
+          - "**iegājušies**"
+          - "**iegājusies**"
+          - "**iegājušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: tapt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**topu**"
+          - tapu
+          - tapšu
+      - id: second person singular
+        values:
+          - "**topi**"
+          - tapi
+          - tapsi
+      - id: third person singular
+        values:
+          - "**top**"
+          - tapa
+          - taps
+      - id: first person plural
+        values:
+          - "**topam**"
+          - tapām
+          - tapsim
+      - id: second person plural
+        values:
+          - "**topat**"
+          - tapāt
+          - "tapsiet, tapsit"
+      - id: third person plural
+        values:
+          - "**top**"
+          - tapa
+          - taps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu tapis
+          - esmu tapusi
+          - biju tapis
+          - biju tapusi
+          - būšu tapis
+          - būšu tapusi
+      - id: second person singular
+        values:
+          - esi tapis
+          - esi tapusi
+          - biji tapis
+          - biji tapusi
+          - būsi tapis
+          - būsi tapusi
+      - id: third person singular
+        values:
+          - ir tapis
+          - ir tapusi
+          - bija tapis
+          - bija tapusi
+          - būs tapis
+          - būs tapusi
+      - id: first person plural
+        values:
+          - esam tapuši
+          - esam tapušas
+          - bijām tapuši
+          - bijām tapušas
+          - būsim tapuši
+          - būsim tapušas
+      - id: second person plural
+        values:
+          - esat tapuši
+          - esat tapušas
+          - bijāt tapuši
+          - bijāt tapušas
+          - "būsiet tapuši, būsit tapuši"
+          - "būsiet tapušas, būsit tapušas"
+      - id: third person plural
+        values:
+          - ir tapuši
+          - ir tapušas
+          - bija tapuši
+          - bija tapušas
+          - būs tapuši
+          - būs tapušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**topi**"
+      - id: first person plural
+        values:
+          - tapsim
+      - id: second person plural
+        values:
+          - "**topiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **top**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**topot**"
+          - tapšot
+      - id: second person, singular and plural
+        values:
+          - "**topot**"
+          - tapšot
+      - id: third person, singular and plural
+        values:
+          - "**topot**"
+          - tapšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot tapis
+          - esot tapuši
+          - esot tapusi
+          - esot tapušas
+      - id: perfect future
+        values:
+          - būšot tapis
+          - būšot tapuši
+          - būšot tapusi
+          - būšot tapušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - taptu
+          - taptu
+          - taptu
+          - taptu
+      - id: past
+        values:
+          - būtu tapis
+          - būtu tapuši
+          - būtu tapusi
+          - būtu tapušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jātop**"
+      - id: past
+        values:
+          - "bija **jātop**"
+      - id: future
+        values:
+          - "būs **jātop**"
+      - id: reported
+        values:
+          - "esot **jātop**"
+      - id: conditional
+        values:
+          - "būtu **jātop**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**topošs**"
+          - "**topoši**"
+          - "**topoša**"
+          - "**topošas**"
+      - id: partly declinable
+        values:
+          - tapdams
+          - tapdami
+          - tapdama
+          - tapdamas
+      - id: indeclinable -ot
+        values:
+          - "**topot**"
+          - "**topot**"
+          - "**topot**"
+          - "**topot**"
+      - id: indeclinable -am
+        values:
+          - "**topam**"
+          - "**topam**"
+          - "**topam**"
+          - "**topam**"
+      - id: past active
+        values:
+          - tapis
+          - tapuši
+          - tapusi
+          - tapušas
+      - id: present passive
+        values:
+          - "**topams**"
+          - "**topami**"
+          - "**topama**"
+          - "**topamas**"
+      - id: past passive
+        values:
+          - tapts
+          - tapti
+          - tapta
+          - taptas

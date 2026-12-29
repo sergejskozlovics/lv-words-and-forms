@@ -1,0 +1,244 @@
+entry: izsisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izsitos**"
+          - "**izsitos**"
+          - "**izsitīšos**"
+      - id: second person singular
+        values:
+          - "**izsities**"
+          - "**izsities**"
+          - "**izsitīsies**"
+      - id: third person singular
+        values:
+          - "**izsitas**"
+          - "**izsitās**"
+          - "**izsitīsies**"
+      - id: first person plural
+        values:
+          - "**izsitamies**"
+          - "**izsitāmies**"
+          - "**izsitīsimies**"
+      - id: second person plural
+        values:
+          - "**izsitaties**"
+          - "**izsitāties**"
+          - "**izsitīsieties**, **izsitīsities**"
+      - id: third person plural
+        values:
+          - "**izsitas**"
+          - "**izsitās**"
+          - "**izsitīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izsities**"
+          - "esmu **izsitusies**"
+          - "biju **izsities**"
+          - "biju **izsitusies**"
+          - "būšu **izsities**"
+          - "būšu **izsitusies**"
+      - id: second person singular
+        values:
+          - "esi **izsities**"
+          - "esi **izsitusies**"
+          - "biji **izsities**"
+          - "biji **izsitusies**"
+          - "būsi **izsities**"
+          - "būsi **izsitusies**"
+      - id: third person singular
+        values:
+          - "ir **izsities**"
+          - "ir **izsitusies**"
+          - "bija **izsities**"
+          - "bija **izsitusies**"
+          - "būs **izsities**"
+          - "būs **izsitusies**"
+      - id: first person plural
+        values:
+          - "esam **izsitušies**"
+          - "esam **izsitušās**"
+          - "bijām **izsitušies**"
+          - "bijām **izsitušās**"
+          - "būsim **izsitušies**"
+          - "būsim **izsitušās**"
+      - id: second person plural
+        values:
+          - "esat **izsitušies**"
+          - "esat **izsitušās**"
+          - "bijāt **izsitušies**"
+          - "bijāt **izsitušās**"
+          - "būsiet **izsitušies**, būsit **izsitušies**"
+          - "būsiet **izsitušās**, būsit **izsitušās**"
+      - id: third person plural
+        values:
+          - "ir **izsitušies**"
+          - "ir **izsitušās**"
+          - "bija **izsitušies**"
+          - "bija **izsitušās**"
+          - "būs **izsitušies**"
+          - "būs **izsitušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izsities**"
+      - id: first person plural
+        values:
+          - "**izsitīsimies**, **izsitamies**"
+      - id: second person plural
+        values:
+          - "**izsitieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izsitas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izsitoties**"
+          - "**izsitīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**izsitoties**"
+          - "**izsitīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**izsitoties**"
+          - "**izsitīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izsities**"
+          - "esot **izsitušies**"
+          - "esot **izsitusies**"
+          - "esot **izsitušās**"
+      - id: perfect future
+        values:
+          - "būšot **izsities**"
+          - "būšot **izsitušies**"
+          - "būšot **izsitusies**"
+          - "būšot **izsitušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izsistos
+          - izsistos
+          - izsistos
+          - izsistos
+      - id: past
+        values:
+          - "būtu **izsities**"
+          - "būtu **izsitušies**"
+          - "būtu **izsitusies**"
+          - "būtu **izsitušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizsitas**"
+      - id: past
+        values:
+          - "bija **jāizsitas**"
+      - id: future
+        values:
+          - "būs **jāizsitas**"
+      - id: reported
+        values:
+          - "esot **jāizsitas**"
+      - id: conditional
+        values:
+          - "būtu **jāizsitas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izsitošies**"
+          - "**izsitošies**"
+          - "**izsitošās**"
+          - "**izsitošās**"
+      - id: partly declinable
+        values:
+          - "**izsizdamies**"
+          - "**izsizdamies**"
+          - "**izsizdamās**"
+          - "**izsizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**izsitoties**"
+          - "**izsitoties**"
+          - "**izsitoties**"
+          - "**izsitoties**"
+      - id: indeclinable -am
+        values:
+          - "**izsitamies**"
+          - "**izsitamies**"
+          - "**izsitamies**"
+          - "**izsitamies**"
+      - id: past active
+        values:
+          - "**izsities**"
+          - "**izsitušies**"
+          - "**izsitusies**"
+          - "**izsitušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

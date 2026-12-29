@@ -1,0 +1,244 @@
+entry: migt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**miegu**"
+          - migu
+          - migšu
+      - id: second person singular
+        values:
+          - "**miedz**"
+          - migi
+          - migsi
+      - id: third person singular
+        values:
+          - "**mieg**"
+          - miga
+          - migs
+      - id: first person plural
+        values:
+          - "**miegam**"
+          - migām
+          - migsim
+      - id: second person plural
+        values:
+          - "**miegat**"
+          - migāt
+          - "migsiet, migsit"
+      - id: third person plural
+        values:
+          - "**mieg**"
+          - miga
+          - migs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **midzis**"
+          - esmu migusi
+          - "biju **midzis**"
+          - biju migusi
+          - "būšu **midzis**"
+          - būšu migusi
+      - id: second person singular
+        values:
+          - "esi **midzis**"
+          - esi migusi
+          - "biji **midzis**"
+          - biji migusi
+          - "būsi **midzis**"
+          - būsi migusi
+      - id: third person singular
+        values:
+          - "ir **midzis**"
+          - ir migusi
+          - "bija **midzis**"
+          - bija migusi
+          - "būs **midzis**"
+          - būs migusi
+      - id: first person plural
+        values:
+          - esam miguši
+          - esam migušas
+          - bijām miguši
+          - bijām migušas
+          - būsim miguši
+          - būsim migušas
+      - id: second person plural
+        values:
+          - esat miguši
+          - esat migušas
+          - bijāt miguši
+          - bijāt migušas
+          - "būsiet miguši, būsit miguši"
+          - "būsiet migušas, būsit migušas"
+      - id: third person plural
+        values:
+          - ir miguši
+          - ir migušas
+          - bija miguši
+          - bija migušas
+          - būs miguši
+          - būs migušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**miedz**"
+      - id: first person plural
+        values:
+          - migsim
+      - id: second person plural
+        values:
+          - "**miedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **mieg**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**miegot**"
+          - migšot
+      - id: second person, singular and plural
+        values:
+          - "**miegot**"
+          - migšot
+      - id: third person, singular and plural
+        values:
+          - "**miegot**"
+          - migšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **midzis**"
+          - esot miguši
+          - esot migusi
+          - esot migušas
+      - id: perfect future
+        values:
+          - "būšot **midzis**"
+          - būšot miguši
+          - būšot migusi
+          - būšot migušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - migtu
+          - migtu
+          - migtu
+          - migtu
+      - id: past
+        values:
+          - "būtu **midzis**"
+          - būtu miguši
+          - būtu migusi
+          - būtu migušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmieg**"
+      - id: past
+        values:
+          - "bija **jāmieg**"
+      - id: future
+        values:
+          - "būs **jāmieg**"
+      - id: reported
+        values:
+          - "esot **jāmieg**"
+      - id: conditional
+        values:
+          - "būtu **jāmieg**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**miegošs**"
+          - "**miegoši**"
+          - "**miegoša**"
+          - "**miegošas**"
+      - id: partly declinable
+        values:
+          - migdams
+          - migdami
+          - migdama
+          - migdamas
+      - id: indeclinable -ot
+        values:
+          - "**miegot**"
+          - "**miegot**"
+          - "**miegot**"
+          - "**miegot**"
+      - id: indeclinable -am
+        values:
+          - "**miegam**"
+          - "**miegam**"
+          - "**miegam**"
+          - "**miegam**"
+      - id: past active
+        values:
+          - "**midzis**"
+          - miguši
+          - migusi
+          - migušas
+      - id: present passive
+        values:
+          - "**miegams**"
+          - "**miegami**"
+          - "**miegama**"
+          - "**miegamas**"
+      - id: past passive
+        values:
+          - migts
+          - migti
+          - migta
+          - migtas

@@ -1,0 +1,244 @@
+entry: tupt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - tupstu
+          - tupu
+          - tupšu
+      - id: second person singular
+        values:
+          - tupsti
+          - tupi
+          - tupsi
+      - id: third person singular
+        values:
+          - tupst
+          - tupa
+          - tups
+      - id: first person plural
+        values:
+          - tupstam
+          - tupām
+          - tupsim
+      - id: second person plural
+        values:
+          - tupstat
+          - tupāt
+          - "tupsiet, tupsit"
+      - id: third person plural
+        values:
+          - tupst
+          - tupa
+          - tups
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu tupis
+          - esmu tupusi
+          - biju tupis
+          - biju tupusi
+          - būšu tupis
+          - būšu tupusi
+      - id: second person singular
+        values:
+          - esi tupis
+          - esi tupusi
+          - biji tupis
+          - biji tupusi
+          - būsi tupis
+          - būsi tupusi
+      - id: third person singular
+        values:
+          - ir tupis
+          - ir tupusi
+          - bija tupis
+          - bija tupusi
+          - būs tupis
+          - būs tupusi
+      - id: first person plural
+        values:
+          - esam tupuši
+          - esam tupušas
+          - bijām tupuši
+          - bijām tupušas
+          - būsim tupuši
+          - būsim tupušas
+      - id: second person plural
+        values:
+          - esat tupuši
+          - esat tupušas
+          - bijāt tupuši
+          - bijāt tupušas
+          - "būsiet tupuši, būsit tupuši"
+          - "būsiet tupušas, būsit tupušas"
+      - id: third person plural
+        values:
+          - ir tupuši
+          - ir tupušas
+          - bija tupuši
+          - bija tupušas
+          - būs tupuši
+          - būs tupušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - tupsti
+      - id: first person plural
+        values:
+          - "tupsim, tupstam"
+      - id: second person plural
+        values:
+          - tupstiet
+      - id: third person, singular and plural
+        values:
+          - lai tupst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - tupstot
+          - tupšot
+      - id: second person, singular and plural
+        values:
+          - tupstot
+          - tupšot
+      - id: third person, singular and plural
+        values:
+          - tupstot
+          - tupšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot tupis
+          - esot tupuši
+          - esot tupusi
+          - esot tupušas
+      - id: perfect future
+        values:
+          - būšot tupis
+          - būšot tupuši
+          - būšot tupusi
+          - būšot tupušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tuptu
+          - tuptu
+          - tuptu
+          - tuptu
+      - id: past
+        values:
+          - būtu tupis
+          - būtu tupuši
+          - būtu tupusi
+          - būtu tupušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātupst
+      - id: past
+        values:
+          - bija jātupst
+      - id: future
+        values:
+          - būs jātupst
+      - id: reported
+        values:
+          - esot jātupst
+      - id: conditional
+        values:
+          - būtu jātupst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - tupstošs
+          - tupstoši
+          - tupstoša
+          - tupstošas
+      - id: partly declinable
+        values:
+          - tupdams
+          - tupdami
+          - tupdama
+          - tupdamas
+      - id: indeclinable -ot
+        values:
+          - tupstot
+          - tupstot
+          - tupstot
+          - tupstot
+      - id: indeclinable -am
+        values:
+          - tupstam
+          - tupstam
+          - tupstam
+          - tupstam
+      - id: past active
+        values:
+          - tupis
+          - tupuši
+          - tupusi
+          - tupušas
+      - id: present passive
+        values:
+          - tupstams
+          - tupstami
+          - tupstama
+          - tupstamas
+      - id: past passive
+        values:
+          - tupts
+          - tupti
+          - tupta
+          - tuptas

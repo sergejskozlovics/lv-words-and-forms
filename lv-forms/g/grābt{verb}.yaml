@@ -1,0 +1,244 @@
+entry: grābt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - grābju
+          - grābu
+          - grābšu
+      - id: second person singular
+        values:
+          - grāb
+          - grābi
+          - grābsi
+      - id: third person singular
+        values:
+          - grābj
+          - grāba
+          - grābs
+      - id: first person plural
+        values:
+          - grābjam
+          - grābām
+          - grābsim
+      - id: second person plural
+        values:
+          - grābjat
+          - grābāt
+          - "grābsiet, grābsit"
+      - id: third person plural
+        values:
+          - grābj
+          - grāba
+          - grābs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu grābis
+          - esmu grābusi
+          - biju grābis
+          - biju grābusi
+          - būšu grābis
+          - būšu grābusi
+      - id: second person singular
+        values:
+          - esi grābis
+          - esi grābusi
+          - biji grābis
+          - biji grābusi
+          - būsi grābis
+          - būsi grābusi
+      - id: third person singular
+        values:
+          - ir grābis
+          - ir grābusi
+          - bija grābis
+          - bija grābusi
+          - būs grābis
+          - būs grābusi
+      - id: first person plural
+        values:
+          - esam grābuši
+          - esam grābušas
+          - bijām grābuši
+          - bijām grābušas
+          - būsim grābuši
+          - būsim grābušas
+      - id: second person plural
+        values:
+          - esat grābuši
+          - esat grābušas
+          - bijāt grābuši
+          - bijāt grābušas
+          - "būsiet grābuši, būsit grābuši"
+          - "būsiet grābušas, būsit grābušas"
+      - id: third person plural
+        values:
+          - ir grābuši
+          - ir grābušas
+          - bija grābuši
+          - bija grābušas
+          - būs grābuši
+          - būs grābušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - grāb
+      - id: first person plural
+        values:
+          - grābsim
+      - id: second person plural
+        values:
+          - grābiet
+      - id: third person, singular and plural
+        values:
+          - lai grābj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - grābjot
+          - grābšot
+      - id: second person, singular and plural
+        values:
+          - grābjot
+          - grābšot
+      - id: third person, singular and plural
+        values:
+          - grābjot
+          - grābšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot grābis
+          - esot grābuši
+          - esot grābusi
+          - esot grābušas
+      - id: perfect future
+        values:
+          - būšot grābis
+          - būšot grābuši
+          - būšot grābusi
+          - būšot grābušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - grābtu
+          - grābtu
+          - grābtu
+          - grābtu
+      - id: past
+        values:
+          - būtu grābis
+          - būtu grābuši
+          - būtu grābusi
+          - būtu grābušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāgrābj
+      - id: past
+        values:
+          - bija jāgrābj
+      - id: future
+        values:
+          - būs jāgrābj
+      - id: reported
+        values:
+          - esot jāgrābj
+      - id: conditional
+        values:
+          - būtu jāgrābj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - grābjošs
+          - grābjoši
+          - grābjoša
+          - grābjošas
+      - id: partly declinable
+        values:
+          - grābdams
+          - grābdami
+          - grābdama
+          - grābdamas
+      - id: indeclinable -ot
+        values:
+          - grābjot
+          - grābjot
+          - grābjot
+          - grābjot
+      - id: indeclinable -am
+        values:
+          - grābjam
+          - grābjam
+          - grābjam
+          - grābjam
+      - id: past active
+        values:
+          - grābis
+          - grābuši
+          - grābusi
+          - grābušas
+      - id: present passive
+        values:
+          - grābjams
+          - grābjami
+          - grābjama
+          - grābjamas
+      - id: past passive
+        values:
+          - grābts
+          - grābti
+          - grābta
+          - grābtas

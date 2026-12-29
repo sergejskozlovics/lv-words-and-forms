@@ -1,0 +1,244 @@
+entry: sabeigt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sabeidzu**"
+          - "**sabeidzu**"
+          - sabeigšu
+      - id: second person singular
+        values:
+          - "**sabeidz**"
+          - "**sabeidzi**"
+          - sabeigsi
+      - id: third person singular
+        values:
+          - "**sabeidz**"
+          - "**sabeidza**"
+          - sabeigs
+      - id: first person plural
+        values:
+          - "**sabeidzam**"
+          - "**sabeidzām**"
+          - sabeigsim
+      - id: second person plural
+        values:
+          - "**sabeidzat**"
+          - "**sabeidzāt**"
+          - "sabeigsiet, sabeigsit"
+      - id: third person plural
+        values:
+          - "**sabeidz**"
+          - "**sabeidza**"
+          - sabeigs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sabeidzis**"
+          - esmu sabeigusi
+          - "biju **sabeidzis**"
+          - biju sabeigusi
+          - "būšu **sabeidzis**"
+          - būšu sabeigusi
+      - id: second person singular
+        values:
+          - "esi **sabeidzis**"
+          - esi sabeigusi
+          - "biji **sabeidzis**"
+          - biji sabeigusi
+          - "būsi **sabeidzis**"
+          - būsi sabeigusi
+      - id: third person singular
+        values:
+          - "ir **sabeidzis**"
+          - ir sabeigusi
+          - "bija **sabeidzis**"
+          - bija sabeigusi
+          - "būs **sabeidzis**"
+          - būs sabeigusi
+      - id: first person plural
+        values:
+          - esam sabeiguši
+          - esam sabeigušas
+          - bijām sabeiguši
+          - bijām sabeigušas
+          - būsim sabeiguši
+          - būsim sabeigušas
+      - id: second person plural
+        values:
+          - esat sabeiguši
+          - esat sabeigušas
+          - bijāt sabeiguši
+          - bijāt sabeigušas
+          - "būsiet sabeiguši, būsit sabeiguši"
+          - "būsiet sabeigušas, būsit sabeigušas"
+      - id: third person plural
+        values:
+          - ir sabeiguši
+          - ir sabeigušas
+          - bija sabeiguši
+          - bija sabeigušas
+          - būs sabeiguši
+          - būs sabeigušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sabeidz**"
+      - id: first person plural
+        values:
+          - "sabeigsim, **sabeidzam**"
+      - id: second person plural
+        values:
+          - "**sabeidziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sabeidz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sabeidzot**"
+          - sabeigšot
+      - id: second person, singular and plural
+        values:
+          - "**sabeidzot**"
+          - sabeigšot
+      - id: third person, singular and plural
+        values:
+          - "**sabeidzot**"
+          - sabeigšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sabeidzis**"
+          - esot sabeiguši
+          - esot sabeigusi
+          - esot sabeigušas
+      - id: perfect future
+        values:
+          - "būšot **sabeidzis**"
+          - būšot sabeiguši
+          - būšot sabeigusi
+          - būšot sabeigušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sabeigtu
+          - sabeigtu
+          - sabeigtu
+          - sabeigtu
+      - id: past
+        values:
+          - "būtu **sabeidzis**"
+          - būtu sabeiguši
+          - būtu sabeigusi
+          - būtu sabeigušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsabeidz**"
+      - id: past
+        values:
+          - "bija **jāsabeidz**"
+      - id: future
+        values:
+          - "būs **jāsabeidz**"
+      - id: reported
+        values:
+          - "esot **jāsabeidz**"
+      - id: conditional
+        values:
+          - "būtu **jāsabeidz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sabeidzošs**"
+          - "**sabeidzoši**"
+          - "**sabeidzoša**"
+          - "**sabeidzošas**"
+      - id: partly declinable
+        values:
+          - sabeigdams
+          - sabeigdami
+          - sabeigdama
+          - sabeigdamas
+      - id: indeclinable -ot
+        values:
+          - "**sabeidzot**"
+          - "**sabeidzot**"
+          - "**sabeidzot**"
+          - "**sabeidzot**"
+      - id: indeclinable -am
+        values:
+          - "**sabeidzam**"
+          - "**sabeidzam**"
+          - "**sabeidzam**"
+          - "**sabeidzam**"
+      - id: past active
+        values:
+          - "**sabeidzis**"
+          - sabeiguši
+          - sabeigusi
+          - sabeigušas
+      - id: present passive
+        values:
+          - "**sabeidzams**"
+          - "**sabeidzami**"
+          - "**sabeidzama**"
+          - "**sabeidzamas**"
+      - id: past passive
+        values:
+          - sabeigts
+          - sabeigti
+          - sabeigta
+          - sabeigtas

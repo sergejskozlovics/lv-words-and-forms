@@ -1,0 +1,244 @@
+entry: izteikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izteicos**"
+          - "**izteicos**"
+          - izteikšos
+      - id: second person singular
+        values:
+          - "**izteicies**"
+          - "**izteicies**"
+          - izteiksies
+      - id: third person singular
+        values:
+          - "**izteicas**"
+          - "**izteicās**"
+          - izteiksies
+      - id: first person plural
+        values:
+          - "**izteicamies**"
+          - "**izteicāmies**"
+          - izteiksimies
+      - id: second person plural
+        values:
+          - "**izteicaties**"
+          - "**izteicāties**"
+          - "izteiksieties, izteiksities"
+      - id: third person plural
+        values:
+          - "**izteicas**"
+          - "**izteicās**"
+          - izteiksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izteicies**"
+          - esmu izteikusies
+          - "biju **izteicies**"
+          - biju izteikusies
+          - "būšu **izteicies**"
+          - būšu izteikusies
+      - id: second person singular
+        values:
+          - "esi **izteicies**"
+          - esi izteikusies
+          - "biji **izteicies**"
+          - biji izteikusies
+          - "būsi **izteicies**"
+          - būsi izteikusies
+      - id: third person singular
+        values:
+          - "ir **izteicies**"
+          - ir izteikusies
+          - "bija **izteicies**"
+          - bija izteikusies
+          - "būs **izteicies**"
+          - būs izteikusies
+      - id: first person plural
+        values:
+          - esam izteikušies
+          - esam izteikušās
+          - bijām izteikušies
+          - bijām izteikušās
+          - būsim izteikušies
+          - būsim izteikušās
+      - id: second person plural
+        values:
+          - esat izteikušies
+          - esat izteikušās
+          - bijāt izteikušies
+          - bijāt izteikušās
+          - "būsiet izteikušies, būsit izteikušies"
+          - "būsiet izteikušās, būsit izteikušās"
+      - id: third person plural
+        values:
+          - ir izteikušies
+          - ir izteikušās
+          - bija izteikušies
+          - bija izteikušās
+          - būs izteikušies
+          - būs izteikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izteicies**"
+      - id: first person plural
+        values:
+          - izteiksimies
+      - id: second person plural
+        values:
+          - "**izteicieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izteicas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izteicoties**"
+          - izteikšoties
+      - id: second person, singular and plural
+        values:
+          - "**izteicoties**"
+          - izteikšoties
+      - id: third person, singular and plural
+        values:
+          - "**izteicoties**"
+          - izteikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izteicies**"
+          - esot izteikušies
+          - esot izteikusies
+          - esot izteikušās
+      - id: perfect future
+        values:
+          - "būšot **izteicies**"
+          - būšot izteikušies
+          - būšot izteikusies
+          - būšot izteikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izteiktos
+          - izteiktos
+          - izteiktos
+          - izteiktos
+      - id: past
+        values:
+          - "būtu **izteicies**"
+          - būtu izteikušies
+          - būtu izteikusies
+          - būtu izteikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizteicas**"
+      - id: past
+        values:
+          - "bija **jāizteicas**"
+      - id: future
+        values:
+          - "būs **jāizteicas**"
+      - id: reported
+        values:
+          - "esot **jāizteicas**"
+      - id: conditional
+        values:
+          - "būtu **jāizteicas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izteicošies**"
+          - "**izteicošies**"
+          - "**izteicošās**"
+          - "**izteicošās**"
+      - id: partly declinable
+        values:
+          - izteikdamies
+          - izteikdamies
+          - izteikdamās
+          - izteikdamās
+      - id: indeclinable -ot
+        values:
+          - "**izteicoties**"
+          - "**izteicoties**"
+          - "**izteicoties**"
+          - "**izteicoties**"
+      - id: indeclinable -am
+        values:
+          - "**izteicamies**"
+          - "**izteicamies**"
+          - "**izteicamies**"
+          - "**izteicamies**"
+      - id: past active
+        values:
+          - "**izteicies**"
+          - izteikušies
+          - izteikusies
+          - izteikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

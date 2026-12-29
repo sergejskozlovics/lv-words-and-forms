@@ -1,0 +1,244 @@
+entry: salaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**salaižu**"
+          - "**salaidu**"
+          - "**salaidīšu**"
+      - id: second person singular
+        values:
+          - "**salaid**"
+          - "**salaidi**"
+          - "**salaidīsi**"
+      - id: third person singular
+        values:
+          - "**salaiž**"
+          - "**salaida**"
+          - "**salaidīs**"
+      - id: first person plural
+        values:
+          - "**salaižam**"
+          - "**salaidām**"
+          - "**salaidīsim**"
+      - id: second person plural
+        values:
+          - "**salaižat**"
+          - "**salaidāt**"
+          - "**salaidīsiet**, **salaidīsit**"
+      - id: third person plural
+        values:
+          - "**salaiž**"
+          - "**salaida**"
+          - "**salaidīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **salaidis**"
+          - "esmu **salaidusi**"
+          - "biju **salaidis**"
+          - "biju **salaidusi**"
+          - "būšu **salaidis**"
+          - "būšu **salaidusi**"
+      - id: second person singular
+        values:
+          - "esi **salaidis**"
+          - "esi **salaidusi**"
+          - "biji **salaidis**"
+          - "biji **salaidusi**"
+          - "būsi **salaidis**"
+          - "būsi **salaidusi**"
+      - id: third person singular
+        values:
+          - "ir **salaidis**"
+          - "ir **salaidusi**"
+          - "bija **salaidis**"
+          - "bija **salaidusi**"
+          - "būs **salaidis**"
+          - "būs **salaidusi**"
+      - id: first person plural
+        values:
+          - "esam **salaiduši**"
+          - "esam **salaidušas**"
+          - "bijām **salaiduši**"
+          - "bijām **salaidušas**"
+          - "būsim **salaiduši**"
+          - "būsim **salaidušas**"
+      - id: second person plural
+        values:
+          - "esat **salaiduši**"
+          - "esat **salaidušas**"
+          - "bijāt **salaiduši**"
+          - "bijāt **salaidušas**"
+          - "būsiet **salaiduši**, būsit **salaiduši**"
+          - "būsiet **salaidušas**, būsit **salaidušas**"
+      - id: third person plural
+        values:
+          - "ir **salaiduši**"
+          - "ir **salaidušas**"
+          - "bija **salaiduši**"
+          - "bija **salaidušas**"
+          - "būs **salaiduši**"
+          - "būs **salaidušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**salaid**"
+      - id: first person plural
+        values:
+          - "**salaidīsim**"
+      - id: second person plural
+        values:
+          - "**salaidiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **salaiž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**salaižot**"
+          - "**salaidīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**salaižot**"
+          - "**salaidīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**salaižot**"
+          - "**salaidīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **salaidis**"
+          - "esot **salaiduši**"
+          - "esot **salaidusi**"
+          - "esot **salaidušas**"
+      - id: perfect future
+        values:
+          - "būšot **salaidis**"
+          - "būšot **salaiduši**"
+          - "būšot **salaidusi**"
+          - "būšot **salaidušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - salaistu
+          - salaistu
+          - salaistu
+          - salaistu
+      - id: past
+        values:
+          - "būtu **salaidis**"
+          - "būtu **salaiduši**"
+          - "būtu **salaidusi**"
+          - "būtu **salaidušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsalaiž**"
+      - id: past
+        values:
+          - "bija **jāsalaiž**"
+      - id: future
+        values:
+          - "būs **jāsalaiž**"
+      - id: reported
+        values:
+          - "esot **jāsalaiž**"
+      - id: conditional
+        values:
+          - "būtu **jāsalaiž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**salaižošs**"
+          - "**salaižoši**"
+          - "**salaižoša**"
+          - "**salaižošas**"
+      - id: partly declinable
+        values:
+          - "**salaizdams**"
+          - "**salaizdami**"
+          - "**salaizdama**"
+          - "**salaizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**salaižot**"
+          - "**salaižot**"
+          - "**salaižot**"
+          - "**salaižot**"
+      - id: indeclinable -am
+        values:
+          - "**salaižam**"
+          - "**salaižam**"
+          - "**salaižam**"
+          - "**salaižam**"
+      - id: past active
+        values:
+          - "**salaidis**"
+          - "**salaiduši**"
+          - "**salaidusi**"
+          - "**salaidušas**"
+      - id: present passive
+        values:
+          - "**salaižams**"
+          - "**salaižami**"
+          - "**salaižama**"
+          - "**salaižamas**"
+      - id: past passive
+        values:
+          - salaists
+          - salaisti
+          - salaista
+          - salaistas

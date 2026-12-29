@@ -1,0 +1,244 @@
+entry: matot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - matoju
+          - matoju
+          - matošu
+      - id: second person singular
+        values:
+          - mato
+          - matoji
+          - matosi
+      - id: third person singular
+        values:
+          - mato
+          - matoja
+          - matos
+      - id: first person plural
+        values:
+          - matojam
+          - matojām
+          - matosim
+      - id: second person plural
+        values:
+          - matojat
+          - matojāt
+          - "matosiet, matosit"
+      - id: third person plural
+        values:
+          - mato
+          - matoja
+          - matos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu matojis
+          - esmu matojusi
+          - biju matojis
+          - biju matojusi
+          - būšu matojis
+          - būšu matojusi
+      - id: second person singular
+        values:
+          - esi matojis
+          - esi matojusi
+          - biji matojis
+          - biji matojusi
+          - būsi matojis
+          - būsi matojusi
+      - id: third person singular
+        values:
+          - ir matojis
+          - ir matojusi
+          - bija matojis
+          - bija matojusi
+          - būs matojis
+          - būs matojusi
+      - id: first person plural
+        values:
+          - esam matojuši
+          - esam matojušas
+          - bijām matojuši
+          - bijām matojušas
+          - būsim matojuši
+          - būsim matojušas
+      - id: second person plural
+        values:
+          - esat matojuši
+          - esat matojušas
+          - bijāt matojuši
+          - bijāt matojušas
+          - "būsiet matojuši, būsit matojuši"
+          - "būsiet matojušas, būsit matojušas"
+      - id: third person plural
+        values:
+          - ir matojuši
+          - ir matojušas
+          - bija matojuši
+          - bija matojušas
+          - būs matojuši
+          - būs matojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mato
+      - id: first person plural
+        values:
+          - "matosim, matojam"
+      - id: second person plural
+        values:
+          - matojiet
+      - id: third person, singular and plural
+        values:
+          - lai mato
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - matojot
+          - matošot
+      - id: second person, singular and plural
+        values:
+          - matojot
+          - matošot
+      - id: third person, singular and plural
+        values:
+          - matojot
+          - matošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot matojis
+          - esot matojuši
+          - esot matojusi
+          - esot matojušas
+      - id: perfect future
+        values:
+          - būšot matojis
+          - būšot matojuši
+          - būšot matojusi
+          - būšot matojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - matotu
+          - matotu
+          - matotu
+          - matotu
+      - id: past
+        values:
+          - būtu matojis
+          - būtu matojuši
+          - būtu matojusi
+          - būtu matojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmato
+      - id: past
+        values:
+          - bija jāmato
+      - id: future
+        values:
+          - būs jāmato
+      - id: reported
+        values:
+          - esot jāmato
+      - id: conditional
+        values:
+          - būtu jāmato
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - matojošs
+          - matojoši
+          - matojoša
+          - matojošas
+      - id: partly declinable
+        values:
+          - matodams
+          - matodami
+          - matodama
+          - matodamas
+      - id: indeclinable -ot
+        values:
+          - matojot
+          - matojot
+          - matojot
+          - matojot
+      - id: indeclinable -am
+        values:
+          - matojam
+          - matojam
+          - matojam
+          - matojam
+      - id: past active
+        values:
+          - matojis
+          - matojuši
+          - matojusi
+          - matojušas
+      - id: present passive
+        values:
+          - matojams
+          - matojami
+          - matojama
+          - matojamas
+      - id: past passive
+        values:
+          - matots
+          - matoti
+          - matota
+          - matotas

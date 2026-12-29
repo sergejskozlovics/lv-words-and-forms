@@ -1,0 +1,244 @@
+entry: mest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**metu**"
+          - "**metu**"
+          - "**metīšu**"
+      - id: second person singular
+        values:
+          - "**met**"
+          - "**meti**"
+          - "**metīsi**"
+      - id: third person singular
+        values:
+          - "**met**"
+          - "**meta**"
+          - "**metīs**"
+      - id: first person plural
+        values:
+          - "**metam**"
+          - "**metām**"
+          - "**metīsim**"
+      - id: second person plural
+        values:
+          - "**metat**"
+          - "**metāt**"
+          - "**metīsiet**, **metīsit**"
+      - id: third person plural
+        values:
+          - "**met**"
+          - "**meta**"
+          - "**metīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **metis**"
+          - "esmu **metusi**"
+          - "biju **metis**"
+          - "biju **metusi**"
+          - "būšu **metis**"
+          - "būšu **metusi**"
+      - id: second person singular
+        values:
+          - "esi **metis**"
+          - "esi **metusi**"
+          - "biji **metis**"
+          - "biji **metusi**"
+          - "būsi **metis**"
+          - "būsi **metusi**"
+      - id: third person singular
+        values:
+          - "ir **metis**"
+          - "ir **metusi**"
+          - "bija **metis**"
+          - "bija **metusi**"
+          - "būs **metis**"
+          - "būs **metusi**"
+      - id: first person plural
+        values:
+          - "esam **metuši**"
+          - "esam **metušas**"
+          - "bijām **metuši**"
+          - "bijām **metušas**"
+          - "būsim **metuši**"
+          - "būsim **metušas**"
+      - id: second person plural
+        values:
+          - "esat **metuši**"
+          - "esat **metušas**"
+          - "bijāt **metuši**"
+          - "bijāt **metušas**"
+          - "būsiet **metuši**, būsit **metuši**"
+          - "būsiet **metušas**, būsit **metušas**"
+      - id: third person plural
+        values:
+          - "ir **metuši**"
+          - "ir **metušas**"
+          - "bija **metuši**"
+          - "bija **metušas**"
+          - "būs **metuši**"
+          - "būs **metušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**met**"
+      - id: first person plural
+        values:
+          - "**metīsim**"
+      - id: second person plural
+        values:
+          - "**metiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **met**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**metot**"
+          - "**metīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**metot**"
+          - "**metīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**metot**"
+          - "**metīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **metis**"
+          - "esot **metuši**"
+          - "esot **metusi**"
+          - "esot **metušas**"
+      - id: perfect future
+        values:
+          - "būšot **metis**"
+          - "būšot **metuši**"
+          - "būšot **metusi**"
+          - "būšot **metušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mestu
+          - mestu
+          - mestu
+          - mestu
+      - id: past
+        values:
+          - "būtu **metis**"
+          - "būtu **metuši**"
+          - "būtu **metusi**"
+          - "būtu **metušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmet**"
+      - id: past
+        values:
+          - "bija **jāmet**"
+      - id: future
+        values:
+          - "būs **jāmet**"
+      - id: reported
+        values:
+          - "esot **jāmet**"
+      - id: conditional
+        values:
+          - "būtu **jāmet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**metošs**"
+          - "**metoši**"
+          - "**metoša**"
+          - "**metošas**"
+      - id: partly declinable
+        values:
+          - "**mezdams**"
+          - "**mezdami**"
+          - "**mezdama**"
+          - "**mezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**metot**"
+          - "**metot**"
+          - "**metot**"
+          - "**metot**"
+      - id: indeclinable -am
+        values:
+          - "**metam**"
+          - "**metam**"
+          - "**metam**"
+          - "**metam**"
+      - id: past active
+        values:
+          - "**metis**"
+          - "**metuši**"
+          - "**metusi**"
+          - "**metušas**"
+      - id: present passive
+        values:
+          - "**metams**"
+          - "**metami**"
+          - "**metama**"
+          - "**metamas**"
+      - id: past passive
+        values:
+          - mests
+          - mesti
+          - mesta
+          - mestas

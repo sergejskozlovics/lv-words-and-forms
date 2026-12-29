@@ -1,0 +1,244 @@
+entry: stāt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**stāju**"
+          - "**stāju**"
+          - stāšu
+      - id: second person singular
+        values:
+          - "**stāj**"
+          - "**stāji**"
+          - stāsi
+      - id: third person singular
+        values:
+          - "**stāj**"
+          - "**stāja**"
+          - stās
+      - id: first person plural
+        values:
+          - "**stājam**"
+          - "**stājām**"
+          - stāsim
+      - id: second person plural
+        values:
+          - "**stājat**"
+          - "**stājāt**"
+          - "stāsiet, stāsit"
+      - id: third person plural
+        values:
+          - "**stāj**"
+          - "**stāja**"
+          - stās
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **stājis**"
+          - "esmu **stājusi**"
+          - "biju **stājis**"
+          - "biju **stājusi**"
+          - "būšu **stājis**"
+          - "būšu **stājusi**"
+      - id: second person singular
+        values:
+          - "esi **stājis**"
+          - "esi **stājusi**"
+          - "biji **stājis**"
+          - "biji **stājusi**"
+          - "būsi **stājis**"
+          - "būsi **stājusi**"
+      - id: third person singular
+        values:
+          - "ir **stājis**"
+          - "ir **stājusi**"
+          - "bija **stājis**"
+          - "bija **stājusi**"
+          - "būs **stājis**"
+          - "būs **stājusi**"
+      - id: first person plural
+        values:
+          - "esam **stājuši**"
+          - "esam **stājušas**"
+          - "bijām **stājuši**"
+          - "bijām **stājušas**"
+          - "būsim **stājuši**"
+          - "būsim **stājušas**"
+      - id: second person plural
+        values:
+          - "esat **stājuši**"
+          - "esat **stājušas**"
+          - "bijāt **stājuši**"
+          - "bijāt **stājušas**"
+          - "būsiet **stājuši**, būsit **stājuši**"
+          - "būsiet **stājušas**, būsit **stājušas**"
+      - id: third person plural
+        values:
+          - "ir **stājuši**"
+          - "ir **stājušas**"
+          - "bija **stājuši**"
+          - "bija **stājušas**"
+          - "būs **stājuši**"
+          - "būs **stājušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**stāj**"
+      - id: first person plural
+        values:
+          - stāsim
+      - id: second person plural
+        values:
+          - "**stājiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **stāj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**stājot**"
+          - stāšot
+      - id: second person, singular and plural
+        values:
+          - "**stājot**"
+          - stāšot
+      - id: third person, singular and plural
+        values:
+          - "**stājot**"
+          - stāšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **stājis**"
+          - "esot **stājuši**"
+          - "esot **stājusi**"
+          - "esot **stājušas**"
+      - id: perfect future
+        values:
+          - "būšot **stājis**"
+          - "būšot **stājuši**"
+          - "būšot **stājusi**"
+          - "būšot **stājušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - stātu
+          - stātu
+          - stātu
+          - stātu
+      - id: past
+        values:
+          - "būtu **stājis**"
+          - "būtu **stājuši**"
+          - "būtu **stājusi**"
+          - "būtu **stājušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāstāj**"
+      - id: past
+        values:
+          - "bija **jāstāj**"
+      - id: future
+        values:
+          - "būs **jāstāj**"
+      - id: reported
+        values:
+          - "esot **jāstāj**"
+      - id: conditional
+        values:
+          - "būtu **jāstāj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**stājošs**"
+          - "**stājoši**"
+          - "**stājoša**"
+          - "**stājošas**"
+      - id: partly declinable
+        values:
+          - stādams
+          - stādami
+          - stādama
+          - stādamas
+      - id: indeclinable -ot
+        values:
+          - "**stājot**"
+          - "**stājot**"
+          - "**stājot**"
+          - "**stājot**"
+      - id: indeclinable -am
+        values:
+          - "**stājam**"
+          - "**stājam**"
+          - "**stājam**"
+          - "**stājam**"
+      - id: past active
+        values:
+          - "**stājis**"
+          - "**stājuši**"
+          - "**stājusi**"
+          - "**stājušas**"
+      - id: present passive
+        values:
+          - "**stājams**"
+          - "**stājami**"
+          - "**stājama**"
+          - "**stājamas**"
+      - id: past passive
+        values:
+          - stāts
+          - stāti
+          - stāta
+          - stātas

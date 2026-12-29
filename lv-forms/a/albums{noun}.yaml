@@ -1,0 +1,75 @@
+entry: albums
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - albums
+          - albumi
+      - id: genitive
+        values:
+          - albuma
+          - albumu
+      - id: dative
+        values:
+          - albumam
+          - albumiem
+      - id: accusative
+        values:
+          - albumu
+          - albumus
+      - id: instrumental
+        values:
+          - ar albumu
+          - ar albumiem
+      - id: locative
+        values:
+          - albumā
+          - albumos
+      - id: vocative
+        values:
+          - "albums, album"
+          - albumi
+  - type: diminutive forms
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - albumiņš
+          - albumiņi
+      - id: genitive
+        values:
+          - albumiņa
+          - albumiņu
+      - id: dative
+        values:
+          - albumiņam
+          - albumiņiem
+      - id: accusative
+        values:
+          - albumiņu
+          - albumiņus
+      - id: instrumental
+        values:
+          - ar albumiņu
+          - ar albumiņiem
+      - id: locative
+        values:
+          - albumiņā
+          - albumiņos
+      - id: vocative
+        values:
+          - albumiņ
+          - albumiņi

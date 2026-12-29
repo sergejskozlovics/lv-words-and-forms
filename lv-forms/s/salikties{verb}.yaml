@@ -1,0 +1,244 @@
+entry: salikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saliekos**"
+          - salikos
+          - salikšos
+      - id: second person singular
+        values:
+          - "**saliecies**"
+          - salikies
+          - saliksies
+      - id: third person singular
+        values:
+          - "**saliekas**"
+          - salikās
+          - saliksies
+      - id: first person plural
+        values:
+          - "**saliekamies**"
+          - salikāmies
+          - saliksimies
+      - id: second person plural
+        values:
+          - "**saliekaties**"
+          - salikāties
+          - "saliksieties, saliksities"
+      - id: third person plural
+        values:
+          - "**saliekas**"
+          - salikās
+          - saliksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **salicies**"
+          - esmu salikusies
+          - "biju **salicies**"
+          - biju salikusies
+          - "būšu **salicies**"
+          - būšu salikusies
+      - id: second person singular
+        values:
+          - "esi **salicies**"
+          - esi salikusies
+          - "biji **salicies**"
+          - biji salikusies
+          - "būsi **salicies**"
+          - būsi salikusies
+      - id: third person singular
+        values:
+          - "ir **salicies**"
+          - ir salikusies
+          - "bija **salicies**"
+          - bija salikusies
+          - "būs **salicies**"
+          - būs salikusies
+      - id: first person plural
+        values:
+          - esam salikušies
+          - esam salikušās
+          - bijām salikušies
+          - bijām salikušās
+          - būsim salikušies
+          - būsim salikušās
+      - id: second person plural
+        values:
+          - esat salikušies
+          - esat salikušās
+          - bijāt salikušies
+          - bijāt salikušās
+          - "būsiet salikušies, būsit salikušies"
+          - "būsiet salikušās, būsit salikušās"
+      - id: third person plural
+        values:
+          - ir salikušies
+          - ir salikušās
+          - bija salikušies
+          - bija salikušās
+          - būs salikušies
+          - būs salikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saliecies**"
+      - id: first person plural
+        values:
+          - "saliksimies, **saliekamies**"
+      - id: second person plural
+        values:
+          - "**saliecieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **saliekas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saliekoties**"
+          - salikšoties
+      - id: second person, singular and plural
+        values:
+          - "**saliekoties**"
+          - salikšoties
+      - id: third person, singular and plural
+        values:
+          - "**saliekoties**"
+          - salikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **salicies**"
+          - esot salikušies
+          - esot salikusies
+          - esot salikušās
+      - id: perfect future
+        values:
+          - "būšot **salicies**"
+          - būšot salikušies
+          - būšot salikusies
+          - būšot salikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saliktos
+          - saliktos
+          - saliktos
+          - saliktos
+      - id: past
+        values:
+          - "būtu **salicies**"
+          - būtu salikušies
+          - būtu salikusies
+          - būtu salikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaliekas**"
+      - id: past
+        values:
+          - "bija **jāsaliekas**"
+      - id: future
+        values:
+          - "būs **jāsaliekas**"
+      - id: reported
+        values:
+          - "esot **jāsaliekas**"
+      - id: conditional
+        values:
+          - "būtu **jāsaliekas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saliekošies**"
+          - "**saliekošies**"
+          - "**saliekošās**"
+          - "**saliekošās**"
+      - id: partly declinable
+        values:
+          - salikdamies
+          - salikdamies
+          - salikdamās
+          - salikdamās
+      - id: indeclinable -ot
+        values:
+          - "**saliekoties**"
+          - "**saliekoties**"
+          - "**saliekoties**"
+          - "**saliekoties**"
+      - id: indeclinable -am
+        values:
+          - "**saliekamies**"
+          - "**saliekamies**"
+          - "**saliekamies**"
+          - "**saliekamies**"
+      - id: past active
+        values:
+          - "**salicies**"
+          - salikušies
+          - salikusies
+          - salikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: sanīsties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sanīstos
+          - "**sanīdos**"
+          - "**sanīdīšos**"
+      - id: second person singular
+        values:
+          - sanīsties
+          - "**sanīdies**"
+          - "**sanīdīsies**"
+      - id: third person singular
+        values:
+          - sanīstas
+          - "**sanīdās**"
+          - "**sanīdīsies**"
+      - id: first person plural
+        values:
+          - sanīstamies
+          - "**sanīdāmies**"
+          - "**sanīdīsimies**"
+      - id: second person plural
+        values:
+          - sanīstaties
+          - "**sanīdāties**"
+          - "**sanīdīsieties**, **sanīdīsities**"
+      - id: third person plural
+        values:
+          - sanīstas
+          - "**sanīdās**"
+          - "**sanīdīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sanīdies**"
+          - "esmu **sanīdusies**"
+          - "biju **sanīdies**"
+          - "biju **sanīdusies**"
+          - "būšu **sanīdies**"
+          - "būšu **sanīdusies**"
+      - id: second person singular
+        values:
+          - "esi **sanīdies**"
+          - "esi **sanīdusies**"
+          - "biji **sanīdies**"
+          - "biji **sanīdusies**"
+          - "būsi **sanīdies**"
+          - "būsi **sanīdusies**"
+      - id: third person singular
+        values:
+          - "ir **sanīdies**"
+          - "ir **sanīdusies**"
+          - "bija **sanīdies**"
+          - "bija **sanīdusies**"
+          - "būs **sanīdies**"
+          - "būs **sanīdusies**"
+      - id: first person plural
+        values:
+          - "esam **sanīdušies**"
+          - "esam **sanīdušās**"
+          - "bijām **sanīdušies**"
+          - "bijām **sanīdušās**"
+          - "būsim **sanīdušies**"
+          - "būsim **sanīdušās**"
+      - id: second person plural
+        values:
+          - "esat **sanīdušies**"
+          - "esat **sanīdušās**"
+          - "bijāt **sanīdušies**"
+          - "bijāt **sanīdušās**"
+          - "būsiet **sanīdušies**, būsit **sanīdušies**"
+          - "būsiet **sanīdušās**, būsit **sanīdušās**"
+      - id: third person plural
+        values:
+          - "ir **sanīdušies**"
+          - "ir **sanīdušās**"
+          - "bija **sanīdušies**"
+          - "bija **sanīdušās**"
+          - "būs **sanīdušies**"
+          - "būs **sanīdušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sanīsties
+      - id: first person plural
+        values:
+          - "**sanīdīsimies**, sanīstamies"
+      - id: second person plural
+        values:
+          - sanīstieties
+      - id: third person, singular and plural
+        values:
+          - lai sanīstas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sanīstoties
+          - "**sanīdīšoties**"
+      - id: second person, singular and plural
+        values:
+          - sanīstoties
+          - "**sanīdīšoties**"
+      - id: third person, singular and plural
+        values:
+          - sanīstoties
+          - "**sanīdīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sanīdies**"
+          - "esot **sanīdušies**"
+          - "esot **sanīdusies**"
+          - "esot **sanīdušās**"
+      - id: perfect future
+        values:
+          - "būšot **sanīdies**"
+          - "būšot **sanīdušies**"
+          - "būšot **sanīdusies**"
+          - "būšot **sanīdušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sanīstos
+          - sanīstos
+          - sanīstos
+          - sanīstos
+      - id: past
+        values:
+          - "būtu **sanīdies**"
+          - "būtu **sanīdušies**"
+          - "būtu **sanīdusies**"
+          - "būtu **sanīdušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsanīstas
+      - id: past
+        values:
+          - bija jāsanīstas
+      - id: future
+        values:
+          - būs jāsanīstas
+      - id: reported
+        values:
+          - esot jāsanīstas
+      - id: conditional
+        values:
+          - būtu jāsanīstas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sanīstošies
+          - sanīstošies
+          - sanīstošās
+          - sanīstošās
+      - id: partly declinable
+        values:
+          - "**sanīzdamies**"
+          - "**sanīzdamies**"
+          - "**sanīzdamās**"
+          - "**sanīzdamās**"
+      - id: indeclinable -ot
+        values:
+          - sanīstoties
+          - sanīstoties
+          - sanīstoties
+          - sanīstoties
+      - id: indeclinable -am
+        values:
+          - sanīstamies
+          - sanīstamies
+          - sanīstamies
+          - sanīstamies
+      - id: past active
+        values:
+          - "**sanīdies**"
+          - "**sanīdušies**"
+          - "**sanīdusies**"
+          - "**sanīdušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

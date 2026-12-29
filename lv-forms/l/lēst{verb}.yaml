@@ -1,0 +1,244 @@
+entry: lēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**lēšu**"
+          - lēsu
+          - lēsīšu
+      - id: second person singular
+        values:
+          - lēs
+          - lēsi
+          - lēsīsi
+      - id: third person singular
+        values:
+          - "**lēš**"
+          - lēsa
+          - lēsīs
+      - id: first person plural
+        values:
+          - "**lēšam**"
+          - lēsām
+          - lēsīsim
+      - id: second person plural
+        values:
+          - "**lēšat**"
+          - lēsāt
+          - "lēsīsiet, lēsīsit"
+      - id: third person plural
+        values:
+          - "**lēš**"
+          - lēsa
+          - lēsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu lēsis
+          - esmu lēsusi
+          - biju lēsis
+          - biju lēsusi
+          - būšu lēsis
+          - būšu lēsusi
+      - id: second person singular
+        values:
+          - esi lēsis
+          - esi lēsusi
+          - biji lēsis
+          - biji lēsusi
+          - būsi lēsis
+          - būsi lēsusi
+      - id: third person singular
+        values:
+          - ir lēsis
+          - ir lēsusi
+          - bija lēsis
+          - bija lēsusi
+          - būs lēsis
+          - būs lēsusi
+      - id: first person plural
+        values:
+          - esam lēsuši
+          - esam lēsušas
+          - bijām lēsuši
+          - bijām lēsušas
+          - būsim lēsuši
+          - būsim lēsušas
+      - id: second person plural
+        values:
+          - esat lēsuši
+          - esat lēsušas
+          - bijāt lēsuši
+          - bijāt lēsušas
+          - "būsiet lēsuši, būsit lēsuši"
+          - "būsiet lēsušas, būsit lēsušas"
+      - id: third person plural
+        values:
+          - ir lēsuši
+          - ir lēsušas
+          - bija lēsuši
+          - bija lēsušas
+          - būs lēsuši
+          - būs lēsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - lēs
+      - id: first person plural
+        values:
+          - lēsīsim
+      - id: second person plural
+        values:
+          - lēsiet
+      - id: third person, singular and plural
+        values:
+          - "lai **lēš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**lēšot**"
+          - lēsīšot
+      - id: second person, singular and plural
+        values:
+          - "**lēšot**"
+          - lēsīšot
+      - id: third person, singular and plural
+        values:
+          - "**lēšot**"
+          - lēsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot lēsis
+          - esot lēsuši
+          - esot lēsusi
+          - esot lēsušas
+      - id: perfect future
+        values:
+          - būšot lēsis
+          - būšot lēsuši
+          - būšot lēsusi
+          - būšot lēsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lēstu
+          - lēstu
+          - lēstu
+          - lēstu
+      - id: past
+        values:
+          - būtu lēsis
+          - būtu lēsuši
+          - būtu lēsusi
+          - būtu lēsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālēš**"
+      - id: past
+        values:
+          - "bija **jālēš**"
+      - id: future
+        values:
+          - "būs **jālēš**"
+      - id: reported
+        values:
+          - "esot **jālēš**"
+      - id: conditional
+        values:
+          - "būtu **jālēš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**lēšošs**"
+          - "**lēšoši**"
+          - "**lēšoša**"
+          - "**lēšošas**"
+      - id: partly declinable
+        values:
+          - lēsdams
+          - lēsdami
+          - lēsdama
+          - lēsdamas
+      - id: indeclinable -ot
+        values:
+          - "**lēšot**"
+          - "**lēšot**"
+          - "**lēšot**"
+          - "**lēšot**"
+      - id: indeclinable -am
+        values:
+          - "**lēšam**"
+          - "**lēšam**"
+          - "**lēšam**"
+          - "**lēšam**"
+      - id: past active
+        values:
+          - lēsis
+          - lēsuši
+          - lēsusi
+          - lēsušas
+      - id: present passive
+        values:
+          - "**lēšams**"
+          - "**lēšami**"
+          - "**lēšama**"
+          - "**lēšamas**"
+      - id: past passive
+        values:
+          - lēsts
+          - lēsti
+          - lēsta
+          - lēstas

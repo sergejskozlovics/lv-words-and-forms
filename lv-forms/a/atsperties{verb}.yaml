@@ -1,0 +1,244 @@
+entry: atsperties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atsperos
+          - "**atspēros**"
+          - atsperšos
+      - id: second person singular
+        values:
+          - atsperies
+          - "**atspēries**"
+          - atspersies
+      - id: third person singular
+        values:
+          - atsperas
+          - "**atspērās**"
+          - atspersies
+      - id: first person plural
+        values:
+          - atsperamies
+          - "**atspērāmies**"
+          - atspersimies
+      - id: second person plural
+        values:
+          - atsperaties
+          - "**atspērāties**"
+          - "atspersieties, atspersities"
+      - id: third person plural
+        values:
+          - atsperas
+          - "**atspērās**"
+          - atspersies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atspēries**"
+          - "esmu **atspērusies**"
+          - "biju **atspēries**"
+          - "biju **atspērusies**"
+          - "būšu **atspēries**"
+          - "būšu **atspērusies**"
+      - id: second person singular
+        values:
+          - "esi **atspēries**"
+          - "esi **atspērusies**"
+          - "biji **atspēries**"
+          - "biji **atspērusies**"
+          - "būsi **atspēries**"
+          - "būsi **atspērusies**"
+      - id: third person singular
+        values:
+          - "ir **atspēries**"
+          - "ir **atspērusies**"
+          - "bija **atspēries**"
+          - "bija **atspērusies**"
+          - "būs **atspēries**"
+          - "būs **atspērusies**"
+      - id: first person plural
+        values:
+          - "esam **atspērušies**"
+          - "esam **atspērušās**"
+          - "bijām **atspērušies**"
+          - "bijām **atspērušās**"
+          - "būsim **atspērušies**"
+          - "būsim **atspērušās**"
+      - id: second person plural
+        values:
+          - "esat **atspērušies**"
+          - "esat **atspērušās**"
+          - "bijāt **atspērušies**"
+          - "bijāt **atspērušās**"
+          - "būsiet **atspērušies**, būsit **atspērušies**"
+          - "būsiet **atspērušās**, būsit **atspērušās**"
+      - id: third person plural
+        values:
+          - "ir **atspērušies**"
+          - "ir **atspērušās**"
+          - "bija **atspērušies**"
+          - "bija **atspērušās**"
+          - "būs **atspērušies**"
+          - "būs **atspērušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atsperies
+      - id: first person plural
+        values:
+          - atspersimies
+      - id: second person plural
+        values:
+          - atsperieties
+      - id: third person, singular and plural
+        values:
+          - lai atsperas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atsperoties
+          - atsperšoties
+      - id: second person, singular and plural
+        values:
+          - atsperoties
+          - atsperšoties
+      - id: third person, singular and plural
+        values:
+          - atsperoties
+          - atsperšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atspēries**"
+          - "esot **atspērušies**"
+          - "esot **atspērusies**"
+          - "esot **atspērušās**"
+      - id: perfect future
+        values:
+          - "būšot **atspēries**"
+          - "būšot **atspērušies**"
+          - "būšot **atspērusies**"
+          - "būšot **atspērušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atspertos
+          - atspertos
+          - atspertos
+          - atspertos
+      - id: past
+        values:
+          - "būtu **atspēries**"
+          - "būtu **atspērušies**"
+          - "būtu **atspērusies**"
+          - "būtu **atspērušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatsperas
+      - id: past
+        values:
+          - bija jāatsperas
+      - id: future
+        values:
+          - būs jāatsperas
+      - id: reported
+        values:
+          - esot jāatsperas
+      - id: conditional
+        values:
+          - būtu jāatsperas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atsperošies
+          - atsperošies
+          - atsperošās
+          - atsperošās
+      - id: partly declinable
+        values:
+          - atsperdamies
+          - atsperdamies
+          - atsperdamās
+          - atsperdamās
+      - id: indeclinable -ot
+        values:
+          - atsperoties
+          - atsperoties
+          - atsperoties
+          - atsperoties
+      - id: indeclinable -am
+        values:
+          - atsperamies
+          - atsperamies
+          - atsperamies
+          - atsperamies
+      - id: past active
+        values:
+          - "**atspēries**"
+          - "**atspērušies**"
+          - "**atspērusies**"
+          - "**atspērušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

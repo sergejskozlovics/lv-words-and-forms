@@ -1,0 +1,244 @@
+entry: iedurties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ieduros
+          - "**iedūros**"
+          - ieduršos
+      - id: second person singular
+        values:
+          - ieduries
+          - "**iedūries**"
+          - iedursies
+      - id: third person singular
+        values:
+          - ieduras
+          - "**iedūrās**"
+          - iedursies
+      - id: first person plural
+        values:
+          - ieduramies
+          - "**iedūrāmies**"
+          - iedursimies
+      - id: second person plural
+        values:
+          - ieduraties
+          - "**iedūrāties**"
+          - "iedursieties, iedursities"
+      - id: third person plural
+        values:
+          - ieduras
+          - "**iedūrās**"
+          - iedursies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iedūries**"
+          - "esmu **iedūrusies**"
+          - "biju **iedūries**"
+          - "biju **iedūrusies**"
+          - "būšu **iedūries**"
+          - "būšu **iedūrusies**"
+      - id: second person singular
+        values:
+          - "esi **iedūries**"
+          - "esi **iedūrusies**"
+          - "biji **iedūries**"
+          - "biji **iedūrusies**"
+          - "būsi **iedūries**"
+          - "būsi **iedūrusies**"
+      - id: third person singular
+        values:
+          - "ir **iedūries**"
+          - "ir **iedūrusies**"
+          - "bija **iedūries**"
+          - "bija **iedūrusies**"
+          - "būs **iedūries**"
+          - "būs **iedūrusies**"
+      - id: first person plural
+        values:
+          - "esam **iedūrušies**"
+          - "esam **iedūrušās**"
+          - "bijām **iedūrušies**"
+          - "bijām **iedūrušās**"
+          - "būsim **iedūrušies**"
+          - "būsim **iedūrušās**"
+      - id: second person plural
+        values:
+          - "esat **iedūrušies**"
+          - "esat **iedūrušās**"
+          - "bijāt **iedūrušies**"
+          - "bijāt **iedūrušās**"
+          - "būsiet **iedūrušies**, būsit **iedūrušies**"
+          - "būsiet **iedūrušās**, būsit **iedūrušās**"
+      - id: third person plural
+        values:
+          - "ir **iedūrušies**"
+          - "ir **iedūrušās**"
+          - "bija **iedūrušies**"
+          - "bija **iedūrušās**"
+          - "būs **iedūrušies**"
+          - "būs **iedūrušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ieduries
+      - id: first person plural
+        values:
+          - "iedursimies, ieduramies"
+      - id: second person plural
+        values:
+          - iedurieties
+      - id: third person, singular and plural
+        values:
+          - lai ieduras
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ieduroties
+          - ieduršoties
+      - id: second person, singular and plural
+        values:
+          - ieduroties
+          - ieduršoties
+      - id: third person, singular and plural
+        values:
+          - ieduroties
+          - ieduršoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iedūries**"
+          - "esot **iedūrušies**"
+          - "esot **iedūrusies**"
+          - "esot **iedūrušās**"
+      - id: perfect future
+        values:
+          - "būšot **iedūries**"
+          - "būšot **iedūrušies**"
+          - "būšot **iedūrusies**"
+          - "būšot **iedūrušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iedurtos
+          - iedurtos
+          - iedurtos
+          - iedurtos
+      - id: past
+        values:
+          - "būtu **iedūries**"
+          - "būtu **iedūrušies**"
+          - "būtu **iedūrusies**"
+          - "būtu **iedūrušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāieduras
+      - id: past
+        values:
+          - bija jāieduras
+      - id: future
+        values:
+          - būs jāieduras
+      - id: reported
+        values:
+          - esot jāieduras
+      - id: conditional
+        values:
+          - būtu jāieduras
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iedurošies
+          - iedurošies
+          - iedurošās
+          - iedurošās
+      - id: partly declinable
+        values:
+          - iedurdamies
+          - iedurdamies
+          - iedurdamās
+          - iedurdamās
+      - id: indeclinable -ot
+        values:
+          - ieduroties
+          - ieduroties
+          - ieduroties
+          - ieduroties
+      - id: indeclinable -am
+        values:
+          - ieduramies
+          - ieduramies
+          - ieduramies
+          - ieduramies
+      - id: past active
+        values:
+          - "**iedūries**"
+          - "**iedūrušies**"
+          - "**iedūrusies**"
+          - "**iedūrušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

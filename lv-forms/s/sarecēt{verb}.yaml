@@ -1,0 +1,364 @@
+entry: sarecēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sarecēju
+          - sarecēju
+          - sarecēšu
+      - id: second person singular
+        values:
+          - sarecē
+          - sarecēji
+          - sarecēsi
+      - id: third person singular
+        values:
+          - sarecē
+          - sarecēja
+          - sarecēs
+      - id: first person plural
+        values:
+          - sarecējam
+          - sarecējām
+          - sarecēsim
+      - id: second person plural
+        values:
+          - sarecējat
+          - sarecējāt
+          - "sarecēsiet, sarecēsit"
+      - id: third person plural
+        values:
+          - sarecē
+          - sarecēja
+          - sarecēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sarecu
+          - sarecēju
+          - sarecēšu
+      - id: second person singular
+        values:
+          - sareci
+          - sarecēji
+          - sarecēsi
+      - id: third person singular
+        values:
+          - sarec
+          - sarecēja
+          - sarecēs
+      - id: first person plural
+        values:
+          - sarecam
+          - sarecējām
+          - sarecēsim
+      - id: second person plural
+        values:
+          - sarecat
+          - sarecējāt
+          - "sarecēsiet, sarecēsit"
+      - id: third person plural
+        values:
+          - sarec
+          - sarecēja
+          - sarecēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sarecējis
+          - esmu sarecējusi
+          - biju sarecējis
+          - biju sarecējusi
+          - būšu sarecējis
+          - būšu sarecējusi
+      - id: second person singular
+        values:
+          - esi sarecējis
+          - esi sarecējusi
+          - biji sarecējis
+          - biji sarecējusi
+          - būsi sarecējis
+          - būsi sarecējusi
+      - id: third person singular
+        values:
+          - ir sarecējis
+          - ir sarecējusi
+          - bija sarecējis
+          - bija sarecējusi
+          - būs sarecējis
+          - būs sarecējusi
+      - id: first person plural
+        values:
+          - esam sarecējuši
+          - esam sarecējušas
+          - bijām sarecējuši
+          - bijām sarecējušas
+          - būsim sarecējuši
+          - būsim sarecējušas
+      - id: second person plural
+        values:
+          - esat sarecējuši
+          - esat sarecējušas
+          - bijāt sarecējuši
+          - bijāt sarecējušas
+          - "būsiet sarecējuši, būsit sarecējuši"
+          - "būsiet sarecējušas, būsit sarecējušas"
+      - id: third person plural
+        values:
+          - ir sarecējuši
+          - ir sarecējušas
+          - bija sarecējuši
+          - bija sarecējušas
+          - būs sarecējuši
+          - būs sarecējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - sarecē
+          - sareci
+      - id: first person plural
+        values:
+          - sarecēsim
+          - sarecēsim
+      - id: second person plural
+        values:
+          - sarecējiet
+          - sareciet
+      - id: third person, singular and plural
+        values:
+          - lai sarecē
+          - lai sarec
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sarecējot
+          - sarecēšot
+      - id: second person, singular and plural
+        values:
+          - sarecējot
+          - sarecēšot
+      - id: third person, singular and plural
+        values:
+          - sarecējot
+          - sarecēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sarecot
+          - sarecēšot
+      - id: second person, singular and plural
+        values:
+          - sarecot
+          - sarecēšot
+      - id: third person, singular and plural
+        values:
+          - sarecot
+          - sarecēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sarecējis
+          - esot sarecējuši
+          - esot sarecējusi
+          - esot sarecējušas
+      - id: perfect future
+        values:
+          - būšot sarecējis
+          - būšot sarecējuši
+          - būšot sarecējusi
+          - būšot sarecējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sarecētu
+          - sarecētu
+          - sarecētu
+          - sarecētu
+      - id: past
+        values:
+          - būtu sarecējis
+          - būtu sarecējuši
+          - būtu sarecējusi
+          - būtu sarecējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāsarecē
+          - jāsarec
+      - id: past
+        values:
+          - bija jāsarecē
+          - bija jāsarec
+      - id: future
+        values:
+          - būs jāsarecē
+          - būs jāsarec
+      - id: reported
+        values:
+          - esot jāsarecē
+          - esot jāsarec
+      - id: conditional
+        values:
+          - būtu jāsarecē
+          - būtu jāsarec
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sarecējošs
+          - sarecējoši
+          - sarecējoša
+          - sarecējošas
+      - id: partly declinable
+        values:
+          - sarecēdams
+          - sarecēdami
+          - sarecēdama
+          - sarecēdamas
+      - id: indeclinable -ot
+        values:
+          - sarecējot
+          - sarecējot
+          - sarecējot
+          - sarecējot
+      - id: indeclinable -am
+        values:
+          - sarecējam
+          - sarecējam
+          - sarecējam
+          - sarecējam
+      - id: past active
+        values:
+          - sarecējis
+          - sarecējuši
+          - sarecējusi
+          - sarecējušas
+      - id: present passive
+        values:
+          - sarecējams
+          - sarecējami
+          - sarecējama
+          - sarecējamas
+      - id: past passive
+        values:
+          - sarecēts
+          - sarecēti
+          - sarecēta
+          - sarecētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sarecošs
+          - sarecoši
+          - sarecoša
+          - sarecošas
+      - id: partly declinable
+        values:
+          - sarecēdams
+          - sarecēdami
+          - sarecēdama
+          - sarecēdamas
+      - id: indeclinable -ot
+        values:
+          - sarecot
+          - sarecot
+          - sarecot
+          - sarecot
+      - id: indeclinable -am
+        values:
+          - sarecam
+          - sarecam
+          - sarecam
+          - sarecam
+      - id: past active
+        values:
+          - sarecējis
+          - sarecējuši
+          - sarecējusi
+          - sarecējušas
+      - id: present passive
+        values:
+          - sarecams
+          - sarecami
+          - sarecama
+          - sarecamas
+      - id: past passive
+        values:
+          - sarecēts
+          - sarecēti
+          - sarecēta
+          - sarecētas

@@ -1,0 +1,244 @@
+entry: nolobt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nolobju
+          - nolobu
+          - nolobšu
+      - id: second person singular
+        values:
+          - nolob
+          - nolobi
+          - nolobsi
+      - id: third person singular
+        values:
+          - nolobj
+          - noloba
+          - nolobs
+      - id: first person plural
+        values:
+          - nolobjam
+          - nolobām
+          - nolobsim
+      - id: second person plural
+        values:
+          - nolobjat
+          - nolobāt
+          - "nolobsiet, nolobsit"
+      - id: third person plural
+        values:
+          - nolobj
+          - noloba
+          - nolobs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nolobis
+          - esmu nolobusi
+          - biju nolobis
+          - biju nolobusi
+          - būšu nolobis
+          - būšu nolobusi
+      - id: second person singular
+        values:
+          - esi nolobis
+          - esi nolobusi
+          - biji nolobis
+          - biji nolobusi
+          - būsi nolobis
+          - būsi nolobusi
+      - id: third person singular
+        values:
+          - ir nolobis
+          - ir nolobusi
+          - bija nolobis
+          - bija nolobusi
+          - būs nolobis
+          - būs nolobusi
+      - id: first person plural
+        values:
+          - esam nolobuši
+          - esam nolobušas
+          - bijām nolobuši
+          - bijām nolobušas
+          - būsim nolobuši
+          - būsim nolobušas
+      - id: second person plural
+        values:
+          - esat nolobuši
+          - esat nolobušas
+          - bijāt nolobuši
+          - bijāt nolobušas
+          - "būsiet nolobuši, būsit nolobuši"
+          - "būsiet nolobušas, būsit nolobušas"
+      - id: third person plural
+        values:
+          - ir nolobuši
+          - ir nolobušas
+          - bija nolobuši
+          - bija nolobušas
+          - būs nolobuši
+          - būs nolobušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nolob
+      - id: first person plural
+        values:
+          - "nolobsim, nolobjam"
+      - id: second person plural
+        values:
+          - nolobiet
+      - id: third person, singular and plural
+        values:
+          - lai nolobj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nolobjot
+          - nolobšot
+      - id: second person, singular and plural
+        values:
+          - nolobjot
+          - nolobšot
+      - id: third person, singular and plural
+        values:
+          - nolobjot
+          - nolobšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nolobis
+          - esot nolobuši
+          - esot nolobusi
+          - esot nolobušas
+      - id: perfect future
+        values:
+          - būšot nolobis
+          - būšot nolobuši
+          - būšot nolobusi
+          - būšot nolobušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nolobtu
+          - nolobtu
+          - nolobtu
+          - nolobtu
+      - id: past
+        values:
+          - būtu nolobis
+          - būtu nolobuši
+          - būtu nolobusi
+          - būtu nolobušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānolobj
+      - id: past
+        values:
+          - bija jānolobj
+      - id: future
+        values:
+          - būs jānolobj
+      - id: reported
+        values:
+          - esot jānolobj
+      - id: conditional
+        values:
+          - būtu jānolobj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nolobjošs
+          - nolobjoši
+          - nolobjoša
+          - nolobjošas
+      - id: partly declinable
+        values:
+          - nolobdams
+          - nolobdami
+          - nolobdama
+          - nolobdamas
+      - id: indeclinable -ot
+        values:
+          - nolobjot
+          - nolobjot
+          - nolobjot
+          - nolobjot
+      - id: indeclinable -am
+        values:
+          - nolobjam
+          - nolobjam
+          - nolobjam
+          - nolobjam
+      - id: past active
+        values:
+          - nolobis
+          - nolobuši
+          - nolobusi
+          - nolobušas
+      - id: present passive
+        values:
+          - nolobjams
+          - nolobjami
+          - nolobjama
+          - nolobjamas
+      - id: past passive
+        values:
+          - nolobts
+          - nolobti
+          - nolobta
+          - nolobtas

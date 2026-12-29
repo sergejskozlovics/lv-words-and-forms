@@ -1,0 +1,244 @@
+entry: ieliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ieleju**"
+          - "**ielēju**"
+          - ieliešu
+      - id: second person singular
+        values:
+          - "**ielej**"
+          - "**ielēji**"
+          - ieliesi
+      - id: third person singular
+        values:
+          - "**ielej**"
+          - "**ielēja**"
+          - ielies
+      - id: first person plural
+        values:
+          - "**ielejam**"
+          - "**ielējām**"
+          - ieliesim
+      - id: second person plural
+        values:
+          - "**ielejat**"
+          - "**ielējāt**"
+          - "ieliesiet, ieliesit"
+      - id: third person plural
+        values:
+          - "**ielej**"
+          - "**ielēja**"
+          - ielies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ielējis**"
+          - "esmu **ielējusi**"
+          - "biju **ielējis**"
+          - "biju **ielējusi**"
+          - "būšu **ielējis**"
+          - "būšu **ielējusi**"
+      - id: second person singular
+        values:
+          - "esi **ielējis**"
+          - "esi **ielējusi**"
+          - "biji **ielējis**"
+          - "biji **ielējusi**"
+          - "būsi **ielējis**"
+          - "būsi **ielējusi**"
+      - id: third person singular
+        values:
+          - "ir **ielējis**"
+          - "ir **ielējusi**"
+          - "bija **ielējis**"
+          - "bija **ielējusi**"
+          - "būs **ielējis**"
+          - "būs **ielējusi**"
+      - id: first person plural
+        values:
+          - "esam **ielējuši**"
+          - "esam **ielējušas**"
+          - "bijām **ielējuši**"
+          - "bijām **ielējušas**"
+          - "būsim **ielējuši**"
+          - "būsim **ielējušas**"
+      - id: second person plural
+        values:
+          - "esat **ielējuši**"
+          - "esat **ielējušas**"
+          - "bijāt **ielējuši**"
+          - "bijāt **ielējušas**"
+          - "būsiet **ielējuši**, būsit **ielējuši**"
+          - "būsiet **ielējušas**, būsit **ielējušas**"
+      - id: third person plural
+        values:
+          - "ir **ielējuši**"
+          - "ir **ielējušas**"
+          - "bija **ielējuši**"
+          - "bija **ielējušas**"
+          - "būs **ielējuši**"
+          - "būs **ielējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ielej**"
+      - id: first person plural
+        values:
+          - ieliesim
+      - id: second person plural
+        values:
+          - "**ielejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ielej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ielejot**"
+          - ieliešot
+      - id: second person, singular and plural
+        values:
+          - "**ielejot**"
+          - ieliešot
+      - id: third person, singular and plural
+        values:
+          - "**ielejot**"
+          - ieliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ielējis**"
+          - "esot **ielējuši**"
+          - "esot **ielējusi**"
+          - "esot **ielējušas**"
+      - id: perfect future
+        values:
+          - "būšot **ielējis**"
+          - "būšot **ielējuši**"
+          - "būšot **ielējusi**"
+          - "būšot **ielējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ielietu
+          - ielietu
+          - ielietu
+          - ielietu
+      - id: past
+        values:
+          - "būtu **ielējis**"
+          - "būtu **ielējuši**"
+          - "būtu **ielējusi**"
+          - "būtu **ielējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāielej**"
+      - id: past
+        values:
+          - "bija **jāielej**"
+      - id: future
+        values:
+          - "būs **jāielej**"
+      - id: reported
+        values:
+          - "esot **jāielej**"
+      - id: conditional
+        values:
+          - "būtu **jāielej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ielejošs**"
+          - "**ielejoši**"
+          - "**ielejoša**"
+          - "**ielejošas**"
+      - id: partly declinable
+        values:
+          - ieliedams
+          - ieliedami
+          - ieliedama
+          - ieliedamas
+      - id: indeclinable -ot
+        values:
+          - "**ielejot**"
+          - "**ielejot**"
+          - "**ielejot**"
+          - "**ielejot**"
+      - id: indeclinable -am
+        values:
+          - "**ielejam**"
+          - "**ielejam**"
+          - "**ielejam**"
+          - "**ielejam**"
+      - id: past active
+        values:
+          - "**ielējis**"
+          - "**ielējuši**"
+          - "**ielējusi**"
+          - "**ielējušas**"
+      - id: present passive
+        values:
+          - "**ielejams**"
+          - "**ielejami**"
+          - "**ielejama**"
+          - "**ielejamas**"
+      - id: past passive
+        values:
+          - ieliets
+          - ielieti
+          - ielieta
+          - ielietas

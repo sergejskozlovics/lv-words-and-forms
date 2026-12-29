@@ -1,0 +1,245 @@
+entry: piedzīt
+part-of-speech: verb
+conjugation: 1
+variant: piedzen
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piedzenu**"
+          - "**piedzinu**"
+          - piedzīšu
+      - id: second person singular
+        values:
+          - "**piedzen**"
+          - "**piedzini**"
+          - piedzīsi
+      - id: third person singular
+        values:
+          - "**piedzen**"
+          - "**piedzina**"
+          - piedzīs
+      - id: first person plural
+        values:
+          - "**piedzenam**"
+          - "**piedzinām**"
+          - piedzīsim
+      - id: second person plural
+        values:
+          - "**piedzenat**"
+          - "**piedzināt**"
+          - "piedzīsiet, piedzīsit"
+      - id: third person plural
+        values:
+          - "**piedzen**"
+          - "**piedzina**"
+          - piedzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piedzinis**"
+          - "esmu **piedzinusi**"
+          - "biju **piedzinis**"
+          - "biju **piedzinusi**"
+          - "būšu **piedzinis**"
+          - "būšu **piedzinusi**"
+      - id: second person singular
+        values:
+          - "esi **piedzinis**"
+          - "esi **piedzinusi**"
+          - "biji **piedzinis**"
+          - "biji **piedzinusi**"
+          - "būsi **piedzinis**"
+          - "būsi **piedzinusi**"
+      - id: third person singular
+        values:
+          - "ir **piedzinis**"
+          - "ir **piedzinusi**"
+          - "bija **piedzinis**"
+          - "bija **piedzinusi**"
+          - "būs **piedzinis**"
+          - "būs **piedzinusi**"
+      - id: first person plural
+        values:
+          - "esam **piedzinuši**"
+          - "esam **piedzinušas**"
+          - "bijām **piedzinuši**"
+          - "bijām **piedzinušas**"
+          - "būsim **piedzinuši**"
+          - "būsim **piedzinušas**"
+      - id: second person plural
+        values:
+          - "esat **piedzinuši**"
+          - "esat **piedzinušas**"
+          - "bijāt **piedzinuši**"
+          - "bijāt **piedzinušas**"
+          - "būsiet **piedzinuši**, būsit **piedzinuši**"
+          - "būsiet **piedzinušas**, būsit **piedzinušas**"
+      - id: third person plural
+        values:
+          - "ir **piedzinuši**"
+          - "ir **piedzinušas**"
+          - "bija **piedzinuši**"
+          - "bija **piedzinušas**"
+          - "būs **piedzinuši**"
+          - "būs **piedzinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piedzen**"
+      - id: first person plural
+        values:
+          - "piedzīsim, **piedzenam**"
+      - id: second person plural
+        values:
+          - "**piedzeniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piedzen**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piedzenot**"
+          - piedzīšot
+      - id: second person, singular and plural
+        values:
+          - "**piedzenot**"
+          - piedzīšot
+      - id: third person, singular and plural
+        values:
+          - "**piedzenot**"
+          - piedzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piedzinis**"
+          - "esot **piedzinuši**"
+          - "esot **piedzinusi**"
+          - "esot **piedzinušas**"
+      - id: perfect future
+        values:
+          - "būšot **piedzinis**"
+          - "būšot **piedzinuši**"
+          - "būšot **piedzinusi**"
+          - "būšot **piedzinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piedzītu
+          - piedzītu
+          - piedzītu
+          - piedzītu
+      - id: past
+        values:
+          - "būtu **piedzinis**"
+          - "būtu **piedzinuši**"
+          - "būtu **piedzinusi**"
+          - "būtu **piedzinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiedzen**"
+      - id: past
+        values:
+          - "bija **jāpiedzen**"
+      - id: future
+        values:
+          - "būs **jāpiedzen**"
+      - id: reported
+        values:
+          - "esot **jāpiedzen**"
+      - id: conditional
+        values:
+          - "būtu **jāpiedzen**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piedzenošs**"
+          - "**piedzenoši**"
+          - "**piedzenoša**"
+          - "**piedzenošas**"
+      - id: partly declinable
+        values:
+          - piedzīdams
+          - piedzīdami
+          - piedzīdama
+          - piedzīdamas
+      - id: indeclinable -ot
+        values:
+          - "**piedzenot**"
+          - "**piedzenot**"
+          - "**piedzenot**"
+          - "**piedzenot**"
+      - id: indeclinable -am
+        values:
+          - "**piedzenam**"
+          - "**piedzenam**"
+          - "**piedzenam**"
+          - "**piedzenam**"
+      - id: past active
+        values:
+          - "**piedzinis**"
+          - "**piedzinuši**"
+          - "**piedzinusi**"
+          - "**piedzinušas**"
+      - id: present passive
+        values:
+          - "**piedzenams**"
+          - "**piedzenami**"
+          - "**piedzenama**"
+          - "**piedzenamas**"
+      - id: past passive
+        values:
+          - piedzīts
+          - piedzīti
+          - piedzīta
+          - piedzītas

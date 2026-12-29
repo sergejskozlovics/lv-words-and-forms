@@ -1,0 +1,244 @@
+entry: medot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - medoju
+          - medoju
+          - medošu
+      - id: second person singular
+        values:
+          - medo
+          - medoji
+          - medosi
+      - id: third person singular
+        values:
+          - medo
+          - medoja
+          - medos
+      - id: first person plural
+        values:
+          - medojam
+          - medojām
+          - medosim
+      - id: second person plural
+        values:
+          - medojat
+          - medojāt
+          - "medosiet, medosit"
+      - id: third person plural
+        values:
+          - medo
+          - medoja
+          - medos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu medojis
+          - esmu medojusi
+          - biju medojis
+          - biju medojusi
+          - būšu medojis
+          - būšu medojusi
+      - id: second person singular
+        values:
+          - esi medojis
+          - esi medojusi
+          - biji medojis
+          - biji medojusi
+          - būsi medojis
+          - būsi medojusi
+      - id: third person singular
+        values:
+          - ir medojis
+          - ir medojusi
+          - bija medojis
+          - bija medojusi
+          - būs medojis
+          - būs medojusi
+      - id: first person plural
+        values:
+          - esam medojuši
+          - esam medojušas
+          - bijām medojuši
+          - bijām medojušas
+          - būsim medojuši
+          - būsim medojušas
+      - id: second person plural
+        values:
+          - esat medojuši
+          - esat medojušas
+          - bijāt medojuši
+          - bijāt medojušas
+          - "būsiet medojuši, būsit medojuši"
+          - "būsiet medojušas, būsit medojušas"
+      - id: third person plural
+        values:
+          - ir medojuši
+          - ir medojušas
+          - bija medojuši
+          - bija medojušas
+          - būs medojuši
+          - būs medojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - medo
+      - id: first person plural
+        values:
+          - "medosim, medojam"
+      - id: second person plural
+        values:
+          - medojiet
+      - id: third person, singular and plural
+        values:
+          - lai medo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - medojot
+          - medošot
+      - id: second person, singular and plural
+        values:
+          - medojot
+          - medošot
+      - id: third person, singular and plural
+        values:
+          - medojot
+          - medošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot medojis
+          - esot medojuši
+          - esot medojusi
+          - esot medojušas
+      - id: perfect future
+        values:
+          - būšot medojis
+          - būšot medojuši
+          - būšot medojusi
+          - būšot medojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - medotu
+          - medotu
+          - medotu
+          - medotu
+      - id: past
+        values:
+          - būtu medojis
+          - būtu medojuši
+          - būtu medojusi
+          - būtu medojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmedo
+      - id: past
+        values:
+          - bija jāmedo
+      - id: future
+        values:
+          - būs jāmedo
+      - id: reported
+        values:
+          - esot jāmedo
+      - id: conditional
+        values:
+          - būtu jāmedo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - medojošs
+          - medojoši
+          - medojoša
+          - medojošas
+      - id: partly declinable
+        values:
+          - medodams
+          - medodami
+          - medodama
+          - medodamas
+      - id: indeclinable -ot
+        values:
+          - medojot
+          - medojot
+          - medojot
+          - medojot
+      - id: indeclinable -am
+        values:
+          - medojam
+          - medojam
+          - medojam
+          - medojam
+      - id: past active
+        values:
+          - medojis
+          - medojuši
+          - medojusi
+          - medojušas
+      - id: present passive
+        values:
+          - medojams
+          - medojami
+          - medojama
+          - medojamas
+      - id: past passive
+        values:
+          - medots
+          - medoti
+          - medota
+          - medotas

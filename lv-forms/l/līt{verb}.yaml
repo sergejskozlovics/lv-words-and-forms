@@ -1,0 +1,244 @@
+entry: līt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - līstu
+          - "**liju**"
+          - līšu
+      - id: second person singular
+        values:
+          - līsti
+          - "**liji**"
+          - līsi
+      - id: third person singular
+        values:
+          - līst
+          - "**lija**"
+          - līs
+      - id: first person plural
+        values:
+          - līstam
+          - "**lijām**"
+          - līsim
+      - id: second person plural
+        values:
+          - līstat
+          - "**lijāt**"
+          - "līsiet, līsit"
+      - id: third person plural
+        values:
+          - līst
+          - "**lija**"
+          - līs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **lijis**"
+          - "esmu **lijusi**"
+          - "biju **lijis**"
+          - "biju **lijusi**"
+          - "būšu **lijis**"
+          - "būšu **lijusi**"
+      - id: second person singular
+        values:
+          - "esi **lijis**"
+          - "esi **lijusi**"
+          - "biji **lijis**"
+          - "biji **lijusi**"
+          - "būsi **lijis**"
+          - "būsi **lijusi**"
+      - id: third person singular
+        values:
+          - "ir **lijis**"
+          - "ir **lijusi**"
+          - "bija **lijis**"
+          - "bija **lijusi**"
+          - "būs **lijis**"
+          - "būs **lijusi**"
+      - id: first person plural
+        values:
+          - "esam **lijuši**"
+          - "esam **lijušas**"
+          - "bijām **lijuši**"
+          - "bijām **lijušas**"
+          - "būsim **lijuši**"
+          - "būsim **lijušas**"
+      - id: second person plural
+        values:
+          - "esat **lijuši**"
+          - "esat **lijušas**"
+          - "bijāt **lijuši**"
+          - "bijāt **lijušas**"
+          - "būsiet **lijuši**, būsit **lijuši**"
+          - "būsiet **lijušas**, būsit **lijušas**"
+      - id: third person plural
+        values:
+          - "ir **lijuši**"
+          - "ir **lijušas**"
+          - "bija **lijuši**"
+          - "bija **lijušas**"
+          - "būs **lijuši**"
+          - "būs **lijušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - līsti
+      - id: first person plural
+        values:
+          - līsim
+      - id: second person plural
+        values:
+          - līstiet
+      - id: third person, singular and plural
+        values:
+          - lai līst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - līstot
+          - līšot
+      - id: second person, singular and plural
+        values:
+          - līstot
+          - līšot
+      - id: third person, singular and plural
+        values:
+          - līstot
+          - līšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **lijis**"
+          - "esot **lijuši**"
+          - "esot **lijusi**"
+          - "esot **lijušas**"
+      - id: perfect future
+        values:
+          - "būšot **lijis**"
+          - "būšot **lijuši**"
+          - "būšot **lijusi**"
+          - "būšot **lijušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lītu
+          - lītu
+          - lītu
+          - lītu
+      - id: past
+        values:
+          - "būtu **lijis**"
+          - "būtu **lijuši**"
+          - "būtu **lijusi**"
+          - "būtu **lijušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jālīst
+      - id: past
+        values:
+          - bija jālīst
+      - id: future
+        values:
+          - būs jālīst
+      - id: reported
+        values:
+          - esot jālīst
+      - id: conditional
+        values:
+          - būtu jālīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - līstošs
+          - līstoši
+          - līstoša
+          - līstošas
+      - id: partly declinable
+        values:
+          - līdams
+          - līdami
+          - līdama
+          - līdamas
+      - id: indeclinable -ot
+        values:
+          - līstot
+          - līstot
+          - līstot
+          - līstot
+      - id: indeclinable -am
+        values:
+          - līstam
+          - līstam
+          - līstam
+          - līstam
+      - id: past active
+        values:
+          - "**lijis**"
+          - "**lijuši**"
+          - "**lijusi**"
+          - "**lijušas**"
+      - id: present passive
+        values:
+          - līstams
+          - līstami
+          - līstama
+          - līstamas
+      - id: past passive
+        values:
+          - līts
+          - līti
+          - līta
+          - lītas

@@ -1,0 +1,244 @@
+entry: glaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**glaužu**"
+          - "**glaudu**"
+          - "**glaudīšu**"
+      - id: second person singular
+        values:
+          - "**glaud**"
+          - "**glaudi**"
+          - "**glaudīsi**"
+      - id: third person singular
+        values:
+          - "**glauž**"
+          - "**glauda**"
+          - "**glaudīs**"
+      - id: first person plural
+        values:
+          - "**glaužam**"
+          - "**glaudām**"
+          - "**glaudīsim**"
+      - id: second person plural
+        values:
+          - "**glaužat**"
+          - "**glaudāt**"
+          - "**glaudīsiet**, **glaudīsit**"
+      - id: third person plural
+        values:
+          - "**glauž**"
+          - "**glauda**"
+          - "**glaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **glaudis**"
+          - "esmu **glaudusi**"
+          - "biju **glaudis**"
+          - "biju **glaudusi**"
+          - "būšu **glaudis**"
+          - "būšu **glaudusi**"
+      - id: second person singular
+        values:
+          - "esi **glaudis**"
+          - "esi **glaudusi**"
+          - "biji **glaudis**"
+          - "biji **glaudusi**"
+          - "būsi **glaudis**"
+          - "būsi **glaudusi**"
+      - id: third person singular
+        values:
+          - "ir **glaudis**"
+          - "ir **glaudusi**"
+          - "bija **glaudis**"
+          - "bija **glaudusi**"
+          - "būs **glaudis**"
+          - "būs **glaudusi**"
+      - id: first person plural
+        values:
+          - "esam **glauduši**"
+          - "esam **glaudušas**"
+          - "bijām **glauduši**"
+          - "bijām **glaudušas**"
+          - "būsim **glauduši**"
+          - "būsim **glaudušas**"
+      - id: second person plural
+        values:
+          - "esat **glauduši**"
+          - "esat **glaudušas**"
+          - "bijāt **glauduši**"
+          - "bijāt **glaudušas**"
+          - "būsiet **glauduši**, būsit **glauduši**"
+          - "būsiet **glaudušas**, būsit **glaudušas**"
+      - id: third person plural
+        values:
+          - "ir **glauduši**"
+          - "ir **glaudušas**"
+          - "bija **glauduši**"
+          - "bija **glaudušas**"
+          - "būs **glauduši**"
+          - "būs **glaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**glaud**"
+      - id: first person plural
+        values:
+          - "**glaudīsim**"
+      - id: second person plural
+        values:
+          - "**glaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **glauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**glaužot**"
+          - "**glaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**glaužot**"
+          - "**glaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**glaužot**"
+          - "**glaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **glaudis**"
+          - "esot **glauduši**"
+          - "esot **glaudusi**"
+          - "esot **glaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **glaudis**"
+          - "būšot **glauduši**"
+          - "būšot **glaudusi**"
+          - "būšot **glaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - glaustu
+          - glaustu
+          - glaustu
+          - glaustu
+      - id: past
+        values:
+          - "būtu **glaudis**"
+          - "būtu **glauduši**"
+          - "būtu **glaudusi**"
+          - "būtu **glaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāglauž**"
+      - id: past
+        values:
+          - "bija **jāglauž**"
+      - id: future
+        values:
+          - "būs **jāglauž**"
+      - id: reported
+        values:
+          - "esot **jāglauž**"
+      - id: conditional
+        values:
+          - "būtu **jāglauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**glaužošs**"
+          - "**glaužoši**"
+          - "**glaužoša**"
+          - "**glaužošas**"
+      - id: partly declinable
+        values:
+          - "**glauzdams**"
+          - "**glauzdami**"
+          - "**glauzdama**"
+          - "**glauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**glaužot**"
+          - "**glaužot**"
+          - "**glaužot**"
+          - "**glaužot**"
+      - id: indeclinable -am
+        values:
+          - "**glaužam**"
+          - "**glaužam**"
+          - "**glaužam**"
+          - "**glaužam**"
+      - id: past active
+        values:
+          - "**glaudis**"
+          - "**glauduši**"
+          - "**glaudusi**"
+          - "**glaudušas**"
+      - id: present passive
+        values:
+          - "**glaužams**"
+          - "**glaužami**"
+          - "**glaužama**"
+          - "**glaužamas**"
+      - id: past passive
+        values:
+          - glausts
+          - glausti
+          - glausta
+          - glaustas

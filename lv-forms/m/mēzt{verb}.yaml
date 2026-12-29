@@ -1,0 +1,244 @@
+entry: mēzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**mēžu**"
+          - mēzu
+          - mēzīšu
+      - id: second person singular
+        values:
+          - mēz
+          - mēzi
+          - mēzīsi
+      - id: third person singular
+        values:
+          - "**mēž**"
+          - mēza
+          - mēzīs
+      - id: first person plural
+        values:
+          - "**mēžam**"
+          - mēzām
+          - mēzīsim
+      - id: second person plural
+        values:
+          - "**mēžat**"
+          - mēzāt
+          - "mēzīsiet, mēzīsit"
+      - id: third person plural
+        values:
+          - "**mēž**"
+          - mēza
+          - mēzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu mēzis
+          - esmu mēzusi
+          - biju mēzis
+          - biju mēzusi
+          - būšu mēzis
+          - būšu mēzusi
+      - id: second person singular
+        values:
+          - esi mēzis
+          - esi mēzusi
+          - biji mēzis
+          - biji mēzusi
+          - būsi mēzis
+          - būsi mēzusi
+      - id: third person singular
+        values:
+          - ir mēzis
+          - ir mēzusi
+          - bija mēzis
+          - bija mēzusi
+          - būs mēzis
+          - būs mēzusi
+      - id: first person plural
+        values:
+          - esam mēzuši
+          - esam mēzušas
+          - bijām mēzuši
+          - bijām mēzušas
+          - būsim mēzuši
+          - būsim mēzušas
+      - id: second person plural
+        values:
+          - esat mēzuši
+          - esat mēzušas
+          - bijāt mēzuši
+          - bijāt mēzušas
+          - "būsiet mēzuši, būsit mēzuši"
+          - "būsiet mēzušas, būsit mēzušas"
+      - id: third person plural
+        values:
+          - ir mēzuši
+          - ir mēzušas
+          - bija mēzuši
+          - bija mēzušas
+          - būs mēzuši
+          - būs mēzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mēz
+      - id: first person plural
+        values:
+          - mēzīsim
+      - id: second person plural
+        values:
+          - mēziet
+      - id: third person, singular and plural
+        values:
+          - "lai **mēž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**mēžot**"
+          - mēzīšot
+      - id: second person, singular and plural
+        values:
+          - "**mēžot**"
+          - mēzīšot
+      - id: third person, singular and plural
+        values:
+          - "**mēžot**"
+          - mēzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot mēzis
+          - esot mēzuši
+          - esot mēzusi
+          - esot mēzušas
+      - id: perfect future
+        values:
+          - būšot mēzis
+          - būšot mēzuši
+          - būšot mēzusi
+          - būšot mēzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mēztu
+          - mēztu
+          - mēztu
+          - mēztu
+      - id: past
+        values:
+          - būtu mēzis
+          - būtu mēzuši
+          - būtu mēzusi
+          - būtu mēzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmēž**"
+      - id: past
+        values:
+          - "bija **jāmēž**"
+      - id: future
+        values:
+          - "būs **jāmēž**"
+      - id: reported
+        values:
+          - "esot **jāmēž**"
+      - id: conditional
+        values:
+          - "būtu **jāmēž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**mēžošs**"
+          - "**mēžoši**"
+          - "**mēžoša**"
+          - "**mēžošas**"
+      - id: partly declinable
+        values:
+          - mēzdams
+          - mēzdami
+          - mēzdama
+          - mēzdamas
+      - id: indeclinable -ot
+        values:
+          - "**mēžot**"
+          - "**mēžot**"
+          - "**mēžot**"
+          - "**mēžot**"
+      - id: indeclinable -am
+        values:
+          - "**mēžam**"
+          - "**mēžam**"
+          - "**mēžam**"
+          - "**mēžam**"
+      - id: past active
+        values:
+          - mēzis
+          - mēzuši
+          - mēzusi
+          - mēzušas
+      - id: present passive
+        values:
+          - "**mēžams**"
+          - "**mēžami**"
+          - "**mēžama**"
+          - "**mēžamas**"
+      - id: past passive
+        values:
+          - mēzts
+          - mēzti
+          - mēzta
+          - mēztas

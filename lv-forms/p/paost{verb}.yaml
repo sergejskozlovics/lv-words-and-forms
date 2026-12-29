@@ -1,0 +1,244 @@
+entry: paost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paožu**"
+          - "**paodu**"
+          - "**paodīšu**"
+      - id: second person singular
+        values:
+          - "**paod**"
+          - "**paodi**"
+          - "**paodīsi**"
+      - id: third person singular
+        values:
+          - "**paož**"
+          - "**paoda**"
+          - "**paodīs**"
+      - id: first person plural
+        values:
+          - "**paožam**"
+          - "**paodām**"
+          - "**paodīsim**"
+      - id: second person plural
+        values:
+          - "**paožat**"
+          - "**paodāt**"
+          - "**paodīsiet**, **paodīsit**"
+      - id: third person plural
+        values:
+          - "**paož**"
+          - "**paoda**"
+          - "**paodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paodis**"
+          - "esmu **paodusi**"
+          - "biju **paodis**"
+          - "biju **paodusi**"
+          - "būšu **paodis**"
+          - "būšu **paodusi**"
+      - id: second person singular
+        values:
+          - "esi **paodis**"
+          - "esi **paodusi**"
+          - "biji **paodis**"
+          - "biji **paodusi**"
+          - "būsi **paodis**"
+          - "būsi **paodusi**"
+      - id: third person singular
+        values:
+          - "ir **paodis**"
+          - "ir **paodusi**"
+          - "bija **paodis**"
+          - "bija **paodusi**"
+          - "būs **paodis**"
+          - "būs **paodusi**"
+      - id: first person plural
+        values:
+          - "esam **paoduši**"
+          - "esam **paodušas**"
+          - "bijām **paoduši**"
+          - "bijām **paodušas**"
+          - "būsim **paoduši**"
+          - "būsim **paodušas**"
+      - id: second person plural
+        values:
+          - "esat **paoduši**"
+          - "esat **paodušas**"
+          - "bijāt **paoduši**"
+          - "bijāt **paodušas**"
+          - "būsiet **paoduši**, būsit **paoduši**"
+          - "būsiet **paodušas**, būsit **paodušas**"
+      - id: third person plural
+        values:
+          - "ir **paoduši**"
+          - "ir **paodušas**"
+          - "bija **paoduši**"
+          - "bija **paodušas**"
+          - "būs **paoduši**"
+          - "būs **paodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paod**"
+      - id: first person plural
+        values:
+          - "**paodīsim**"
+      - id: second person plural
+        values:
+          - "**paodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paožot**"
+          - "**paodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**paožot**"
+          - "**paodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**paožot**"
+          - "**paodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paodis**"
+          - "esot **paoduši**"
+          - "esot **paodusi**"
+          - "esot **paodušas**"
+      - id: perfect future
+        values:
+          - "būšot **paodis**"
+          - "būšot **paoduši**"
+          - "būšot **paodusi**"
+          - "būšot **paodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paostu
+          - paostu
+          - paostu
+          - paostu
+      - id: past
+        values:
+          - "būtu **paodis**"
+          - "būtu **paoduši**"
+          - "būtu **paodusi**"
+          - "būtu **paodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaož**"
+      - id: past
+        values:
+          - "bija **jāpaož**"
+      - id: future
+        values:
+          - "būs **jāpaož**"
+      - id: reported
+        values:
+          - "esot **jāpaož**"
+      - id: conditional
+        values:
+          - "būtu **jāpaož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paožošs**"
+          - "**paožoši**"
+          - "**paožoša**"
+          - "**paožošas**"
+      - id: partly declinable
+        values:
+          - "**paozdams**"
+          - "**paozdami**"
+          - "**paozdama**"
+          - "**paozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**paožot**"
+          - "**paožot**"
+          - "**paožot**"
+          - "**paožot**"
+      - id: indeclinable -am
+        values:
+          - "**paožam**"
+          - "**paožam**"
+          - "**paožam**"
+          - "**paožam**"
+      - id: past active
+        values:
+          - "**paodis**"
+          - "**paoduši**"
+          - "**paodusi**"
+          - "**paodušas**"
+      - id: present passive
+        values:
+          - "**paožams**"
+          - "**paožami**"
+          - "**paožama**"
+          - "**paožamas**"
+      - id: past passive
+        values:
+          - paosts
+          - paosti
+          - paosta
+          - paostas

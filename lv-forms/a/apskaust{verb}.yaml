@@ -1,0 +1,244 @@
+entry: apskaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apskaužu**"
+          - "**apskaudu**"
+          - "**apskaudīšu**"
+      - id: second person singular
+        values:
+          - "**apskaud**"
+          - "**apskaudi**"
+          - "**apskaudīsi**"
+      - id: third person singular
+        values:
+          - "**apskauž**"
+          - "**apskauda**"
+          - "**apskaudīs**"
+      - id: first person plural
+        values:
+          - "**apskaužam**"
+          - "**apskaudām**"
+          - "**apskaudīsim**"
+      - id: second person plural
+        values:
+          - "**apskaužat**"
+          - "**apskaudāt**"
+          - "**apskaudīsiet**, **apskaudīsit**"
+      - id: third person plural
+        values:
+          - "**apskauž**"
+          - "**apskauda**"
+          - "**apskaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apskaudis**"
+          - "esmu **apskaudusi**"
+          - "biju **apskaudis**"
+          - "biju **apskaudusi**"
+          - "būšu **apskaudis**"
+          - "būšu **apskaudusi**"
+      - id: second person singular
+        values:
+          - "esi **apskaudis**"
+          - "esi **apskaudusi**"
+          - "biji **apskaudis**"
+          - "biji **apskaudusi**"
+          - "būsi **apskaudis**"
+          - "būsi **apskaudusi**"
+      - id: third person singular
+        values:
+          - "ir **apskaudis**"
+          - "ir **apskaudusi**"
+          - "bija **apskaudis**"
+          - "bija **apskaudusi**"
+          - "būs **apskaudis**"
+          - "būs **apskaudusi**"
+      - id: first person plural
+        values:
+          - "esam **apskauduši**"
+          - "esam **apskaudušas**"
+          - "bijām **apskauduši**"
+          - "bijām **apskaudušas**"
+          - "būsim **apskauduši**"
+          - "būsim **apskaudušas**"
+      - id: second person plural
+        values:
+          - "esat **apskauduši**"
+          - "esat **apskaudušas**"
+          - "bijāt **apskauduši**"
+          - "bijāt **apskaudušas**"
+          - "būsiet **apskauduši**, būsit **apskauduši**"
+          - "būsiet **apskaudušas**, būsit **apskaudušas**"
+      - id: third person plural
+        values:
+          - "ir **apskauduši**"
+          - "ir **apskaudušas**"
+          - "bija **apskauduši**"
+          - "bija **apskaudušas**"
+          - "būs **apskauduši**"
+          - "būs **apskaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apskaud**"
+      - id: first person plural
+        values:
+          - "**apskaudīsim**"
+      - id: second person plural
+        values:
+          - "**apskaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apskauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apskaužot**"
+          - "**apskaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**apskaužot**"
+          - "**apskaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**apskaužot**"
+          - "**apskaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apskaudis**"
+          - "esot **apskauduši**"
+          - "esot **apskaudusi**"
+          - "esot **apskaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **apskaudis**"
+          - "būšot **apskauduši**"
+          - "būšot **apskaudusi**"
+          - "būšot **apskaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apskaustu
+          - apskaustu
+          - apskaustu
+          - apskaustu
+      - id: past
+        values:
+          - "būtu **apskaudis**"
+          - "būtu **apskauduši**"
+          - "būtu **apskaudusi**"
+          - "būtu **apskaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapskauž**"
+      - id: past
+        values:
+          - "bija **jāapskauž**"
+      - id: future
+        values:
+          - "būs **jāapskauž**"
+      - id: reported
+        values:
+          - "esot **jāapskauž**"
+      - id: conditional
+        values:
+          - "būtu **jāapskauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apskaužošs**"
+          - "**apskaužoši**"
+          - "**apskaužoša**"
+          - "**apskaužošas**"
+      - id: partly declinable
+        values:
+          - "**apskauzdams**"
+          - "**apskauzdami**"
+          - "**apskauzdama**"
+          - "**apskauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**apskaužot**"
+          - "**apskaužot**"
+          - "**apskaužot**"
+          - "**apskaužot**"
+      - id: indeclinable -am
+        values:
+          - "**apskaužam**"
+          - "**apskaužam**"
+          - "**apskaužam**"
+          - "**apskaužam**"
+      - id: past active
+        values:
+          - "**apskaudis**"
+          - "**apskauduši**"
+          - "**apskaudusi**"
+          - "**apskaudušas**"
+      - id: present passive
+        values:
+          - "**apskaužams**"
+          - "**apskaužami**"
+          - "**apskaužama**"
+          - "**apskaužamas**"
+      - id: past passive
+        values:
+          - apskausts
+          - apskausti
+          - apskausta
+          - apskaustas

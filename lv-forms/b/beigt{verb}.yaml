@@ -1,0 +1,244 @@
+entry: beigt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**beidzu**"
+          - "**beidzu**"
+          - beigšu
+      - id: second person singular
+        values:
+          - "**beidz**"
+          - "**beidzi**"
+          - beigsi
+      - id: third person singular
+        values:
+          - "**beidz**"
+          - "**beidza**"
+          - beigs
+      - id: first person plural
+        values:
+          - "**beidzam**"
+          - "**beidzām**"
+          - beigsim
+      - id: second person plural
+        values:
+          - "**beidzat**"
+          - "**beidzāt**"
+          - "beigsiet, beigsit"
+      - id: third person plural
+        values:
+          - "**beidz**"
+          - "**beidza**"
+          - beigs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **beidzis**"
+          - esmu beigusi
+          - "biju **beidzis**"
+          - biju beigusi
+          - "būšu **beidzis**"
+          - būšu beigusi
+      - id: second person singular
+        values:
+          - "esi **beidzis**"
+          - esi beigusi
+          - "biji **beidzis**"
+          - biji beigusi
+          - "būsi **beidzis**"
+          - būsi beigusi
+      - id: third person singular
+        values:
+          - "ir **beidzis**"
+          - ir beigusi
+          - "bija **beidzis**"
+          - bija beigusi
+          - "būs **beidzis**"
+          - būs beigusi
+      - id: first person plural
+        values:
+          - esam beiguši
+          - esam beigušas
+          - bijām beiguši
+          - bijām beigušas
+          - būsim beiguši
+          - būsim beigušas
+      - id: second person plural
+        values:
+          - esat beiguši
+          - esat beigušas
+          - bijāt beiguši
+          - bijāt beigušas
+          - "būsiet beiguši, būsit beiguši"
+          - "būsiet beigušas, būsit beigušas"
+      - id: third person plural
+        values:
+          - ir beiguši
+          - ir beigušas
+          - bija beiguši
+          - bija beigušas
+          - būs beiguši
+          - būs beigušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**beidz**"
+      - id: first person plural
+        values:
+          - beigsim
+      - id: second person plural
+        values:
+          - "**beidziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **beidz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**beidzot**"
+          - beigšot
+      - id: second person, singular and plural
+        values:
+          - "**beidzot**"
+          - beigšot
+      - id: third person, singular and plural
+        values:
+          - "**beidzot**"
+          - beigšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **beidzis**"
+          - esot beiguši
+          - esot beigusi
+          - esot beigušas
+      - id: perfect future
+        values:
+          - "būšot **beidzis**"
+          - būšot beiguši
+          - būšot beigusi
+          - būšot beigušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - beigtu
+          - beigtu
+          - beigtu
+          - beigtu
+      - id: past
+        values:
+          - "būtu **beidzis**"
+          - būtu beiguši
+          - būtu beigusi
+          - būtu beigušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jābeidz**"
+      - id: past
+        values:
+          - "bija **jābeidz**"
+      - id: future
+        values:
+          - "būs **jābeidz**"
+      - id: reported
+        values:
+          - "esot **jābeidz**"
+      - id: conditional
+        values:
+          - "būtu **jābeidz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**beidzošs**"
+          - "**beidzoši**"
+          - "**beidzoša**"
+          - "**beidzošas**"
+      - id: partly declinable
+        values:
+          - beigdams
+          - beigdami
+          - beigdama
+          - beigdamas
+      - id: indeclinable -ot
+        values:
+          - "**beidzot**"
+          - "**beidzot**"
+          - "**beidzot**"
+          - "**beidzot**"
+      - id: indeclinable -am
+        values:
+          - "**beidzam**"
+          - "**beidzam**"
+          - "**beidzam**"
+          - "**beidzam**"
+      - id: past active
+        values:
+          - "**beidzis**"
+          - beiguši
+          - beigusi
+          - beigušas
+      - id: present passive
+        values:
+          - "**beidzams**"
+          - "**beidzami**"
+          - "**beidzama**"
+          - "**beidzamas**"
+      - id: past passive
+        values:
+          - beigts
+          - beigti
+          - beigta
+          - beigtas

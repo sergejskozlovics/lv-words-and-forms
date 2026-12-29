@@ -1,0 +1,244 @@
+entry: maukt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**maucu**"
+          - "**maucu**"
+          - maukšu
+      - id: second person singular
+        values:
+          - "**mauc**"
+          - "**mauci**"
+          - mauksi
+      - id: third person singular
+        values:
+          - "**mauc**"
+          - "**mauca**"
+          - mauks
+      - id: first person plural
+        values:
+          - "**maucam**"
+          - "**maucām**"
+          - mauksim
+      - id: second person plural
+        values:
+          - "**maucat**"
+          - "**maucāt**"
+          - "mauksiet, mauksit"
+      - id: third person plural
+        values:
+          - "**mauc**"
+          - "**mauca**"
+          - mauks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **maucis**"
+          - esmu maukusi
+          - "biju **maucis**"
+          - biju maukusi
+          - "būšu **maucis**"
+          - būšu maukusi
+      - id: second person singular
+        values:
+          - "esi **maucis**"
+          - esi maukusi
+          - "biji **maucis**"
+          - biji maukusi
+          - "būsi **maucis**"
+          - būsi maukusi
+      - id: third person singular
+        values:
+          - "ir **maucis**"
+          - ir maukusi
+          - "bija **maucis**"
+          - bija maukusi
+          - "būs **maucis**"
+          - būs maukusi
+      - id: first person plural
+        values:
+          - esam maukuši
+          - esam maukušas
+          - bijām maukuši
+          - bijām maukušas
+          - būsim maukuši
+          - būsim maukušas
+      - id: second person plural
+        values:
+          - esat maukuši
+          - esat maukušas
+          - bijāt maukuši
+          - bijāt maukušas
+          - "būsiet maukuši, būsit maukuši"
+          - "būsiet maukušas, būsit maukušas"
+      - id: third person plural
+        values:
+          - ir maukuši
+          - ir maukušas
+          - bija maukuši
+          - bija maukušas
+          - būs maukuši
+          - būs maukušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**mauc**"
+      - id: first person plural
+        values:
+          - "mauksim, **maucam**"
+      - id: second person plural
+        values:
+          - "**mauciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **mauc**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**maucot**"
+          - maukšot
+      - id: second person, singular and plural
+        values:
+          - "**maucot**"
+          - maukšot
+      - id: third person, singular and plural
+        values:
+          - "**maucot**"
+          - maukšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **maucis**"
+          - esot maukuši
+          - esot maukusi
+          - esot maukušas
+      - id: perfect future
+        values:
+          - "būšot **maucis**"
+          - būšot maukuši
+          - būšot maukusi
+          - būšot maukušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mauktu
+          - mauktu
+          - mauktu
+          - mauktu
+      - id: past
+        values:
+          - "būtu **maucis**"
+          - būtu maukuši
+          - būtu maukusi
+          - būtu maukušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmauc**"
+      - id: past
+        values:
+          - "bija **jāmauc**"
+      - id: future
+        values:
+          - "būs **jāmauc**"
+      - id: reported
+        values:
+          - "esot **jāmauc**"
+      - id: conditional
+        values:
+          - "būtu **jāmauc**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**maucošs**"
+          - "**maucoši**"
+          - "**maucoša**"
+          - "**maucošas**"
+      - id: partly declinable
+        values:
+          - maukdams
+          - maukdami
+          - maukdama
+          - maukdamas
+      - id: indeclinable -ot
+        values:
+          - "**maucot**"
+          - "**maucot**"
+          - "**maucot**"
+          - "**maucot**"
+      - id: indeclinable -am
+        values:
+          - "**maucam**"
+          - "**maucam**"
+          - "**maucam**"
+          - "**maucam**"
+      - id: past active
+        values:
+          - "**maucis**"
+          - maukuši
+          - maukusi
+          - maukušas
+      - id: present passive
+        values:
+          - "**maucams**"
+          - "**maucami**"
+          - "**maucama**"
+          - "**maucamas**"
+      - id: past passive
+        values:
+          - maukts
+          - maukti
+          - maukta
+          - mauktas

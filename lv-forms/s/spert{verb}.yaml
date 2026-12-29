@@ -1,0 +1,244 @@
+entry: spert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - speru
+          - "**spēru**"
+          - speršu
+      - id: second person singular
+        values:
+          - sper
+          - "**spēri**"
+          - spersi
+      - id: third person singular
+        values:
+          - sper
+          - "**spēra**"
+          - spers
+      - id: first person plural
+        values:
+          - speram
+          - "**spērām**"
+          - spersim
+      - id: second person plural
+        values:
+          - sperat
+          - "**spērāt**"
+          - "spersiet, spersit"
+      - id: third person plural
+        values:
+          - sper
+          - "**spēra**"
+          - spers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **spēris**"
+          - "esmu **spērusi**"
+          - "biju **spēris**"
+          - "biju **spērusi**"
+          - "būšu **spēris**"
+          - "būšu **spērusi**"
+      - id: second person singular
+        values:
+          - "esi **spēris**"
+          - "esi **spērusi**"
+          - "biji **spēris**"
+          - "biji **spērusi**"
+          - "būsi **spēris**"
+          - "būsi **spērusi**"
+      - id: third person singular
+        values:
+          - "ir **spēris**"
+          - "ir **spērusi**"
+          - "bija **spēris**"
+          - "bija **spērusi**"
+          - "būs **spēris**"
+          - "būs **spērusi**"
+      - id: first person plural
+        values:
+          - "esam **spēruši**"
+          - "esam **spērušas**"
+          - "bijām **spēruši**"
+          - "bijām **spērušas**"
+          - "būsim **spēruši**"
+          - "būsim **spērušas**"
+      - id: second person plural
+        values:
+          - "esat **spēruši**"
+          - "esat **spērušas**"
+          - "bijāt **spēruši**"
+          - "bijāt **spērušas**"
+          - "būsiet **spēruši**, būsit **spēruši**"
+          - "būsiet **spērušas**, būsit **spērušas**"
+      - id: third person plural
+        values:
+          - "ir **spēruši**"
+          - "ir **spērušas**"
+          - "bija **spēruši**"
+          - "bija **spērušas**"
+          - "būs **spēruši**"
+          - "būs **spērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sper
+      - id: first person plural
+        values:
+          - spersim
+      - id: second person plural
+        values:
+          - speriet
+      - id: third person, singular and plural
+        values:
+          - lai sper
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sperot
+          - speršot
+      - id: second person, singular and plural
+        values:
+          - sperot
+          - speršot
+      - id: third person, singular and plural
+        values:
+          - sperot
+          - speršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **spēris**"
+          - "esot **spēruši**"
+          - "esot **spērusi**"
+          - "esot **spērušas**"
+      - id: perfect future
+        values:
+          - "būšot **spēris**"
+          - "būšot **spēruši**"
+          - "būšot **spērusi**"
+          - "būšot **spērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spertu
+          - spertu
+          - spertu
+          - spertu
+      - id: past
+        values:
+          - "būtu **spēris**"
+          - "būtu **spēruši**"
+          - "būtu **spērusi**"
+          - "būtu **spērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsper
+      - id: past
+        values:
+          - bija jāsper
+      - id: future
+        values:
+          - būs jāsper
+      - id: reported
+        values:
+          - esot jāsper
+      - id: conditional
+        values:
+          - būtu jāsper
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sperošs
+          - speroši
+          - speroša
+          - sperošas
+      - id: partly declinable
+        values:
+          - sperdams
+          - sperdami
+          - sperdama
+          - sperdamas
+      - id: indeclinable -ot
+        values:
+          - sperot
+          - sperot
+          - sperot
+          - sperot
+      - id: indeclinable -am
+        values:
+          - speram
+          - speram
+          - speram
+          - speram
+      - id: past active
+        values:
+          - "**spēris**"
+          - "**spēruši**"
+          - "**spērusi**"
+          - "**spērušas**"
+      - id: present passive
+        values:
+          - sperams
+          - sperami
+          - sperama
+          - speramas
+      - id: past passive
+        values:
+          - sperts
+          - sperti
+          - sperta
+          - spertas

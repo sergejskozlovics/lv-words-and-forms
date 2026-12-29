@@ -1,0 +1,244 @@
+entry: alkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - alkstu
+          - alku
+          - alkšu
+      - id: second person singular
+        values:
+          - alksti
+          - alki
+          - alksi
+      - id: third person singular
+        values:
+          - alkst
+          - alka
+          - alks
+      - id: first person plural
+        values:
+          - alkstam
+          - alkām
+          - alksim
+      - id: second person plural
+        values:
+          - alkstat
+          - alkāt
+          - "alksiet, alksit"
+      - id: third person plural
+        values:
+          - alkst
+          - alka
+          - alks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **alcis**"
+          - esmu alkusi
+          - "biju **alcis**"
+          - biju alkusi
+          - "būšu **alcis**"
+          - būšu alkusi
+      - id: second person singular
+        values:
+          - "esi **alcis**"
+          - esi alkusi
+          - "biji **alcis**"
+          - biji alkusi
+          - "būsi **alcis**"
+          - būsi alkusi
+      - id: third person singular
+        values:
+          - "ir **alcis**"
+          - ir alkusi
+          - "bija **alcis**"
+          - bija alkusi
+          - "būs **alcis**"
+          - būs alkusi
+      - id: first person plural
+        values:
+          - esam alkuši
+          - esam alkušas
+          - bijām alkuši
+          - bijām alkušas
+          - būsim alkuši
+          - būsim alkušas
+      - id: second person plural
+        values:
+          - esat alkuši
+          - esat alkušas
+          - bijāt alkuši
+          - bijāt alkušas
+          - "būsiet alkuši, būsit alkuši"
+          - "būsiet alkušas, būsit alkušas"
+      - id: third person plural
+        values:
+          - ir alkuši
+          - ir alkušas
+          - bija alkuši
+          - bija alkušas
+          - būs alkuši
+          - būs alkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - alksti
+      - id: first person plural
+        values:
+          - alksim
+      - id: second person plural
+        values:
+          - alkstiet
+      - id: third person, singular and plural
+        values:
+          - lai alkst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - alkstot
+          - alkšot
+      - id: second person, singular and plural
+        values:
+          - alkstot
+          - alkšot
+      - id: third person, singular and plural
+        values:
+          - alkstot
+          - alkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **alcis**"
+          - esot alkuši
+          - esot alkusi
+          - esot alkušas
+      - id: perfect future
+        values:
+          - "būšot **alcis**"
+          - būšot alkuši
+          - būšot alkusi
+          - būšot alkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - alktu
+          - alktu
+          - alktu
+          - alktu
+      - id: past
+        values:
+          - "būtu **alcis**"
+          - būtu alkuši
+          - būtu alkusi
+          - būtu alkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāalkst
+      - id: past
+        values:
+          - bija jāalkst
+      - id: future
+        values:
+          - būs jāalkst
+      - id: reported
+        values:
+          - esot jāalkst
+      - id: conditional
+        values:
+          - būtu jāalkst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - alkstošs
+          - alkstoši
+          - alkstoša
+          - alkstošas
+      - id: partly declinable
+        values:
+          - alkdams
+          - alkdami
+          - alkdama
+          - alkdamas
+      - id: indeclinable -ot
+        values:
+          - alkstot
+          - alkstot
+          - alkstot
+          - alkstot
+      - id: indeclinable -am
+        values:
+          - alkstam
+          - alkstam
+          - alkstam
+          - alkstam
+      - id: past active
+        values:
+          - "**alcis**"
+          - alkuši
+          - alkusi
+          - alkušas
+      - id: present passive
+        values:
+          - alkstams
+          - alkstami
+          - alkstama
+          - alkstamas
+      - id: past passive
+        values:
+          - alkts
+          - alkti
+          - alkta
+          - alktas

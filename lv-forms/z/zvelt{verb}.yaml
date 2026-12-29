@@ -1,0 +1,244 @@
+entry: zvelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**zveļu**"
+          - "**zvēlu**"
+          - zvelšu
+      - id: second person singular
+        values:
+          - zvel
+          - "**zvēli**"
+          - zvelsi
+      - id: third person singular
+        values:
+          - "**zveļ**"
+          - "**zvēla**"
+          - zvels
+      - id: first person plural
+        values:
+          - "**zveļam**"
+          - "**zvēlām**"
+          - zvelsim
+      - id: second person plural
+        values:
+          - "**zveļat**"
+          - "**zvēlāt**"
+          - "zvelsiet, zvelsit"
+      - id: third person plural
+        values:
+          - "**zveļ**"
+          - "**zvēla**"
+          - zvels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **zvēlis**"
+          - "esmu **zvēlusi**"
+          - "biju **zvēlis**"
+          - "biju **zvēlusi**"
+          - "būšu **zvēlis**"
+          - "būšu **zvēlusi**"
+      - id: second person singular
+        values:
+          - "esi **zvēlis**"
+          - "esi **zvēlusi**"
+          - "biji **zvēlis**"
+          - "biji **zvēlusi**"
+          - "būsi **zvēlis**"
+          - "būsi **zvēlusi**"
+      - id: third person singular
+        values:
+          - "ir **zvēlis**"
+          - "ir **zvēlusi**"
+          - "bija **zvēlis**"
+          - "bija **zvēlusi**"
+          - "būs **zvēlis**"
+          - "būs **zvēlusi**"
+      - id: first person plural
+        values:
+          - "esam **zvēluši**"
+          - "esam **zvēlušas**"
+          - "bijām **zvēluši**"
+          - "bijām **zvēlušas**"
+          - "būsim **zvēluši**"
+          - "būsim **zvēlušas**"
+      - id: second person plural
+        values:
+          - "esat **zvēluši**"
+          - "esat **zvēlušas**"
+          - "bijāt **zvēluši**"
+          - "bijāt **zvēlušas**"
+          - "būsiet **zvēluši**, būsit **zvēluši**"
+          - "būsiet **zvēlušas**, būsit **zvēlušas**"
+      - id: third person plural
+        values:
+          - "ir **zvēluši**"
+          - "ir **zvēlušas**"
+          - "bija **zvēluši**"
+          - "bija **zvēlušas**"
+          - "būs **zvēluši**"
+          - "būs **zvēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - zvel
+      - id: first person plural
+        values:
+          - zvelsim
+      - id: second person plural
+        values:
+          - zveliet
+      - id: third person, singular and plural
+        values:
+          - "lai **zveļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**zveļot**"
+          - zvelšot
+      - id: second person, singular and plural
+        values:
+          - "**zveļot**"
+          - zvelšot
+      - id: third person, singular and plural
+        values:
+          - "**zveļot**"
+          - zvelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **zvēlis**"
+          - "esot **zvēluši**"
+          - "esot **zvēlusi**"
+          - "esot **zvēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **zvēlis**"
+          - "būšot **zvēluši**"
+          - "būšot **zvēlusi**"
+          - "būšot **zvēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - zveltu
+          - zveltu
+          - zveltu
+          - zveltu
+      - id: past
+        values:
+          - "būtu **zvēlis**"
+          - "būtu **zvēluši**"
+          - "būtu **zvēlusi**"
+          - "būtu **zvēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāzveļ**"
+      - id: past
+        values:
+          - "bija **jāzveļ**"
+      - id: future
+        values:
+          - "būs **jāzveļ**"
+      - id: reported
+        values:
+          - "esot **jāzveļ**"
+      - id: conditional
+        values:
+          - "būtu **jāzveļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**zveļošs**"
+          - "**zveļoši**"
+          - "**zveļoša**"
+          - "**zveļošas**"
+      - id: partly declinable
+        values:
+          - zveldams
+          - zveldami
+          - zveldama
+          - zveldamas
+      - id: indeclinable -ot
+        values:
+          - "**zveļot**"
+          - "**zveļot**"
+          - "**zveļot**"
+          - "**zveļot**"
+      - id: indeclinable -am
+        values:
+          - "**zveļam**"
+          - "**zveļam**"
+          - "**zveļam**"
+          - "**zveļam**"
+      - id: past active
+        values:
+          - "**zvēlis**"
+          - "**zvēluši**"
+          - "**zvēlusi**"
+          - "**zvēlušas**"
+      - id: present passive
+        values:
+          - "**zveļams**"
+          - "**zveļami**"
+          - "**zveļama**"
+          - "**zveļamas**"
+      - id: past passive
+        values:
+          - zvelts
+          - zvelti
+          - zvelta
+          - zveltas

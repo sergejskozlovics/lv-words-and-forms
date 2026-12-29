@@ -1,0 +1,244 @@
+entry: apkaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apkauju**"
+          - "**apkāvu**"
+          - apkaušu
+      - id: second person singular
+        values:
+          - "**apkauj**"
+          - "**apkāvi**"
+          - apkausi
+      - id: third person singular
+        values:
+          - "**apkauj**"
+          - "**apkāva**"
+          - apkaus
+      - id: first person plural
+        values:
+          - "**apkaujam**"
+          - "**apkāvām**"
+          - apkausim
+      - id: second person plural
+        values:
+          - "**apkaujat**"
+          - "**apkāvāt**"
+          - "apkausiet, apkausit"
+      - id: third person plural
+        values:
+          - "**apkauj**"
+          - "**apkāva**"
+          - apkaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apkāvis**"
+          - "esmu **apkāvusi**"
+          - "biju **apkāvis**"
+          - "biju **apkāvusi**"
+          - "būšu **apkāvis**"
+          - "būšu **apkāvusi**"
+      - id: second person singular
+        values:
+          - "esi **apkāvis**"
+          - "esi **apkāvusi**"
+          - "biji **apkāvis**"
+          - "biji **apkāvusi**"
+          - "būsi **apkāvis**"
+          - "būsi **apkāvusi**"
+      - id: third person singular
+        values:
+          - "ir **apkāvis**"
+          - "ir **apkāvusi**"
+          - "bija **apkāvis**"
+          - "bija **apkāvusi**"
+          - "būs **apkāvis**"
+          - "būs **apkāvusi**"
+      - id: first person plural
+        values:
+          - "esam **apkāvuši**"
+          - "esam **apkāvušas**"
+          - "bijām **apkāvuši**"
+          - "bijām **apkāvušas**"
+          - "būsim **apkāvuši**"
+          - "būsim **apkāvušas**"
+      - id: second person plural
+        values:
+          - "esat **apkāvuši**"
+          - "esat **apkāvušas**"
+          - "bijāt **apkāvuši**"
+          - "bijāt **apkāvušas**"
+          - "būsiet **apkāvuši**, būsit **apkāvuši**"
+          - "būsiet **apkāvušas**, būsit **apkāvušas**"
+      - id: third person plural
+        values:
+          - "ir **apkāvuši**"
+          - "ir **apkāvušas**"
+          - "bija **apkāvuši**"
+          - "bija **apkāvušas**"
+          - "būs **apkāvuši**"
+          - "būs **apkāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apkauj**"
+      - id: first person plural
+        values:
+          - "apkausim, **apkaujam**"
+      - id: second person plural
+        values:
+          - "**apkaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apkauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apkaujot**"
+          - apkaušot
+      - id: second person, singular and plural
+        values:
+          - "**apkaujot**"
+          - apkaušot
+      - id: third person, singular and plural
+        values:
+          - "**apkaujot**"
+          - apkaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apkāvis**"
+          - "esot **apkāvuši**"
+          - "esot **apkāvusi**"
+          - "esot **apkāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **apkāvis**"
+          - "būšot **apkāvuši**"
+          - "būšot **apkāvusi**"
+          - "būšot **apkāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apkautu
+          - apkautu
+          - apkautu
+          - apkautu
+      - id: past
+        values:
+          - "būtu **apkāvis**"
+          - "būtu **apkāvuši**"
+          - "būtu **apkāvusi**"
+          - "būtu **apkāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapkauj**"
+      - id: past
+        values:
+          - "bija **jāapkauj**"
+      - id: future
+        values:
+          - "būs **jāapkauj**"
+      - id: reported
+        values:
+          - "esot **jāapkauj**"
+      - id: conditional
+        values:
+          - "būtu **jāapkauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apkaujošs**"
+          - "**apkaujoši**"
+          - "**apkaujoša**"
+          - "**apkaujošas**"
+      - id: partly declinable
+        values:
+          - apkaudams
+          - apkaudami
+          - apkaudama
+          - apkaudamas
+      - id: indeclinable -ot
+        values:
+          - "**apkaujot**"
+          - "**apkaujot**"
+          - "**apkaujot**"
+          - "**apkaujot**"
+      - id: indeclinable -am
+        values:
+          - "**apkaujam**"
+          - "**apkaujam**"
+          - "**apkaujam**"
+          - "**apkaujam**"
+      - id: past active
+        values:
+          - "**apkāvis**"
+          - "**apkāvuši**"
+          - "**apkāvusi**"
+          - "**apkāvušas**"
+      - id: present passive
+        values:
+          - "**apkaujams**"
+          - "**apkaujami**"
+          - "**apkaujama**"
+          - "**apkaujamas**"
+      - id: past passive
+        values:
+          - apkauts
+          - apkauti
+          - apkauta
+          - apkautas

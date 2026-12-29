@@ -1,0 +1,244 @@
+entry: piekosties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piekožos**"
+          - "**piekodos**"
+          - "**piekodīšos**"
+      - id: second person singular
+        values:
+          - "**piekodies**"
+          - "**piekodies**"
+          - "**piekodīsies**"
+      - id: third person singular
+        values:
+          - "**piekožas**"
+          - "**piekodās**"
+          - "**piekodīsies**"
+      - id: first person plural
+        values:
+          - "**piekožamies**"
+          - "**piekodāmies**"
+          - "**piekodīsimies**"
+      - id: second person plural
+        values:
+          - "**piekožaties**"
+          - "**piekodāties**"
+          - "**piekodīsieties**, **piekodīsities**"
+      - id: third person plural
+        values:
+          - "**piekožas**"
+          - "**piekodās**"
+          - "**piekodīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piekodies**"
+          - "esmu **piekodusies**"
+          - "biju **piekodies**"
+          - "biju **piekodusies**"
+          - "būšu **piekodies**"
+          - "būšu **piekodusies**"
+      - id: second person singular
+        values:
+          - "esi **piekodies**"
+          - "esi **piekodusies**"
+          - "biji **piekodies**"
+          - "biji **piekodusies**"
+          - "būsi **piekodies**"
+          - "būsi **piekodusies**"
+      - id: third person singular
+        values:
+          - "ir **piekodies**"
+          - "ir **piekodusies**"
+          - "bija **piekodies**"
+          - "bija **piekodusies**"
+          - "būs **piekodies**"
+          - "būs **piekodusies**"
+      - id: first person plural
+        values:
+          - "esam **piekodušies**"
+          - "esam **piekodušās**"
+          - "bijām **piekodušies**"
+          - "bijām **piekodušās**"
+          - "būsim **piekodušies**"
+          - "būsim **piekodušās**"
+      - id: second person plural
+        values:
+          - "esat **piekodušies**"
+          - "esat **piekodušās**"
+          - "bijāt **piekodušies**"
+          - "bijāt **piekodušās**"
+          - "būsiet **piekodušies**, būsit **piekodušies**"
+          - "būsiet **piekodušās**, būsit **piekodušās**"
+      - id: third person plural
+        values:
+          - "ir **piekodušies**"
+          - "ir **piekodušās**"
+          - "bija **piekodušies**"
+          - "bija **piekodušās**"
+          - "būs **piekodušies**"
+          - "būs **piekodušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piekodies**"
+      - id: first person plural
+        values:
+          - "**piekodīsimies**, **piekožamies**"
+      - id: second person plural
+        values:
+          - "**piekodieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piekožas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piekožoties**"
+          - "**piekodīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**piekožoties**"
+          - "**piekodīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**piekožoties**"
+          - "**piekodīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piekodies**"
+          - "esot **piekodušies**"
+          - "esot **piekodusies**"
+          - "esot **piekodušās**"
+      - id: perfect future
+        values:
+          - "būšot **piekodies**"
+          - "būšot **piekodušies**"
+          - "būšot **piekodusies**"
+          - "būšot **piekodušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piekostos
+          - piekostos
+          - piekostos
+          - piekostos
+      - id: past
+        values:
+          - "būtu **piekodies**"
+          - "būtu **piekodušies**"
+          - "būtu **piekodusies**"
+          - "būtu **piekodušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiekožas**"
+      - id: past
+        values:
+          - "bija **jāpiekožas**"
+      - id: future
+        values:
+          - "būs **jāpiekožas**"
+      - id: reported
+        values:
+          - "esot **jāpiekožas**"
+      - id: conditional
+        values:
+          - "būtu **jāpiekožas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piekožošies**"
+          - "**piekožošies**"
+          - "**piekožošās**"
+          - "**piekožošās**"
+      - id: partly declinable
+        values:
+          - "**piekozdamies**"
+          - "**piekozdamies**"
+          - "**piekozdamās**"
+          - "**piekozdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**piekožoties**"
+          - "**piekožoties**"
+          - "**piekožoties**"
+          - "**piekožoties**"
+      - id: indeclinable -am
+        values:
+          - "**piekožamies**"
+          - "**piekožamies**"
+          - "**piekožamies**"
+          - "**piekožamies**"
+      - id: past active
+        values:
+          - "**piekodies**"
+          - "**piekodušies**"
+          - "**piekodusies**"
+          - "**piekodušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

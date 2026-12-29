@@ -1,0 +1,244 @@
+entry: tvert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - tveru
+          - "**tvēru**"
+          - tveršu
+      - id: second person singular
+        values:
+          - tver
+          - "**tvēri**"
+          - tversi
+      - id: third person singular
+        values:
+          - tver
+          - "**tvēra**"
+          - tvers
+      - id: first person plural
+        values:
+          - tveram
+          - "**tvērām**"
+          - tversim
+      - id: second person plural
+        values:
+          - tverat
+          - "**tvērāt**"
+          - "tversiet, tversit"
+      - id: third person plural
+        values:
+          - tver
+          - "**tvēra**"
+          - tvers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **tvēris**"
+          - "esmu **tvērusi**"
+          - "biju **tvēris**"
+          - "biju **tvērusi**"
+          - "būšu **tvēris**"
+          - "būšu **tvērusi**"
+      - id: second person singular
+        values:
+          - "esi **tvēris**"
+          - "esi **tvērusi**"
+          - "biji **tvēris**"
+          - "biji **tvērusi**"
+          - "būsi **tvēris**"
+          - "būsi **tvērusi**"
+      - id: third person singular
+        values:
+          - "ir **tvēris**"
+          - "ir **tvērusi**"
+          - "bija **tvēris**"
+          - "bija **tvērusi**"
+          - "būs **tvēris**"
+          - "būs **tvērusi**"
+      - id: first person plural
+        values:
+          - "esam **tvēruši**"
+          - "esam **tvērušas**"
+          - "bijām **tvēruši**"
+          - "bijām **tvērušas**"
+          - "būsim **tvēruši**"
+          - "būsim **tvērušas**"
+      - id: second person plural
+        values:
+          - "esat **tvēruši**"
+          - "esat **tvērušas**"
+          - "bijāt **tvēruši**"
+          - "bijāt **tvērušas**"
+          - "būsiet **tvēruši**, būsit **tvēruši**"
+          - "būsiet **tvērušas**, būsit **tvērušas**"
+      - id: third person plural
+        values:
+          - "ir **tvēruši**"
+          - "ir **tvērušas**"
+          - "bija **tvēruši**"
+          - "bija **tvērušas**"
+          - "būs **tvēruši**"
+          - "būs **tvērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - tver
+      - id: first person plural
+        values:
+          - tversim
+      - id: second person plural
+        values:
+          - tveriet
+      - id: third person, singular and plural
+        values:
+          - lai tver
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - tverot
+          - tveršot
+      - id: second person, singular and plural
+        values:
+          - tverot
+          - tveršot
+      - id: third person, singular and plural
+        values:
+          - tverot
+          - tveršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **tvēris**"
+          - "esot **tvēruši**"
+          - "esot **tvērusi**"
+          - "esot **tvērušas**"
+      - id: perfect future
+        values:
+          - "būšot **tvēris**"
+          - "būšot **tvēruši**"
+          - "būšot **tvērusi**"
+          - "būšot **tvērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tvertu
+          - tvertu
+          - tvertu
+          - tvertu
+      - id: past
+        values:
+          - "būtu **tvēris**"
+          - "būtu **tvēruši**"
+          - "būtu **tvērusi**"
+          - "būtu **tvērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātver
+      - id: past
+        values:
+          - bija jātver
+      - id: future
+        values:
+          - būs jātver
+      - id: reported
+        values:
+          - esot jātver
+      - id: conditional
+        values:
+          - būtu jātver
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - tverošs
+          - tveroši
+          - tveroša
+          - tverošas
+      - id: partly declinable
+        values:
+          - tverdams
+          - tverdami
+          - tverdama
+          - tverdamas
+      - id: indeclinable -ot
+        values:
+          - tverot
+          - tverot
+          - tverot
+          - tverot
+      - id: indeclinable -am
+        values:
+          - tveram
+          - tveram
+          - tveram
+          - tveram
+      - id: past active
+        values:
+          - "**tvēris**"
+          - "**tvēruši**"
+          - "**tvērusi**"
+          - "**tvērušas**"
+      - id: present passive
+        values:
+          - tverams
+          - tverami
+          - tverama
+          - tveramas
+      - id: past passive
+        values:
+          - tverts
+          - tverti
+          - tverta
+          - tvertas

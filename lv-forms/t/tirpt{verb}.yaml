@@ -1,0 +1,244 @@
+entry: tirpt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - tirpstu
+          - tirpu
+          - tirpšu
+      - id: second person singular
+        values:
+          - tirpsti
+          - tirpi
+          - tirpsi
+      - id: third person singular
+        values:
+          - tirpst
+          - tirpa
+          - tirps
+      - id: first person plural
+        values:
+          - tirpstam
+          - tirpām
+          - tirpsim
+      - id: second person plural
+        values:
+          - tirpstat
+          - tirpāt
+          - "tirpsiet, tirpsit"
+      - id: third person plural
+        values:
+          - tirpst
+          - tirpa
+          - tirps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu tirpis
+          - esmu tirpusi
+          - biju tirpis
+          - biju tirpusi
+          - būšu tirpis
+          - būšu tirpusi
+      - id: second person singular
+        values:
+          - esi tirpis
+          - esi tirpusi
+          - biji tirpis
+          - biji tirpusi
+          - būsi tirpis
+          - būsi tirpusi
+      - id: third person singular
+        values:
+          - ir tirpis
+          - ir tirpusi
+          - bija tirpis
+          - bija tirpusi
+          - būs tirpis
+          - būs tirpusi
+      - id: first person plural
+        values:
+          - esam tirpuši
+          - esam tirpušas
+          - bijām tirpuši
+          - bijām tirpušas
+          - būsim tirpuši
+          - būsim tirpušas
+      - id: second person plural
+        values:
+          - esat tirpuši
+          - esat tirpušas
+          - bijāt tirpuši
+          - bijāt tirpušas
+          - "būsiet tirpuši, būsit tirpuši"
+          - "būsiet tirpušas, būsit tirpušas"
+      - id: third person plural
+        values:
+          - ir tirpuši
+          - ir tirpušas
+          - bija tirpuši
+          - bija tirpušas
+          - būs tirpuši
+          - būs tirpušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - tirpsti
+      - id: first person plural
+        values:
+          - tirpsim
+      - id: second person plural
+        values:
+          - tirpstiet
+      - id: third person, singular and plural
+        values:
+          - lai tirpst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - tirpstot
+          - tirpšot
+      - id: second person, singular and plural
+        values:
+          - tirpstot
+          - tirpšot
+      - id: third person, singular and plural
+        values:
+          - tirpstot
+          - tirpšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot tirpis
+          - esot tirpuši
+          - esot tirpusi
+          - esot tirpušas
+      - id: perfect future
+        values:
+          - būšot tirpis
+          - būšot tirpuši
+          - būšot tirpusi
+          - būšot tirpušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tirptu
+          - tirptu
+          - tirptu
+          - tirptu
+      - id: past
+        values:
+          - būtu tirpis
+          - būtu tirpuši
+          - būtu tirpusi
+          - būtu tirpušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātirpst
+      - id: past
+        values:
+          - bija jātirpst
+      - id: future
+        values:
+          - būs jātirpst
+      - id: reported
+        values:
+          - esot jātirpst
+      - id: conditional
+        values:
+          - būtu jātirpst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - tirpstošs
+          - tirpstoši
+          - tirpstoša
+          - tirpstošas
+      - id: partly declinable
+        values:
+          - tirpdams
+          - tirpdami
+          - tirpdama
+          - tirpdamas
+      - id: indeclinable -ot
+        values:
+          - tirpstot
+          - tirpstot
+          - tirpstot
+          - tirpstot
+      - id: indeclinable -am
+        values:
+          - tirpstam
+          - tirpstam
+          - tirpstam
+          - tirpstam
+      - id: past active
+        values:
+          - tirpis
+          - tirpuši
+          - tirpusi
+          - tirpušas
+      - id: present passive
+        values:
+          - tirpstams
+          - tirpstami
+          - tirpstama
+          - tirpstamas
+      - id: past passive
+        values:
+          - tirpts
+          - tirpti
+          - tirpta
+          - tirptas

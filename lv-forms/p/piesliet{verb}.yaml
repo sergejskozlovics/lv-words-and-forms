@@ -1,0 +1,244 @@
+entry: piesliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piesleju**, pieslienu"
+          - "**pieslēju**"
+          - piesliešu
+      - id: second person singular
+        values:
+          - "**pieslej**, pieslien"
+          - "**pieslēji**"
+          - piesliesi
+      - id: third person singular
+        values:
+          - "**pieslej**, pieslien"
+          - "**pieslēja**"
+          - pieslies
+      - id: first person plural
+        values:
+          - "**pieslejam**, pieslienam"
+          - "**pieslējām**"
+          - piesliesim
+      - id: second person plural
+        values:
+          - "**pieslejat**, pieslienat"
+          - "**pieslējāt**"
+          - "piesliesiet, piesliesit"
+      - id: third person plural
+        values:
+          - "**pieslej**, pieslien"
+          - "**pieslēja**"
+          - pieslies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pieslējis**"
+          - "esmu **pieslējusi**"
+          - "biju **pieslējis**"
+          - "biju **pieslējusi**"
+          - "būšu **pieslējis**"
+          - "būšu **pieslējusi**"
+      - id: second person singular
+        values:
+          - "esi **pieslējis**"
+          - "esi **pieslējusi**"
+          - "biji **pieslējis**"
+          - "biji **pieslējusi**"
+          - "būsi **pieslējis**"
+          - "būsi **pieslējusi**"
+      - id: third person singular
+        values:
+          - "ir **pieslējis**"
+          - "ir **pieslējusi**"
+          - "bija **pieslējis**"
+          - "bija **pieslējusi**"
+          - "būs **pieslējis**"
+          - "būs **pieslējusi**"
+      - id: first person plural
+        values:
+          - "esam **pieslējuši**"
+          - "esam **pieslējušas**"
+          - "bijām **pieslējuši**"
+          - "bijām **pieslējušas**"
+          - "būsim **pieslējuši**"
+          - "būsim **pieslējušas**"
+      - id: second person plural
+        values:
+          - "esat **pieslējuši**"
+          - "esat **pieslējušas**"
+          - "bijāt **pieslējuši**"
+          - "bijāt **pieslējušas**"
+          - "būsiet **pieslējuši**, būsit **pieslējuši**"
+          - "būsiet **pieslējušas**, būsit **pieslējušas**"
+      - id: third person plural
+        values:
+          - "ir **pieslējuši**"
+          - "ir **pieslējušas**"
+          - "bija **pieslējuši**"
+          - "bija **pieslējušas**"
+          - "būs **pieslējuši**"
+          - "būs **pieslējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pieslej**, pieslien"
+      - id: first person plural
+        values:
+          - "piesliesim, **pieslejam**, pieslienam"
+      - id: second person plural
+        values:
+          - "**pieslejiet**, pieslieniet"
+      - id: third person, singular and plural
+        values:
+          - "lai **pieslej**, lai pieslien"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieslejot**, pieslienot"
+          - piesliešot
+      - id: second person, singular and plural
+        values:
+          - "**pieslejot**, pieslienot"
+          - piesliešot
+      - id: third person, singular and plural
+        values:
+          - "**pieslejot**, pieslienot"
+          - piesliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pieslējis**"
+          - "esot **pieslējuši**"
+          - "esot **pieslējusi**"
+          - "esot **pieslējušas**"
+      - id: perfect future
+        values:
+          - "būšot **pieslējis**"
+          - "būšot **pieslējuši**"
+          - "būšot **pieslējusi**"
+          - "būšot **pieslējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieslietu
+          - pieslietu
+          - pieslietu
+          - pieslietu
+      - id: past
+        values:
+          - "būtu **pieslējis**"
+          - "būtu **pieslējuši**"
+          - "būtu **pieslējusi**"
+          - "būtu **pieslējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpieslej**, jāpieslien"
+      - id: past
+        values:
+          - "bija **jāpieslej**, bija jāpieslien"
+      - id: future
+        values:
+          - "būs **jāpieslej**, būs jāpieslien"
+      - id: reported
+        values:
+          - "esot **jāpieslej**, esot jāpieslien"
+      - id: conditional
+        values:
+          - "būtu **jāpieslej**, būtu jāpieslien"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieslejošs**, pieslienošs"
+          - "**pieslejoši**, pieslienoši"
+          - "**pieslejoša**, pieslienoša"
+          - "**pieslejošas**, pieslienošas"
+      - id: partly declinable
+        values:
+          - piesliedams
+          - piesliedami
+          - piesliedama
+          - piesliedamas
+      - id: indeclinable -ot
+        values:
+          - "**pieslejot**, pieslienot"
+          - "**pieslejot**, pieslienot"
+          - "**pieslejot**, pieslienot"
+          - "**pieslejot**, pieslienot"
+      - id: indeclinable -am
+        values:
+          - "**pieslejam**, pieslienam"
+          - "**pieslejam**, pieslienam"
+          - "**pieslejam**, pieslienam"
+          - "**pieslejam**, pieslienam"
+      - id: past active
+        values:
+          - "**pieslējis**"
+          - "**pieslējuši**"
+          - "**pieslējusi**"
+          - "**pieslējušas**"
+      - id: present passive
+        values:
+          - "**pieslejams**, pieslienams"
+          - "**pieslejami**, pieslienami"
+          - "**pieslejama**, pieslienama"
+          - "**pieslejamas**, pieslienamas"
+      - id: past passive
+        values:
+          - piesliets
+          - pieslieti
+          - pieslieta
+          - pieslietas

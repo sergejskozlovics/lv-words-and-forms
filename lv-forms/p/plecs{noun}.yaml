@@ -1,0 +1,75 @@
+entry: plecs
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - plecs
+          - pleci
+      - id: genitive
+        values:
+          - pleca
+          - plecu
+      - id: dative
+        values:
+          - plecam
+          - pleciem
+      - id: accusative
+        values:
+          - plecu
+          - plecus
+      - id: instrumental
+        values:
+          - ar plecu
+          - ar pleciem
+      - id: locative
+        values:
+          - plecā
+          - plecos
+      - id: vocative
+        values:
+          - "plecs, plec"
+          - pleci
+  - type: diminutive forms
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - pleciņš
+          - pleciņi
+      - id: genitive
+        values:
+          - pleciņa
+          - pleciņu
+      - id: dative
+        values:
+          - pleciņam
+          - pleciņiem
+      - id: accusative
+        values:
+          - pleciņu
+          - pleciņus
+      - id: instrumental
+        values:
+          - ar pleciņu
+          - ar pleciņiem
+      - id: locative
+        values:
+          - pleciņā
+          - pleciņos
+      - id: vocative
+        values:
+          - pleciņ
+          - pleciņi

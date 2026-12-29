@@ -1,0 +1,244 @@
+entry: uzaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzaunu**, uzauju"
+          - "**uzāvu**"
+          - uzaušu
+      - id: second person singular
+        values:
+          - "**uzaun**, uzauj"
+          - "**uzāvi**"
+          - uzausi
+      - id: third person singular
+        values:
+          - "**uzaun**, uzauj"
+          - "**uzāva**"
+          - uzaus
+      - id: first person plural
+        values:
+          - "**uzaunam**, uzaujam"
+          - "**uzāvām**"
+          - uzausim
+      - id: second person plural
+        values:
+          - "**uzaunat**, uzaujat"
+          - "**uzāvāt**"
+          - "uzausiet, uzausit"
+      - id: third person plural
+        values:
+          - "**uzaun**, uzauj"
+          - "**uzāva**"
+          - uzaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzāvis**"
+          - "esmu **uzāvusi**"
+          - "biju **uzāvis**"
+          - "biju **uzāvusi**"
+          - "būšu **uzāvis**"
+          - "būšu **uzāvusi**"
+      - id: second person singular
+        values:
+          - "esi **uzāvis**"
+          - "esi **uzāvusi**"
+          - "biji **uzāvis**"
+          - "biji **uzāvusi**"
+          - "būsi **uzāvis**"
+          - "būsi **uzāvusi**"
+      - id: third person singular
+        values:
+          - "ir **uzāvis**"
+          - "ir **uzāvusi**"
+          - "bija **uzāvis**"
+          - "bija **uzāvusi**"
+          - "būs **uzāvis**"
+          - "būs **uzāvusi**"
+      - id: first person plural
+        values:
+          - "esam **uzāvuši**"
+          - "esam **uzāvušas**"
+          - "bijām **uzāvuši**"
+          - "bijām **uzāvušas**"
+          - "būsim **uzāvuši**"
+          - "būsim **uzāvušas**"
+      - id: second person plural
+        values:
+          - "esat **uzāvuši**"
+          - "esat **uzāvušas**"
+          - "bijāt **uzāvuši**"
+          - "bijāt **uzāvušas**"
+          - "būsiet **uzāvuši**, būsit **uzāvuši**"
+          - "būsiet **uzāvušas**, būsit **uzāvušas**"
+      - id: third person plural
+        values:
+          - "ir **uzāvuši**"
+          - "ir **uzāvušas**"
+          - "bija **uzāvuši**"
+          - "bija **uzāvušas**"
+          - "būs **uzāvuši**"
+          - "būs **uzāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzaun**, uzauj"
+      - id: first person plural
+        values:
+          - uzausim
+      - id: second person plural
+        values:
+          - "**uzauniet**, uzaujiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzaun**, lai uzauj"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzaunot**, uzaujot"
+          - uzaušot
+      - id: second person, singular and plural
+        values:
+          - "**uzaunot**, uzaujot"
+          - uzaušot
+      - id: third person, singular and plural
+        values:
+          - "**uzaunot**, uzaujot"
+          - uzaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzāvis**"
+          - "esot **uzāvuši**"
+          - "esot **uzāvusi**"
+          - "esot **uzāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzāvis**"
+          - "būšot **uzāvuši**"
+          - "būšot **uzāvusi**"
+          - "būšot **uzāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzautu
+          - uzautu
+          - uzautu
+          - uzautu
+      - id: past
+        values:
+          - "būtu **uzāvis**"
+          - "būtu **uzāvuši**"
+          - "būtu **uzāvusi**"
+          - "būtu **uzāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzaun**, jāuzauj"
+      - id: past
+        values:
+          - "bija **jāuzaun**, bija jāuzauj"
+      - id: future
+        values:
+          - "būs **jāuzaun**, būs jāuzauj"
+      - id: reported
+        values:
+          - "esot **jāuzaun**, esot jāuzauj"
+      - id: conditional
+        values:
+          - "būtu **jāuzaun**, būtu jāuzauj"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzaunošs**, uzaujošs"
+          - "**uzaunoši**, uzaujoši"
+          - "**uzaunoša**, uzaujoša"
+          - "**uzaunošas**, uzaujošas"
+      - id: partly declinable
+        values:
+          - uzaudams
+          - uzaudami
+          - uzaudama
+          - uzaudamas
+      - id: indeclinable -ot
+        values:
+          - "**uzaunot**, uzaujot"
+          - "**uzaunot**, uzaujot"
+          - "**uzaunot**, uzaujot"
+          - "**uzaunot**, uzaujot"
+      - id: indeclinable -am
+        values:
+          - "**uzaunam**, uzaujam"
+          - "**uzaunam**, uzaujam"
+          - "**uzaunam**, uzaujam"
+          - "**uzaunam**, uzaujam"
+      - id: past active
+        values:
+          - "**uzāvis**"
+          - "**uzāvuši**"
+          - "**uzāvusi**"
+          - "**uzāvušas**"
+      - id: present passive
+        values:
+          - "**uzaunams**, uzaujams"
+          - "**uzaunami**, uzaujami"
+          - "**uzaunama**, uzaujama"
+          - "**uzaunamas**, uzaujamas"
+      - id: past passive
+        values:
+          - uzauts
+          - uzauti
+          - uzauta
+          - uzautas

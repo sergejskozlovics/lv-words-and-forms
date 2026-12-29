@@ -1,0 +1,244 @@
+entry: gremot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gremoju
+          - gremoju
+          - gremošu
+      - id: second person singular
+        values:
+          - gremo
+          - gremoji
+          - gremosi
+      - id: third person singular
+        values:
+          - gremo
+          - gremoja
+          - gremos
+      - id: first person plural
+        values:
+          - gremojam
+          - gremojām
+          - gremosim
+      - id: second person plural
+        values:
+          - gremojat
+          - gremojāt
+          - "gremosiet, gremosit"
+      - id: third person plural
+        values:
+          - gremo
+          - gremoja
+          - gremos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu gremojis
+          - esmu gremojusi
+          - biju gremojis
+          - biju gremojusi
+          - būšu gremojis
+          - būšu gremojusi
+      - id: second person singular
+        values:
+          - esi gremojis
+          - esi gremojusi
+          - biji gremojis
+          - biji gremojusi
+          - būsi gremojis
+          - būsi gremojusi
+      - id: third person singular
+        values:
+          - ir gremojis
+          - ir gremojusi
+          - bija gremojis
+          - bija gremojusi
+          - būs gremojis
+          - būs gremojusi
+      - id: first person plural
+        values:
+          - esam gremojuši
+          - esam gremojušas
+          - bijām gremojuši
+          - bijām gremojušas
+          - būsim gremojuši
+          - būsim gremojušas
+      - id: second person plural
+        values:
+          - esat gremojuši
+          - esat gremojušas
+          - bijāt gremojuši
+          - bijāt gremojušas
+          - "būsiet gremojuši, būsit gremojuši"
+          - "būsiet gremojušas, būsit gremojušas"
+      - id: third person plural
+        values:
+          - ir gremojuši
+          - ir gremojušas
+          - bija gremojuši
+          - bija gremojušas
+          - būs gremojuši
+          - būs gremojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - gremo
+      - id: first person plural
+        values:
+          - gremosim
+      - id: second person plural
+        values:
+          - gremojiet
+      - id: third person, singular and plural
+        values:
+          - lai gremo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - gremojot
+          - gremošot
+      - id: second person, singular and plural
+        values:
+          - gremojot
+          - gremošot
+      - id: third person, singular and plural
+        values:
+          - gremojot
+          - gremošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot gremojis
+          - esot gremojuši
+          - esot gremojusi
+          - esot gremojušas
+      - id: perfect future
+        values:
+          - būšot gremojis
+          - būšot gremojuši
+          - būšot gremojusi
+          - būšot gremojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gremotu
+          - gremotu
+          - gremotu
+          - gremotu
+      - id: past
+        values:
+          - būtu gremojis
+          - būtu gremojuši
+          - būtu gremojusi
+          - būtu gremojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāgremo
+      - id: past
+        values:
+          - bija jāgremo
+      - id: future
+        values:
+          - būs jāgremo
+      - id: reported
+        values:
+          - esot jāgremo
+      - id: conditional
+        values:
+          - būtu jāgremo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gremojošs
+          - gremojoši
+          - gremojoša
+          - gremojošas
+      - id: partly declinable
+        values:
+          - gremodams
+          - gremodami
+          - gremodama
+          - gremodamas
+      - id: indeclinable -ot
+        values:
+          - gremojot
+          - gremojot
+          - gremojot
+          - gremojot
+      - id: indeclinable -am
+        values:
+          - gremojam
+          - gremojam
+          - gremojam
+          - gremojam
+      - id: past active
+        values:
+          - gremojis
+          - gremojuši
+          - gremojusi
+          - gremojušas
+      - id: present passive
+        values:
+          - gremojams
+          - gremojami
+          - gremojama
+          - gremojamas
+      - id: past passive
+        values:
+          - gremots
+          - gremoti
+          - gremota
+          - gremotas

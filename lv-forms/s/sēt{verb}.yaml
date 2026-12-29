@@ -1,0 +1,244 @@
+entry: sēt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sēju**"
+          - "**sēju**"
+          - sēšu
+      - id: second person singular
+        values:
+          - "**sēj**"
+          - "**sēji**"
+          - sēsi
+      - id: third person singular
+        values:
+          - "**sēj**"
+          - "**sēja**"
+          - sēs
+      - id: first person plural
+        values:
+          - "**sējam**"
+          - "**sējām**"
+          - sēsim
+      - id: second person plural
+        values:
+          - "**sējat**"
+          - "**sējāt**"
+          - "sēsiet, sēsit"
+      - id: third person plural
+        values:
+          - "**sēj**"
+          - "**sēja**"
+          - sēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sējis**"
+          - "esmu **sējusi**"
+          - "biju **sējis**"
+          - "biju **sējusi**"
+          - "būšu **sējis**"
+          - "būšu **sējusi**"
+      - id: second person singular
+        values:
+          - "esi **sējis**"
+          - "esi **sējusi**"
+          - "biji **sējis**"
+          - "biji **sējusi**"
+          - "būsi **sējis**"
+          - "būsi **sējusi**"
+      - id: third person singular
+        values:
+          - "ir **sējis**"
+          - "ir **sējusi**"
+          - "bija **sējis**"
+          - "bija **sējusi**"
+          - "būs **sējis**"
+          - "būs **sējusi**"
+      - id: first person plural
+        values:
+          - "esam **sējuši**"
+          - "esam **sējušas**"
+          - "bijām **sējuši**"
+          - "bijām **sējušas**"
+          - "būsim **sējuši**"
+          - "būsim **sējušas**"
+      - id: second person plural
+        values:
+          - "esat **sējuši**"
+          - "esat **sējušas**"
+          - "bijāt **sējuši**"
+          - "bijāt **sējušas**"
+          - "būsiet **sējuši**, būsit **sējuši**"
+          - "būsiet **sējušas**, būsit **sējušas**"
+      - id: third person plural
+        values:
+          - "ir **sējuši**"
+          - "ir **sējušas**"
+          - "bija **sējuši**"
+          - "bija **sējušas**"
+          - "būs **sējuši**"
+          - "būs **sējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sēj**"
+      - id: first person plural
+        values:
+          - sēsim
+      - id: second person plural
+        values:
+          - "**sējiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sēj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sējot**"
+          - sēšot
+      - id: second person, singular and plural
+        values:
+          - "**sējot**"
+          - sēšot
+      - id: third person, singular and plural
+        values:
+          - "**sējot**"
+          - sēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sējis**"
+          - "esot **sējuši**"
+          - "esot **sējusi**"
+          - "esot **sējušas**"
+      - id: perfect future
+        values:
+          - "būšot **sējis**"
+          - "būšot **sējuši**"
+          - "būšot **sējusi**"
+          - "būšot **sējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sētu
+          - sētu
+          - sētu
+          - sētu
+      - id: past
+        values:
+          - "būtu **sējis**"
+          - "būtu **sējuši**"
+          - "būtu **sējusi**"
+          - "būtu **sējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsēj**"
+      - id: past
+        values:
+          - "bija **jāsēj**"
+      - id: future
+        values:
+          - "būs **jāsēj**"
+      - id: reported
+        values:
+          - "esot **jāsēj**"
+      - id: conditional
+        values:
+          - "būtu **jāsēj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sējošs**"
+          - "**sējoši**"
+          - "**sējoša**"
+          - "**sējošas**"
+      - id: partly declinable
+        values:
+          - sēdams
+          - sēdami
+          - sēdama
+          - sēdamas
+      - id: indeclinable -ot
+        values:
+          - "**sējot**"
+          - "**sējot**"
+          - "**sējot**"
+          - "**sējot**"
+      - id: indeclinable -am
+        values:
+          - "**sējam**"
+          - "**sējam**"
+          - "**sējam**"
+          - "**sējam**"
+      - id: past active
+        values:
+          - "**sējis**"
+          - "**sējuši**"
+          - "**sējusi**"
+          - "**sējušas**"
+      - id: present passive
+        values:
+          - "**sējams**"
+          - "**sējami**"
+          - "**sējama**"
+          - "**sējamas**"
+      - id: past passive
+        values:
+          - sēts
+          - sēti
+          - sēta
+          - sētas

@@ -1,0 +1,244 @@
+entry: lapot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - lapoju
+          - lapoju
+          - lapošu
+      - id: second person singular
+        values:
+          - lapo
+          - lapoji
+          - laposi
+      - id: third person singular
+        values:
+          - lapo
+          - lapoja
+          - lapos
+      - id: first person plural
+        values:
+          - lapojam
+          - lapojām
+          - laposim
+      - id: second person plural
+        values:
+          - lapojat
+          - lapojāt
+          - "laposiet, laposit"
+      - id: third person plural
+        values:
+          - lapo
+          - lapoja
+          - lapos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu lapojis
+          - esmu lapojusi
+          - biju lapojis
+          - biju lapojusi
+          - būšu lapojis
+          - būšu lapojusi
+      - id: second person singular
+        values:
+          - esi lapojis
+          - esi lapojusi
+          - biji lapojis
+          - biji lapojusi
+          - būsi lapojis
+          - būsi lapojusi
+      - id: third person singular
+        values:
+          - ir lapojis
+          - ir lapojusi
+          - bija lapojis
+          - bija lapojusi
+          - būs lapojis
+          - būs lapojusi
+      - id: first person plural
+        values:
+          - esam lapojuši
+          - esam lapojušas
+          - bijām lapojuši
+          - bijām lapojušas
+          - būsim lapojuši
+          - būsim lapojušas
+      - id: second person plural
+        values:
+          - esat lapojuši
+          - esat lapojušas
+          - bijāt lapojuši
+          - bijāt lapojušas
+          - "būsiet lapojuši, būsit lapojuši"
+          - "būsiet lapojušas, būsit lapojušas"
+      - id: third person plural
+        values:
+          - ir lapojuši
+          - ir lapojušas
+          - bija lapojuši
+          - bija lapojušas
+          - būs lapojuši
+          - būs lapojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - lapo
+      - id: first person plural
+        values:
+          - laposim
+      - id: second person plural
+        values:
+          - lapojiet
+      - id: third person, singular and plural
+        values:
+          - lai lapo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - lapojot
+          - lapošot
+      - id: second person, singular and plural
+        values:
+          - lapojot
+          - lapošot
+      - id: third person, singular and plural
+        values:
+          - lapojot
+          - lapošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot lapojis
+          - esot lapojuši
+          - esot lapojusi
+          - esot lapojušas
+      - id: perfect future
+        values:
+          - būšot lapojis
+          - būšot lapojuši
+          - būšot lapojusi
+          - būšot lapojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lapotu
+          - lapotu
+          - lapotu
+          - lapotu
+      - id: past
+        values:
+          - būtu lapojis
+          - būtu lapojuši
+          - būtu lapojusi
+          - būtu lapojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jālapo
+      - id: past
+        values:
+          - bija jālapo
+      - id: future
+        values:
+          - būs jālapo
+      - id: reported
+        values:
+          - esot jālapo
+      - id: conditional
+        values:
+          - būtu jālapo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - lapojošs
+          - lapojoši
+          - lapojoša
+          - lapojošas
+      - id: partly declinable
+        values:
+          - lapodams
+          - lapodami
+          - lapodama
+          - lapodamas
+      - id: indeclinable -ot
+        values:
+          - lapojot
+          - lapojot
+          - lapojot
+          - lapojot
+      - id: indeclinable -am
+        values:
+          - lapojam
+          - lapojam
+          - lapojam
+          - lapojam
+      - id: past active
+        values:
+          - lapojis
+          - lapojuši
+          - lapojusi
+          - lapojušas
+      - id: present passive
+        values:
+          - lapojams
+          - lapojami
+          - lapojama
+          - lapojamas
+      - id: past passive
+        values:
+          - lapots
+          - lapoti
+          - lapota
+          - lapotas

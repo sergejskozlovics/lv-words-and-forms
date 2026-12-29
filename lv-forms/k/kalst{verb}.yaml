@@ -1,0 +1,244 @@
+entry: kalst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kalstu
+          - "**kaltu**"
+          - "**kaltīšu**"
+      - id: second person singular
+        values:
+          - kalsti
+          - "**kalti**"
+          - "**kaltīsi**"
+      - id: third person singular
+        values:
+          - kalst
+          - "**kalta**"
+          - "**kaltīs**"
+      - id: first person plural
+        values:
+          - kalstam
+          - "**kaltām**"
+          - "**kaltīsim**"
+      - id: second person plural
+        values:
+          - kalstat
+          - "**kaltāt**"
+          - "**kaltīsiet**, **kaltīsit**"
+      - id: third person plural
+        values:
+          - kalst
+          - "**kalta**"
+          - "**kaltīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **kaltis**"
+          - "esmu **kaltusi**"
+          - "biju **kaltis**"
+          - "biju **kaltusi**"
+          - "būšu **kaltis**"
+          - "būšu **kaltusi**"
+      - id: second person singular
+        values:
+          - "esi **kaltis**"
+          - "esi **kaltusi**"
+          - "biji **kaltis**"
+          - "biji **kaltusi**"
+          - "būsi **kaltis**"
+          - "būsi **kaltusi**"
+      - id: third person singular
+        values:
+          - "ir **kaltis**"
+          - "ir **kaltusi**"
+          - "bija **kaltis**"
+          - "bija **kaltusi**"
+          - "būs **kaltis**"
+          - "būs **kaltusi**"
+      - id: first person plural
+        values:
+          - "esam **kaltuši**"
+          - "esam **kaltušas**"
+          - "bijām **kaltuši**"
+          - "bijām **kaltušas**"
+          - "būsim **kaltuši**"
+          - "būsim **kaltušas**"
+      - id: second person plural
+        values:
+          - "esat **kaltuši**"
+          - "esat **kaltušas**"
+          - "bijāt **kaltuši**"
+          - "bijāt **kaltušas**"
+          - "būsiet **kaltuši**, būsit **kaltuši**"
+          - "būsiet **kaltušas**, būsit **kaltušas**"
+      - id: third person plural
+        values:
+          - "ir **kaltuši**"
+          - "ir **kaltušas**"
+          - "bija **kaltuši**"
+          - "bija **kaltušas**"
+          - "būs **kaltuši**"
+          - "būs **kaltušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kalsti
+      - id: first person plural
+        values:
+          - "**kaltīsim**"
+      - id: second person plural
+        values:
+          - kalstiet
+      - id: third person, singular and plural
+        values:
+          - lai kalst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - kalstot
+          - "**kaltīšot**"
+      - id: second person, singular and plural
+        values:
+          - kalstot
+          - "**kaltīšot**"
+      - id: third person, singular and plural
+        values:
+          - kalstot
+          - "**kaltīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **kaltis**"
+          - "esot **kaltuši**"
+          - "esot **kaltusi**"
+          - "esot **kaltušas**"
+      - id: perfect future
+        values:
+          - "būšot **kaltis**"
+          - "būšot **kaltuši**"
+          - "būšot **kaltusi**"
+          - "būšot **kaltušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kalstu
+          - kalstu
+          - kalstu
+          - kalstu
+      - id: past
+        values:
+          - "būtu **kaltis**"
+          - "būtu **kaltuši**"
+          - "būtu **kaltusi**"
+          - "būtu **kaltušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jākalst
+      - id: past
+        values:
+          - bija jākalst
+      - id: future
+        values:
+          - būs jākalst
+      - id: reported
+        values:
+          - esot jākalst
+      - id: conditional
+        values:
+          - būtu jākalst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kalstošs
+          - kalstoši
+          - kalstoša
+          - kalstošas
+      - id: partly declinable
+        values:
+          - "**kalzdams**"
+          - "**kalzdami**"
+          - "**kalzdama**"
+          - "**kalzdamas**"
+      - id: indeclinable -ot
+        values:
+          - kalstot
+          - kalstot
+          - kalstot
+          - kalstot
+      - id: indeclinable -am
+        values:
+          - kalstam
+          - kalstam
+          - kalstam
+          - kalstam
+      - id: past active
+        values:
+          - "**kaltis**"
+          - "**kaltuši**"
+          - "**kaltusi**"
+          - "**kaltušas**"
+      - id: present passive
+        values:
+          - kalstams
+          - kalstami
+          - kalstama
+          - kalstamas
+      - id: past passive
+        values:
+          - kalsts
+          - kalsti
+          - kalsta
+          - kalstas

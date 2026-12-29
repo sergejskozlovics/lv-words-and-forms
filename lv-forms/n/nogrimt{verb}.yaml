@@ -1,0 +1,244 @@
+entry: nogrimt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nogrimstu
+          - nogrimu
+          - nogrimšu
+      - id: second person singular
+        values:
+          - nogrimsti
+          - nogrimi
+          - nogrimsi
+      - id: third person singular
+        values:
+          - nogrimst
+          - nogrima
+          - nogrims
+      - id: first person plural
+        values:
+          - nogrimstam
+          - nogrimām
+          - nogrimsim
+      - id: second person plural
+        values:
+          - nogrimstat
+          - nogrimāt
+          - "nogrimsiet, nogrimsit"
+      - id: third person plural
+        values:
+          - nogrimst
+          - nogrima
+          - nogrims
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nogrimis
+          - esmu nogrimusi
+          - biju nogrimis
+          - biju nogrimusi
+          - būšu nogrimis
+          - būšu nogrimusi
+      - id: second person singular
+        values:
+          - esi nogrimis
+          - esi nogrimusi
+          - biji nogrimis
+          - biji nogrimusi
+          - būsi nogrimis
+          - būsi nogrimusi
+      - id: third person singular
+        values:
+          - ir nogrimis
+          - ir nogrimusi
+          - bija nogrimis
+          - bija nogrimusi
+          - būs nogrimis
+          - būs nogrimusi
+      - id: first person plural
+        values:
+          - esam nogrimuši
+          - esam nogrimušas
+          - bijām nogrimuši
+          - bijām nogrimušas
+          - būsim nogrimuši
+          - būsim nogrimušas
+      - id: second person plural
+        values:
+          - esat nogrimuši
+          - esat nogrimušas
+          - bijāt nogrimuši
+          - bijāt nogrimušas
+          - "būsiet nogrimuši, būsit nogrimuši"
+          - "būsiet nogrimušas, būsit nogrimušas"
+      - id: third person plural
+        values:
+          - ir nogrimuši
+          - ir nogrimušas
+          - bija nogrimuši
+          - bija nogrimušas
+          - būs nogrimuši
+          - būs nogrimušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nogrimsti
+      - id: first person plural
+        values:
+          - nogrimsim
+      - id: second person plural
+        values:
+          - nogrimstiet
+      - id: third person, singular and plural
+        values:
+          - lai nogrimst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nogrimstot
+          - nogrimšot
+      - id: second person, singular and plural
+        values:
+          - nogrimstot
+          - nogrimšot
+      - id: third person, singular and plural
+        values:
+          - nogrimstot
+          - nogrimšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nogrimis
+          - esot nogrimuši
+          - esot nogrimusi
+          - esot nogrimušas
+      - id: perfect future
+        values:
+          - būšot nogrimis
+          - būšot nogrimuši
+          - būšot nogrimusi
+          - būšot nogrimušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nogrimtu
+          - nogrimtu
+          - nogrimtu
+          - nogrimtu
+      - id: past
+        values:
+          - būtu nogrimis
+          - būtu nogrimuši
+          - būtu nogrimusi
+          - būtu nogrimušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānogrimst
+      - id: past
+        values:
+          - bija jānogrimst
+      - id: future
+        values:
+          - būs jānogrimst
+      - id: reported
+        values:
+          - esot jānogrimst
+      - id: conditional
+        values:
+          - būtu jānogrimst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nogrimstošs
+          - nogrimstoši
+          - nogrimstoša
+          - nogrimstošas
+      - id: partly declinable
+        values:
+          - nogrimdams
+          - nogrimdami
+          - nogrimdama
+          - nogrimdamas
+      - id: indeclinable -ot
+        values:
+          - nogrimstot
+          - nogrimstot
+          - nogrimstot
+          - nogrimstot
+      - id: indeclinable -am
+        values:
+          - nogrimstam
+          - nogrimstam
+          - nogrimstam
+          - nogrimstam
+      - id: past active
+        values:
+          - nogrimis
+          - nogrimuši
+          - nogrimusi
+          - nogrimušas
+      - id: present passive
+        values:
+          - nogrimstams
+          - nogrimstami
+          - nogrimstama
+          - nogrimstamas
+      - id: past passive
+        values:
+          - nogrimts
+          - nogrimti
+          - nogrimta
+          - nogrimtas

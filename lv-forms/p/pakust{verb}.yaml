@@ -1,0 +1,244 @@
+entry: pakust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pakūstu**"
+          - pakusu
+          - pakusīšu
+      - id: second person singular
+        values:
+          - "**pakūsti**"
+          - pakusi
+          - pakusīsi
+      - id: third person singular
+        values:
+          - "**pakūst**"
+          - pakusa
+          - pakusīs
+      - id: first person plural
+        values:
+          - "**pakūstam**"
+          - pakusām
+          - pakusīsim
+      - id: second person plural
+        values:
+          - "**pakūstat**"
+          - pakusāt
+          - "pakusīsiet, pakusīsit"
+      - id: third person plural
+        values:
+          - "**pakūst**"
+          - pakusa
+          - pakusīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pakusis
+          - esmu pakususi
+          - biju pakusis
+          - biju pakususi
+          - būšu pakusis
+          - būšu pakususi
+      - id: second person singular
+        values:
+          - esi pakusis
+          - esi pakususi
+          - biji pakusis
+          - biji pakususi
+          - būsi pakusis
+          - būsi pakususi
+      - id: third person singular
+        values:
+          - ir pakusis
+          - ir pakususi
+          - bija pakusis
+          - bija pakususi
+          - būs pakusis
+          - būs pakususi
+      - id: first person plural
+        values:
+          - esam pakusuši
+          - esam pakusušas
+          - bijām pakusuši
+          - bijām pakusušas
+          - būsim pakusuši
+          - būsim pakusušas
+      - id: second person plural
+        values:
+          - esat pakusuši
+          - esat pakusušas
+          - bijāt pakusuši
+          - bijāt pakusušas
+          - "būsiet pakusuši, būsit pakusuši"
+          - "būsiet pakusušas, būsit pakusušas"
+      - id: third person plural
+        values:
+          - ir pakusuši
+          - ir pakusušas
+          - bija pakusuši
+          - bija pakusušas
+          - būs pakusuši
+          - būs pakusušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pakūsti**"
+      - id: first person plural
+        values:
+          - "pakusīsim, **pakūstam**"
+      - id: second person plural
+        values:
+          - "**pakūstiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pakūst**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pakūstot**"
+          - pakusīšot
+      - id: second person, singular and plural
+        values:
+          - "**pakūstot**"
+          - pakusīšot
+      - id: third person, singular and plural
+        values:
+          - "**pakūstot**"
+          - pakusīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pakusis
+          - esot pakusuši
+          - esot pakususi
+          - esot pakusušas
+      - id: perfect future
+        values:
+          - būšot pakusis
+          - būšot pakusuši
+          - būšot pakususi
+          - būšot pakusušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pakustu
+          - pakustu
+          - pakustu
+          - pakustu
+      - id: past
+        values:
+          - būtu pakusis
+          - būtu pakusuši
+          - būtu pakususi
+          - būtu pakusušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpakūst**"
+      - id: past
+        values:
+          - "bija **jāpakūst**"
+      - id: future
+        values:
+          - "būs **jāpakūst**"
+      - id: reported
+        values:
+          - "esot **jāpakūst**"
+      - id: conditional
+        values:
+          - "būtu **jāpakūst**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pakūstošs**"
+          - "**pakūstoši**"
+          - "**pakūstoša**"
+          - "**pakūstošas**"
+      - id: partly declinable
+        values:
+          - pakusdams
+          - pakusdami
+          - pakusdama
+          - pakusdamas
+      - id: indeclinable -ot
+        values:
+          - "**pakūstot**"
+          - "**pakūstot**"
+          - "**pakūstot**"
+          - "**pakūstot**"
+      - id: indeclinable -am
+        values:
+          - "**pakūstam**"
+          - "**pakūstam**"
+          - "**pakūstam**"
+          - "**pakūstam**"
+      - id: past active
+        values:
+          - pakusis
+          - pakusuši
+          - pakususi
+          - pakusušas
+      - id: present passive
+        values:
+          - "**pakūstams**"
+          - "**pakūstami**"
+          - "**pakūstama**"
+          - "**pakūstamas**"
+      - id: past passive
+        values:
+          - pakusts
+          - pakusti
+          - pakusta
+          - pakustas

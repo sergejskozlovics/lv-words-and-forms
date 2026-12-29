@@ -1,0 +1,244 @@
+entry: kost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kožu**"
+          - "**kodu**"
+          - "**kodīšu**"
+      - id: second person singular
+        values:
+          - "**kod**"
+          - "**kodi**"
+          - "**kodīsi**"
+      - id: third person singular
+        values:
+          - "**kož**"
+          - "**koda**"
+          - "**kodīs**"
+      - id: first person plural
+        values:
+          - "**kožam**"
+          - "**kodām**"
+          - "**kodīsim**"
+      - id: second person plural
+        values:
+          - "**kožat**"
+          - "**kodāt**"
+          - "**kodīsiet**, **kodīsit**"
+      - id: third person plural
+        values:
+          - "**kož**"
+          - "**koda**"
+          - "**kodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **kodis**"
+          - "esmu **kodusi**"
+          - "biju **kodis**"
+          - "biju **kodusi**"
+          - "būšu **kodis**"
+          - "būšu **kodusi**"
+      - id: second person singular
+        values:
+          - "esi **kodis**"
+          - "esi **kodusi**"
+          - "biji **kodis**"
+          - "biji **kodusi**"
+          - "būsi **kodis**"
+          - "būsi **kodusi**"
+      - id: third person singular
+        values:
+          - "ir **kodis**"
+          - "ir **kodusi**"
+          - "bija **kodis**"
+          - "bija **kodusi**"
+          - "būs **kodis**"
+          - "būs **kodusi**"
+      - id: first person plural
+        values:
+          - "esam **koduši**"
+          - "esam **kodušas**"
+          - "bijām **koduši**"
+          - "bijām **kodušas**"
+          - "būsim **koduši**"
+          - "būsim **kodušas**"
+      - id: second person plural
+        values:
+          - "esat **koduši**"
+          - "esat **kodušas**"
+          - "bijāt **koduši**"
+          - "bijāt **kodušas**"
+          - "būsiet **koduši**, būsit **koduši**"
+          - "būsiet **kodušas**, būsit **kodušas**"
+      - id: third person plural
+        values:
+          - "ir **koduši**"
+          - "ir **kodušas**"
+          - "bija **koduši**"
+          - "bija **kodušas**"
+          - "būs **koduši**"
+          - "būs **kodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**kod**"
+      - id: first person plural
+        values:
+          - "**kodīsim**"
+      - id: second person plural
+        values:
+          - "**kodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **kož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kožot**"
+          - "**kodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**kožot**"
+          - "**kodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**kožot**"
+          - "**kodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **kodis**"
+          - "esot **koduši**"
+          - "esot **kodusi**"
+          - "esot **kodušas**"
+      - id: perfect future
+        values:
+          - "būšot **kodis**"
+          - "būšot **koduši**"
+          - "būšot **kodusi**"
+          - "būšot **kodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kostu
+          - kostu
+          - kostu
+          - kostu
+      - id: past
+        values:
+          - "būtu **kodis**"
+          - "būtu **koduši**"
+          - "būtu **kodusi**"
+          - "būtu **kodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākož**"
+      - id: past
+        values:
+          - "bija **jākož**"
+      - id: future
+        values:
+          - "būs **jākož**"
+      - id: reported
+        values:
+          - "esot **jākož**"
+      - id: conditional
+        values:
+          - "būtu **jākož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kožošs**"
+          - "**kožoši**"
+          - "**kožoša**"
+          - "**kožošas**"
+      - id: partly declinable
+        values:
+          - "**kozdams**"
+          - "**kozdami**"
+          - "**kozdama**"
+          - "**kozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**kožot**"
+          - "**kožot**"
+          - "**kožot**"
+          - "**kožot**"
+      - id: indeclinable -am
+        values:
+          - "**kožam**"
+          - "**kožam**"
+          - "**kožam**"
+          - "**kožam**"
+      - id: past active
+        values:
+          - "**kodis**"
+          - "**koduši**"
+          - "**kodusi**"
+          - "**kodušas**"
+      - id: present passive
+        values:
+          - "**kožams**"
+          - "**kožami**"
+          - "**kožama**"
+          - "**kožamas**"
+      - id: past passive
+        values:
+          - kosts
+          - kosti
+          - kosta
+          - kostas

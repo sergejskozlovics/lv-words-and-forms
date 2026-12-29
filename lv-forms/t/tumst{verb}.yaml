@@ -1,0 +1,244 @@
+entry: tumst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - tumstu
+          - tumsu
+          - tumsīšu
+      - id: second person singular
+        values:
+          - tumsti
+          - tumsi
+          - tumsīsi
+      - id: third person singular
+        values:
+          - tumst
+          - tumsa
+          - tumsīs
+      - id: first person plural
+        values:
+          - tumstam
+          - tumsām
+          - tumsīsim
+      - id: second person plural
+        values:
+          - tumstat
+          - tumsāt
+          - "tumsīsiet, tumsīsit"
+      - id: third person plural
+        values:
+          - tumst
+          - tumsa
+          - tumsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu tumsis
+          - esmu tumsusi
+          - biju tumsis
+          - biju tumsusi
+          - būšu tumsis
+          - būšu tumsusi
+      - id: second person singular
+        values:
+          - esi tumsis
+          - esi tumsusi
+          - biji tumsis
+          - biji tumsusi
+          - būsi tumsis
+          - būsi tumsusi
+      - id: third person singular
+        values:
+          - ir tumsis
+          - ir tumsusi
+          - bija tumsis
+          - bija tumsusi
+          - būs tumsis
+          - būs tumsusi
+      - id: first person plural
+        values:
+          - esam tumsuši
+          - esam tumsušas
+          - bijām tumsuši
+          - bijām tumsušas
+          - būsim tumsuši
+          - būsim tumsušas
+      - id: second person plural
+        values:
+          - esat tumsuši
+          - esat tumsušas
+          - bijāt tumsuši
+          - bijāt tumsušas
+          - "būsiet tumsuši, būsit tumsuši"
+          - "būsiet tumsušas, būsit tumsušas"
+      - id: third person plural
+        values:
+          - ir tumsuši
+          - ir tumsušas
+          - bija tumsuši
+          - bija tumsušas
+          - būs tumsuši
+          - būs tumsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - tumsti
+      - id: first person plural
+        values:
+          - tumsīsim
+      - id: second person plural
+        values:
+          - tumstiet
+      - id: third person, singular and plural
+        values:
+          - lai tumst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - tumstot
+          - tumsīšot
+      - id: second person, singular and plural
+        values:
+          - tumstot
+          - tumsīšot
+      - id: third person, singular and plural
+        values:
+          - tumstot
+          - tumsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot tumsis
+          - esot tumsuši
+          - esot tumsusi
+          - esot tumsušas
+      - id: perfect future
+        values:
+          - būšot tumsis
+          - būšot tumsuši
+          - būšot tumsusi
+          - būšot tumsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tumstu
+          - tumstu
+          - tumstu
+          - tumstu
+      - id: past
+        values:
+          - būtu tumsis
+          - būtu tumsuši
+          - būtu tumsusi
+          - būtu tumsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātumst
+      - id: past
+        values:
+          - bija jātumst
+      - id: future
+        values:
+          - būs jātumst
+      - id: reported
+        values:
+          - esot jātumst
+      - id: conditional
+        values:
+          - būtu jātumst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - tumstošs
+          - tumstoši
+          - tumstoša
+          - tumstošas
+      - id: partly declinable
+        values:
+          - tumsdams
+          - tumsdami
+          - tumsdama
+          - tumsdamas
+      - id: indeclinable -ot
+        values:
+          - tumstot
+          - tumstot
+          - tumstot
+          - tumstot
+      - id: indeclinable -am
+        values:
+          - tumstam
+          - tumstam
+          - tumstam
+          - tumstam
+      - id: past active
+        values:
+          - tumsis
+          - tumsuši
+          - tumsusi
+          - tumsušas
+      - id: present passive
+        values:
+          - tumstams
+          - tumstami
+          - tumstama
+          - tumstamas
+      - id: past passive
+        values:
+          - tumsts
+          - tumsti
+          - tumsta
+          - tumstas

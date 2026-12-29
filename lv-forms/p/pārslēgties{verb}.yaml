@@ -1,0 +1,244 @@
+entry: pārslēgties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pārslēdzos**"
+          - "**pārslēdzos**"
+          - pārslēgšos
+      - id: second person singular
+        values:
+          - "**pārslēdzies**"
+          - "**pārslēdzies**"
+          - pārslēgsies
+      - id: third person singular
+        values:
+          - "**pārslēdzas**"
+          - "**pārslēdzās**"
+          - pārslēgsies
+      - id: first person plural
+        values:
+          - "**pārslēdzamies**"
+          - "**pārslēdzāmies**"
+          - pārslēgsimies
+      - id: second person plural
+        values:
+          - "**pārslēdzaties**"
+          - "**pārslēdzāties**"
+          - "pārslēgsieties, pārslēgsities"
+      - id: third person plural
+        values:
+          - "**pārslēdzas**"
+          - "**pārslēdzās**"
+          - pārslēgsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārslēdzies**"
+          - esmu pārslēgusies
+          - "biju **pārslēdzies**"
+          - biju pārslēgusies
+          - "būšu **pārslēdzies**"
+          - būšu pārslēgusies
+      - id: second person singular
+        values:
+          - "esi **pārslēdzies**"
+          - esi pārslēgusies
+          - "biji **pārslēdzies**"
+          - biji pārslēgusies
+          - "būsi **pārslēdzies**"
+          - būsi pārslēgusies
+      - id: third person singular
+        values:
+          - "ir **pārslēdzies**"
+          - ir pārslēgusies
+          - "bija **pārslēdzies**"
+          - bija pārslēgusies
+          - "būs **pārslēdzies**"
+          - būs pārslēgusies
+      - id: first person plural
+        values:
+          - esam pārslēgušies
+          - esam pārslēgušās
+          - bijām pārslēgušies
+          - bijām pārslēgušās
+          - būsim pārslēgušies
+          - būsim pārslēgušās
+      - id: second person plural
+        values:
+          - esat pārslēgušies
+          - esat pārslēgušās
+          - bijāt pārslēgušies
+          - bijāt pārslēgušās
+          - "būsiet pārslēgušies, būsit pārslēgušies"
+          - "būsiet pārslēgušās, būsit pārslēgušās"
+      - id: third person plural
+        values:
+          - ir pārslēgušies
+          - ir pārslēgušās
+          - bija pārslēgušies
+          - bija pārslēgušās
+          - būs pārslēgušies
+          - būs pārslēgušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pārslēdzies**"
+      - id: first person plural
+        values:
+          - pārslēgsimies
+      - id: second person plural
+        values:
+          - "**pārslēdzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pārslēdzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pārslēdzoties**"
+          - pārslēgšoties
+      - id: second person, singular and plural
+        values:
+          - "**pārslēdzoties**"
+          - pārslēgšoties
+      - id: third person, singular and plural
+        values:
+          - "**pārslēdzoties**"
+          - pārslēgšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārslēdzies**"
+          - esot pārslēgušies
+          - esot pārslēgusies
+          - esot pārslēgušās
+      - id: perfect future
+        values:
+          - "būšot **pārslēdzies**"
+          - būšot pārslēgušies
+          - būšot pārslēgusies
+          - būšot pārslēgušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārslēgtos
+          - pārslēgtos
+          - pārslēgtos
+          - pārslēgtos
+      - id: past
+        values:
+          - "būtu **pārslēdzies**"
+          - būtu pārslēgušies
+          - būtu pārslēgusies
+          - būtu pārslēgušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpārslēdzas**"
+      - id: past
+        values:
+          - "bija **jāpārslēdzas**"
+      - id: future
+        values:
+          - "būs **jāpārslēdzas**"
+      - id: reported
+        values:
+          - "esot **jāpārslēdzas**"
+      - id: conditional
+        values:
+          - "būtu **jāpārslēdzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pārslēdzošies**"
+          - "**pārslēdzošies**"
+          - "**pārslēdzošās**"
+          - "**pārslēdzošās**"
+      - id: partly declinable
+        values:
+          - pārslēgdamies
+          - pārslēgdamies
+          - pārslēgdamās
+          - pārslēgdamās
+      - id: indeclinable -ot
+        values:
+          - "**pārslēdzoties**"
+          - "**pārslēdzoties**"
+          - "**pārslēdzoties**"
+          - "**pārslēdzoties**"
+      - id: indeclinable -am
+        values:
+          - "**pārslēdzamies**"
+          - "**pārslēdzamies**"
+          - "**pārslēdzamies**"
+          - "**pārslēdzamies**"
+      - id: past active
+        values:
+          - "**pārslēdzies**"
+          - pārslēgušies
+          - pārslēgusies
+          - pārslēgušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

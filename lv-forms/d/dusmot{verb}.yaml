@@ -1,0 +1,244 @@
+entry: dusmot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - dusmoju
+          - dusmoju
+          - dusmošu
+      - id: second person singular
+        values:
+          - dusmo
+          - dusmoji
+          - dusmosi
+      - id: third person singular
+        values:
+          - dusmo
+          - dusmoja
+          - dusmos
+      - id: first person plural
+        values:
+          - dusmojam
+          - dusmojām
+          - dusmosim
+      - id: second person plural
+        values:
+          - dusmojat
+          - dusmojāt
+          - "dusmosiet, dusmosit"
+      - id: third person plural
+        values:
+          - dusmo
+          - dusmoja
+          - dusmos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu dusmojis
+          - esmu dusmojusi
+          - biju dusmojis
+          - biju dusmojusi
+          - būšu dusmojis
+          - būšu dusmojusi
+      - id: second person singular
+        values:
+          - esi dusmojis
+          - esi dusmojusi
+          - biji dusmojis
+          - biji dusmojusi
+          - būsi dusmojis
+          - būsi dusmojusi
+      - id: third person singular
+        values:
+          - ir dusmojis
+          - ir dusmojusi
+          - bija dusmojis
+          - bija dusmojusi
+          - būs dusmojis
+          - būs dusmojusi
+      - id: first person plural
+        values:
+          - esam dusmojuši
+          - esam dusmojušas
+          - bijām dusmojuši
+          - bijām dusmojušas
+          - būsim dusmojuši
+          - būsim dusmojušas
+      - id: second person plural
+        values:
+          - esat dusmojuši
+          - esat dusmojušas
+          - bijāt dusmojuši
+          - bijāt dusmojušas
+          - "būsiet dusmojuši, būsit dusmojuši"
+          - "būsiet dusmojušas, būsit dusmojušas"
+      - id: third person plural
+        values:
+          - ir dusmojuši
+          - ir dusmojušas
+          - bija dusmojuši
+          - bija dusmojušas
+          - būs dusmojuši
+          - būs dusmojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - dusmo
+      - id: first person plural
+        values:
+          - dusmosim
+      - id: second person plural
+        values:
+          - dusmojiet
+      - id: third person, singular and plural
+        values:
+          - lai dusmo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - dusmojot
+          - dusmošot
+      - id: second person, singular and plural
+        values:
+          - dusmojot
+          - dusmošot
+      - id: third person, singular and plural
+        values:
+          - dusmojot
+          - dusmošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot dusmojis
+          - esot dusmojuši
+          - esot dusmojusi
+          - esot dusmojušas
+      - id: perfect future
+        values:
+          - būšot dusmojis
+          - būšot dusmojuši
+          - būšot dusmojusi
+          - būšot dusmojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dusmotu
+          - dusmotu
+          - dusmotu
+          - dusmotu
+      - id: past
+        values:
+          - būtu dusmojis
+          - būtu dusmojuši
+          - būtu dusmojusi
+          - būtu dusmojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jādusmo
+      - id: past
+        values:
+          - bija jādusmo
+      - id: future
+        values:
+          - būs jādusmo
+      - id: reported
+        values:
+          - esot jādusmo
+      - id: conditional
+        values:
+          - būtu jādusmo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dusmojošs
+          - dusmojoši
+          - dusmojoša
+          - dusmojošas
+      - id: partly declinable
+        values:
+          - dusmodams
+          - dusmodami
+          - dusmodama
+          - dusmodamas
+      - id: indeclinable -ot
+        values:
+          - dusmojot
+          - dusmojot
+          - dusmojot
+          - dusmojot
+      - id: indeclinable -am
+        values:
+          - dusmojam
+          - dusmojam
+          - dusmojam
+          - dusmojam
+      - id: past active
+        values:
+          - dusmojis
+          - dusmojuši
+          - dusmojusi
+          - dusmojušas
+      - id: present passive
+        values:
+          - dusmojams
+          - dusmojami
+          - dusmojama
+          - dusmojamas
+      - id: past passive
+        values:
+          - dusmots
+          - dusmoti
+          - dusmota
+          - dusmotas

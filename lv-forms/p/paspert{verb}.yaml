@@ -1,0 +1,244 @@
+entry: paspert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pasperu
+          - "**paspēru**"
+          - pasperšu
+      - id: second person singular
+        values:
+          - pasper
+          - "**paspēri**"
+          - paspersi
+      - id: third person singular
+        values:
+          - pasper
+          - "**paspēra**"
+          - paspers
+      - id: first person plural
+        values:
+          - pasperam
+          - "**paspērām**"
+          - paspersim
+      - id: second person plural
+        values:
+          - pasperat
+          - "**paspērāt**"
+          - "paspersiet, paspersit"
+      - id: third person plural
+        values:
+          - pasper
+          - "**paspēra**"
+          - paspers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paspēris**"
+          - "esmu **paspērusi**"
+          - "biju **paspēris**"
+          - "biju **paspērusi**"
+          - "būšu **paspēris**"
+          - "būšu **paspērusi**"
+      - id: second person singular
+        values:
+          - "esi **paspēris**"
+          - "esi **paspērusi**"
+          - "biji **paspēris**"
+          - "biji **paspērusi**"
+          - "būsi **paspēris**"
+          - "būsi **paspērusi**"
+      - id: third person singular
+        values:
+          - "ir **paspēris**"
+          - "ir **paspērusi**"
+          - "bija **paspēris**"
+          - "bija **paspērusi**"
+          - "būs **paspēris**"
+          - "būs **paspērusi**"
+      - id: first person plural
+        values:
+          - "esam **paspēruši**"
+          - "esam **paspērušas**"
+          - "bijām **paspēruši**"
+          - "bijām **paspērušas**"
+          - "būsim **paspēruši**"
+          - "būsim **paspērušas**"
+      - id: second person plural
+        values:
+          - "esat **paspēruši**"
+          - "esat **paspērušas**"
+          - "bijāt **paspēruši**"
+          - "bijāt **paspērušas**"
+          - "būsiet **paspēruši**, būsit **paspēruši**"
+          - "būsiet **paspērušas**, būsit **paspērušas**"
+      - id: third person plural
+        values:
+          - "ir **paspēruši**"
+          - "ir **paspērušas**"
+          - "bija **paspēruši**"
+          - "bija **paspērušas**"
+          - "būs **paspēruši**"
+          - "būs **paspērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pasper
+      - id: first person plural
+        values:
+          - paspersim
+      - id: second person plural
+        values:
+          - pasperiet
+      - id: third person, singular and plural
+        values:
+          - lai pasper
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pasperot
+          - pasperšot
+      - id: second person, singular and plural
+        values:
+          - pasperot
+          - pasperšot
+      - id: third person, singular and plural
+        values:
+          - pasperot
+          - pasperšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paspēris**"
+          - "esot **paspēruši**"
+          - "esot **paspērusi**"
+          - "esot **paspērušas**"
+      - id: perfect future
+        values:
+          - "būšot **paspēris**"
+          - "būšot **paspēruši**"
+          - "būšot **paspērusi**"
+          - "būšot **paspērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paspertu
+          - paspertu
+          - paspertu
+          - paspertu
+      - id: past
+        values:
+          - "būtu **paspēris**"
+          - "būtu **paspēruši**"
+          - "būtu **paspērusi**"
+          - "būtu **paspērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpasper
+      - id: past
+        values:
+          - bija jāpasper
+      - id: future
+        values:
+          - būs jāpasper
+      - id: reported
+        values:
+          - esot jāpasper
+      - id: conditional
+        values:
+          - būtu jāpasper
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pasperošs
+          - pasperoši
+          - pasperoša
+          - pasperošas
+      - id: partly declinable
+        values:
+          - pasperdams
+          - pasperdami
+          - pasperdama
+          - pasperdamas
+      - id: indeclinable -ot
+        values:
+          - pasperot
+          - pasperot
+          - pasperot
+          - pasperot
+      - id: indeclinable -am
+        values:
+          - pasperam
+          - pasperam
+          - pasperam
+          - pasperam
+      - id: past active
+        values:
+          - "**paspēris**"
+          - "**paspēruši**"
+          - "**paspērusi**"
+          - "**paspērušas**"
+      - id: present passive
+        values:
+          - pasperams
+          - pasperami
+          - pasperama
+          - pasperamas
+      - id: past passive
+        values:
+          - pasperts
+          - pasperti
+          - pasperta
+          - paspertas

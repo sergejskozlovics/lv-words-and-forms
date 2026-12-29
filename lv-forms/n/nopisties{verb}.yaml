@@ -1,0 +1,244 @@
+entry: nopisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nopišos**"
+          - nopisos
+          - nopisīšos
+      - id: second person singular
+        values:
+          - nopisies
+          - nopisies
+          - nopisīsies
+      - id: third person singular
+        values:
+          - "**nopišas**"
+          - nopisās
+          - nopisīsies
+      - id: first person plural
+        values:
+          - "**nopišamies**"
+          - nopisāmies
+          - nopisīsimies
+      - id: second person plural
+        values:
+          - "**nopišaties**"
+          - nopisāties
+          - "nopisīsieties, nopisīsities"
+      - id: third person plural
+        values:
+          - "**nopišas**"
+          - nopisās
+          - nopisīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nopisies
+          - esmu nopisusies
+          - biju nopisies
+          - biju nopisusies
+          - būšu nopisies
+          - būšu nopisusies
+      - id: second person singular
+        values:
+          - esi nopisies
+          - esi nopisusies
+          - biji nopisies
+          - biji nopisusies
+          - būsi nopisies
+          - būsi nopisusies
+      - id: third person singular
+        values:
+          - ir nopisies
+          - ir nopisusies
+          - bija nopisies
+          - bija nopisusies
+          - būs nopisies
+          - būs nopisusies
+      - id: first person plural
+        values:
+          - esam nopisušies
+          - esam nopisušās
+          - bijām nopisušies
+          - bijām nopisušās
+          - būsim nopisušies
+          - būsim nopisušās
+      - id: second person plural
+        values:
+          - esat nopisušies
+          - esat nopisušās
+          - bijāt nopisušies
+          - bijāt nopisušās
+          - "būsiet nopisušies, būsit nopisušies"
+          - "būsiet nopisušās, būsit nopisušās"
+      - id: third person plural
+        values:
+          - ir nopisušies
+          - ir nopisušās
+          - bija nopisušies
+          - bija nopisušās
+          - būs nopisušies
+          - būs nopisušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nopisies
+      - id: first person plural
+        values:
+          - "nopisīsimies, **nopišamies**"
+      - id: second person plural
+        values:
+          - nopisieties
+      - id: third person, singular and plural
+        values:
+          - "lai **nopišas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nopišoties**"
+          - nopisīšoties
+      - id: second person, singular and plural
+        values:
+          - "**nopišoties**"
+          - nopisīšoties
+      - id: third person, singular and plural
+        values:
+          - "**nopišoties**"
+          - nopisīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nopisies
+          - esot nopisušies
+          - esot nopisusies
+          - esot nopisušās
+      - id: perfect future
+        values:
+          - būšot nopisies
+          - būšot nopisušies
+          - būšot nopisusies
+          - būšot nopisušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nopistos
+          - nopistos
+          - nopistos
+          - nopistos
+      - id: past
+        values:
+          - būtu nopisies
+          - būtu nopisušies
+          - būtu nopisusies
+          - būtu nopisušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānopišas**"
+      - id: past
+        values:
+          - "bija **jānopišas**"
+      - id: future
+        values:
+          - "būs **jānopišas**"
+      - id: reported
+        values:
+          - "esot **jānopišas**"
+      - id: conditional
+        values:
+          - "būtu **jānopišas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nopišošies**"
+          - "**nopišošies**"
+          - "**nopišošās**"
+          - "**nopišošās**"
+      - id: partly declinable
+        values:
+          - "**nopizdamies**"
+          - "**nopizdamies**"
+          - "**nopizdamās**"
+          - "**nopizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**nopišoties**"
+          - "**nopišoties**"
+          - "**nopišoties**"
+          - "**nopišoties**"
+      - id: indeclinable -am
+        values:
+          - "**nopišamies**"
+          - "**nopišamies**"
+          - "**nopišamies**"
+          - "**nopišamies**"
+      - id: past active
+        values:
+          - nopisies
+          - nopisušies
+          - nopisusies
+          - nopisušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: sakļauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sakļaujos**"
+          - "**sakļāvos**"
+          - sakļaušos
+      - id: second person singular
+        values:
+          - "**sakļaujies**"
+          - "**sakļāvies**"
+          - sakļausies
+      - id: third person singular
+        values:
+          - "**sakļaujas**"
+          - "**sakļāvās**"
+          - sakļausies
+      - id: first person plural
+        values:
+          - "**sakļaujamies**"
+          - "**sakļāvāmies**"
+          - sakļausimies
+      - id: second person plural
+        values:
+          - "**sakļaujaties**"
+          - "**sakļāvāties**"
+          - "sakļausieties, sakļausities"
+      - id: third person plural
+        values:
+          - "**sakļaujas**"
+          - "**sakļāvās**"
+          - sakļausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sakļāvies**"
+          - "esmu **sakļāvusies**"
+          - "biju **sakļāvies**"
+          - "biju **sakļāvusies**"
+          - "būšu **sakļāvies**"
+          - "būšu **sakļāvusies**"
+      - id: second person singular
+        values:
+          - "esi **sakļāvies**"
+          - "esi **sakļāvusies**"
+          - "biji **sakļāvies**"
+          - "biji **sakļāvusies**"
+          - "būsi **sakļāvies**"
+          - "būsi **sakļāvusies**"
+      - id: third person singular
+        values:
+          - "ir **sakļāvies**"
+          - "ir **sakļāvusies**"
+          - "bija **sakļāvies**"
+          - "bija **sakļāvusies**"
+          - "būs **sakļāvies**"
+          - "būs **sakļāvusies**"
+      - id: first person plural
+        values:
+          - "esam **sakļāvušies**"
+          - "esam **sakļāvušās**"
+          - "bijām **sakļāvušies**"
+          - "bijām **sakļāvušās**"
+          - "būsim **sakļāvušies**"
+          - "būsim **sakļāvušās**"
+      - id: second person plural
+        values:
+          - "esat **sakļāvušies**"
+          - "esat **sakļāvušās**"
+          - "bijāt **sakļāvušies**"
+          - "bijāt **sakļāvušās**"
+          - "būsiet **sakļāvušies**, būsit **sakļāvušies**"
+          - "būsiet **sakļāvušās**, būsit **sakļāvušās**"
+      - id: third person plural
+        values:
+          - "ir **sakļāvušies**"
+          - "ir **sakļāvušās**"
+          - "bija **sakļāvušies**"
+          - "bija **sakļāvušās**"
+          - "būs **sakļāvušies**"
+          - "būs **sakļāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sakļaujies**"
+      - id: first person plural
+        values:
+          - sakļausimies
+      - id: second person plural
+        values:
+          - "**sakļaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sakļaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sakļaujoties**"
+          - sakļaušoties
+      - id: second person, singular and plural
+        values:
+          - "**sakļaujoties**"
+          - sakļaušoties
+      - id: third person, singular and plural
+        values:
+          - "**sakļaujoties**"
+          - sakļaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sakļāvies**"
+          - "esot **sakļāvušies**"
+          - "esot **sakļāvusies**"
+          - "esot **sakļāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **sakļāvies**"
+          - "būšot **sakļāvušies**"
+          - "būšot **sakļāvusies**"
+          - "būšot **sakļāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sakļautos
+          - sakļautos
+          - sakļautos
+          - sakļautos
+      - id: past
+        values:
+          - "būtu **sakļāvies**"
+          - "būtu **sakļāvušies**"
+          - "būtu **sakļāvusies**"
+          - "būtu **sakļāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsakļaujas**"
+      - id: past
+        values:
+          - "bija **jāsakļaujas**"
+      - id: future
+        values:
+          - "būs **jāsakļaujas**"
+      - id: reported
+        values:
+          - "esot **jāsakļaujas**"
+      - id: conditional
+        values:
+          - "būtu **jāsakļaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sakļaujošies**"
+          - "**sakļaujošies**"
+          - "**sakļaujošās**"
+          - "**sakļaujošās**"
+      - id: partly declinable
+        values:
+          - sakļaudamies
+          - sakļaudamies
+          - sakļaudamās
+          - sakļaudamās
+      - id: indeclinable -ot
+        values:
+          - "**sakļaujoties**"
+          - "**sakļaujoties**"
+          - "**sakļaujoties**"
+          - "**sakļaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**sakļaujamies**"
+          - "**sakļaujamies**"
+          - "**sakļaujamies**"
+          - "**sakļaujamies**"
+      - id: past active
+        values:
+          - "**sakļāvies**"
+          - "**sakļāvušies**"
+          - "**sakļāvusies**"
+          - "**sakļāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

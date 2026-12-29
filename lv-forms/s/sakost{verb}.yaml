@@ -1,0 +1,244 @@
+entry: sakost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sakožu**"
+          - "**sakodu**"
+          - "**sakodīšu**"
+      - id: second person singular
+        values:
+          - "**sakod**"
+          - "**sakodi**"
+          - "**sakodīsi**"
+      - id: third person singular
+        values:
+          - "**sakož**"
+          - "**sakoda**"
+          - "**sakodīs**"
+      - id: first person plural
+        values:
+          - "**sakožam**"
+          - "**sakodām**"
+          - "**sakodīsim**"
+      - id: second person plural
+        values:
+          - "**sakožat**"
+          - "**sakodāt**"
+          - "**sakodīsiet**, **sakodīsit**"
+      - id: third person plural
+        values:
+          - "**sakož**"
+          - "**sakoda**"
+          - "**sakodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sakodis**"
+          - "esmu **sakodusi**"
+          - "biju **sakodis**"
+          - "biju **sakodusi**"
+          - "būšu **sakodis**"
+          - "būšu **sakodusi**"
+      - id: second person singular
+        values:
+          - "esi **sakodis**"
+          - "esi **sakodusi**"
+          - "biji **sakodis**"
+          - "biji **sakodusi**"
+          - "būsi **sakodis**"
+          - "būsi **sakodusi**"
+      - id: third person singular
+        values:
+          - "ir **sakodis**"
+          - "ir **sakodusi**"
+          - "bija **sakodis**"
+          - "bija **sakodusi**"
+          - "būs **sakodis**"
+          - "būs **sakodusi**"
+      - id: first person plural
+        values:
+          - "esam **sakoduši**"
+          - "esam **sakodušas**"
+          - "bijām **sakoduši**"
+          - "bijām **sakodušas**"
+          - "būsim **sakoduši**"
+          - "būsim **sakodušas**"
+      - id: second person plural
+        values:
+          - "esat **sakoduši**"
+          - "esat **sakodušas**"
+          - "bijāt **sakoduši**"
+          - "bijāt **sakodušas**"
+          - "būsiet **sakoduši**, būsit **sakoduši**"
+          - "būsiet **sakodušas**, būsit **sakodušas**"
+      - id: third person plural
+        values:
+          - "ir **sakoduši**"
+          - "ir **sakodušas**"
+          - "bija **sakoduši**"
+          - "bija **sakodušas**"
+          - "būs **sakoduši**"
+          - "būs **sakodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sakod**"
+      - id: first person plural
+        values:
+          - "**sakodīsim**"
+      - id: second person plural
+        values:
+          - "**sakodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sakož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sakožot**"
+          - "**sakodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sakožot**"
+          - "**sakodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sakožot**"
+          - "**sakodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sakodis**"
+          - "esot **sakoduši**"
+          - "esot **sakodusi**"
+          - "esot **sakodušas**"
+      - id: perfect future
+        values:
+          - "būšot **sakodis**"
+          - "būšot **sakoduši**"
+          - "būšot **sakodusi**"
+          - "būšot **sakodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sakostu
+          - sakostu
+          - sakostu
+          - sakostu
+      - id: past
+        values:
+          - "būtu **sakodis**"
+          - "būtu **sakoduši**"
+          - "būtu **sakodusi**"
+          - "būtu **sakodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsakož**"
+      - id: past
+        values:
+          - "bija **jāsakož**"
+      - id: future
+        values:
+          - "būs **jāsakož**"
+      - id: reported
+        values:
+          - "esot **jāsakož**"
+      - id: conditional
+        values:
+          - "būtu **jāsakož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sakožošs**"
+          - "**sakožoši**"
+          - "**sakožoša**"
+          - "**sakožošas**"
+      - id: partly declinable
+        values:
+          - "**sakozdams**"
+          - "**sakozdami**"
+          - "**sakozdama**"
+          - "**sakozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sakožot**"
+          - "**sakožot**"
+          - "**sakožot**"
+          - "**sakožot**"
+      - id: indeclinable -am
+        values:
+          - "**sakožam**"
+          - "**sakožam**"
+          - "**sakožam**"
+          - "**sakožam**"
+      - id: past active
+        values:
+          - "**sakodis**"
+          - "**sakoduši**"
+          - "**sakodusi**"
+          - "**sakodušas**"
+      - id: present passive
+        values:
+          - "**sakožams**"
+          - "**sakožami**"
+          - "**sakožama**"
+          - "**sakožamas**"
+      - id: past passive
+        values:
+          - sakosts
+          - sakosti
+          - sakosta
+          - sakostas

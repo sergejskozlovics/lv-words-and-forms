@@ -1,0 +1,244 @@
+entry: nospiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nospiežu**"
+          - "**nospiedu**"
+          - "**nospiedīšu**"
+      - id: second person singular
+        values:
+          - "**nospied**"
+          - "**nospiedi**"
+          - "**nospiedīsi**"
+      - id: third person singular
+        values:
+          - "**nospiež**"
+          - "**nospieda**"
+          - "**nospiedīs**"
+      - id: first person plural
+        values:
+          - "**nospiežam**"
+          - "**nospiedām**"
+          - "**nospiedīsim**"
+      - id: second person plural
+        values:
+          - "**nospiežat**"
+          - "**nospiedāt**"
+          - "**nospiedīsiet**, **nospiedīsit**"
+      - id: third person plural
+        values:
+          - "**nospiež**"
+          - "**nospieda**"
+          - "**nospiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nospiedis**"
+          - "esmu **nospiedusi**"
+          - "biju **nospiedis**"
+          - "biju **nospiedusi**"
+          - "būšu **nospiedis**"
+          - "būšu **nospiedusi**"
+      - id: second person singular
+        values:
+          - "esi **nospiedis**"
+          - "esi **nospiedusi**"
+          - "biji **nospiedis**"
+          - "biji **nospiedusi**"
+          - "būsi **nospiedis**"
+          - "būsi **nospiedusi**"
+      - id: third person singular
+        values:
+          - "ir **nospiedis**"
+          - "ir **nospiedusi**"
+          - "bija **nospiedis**"
+          - "bija **nospiedusi**"
+          - "būs **nospiedis**"
+          - "būs **nospiedusi**"
+      - id: first person plural
+        values:
+          - "esam **nospieduši**"
+          - "esam **nospiedušas**"
+          - "bijām **nospieduši**"
+          - "bijām **nospiedušas**"
+          - "būsim **nospieduši**"
+          - "būsim **nospiedušas**"
+      - id: second person plural
+        values:
+          - "esat **nospieduši**"
+          - "esat **nospiedušas**"
+          - "bijāt **nospieduši**"
+          - "bijāt **nospiedušas**"
+          - "būsiet **nospieduši**, būsit **nospieduši**"
+          - "būsiet **nospiedušas**, būsit **nospiedušas**"
+      - id: third person plural
+        values:
+          - "ir **nospieduši**"
+          - "ir **nospiedušas**"
+          - "bija **nospieduši**"
+          - "bija **nospiedušas**"
+          - "būs **nospieduši**"
+          - "būs **nospiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nospied**"
+      - id: first person plural
+        values:
+          - "**nospiedīsim**"
+      - id: second person plural
+        values:
+          - "**nospiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nospiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nospiežot**"
+          - "**nospiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**nospiežot**"
+          - "**nospiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**nospiežot**"
+          - "**nospiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nospiedis**"
+          - "esot **nospieduši**"
+          - "esot **nospiedusi**"
+          - "esot **nospiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **nospiedis**"
+          - "būšot **nospieduši**"
+          - "būšot **nospiedusi**"
+          - "būšot **nospiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nospiestu
+          - nospiestu
+          - nospiestu
+          - nospiestu
+      - id: past
+        values:
+          - "būtu **nospiedis**"
+          - "būtu **nospieduši**"
+          - "būtu **nospiedusi**"
+          - "būtu **nospiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānospiež**"
+      - id: past
+        values:
+          - "bija **jānospiež**"
+      - id: future
+        values:
+          - "būs **jānospiež**"
+      - id: reported
+        values:
+          - "esot **jānospiež**"
+      - id: conditional
+        values:
+          - "būtu **jānospiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nospiežošs**"
+          - "**nospiežoši**"
+          - "**nospiežoša**"
+          - "**nospiežošas**"
+      - id: partly declinable
+        values:
+          - "**nospiezdams**"
+          - "**nospiezdami**"
+          - "**nospiezdama**"
+          - "**nospiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**nospiežot**"
+          - "**nospiežot**"
+          - "**nospiežot**"
+          - "**nospiežot**"
+      - id: indeclinable -am
+        values:
+          - "**nospiežam**"
+          - "**nospiežam**"
+          - "**nospiežam**"
+          - "**nospiežam**"
+      - id: past active
+        values:
+          - "**nospiedis**"
+          - "**nospieduši**"
+          - "**nospiedusi**"
+          - "**nospiedušas**"
+      - id: present passive
+        values:
+          - "**nospiežams**"
+          - "**nospiežami**"
+          - "**nospiežama**"
+          - "**nospiežamas**"
+      - id: past passive
+        values:
+          - nospiests
+          - nospiesti
+          - nospiesta
+          - nospiestas

@@ -1,0 +1,244 @@
+entry: sekvencēt
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sekvencēju
+          - sekvencēju
+          - sekvencēšu
+      - id: second person singular
+        values:
+          - sekvencē
+          - sekvencēji
+          - sekvencēsi
+      - id: third person singular
+        values:
+          - sekvencē
+          - sekvencēja
+          - sekvencēs
+      - id: first person plural
+        values:
+          - sekvencējam
+          - sekvencējām
+          - sekvencēsim
+      - id: second person plural
+        values:
+          - sekvencējat
+          - sekvencējāt
+          - "sekvencēsiet, sekvencēsit"
+      - id: third person plural
+        values:
+          - sekvencē
+          - sekvencēja
+          - sekvencēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sekvencējis
+          - esmu sekvencējusi
+          - biju sekvencējis
+          - biju sekvencējusi
+          - būšu sekvencējis
+          - būšu sekvencējusi
+      - id: second person singular
+        values:
+          - esi sekvencējis
+          - esi sekvencējusi
+          - biji sekvencējis
+          - biji sekvencējusi
+          - būsi sekvencējis
+          - būsi sekvencējusi
+      - id: third person singular
+        values:
+          - ir sekvencējis
+          - ir sekvencējusi
+          - bija sekvencējis
+          - bija sekvencējusi
+          - būs sekvencējis
+          - būs sekvencējusi
+      - id: first person plural
+        values:
+          - esam sekvencējuši
+          - esam sekvencējušas
+          - bijām sekvencējuši
+          - bijām sekvencējušas
+          - būsim sekvencējuši
+          - būsim sekvencējušas
+      - id: second person plural
+        values:
+          - esat sekvencējuši
+          - esat sekvencējušas
+          - bijāt sekvencējuši
+          - bijāt sekvencējušas
+          - "būsiet sekvencējuši, būsit sekvencējuši"
+          - "būsiet sekvencējušas, būsit sekvencējušas"
+      - id: third person plural
+        values:
+          - ir sekvencējuši
+          - ir sekvencējušas
+          - bija sekvencējuši
+          - bija sekvencējušas
+          - būs sekvencējuši
+          - būs sekvencējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sekvencē
+      - id: first person plural
+        values:
+          - "sekvencēsim, sekvencējam"
+      - id: second person plural
+        values:
+          - sekvencējiet
+      - id: third person, singular and plural
+        values:
+          - lai sekvencē
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sekvencējot
+          - sekvencēšot
+      - id: second person, singular and plural
+        values:
+          - sekvencējot
+          - sekvencēšot
+      - id: third person, singular and plural
+        values:
+          - sekvencējot
+          - sekvencēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sekvencējis
+          - esot sekvencējuši
+          - esot sekvencējusi
+          - esot sekvencējušas
+      - id: perfect future
+        values:
+          - būšot sekvencējis
+          - būšot sekvencējuši
+          - būšot sekvencējusi
+          - būšot sekvencējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sekvencētu
+          - sekvencētu
+          - sekvencētu
+          - sekvencētu
+      - id: past
+        values:
+          - būtu sekvencējis
+          - būtu sekvencējuši
+          - būtu sekvencējusi
+          - būtu sekvencējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsekvencē
+      - id: past
+        values:
+          - bija jāsekvencē
+      - id: future
+        values:
+          - būs jāsekvencē
+      - id: reported
+        values:
+          - esot jāsekvencē
+      - id: conditional
+        values:
+          - būtu jāsekvencē
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sekvencējošs
+          - sekvencējoši
+          - sekvencējoša
+          - sekvencējošas
+      - id: partly declinable
+        values:
+          - sekvencēdams
+          - sekvencēdami
+          - sekvencēdama
+          - sekvencēdamas
+      - id: indeclinable -ot
+        values:
+          - sekvencējot
+          - sekvencējot
+          - sekvencējot
+          - sekvencējot
+      - id: indeclinable -am
+        values:
+          - sekvencējam
+          - sekvencējam
+          - sekvencējam
+          - sekvencējam
+      - id: past active
+        values:
+          - sekvencējis
+          - sekvencējuši
+          - sekvencējusi
+          - sekvencējušas
+      - id: present passive
+        values:
+          - sekvencējams
+          - sekvencējami
+          - sekvencējama
+          - sekvencējamas
+      - id: past passive
+        values:
+          - sekvencēts
+          - sekvencēti
+          - sekvencēta
+          - sekvencētas

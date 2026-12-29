@@ -1,0 +1,244 @@
+entry: notirpt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - notirpstu
+          - notirpu
+          - notirpšu
+      - id: second person singular
+        values:
+          - notirpsti
+          - notirpi
+          - notirpsi
+      - id: third person singular
+        values:
+          - notirpst
+          - notirpa
+          - notirps
+      - id: first person plural
+        values:
+          - notirpstam
+          - notirpām
+          - notirpsim
+      - id: second person plural
+        values:
+          - notirpstat
+          - notirpāt
+          - "notirpsiet, notirpsit"
+      - id: third person plural
+        values:
+          - notirpst
+          - notirpa
+          - notirps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu notirpis
+          - esmu notirpusi
+          - biju notirpis
+          - biju notirpusi
+          - būšu notirpis
+          - būšu notirpusi
+      - id: second person singular
+        values:
+          - esi notirpis
+          - esi notirpusi
+          - biji notirpis
+          - biji notirpusi
+          - būsi notirpis
+          - būsi notirpusi
+      - id: third person singular
+        values:
+          - ir notirpis
+          - ir notirpusi
+          - bija notirpis
+          - bija notirpusi
+          - būs notirpis
+          - būs notirpusi
+      - id: first person plural
+        values:
+          - esam notirpuši
+          - esam notirpušas
+          - bijām notirpuši
+          - bijām notirpušas
+          - būsim notirpuši
+          - būsim notirpušas
+      - id: second person plural
+        values:
+          - esat notirpuši
+          - esat notirpušas
+          - bijāt notirpuši
+          - bijāt notirpušas
+          - "būsiet notirpuši, būsit notirpuši"
+          - "būsiet notirpušas, būsit notirpušas"
+      - id: third person plural
+        values:
+          - ir notirpuši
+          - ir notirpušas
+          - bija notirpuši
+          - bija notirpušas
+          - būs notirpuši
+          - būs notirpušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - notirpsti
+      - id: first person plural
+        values:
+          - "notirpsim, notirpstam"
+      - id: second person plural
+        values:
+          - notirpstiet
+      - id: third person, singular and plural
+        values:
+          - lai notirpst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - notirpstot
+          - notirpšot
+      - id: second person, singular and plural
+        values:
+          - notirpstot
+          - notirpšot
+      - id: third person, singular and plural
+        values:
+          - notirpstot
+          - notirpšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot notirpis
+          - esot notirpuši
+          - esot notirpusi
+          - esot notirpušas
+      - id: perfect future
+        values:
+          - būšot notirpis
+          - būšot notirpuši
+          - būšot notirpusi
+          - būšot notirpušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - notirptu
+          - notirptu
+          - notirptu
+          - notirptu
+      - id: past
+        values:
+          - būtu notirpis
+          - būtu notirpuši
+          - būtu notirpusi
+          - būtu notirpušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānotirpst
+      - id: past
+        values:
+          - bija jānotirpst
+      - id: future
+        values:
+          - būs jānotirpst
+      - id: reported
+        values:
+          - esot jānotirpst
+      - id: conditional
+        values:
+          - būtu jānotirpst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - notirpstošs
+          - notirpstoši
+          - notirpstoša
+          - notirpstošas
+      - id: partly declinable
+        values:
+          - notirpdams
+          - notirpdami
+          - notirpdama
+          - notirpdamas
+      - id: indeclinable -ot
+        values:
+          - notirpstot
+          - notirpstot
+          - notirpstot
+          - notirpstot
+      - id: indeclinable -am
+        values:
+          - notirpstam
+          - notirpstam
+          - notirpstam
+          - notirpstam
+      - id: past active
+        values:
+          - notirpis
+          - notirpuši
+          - notirpusi
+          - notirpušas
+      - id: present passive
+        values:
+          - notirpstams
+          - notirpstami
+          - notirpstama
+          - notirpstamas
+      - id: past passive
+        values:
+          - notirpts
+          - notirpti
+          - notirpta
+          - notirptas

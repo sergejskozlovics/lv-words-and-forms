@@ -1,0 +1,244 @@
+entry: apsvilt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - apsvilstu
+          - apsvilu
+          - apsvilšu
+      - id: second person singular
+        values:
+          - apsvilsti
+          - apsvili
+          - apsvilsi
+      - id: third person singular
+        values:
+          - apsvilst
+          - apsvila
+          - apsvils
+      - id: first person plural
+        values:
+          - apsvilstam
+          - apsvilām
+          - apsvilsim
+      - id: second person plural
+        values:
+          - apsvilstat
+          - apsvilāt
+          - "apsvilsiet, apsvilsit"
+      - id: third person plural
+        values:
+          - apsvilst
+          - apsvila
+          - apsvils
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu apsvilis
+          - esmu apsvilusi
+          - biju apsvilis
+          - biju apsvilusi
+          - būšu apsvilis
+          - būšu apsvilusi
+      - id: second person singular
+        values:
+          - esi apsvilis
+          - esi apsvilusi
+          - biji apsvilis
+          - biji apsvilusi
+          - būsi apsvilis
+          - būsi apsvilusi
+      - id: third person singular
+        values:
+          - ir apsvilis
+          - ir apsvilusi
+          - bija apsvilis
+          - bija apsvilusi
+          - būs apsvilis
+          - būs apsvilusi
+      - id: first person plural
+        values:
+          - esam apsviluši
+          - esam apsvilušas
+          - bijām apsviluši
+          - bijām apsvilušas
+          - būsim apsviluši
+          - būsim apsvilušas
+      - id: second person plural
+        values:
+          - esat apsviluši
+          - esat apsvilušas
+          - bijāt apsviluši
+          - bijāt apsvilušas
+          - "būsiet apsviluši, būsit apsviluši"
+          - "būsiet apsvilušas, būsit apsvilušas"
+      - id: third person plural
+        values:
+          - ir apsviluši
+          - ir apsvilušas
+          - bija apsviluši
+          - bija apsvilušas
+          - būs apsviluši
+          - būs apsvilušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apsvilsti
+      - id: first person plural
+        values:
+          - apsvilsim
+      - id: second person plural
+        values:
+          - apsvilstiet
+      - id: third person, singular and plural
+        values:
+          - lai apsvilst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - apsvilstot
+          - apsvilšot
+      - id: second person, singular and plural
+        values:
+          - apsvilstot
+          - apsvilšot
+      - id: third person, singular and plural
+        values:
+          - apsvilstot
+          - apsvilšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot apsvilis
+          - esot apsviluši
+          - esot apsvilusi
+          - esot apsvilušas
+      - id: perfect future
+        values:
+          - būšot apsvilis
+          - būšot apsviluši
+          - būšot apsvilusi
+          - būšot apsvilušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apsviltu
+          - apsviltu
+          - apsviltu
+          - apsviltu
+      - id: past
+        values:
+          - būtu apsvilis
+          - būtu apsviluši
+          - būtu apsvilusi
+          - būtu apsvilušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāapsvilst
+      - id: past
+        values:
+          - bija jāapsvilst
+      - id: future
+        values:
+          - būs jāapsvilst
+      - id: reported
+        values:
+          - esot jāapsvilst
+      - id: conditional
+        values:
+          - būtu jāapsvilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - apsvilstošs
+          - apsvilstoši
+          - apsvilstoša
+          - apsvilstošas
+      - id: partly declinable
+        values:
+          - apsvildams
+          - apsvildami
+          - apsvildama
+          - apsvildamas
+      - id: indeclinable -ot
+        values:
+          - apsvilstot
+          - apsvilstot
+          - apsvilstot
+          - apsvilstot
+      - id: indeclinable -am
+        values:
+          - apsvilstam
+          - apsvilstam
+          - apsvilstam
+          - apsvilstam
+      - id: past active
+        values:
+          - apsvilis
+          - apsviluši
+          - apsvilusi
+          - apsvilušas
+      - id: present passive
+        values:
+          - apsvilstams
+          - apsvilstami
+          - apsvilstama
+          - apsvilstamas
+      - id: past passive
+        values:
+          - apsvilts
+          - apsvilti
+          - apsvilta
+          - apsviltas

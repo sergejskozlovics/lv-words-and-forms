@@ -1,0 +1,244 @@
+entry: aizlūgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizlūdzu**"
+          - "**aizlūdzu**"
+          - aizlūgšu
+      - id: second person singular
+        values:
+          - "**aizlūdz**"
+          - "**aizlūdzi**"
+          - aizlūgsi
+      - id: third person singular
+        values:
+          - "**aizlūdz**"
+          - "**aizlūdza**"
+          - aizlūgs
+      - id: first person plural
+        values:
+          - "**aizlūdzam**"
+          - "**aizlūdzām**"
+          - aizlūgsim
+      - id: second person plural
+        values:
+          - "**aizlūdzat**"
+          - "**aizlūdzāt**"
+          - "aizlūgsiet, aizlūgsit"
+      - id: third person plural
+        values:
+          - "**aizlūdz**"
+          - "**aizlūdza**"
+          - aizlūgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizlūdzis**"
+          - esmu aizlūgusi
+          - "biju **aizlūdzis**"
+          - biju aizlūgusi
+          - "būšu **aizlūdzis**"
+          - būšu aizlūgusi
+      - id: second person singular
+        values:
+          - "esi **aizlūdzis**"
+          - esi aizlūgusi
+          - "biji **aizlūdzis**"
+          - biji aizlūgusi
+          - "būsi **aizlūdzis**"
+          - būsi aizlūgusi
+      - id: third person singular
+        values:
+          - "ir **aizlūdzis**"
+          - ir aizlūgusi
+          - "bija **aizlūdzis**"
+          - bija aizlūgusi
+          - "būs **aizlūdzis**"
+          - būs aizlūgusi
+      - id: first person plural
+        values:
+          - esam aizlūguši
+          - esam aizlūgušas
+          - bijām aizlūguši
+          - bijām aizlūgušas
+          - būsim aizlūguši
+          - būsim aizlūgušas
+      - id: second person plural
+        values:
+          - esat aizlūguši
+          - esat aizlūgušas
+          - bijāt aizlūguši
+          - bijāt aizlūgušas
+          - "būsiet aizlūguši, būsit aizlūguši"
+          - "būsiet aizlūgušas, būsit aizlūgušas"
+      - id: third person plural
+        values:
+          - ir aizlūguši
+          - ir aizlūgušas
+          - bija aizlūguši
+          - bija aizlūgušas
+          - būs aizlūguši
+          - būs aizlūgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizlūdz**"
+      - id: first person plural
+        values:
+          - "aizlūgsim, **aizlūdzam**"
+      - id: second person plural
+        values:
+          - "**aizlūdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizlūdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizlūdzot**"
+          - aizlūgšot
+      - id: second person, singular and plural
+        values:
+          - "**aizlūdzot**"
+          - aizlūgšot
+      - id: third person, singular and plural
+        values:
+          - "**aizlūdzot**"
+          - aizlūgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizlūdzis**"
+          - esot aizlūguši
+          - esot aizlūgusi
+          - esot aizlūgušas
+      - id: perfect future
+        values:
+          - "būšot **aizlūdzis**"
+          - būšot aizlūguši
+          - būšot aizlūgusi
+          - būšot aizlūgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizlūgtu
+          - aizlūgtu
+          - aizlūgtu
+          - aizlūgtu
+      - id: past
+        values:
+          - "būtu **aizlūdzis**"
+          - būtu aizlūguši
+          - būtu aizlūgusi
+          - būtu aizlūgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizlūdz**"
+      - id: past
+        values:
+          - "bija **jāaizlūdz**"
+      - id: future
+        values:
+          - "būs **jāaizlūdz**"
+      - id: reported
+        values:
+          - "esot **jāaizlūdz**"
+      - id: conditional
+        values:
+          - "būtu **jāaizlūdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizlūdzošs**"
+          - "**aizlūdzoši**"
+          - "**aizlūdzoša**"
+          - "**aizlūdzošas**"
+      - id: partly declinable
+        values:
+          - aizlūgdams
+          - aizlūgdami
+          - aizlūgdama
+          - aizlūgdamas
+      - id: indeclinable -ot
+        values:
+          - "**aizlūdzot**"
+          - "**aizlūdzot**"
+          - "**aizlūdzot**"
+          - "**aizlūdzot**"
+      - id: indeclinable -am
+        values:
+          - "**aizlūdzam**"
+          - "**aizlūdzam**"
+          - "**aizlūdzam**"
+          - "**aizlūdzam**"
+      - id: past active
+        values:
+          - "**aizlūdzis**"
+          - aizlūguši
+          - aizlūgusi
+          - aizlūgušas
+      - id: present passive
+        values:
+          - "**aizlūdzams**"
+          - "**aizlūdzami**"
+          - "**aizlūdzama**"
+          - "**aizlūdzamas**"
+      - id: past passive
+        values:
+          - aizlūgts
+          - aizlūgti
+          - aizlūgta
+          - aizlūgtas

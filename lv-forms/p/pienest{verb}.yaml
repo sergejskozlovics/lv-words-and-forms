@@ -1,0 +1,244 @@
+entry: pienest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pienesu
+          - pienesu
+          - pienesīšu
+      - id: second person singular
+        values:
+          - pienes
+          - pienesi
+          - pienesīsi
+      - id: third person singular
+        values:
+          - pienes
+          - pienesa
+          - pienesīs
+      - id: first person plural
+        values:
+          - pienesam
+          - pienesām
+          - pienesīsim
+      - id: second person plural
+        values:
+          - pienesat
+          - pienesāt
+          - "pienesīsiet, pienesīsit"
+      - id: third person plural
+        values:
+          - pienes
+          - pienesa
+          - pienesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pienesis
+          - esmu pienesusi
+          - biju pienesis
+          - biju pienesusi
+          - būšu pienesis
+          - būšu pienesusi
+      - id: second person singular
+        values:
+          - esi pienesis
+          - esi pienesusi
+          - biji pienesis
+          - biji pienesusi
+          - būsi pienesis
+          - būsi pienesusi
+      - id: third person singular
+        values:
+          - ir pienesis
+          - ir pienesusi
+          - bija pienesis
+          - bija pienesusi
+          - būs pienesis
+          - būs pienesusi
+      - id: first person plural
+        values:
+          - esam pienesuši
+          - esam pienesušas
+          - bijām pienesuši
+          - bijām pienesušas
+          - būsim pienesuši
+          - būsim pienesušas
+      - id: second person plural
+        values:
+          - esat pienesuši
+          - esat pienesušas
+          - bijāt pienesuši
+          - bijāt pienesušas
+          - "būsiet pienesuši, būsit pienesuši"
+          - "būsiet pienesušas, būsit pienesušas"
+      - id: third person plural
+        values:
+          - ir pienesuši
+          - ir pienesušas
+          - bija pienesuši
+          - bija pienesušas
+          - būs pienesuši
+          - būs pienesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pienes
+      - id: first person plural
+        values:
+          - "pienesīsim, pienesam"
+      - id: second person plural
+        values:
+          - pienesiet
+      - id: third person, singular and plural
+        values:
+          - lai pienes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pienesot
+          - pienesīšot
+      - id: second person, singular and plural
+        values:
+          - pienesot
+          - pienesīšot
+      - id: third person, singular and plural
+        values:
+          - pienesot
+          - pienesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pienesis
+          - esot pienesuši
+          - esot pienesusi
+          - esot pienesušas
+      - id: perfect future
+        values:
+          - būšot pienesis
+          - būšot pienesuši
+          - būšot pienesusi
+          - būšot pienesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pienestu
+          - pienestu
+          - pienestu
+          - pienestu
+      - id: past
+        values:
+          - būtu pienesis
+          - būtu pienesuši
+          - būtu pienesusi
+          - būtu pienesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpienes
+      - id: past
+        values:
+          - bija jāpienes
+      - id: future
+        values:
+          - būs jāpienes
+      - id: reported
+        values:
+          - esot jāpienes
+      - id: conditional
+        values:
+          - būtu jāpienes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pienesošs
+          - pienesoši
+          - pienesoša
+          - pienesošas
+      - id: partly declinable
+        values:
+          - pienesdams
+          - pienesdami
+          - pienesdama
+          - pienesdamas
+      - id: indeclinable -ot
+        values:
+          - pienesot
+          - pienesot
+          - pienesot
+          - pienesot
+      - id: indeclinable -am
+        values:
+          - pienesam
+          - pienesam
+          - pienesam
+          - pienesam
+      - id: past active
+        values:
+          - pienesis
+          - pienesuši
+          - pienesusi
+          - pienesušas
+      - id: present passive
+        values:
+          - pienesams
+          - pienesami
+          - pienesama
+          - pienesamas
+      - id: past passive
+        values:
+          - pienests
+          - pienesti
+          - pienesta
+          - pienestas

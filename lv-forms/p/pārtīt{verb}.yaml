@@ -1,0 +1,244 @@
+entry: pārtīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pārtinu**"
+          - "**pārtinu**"
+          - pārtīšu
+      - id: second person singular
+        values:
+          - "**pārtin**"
+          - "**pārtini**"
+          - pārtīsi
+      - id: third person singular
+        values:
+          - "**pārtin**"
+          - "**pārtina**"
+          - pārtīs
+      - id: first person plural
+        values:
+          - "**pārtinam**"
+          - "**pārtinām**"
+          - pārtīsim
+      - id: second person plural
+        values:
+          - "**pārtinat**"
+          - "**pārtināt**"
+          - "pārtīsiet, pārtīsit"
+      - id: third person plural
+        values:
+          - "**pārtin**"
+          - "**pārtina**"
+          - pārtīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārtinis**"
+          - "esmu **pārtinusi**"
+          - "biju **pārtinis**"
+          - "biju **pārtinusi**"
+          - "būšu **pārtinis**"
+          - "būšu **pārtinusi**"
+      - id: second person singular
+        values:
+          - "esi **pārtinis**"
+          - "esi **pārtinusi**"
+          - "biji **pārtinis**"
+          - "biji **pārtinusi**"
+          - "būsi **pārtinis**"
+          - "būsi **pārtinusi**"
+      - id: third person singular
+        values:
+          - "ir **pārtinis**"
+          - "ir **pārtinusi**"
+          - "bija **pārtinis**"
+          - "bija **pārtinusi**"
+          - "būs **pārtinis**"
+          - "būs **pārtinusi**"
+      - id: first person plural
+        values:
+          - "esam **pārtinuši**"
+          - "esam **pārtinušas**"
+          - "bijām **pārtinuši**"
+          - "bijām **pārtinušas**"
+          - "būsim **pārtinuši**"
+          - "būsim **pārtinušas**"
+      - id: second person plural
+        values:
+          - "esat **pārtinuši**"
+          - "esat **pārtinušas**"
+          - "bijāt **pārtinuši**"
+          - "bijāt **pārtinušas**"
+          - "būsiet **pārtinuši**, būsit **pārtinuši**"
+          - "būsiet **pārtinušas**, būsit **pārtinušas**"
+      - id: third person plural
+        values:
+          - "ir **pārtinuši**"
+          - "ir **pārtinušas**"
+          - "bija **pārtinuši**"
+          - "bija **pārtinušas**"
+          - "būs **pārtinuši**"
+          - "būs **pārtinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pārtin**"
+      - id: first person plural
+        values:
+          - "pārtīsim, **pārtinam**"
+      - id: second person plural
+        values:
+          - "**pārtiniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pārtin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pārtinot**"
+          - pārtīšot
+      - id: second person, singular and plural
+        values:
+          - "**pārtinot**"
+          - pārtīšot
+      - id: third person, singular and plural
+        values:
+          - "**pārtinot**"
+          - pārtīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārtinis**"
+          - "esot **pārtinuši**"
+          - "esot **pārtinusi**"
+          - "esot **pārtinušas**"
+      - id: perfect future
+        values:
+          - "būšot **pārtinis**"
+          - "būšot **pārtinuši**"
+          - "būšot **pārtinusi**"
+          - "būšot **pārtinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārtītu
+          - pārtītu
+          - pārtītu
+          - pārtītu
+      - id: past
+        values:
+          - "būtu **pārtinis**"
+          - "būtu **pārtinuši**"
+          - "būtu **pārtinusi**"
+          - "būtu **pārtinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpārtin**"
+      - id: past
+        values:
+          - "bija **jāpārtin**"
+      - id: future
+        values:
+          - "būs **jāpārtin**"
+      - id: reported
+        values:
+          - "esot **jāpārtin**"
+      - id: conditional
+        values:
+          - "būtu **jāpārtin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pārtinošs**"
+          - "**pārtinoši**"
+          - "**pārtinoša**"
+          - "**pārtinošas**"
+      - id: partly declinable
+        values:
+          - pārtīdams
+          - pārtīdami
+          - pārtīdama
+          - pārtīdamas
+      - id: indeclinable -ot
+        values:
+          - "**pārtinot**"
+          - "**pārtinot**"
+          - "**pārtinot**"
+          - "**pārtinot**"
+      - id: indeclinable -am
+        values:
+          - "**pārtinam**"
+          - "**pārtinam**"
+          - "**pārtinam**"
+          - "**pārtinam**"
+      - id: past active
+        values:
+          - "**pārtinis**"
+          - "**pārtinuši**"
+          - "**pārtinusi**"
+          - "**pārtinušas**"
+      - id: present passive
+        values:
+          - "**pārtinams**"
+          - "**pārtinami**"
+          - "**pārtinama**"
+          - "**pārtinamas**"
+      - id: past passive
+        values:
+          - pārtīts
+          - pārtīti
+          - pārtīta
+          - pārtītas

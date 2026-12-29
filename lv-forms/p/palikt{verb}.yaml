@@ -1,0 +1,244 @@
+entry: palikt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**palieku**"
+          - paliku
+          - palikšu
+      - id: second person singular
+        values:
+          - "**paliec**"
+          - paliki
+          - paliksi
+      - id: third person singular
+        values:
+          - "**paliek**"
+          - palika
+          - paliks
+      - id: first person plural
+        values:
+          - "**paliekam**"
+          - palikām
+          - paliksim
+      - id: second person plural
+        values:
+          - "**paliekat**"
+          - palikāt
+          - "paliksiet, paliksit"
+      - id: third person plural
+        values:
+          - "**paliek**"
+          - palika
+          - paliks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **palicis**"
+          - esmu palikusi
+          - "biju **palicis**"
+          - biju palikusi
+          - "būšu **palicis**"
+          - būšu palikusi
+      - id: second person singular
+        values:
+          - "esi **palicis**"
+          - esi palikusi
+          - "biji **palicis**"
+          - biji palikusi
+          - "būsi **palicis**"
+          - būsi palikusi
+      - id: third person singular
+        values:
+          - "ir **palicis**"
+          - ir palikusi
+          - "bija **palicis**"
+          - bija palikusi
+          - "būs **palicis**"
+          - būs palikusi
+      - id: first person plural
+        values:
+          - esam palikuši
+          - esam palikušas
+          - bijām palikuši
+          - bijām palikušas
+          - būsim palikuši
+          - būsim palikušas
+      - id: second person plural
+        values:
+          - esat palikuši
+          - esat palikušas
+          - bijāt palikuši
+          - bijāt palikušas
+          - "būsiet palikuši, būsit palikuši"
+          - "būsiet palikušas, būsit palikušas"
+      - id: third person plural
+        values:
+          - ir palikuši
+          - ir palikušas
+          - bija palikuši
+          - bija palikušas
+          - būs palikuši
+          - būs palikušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paliec**"
+      - id: first person plural
+        values:
+          - paliksim
+      - id: second person plural
+        values:
+          - "**palieciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paliek**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paliekot**"
+          - palikšot
+      - id: second person, singular and plural
+        values:
+          - "**paliekot**"
+          - palikšot
+      - id: third person, singular and plural
+        values:
+          - "**paliekot**"
+          - palikšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **palicis**"
+          - esot palikuši
+          - esot palikusi
+          - esot palikušas
+      - id: perfect future
+        values:
+          - "būšot **palicis**"
+          - būšot palikuši
+          - būšot palikusi
+          - būšot palikušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paliktu
+          - paliktu
+          - paliktu
+          - paliktu
+      - id: past
+        values:
+          - "būtu **palicis**"
+          - būtu palikuši
+          - būtu palikusi
+          - būtu palikušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaliek**"
+      - id: past
+        values:
+          - "bija **jāpaliek**"
+      - id: future
+        values:
+          - "būs **jāpaliek**"
+      - id: reported
+        values:
+          - "esot **jāpaliek**"
+      - id: conditional
+        values:
+          - "būtu **jāpaliek**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paliekošs**"
+          - "**paliekoši**"
+          - "**paliekoša**"
+          - "**paliekošas**"
+      - id: partly declinable
+        values:
+          - palikdams
+          - palikdami
+          - palikdama
+          - palikdamas
+      - id: indeclinable -ot
+        values:
+          - "**paliekot**"
+          - "**paliekot**"
+          - "**paliekot**"
+          - "**paliekot**"
+      - id: indeclinable -am
+        values:
+          - "**paliekam**"
+          - "**paliekam**"
+          - "**paliekam**"
+          - "**paliekam**"
+      - id: past active
+        values:
+          - "**palicis**"
+          - palikuši
+          - palikusi
+          - palikušas
+      - id: present passive
+        values:
+          - "**paliekams**"
+          - "**paliekami**"
+          - "**paliekama**"
+          - "**paliekamas**"
+      - id: past passive
+        values:
+          - palikts
+          - palikti
+          - palikta
+          - paliktas

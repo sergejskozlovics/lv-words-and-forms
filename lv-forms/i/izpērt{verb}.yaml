@@ -1,0 +1,244 @@
+entry: izpērt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izperu**"
+          - izpēru
+          - izpēršu
+      - id: second person singular
+        values:
+          - "**izper**"
+          - izpēri
+          - izpērsi
+      - id: third person singular
+        values:
+          - "**izper**"
+          - izpēra
+          - izpērs
+      - id: first person plural
+        values:
+          - "**izperam**"
+          - izpērām
+          - izpērsim
+      - id: second person plural
+        values:
+          - "**izperat**"
+          - izpērāt
+          - "izpērsiet, izpērsit"
+      - id: third person plural
+        values:
+          - "**izper**"
+          - izpēra
+          - izpērs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izpēris
+          - esmu izpērusi
+          - biju izpēris
+          - biju izpērusi
+          - būšu izpēris
+          - būšu izpērusi
+      - id: second person singular
+        values:
+          - esi izpēris
+          - esi izpērusi
+          - biji izpēris
+          - biji izpērusi
+          - būsi izpēris
+          - būsi izpērusi
+      - id: third person singular
+        values:
+          - ir izpēris
+          - ir izpērusi
+          - bija izpēris
+          - bija izpērusi
+          - būs izpēris
+          - būs izpērusi
+      - id: first person plural
+        values:
+          - esam izpēruši
+          - esam izpērušas
+          - bijām izpēruši
+          - bijām izpērušas
+          - būsim izpēruši
+          - būsim izpērušas
+      - id: second person plural
+        values:
+          - esat izpēruši
+          - esat izpērušas
+          - bijāt izpēruši
+          - bijāt izpērušas
+          - "būsiet izpēruši, būsit izpēruši"
+          - "būsiet izpērušas, būsit izpērušas"
+      - id: third person plural
+        values:
+          - ir izpēruši
+          - ir izpērušas
+          - bija izpēruši
+          - bija izpērušas
+          - būs izpēruši
+          - būs izpērušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izper**"
+      - id: first person plural
+        values:
+          - "izpērsim, **izperam**"
+      - id: second person plural
+        values:
+          - "**izperiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izper**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izperot**"
+          - izpēršot
+      - id: second person, singular and plural
+        values:
+          - "**izperot**"
+          - izpēršot
+      - id: third person, singular and plural
+        values:
+          - "**izperot**"
+          - izpēršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izpēris
+          - esot izpēruši
+          - esot izpērusi
+          - esot izpērušas
+      - id: perfect future
+        values:
+          - būšot izpēris
+          - būšot izpēruši
+          - būšot izpērusi
+          - būšot izpērušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izpērtu
+          - izpērtu
+          - izpērtu
+          - izpērtu
+      - id: past
+        values:
+          - būtu izpēris
+          - būtu izpēruši
+          - būtu izpērusi
+          - būtu izpērušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizper**"
+      - id: past
+        values:
+          - "bija **jāizper**"
+      - id: future
+        values:
+          - "būs **jāizper**"
+      - id: reported
+        values:
+          - "esot **jāizper**"
+      - id: conditional
+        values:
+          - "būtu **jāizper**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izperošs**"
+          - "**izperoši**"
+          - "**izperoša**"
+          - "**izperošas**"
+      - id: partly declinable
+        values:
+          - izpērdams
+          - izpērdami
+          - izpērdama
+          - izpērdamas
+      - id: indeclinable -ot
+        values:
+          - "**izperot**"
+          - "**izperot**"
+          - "**izperot**"
+          - "**izperot**"
+      - id: indeclinable -am
+        values:
+          - "**izperam**"
+          - "**izperam**"
+          - "**izperam**"
+          - "**izperam**"
+      - id: past active
+        values:
+          - izpēris
+          - izpēruši
+          - izpērusi
+          - izpērušas
+      - id: present passive
+        values:
+          - "**izperams**"
+          - "**izperami**"
+          - "**izperama**"
+          - "**izperamas**"
+      - id: past passive
+        values:
+          - izpērts
+          - izpērti
+          - izpērta
+          - izpērtas

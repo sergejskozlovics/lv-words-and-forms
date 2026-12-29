@@ -1,0 +1,244 @@
+entry: pievest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pievedu**"
+          - "**pievedu**"
+          - "**pievedīšu**"
+      - id: second person singular
+        values:
+          - "**pieved**"
+          - "**pievedi**"
+          - "**pievedīsi**"
+      - id: third person singular
+        values:
+          - "**pieved**"
+          - "**pieveda**"
+          - "**pievedīs**"
+      - id: first person plural
+        values:
+          - "**pievedam**"
+          - "**pievedām**"
+          - "**pievedīsim**"
+      - id: second person plural
+        values:
+          - "**pievedat**"
+          - "**pievedāt**"
+          - "**pievedīsiet**, **pievedīsit**"
+      - id: third person plural
+        values:
+          - "**pieved**"
+          - "**pieveda**"
+          - "**pievedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pievedis**"
+          - "esmu **pievedusi**"
+          - "biju **pievedis**"
+          - "biju **pievedusi**"
+          - "būšu **pievedis**"
+          - "būšu **pievedusi**"
+      - id: second person singular
+        values:
+          - "esi **pievedis**"
+          - "esi **pievedusi**"
+          - "biji **pievedis**"
+          - "biji **pievedusi**"
+          - "būsi **pievedis**"
+          - "būsi **pievedusi**"
+      - id: third person singular
+        values:
+          - "ir **pievedis**"
+          - "ir **pievedusi**"
+          - "bija **pievedis**"
+          - "bija **pievedusi**"
+          - "būs **pievedis**"
+          - "būs **pievedusi**"
+      - id: first person plural
+        values:
+          - "esam **pieveduši**"
+          - "esam **pievedušas**"
+          - "bijām **pieveduši**"
+          - "bijām **pievedušas**"
+          - "būsim **pieveduši**"
+          - "būsim **pievedušas**"
+      - id: second person plural
+        values:
+          - "esat **pieveduši**"
+          - "esat **pievedušas**"
+          - "bijāt **pieveduši**"
+          - "bijāt **pievedušas**"
+          - "būsiet **pieveduši**, būsit **pieveduši**"
+          - "būsiet **pievedušas**, būsit **pievedušas**"
+      - id: third person plural
+        values:
+          - "ir **pieveduši**"
+          - "ir **pievedušas**"
+          - "bija **pieveduši**"
+          - "bija **pievedušas**"
+          - "būs **pieveduši**"
+          - "būs **pievedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pieved**"
+      - id: first person plural
+        values:
+          - "**pievedīsim**, **pievedam**"
+      - id: second person plural
+        values:
+          - "**pievediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pieved**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pievedot**"
+          - "**pievedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pievedot**"
+          - "**pievedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pievedot**"
+          - "**pievedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pievedis**"
+          - "esot **pieveduši**"
+          - "esot **pievedusi**"
+          - "esot **pievedušas**"
+      - id: perfect future
+        values:
+          - "būšot **pievedis**"
+          - "būšot **pieveduši**"
+          - "būšot **pievedusi**"
+          - "būšot **pievedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pievestu
+          - pievestu
+          - pievestu
+          - pievestu
+      - id: past
+        values:
+          - "būtu **pievedis**"
+          - "būtu **pieveduši**"
+          - "būtu **pievedusi**"
+          - "būtu **pievedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpieved**"
+      - id: past
+        values:
+          - "bija **jāpieved**"
+      - id: future
+        values:
+          - "būs **jāpieved**"
+      - id: reported
+        values:
+          - "esot **jāpieved**"
+      - id: conditional
+        values:
+          - "būtu **jāpieved**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pievedošs**"
+          - "**pievedoši**"
+          - "**pievedoša**"
+          - "**pievedošas**"
+      - id: partly declinable
+        values:
+          - "**pievezdams**"
+          - "**pievezdami**"
+          - "**pievezdama**"
+          - "**pievezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pievedot**"
+          - "**pievedot**"
+          - "**pievedot**"
+          - "**pievedot**"
+      - id: indeclinable -am
+        values:
+          - "**pievedam**"
+          - "**pievedam**"
+          - "**pievedam**"
+          - "**pievedam**"
+      - id: past active
+        values:
+          - "**pievedis**"
+          - "**pieveduši**"
+          - "**pievedusi**"
+          - "**pievedušas**"
+      - id: present passive
+        values:
+          - "**pievedams**"
+          - "**pievedami**"
+          - "**pievedama**"
+          - "**pievedamas**"
+      - id: past passive
+        values:
+          - pievests
+          - pievesti
+          - pievesta
+          - pievestas

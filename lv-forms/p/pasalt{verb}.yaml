@@ -1,0 +1,244 @@
+entry: pasalt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pasalstu
+          - pasalu
+          - pasalšu
+      - id: second person singular
+        values:
+          - pasalsti
+          - pasali
+          - pasalsi
+      - id: third person singular
+        values:
+          - pasalst
+          - pasala
+          - pasals
+      - id: first person plural
+        values:
+          - pasalstam
+          - pasalām
+          - pasalsim
+      - id: second person plural
+        values:
+          - pasalstat
+          - pasalāt
+          - "pasalsiet, pasalsit"
+      - id: third person plural
+        values:
+          - pasalst
+          - pasala
+          - pasals
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pasalis
+          - esmu pasalusi
+          - biju pasalis
+          - biju pasalusi
+          - būšu pasalis
+          - būšu pasalusi
+      - id: second person singular
+        values:
+          - esi pasalis
+          - esi pasalusi
+          - biji pasalis
+          - biji pasalusi
+          - būsi pasalis
+          - būsi pasalusi
+      - id: third person singular
+        values:
+          - ir pasalis
+          - ir pasalusi
+          - bija pasalis
+          - bija pasalusi
+          - būs pasalis
+          - būs pasalusi
+      - id: first person plural
+        values:
+          - esam pasaluši
+          - esam pasalušas
+          - bijām pasaluši
+          - bijām pasalušas
+          - būsim pasaluši
+          - būsim pasalušas
+      - id: second person plural
+        values:
+          - esat pasaluši
+          - esat pasalušas
+          - bijāt pasaluši
+          - bijāt pasalušas
+          - "būsiet pasaluši, būsit pasaluši"
+          - "būsiet pasalušas, būsit pasalušas"
+      - id: third person plural
+        values:
+          - ir pasaluši
+          - ir pasalušas
+          - bija pasaluši
+          - bija pasalušas
+          - būs pasaluši
+          - būs pasalušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pasalsti
+      - id: first person plural
+        values:
+          - "pasalsim, pasalstam"
+      - id: second person plural
+        values:
+          - pasalstiet
+      - id: third person, singular and plural
+        values:
+          - lai pasalst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pasalstot
+          - pasalšot
+      - id: second person, singular and plural
+        values:
+          - pasalstot
+          - pasalšot
+      - id: third person, singular and plural
+        values:
+          - pasalstot
+          - pasalšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pasalis
+          - esot pasaluši
+          - esot pasalusi
+          - esot pasalušas
+      - id: perfect future
+        values:
+          - būšot pasalis
+          - būšot pasaluši
+          - būšot pasalusi
+          - būšot pasalušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasaltu
+          - pasaltu
+          - pasaltu
+          - pasaltu
+      - id: past
+        values:
+          - būtu pasalis
+          - būtu pasaluši
+          - būtu pasalusi
+          - būtu pasalušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpasalst
+      - id: past
+        values:
+          - bija jāpasalst
+      - id: future
+        values:
+          - būs jāpasalst
+      - id: reported
+        values:
+          - esot jāpasalst
+      - id: conditional
+        values:
+          - būtu jāpasalst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pasalstošs
+          - pasalstoši
+          - pasalstoša
+          - pasalstošas
+      - id: partly declinable
+        values:
+          - pasaldams
+          - pasaldami
+          - pasaldama
+          - pasaldamas
+      - id: indeclinable -ot
+        values:
+          - pasalstot
+          - pasalstot
+          - pasalstot
+          - pasalstot
+      - id: indeclinable -am
+        values:
+          - pasalstam
+          - pasalstam
+          - pasalstam
+          - pasalstam
+      - id: past active
+        values:
+          - pasalis
+          - pasaluši
+          - pasalusi
+          - pasalušas
+      - id: present passive
+        values:
+          - pasalstams
+          - pasalstami
+          - pasalstama
+          - pasalstamas
+      - id: past passive
+        values:
+          - pasalts
+          - pasalti
+          - pasalta
+          - pasaltas

@@ -1,0 +1,244 @@
+entry: virmot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - virmoju
+          - virmoju
+          - virmošu
+      - id: second person singular
+        values:
+          - virmo
+          - virmoji
+          - virmosi
+      - id: third person singular
+        values:
+          - virmo
+          - virmoja
+          - virmos
+      - id: first person plural
+        values:
+          - virmojam
+          - virmojām
+          - virmosim
+      - id: second person plural
+        values:
+          - virmojat
+          - virmojāt
+          - "virmosiet, virmosit"
+      - id: third person plural
+        values:
+          - virmo
+          - virmoja
+          - virmos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu virmojis
+          - esmu virmojusi
+          - biju virmojis
+          - biju virmojusi
+          - būšu virmojis
+          - būšu virmojusi
+      - id: second person singular
+        values:
+          - esi virmojis
+          - esi virmojusi
+          - biji virmojis
+          - biji virmojusi
+          - būsi virmojis
+          - būsi virmojusi
+      - id: third person singular
+        values:
+          - ir virmojis
+          - ir virmojusi
+          - bija virmojis
+          - bija virmojusi
+          - būs virmojis
+          - būs virmojusi
+      - id: first person plural
+        values:
+          - esam virmojuši
+          - esam virmojušas
+          - bijām virmojuši
+          - bijām virmojušas
+          - būsim virmojuši
+          - būsim virmojušas
+      - id: second person plural
+        values:
+          - esat virmojuši
+          - esat virmojušas
+          - bijāt virmojuši
+          - bijāt virmojušas
+          - "būsiet virmojuši, būsit virmojuši"
+          - "būsiet virmojušas, būsit virmojušas"
+      - id: third person plural
+        values:
+          - ir virmojuši
+          - ir virmojušas
+          - bija virmojuši
+          - bija virmojušas
+          - būs virmojuši
+          - būs virmojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - virmo
+      - id: first person plural
+        values:
+          - "virmosim, virmojam"
+      - id: second person plural
+        values:
+          - virmojiet
+      - id: third person, singular and plural
+        values:
+          - lai virmo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - virmojot
+          - virmošot
+      - id: second person, singular and plural
+        values:
+          - virmojot
+          - virmošot
+      - id: third person, singular and plural
+        values:
+          - virmojot
+          - virmošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot virmojis
+          - esot virmojuši
+          - esot virmojusi
+          - esot virmojušas
+      - id: perfect future
+        values:
+          - būšot virmojis
+          - būšot virmojuši
+          - būšot virmojusi
+          - būšot virmojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - virmotu
+          - virmotu
+          - virmotu
+          - virmotu
+      - id: past
+        values:
+          - būtu virmojis
+          - būtu virmojuši
+          - būtu virmojusi
+          - būtu virmojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāvirmo
+      - id: past
+        values:
+          - bija jāvirmo
+      - id: future
+        values:
+          - būs jāvirmo
+      - id: reported
+        values:
+          - esot jāvirmo
+      - id: conditional
+        values:
+          - būtu jāvirmo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - virmojošs
+          - virmojoši
+          - virmojoša
+          - virmojošas
+      - id: partly declinable
+        values:
+          - virmodams
+          - virmodami
+          - virmodama
+          - virmodamas
+      - id: indeclinable -ot
+        values:
+          - virmojot
+          - virmojot
+          - virmojot
+          - virmojot
+      - id: indeclinable -am
+        values:
+          - virmojam
+          - virmojam
+          - virmojam
+          - virmojam
+      - id: past active
+        values:
+          - virmojis
+          - virmojuši
+          - virmojusi
+          - virmojušas
+      - id: present passive
+        values:
+          - virmojams
+          - virmojami
+          - virmojama
+          - virmojamas
+      - id: past passive
+        values:
+          - virmots
+          - virmoti
+          - virmota
+          - virmotas

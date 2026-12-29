@@ -1,0 +1,244 @@
+entry: auties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aunos**, aujos"
+          - "**āvos**"
+          - aušos
+      - id: second person singular
+        values:
+          - "**aunies**, aujies"
+          - "**āvies**"
+          - ausies
+      - id: third person singular
+        values:
+          - "**aunas**, aujas"
+          - "**āvās**"
+          - ausies
+      - id: first person plural
+        values:
+          - "**aunamies**, aujamies"
+          - "**āvāmies**"
+          - ausimies
+      - id: second person plural
+        values:
+          - "**aunaties**, aujaties"
+          - "**āvāties**"
+          - "ausieties, ausities"
+      - id: third person plural
+        values:
+          - "**aunas**, aujas"
+          - "**āvās**"
+          - ausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **āvies**"
+          - "esmu **āvusies**"
+          - "biju **āvies**"
+          - "biju **āvusies**"
+          - "būšu **āvies**"
+          - "būšu **āvusies**"
+      - id: second person singular
+        values:
+          - "esi **āvies**"
+          - "esi **āvusies**"
+          - "biji **āvies**"
+          - "biji **āvusies**"
+          - "būsi **āvies**"
+          - "būsi **āvusies**"
+      - id: third person singular
+        values:
+          - "ir **āvies**"
+          - "ir **āvusies**"
+          - "bija **āvies**"
+          - "bija **āvusies**"
+          - "būs **āvies**"
+          - "būs **āvusies**"
+      - id: first person plural
+        values:
+          - "esam **āvušies**"
+          - "esam **āvušās**"
+          - "bijām **āvušies**"
+          - "bijām **āvušās**"
+          - "būsim **āvušies**"
+          - "būsim **āvušās**"
+      - id: second person plural
+        values:
+          - "esat **āvušies**"
+          - "esat **āvušās**"
+          - "bijāt **āvušies**"
+          - "bijāt **āvušās**"
+          - "būsiet **āvušies**, būsit **āvušies**"
+          - "būsiet **āvušās**, būsit **āvušās**"
+      - id: third person plural
+        values:
+          - "ir **āvušies**"
+          - "ir **āvušās**"
+          - "bija **āvušies**"
+          - "bija **āvušās**"
+          - "būs **āvušies**"
+          - "būs **āvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aunies**, aujies"
+      - id: first person plural
+        values:
+          - "ausimies, **aunamies**, aujamies"
+      - id: second person plural
+        values:
+          - "**aunieties**, aujieties"
+      - id: third person, singular and plural
+        values:
+          - "lai **aunas**, lai aujas"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aunoties**, aujoties"
+          - aušoties
+      - id: second person, singular and plural
+        values:
+          - "**aunoties**, aujoties"
+          - aušoties
+      - id: third person, singular and plural
+        values:
+          - "**aunoties**, aujoties"
+          - aušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **āvies**"
+          - "esot **āvušies**"
+          - "esot **āvusies**"
+          - "esot **āvušās**"
+      - id: perfect future
+        values:
+          - "būšot **āvies**"
+          - "būšot **āvušies**"
+          - "būšot **āvusies**"
+          - "būšot **āvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - autos
+          - autos
+          - autos
+          - autos
+      - id: past
+        values:
+          - "būtu **āvies**"
+          - "būtu **āvušies**"
+          - "būtu **āvusies**"
+          - "būtu **āvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaunas**, jāaujas"
+      - id: past
+        values:
+          - "bija **jāaunas**, bija jāaujas"
+      - id: future
+        values:
+          - "būs **jāaunas**, būs jāaujas"
+      - id: reported
+        values:
+          - "esot **jāaunas**, esot jāaujas"
+      - id: conditional
+        values:
+          - "būtu **jāaunas**, būtu jāaujas"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aunošies**"
+          - "**aunošies**"
+          - "**aunošās**"
+          - "**aunošās**"
+      - id: partly declinable
+        values:
+          - audamies
+          - audamies
+          - audamās
+          - audamās
+      - id: indeclinable -ot
+        values:
+          - "**aunoties**, aujoties"
+          - "**aunoties**, aujoties"
+          - "**aunoties**, aujoties"
+          - "**aunoties**, aujoties"
+      - id: indeclinable -am
+        values:
+          - "**aunamies**, aujamies"
+          - "**aunamies**, aujamies"
+          - "**aunamies**, aujamies"
+          - "**aunamies**, aujamies"
+      - id: past active
+        values:
+          - "**āvies**"
+          - "**āvušies**"
+          - "**āvusies**"
+          - "**āvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

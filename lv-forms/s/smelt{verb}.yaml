@@ -1,0 +1,244 @@
+entry: smelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**smeļu**"
+          - "**smēlu**"
+          - smelšu
+      - id: second person singular
+        values:
+          - smel
+          - "**smēli**"
+          - smelsi
+      - id: third person singular
+        values:
+          - "**smeļ**"
+          - "**smēla**"
+          - smels
+      - id: first person plural
+        values:
+          - "**smeļam**"
+          - "**smēlām**"
+          - smelsim
+      - id: second person plural
+        values:
+          - "**smeļat**"
+          - "**smēlāt**"
+          - "smelsiet, smelsit"
+      - id: third person plural
+        values:
+          - "**smeļ**"
+          - "**smēla**"
+          - smels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **smēlis**"
+          - "esmu **smēlusi**"
+          - "biju **smēlis**"
+          - "biju **smēlusi**"
+          - "būšu **smēlis**"
+          - "būšu **smēlusi**"
+      - id: second person singular
+        values:
+          - "esi **smēlis**"
+          - "esi **smēlusi**"
+          - "biji **smēlis**"
+          - "biji **smēlusi**"
+          - "būsi **smēlis**"
+          - "būsi **smēlusi**"
+      - id: third person singular
+        values:
+          - "ir **smēlis**"
+          - "ir **smēlusi**"
+          - "bija **smēlis**"
+          - "bija **smēlusi**"
+          - "būs **smēlis**"
+          - "būs **smēlusi**"
+      - id: first person plural
+        values:
+          - "esam **smēluši**"
+          - "esam **smēlušas**"
+          - "bijām **smēluši**"
+          - "bijām **smēlušas**"
+          - "būsim **smēluši**"
+          - "būsim **smēlušas**"
+      - id: second person plural
+        values:
+          - "esat **smēluši**"
+          - "esat **smēlušas**"
+          - "bijāt **smēluši**"
+          - "bijāt **smēlušas**"
+          - "būsiet **smēluši**, būsit **smēluši**"
+          - "būsiet **smēlušas**, būsit **smēlušas**"
+      - id: third person plural
+        values:
+          - "ir **smēluši**"
+          - "ir **smēlušas**"
+          - "bija **smēluši**"
+          - "bija **smēlušas**"
+          - "būs **smēluši**"
+          - "būs **smēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - smel
+      - id: first person plural
+        values:
+          - smelsim
+      - id: second person plural
+        values:
+          - smeliet
+      - id: third person, singular and plural
+        values:
+          - "lai **smeļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**smeļot**"
+          - smelšot
+      - id: second person, singular and plural
+        values:
+          - "**smeļot**"
+          - smelšot
+      - id: third person, singular and plural
+        values:
+          - "**smeļot**"
+          - smelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **smēlis**"
+          - "esot **smēluši**"
+          - "esot **smēlusi**"
+          - "esot **smēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **smēlis**"
+          - "būšot **smēluši**"
+          - "būšot **smēlusi**"
+          - "būšot **smēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - smeltu
+          - smeltu
+          - smeltu
+          - smeltu
+      - id: past
+        values:
+          - "būtu **smēlis**"
+          - "būtu **smēluši**"
+          - "būtu **smēlusi**"
+          - "būtu **smēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsmeļ**"
+      - id: past
+        values:
+          - "bija **jāsmeļ**"
+      - id: future
+        values:
+          - "būs **jāsmeļ**"
+      - id: reported
+        values:
+          - "esot **jāsmeļ**"
+      - id: conditional
+        values:
+          - "būtu **jāsmeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**smeļošs**"
+          - "**smeļoši**"
+          - "**smeļoša**"
+          - "**smeļošas**"
+      - id: partly declinable
+        values:
+          - smeldams
+          - smeldami
+          - smeldama
+          - smeldamas
+      - id: indeclinable -ot
+        values:
+          - "**smeļot**"
+          - "**smeļot**"
+          - "**smeļot**"
+          - "**smeļot**"
+      - id: indeclinable -am
+        values:
+          - "**smeļam**"
+          - "**smeļam**"
+          - "**smeļam**"
+          - "**smeļam**"
+      - id: past active
+        values:
+          - "**smēlis**"
+          - "**smēluši**"
+          - "**smēlusi**"
+          - "**smēlušas**"
+      - id: present passive
+        values:
+          - "**smeļams**"
+          - "**smeļami**"
+          - "**smeļama**"
+          - "**smeļamas**"
+      - id: past passive
+        values:
+          - smelts
+          - smelti
+          - smelta
+          - smeltas

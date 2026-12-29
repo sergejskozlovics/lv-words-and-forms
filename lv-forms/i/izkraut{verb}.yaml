@@ -1,0 +1,244 @@
+entry: izkraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izkrauju**"
+          - "**izkrāvu**"
+          - izkraušu
+      - id: second person singular
+        values:
+          - "**izkrauj**"
+          - "**izkrāvi**"
+          - izkrausi
+      - id: third person singular
+        values:
+          - "**izkrauj**"
+          - "**izkrāva**"
+          - izkraus
+      - id: first person plural
+        values:
+          - "**izkraujam**"
+          - "**izkrāvām**"
+          - izkrausim
+      - id: second person plural
+        values:
+          - "**izkraujat**"
+          - "**izkrāvāt**"
+          - "izkrausiet, izkrausit"
+      - id: third person plural
+        values:
+          - "**izkrauj**"
+          - "**izkrāva**"
+          - izkraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izkrāvis**"
+          - "esmu **izkrāvusi**"
+          - "biju **izkrāvis**"
+          - "biju **izkrāvusi**"
+          - "būšu **izkrāvis**"
+          - "būšu **izkrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **izkrāvis**"
+          - "esi **izkrāvusi**"
+          - "biji **izkrāvis**"
+          - "biji **izkrāvusi**"
+          - "būsi **izkrāvis**"
+          - "būsi **izkrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **izkrāvis**"
+          - "ir **izkrāvusi**"
+          - "bija **izkrāvis**"
+          - "bija **izkrāvusi**"
+          - "būs **izkrāvis**"
+          - "būs **izkrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **izkrāvuši**"
+          - "esam **izkrāvušas**"
+          - "bijām **izkrāvuši**"
+          - "bijām **izkrāvušas**"
+          - "būsim **izkrāvuši**"
+          - "būsim **izkrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **izkrāvuši**"
+          - "esat **izkrāvušas**"
+          - "bijāt **izkrāvuši**"
+          - "bijāt **izkrāvušas**"
+          - "būsiet **izkrāvuši**, būsit **izkrāvuši**"
+          - "būsiet **izkrāvušas**, būsit **izkrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **izkrāvuši**"
+          - "ir **izkrāvušas**"
+          - "bija **izkrāvuši**"
+          - "bija **izkrāvušas**"
+          - "būs **izkrāvuši**"
+          - "būs **izkrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izkrauj**"
+      - id: first person plural
+        values:
+          - izkrausim
+      - id: second person plural
+        values:
+          - "**izkraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izkrauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izkraujot**"
+          - izkraušot
+      - id: second person, singular and plural
+        values:
+          - "**izkraujot**"
+          - izkraušot
+      - id: third person, singular and plural
+        values:
+          - "**izkraujot**"
+          - izkraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izkrāvis**"
+          - "esot **izkrāvuši**"
+          - "esot **izkrāvusi**"
+          - "esot **izkrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **izkrāvis**"
+          - "būšot **izkrāvuši**"
+          - "būšot **izkrāvusi**"
+          - "būšot **izkrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izkrautu
+          - izkrautu
+          - izkrautu
+          - izkrautu
+      - id: past
+        values:
+          - "būtu **izkrāvis**"
+          - "būtu **izkrāvuši**"
+          - "būtu **izkrāvusi**"
+          - "būtu **izkrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizkrauj**"
+      - id: past
+        values:
+          - "bija **jāizkrauj**"
+      - id: future
+        values:
+          - "būs **jāizkrauj**"
+      - id: reported
+        values:
+          - "esot **jāizkrauj**"
+      - id: conditional
+        values:
+          - "būtu **jāizkrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izkraujošs**"
+          - "**izkraujoši**"
+          - "**izkraujoša**"
+          - "**izkraujošas**"
+      - id: partly declinable
+        values:
+          - izkraudams
+          - izkraudami
+          - izkraudama
+          - izkraudamas
+      - id: indeclinable -ot
+        values:
+          - "**izkraujot**"
+          - "**izkraujot**"
+          - "**izkraujot**"
+          - "**izkraujot**"
+      - id: indeclinable -am
+        values:
+          - "**izkraujam**"
+          - "**izkraujam**"
+          - "**izkraujam**"
+          - "**izkraujam**"
+      - id: past active
+        values:
+          - "**izkrāvis**"
+          - "**izkrāvuši**"
+          - "**izkrāvusi**"
+          - "**izkrāvušas**"
+      - id: present passive
+        values:
+          - "**izkraujams**"
+          - "**izkraujami**"
+          - "**izkraujama**"
+          - "**izkraujamas**"
+      - id: past passive
+        values:
+          - izkrauts
+          - izkrauti
+          - izkrauta
+          - izkrautas

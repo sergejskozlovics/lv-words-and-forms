@@ -1,0 +1,244 @@
+entry: paņemties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - paņemos
+          - "**paņēmos**"
+          - paņemšos
+      - id: second person singular
+        values:
+          - paņemies
+          - "**paņēmies**"
+          - paņemsies
+      - id: third person singular
+        values:
+          - paņemas
+          - "**paņēmās**"
+          - paņemsies
+      - id: first person plural
+        values:
+          - paņemamies
+          - "**paņēmāmies**"
+          - paņemsimies
+      - id: second person plural
+        values:
+          - paņematies
+          - "**paņēmāties**"
+          - "paņemsieties, paņemsities"
+      - id: third person plural
+        values:
+          - paņemas
+          - "**paņēmās**"
+          - paņemsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paņēmies**"
+          - "esmu **paņēmusies**"
+          - "biju **paņēmies**"
+          - "biju **paņēmusies**"
+          - "būšu **paņēmies**"
+          - "būšu **paņēmusies**"
+      - id: second person singular
+        values:
+          - "esi **paņēmies**"
+          - "esi **paņēmusies**"
+          - "biji **paņēmies**"
+          - "biji **paņēmusies**"
+          - "būsi **paņēmies**"
+          - "būsi **paņēmusies**"
+      - id: third person singular
+        values:
+          - "ir **paņēmies**"
+          - "ir **paņēmusies**"
+          - "bija **paņēmies**"
+          - "bija **paņēmusies**"
+          - "būs **paņēmies**"
+          - "būs **paņēmusies**"
+      - id: first person plural
+        values:
+          - "esam **paņēmušies**"
+          - "esam **paņēmušās**"
+          - "bijām **paņēmušies**"
+          - "bijām **paņēmušās**"
+          - "būsim **paņēmušies**"
+          - "būsim **paņēmušās**"
+      - id: second person plural
+        values:
+          - "esat **paņēmušies**"
+          - "esat **paņēmušās**"
+          - "bijāt **paņēmušies**"
+          - "bijāt **paņēmušās**"
+          - "būsiet **paņēmušies**, būsit **paņēmušies**"
+          - "būsiet **paņēmušās**, būsit **paņēmušās**"
+      - id: third person plural
+        values:
+          - "ir **paņēmušies**"
+          - "ir **paņēmušās**"
+          - "bija **paņēmušies**"
+          - "bija **paņēmušās**"
+          - "būs **paņēmušies**"
+          - "būs **paņēmušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - paņemies
+      - id: first person plural
+        values:
+          - "paņemsimies, paņemamies"
+      - id: second person plural
+        values:
+          - paņemieties
+      - id: third person, singular and plural
+        values:
+          - lai paņemas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - paņemoties
+          - paņemšoties
+      - id: second person, singular and plural
+        values:
+          - paņemoties
+          - paņemšoties
+      - id: third person, singular and plural
+        values:
+          - paņemoties
+          - paņemšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paņēmies**"
+          - "esot **paņēmušies**"
+          - "esot **paņēmusies**"
+          - "esot **paņēmušās**"
+      - id: perfect future
+        values:
+          - "būšot **paņēmies**"
+          - "būšot **paņēmušies**"
+          - "būšot **paņēmusies**"
+          - "būšot **paņēmušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paņemtos
+          - paņemtos
+          - paņemtos
+          - paņemtos
+      - id: past
+        values:
+          - "būtu **paņēmies**"
+          - "būtu **paņēmušies**"
+          - "būtu **paņēmusies**"
+          - "būtu **paņēmušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpaņemas
+      - id: past
+        values:
+          - bija jāpaņemas
+      - id: future
+        values:
+          - būs jāpaņemas
+      - id: reported
+        values:
+          - esot jāpaņemas
+      - id: conditional
+        values:
+          - būtu jāpaņemas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - paņemošies
+          - paņemošies
+          - paņemošās
+          - paņemošās
+      - id: partly declinable
+        values:
+          - paņemdamies
+          - paņemdamies
+          - paņemdamās
+          - paņemdamās
+      - id: indeclinable -ot
+        values:
+          - paņemoties
+          - paņemoties
+          - paņemoties
+          - paņemoties
+      - id: indeclinable -am
+        values:
+          - paņemamies
+          - paņemamies
+          - paņemamies
+          - paņemamies
+      - id: past active
+        values:
+          - "**paņēmies**"
+          - "**paņēmušies**"
+          - "**paņēmusies**"
+          - "**paņēmušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

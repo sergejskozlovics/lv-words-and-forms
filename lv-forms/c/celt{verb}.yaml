@@ -1,0 +1,244 @@
+entry: celt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ceļu**"
+          - "**cēlu**"
+          - celšu
+      - id: second person singular
+        values:
+          - cel
+          - "**cēli**"
+          - celsi
+      - id: third person singular
+        values:
+          - "**ceļ**"
+          - "**cēla**"
+          - cels
+      - id: first person plural
+        values:
+          - "**ceļam**"
+          - "**cēlām**"
+          - celsim
+      - id: second person plural
+        values:
+          - "**ceļat**"
+          - "**cēlāt**"
+          - "celsiet, celsit"
+      - id: third person plural
+        values:
+          - "**ceļ**"
+          - "**cēla**"
+          - cels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **cēlis**"
+          - "esmu **cēlusi**"
+          - "biju **cēlis**"
+          - "biju **cēlusi**"
+          - "būšu **cēlis**"
+          - "būšu **cēlusi**"
+      - id: second person singular
+        values:
+          - "esi **cēlis**"
+          - "esi **cēlusi**"
+          - "biji **cēlis**"
+          - "biji **cēlusi**"
+          - "būsi **cēlis**"
+          - "būsi **cēlusi**"
+      - id: third person singular
+        values:
+          - "ir **cēlis**"
+          - "ir **cēlusi**"
+          - "bija **cēlis**"
+          - "bija **cēlusi**"
+          - "būs **cēlis**"
+          - "būs **cēlusi**"
+      - id: first person plural
+        values:
+          - "esam **cēluši**"
+          - "esam **cēlušas**"
+          - "bijām **cēluši**"
+          - "bijām **cēlušas**"
+          - "būsim **cēluši**"
+          - "būsim **cēlušas**"
+      - id: second person plural
+        values:
+          - "esat **cēluši**"
+          - "esat **cēlušas**"
+          - "bijāt **cēluši**"
+          - "bijāt **cēlušas**"
+          - "būsiet **cēluši**, būsit **cēluši**"
+          - "būsiet **cēlušas**, būsit **cēlušas**"
+      - id: third person plural
+        values:
+          - "ir **cēluši**"
+          - "ir **cēlušas**"
+          - "bija **cēluši**"
+          - "bija **cēlušas**"
+          - "būs **cēluši**"
+          - "būs **cēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - cel
+      - id: first person plural
+        values:
+          - celsim
+      - id: second person plural
+        values:
+          - celiet
+      - id: third person, singular and plural
+        values:
+          - "lai **ceļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ceļot**"
+          - celšot
+      - id: second person, singular and plural
+        values:
+          - "**ceļot**"
+          - celšot
+      - id: third person, singular and plural
+        values:
+          - "**ceļot**"
+          - celšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **cēlis**"
+          - "esot **cēluši**"
+          - "esot **cēlusi**"
+          - "esot **cēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **cēlis**"
+          - "būšot **cēluši**"
+          - "būšot **cēlusi**"
+          - "būšot **cēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - celtu
+          - celtu
+          - celtu
+          - celtu
+      - id: past
+        values:
+          - "būtu **cēlis**"
+          - "būtu **cēluši**"
+          - "būtu **cēlusi**"
+          - "būtu **cēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāceļ**"
+      - id: past
+        values:
+          - "bija **jāceļ**"
+      - id: future
+        values:
+          - "būs **jāceļ**"
+      - id: reported
+        values:
+          - "esot **jāceļ**"
+      - id: conditional
+        values:
+          - "būtu **jāceļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ceļošs**"
+          - "**ceļoši**"
+          - "**ceļoša**"
+          - "**ceļošas**"
+      - id: partly declinable
+        values:
+          - celdams
+          - celdami
+          - celdama
+          - celdamas
+      - id: indeclinable -ot
+        values:
+          - "**ceļot**"
+          - "**ceļot**"
+          - "**ceļot**"
+          - "**ceļot**"
+      - id: indeclinable -am
+        values:
+          - "**ceļam**"
+          - "**ceļam**"
+          - "**ceļam**"
+          - "**ceļam**"
+      - id: past active
+        values:
+          - "**cēlis**"
+          - "**cēluši**"
+          - "**cēlusi**"
+          - "**cēlušas**"
+      - id: present passive
+        values:
+          - "**ceļams**"
+          - "**ceļami**"
+          - "**ceļama**"
+          - "**ceļamas**"
+      - id: past passive
+        values:
+          - celts
+          - celti
+          - celta
+          - celtas

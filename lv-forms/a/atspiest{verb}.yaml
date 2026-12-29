@@ -1,0 +1,244 @@
+entry: atspiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atspiežu**"
+          - "**atspiedu**"
+          - "**atspiedīšu**"
+      - id: second person singular
+        values:
+          - "**atspied**"
+          - "**atspiedi**"
+          - "**atspiedīsi**"
+      - id: third person singular
+        values:
+          - "**atspiež**"
+          - "**atspieda**"
+          - "**atspiedīs**"
+      - id: first person plural
+        values:
+          - "**atspiežam**"
+          - "**atspiedām**"
+          - "**atspiedīsim**"
+      - id: second person plural
+        values:
+          - "**atspiežat**"
+          - "**atspiedāt**"
+          - "**atspiedīsiet**, **atspiedīsit**"
+      - id: third person plural
+        values:
+          - "**atspiež**"
+          - "**atspieda**"
+          - "**atspiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atspiedis**"
+          - "esmu **atspiedusi**"
+          - "biju **atspiedis**"
+          - "biju **atspiedusi**"
+          - "būšu **atspiedis**"
+          - "būšu **atspiedusi**"
+      - id: second person singular
+        values:
+          - "esi **atspiedis**"
+          - "esi **atspiedusi**"
+          - "biji **atspiedis**"
+          - "biji **atspiedusi**"
+          - "būsi **atspiedis**"
+          - "būsi **atspiedusi**"
+      - id: third person singular
+        values:
+          - "ir **atspiedis**"
+          - "ir **atspiedusi**"
+          - "bija **atspiedis**"
+          - "bija **atspiedusi**"
+          - "būs **atspiedis**"
+          - "būs **atspiedusi**"
+      - id: first person plural
+        values:
+          - "esam **atspieduši**"
+          - "esam **atspiedušas**"
+          - "bijām **atspieduši**"
+          - "bijām **atspiedušas**"
+          - "būsim **atspieduši**"
+          - "būsim **atspiedušas**"
+      - id: second person plural
+        values:
+          - "esat **atspieduši**"
+          - "esat **atspiedušas**"
+          - "bijāt **atspieduši**"
+          - "bijāt **atspiedušas**"
+          - "būsiet **atspieduši**, būsit **atspieduši**"
+          - "būsiet **atspiedušas**, būsit **atspiedušas**"
+      - id: third person plural
+        values:
+          - "ir **atspieduši**"
+          - "ir **atspiedušas**"
+          - "bija **atspieduši**"
+          - "bija **atspiedušas**"
+          - "būs **atspieduši**"
+          - "būs **atspiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atspied**"
+      - id: first person plural
+        values:
+          - "**atspiedīsim**, **atspiežam**"
+      - id: second person plural
+        values:
+          - "**atspiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atspiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atspiežot**"
+          - "**atspiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**atspiežot**"
+          - "**atspiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**atspiežot**"
+          - "**atspiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atspiedis**"
+          - "esot **atspieduši**"
+          - "esot **atspiedusi**"
+          - "esot **atspiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **atspiedis**"
+          - "būšot **atspieduši**"
+          - "būšot **atspiedusi**"
+          - "būšot **atspiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atspiestu
+          - atspiestu
+          - atspiestu
+          - atspiestu
+      - id: past
+        values:
+          - "būtu **atspiedis**"
+          - "būtu **atspieduši**"
+          - "būtu **atspiedusi**"
+          - "būtu **atspiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatspiež**"
+      - id: past
+        values:
+          - "bija **jāatspiež**"
+      - id: future
+        values:
+          - "būs **jāatspiež**"
+      - id: reported
+        values:
+          - "esot **jāatspiež**"
+      - id: conditional
+        values:
+          - "būtu **jāatspiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atspiežošs**"
+          - "**atspiežoši**"
+          - "**atspiežoša**"
+          - "**atspiežošas**"
+      - id: partly declinable
+        values:
+          - "**atspiezdams**"
+          - "**atspiezdami**"
+          - "**atspiezdama**"
+          - "**atspiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**atspiežot**"
+          - "**atspiežot**"
+          - "**atspiežot**"
+          - "**atspiežot**"
+      - id: indeclinable -am
+        values:
+          - "**atspiežam**"
+          - "**atspiežam**"
+          - "**atspiežam**"
+          - "**atspiežam**"
+      - id: past active
+        values:
+          - "**atspiedis**"
+          - "**atspieduši**"
+          - "**atspiedusi**"
+          - "**atspiedušas**"
+      - id: present passive
+        values:
+          - "**atspiežams**"
+          - "**atspiežami**"
+          - "**atspiežama**"
+          - "**atspiežamas**"
+      - id: past passive
+        values:
+          - atspiests
+          - atspiesti
+          - atspiesta
+          - atspiestas

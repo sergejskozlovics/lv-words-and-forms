@@ -1,0 +1,244 @@
+entry: spēt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**spēju**"
+          - "**spēju**"
+          - spēšu
+      - id: second person singular
+        values:
+          - "**spēj**"
+          - "**spēji**"
+          - spēsi
+      - id: third person singular
+        values:
+          - "**spēj**"
+          - "**spēja**"
+          - spēs
+      - id: first person plural
+        values:
+          - "**spējam**"
+          - "**spējām**"
+          - spēsim
+      - id: second person plural
+        values:
+          - "**spējat**"
+          - "**spējāt**"
+          - "spēsiet, spēsit"
+      - id: third person plural
+        values:
+          - "**spēj**"
+          - "**spēja**"
+          - spēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **spējis**"
+          - "esmu **spējusi**"
+          - "biju **spējis**"
+          - "biju **spējusi**"
+          - "būšu **spējis**"
+          - "būšu **spējusi**"
+      - id: second person singular
+        values:
+          - "esi **spējis**"
+          - "esi **spējusi**"
+          - "biji **spējis**"
+          - "biji **spējusi**"
+          - "būsi **spējis**"
+          - "būsi **spējusi**"
+      - id: third person singular
+        values:
+          - "ir **spējis**"
+          - "ir **spējusi**"
+          - "bija **spējis**"
+          - "bija **spējusi**"
+          - "būs **spējis**"
+          - "būs **spējusi**"
+      - id: first person plural
+        values:
+          - "esam **spējuši**"
+          - "esam **spējušas**"
+          - "bijām **spējuši**"
+          - "bijām **spējušas**"
+          - "būsim **spējuši**"
+          - "būsim **spējušas**"
+      - id: second person plural
+        values:
+          - "esat **spējuši**"
+          - "esat **spējušas**"
+          - "bijāt **spējuši**"
+          - "bijāt **spējušas**"
+          - "būsiet **spējuši**, būsit **spējuši**"
+          - "būsiet **spējušas**, būsit **spējušas**"
+      - id: third person plural
+        values:
+          - "ir **spējuši**"
+          - "ir **spējušas**"
+          - "bija **spējuši**"
+          - "bija **spējušas**"
+          - "būs **spējuši**"
+          - "būs **spējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**spēj**"
+      - id: first person plural
+        values:
+          - spēsim
+      - id: second person plural
+        values:
+          - "**spējiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **spēj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**spējot**"
+          - spēšot
+      - id: second person, singular and plural
+        values:
+          - "**spējot**"
+          - spēšot
+      - id: third person, singular and plural
+        values:
+          - "**spējot**"
+          - spēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **spējis**"
+          - "esot **spējuši**"
+          - "esot **spējusi**"
+          - "esot **spējušas**"
+      - id: perfect future
+        values:
+          - "būšot **spējis**"
+          - "būšot **spējuši**"
+          - "būšot **spējusi**"
+          - "būšot **spējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spētu
+          - spētu
+          - spētu
+          - spētu
+      - id: past
+        values:
+          - "būtu **spējis**"
+          - "būtu **spējuši**"
+          - "būtu **spējusi**"
+          - "būtu **spējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāspēj**"
+      - id: past
+        values:
+          - "bija **jāspēj**"
+      - id: future
+        values:
+          - "būs **jāspēj**"
+      - id: reported
+        values:
+          - "esot **jāspēj**"
+      - id: conditional
+        values:
+          - "būtu **jāspēj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**spējošs**"
+          - "**spējoši**"
+          - "**spējoša**"
+          - "**spējošas**"
+      - id: partly declinable
+        values:
+          - spēdams
+          - spēdami
+          - spēdama
+          - spēdamas
+      - id: indeclinable -ot
+        values:
+          - "**spējot**"
+          - "**spējot**"
+          - "**spējot**"
+          - "**spējot**"
+      - id: indeclinable -am
+        values:
+          - "**spējam**"
+          - "**spējam**"
+          - "**spējam**"
+          - "**spējam**"
+      - id: past active
+        values:
+          - "**spējis**"
+          - "**spējuši**"
+          - "**spējusi**"
+          - "**spējušas**"
+      - id: present passive
+        values:
+          - "**spējams**"
+          - "**spējami**"
+          - "**spējama**"
+          - "**spējamas**"
+      - id: past passive
+        values:
+          - spēts
+          - spēti
+          - spēta
+          - spētas

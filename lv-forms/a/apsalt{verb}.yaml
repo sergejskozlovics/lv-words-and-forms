@@ -1,0 +1,244 @@
+entry: apsalt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - apsalstu
+          - apsalu
+          - apsalšu
+      - id: second person singular
+        values:
+          - apsalsti
+          - apsali
+          - apsalsi
+      - id: third person singular
+        values:
+          - apsalst
+          - apsala
+          - apsals
+      - id: first person plural
+        values:
+          - apsalstam
+          - apsalām
+          - apsalsim
+      - id: second person plural
+        values:
+          - apsalstat
+          - apsalāt
+          - "apsalsiet, apsalsit"
+      - id: third person plural
+        values:
+          - apsalst
+          - apsala
+          - apsals
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu apsalis
+          - esmu apsalusi
+          - biju apsalis
+          - biju apsalusi
+          - būšu apsalis
+          - būšu apsalusi
+      - id: second person singular
+        values:
+          - esi apsalis
+          - esi apsalusi
+          - biji apsalis
+          - biji apsalusi
+          - būsi apsalis
+          - būsi apsalusi
+      - id: third person singular
+        values:
+          - ir apsalis
+          - ir apsalusi
+          - bija apsalis
+          - bija apsalusi
+          - būs apsalis
+          - būs apsalusi
+      - id: first person plural
+        values:
+          - esam apsaluši
+          - esam apsalušas
+          - bijām apsaluši
+          - bijām apsalušas
+          - būsim apsaluši
+          - būsim apsalušas
+      - id: second person plural
+        values:
+          - esat apsaluši
+          - esat apsalušas
+          - bijāt apsaluši
+          - bijāt apsalušas
+          - "būsiet apsaluši, būsit apsaluši"
+          - "būsiet apsalušas, būsit apsalušas"
+      - id: third person plural
+        values:
+          - ir apsaluši
+          - ir apsalušas
+          - bija apsaluši
+          - bija apsalušas
+          - būs apsaluši
+          - būs apsalušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apsalsti
+      - id: first person plural
+        values:
+          - "apsalsim, apsalstam"
+      - id: second person plural
+        values:
+          - apsalstiet
+      - id: third person, singular and plural
+        values:
+          - lai apsalst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - apsalstot
+          - apsalšot
+      - id: second person, singular and plural
+        values:
+          - apsalstot
+          - apsalšot
+      - id: third person, singular and plural
+        values:
+          - apsalstot
+          - apsalšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot apsalis
+          - esot apsaluši
+          - esot apsalusi
+          - esot apsalušas
+      - id: perfect future
+        values:
+          - būšot apsalis
+          - būšot apsaluši
+          - būšot apsalusi
+          - būšot apsalušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apsaltu
+          - apsaltu
+          - apsaltu
+          - apsaltu
+      - id: past
+        values:
+          - būtu apsalis
+          - būtu apsaluši
+          - būtu apsalusi
+          - būtu apsalušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāapsalst
+      - id: past
+        values:
+          - bija jāapsalst
+      - id: future
+        values:
+          - būs jāapsalst
+      - id: reported
+        values:
+          - esot jāapsalst
+      - id: conditional
+        values:
+          - būtu jāapsalst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - apsalstošs
+          - apsalstoši
+          - apsalstoša
+          - apsalstošas
+      - id: partly declinable
+        values:
+          - apsaldams
+          - apsaldami
+          - apsaldama
+          - apsaldamas
+      - id: indeclinable -ot
+        values:
+          - apsalstot
+          - apsalstot
+          - apsalstot
+          - apsalstot
+      - id: indeclinable -am
+        values:
+          - apsalstam
+          - apsalstam
+          - apsalstam
+          - apsalstam
+      - id: past active
+        values:
+          - apsalis
+          - apsaluši
+          - apsalusi
+          - apsalušas
+      - id: present passive
+        values:
+          - apsalstams
+          - apsalstami
+          - apsalstama
+          - apsalstamas
+      - id: past passive
+        values:
+          - apsalts
+          - apsalti
+          - apsalta
+          - apsaltas

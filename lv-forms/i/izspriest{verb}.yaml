@@ -1,0 +1,244 @@
+entry: izspriest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izspriežu**"
+          - "**izspriedu**"
+          - "**izspriedīšu**"
+      - id: second person singular
+        values:
+          - "**izspried**"
+          - "**izspriedi**"
+          - "**izspriedīsi**"
+      - id: third person singular
+        values:
+          - "**izspriež**"
+          - "**izsprieda**"
+          - "**izspriedīs**"
+      - id: first person plural
+        values:
+          - "**izspriežam**"
+          - "**izspriedām**"
+          - "**izspriedīsim**"
+      - id: second person plural
+        values:
+          - "**izspriežat**"
+          - "**izspriedāt**"
+          - "**izspriedīsiet**, **izspriedīsit**"
+      - id: third person plural
+        values:
+          - "**izspriež**"
+          - "**izsprieda**"
+          - "**izspriedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izspriedis**"
+          - "esmu **izspriedusi**"
+          - "biju **izspriedis**"
+          - "biju **izspriedusi**"
+          - "būšu **izspriedis**"
+          - "būšu **izspriedusi**"
+      - id: second person singular
+        values:
+          - "esi **izspriedis**"
+          - "esi **izspriedusi**"
+          - "biji **izspriedis**"
+          - "biji **izspriedusi**"
+          - "būsi **izspriedis**"
+          - "būsi **izspriedusi**"
+      - id: third person singular
+        values:
+          - "ir **izspriedis**"
+          - "ir **izspriedusi**"
+          - "bija **izspriedis**"
+          - "bija **izspriedusi**"
+          - "būs **izspriedis**"
+          - "būs **izspriedusi**"
+      - id: first person plural
+        values:
+          - "esam **izsprieduši**"
+          - "esam **izspriedušas**"
+          - "bijām **izsprieduši**"
+          - "bijām **izspriedušas**"
+          - "būsim **izsprieduši**"
+          - "būsim **izspriedušas**"
+      - id: second person plural
+        values:
+          - "esat **izsprieduši**"
+          - "esat **izspriedušas**"
+          - "bijāt **izsprieduši**"
+          - "bijāt **izspriedušas**"
+          - "būsiet **izsprieduši**, būsit **izsprieduši**"
+          - "būsiet **izspriedušas**, būsit **izspriedušas**"
+      - id: third person plural
+        values:
+          - "ir **izsprieduši**"
+          - "ir **izspriedušas**"
+          - "bija **izsprieduši**"
+          - "bija **izspriedušas**"
+          - "būs **izsprieduši**"
+          - "būs **izspriedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izspried**"
+      - id: first person plural
+        values:
+          - "**izspriedīsim**"
+      - id: second person plural
+        values:
+          - "**izspriediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izspriež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izspriežot**"
+          - "**izspriedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izspriežot**"
+          - "**izspriedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izspriežot**"
+          - "**izspriedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izspriedis**"
+          - "esot **izsprieduši**"
+          - "esot **izspriedusi**"
+          - "esot **izspriedušas**"
+      - id: perfect future
+        values:
+          - "būšot **izspriedis**"
+          - "būšot **izsprieduši**"
+          - "būšot **izspriedusi**"
+          - "būšot **izspriedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izspriestu
+          - izspriestu
+          - izspriestu
+          - izspriestu
+      - id: past
+        values:
+          - "būtu **izspriedis**"
+          - "būtu **izsprieduši**"
+          - "būtu **izspriedusi**"
+          - "būtu **izspriedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizspriež**"
+      - id: past
+        values:
+          - "bija **jāizspriež**"
+      - id: future
+        values:
+          - "būs **jāizspriež**"
+      - id: reported
+        values:
+          - "esot **jāizspriež**"
+      - id: conditional
+        values:
+          - "būtu **jāizspriež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izspriežošs**"
+          - "**izspriežoši**"
+          - "**izspriežoša**"
+          - "**izspriežošas**"
+      - id: partly declinable
+        values:
+          - "**izspriezdams**"
+          - "**izspriezdami**"
+          - "**izspriezdama**"
+          - "**izspriezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izspriežot**"
+          - "**izspriežot**"
+          - "**izspriežot**"
+          - "**izspriežot**"
+      - id: indeclinable -am
+        values:
+          - "**izspriežam**"
+          - "**izspriežam**"
+          - "**izspriežam**"
+          - "**izspriežam**"
+      - id: past active
+        values:
+          - "**izspriedis**"
+          - "**izsprieduši**"
+          - "**izspriedusi**"
+          - "**izspriedušas**"
+      - id: present passive
+        values:
+          - "**izspriežams**"
+          - "**izspriežami**"
+          - "**izspriežama**"
+          - "**izspriežamas**"
+      - id: past passive
+        values:
+          - izspriests
+          - izspriesti
+          - izspriesta
+          - izspriestas

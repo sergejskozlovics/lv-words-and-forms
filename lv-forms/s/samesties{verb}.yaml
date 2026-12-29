@@ -1,0 +1,244 @@
+entry: samesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sametos**"
+          - "**sametos**"
+          - "**sametīšos**"
+      - id: second person singular
+        values:
+          - "**sameties**"
+          - "**sameties**"
+          - "**sametīsies**"
+      - id: third person singular
+        values:
+          - "**sametas**"
+          - "**sametās**"
+          - "**sametīsies**"
+      - id: first person plural
+        values:
+          - "**sametamies**"
+          - "**sametāmies**"
+          - "**sametīsimies**"
+      - id: second person plural
+        values:
+          - "**sametaties**"
+          - "**sametāties**"
+          - "**sametīsieties**, **sametīsities**"
+      - id: third person plural
+        values:
+          - "**sametas**"
+          - "**sametās**"
+          - "**sametīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sameties**"
+          - "esmu **sametusies**"
+          - "biju **sameties**"
+          - "biju **sametusies**"
+          - "būšu **sameties**"
+          - "būšu **sametusies**"
+      - id: second person singular
+        values:
+          - "esi **sameties**"
+          - "esi **sametusies**"
+          - "biji **sameties**"
+          - "biji **sametusies**"
+          - "būsi **sameties**"
+          - "būsi **sametusies**"
+      - id: third person singular
+        values:
+          - "ir **sameties**"
+          - "ir **sametusies**"
+          - "bija **sameties**"
+          - "bija **sametusies**"
+          - "būs **sameties**"
+          - "būs **sametusies**"
+      - id: first person plural
+        values:
+          - "esam **sametušies**"
+          - "esam **sametušās**"
+          - "bijām **sametušies**"
+          - "bijām **sametušās**"
+          - "būsim **sametušies**"
+          - "būsim **sametušās**"
+      - id: second person plural
+        values:
+          - "esat **sametušies**"
+          - "esat **sametušās**"
+          - "bijāt **sametušies**"
+          - "bijāt **sametušās**"
+          - "būsiet **sametušies**, būsit **sametušies**"
+          - "būsiet **sametušās**, būsit **sametušās**"
+      - id: third person plural
+        values:
+          - "ir **sametušies**"
+          - "ir **sametušās**"
+          - "bija **sametušies**"
+          - "bija **sametušās**"
+          - "būs **sametušies**"
+          - "būs **sametušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sameties**"
+      - id: first person plural
+        values:
+          - "**sametīsimies**, **sametamies**"
+      - id: second person plural
+        values:
+          - "**sametieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sametas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sametoties**"
+          - "**sametīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**sametoties**"
+          - "**sametīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**sametoties**"
+          - "**sametīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sameties**"
+          - "esot **sametušies**"
+          - "esot **sametusies**"
+          - "esot **sametušās**"
+      - id: perfect future
+        values:
+          - "būšot **sameties**"
+          - "būšot **sametušies**"
+          - "būšot **sametusies**"
+          - "būšot **sametušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - samestos
+          - samestos
+          - samestos
+          - samestos
+      - id: past
+        values:
+          - "būtu **sameties**"
+          - "būtu **sametušies**"
+          - "būtu **sametusies**"
+          - "būtu **sametušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsametas**"
+      - id: past
+        values:
+          - "bija **jāsametas**"
+      - id: future
+        values:
+          - "būs **jāsametas**"
+      - id: reported
+        values:
+          - "esot **jāsametas**"
+      - id: conditional
+        values:
+          - "būtu **jāsametas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sametošies**"
+          - "**sametošies**"
+          - "**sametošās**"
+          - "**sametošās**"
+      - id: partly declinable
+        values:
+          - "**samezdamies**"
+          - "**samezdamies**"
+          - "**samezdamās**"
+          - "**samezdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**sametoties**"
+          - "**sametoties**"
+          - "**sametoties**"
+          - "**sametoties**"
+      - id: indeclinable -am
+        values:
+          - "**sametamies**"
+          - "**sametamies**"
+          - "**sametamies**"
+          - "**sametamies**"
+      - id: past active
+        values:
+          - "**sameties**"
+          - "**sametušies**"
+          - "**sametusies**"
+          - "**sametušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

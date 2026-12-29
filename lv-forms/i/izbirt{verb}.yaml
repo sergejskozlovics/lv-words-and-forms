@@ -1,0 +1,244 @@
+entry: izbirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izbirstu
+          - izbiru
+          - izbiršu
+      - id: second person singular
+        values:
+          - izbirsti
+          - izbiri
+          - izbirsi
+      - id: third person singular
+        values:
+          - izbirst
+          - izbira
+          - izbirs
+      - id: first person plural
+        values:
+          - izbirstam
+          - izbirām
+          - izbirsim
+      - id: second person plural
+        values:
+          - izbirstat
+          - izbirāt
+          - "izbirsiet, izbirsit"
+      - id: third person plural
+        values:
+          - izbirst
+          - izbira
+          - izbirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izbiris
+          - esmu izbirusi
+          - biju izbiris
+          - biju izbirusi
+          - būšu izbiris
+          - būšu izbirusi
+      - id: second person singular
+        values:
+          - esi izbiris
+          - esi izbirusi
+          - biji izbiris
+          - biji izbirusi
+          - būsi izbiris
+          - būsi izbirusi
+      - id: third person singular
+        values:
+          - ir izbiris
+          - ir izbirusi
+          - bija izbiris
+          - bija izbirusi
+          - būs izbiris
+          - būs izbirusi
+      - id: first person plural
+        values:
+          - esam izbiruši
+          - esam izbirušas
+          - bijām izbiruši
+          - bijām izbirušas
+          - būsim izbiruši
+          - būsim izbirušas
+      - id: second person plural
+        values:
+          - esat izbiruši
+          - esat izbirušas
+          - bijāt izbiruši
+          - bijāt izbirušas
+          - "būsiet izbiruši, būsit izbiruši"
+          - "būsiet izbirušas, būsit izbirušas"
+      - id: third person plural
+        values:
+          - ir izbiruši
+          - ir izbirušas
+          - bija izbiruši
+          - bija izbirušas
+          - būs izbiruši
+          - būs izbirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izbirsti
+      - id: first person plural
+        values:
+          - izbirsim
+      - id: second person plural
+        values:
+          - izbirstiet
+      - id: third person, singular and plural
+        values:
+          - lai izbirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izbirstot
+          - izbiršot
+      - id: second person, singular and plural
+        values:
+          - izbirstot
+          - izbiršot
+      - id: third person, singular and plural
+        values:
+          - izbirstot
+          - izbiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izbiris
+          - esot izbiruši
+          - esot izbirusi
+          - esot izbirušas
+      - id: perfect future
+        values:
+          - būšot izbiris
+          - būšot izbiruši
+          - būšot izbirusi
+          - būšot izbirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izbirtu
+          - izbirtu
+          - izbirtu
+          - izbirtu
+      - id: past
+        values:
+          - būtu izbiris
+          - būtu izbiruši
+          - būtu izbirusi
+          - būtu izbirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizbirst
+      - id: past
+        values:
+          - bija jāizbirst
+      - id: future
+        values:
+          - būs jāizbirst
+      - id: reported
+        values:
+          - esot jāizbirst
+      - id: conditional
+        values:
+          - būtu jāizbirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izbirstošs
+          - izbirstoši
+          - izbirstoša
+          - izbirstošas
+      - id: partly declinable
+        values:
+          - izbirdams
+          - izbirdami
+          - izbirdama
+          - izbirdamas
+      - id: indeclinable -ot
+        values:
+          - izbirstot
+          - izbirstot
+          - izbirstot
+          - izbirstot
+      - id: indeclinable -am
+        values:
+          - izbirstam
+          - izbirstam
+          - izbirstam
+          - izbirstam
+      - id: past active
+        values:
+          - izbiris
+          - izbiruši
+          - izbirusi
+          - izbirušas
+      - id: present passive
+        values:
+          - izbirstams
+          - izbirstami
+          - izbirstama
+          - izbirstamas
+      - id: past passive
+        values:
+          - izbirts
+          - izbirti
+          - izbirta
+          - izbirtas

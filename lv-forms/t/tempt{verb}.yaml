@@ -1,0 +1,244 @@
+entry: tempt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - tempju
+          - tempu
+          - tempšu
+      - id: second person singular
+        values:
+          - temp
+          - tempi
+          - tempsi
+      - id: third person singular
+        values:
+          - tempj
+          - tempa
+          - temps
+      - id: first person plural
+        values:
+          - tempjam
+          - tempām
+          - tempsim
+      - id: second person plural
+        values:
+          - tempjat
+          - tempāt
+          - "tempsiet, tempsit"
+      - id: third person plural
+        values:
+          - tempj
+          - tempa
+          - temps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu tempis
+          - esmu tempusi
+          - biju tempis
+          - biju tempusi
+          - būšu tempis
+          - būšu tempusi
+      - id: second person singular
+        values:
+          - esi tempis
+          - esi tempusi
+          - biji tempis
+          - biji tempusi
+          - būsi tempis
+          - būsi tempusi
+      - id: third person singular
+        values:
+          - ir tempis
+          - ir tempusi
+          - bija tempis
+          - bija tempusi
+          - būs tempis
+          - būs tempusi
+      - id: first person plural
+        values:
+          - esam tempuši
+          - esam tempušas
+          - bijām tempuši
+          - bijām tempušas
+          - būsim tempuši
+          - būsim tempušas
+      - id: second person plural
+        values:
+          - esat tempuši
+          - esat tempušas
+          - bijāt tempuši
+          - bijāt tempušas
+          - "būsiet tempuši, būsit tempuši"
+          - "būsiet tempušas, būsit tempušas"
+      - id: third person plural
+        values:
+          - ir tempuši
+          - ir tempušas
+          - bija tempuši
+          - bija tempušas
+          - būs tempuši
+          - būs tempušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - temp
+      - id: first person plural
+        values:
+          - tempsim
+      - id: second person plural
+        values:
+          - tempiet
+      - id: third person, singular and plural
+        values:
+          - lai tempj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - tempjot
+          - tempšot
+      - id: second person, singular and plural
+        values:
+          - tempjot
+          - tempšot
+      - id: third person, singular and plural
+        values:
+          - tempjot
+          - tempšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot tempis
+          - esot tempuši
+          - esot tempusi
+          - esot tempušas
+      - id: perfect future
+        values:
+          - būšot tempis
+          - būšot tempuši
+          - būšot tempusi
+          - būšot tempušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - temptu
+          - temptu
+          - temptu
+          - temptu
+      - id: past
+        values:
+          - būtu tempis
+          - būtu tempuši
+          - būtu tempusi
+          - būtu tempušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātempj
+      - id: past
+        values:
+          - bija jātempj
+      - id: future
+        values:
+          - būs jātempj
+      - id: reported
+        values:
+          - esot jātempj
+      - id: conditional
+        values:
+          - būtu jātempj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - tempjošs
+          - tempjoši
+          - tempjoša
+          - tempjošas
+      - id: partly declinable
+        values:
+          - tempdams
+          - tempdami
+          - tempdama
+          - tempdamas
+      - id: indeclinable -ot
+        values:
+          - tempjot
+          - tempjot
+          - tempjot
+          - tempjot
+      - id: indeclinable -am
+        values:
+          - tempjam
+          - tempjam
+          - tempjam
+          - tempjam
+      - id: past active
+        values:
+          - tempis
+          - tempuši
+          - tempusi
+          - tempušas
+      - id: present passive
+        values:
+          - tempjams
+          - tempjami
+          - tempjama
+          - tempjamas
+      - id: past passive
+        values:
+          - tempts
+          - tempti
+          - tempta
+          - temptas

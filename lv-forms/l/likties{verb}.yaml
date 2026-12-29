@@ -1,0 +1,244 @@
+entry: likties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**liekos**"
+          - likos
+          - likšos
+      - id: second person singular
+        values:
+          - "**liecies**"
+          - likies
+          - liksies
+      - id: third person singular
+        values:
+          - "**liekas**"
+          - likās
+          - liksies
+      - id: first person plural
+        values:
+          - "**liekamies**"
+          - likāmies
+          - liksimies
+      - id: second person plural
+        values:
+          - "**liekaties**"
+          - likāties
+          - "liksieties, liksities"
+      - id: third person plural
+        values:
+          - "**liekas**"
+          - likās
+          - liksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **licies**"
+          - esmu likusies
+          - "biju **licies**"
+          - biju likusies
+          - "būšu **licies**"
+          - būšu likusies
+      - id: second person singular
+        values:
+          - "esi **licies**"
+          - esi likusies
+          - "biji **licies**"
+          - biji likusies
+          - "būsi **licies**"
+          - būsi likusies
+      - id: third person singular
+        values:
+          - "ir **licies**"
+          - ir likusies
+          - "bija **licies**"
+          - bija likusies
+          - "būs **licies**"
+          - būs likusies
+      - id: first person plural
+        values:
+          - esam likušies
+          - esam likušās
+          - bijām likušies
+          - bijām likušās
+          - būsim likušies
+          - būsim likušās
+      - id: second person plural
+        values:
+          - esat likušies
+          - esat likušās
+          - bijāt likušies
+          - bijāt likušās
+          - "būsiet likušies, būsit likušies"
+          - "būsiet likušās, būsit likušās"
+      - id: third person plural
+        values:
+          - ir likušies
+          - ir likušās
+          - bija likušies
+          - bija likušās
+          - būs likušies
+          - būs likušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**liecies**"
+      - id: first person plural
+        values:
+          - liksimies
+      - id: second person plural
+        values:
+          - "**liecieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **liekas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**liekoties**"
+          - likšoties
+      - id: second person, singular and plural
+        values:
+          - "**liekoties**"
+          - likšoties
+      - id: third person, singular and plural
+        values:
+          - "**liekoties**"
+          - likšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **licies**"
+          - esot likušies
+          - esot likusies
+          - esot likušās
+      - id: perfect future
+        values:
+          - "būšot **licies**"
+          - būšot likušies
+          - būšot likusies
+          - būšot likušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - liktos
+          - liktos
+          - liktos
+          - liktos
+      - id: past
+        values:
+          - "būtu **licies**"
+          - būtu likušies
+          - būtu likusies
+          - būtu likušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāliekas**"
+      - id: past
+        values:
+          - "bija **jāliekas**"
+      - id: future
+        values:
+          - "būs **jāliekas**"
+      - id: reported
+        values:
+          - "esot **jāliekas**"
+      - id: conditional
+        values:
+          - "būtu **jāliekas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**liekošies**"
+          - "**liekošies**"
+          - "**liekošās**"
+          - "**liekošās**"
+      - id: partly declinable
+        values:
+          - likdamies
+          - likdamies
+          - likdamās
+          - likdamās
+      - id: indeclinable -ot
+        values:
+          - "**liekoties**"
+          - "**liekoties**"
+          - "**liekoties**"
+          - "**liekoties**"
+      - id: indeclinable -am
+        values:
+          - "**liekamies**"
+          - "**liekamies**"
+          - "**liekamies**"
+          - "**liekamies**"
+      - id: past active
+        values:
+          - "**licies**"
+          - likušies
+          - likusies
+          - likušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

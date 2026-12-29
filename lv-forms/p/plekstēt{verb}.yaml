@@ -1,0 +1,244 @@
+entry: plekstēt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - plekstu
+          - plekstēju
+          - plekstēšu
+      - id: second person singular
+        values:
+          - pleksti
+          - plekstēji
+          - plekstēsi
+      - id: third person singular
+        values:
+          - plekst
+          - plekstēja
+          - plekstēs
+      - id: first person plural
+        values:
+          - plekstam
+          - plekstējām
+          - plekstēsim
+      - id: second person plural
+        values:
+          - plekstat
+          - plekstējāt
+          - "plekstēsiet, plekstēsit"
+      - id: third person plural
+        values:
+          - plekst
+          - plekstēja
+          - plekstēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu plekstējis
+          - esmu plekstējusi
+          - biju plekstējis
+          - biju plekstējusi
+          - būšu plekstējis
+          - būšu plekstējusi
+      - id: second person singular
+        values:
+          - esi plekstējis
+          - esi plekstējusi
+          - biji plekstējis
+          - biji plekstējusi
+          - būsi plekstējis
+          - būsi plekstējusi
+      - id: third person singular
+        values:
+          - ir plekstējis
+          - ir plekstējusi
+          - bija plekstējis
+          - bija plekstējusi
+          - būs plekstējis
+          - būs plekstējusi
+      - id: first person plural
+        values:
+          - esam plekstējuši
+          - esam plekstējušas
+          - bijām plekstējuši
+          - bijām plekstējušas
+          - būsim plekstējuši
+          - būsim plekstējušas
+      - id: second person plural
+        values:
+          - esat plekstējuši
+          - esat plekstējušas
+          - bijāt plekstējuši
+          - bijāt plekstējušas
+          - "būsiet plekstējuši, būsit plekstējuši"
+          - "būsiet plekstējušas, būsit plekstējušas"
+      - id: third person plural
+        values:
+          - ir plekstējuši
+          - ir plekstējušas
+          - bija plekstējuši
+          - bija plekstējušas
+          - būs plekstējuši
+          - būs plekstējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pleksti
+      - id: first person plural
+        values:
+          - "plekstēsim, plekstam"
+      - id: second person plural
+        values:
+          - plekstiet
+      - id: third person, singular and plural
+        values:
+          - lai plekst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - plekstot
+          - plekstēšot
+      - id: second person, singular and plural
+        values:
+          - plekstot
+          - plekstēšot
+      - id: third person, singular and plural
+        values:
+          - plekstot
+          - plekstēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot plekstējis
+          - esot plekstējuši
+          - esot plekstējusi
+          - esot plekstējušas
+      - id: perfect future
+        values:
+          - būšot plekstējis
+          - būšot plekstējuši
+          - būšot plekstējusi
+          - būšot plekstējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - plekstētu
+          - plekstētu
+          - plekstētu
+          - plekstētu
+      - id: past
+        values:
+          - būtu plekstējis
+          - būtu plekstējuši
+          - būtu plekstējusi
+          - būtu plekstējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāplekst
+      - id: past
+        values:
+          - bija jāplekst
+      - id: future
+        values:
+          - būs jāplekst
+      - id: reported
+        values:
+          - esot jāplekst
+      - id: conditional
+        values:
+          - būtu jāplekst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - plekstošs
+          - plekstoši
+          - plekstoša
+          - plekstošas
+      - id: partly declinable
+        values:
+          - plekstēdams
+          - plekstēdami
+          - plekstēdama
+          - plekstēdamas
+      - id: indeclinable -ot
+        values:
+          - plekstot
+          - plekstot
+          - plekstot
+          - plekstot
+      - id: indeclinable -am
+        values:
+          - plekstam
+          - plekstam
+          - plekstam
+          - plekstam
+      - id: past active
+        values:
+          - plekstējis
+          - plekstējuši
+          - plekstējusi
+          - plekstējušas
+      - id: present passive
+        values:
+          - plekstams
+          - plekstami
+          - plekstama
+          - plekstamas
+      - id: past passive
+        values:
+          - plekstēts
+          - plekstēti
+          - plekstēta
+          - plekstētas

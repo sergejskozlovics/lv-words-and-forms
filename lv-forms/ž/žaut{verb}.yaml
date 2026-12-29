@@ -1,0 +1,244 @@
+entry: žaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**žauju**"
+          - "**žāvu**"
+          - žaušu
+      - id: second person singular
+        values:
+          - "**žauj**"
+          - "**žāvi**"
+          - žausi
+      - id: third person singular
+        values:
+          - "**žauj**"
+          - "**žāva**"
+          - žaus
+      - id: first person plural
+        values:
+          - "**žaujam**"
+          - "**žāvām**"
+          - žausim
+      - id: second person plural
+        values:
+          - "**žaujat**"
+          - "**žāvāt**"
+          - "žausiet, žausit"
+      - id: third person plural
+        values:
+          - "**žauj**"
+          - "**žāva**"
+          - žaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **žāvis**"
+          - "esmu **žāvusi**"
+          - "biju **žāvis**"
+          - "biju **žāvusi**"
+          - "būšu **žāvis**"
+          - "būšu **žāvusi**"
+      - id: second person singular
+        values:
+          - "esi **žāvis**"
+          - "esi **žāvusi**"
+          - "biji **žāvis**"
+          - "biji **žāvusi**"
+          - "būsi **žāvis**"
+          - "būsi **žāvusi**"
+      - id: third person singular
+        values:
+          - "ir **žāvis**"
+          - "ir **žāvusi**"
+          - "bija **žāvis**"
+          - "bija **žāvusi**"
+          - "būs **žāvis**"
+          - "būs **žāvusi**"
+      - id: first person plural
+        values:
+          - "esam **žāvuši**"
+          - "esam **žāvušas**"
+          - "bijām **žāvuši**"
+          - "bijām **žāvušas**"
+          - "būsim **žāvuši**"
+          - "būsim **žāvušas**"
+      - id: second person plural
+        values:
+          - "esat **žāvuši**"
+          - "esat **žāvušas**"
+          - "bijāt **žāvuši**"
+          - "bijāt **žāvušas**"
+          - "būsiet **žāvuši**, būsit **žāvuši**"
+          - "būsiet **žāvušas**, būsit **žāvušas**"
+      - id: third person plural
+        values:
+          - "ir **žāvuši**"
+          - "ir **žāvušas**"
+          - "bija **žāvuši**"
+          - "bija **žāvušas**"
+          - "būs **žāvuši**"
+          - "būs **žāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**žauj**"
+      - id: first person plural
+        values:
+          - žausim
+      - id: second person plural
+        values:
+          - "**žaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **žauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**žaujot**"
+          - žaušot
+      - id: second person, singular and plural
+        values:
+          - "**žaujot**"
+          - žaušot
+      - id: third person, singular and plural
+        values:
+          - "**žaujot**"
+          - žaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **žāvis**"
+          - "esot **žāvuši**"
+          - "esot **žāvusi**"
+          - "esot **žāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **žāvis**"
+          - "būšot **žāvuši**"
+          - "būšot **žāvusi**"
+          - "būšot **žāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - žautu
+          - žautu
+          - žautu
+          - žautu
+      - id: past
+        values:
+          - "būtu **žāvis**"
+          - "būtu **žāvuši**"
+          - "būtu **žāvusi**"
+          - "būtu **žāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāžauj**"
+      - id: past
+        values:
+          - "bija **jāžauj**"
+      - id: future
+        values:
+          - "būs **jāžauj**"
+      - id: reported
+        values:
+          - "esot **jāžauj**"
+      - id: conditional
+        values:
+          - "būtu **jāžauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**žaujošs**"
+          - "**žaujoši**"
+          - "**žaujoša**"
+          - "**žaujošas**"
+      - id: partly declinable
+        values:
+          - žaudams
+          - žaudami
+          - žaudama
+          - žaudamas
+      - id: indeclinable -ot
+        values:
+          - "**žaujot**"
+          - "**žaujot**"
+          - "**žaujot**"
+          - "**žaujot**"
+      - id: indeclinable -am
+        values:
+          - "**žaujam**"
+          - "**žaujam**"
+          - "**žaujam**"
+          - "**žaujam**"
+      - id: past active
+        values:
+          - "**žāvis**"
+          - "**žāvuši**"
+          - "**žāvusi**"
+          - "**žāvušas**"
+      - id: present passive
+        values:
+          - "**žaujams**"
+          - "**žaujami**"
+          - "**žaujama**"
+          - "**žaujamas**"
+      - id: past passive
+        values:
+          - žauts
+          - žauti
+          - žauta
+          - žautas

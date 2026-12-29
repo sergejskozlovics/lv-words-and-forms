@@ -1,0 +1,244 @@
+entry: ierauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ieraujos**"
+          - "**ierāvos**"
+          - ieraušos
+      - id: second person singular
+        values:
+          - "**ieraujies**"
+          - "**ierāvies**"
+          - ierausies
+      - id: third person singular
+        values:
+          - "**ieraujas**"
+          - "**ierāvās**"
+          - ierausies
+      - id: first person plural
+        values:
+          - "**ieraujamies**"
+          - "**ierāvāmies**"
+          - ierausimies
+      - id: second person plural
+        values:
+          - "**ieraujaties**"
+          - "**ierāvāties**"
+          - "ierausieties, ierausities"
+      - id: third person plural
+        values:
+          - "**ieraujas**"
+          - "**ierāvās**"
+          - ierausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ierāvies**"
+          - "esmu **ierāvusies**"
+          - "biju **ierāvies**"
+          - "biju **ierāvusies**"
+          - "būšu **ierāvies**"
+          - "būšu **ierāvusies**"
+      - id: second person singular
+        values:
+          - "esi **ierāvies**"
+          - "esi **ierāvusies**"
+          - "biji **ierāvies**"
+          - "biji **ierāvusies**"
+          - "būsi **ierāvies**"
+          - "būsi **ierāvusies**"
+      - id: third person singular
+        values:
+          - "ir **ierāvies**"
+          - "ir **ierāvusies**"
+          - "bija **ierāvies**"
+          - "bija **ierāvusies**"
+          - "būs **ierāvies**"
+          - "būs **ierāvusies**"
+      - id: first person plural
+        values:
+          - "esam **ierāvušies**"
+          - "esam **ierāvušās**"
+          - "bijām **ierāvušies**"
+          - "bijām **ierāvušās**"
+          - "būsim **ierāvušies**"
+          - "būsim **ierāvušās**"
+      - id: second person plural
+        values:
+          - "esat **ierāvušies**"
+          - "esat **ierāvušās**"
+          - "bijāt **ierāvušies**"
+          - "bijāt **ierāvušās**"
+          - "būsiet **ierāvušies**, būsit **ierāvušies**"
+          - "būsiet **ierāvušās**, būsit **ierāvušās**"
+      - id: third person plural
+        values:
+          - "ir **ierāvušies**"
+          - "ir **ierāvušās**"
+          - "bija **ierāvušies**"
+          - "bija **ierāvušās**"
+          - "būs **ierāvušies**"
+          - "būs **ierāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ieraujies**"
+      - id: first person plural
+        values:
+          - "ierausimies, **ieraujamies**"
+      - id: second person plural
+        values:
+          - "**ieraujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ieraujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ieraujoties**"
+          - ieraušoties
+      - id: second person, singular and plural
+        values:
+          - "**ieraujoties**"
+          - ieraušoties
+      - id: third person, singular and plural
+        values:
+          - "**ieraujoties**"
+          - ieraušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ierāvies**"
+          - "esot **ierāvušies**"
+          - "esot **ierāvusies**"
+          - "esot **ierāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **ierāvies**"
+          - "būšot **ierāvušies**"
+          - "būšot **ierāvusies**"
+          - "būšot **ierāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ierautos
+          - ierautos
+          - ierautos
+          - ierautos
+      - id: past
+        values:
+          - "būtu **ierāvies**"
+          - "būtu **ierāvušies**"
+          - "būtu **ierāvusies**"
+          - "būtu **ierāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāieraujas**"
+      - id: past
+        values:
+          - "bija **jāieraujas**"
+      - id: future
+        values:
+          - "būs **jāieraujas**"
+      - id: reported
+        values:
+          - "esot **jāieraujas**"
+      - id: conditional
+        values:
+          - "būtu **jāieraujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ieraujošies**"
+          - "**ieraujošies**"
+          - "**ieraujošās**"
+          - "**ieraujošās**"
+      - id: partly declinable
+        values:
+          - ieraudamies
+          - ieraudamies
+          - ieraudamās
+          - ieraudamās
+      - id: indeclinable -ot
+        values:
+          - "**ieraujoties**"
+          - "**ieraujoties**"
+          - "**ieraujoties**"
+          - "**ieraujoties**"
+      - id: indeclinable -am
+        values:
+          - "**ieraujamies**"
+          - "**ieraujamies**"
+          - "**ieraujamies**"
+          - "**ieraujamies**"
+      - id: past active
+        values:
+          - "**ierāvies**"
+          - "**ierāvušies**"
+          - "**ierāvusies**"
+          - "**ierāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

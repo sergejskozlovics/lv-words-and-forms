@@ -1,0 +1,244 @@
+entry: irt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "iru, irstu"
+          - "**īru**, iru"
+          - iršu
+      - id: second person singular
+        values:
+          - "ir, irsti"
+          - "**īri**, iri"
+          - irsi
+      - id: third person singular
+        values:
+          - "ir, irst"
+          - "**īra**, ira"
+          - irs
+      - id: first person plural
+        values:
+          - "iram, irstam"
+          - "**īrām**, irām"
+          - irsim
+      - id: second person plural
+        values:
+          - "irat, irstat"
+          - "**īrāt**, irāt"
+          - "irsiet, irsit"
+      - id: third person plural
+        values:
+          - "ir, irst"
+          - "**īra**, ira"
+          - irs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **īris**, esmu iris"
+          - "esmu **īrusi**, esmu irusi"
+          - "biju **īris**, biju iris"
+          - "biju **īrusi**, biju irusi"
+          - "būšu **īris**, būšu iris"
+          - "būšu **īrusi**, būšu irusi"
+      - id: second person singular
+        values:
+          - "esi **īris**, esi iris"
+          - "esi **īrusi**, esi irusi"
+          - "biji **īris**, biji iris"
+          - "biji **īrusi**, biji irusi"
+          - "būsi **īris**, būsi iris"
+          - "būsi **īrusi**, būsi irusi"
+      - id: third person singular
+        values:
+          - "ir **īris**, ir iris"
+          - "ir **īrusi**, ir irusi"
+          - "bija **īris**, bija iris"
+          - "bija **īrusi**, bija irusi"
+          - "būs **īris**, būs iris"
+          - "būs **īrusi**, būs irusi"
+      - id: first person plural
+        values:
+          - "esam **īruši**, esam iruši"
+          - "esam **īrušas**, esam irušas"
+          - "bijām **īruši**, bijām iruši"
+          - "bijām **īrušas**, bijām irušas"
+          - "būsim **īruši**, būsim iruši"
+          - "būsim **īrušas**, būsim irušas"
+      - id: second person plural
+        values:
+          - "esat **īruši**, esat iruši"
+          - "esat **īrušas**, esat irušas"
+          - "bijāt **īruši**, bijāt iruši"
+          - "bijāt **īrušas**, bijāt irušas"
+          - "būsiet **īruši**, būsiet iruši, būsit **īruši**, būsit iruši"
+          - "būsiet **īrušas**, būsiet irušas, būsit **īrušas**, būsit irušas"
+      - id: third person plural
+        values:
+          - "ir **īruši**, ir iruši"
+          - "ir **īrušas**, ir irušas"
+          - "bija **īruši**, bija iruši"
+          - "bija **īrušas**, bija irušas"
+          - "būs **īruši**, būs iruši"
+          - "būs **īrušas**, būs irušas"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "ir, irsti"
+      - id: first person plural
+        values:
+          - "irsim, iram, irstam"
+      - id: second person plural
+        values:
+          - "iriet, irstiet"
+      - id: third person, singular and plural
+        values:
+          - "lai ir, lai irst"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "irot, irstot"
+          - iršot
+      - id: second person, singular and plural
+        values:
+          - "irot, irstot"
+          - iršot
+      - id: third person, singular and plural
+        values:
+          - "irot, irstot"
+          - iršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **īris**, esot iris"
+          - "esot **īruši**, esot iruši"
+          - "esot **īrusi**, esot irusi"
+          - "esot **īrušas**, esot irušas"
+      - id: perfect future
+        values:
+          - "būšot **īris**, būšot iris"
+          - "būšot **īruši**, būšot iruši"
+          - "būšot **īrusi**, būšot irusi"
+          - "būšot **īrušas**, būšot irušas"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - irtu
+          - irtu
+          - irtu
+          - irtu
+      - id: past
+        values:
+          - "būtu **īris**, būtu iris"
+          - "būtu **īruši**, būtu iruši"
+          - "būtu **īrusi**, būtu irusi"
+          - "būtu **īrušas**, būtu irušas"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "jāir, jāirst"
+      - id: past
+        values:
+          - "bija jāir, bija jāirst"
+      - id: future
+        values:
+          - "būs jāir, būs jāirst"
+      - id: reported
+        values:
+          - "esot jāir, esot jāirst"
+      - id: conditional
+        values:
+          - "būtu jāir, būtu jāirst"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "irošs, irstošs"
+          - "iroši, irstoši"
+          - "iroša, irstoša"
+          - "irošas, irstošas"
+      - id: partly declinable
+        values:
+          - irdams
+          - irdami
+          - irdama
+          - irdamas
+      - id: indeclinable -ot
+        values:
+          - "irot, irstot"
+          - "irot, irstot"
+          - "irot, irstot"
+          - "irot, irstot"
+      - id: indeclinable -am
+        values:
+          - "iram, irstam"
+          - "iram, irstam"
+          - "iram, irstam"
+          - "iram, irstam"
+      - id: past active
+        values:
+          - "**īris**, iris"
+          - "**īruši**, iruši"
+          - "**īrusi**, irusi"
+          - "**īrušas**, irušas"
+      - id: present passive
+        values:
+          - "irams, irstams"
+          - "irami, irstami"
+          - "irama, irstama"
+          - "iramas, irstamas"
+      - id: past passive
+        values:
+          - irts
+          - irti
+          - irta
+          - irtas

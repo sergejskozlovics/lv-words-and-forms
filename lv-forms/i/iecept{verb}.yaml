@@ -1,0 +1,244 @@
+entry: iecept
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iecepu
+          - iecepu
+          - iecepšu
+      - id: second person singular
+        values:
+          - iecep
+          - iecepi
+          - iecepsi
+      - id: third person singular
+        values:
+          - iecep
+          - iecepa
+          - ieceps
+      - id: first person plural
+        values:
+          - iecepam
+          - iecepām
+          - iecepsim
+      - id: second person plural
+        values:
+          - iecepat
+          - iecepāt
+          - "iecepsiet, iecepsit"
+      - id: third person plural
+        values:
+          - iecep
+          - iecepa
+          - ieceps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu iecepis
+          - esmu iecepusi
+          - biju iecepis
+          - biju iecepusi
+          - būšu iecepis
+          - būšu iecepusi
+      - id: second person singular
+        values:
+          - esi iecepis
+          - esi iecepusi
+          - biji iecepis
+          - biji iecepusi
+          - būsi iecepis
+          - būsi iecepusi
+      - id: third person singular
+        values:
+          - ir iecepis
+          - ir iecepusi
+          - bija iecepis
+          - bija iecepusi
+          - būs iecepis
+          - būs iecepusi
+      - id: first person plural
+        values:
+          - esam iecepuši
+          - esam iecepušas
+          - bijām iecepuši
+          - bijām iecepušas
+          - būsim iecepuši
+          - būsim iecepušas
+      - id: second person plural
+        values:
+          - esat iecepuši
+          - esat iecepušas
+          - bijāt iecepuši
+          - bijāt iecepušas
+          - "būsiet iecepuši, būsit iecepuši"
+          - "būsiet iecepušas, būsit iecepušas"
+      - id: third person plural
+        values:
+          - ir iecepuši
+          - ir iecepušas
+          - bija iecepuši
+          - bija iecepušas
+          - būs iecepuši
+          - būs iecepušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iecep
+      - id: first person plural
+        values:
+          - "iecepsim, iecepam"
+      - id: second person plural
+        values:
+          - iecepiet
+      - id: third person, singular and plural
+        values:
+          - lai iecep
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iecepot
+          - iecepšot
+      - id: second person, singular and plural
+        values:
+          - iecepot
+          - iecepšot
+      - id: third person, singular and plural
+        values:
+          - iecepot
+          - iecepšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot iecepis
+          - esot iecepuši
+          - esot iecepusi
+          - esot iecepušas
+      - id: perfect future
+        values:
+          - būšot iecepis
+          - būšot iecepuši
+          - būšot iecepusi
+          - būšot iecepušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieceptu
+          - ieceptu
+          - ieceptu
+          - ieceptu
+      - id: past
+        values:
+          - būtu iecepis
+          - būtu iecepuši
+          - būtu iecepusi
+          - būtu iecepušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiecep
+      - id: past
+        values:
+          - bija jāiecep
+      - id: future
+        values:
+          - būs jāiecep
+      - id: reported
+        values:
+          - esot jāiecep
+      - id: conditional
+        values:
+          - būtu jāiecep
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iecepošs
+          - iecepoši
+          - iecepoša
+          - iecepošas
+      - id: partly declinable
+        values:
+          - iecepdams
+          - iecepdami
+          - iecepdama
+          - iecepdamas
+      - id: indeclinable -ot
+        values:
+          - iecepot
+          - iecepot
+          - iecepot
+          - iecepot
+      - id: indeclinable -am
+        values:
+          - iecepam
+          - iecepam
+          - iecepam
+          - iecepam
+      - id: past active
+        values:
+          - iecepis
+          - iecepuši
+          - iecepusi
+          - iecepušas
+      - id: present passive
+        values:
+          - iecepams
+          - iecepami
+          - iecepama
+          - iecepamas
+      - id: past passive
+        values:
+          - iecepts
+          - iecepti
+          - iecepta
+          - ieceptas

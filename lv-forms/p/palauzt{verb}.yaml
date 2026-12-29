@@ -1,0 +1,244 @@
+entry: palauzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**palaužu**"
+          - palauzu
+          - palauzīšu
+      - id: second person singular
+        values:
+          - palauz
+          - palauzi
+          - palauzīsi
+      - id: third person singular
+        values:
+          - "**palauž**"
+          - palauza
+          - palauzīs
+      - id: first person plural
+        values:
+          - "**palaužam**"
+          - palauzām
+          - palauzīsim
+      - id: second person plural
+        values:
+          - "**palaužat**"
+          - palauzāt
+          - "palauzīsiet, palauzīsit"
+      - id: third person plural
+        values:
+          - "**palauž**"
+          - palauza
+          - palauzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu palauzis
+          - esmu palauzusi
+          - biju palauzis
+          - biju palauzusi
+          - būšu palauzis
+          - būšu palauzusi
+      - id: second person singular
+        values:
+          - esi palauzis
+          - esi palauzusi
+          - biji palauzis
+          - biji palauzusi
+          - būsi palauzis
+          - būsi palauzusi
+      - id: third person singular
+        values:
+          - ir palauzis
+          - ir palauzusi
+          - bija palauzis
+          - bija palauzusi
+          - būs palauzis
+          - būs palauzusi
+      - id: first person plural
+        values:
+          - esam palauzuši
+          - esam palauzušas
+          - bijām palauzuši
+          - bijām palauzušas
+          - būsim palauzuši
+          - būsim palauzušas
+      - id: second person plural
+        values:
+          - esat palauzuši
+          - esat palauzušas
+          - bijāt palauzuši
+          - bijāt palauzušas
+          - "būsiet palauzuši, būsit palauzuši"
+          - "būsiet palauzušas, būsit palauzušas"
+      - id: third person plural
+        values:
+          - ir palauzuši
+          - ir palauzušas
+          - bija palauzuši
+          - bija palauzušas
+          - būs palauzuši
+          - būs palauzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - palauz
+      - id: first person plural
+        values:
+          - palauzīsim
+      - id: second person plural
+        values:
+          - palauziet
+      - id: third person, singular and plural
+        values:
+          - "lai **palauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**palaužot**"
+          - palauzīšot
+      - id: second person, singular and plural
+        values:
+          - "**palaužot**"
+          - palauzīšot
+      - id: third person, singular and plural
+        values:
+          - "**palaužot**"
+          - palauzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot palauzis
+          - esot palauzuši
+          - esot palauzusi
+          - esot palauzušas
+      - id: perfect future
+        values:
+          - būšot palauzis
+          - būšot palauzuši
+          - būšot palauzusi
+          - būšot palauzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - palauztu
+          - palauztu
+          - palauztu
+          - palauztu
+      - id: past
+        values:
+          - būtu palauzis
+          - būtu palauzuši
+          - būtu palauzusi
+          - būtu palauzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpalauž**"
+      - id: past
+        values:
+          - "bija **jāpalauž**"
+      - id: future
+        values:
+          - "būs **jāpalauž**"
+      - id: reported
+        values:
+          - "esot **jāpalauž**"
+      - id: conditional
+        values:
+          - "būtu **jāpalauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**palaužošs**"
+          - "**palaužoši**"
+          - "**palaužoša**"
+          - "**palaužošas**"
+      - id: partly declinable
+        values:
+          - palauzdams
+          - palauzdami
+          - palauzdama
+          - palauzdamas
+      - id: indeclinable -ot
+        values:
+          - "**palaužot**"
+          - "**palaužot**"
+          - "**palaužot**"
+          - "**palaužot**"
+      - id: indeclinable -am
+        values:
+          - "**palaužam**"
+          - "**palaužam**"
+          - "**palaužam**"
+          - "**palaužam**"
+      - id: past active
+        values:
+          - palauzis
+          - palauzuši
+          - palauzusi
+          - palauzušas
+      - id: present passive
+        values:
+          - "**palaužams**"
+          - "**palaužami**"
+          - "**palaužama**"
+          - "**palaužamas**"
+      - id: past passive
+        values:
+          - palauzts
+          - palauzti
+          - palauzta
+          - palauztas

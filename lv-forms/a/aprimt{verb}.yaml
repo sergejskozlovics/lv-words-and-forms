@@ -1,0 +1,244 @@
+entry: aprimt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - aprimstu
+          - aprimu
+          - aprimšu
+      - id: second person singular
+        values:
+          - aprimsti
+          - aprimi
+          - aprimsi
+      - id: third person singular
+        values:
+          - aprimst
+          - aprima
+          - aprims
+      - id: first person plural
+        values:
+          - aprimstam
+          - aprimām
+          - aprimsim
+      - id: second person plural
+        values:
+          - aprimstat
+          - aprimāt
+          - "aprimsiet, aprimsit"
+      - id: third person plural
+        values:
+          - aprimst
+          - aprima
+          - aprims
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu aprimis
+          - esmu aprimusi
+          - biju aprimis
+          - biju aprimusi
+          - būšu aprimis
+          - būšu aprimusi
+      - id: second person singular
+        values:
+          - esi aprimis
+          - esi aprimusi
+          - biji aprimis
+          - biji aprimusi
+          - būsi aprimis
+          - būsi aprimusi
+      - id: third person singular
+        values:
+          - ir aprimis
+          - ir aprimusi
+          - bija aprimis
+          - bija aprimusi
+          - būs aprimis
+          - būs aprimusi
+      - id: first person plural
+        values:
+          - esam aprimuši
+          - esam aprimušas
+          - bijām aprimuši
+          - bijām aprimušas
+          - būsim aprimuši
+          - būsim aprimušas
+      - id: second person plural
+        values:
+          - esat aprimuši
+          - esat aprimušas
+          - bijāt aprimuši
+          - bijāt aprimušas
+          - "būsiet aprimuši, būsit aprimuši"
+          - "būsiet aprimušas, būsit aprimušas"
+      - id: third person plural
+        values:
+          - ir aprimuši
+          - ir aprimušas
+          - bija aprimuši
+          - bija aprimušas
+          - būs aprimuši
+          - būs aprimušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - aprimsti
+      - id: first person plural
+        values:
+          - aprimsim
+      - id: second person plural
+        values:
+          - aprimstiet
+      - id: third person, singular and plural
+        values:
+          - lai aprimst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - aprimstot
+          - aprimšot
+      - id: second person, singular and plural
+        values:
+          - aprimstot
+          - aprimšot
+      - id: third person, singular and plural
+        values:
+          - aprimstot
+          - aprimšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot aprimis
+          - esot aprimuši
+          - esot aprimusi
+          - esot aprimušas
+      - id: perfect future
+        values:
+          - būšot aprimis
+          - būšot aprimuši
+          - būšot aprimusi
+          - būšot aprimušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aprimtu
+          - aprimtu
+          - aprimtu
+          - aprimtu
+      - id: past
+        values:
+          - būtu aprimis
+          - būtu aprimuši
+          - būtu aprimusi
+          - būtu aprimušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāaprimst
+      - id: past
+        values:
+          - bija jāaprimst
+      - id: future
+        values:
+          - būs jāaprimst
+      - id: reported
+        values:
+          - esot jāaprimst
+      - id: conditional
+        values:
+          - būtu jāaprimst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - aprimstošs
+          - aprimstoši
+          - aprimstoša
+          - aprimstošas
+      - id: partly declinable
+        values:
+          - aprimdams
+          - aprimdami
+          - aprimdama
+          - aprimdamas
+      - id: indeclinable -ot
+        values:
+          - aprimstot
+          - aprimstot
+          - aprimstot
+          - aprimstot
+      - id: indeclinable -am
+        values:
+          - aprimstam
+          - aprimstam
+          - aprimstam
+          - aprimstam
+      - id: past active
+        values:
+          - aprimis
+          - aprimuši
+          - aprimusi
+          - aprimušas
+      - id: present passive
+        values:
+          - aprimstams
+          - aprimstami
+          - aprimstama
+          - aprimstamas
+      - id: past passive
+        values:
+          - aprimts
+          - aprimti
+          - aprimta
+          - aprimtas

@@ -1,0 +1,244 @@
+entry: spiesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**spiežos**"
+          - "**spiedos**"
+          - "**spiedīšos**"
+      - id: second person singular
+        values:
+          - "**spiedies**"
+          - "**spiedies**"
+          - "**spiedīsies**"
+      - id: third person singular
+        values:
+          - "**spiežas**"
+          - "**spiedās**"
+          - "**spiedīsies**"
+      - id: first person plural
+        values:
+          - "**spiežamies**"
+          - "**spiedāmies**"
+          - "**spiedīsimies**"
+      - id: second person plural
+        values:
+          - "**spiežaties**"
+          - "**spiedāties**"
+          - "**spiedīsieties**, **spiedīsities**"
+      - id: third person plural
+        values:
+          - "**spiežas**"
+          - "**spiedās**"
+          - "**spiedīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **spiedies**"
+          - "esmu **spiedusies**"
+          - "biju **spiedies**"
+          - "biju **spiedusies**"
+          - "būšu **spiedies**"
+          - "būšu **spiedusies**"
+      - id: second person singular
+        values:
+          - "esi **spiedies**"
+          - "esi **spiedusies**"
+          - "biji **spiedies**"
+          - "biji **spiedusies**"
+          - "būsi **spiedies**"
+          - "būsi **spiedusies**"
+      - id: third person singular
+        values:
+          - "ir **spiedies**"
+          - "ir **spiedusies**"
+          - "bija **spiedies**"
+          - "bija **spiedusies**"
+          - "būs **spiedies**"
+          - "būs **spiedusies**"
+      - id: first person plural
+        values:
+          - "esam **spiedušies**"
+          - "esam **spiedušās**"
+          - "bijām **spiedušies**"
+          - "bijām **spiedušās**"
+          - "būsim **spiedušies**"
+          - "būsim **spiedušās**"
+      - id: second person plural
+        values:
+          - "esat **spiedušies**"
+          - "esat **spiedušās**"
+          - "bijāt **spiedušies**"
+          - "bijāt **spiedušās**"
+          - "būsiet **spiedušies**, būsit **spiedušies**"
+          - "būsiet **spiedušās**, būsit **spiedušās**"
+      - id: third person plural
+        values:
+          - "ir **spiedušies**"
+          - "ir **spiedušās**"
+          - "bija **spiedušies**"
+          - "bija **spiedušās**"
+          - "būs **spiedušies**"
+          - "būs **spiedušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**spiedies**"
+      - id: first person plural
+        values:
+          - "**spiedīsimies**, **spiežamies**"
+      - id: second person plural
+        values:
+          - "**spiedieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **spiežas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**spiežoties**"
+          - "**spiedīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**spiežoties**"
+          - "**spiedīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**spiežoties**"
+          - "**spiedīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **spiedies**"
+          - "esot **spiedušies**"
+          - "esot **spiedusies**"
+          - "esot **spiedušās**"
+      - id: perfect future
+        values:
+          - "būšot **spiedies**"
+          - "būšot **spiedušies**"
+          - "būšot **spiedusies**"
+          - "būšot **spiedušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spiestos
+          - spiestos
+          - spiestos
+          - spiestos
+      - id: past
+        values:
+          - "būtu **spiedies**"
+          - "būtu **spiedušies**"
+          - "būtu **spiedusies**"
+          - "būtu **spiedušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāspiežas**"
+      - id: past
+        values:
+          - "bija **jāspiežas**"
+      - id: future
+        values:
+          - "būs **jāspiežas**"
+      - id: reported
+        values:
+          - "esot **jāspiežas**"
+      - id: conditional
+        values:
+          - "būtu **jāspiežas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**spiežošies**"
+          - "**spiežošies**"
+          - "**spiežošās**"
+          - "**spiežošās**"
+      - id: partly declinable
+        values:
+          - "**spiezdamies**"
+          - "**spiezdamies**"
+          - "**spiezdamās**"
+          - "**spiezdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**spiežoties**"
+          - "**spiežoties**"
+          - "**spiežoties**"
+          - "**spiežoties**"
+      - id: indeclinable -am
+        values:
+          - "**spiežamies**"
+          - "**spiežamies**"
+          - "**spiežamies**"
+          - "**spiežamies**"
+      - id: past active
+        values:
+          - "**spiedies**"
+          - "**spiedušies**"
+          - "**spiedusies**"
+          - "**spiedušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

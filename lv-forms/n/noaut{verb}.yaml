@@ -1,0 +1,244 @@
+entry: noaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noaunu**, noauju"
+          - "**noāvu**"
+          - noaušu
+      - id: second person singular
+        values:
+          - "**noaun**, noauj"
+          - "**noāvi**"
+          - noausi
+      - id: third person singular
+        values:
+          - "**noaun**, noauj"
+          - "**noāva**"
+          - noaus
+      - id: first person plural
+        values:
+          - "**noaunam**, noaujam"
+          - "**noāvām**"
+          - noausim
+      - id: second person plural
+        values:
+          - "**noaunat**, noaujat"
+          - "**noāvāt**"
+          - "noausiet, noausit"
+      - id: third person plural
+        values:
+          - "**noaun**, noauj"
+          - "**noāva**"
+          - noaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noāvis**"
+          - "esmu **noāvusi**"
+          - "biju **noāvis**"
+          - "biju **noāvusi**"
+          - "būšu **noāvis**"
+          - "būšu **noāvusi**"
+      - id: second person singular
+        values:
+          - "esi **noāvis**"
+          - "esi **noāvusi**"
+          - "biji **noāvis**"
+          - "biji **noāvusi**"
+          - "būsi **noāvis**"
+          - "būsi **noāvusi**"
+      - id: third person singular
+        values:
+          - "ir **noāvis**"
+          - "ir **noāvusi**"
+          - "bija **noāvis**"
+          - "bija **noāvusi**"
+          - "būs **noāvis**"
+          - "būs **noāvusi**"
+      - id: first person plural
+        values:
+          - "esam **noāvuši**"
+          - "esam **noāvušas**"
+          - "bijām **noāvuši**"
+          - "bijām **noāvušas**"
+          - "būsim **noāvuši**"
+          - "būsim **noāvušas**"
+      - id: second person plural
+        values:
+          - "esat **noāvuši**"
+          - "esat **noāvušas**"
+          - "bijāt **noāvuši**"
+          - "bijāt **noāvušas**"
+          - "būsiet **noāvuši**, būsit **noāvuši**"
+          - "būsiet **noāvušas**, būsit **noāvušas**"
+      - id: third person plural
+        values:
+          - "ir **noāvuši**"
+          - "ir **noāvušas**"
+          - "bija **noāvuši**"
+          - "bija **noāvušas**"
+          - "būs **noāvuši**"
+          - "būs **noāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noaun**, noauj"
+      - id: first person plural
+        values:
+          - "noausim, **noaunam**, noaujam"
+      - id: second person plural
+        values:
+          - "**noauniet**, noaujiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **noaun**, lai noauj"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noaunot**, noaujot"
+          - noaušot
+      - id: second person, singular and plural
+        values:
+          - "**noaunot**, noaujot"
+          - noaušot
+      - id: third person, singular and plural
+        values:
+          - "**noaunot**, noaujot"
+          - noaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noāvis**"
+          - "esot **noāvuši**"
+          - "esot **noāvusi**"
+          - "esot **noāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **noāvis**"
+          - "būšot **noāvuši**"
+          - "būšot **noāvusi**"
+          - "būšot **noāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noautu
+          - noautu
+          - noautu
+          - noautu
+      - id: past
+        values:
+          - "būtu **noāvis**"
+          - "būtu **noāvuši**"
+          - "būtu **noāvusi**"
+          - "būtu **noāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoaun**, jānoauj"
+      - id: past
+        values:
+          - "bija **jānoaun**, bija jānoauj"
+      - id: future
+        values:
+          - "būs **jānoaun**, būs jānoauj"
+      - id: reported
+        values:
+          - "esot **jānoaun**, esot jānoauj"
+      - id: conditional
+        values:
+          - "būtu **jānoaun**, būtu jānoauj"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noaunošs**, noaujošs"
+          - "**noaunoši**, noaujoši"
+          - "**noaunoša**, noaujoša"
+          - "**noaunošas**, noaujošas"
+      - id: partly declinable
+        values:
+          - noaudams
+          - noaudami
+          - noaudama
+          - noaudamas
+      - id: indeclinable -ot
+        values:
+          - "**noaunot**, noaujot"
+          - "**noaunot**, noaujot"
+          - "**noaunot**, noaujot"
+          - "**noaunot**, noaujot"
+      - id: indeclinable -am
+        values:
+          - "**noaunam**, noaujam"
+          - "**noaunam**, noaujam"
+          - "**noaunam**, noaujam"
+          - "**noaunam**, noaujam"
+      - id: past active
+        values:
+          - "**noāvis**"
+          - "**noāvuši**"
+          - "**noāvusi**"
+          - "**noāvušas**"
+      - id: present passive
+        values:
+          - "**noaunams**, noaujams"
+          - "**noaunami**, noaujami"
+          - "**noaunama**, noaujama"
+          - "**noaunamas**, noaujamas"
+      - id: past passive
+        values:
+          - noauts
+          - noauti
+          - noauta
+          - noautas

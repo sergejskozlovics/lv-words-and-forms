@@ -1,0 +1,244 @@
+entry: piesisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piesitos**"
+          - "**piesitos**"
+          - "**piesitīšos**"
+      - id: second person singular
+        values:
+          - "**piesities**"
+          - "**piesities**"
+          - "**piesitīsies**"
+      - id: third person singular
+        values:
+          - "**piesitas**"
+          - "**piesitās**"
+          - "**piesitīsies**"
+      - id: first person plural
+        values:
+          - "**piesitamies**"
+          - "**piesitāmies**"
+          - "**piesitīsimies**"
+      - id: second person plural
+        values:
+          - "**piesitaties**"
+          - "**piesitāties**"
+          - "**piesitīsieties**, **piesitīsities**"
+      - id: third person plural
+        values:
+          - "**piesitas**"
+          - "**piesitās**"
+          - "**piesitīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piesities**"
+          - "esmu **piesitusies**"
+          - "biju **piesities**"
+          - "biju **piesitusies**"
+          - "būšu **piesities**"
+          - "būšu **piesitusies**"
+      - id: second person singular
+        values:
+          - "esi **piesities**"
+          - "esi **piesitusies**"
+          - "biji **piesities**"
+          - "biji **piesitusies**"
+          - "būsi **piesities**"
+          - "būsi **piesitusies**"
+      - id: third person singular
+        values:
+          - "ir **piesities**"
+          - "ir **piesitusies**"
+          - "bija **piesities**"
+          - "bija **piesitusies**"
+          - "būs **piesities**"
+          - "būs **piesitusies**"
+      - id: first person plural
+        values:
+          - "esam **piesitušies**"
+          - "esam **piesitušās**"
+          - "bijām **piesitušies**"
+          - "bijām **piesitušās**"
+          - "būsim **piesitušies**"
+          - "būsim **piesitušās**"
+      - id: second person plural
+        values:
+          - "esat **piesitušies**"
+          - "esat **piesitušās**"
+          - "bijāt **piesitušies**"
+          - "bijāt **piesitušās**"
+          - "būsiet **piesitušies**, būsit **piesitušies**"
+          - "būsiet **piesitušās**, būsit **piesitušās**"
+      - id: third person plural
+        values:
+          - "ir **piesitušies**"
+          - "ir **piesitušās**"
+          - "bija **piesitušies**"
+          - "bija **piesitušās**"
+          - "būs **piesitušies**"
+          - "būs **piesitušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piesities**"
+      - id: first person plural
+        values:
+          - "**piesitīsimies**, **piesitamies**"
+      - id: second person plural
+        values:
+          - "**piesitieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piesitas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piesitoties**"
+          - "**piesitīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**piesitoties**"
+          - "**piesitīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**piesitoties**"
+          - "**piesitīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piesities**"
+          - "esot **piesitušies**"
+          - "esot **piesitusies**"
+          - "esot **piesitušās**"
+      - id: perfect future
+        values:
+          - "būšot **piesities**"
+          - "būšot **piesitušies**"
+          - "būšot **piesitusies**"
+          - "būšot **piesitušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piesistos
+          - piesistos
+          - piesistos
+          - piesistos
+      - id: past
+        values:
+          - "būtu **piesities**"
+          - "būtu **piesitušies**"
+          - "būtu **piesitusies**"
+          - "būtu **piesitušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiesitas**"
+      - id: past
+        values:
+          - "bija **jāpiesitas**"
+      - id: future
+        values:
+          - "būs **jāpiesitas**"
+      - id: reported
+        values:
+          - "esot **jāpiesitas**"
+      - id: conditional
+        values:
+          - "būtu **jāpiesitas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piesitošies**"
+          - "**piesitošies**"
+          - "**piesitošās**"
+          - "**piesitošās**"
+      - id: partly declinable
+        values:
+          - "**piesizdamies**"
+          - "**piesizdamies**"
+          - "**piesizdamās**"
+          - "**piesizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**piesitoties**"
+          - "**piesitoties**"
+          - "**piesitoties**"
+          - "**piesitoties**"
+      - id: indeclinable -am
+        values:
+          - "**piesitamies**"
+          - "**piesitamies**"
+          - "**piesitamies**"
+          - "**piesitamies**"
+      - id: past active
+        values:
+          - "**piesities**"
+          - "**piesitušies**"
+          - "**piesitusies**"
+          - "**piesitušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

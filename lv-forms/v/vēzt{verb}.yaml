@@ -1,0 +1,244 @@
+entry: vēzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**vēžu**"
+          - vēzu
+          - vēzīšu
+      - id: second person singular
+        values:
+          - vēz
+          - vēzi
+          - vēzīsi
+      - id: third person singular
+        values:
+          - "**vēž**"
+          - vēza
+          - vēzīs
+      - id: first person plural
+        values:
+          - "**vēžam**"
+          - vēzām
+          - vēzīsim
+      - id: second person plural
+        values:
+          - "**vēžat**"
+          - vēzāt
+          - "vēzīsiet, vēzīsit"
+      - id: third person plural
+        values:
+          - "**vēž**"
+          - vēza
+          - vēzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu vēzis
+          - esmu vēzusi
+          - biju vēzis
+          - biju vēzusi
+          - būšu vēzis
+          - būšu vēzusi
+      - id: second person singular
+        values:
+          - esi vēzis
+          - esi vēzusi
+          - biji vēzis
+          - biji vēzusi
+          - būsi vēzis
+          - būsi vēzusi
+      - id: third person singular
+        values:
+          - ir vēzis
+          - ir vēzusi
+          - bija vēzis
+          - bija vēzusi
+          - būs vēzis
+          - būs vēzusi
+      - id: first person plural
+        values:
+          - esam vēzuši
+          - esam vēzušas
+          - bijām vēzuši
+          - bijām vēzušas
+          - būsim vēzuši
+          - būsim vēzušas
+      - id: second person plural
+        values:
+          - esat vēzuši
+          - esat vēzušas
+          - bijāt vēzuši
+          - bijāt vēzušas
+          - "būsiet vēzuši, būsit vēzuši"
+          - "būsiet vēzušas, būsit vēzušas"
+      - id: third person plural
+        values:
+          - ir vēzuši
+          - ir vēzušas
+          - bija vēzuši
+          - bija vēzušas
+          - būs vēzuši
+          - būs vēzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vēz
+      - id: first person plural
+        values:
+          - vēzīsim
+      - id: second person plural
+        values:
+          - vēziet
+      - id: third person, singular and plural
+        values:
+          - "lai **vēž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**vēžot**"
+          - vēzīšot
+      - id: second person, singular and plural
+        values:
+          - "**vēžot**"
+          - vēzīšot
+      - id: third person, singular and plural
+        values:
+          - "**vēžot**"
+          - vēzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot vēzis
+          - esot vēzuši
+          - esot vēzusi
+          - esot vēzušas
+      - id: perfect future
+        values:
+          - būšot vēzis
+          - būšot vēzuši
+          - būšot vēzusi
+          - būšot vēzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vēztu
+          - vēztu
+          - vēztu
+          - vēztu
+      - id: past
+        values:
+          - būtu vēzis
+          - būtu vēzuši
+          - būtu vēzusi
+          - būtu vēzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāvēž**"
+      - id: past
+        values:
+          - "bija **jāvēž**"
+      - id: future
+        values:
+          - "būs **jāvēž**"
+      - id: reported
+        values:
+          - "esot **jāvēž**"
+      - id: conditional
+        values:
+          - "būtu **jāvēž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**vēžošs**"
+          - "**vēžoši**"
+          - "**vēžoša**"
+          - "**vēžošas**"
+      - id: partly declinable
+        values:
+          - vēzdams
+          - vēzdami
+          - vēzdama
+          - vēzdamas
+      - id: indeclinable -ot
+        values:
+          - "**vēžot**"
+          - "**vēžot**"
+          - "**vēžot**"
+          - "**vēžot**"
+      - id: indeclinable -am
+        values:
+          - "**vēžam**"
+          - "**vēžam**"
+          - "**vēžam**"
+          - "**vēžam**"
+      - id: past active
+        values:
+          - vēzis
+          - vēzuši
+          - vēzusi
+          - vēzušas
+      - id: present passive
+        values:
+          - "**vēžams**"
+          - "**vēžami**"
+          - "**vēžama**"
+          - "**vēžamas**"
+      - id: past passive
+        values:
+          - vēzts
+          - vēzti
+          - vēzta
+          - vēztas

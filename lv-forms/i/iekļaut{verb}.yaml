@@ -1,0 +1,244 @@
+entry: iekļaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iekļauju**"
+          - "**iekļāvu**"
+          - iekļaušu
+      - id: second person singular
+        values:
+          - "**iekļauj**"
+          - "**iekļāvi**"
+          - iekļausi
+      - id: third person singular
+        values:
+          - "**iekļauj**"
+          - "**iekļāva**"
+          - iekļaus
+      - id: first person plural
+        values:
+          - "**iekļaujam**"
+          - "**iekļāvām**"
+          - iekļausim
+      - id: second person plural
+        values:
+          - "**iekļaujat**"
+          - "**iekļāvāt**"
+          - "iekļausiet, iekļausit"
+      - id: third person plural
+        values:
+          - "**iekļauj**"
+          - "**iekļāva**"
+          - iekļaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iekļāvis**"
+          - "esmu **iekļāvusi**"
+          - "biju **iekļāvis**"
+          - "biju **iekļāvusi**"
+          - "būšu **iekļāvis**"
+          - "būšu **iekļāvusi**"
+      - id: second person singular
+        values:
+          - "esi **iekļāvis**"
+          - "esi **iekļāvusi**"
+          - "biji **iekļāvis**"
+          - "biji **iekļāvusi**"
+          - "būsi **iekļāvis**"
+          - "būsi **iekļāvusi**"
+      - id: third person singular
+        values:
+          - "ir **iekļāvis**"
+          - "ir **iekļāvusi**"
+          - "bija **iekļāvis**"
+          - "bija **iekļāvusi**"
+          - "būs **iekļāvis**"
+          - "būs **iekļāvusi**"
+      - id: first person plural
+        values:
+          - "esam **iekļāvuši**"
+          - "esam **iekļāvušas**"
+          - "bijām **iekļāvuši**"
+          - "bijām **iekļāvušas**"
+          - "būsim **iekļāvuši**"
+          - "būsim **iekļāvušas**"
+      - id: second person plural
+        values:
+          - "esat **iekļāvuši**"
+          - "esat **iekļāvušas**"
+          - "bijāt **iekļāvuši**"
+          - "bijāt **iekļāvušas**"
+          - "būsiet **iekļāvuši**, būsit **iekļāvuši**"
+          - "būsiet **iekļāvušas**, būsit **iekļāvušas**"
+      - id: third person plural
+        values:
+          - "ir **iekļāvuši**"
+          - "ir **iekļāvušas**"
+          - "bija **iekļāvuši**"
+          - "bija **iekļāvušas**"
+          - "būs **iekļāvuši**"
+          - "būs **iekļāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iekļauj**"
+      - id: first person plural
+        values:
+          - iekļausim
+      - id: second person plural
+        values:
+          - "**iekļaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iekļauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iekļaujot**"
+          - iekļaušot
+      - id: second person, singular and plural
+        values:
+          - "**iekļaujot**"
+          - iekļaušot
+      - id: third person, singular and plural
+        values:
+          - "**iekļaujot**"
+          - iekļaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iekļāvis**"
+          - "esot **iekļāvuši**"
+          - "esot **iekļāvusi**"
+          - "esot **iekļāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **iekļāvis**"
+          - "būšot **iekļāvuši**"
+          - "būšot **iekļāvusi**"
+          - "būšot **iekļāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iekļautu
+          - iekļautu
+          - iekļautu
+          - iekļautu
+      - id: past
+        values:
+          - "būtu **iekļāvis**"
+          - "būtu **iekļāvuši**"
+          - "būtu **iekļāvusi**"
+          - "būtu **iekļāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiekļauj**"
+      - id: past
+        values:
+          - "bija **jāiekļauj**"
+      - id: future
+        values:
+          - "būs **jāiekļauj**"
+      - id: reported
+        values:
+          - "esot **jāiekļauj**"
+      - id: conditional
+        values:
+          - "būtu **jāiekļauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iekļaujošs**"
+          - "**iekļaujoši**"
+          - "**iekļaujoša**"
+          - "**iekļaujošas**"
+      - id: partly declinable
+        values:
+          - iekļaudams
+          - iekļaudami
+          - iekļaudama
+          - iekļaudamas
+      - id: indeclinable -ot
+        values:
+          - "**iekļaujot**"
+          - "**iekļaujot**"
+          - "**iekļaujot**"
+          - "**iekļaujot**"
+      - id: indeclinable -am
+        values:
+          - "**iekļaujam**"
+          - "**iekļaujam**"
+          - "**iekļaujam**"
+          - "**iekļaujam**"
+      - id: past active
+        values:
+          - "**iekļāvis**"
+          - "**iekļāvuši**"
+          - "**iekļāvusi**"
+          - "**iekļāvušas**"
+      - id: present passive
+        values:
+          - "**iekļaujams**"
+          - "**iekļaujami**"
+          - "**iekļaujama**"
+          - "**iekļaujamas**"
+      - id: past passive
+        values:
+          - iekļauts
+          - iekļauti
+          - iekļauta
+          - iekļautas

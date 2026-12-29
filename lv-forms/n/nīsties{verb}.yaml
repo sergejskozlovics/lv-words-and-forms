@@ -1,0 +1,244 @@
+entry: nīsties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nīstos
+          - "**nīdos**"
+          - "**nīdīšos**"
+      - id: second person singular
+        values:
+          - nīsties
+          - "**nīdies**"
+          - "**nīdīsies**"
+      - id: third person singular
+        values:
+          - nīstas
+          - "**nīdās**"
+          - "**nīdīsies**"
+      - id: first person plural
+        values:
+          - nīstamies
+          - "**nīdāmies**"
+          - "**nīdīsimies**"
+      - id: second person plural
+        values:
+          - nīstaties
+          - "**nīdāties**"
+          - "**nīdīsieties**, **nīdīsities**"
+      - id: third person plural
+        values:
+          - nīstas
+          - "**nīdās**"
+          - "**nīdīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nīdies**"
+          - "esmu **nīdusies**"
+          - "biju **nīdies**"
+          - "biju **nīdusies**"
+          - "būšu **nīdies**"
+          - "būšu **nīdusies**"
+      - id: second person singular
+        values:
+          - "esi **nīdies**"
+          - "esi **nīdusies**"
+          - "biji **nīdies**"
+          - "biji **nīdusies**"
+          - "būsi **nīdies**"
+          - "būsi **nīdusies**"
+      - id: third person singular
+        values:
+          - "ir **nīdies**"
+          - "ir **nīdusies**"
+          - "bija **nīdies**"
+          - "bija **nīdusies**"
+          - "būs **nīdies**"
+          - "būs **nīdusies**"
+      - id: first person plural
+        values:
+          - "esam **nīdušies**"
+          - "esam **nīdušās**"
+          - "bijām **nīdušies**"
+          - "bijām **nīdušās**"
+          - "būsim **nīdušies**"
+          - "būsim **nīdušās**"
+      - id: second person plural
+        values:
+          - "esat **nīdušies**"
+          - "esat **nīdušās**"
+          - "bijāt **nīdušies**"
+          - "bijāt **nīdušās**"
+          - "būsiet **nīdušies**, būsit **nīdušies**"
+          - "būsiet **nīdušās**, būsit **nīdušās**"
+      - id: third person plural
+        values:
+          - "ir **nīdušies**"
+          - "ir **nīdušās**"
+          - "bija **nīdušies**"
+          - "bija **nīdušās**"
+          - "būs **nīdušies**"
+          - "būs **nīdušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nīsties
+      - id: first person plural
+        values:
+          - "**nīdīsimies**, nīstamies"
+      - id: second person plural
+        values:
+          - nīstieties
+      - id: third person, singular and plural
+        values:
+          - lai nīstas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nīstoties
+          - "**nīdīšoties**"
+      - id: second person, singular and plural
+        values:
+          - nīstoties
+          - "**nīdīšoties**"
+      - id: third person, singular and plural
+        values:
+          - nīstoties
+          - "**nīdīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nīdies**"
+          - "esot **nīdušies**"
+          - "esot **nīdusies**"
+          - "esot **nīdušās**"
+      - id: perfect future
+        values:
+          - "būšot **nīdies**"
+          - "būšot **nīdušies**"
+          - "būšot **nīdusies**"
+          - "būšot **nīdušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nīstos
+          - nīstos
+          - nīstos
+          - nīstos
+      - id: past
+        values:
+          - "būtu **nīdies**"
+          - "būtu **nīdušies**"
+          - "būtu **nīdusies**"
+          - "būtu **nīdušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānīstas
+      - id: past
+        values:
+          - bija jānīstas
+      - id: future
+        values:
+          - būs jānīstas
+      - id: reported
+        values:
+          - esot jānīstas
+      - id: conditional
+        values:
+          - būtu jānīstas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nīstošies
+          - nīstošies
+          - nīstošās
+          - nīstošās
+      - id: partly declinable
+        values:
+          - "**nīzdamies**"
+          - "**nīzdamies**"
+          - "**nīzdamās**"
+          - "**nīzdamās**"
+      - id: indeclinable -ot
+        values:
+          - nīstoties
+          - nīstoties
+          - nīstoties
+          - nīstoties
+      - id: indeclinable -am
+        values:
+          - nīstamies
+          - nīstamies
+          - nīstamies
+          - nīstamies
+      - id: past active
+        values:
+          - "**nīdies**"
+          - "**nīdušies**"
+          - "**nīdusies**"
+          - "**nīdušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

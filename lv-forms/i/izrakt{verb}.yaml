@@ -1,0 +1,244 @@
+entry: izrakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izroku**"
+          - izraku
+          - izrakšu
+      - id: second person singular
+        values:
+          - "**izroc**"
+          - izraki
+          - izraksi
+      - id: third person singular
+        values:
+          - "**izrok**"
+          - izraka
+          - izraks
+      - id: first person plural
+        values:
+          - "**izrokam**"
+          - izrakām
+          - izraksim
+      - id: second person plural
+        values:
+          - "**izrokat**"
+          - izrakāt
+          - "izraksiet, izraksit"
+      - id: third person plural
+        values:
+          - "**izrok**"
+          - izraka
+          - izraks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izracis**"
+          - esmu izrakusi
+          - "biju **izracis**"
+          - biju izrakusi
+          - "būšu **izracis**"
+          - būšu izrakusi
+      - id: second person singular
+        values:
+          - "esi **izracis**"
+          - esi izrakusi
+          - "biji **izracis**"
+          - biji izrakusi
+          - "būsi **izracis**"
+          - būsi izrakusi
+      - id: third person singular
+        values:
+          - "ir **izracis**"
+          - ir izrakusi
+          - "bija **izracis**"
+          - bija izrakusi
+          - "būs **izracis**"
+          - būs izrakusi
+      - id: first person plural
+        values:
+          - esam izrakuši
+          - esam izrakušas
+          - bijām izrakuši
+          - bijām izrakušas
+          - būsim izrakuši
+          - būsim izrakušas
+      - id: second person plural
+        values:
+          - esat izrakuši
+          - esat izrakušas
+          - bijāt izrakuši
+          - bijāt izrakušas
+          - "būsiet izrakuši, būsit izrakuši"
+          - "būsiet izrakušas, būsit izrakušas"
+      - id: third person plural
+        values:
+          - ir izrakuši
+          - ir izrakušas
+          - bija izrakuši
+          - bija izrakušas
+          - būs izrakuši
+          - būs izrakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izroc**"
+      - id: first person plural
+        values:
+          - izraksim
+      - id: second person plural
+        values:
+          - "**izrociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izrok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izrokot**"
+          - izrakšot
+      - id: second person, singular and plural
+        values:
+          - "**izrokot**"
+          - izrakšot
+      - id: third person, singular and plural
+        values:
+          - "**izrokot**"
+          - izrakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izracis**"
+          - esot izrakuši
+          - esot izrakusi
+          - esot izrakušas
+      - id: perfect future
+        values:
+          - "būšot **izracis**"
+          - būšot izrakuši
+          - būšot izrakusi
+          - būšot izrakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izraktu
+          - izraktu
+          - izraktu
+          - izraktu
+      - id: past
+        values:
+          - "būtu **izracis**"
+          - būtu izrakuši
+          - būtu izrakusi
+          - būtu izrakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizrok**"
+      - id: past
+        values:
+          - "bija **jāizrok**"
+      - id: future
+        values:
+          - "būs **jāizrok**"
+      - id: reported
+        values:
+          - "esot **jāizrok**"
+      - id: conditional
+        values:
+          - "būtu **jāizrok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izrokošs**"
+          - "**izrokoši**"
+          - "**izrokoša**"
+          - "**izrokošas**"
+      - id: partly declinable
+        values:
+          - izrakdams
+          - izrakdami
+          - izrakdama
+          - izrakdamas
+      - id: indeclinable -ot
+        values:
+          - "**izrokot**"
+          - "**izrokot**"
+          - "**izrokot**"
+          - "**izrokot**"
+      - id: indeclinable -am
+        values:
+          - "**izrokam**"
+          - "**izrokam**"
+          - "**izrokam**"
+          - "**izrokam**"
+      - id: past active
+        values:
+          - "**izracis**"
+          - izrakuši
+          - izrakusi
+          - izrakušas
+      - id: present passive
+        values:
+          - "**izrokams**"
+          - "**izrokami**"
+          - "**izrokama**"
+          - "**izrokamas**"
+      - id: past passive
+        values:
+          - izrakts
+          - izrakti
+          - izrakta
+          - izraktas

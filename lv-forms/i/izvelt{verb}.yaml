@@ -1,0 +1,244 @@
+entry: izvelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izveļu**"
+          - "**izvēlu**"
+          - izvelšu
+      - id: second person singular
+        values:
+          - izvel
+          - "**izvēli**"
+          - izvelsi
+      - id: third person singular
+        values:
+          - "**izveļ**"
+          - "**izvēla**"
+          - izvels
+      - id: first person plural
+        values:
+          - "**izveļam**"
+          - "**izvēlām**"
+          - izvelsim
+      - id: second person plural
+        values:
+          - "**izveļat**"
+          - "**izvēlāt**"
+          - "izvelsiet, izvelsit"
+      - id: third person plural
+        values:
+          - "**izveļ**"
+          - "**izvēla**"
+          - izvels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izvēlis**"
+          - "esmu **izvēlusi**"
+          - "biju **izvēlis**"
+          - "biju **izvēlusi**"
+          - "būšu **izvēlis**"
+          - "būšu **izvēlusi**"
+      - id: second person singular
+        values:
+          - "esi **izvēlis**"
+          - "esi **izvēlusi**"
+          - "biji **izvēlis**"
+          - "biji **izvēlusi**"
+          - "būsi **izvēlis**"
+          - "būsi **izvēlusi**"
+      - id: third person singular
+        values:
+          - "ir **izvēlis**"
+          - "ir **izvēlusi**"
+          - "bija **izvēlis**"
+          - "bija **izvēlusi**"
+          - "būs **izvēlis**"
+          - "būs **izvēlusi**"
+      - id: first person plural
+        values:
+          - "esam **izvēluši**"
+          - "esam **izvēlušas**"
+          - "bijām **izvēluši**"
+          - "bijām **izvēlušas**"
+          - "būsim **izvēluši**"
+          - "būsim **izvēlušas**"
+      - id: second person plural
+        values:
+          - "esat **izvēluši**"
+          - "esat **izvēlušas**"
+          - "bijāt **izvēluši**"
+          - "bijāt **izvēlušas**"
+          - "būsiet **izvēluši**, būsit **izvēluši**"
+          - "būsiet **izvēlušas**, būsit **izvēlušas**"
+      - id: third person plural
+        values:
+          - "ir **izvēluši**"
+          - "ir **izvēlušas**"
+          - "bija **izvēluši**"
+          - "bija **izvēlušas**"
+          - "būs **izvēluši**"
+          - "būs **izvēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izvel
+      - id: first person plural
+        values:
+          - izvelsim
+      - id: second person plural
+        values:
+          - izveliet
+      - id: third person, singular and plural
+        values:
+          - "lai **izveļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izveļot**"
+          - izvelšot
+      - id: second person, singular and plural
+        values:
+          - "**izveļot**"
+          - izvelšot
+      - id: third person, singular and plural
+        values:
+          - "**izveļot**"
+          - izvelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izvēlis**"
+          - "esot **izvēluši**"
+          - "esot **izvēlusi**"
+          - "esot **izvēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **izvēlis**"
+          - "būšot **izvēluši**"
+          - "būšot **izvēlusi**"
+          - "būšot **izvēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izveltu
+          - izveltu
+          - izveltu
+          - izveltu
+      - id: past
+        values:
+          - "būtu **izvēlis**"
+          - "būtu **izvēluši**"
+          - "būtu **izvēlusi**"
+          - "būtu **izvēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizveļ**"
+      - id: past
+        values:
+          - "bija **jāizveļ**"
+      - id: future
+        values:
+          - "būs **jāizveļ**"
+      - id: reported
+        values:
+          - "esot **jāizveļ**"
+      - id: conditional
+        values:
+          - "būtu **jāizveļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izveļošs**"
+          - "**izveļoši**"
+          - "**izveļoša**"
+          - "**izveļošas**"
+      - id: partly declinable
+        values:
+          - izveldams
+          - izveldami
+          - izveldama
+          - izveldamas
+      - id: indeclinable -ot
+        values:
+          - "**izveļot**"
+          - "**izveļot**"
+          - "**izveļot**"
+          - "**izveļot**"
+      - id: indeclinable -am
+        values:
+          - "**izveļam**"
+          - "**izveļam**"
+          - "**izveļam**"
+          - "**izveļam**"
+      - id: past active
+        values:
+          - "**izvēlis**"
+          - "**izvēluši**"
+          - "**izvēlusi**"
+          - "**izvēlušas**"
+      - id: present passive
+        values:
+          - "**izveļams**"
+          - "**izveļami**"
+          - "**izveļama**"
+          - "**izveļamas**"
+      - id: past passive
+        values:
+          - izvelts
+          - izvelti
+          - izvelta
+          - izveltas

@@ -1,0 +1,244 @@
+entry: spiegt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**spiedzu**"
+          - "**spiedzu**"
+          - spiegšu
+      - id: second person singular
+        values:
+          - "**spiedz**"
+          - "**spiedzi**"
+          - spiegsi
+      - id: third person singular
+        values:
+          - "**spiedz**"
+          - "**spiedza**"
+          - spiegs
+      - id: first person plural
+        values:
+          - "**spiedzam**"
+          - "**spiedzām**"
+          - spiegsim
+      - id: second person plural
+        values:
+          - "**spiedzat**"
+          - "**spiedzāt**"
+          - "spiegsiet, spiegsit"
+      - id: third person plural
+        values:
+          - "**spiedz**"
+          - "**spiedza**"
+          - spiegs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **spiedzis**"
+          - esmu spiegusi
+          - "biju **spiedzis**"
+          - biju spiegusi
+          - "būšu **spiedzis**"
+          - būšu spiegusi
+      - id: second person singular
+        values:
+          - "esi **spiedzis**"
+          - esi spiegusi
+          - "biji **spiedzis**"
+          - biji spiegusi
+          - "būsi **spiedzis**"
+          - būsi spiegusi
+      - id: third person singular
+        values:
+          - "ir **spiedzis**"
+          - ir spiegusi
+          - "bija **spiedzis**"
+          - bija spiegusi
+          - "būs **spiedzis**"
+          - būs spiegusi
+      - id: first person plural
+        values:
+          - esam spieguši
+          - esam spiegušas
+          - bijām spieguši
+          - bijām spiegušas
+          - būsim spieguši
+          - būsim spiegušas
+      - id: second person plural
+        values:
+          - esat spieguši
+          - esat spiegušas
+          - bijāt spieguši
+          - bijāt spiegušas
+          - "būsiet spieguši, būsit spieguši"
+          - "būsiet spiegušas, būsit spiegušas"
+      - id: third person plural
+        values:
+          - ir spieguši
+          - ir spiegušas
+          - bija spieguši
+          - bija spiegušas
+          - būs spieguši
+          - būs spiegušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**spiedz**"
+      - id: first person plural
+        values:
+          - spiegsim
+      - id: second person plural
+        values:
+          - "**spiedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **spiedz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**spiedzot**"
+          - spiegšot
+      - id: second person, singular and plural
+        values:
+          - "**spiedzot**"
+          - spiegšot
+      - id: third person, singular and plural
+        values:
+          - "**spiedzot**"
+          - spiegšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **spiedzis**"
+          - esot spieguši
+          - esot spiegusi
+          - esot spiegušas
+      - id: perfect future
+        values:
+          - "būšot **spiedzis**"
+          - būšot spieguši
+          - būšot spiegusi
+          - būšot spiegušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spiegtu
+          - spiegtu
+          - spiegtu
+          - spiegtu
+      - id: past
+        values:
+          - "būtu **spiedzis**"
+          - būtu spieguši
+          - būtu spiegusi
+          - būtu spiegušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāspiedz**"
+      - id: past
+        values:
+          - "bija **jāspiedz**"
+      - id: future
+        values:
+          - "būs **jāspiedz**"
+      - id: reported
+        values:
+          - "esot **jāspiedz**"
+      - id: conditional
+        values:
+          - "būtu **jāspiedz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**spiedzošs**"
+          - "**spiedzoši**"
+          - "**spiedzoša**"
+          - "**spiedzošas**"
+      - id: partly declinable
+        values:
+          - spiegdams
+          - spiegdami
+          - spiegdama
+          - spiegdamas
+      - id: indeclinable -ot
+        values:
+          - "**spiedzot**"
+          - "**spiedzot**"
+          - "**spiedzot**"
+          - "**spiedzot**"
+      - id: indeclinable -am
+        values:
+          - "**spiedzam**"
+          - "**spiedzam**"
+          - "**spiedzam**"
+          - "**spiedzam**"
+      - id: past active
+        values:
+          - "**spiedzis**"
+          - spieguši
+          - spiegusi
+          - spiegušas
+      - id: present passive
+        values:
+          - "**spiedzams**"
+          - "**spiedzami**"
+          - "**spiedzama**"
+          - "**spiedzamas**"
+      - id: past passive
+        values:
+          - spiegts
+          - spiegti
+          - spiegta
+          - spiegtas

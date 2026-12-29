@@ -1,0 +1,244 @@
+entry: atzīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atzīstu
+          - "**atzinu**"
+          - atzīšu
+      - id: second person singular
+        values:
+          - atzīsti
+          - "**atzini**"
+          - atzīsi
+      - id: third person singular
+        values:
+          - atzīst
+          - "**atzina**"
+          - atzīs
+      - id: first person plural
+        values:
+          - atzīstam
+          - "**atzinām**"
+          - atzīsim
+      - id: second person plural
+        values:
+          - atzīstat
+          - "**atzināt**"
+          - "atzīsiet, atzīsit"
+      - id: third person plural
+        values:
+          - atzīst
+          - "**atzina**"
+          - atzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atzinis**"
+          - "esmu **atzinusi**"
+          - "biju **atzinis**"
+          - "biju **atzinusi**"
+          - "būšu **atzinis**"
+          - "būšu **atzinusi**"
+      - id: second person singular
+        values:
+          - "esi **atzinis**"
+          - "esi **atzinusi**"
+          - "biji **atzinis**"
+          - "biji **atzinusi**"
+          - "būsi **atzinis**"
+          - "būsi **atzinusi**"
+      - id: third person singular
+        values:
+          - "ir **atzinis**"
+          - "ir **atzinusi**"
+          - "bija **atzinis**"
+          - "bija **atzinusi**"
+          - "būs **atzinis**"
+          - "būs **atzinusi**"
+      - id: first person plural
+        values:
+          - "esam **atzinuši**"
+          - "esam **atzinušas**"
+          - "bijām **atzinuši**"
+          - "bijām **atzinušas**"
+          - "būsim **atzinuši**"
+          - "būsim **atzinušas**"
+      - id: second person plural
+        values:
+          - "esat **atzinuši**"
+          - "esat **atzinušas**"
+          - "bijāt **atzinuši**"
+          - "bijāt **atzinušas**"
+          - "būsiet **atzinuši**, būsit **atzinuši**"
+          - "būsiet **atzinušas**, būsit **atzinušas**"
+      - id: third person plural
+        values:
+          - "ir **atzinuši**"
+          - "ir **atzinušas**"
+          - "bija **atzinuši**"
+          - "bija **atzinušas**"
+          - "būs **atzinuši**"
+          - "būs **atzinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atzīsti
+      - id: first person plural
+        values:
+          - atzīsim
+      - id: second person plural
+        values:
+          - atzīstiet
+      - id: third person, singular and plural
+        values:
+          - lai atzīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atzīstot
+          - atzīšot
+      - id: second person, singular and plural
+        values:
+          - atzīstot
+          - atzīšot
+      - id: third person, singular and plural
+        values:
+          - atzīstot
+          - atzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atzinis**"
+          - "esot **atzinuši**"
+          - "esot **atzinusi**"
+          - "esot **atzinušas**"
+      - id: perfect future
+        values:
+          - "būšot **atzinis**"
+          - "būšot **atzinuši**"
+          - "būšot **atzinusi**"
+          - "būšot **atzinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atzītu
+          - atzītu
+          - atzītu
+          - atzītu
+      - id: past
+        values:
+          - "būtu **atzinis**"
+          - "būtu **atzinuši**"
+          - "būtu **atzinusi**"
+          - "būtu **atzinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatzīst
+      - id: past
+        values:
+          - bija jāatzīst
+      - id: future
+        values:
+          - būs jāatzīst
+      - id: reported
+        values:
+          - esot jāatzīst
+      - id: conditional
+        values:
+          - būtu jāatzīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atzīstošs
+          - atzīstoši
+          - atzīstoša
+          - atzīstošas
+      - id: partly declinable
+        values:
+          - atzīdams
+          - atzīdami
+          - atzīdama
+          - atzīdamas
+      - id: indeclinable -ot
+        values:
+          - atzīstot
+          - atzīstot
+          - atzīstot
+          - atzīstot
+      - id: indeclinable -am
+        values:
+          - atzīstam
+          - atzīstam
+          - atzīstam
+          - atzīstam
+      - id: past active
+        values:
+          - "**atzinis**"
+          - "**atzinuši**"
+          - "**atzinusi**"
+          - "**atzinušas**"
+      - id: present passive
+        values:
+          - atzīstams
+          - atzīstami
+          - atzīstama
+          - atzīstamas
+      - id: past passive
+        values:
+          - atzīts
+          - atzīti
+          - atzīta
+          - atzītas

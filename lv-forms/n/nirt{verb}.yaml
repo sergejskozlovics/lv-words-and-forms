@@ -1,0 +1,244 @@
+entry: nirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nirstu
+          - niru
+          - niršu
+      - id: second person singular
+        values:
+          - nirsti
+          - niri
+          - nirsi
+      - id: third person singular
+        values:
+          - nirst
+          - nira
+          - nirs
+      - id: first person plural
+        values:
+          - nirstam
+          - nirām
+          - nirsim
+      - id: second person plural
+        values:
+          - nirstat
+          - nirāt
+          - "nirsiet, nirsit"
+      - id: third person plural
+        values:
+          - nirst
+          - nira
+          - nirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu niris
+          - esmu nirusi
+          - biju niris
+          - biju nirusi
+          - būšu niris
+          - būšu nirusi
+      - id: second person singular
+        values:
+          - esi niris
+          - esi nirusi
+          - biji niris
+          - biji nirusi
+          - būsi niris
+          - būsi nirusi
+      - id: third person singular
+        values:
+          - ir niris
+          - ir nirusi
+          - bija niris
+          - bija nirusi
+          - būs niris
+          - būs nirusi
+      - id: first person plural
+        values:
+          - esam niruši
+          - esam nirušas
+          - bijām niruši
+          - bijām nirušas
+          - būsim niruši
+          - būsim nirušas
+      - id: second person plural
+        values:
+          - esat niruši
+          - esat nirušas
+          - bijāt niruši
+          - bijāt nirušas
+          - "būsiet niruši, būsit niruši"
+          - "būsiet nirušas, būsit nirušas"
+      - id: third person plural
+        values:
+          - ir niruši
+          - ir nirušas
+          - bija niruši
+          - bija nirušas
+          - būs niruši
+          - būs nirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nirsti
+      - id: first person plural
+        values:
+          - nirsim
+      - id: second person plural
+        values:
+          - nirstiet
+      - id: third person, singular and plural
+        values:
+          - lai nirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nirstot
+          - niršot
+      - id: second person, singular and plural
+        values:
+          - nirstot
+          - niršot
+      - id: third person, singular and plural
+        values:
+          - nirstot
+          - niršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot niris
+          - esot niruši
+          - esot nirusi
+          - esot nirušas
+      - id: perfect future
+        values:
+          - būšot niris
+          - būšot niruši
+          - būšot nirusi
+          - būšot nirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nirtu
+          - nirtu
+          - nirtu
+          - nirtu
+      - id: past
+        values:
+          - būtu niris
+          - būtu niruši
+          - būtu nirusi
+          - būtu nirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānirst
+      - id: past
+        values:
+          - bija jānirst
+      - id: future
+        values:
+          - būs jānirst
+      - id: reported
+        values:
+          - esot jānirst
+      - id: conditional
+        values:
+          - būtu jānirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nirstošs
+          - nirstoši
+          - nirstoša
+          - nirstošas
+      - id: partly declinable
+        values:
+          - nirdams
+          - nirdami
+          - nirdama
+          - nirdamas
+      - id: indeclinable -ot
+        values:
+          - nirstot
+          - nirstot
+          - nirstot
+          - nirstot
+      - id: indeclinable -am
+        values:
+          - nirstam
+          - nirstam
+          - nirstam
+          - nirstam
+      - id: past active
+        values:
+          - niris
+          - niruši
+          - nirusi
+          - nirušas
+      - id: present passive
+        values:
+          - nirstams
+          - nirstami
+          - nirstama
+          - nirstamas
+      - id: past passive
+        values:
+          - nirts
+          - nirti
+          - nirta
+          - nirtas

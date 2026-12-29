@@ -1,0 +1,244 @@
+entry: iecirst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iecērtu**"
+          - "**iecirtu**"
+          - "**iecirtīšu**"
+      - id: second person singular
+        values:
+          - "**iecērt**"
+          - "**iecirti**"
+          - "**iecirtīsi**"
+      - id: third person singular
+        values:
+          - "**iecērt**"
+          - "**iecirta**"
+          - "**iecirtīs**"
+      - id: first person plural
+        values:
+          - "**iecērtam**"
+          - "**iecirtām**"
+          - "**iecirtīsim**"
+      - id: second person plural
+        values:
+          - "**iecērtat**"
+          - "**iecirtāt**"
+          - "**iecirtīsiet**, **iecirtīsit**"
+      - id: third person plural
+        values:
+          - "**iecērt**"
+          - "**iecirta**"
+          - "**iecirtīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iecirtis**"
+          - "esmu **iecirtusi**"
+          - "biju **iecirtis**"
+          - "biju **iecirtusi**"
+          - "būšu **iecirtis**"
+          - "būšu **iecirtusi**"
+      - id: second person singular
+        values:
+          - "esi **iecirtis**"
+          - "esi **iecirtusi**"
+          - "biji **iecirtis**"
+          - "biji **iecirtusi**"
+          - "būsi **iecirtis**"
+          - "būsi **iecirtusi**"
+      - id: third person singular
+        values:
+          - "ir **iecirtis**"
+          - "ir **iecirtusi**"
+          - "bija **iecirtis**"
+          - "bija **iecirtusi**"
+          - "būs **iecirtis**"
+          - "būs **iecirtusi**"
+      - id: first person plural
+        values:
+          - "esam **iecirtuši**"
+          - "esam **iecirtušas**"
+          - "bijām **iecirtuši**"
+          - "bijām **iecirtušas**"
+          - "būsim **iecirtuši**"
+          - "būsim **iecirtušas**"
+      - id: second person plural
+        values:
+          - "esat **iecirtuši**"
+          - "esat **iecirtušas**"
+          - "bijāt **iecirtuši**"
+          - "bijāt **iecirtušas**"
+          - "būsiet **iecirtuši**, būsit **iecirtuši**"
+          - "būsiet **iecirtušas**, būsit **iecirtušas**"
+      - id: third person plural
+        values:
+          - "ir **iecirtuši**"
+          - "ir **iecirtušas**"
+          - "bija **iecirtuši**"
+          - "bija **iecirtušas**"
+          - "būs **iecirtuši**"
+          - "būs **iecirtušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iecērt**"
+      - id: first person plural
+        values:
+          - "**iecirtīsim**"
+      - id: second person plural
+        values:
+          - "**iecērtiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iecērt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iecērtot**"
+          - "**iecirtīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**iecērtot**"
+          - "**iecirtīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**iecērtot**"
+          - "**iecirtīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iecirtis**"
+          - "esot **iecirtuši**"
+          - "esot **iecirtusi**"
+          - "esot **iecirtušas**"
+      - id: perfect future
+        values:
+          - "būšot **iecirtis**"
+          - "būšot **iecirtuši**"
+          - "būšot **iecirtusi**"
+          - "būšot **iecirtušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iecirstu
+          - iecirstu
+          - iecirstu
+          - iecirstu
+      - id: past
+        values:
+          - "būtu **iecirtis**"
+          - "būtu **iecirtuši**"
+          - "būtu **iecirtusi**"
+          - "būtu **iecirtušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiecērt**"
+      - id: past
+        values:
+          - "bija **jāiecērt**"
+      - id: future
+        values:
+          - "būs **jāiecērt**"
+      - id: reported
+        values:
+          - "esot **jāiecērt**"
+      - id: conditional
+        values:
+          - "būtu **jāiecērt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iecērtošs**"
+          - "**iecērtoši**"
+          - "**iecērtoša**"
+          - "**iecērtošas**"
+      - id: partly declinable
+        values:
+          - "**iecirzdams**"
+          - "**iecirzdami**"
+          - "**iecirzdama**"
+          - "**iecirzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**iecērtot**"
+          - "**iecērtot**"
+          - "**iecērtot**"
+          - "**iecērtot**"
+      - id: indeclinable -am
+        values:
+          - "**iecērtam**"
+          - "**iecērtam**"
+          - "**iecērtam**"
+          - "**iecērtam**"
+      - id: past active
+        values:
+          - "**iecirtis**"
+          - "**iecirtuši**"
+          - "**iecirtusi**"
+          - "**iecirtušas**"
+      - id: present passive
+        values:
+          - "**iecērtams**"
+          - "**iecērtami**"
+          - "**iecērtama**"
+          - "**iecērtamas**"
+      - id: past passive
+        values:
+          - iecirsts
+          - iecirsti
+          - iecirsta
+          - iecirstas

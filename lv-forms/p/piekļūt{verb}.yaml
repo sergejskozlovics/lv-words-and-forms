@@ -1,0 +1,244 @@
+entry: piekļūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piekļūstu
+          - "**piekļuvu**"
+          - piekļūšu
+      - id: second person singular
+        values:
+          - piekļūsti
+          - "**piekļuvi**"
+          - piekļūsi
+      - id: third person singular
+        values:
+          - piekļūst
+          - "**piekļuva**"
+          - piekļūs
+      - id: first person plural
+        values:
+          - piekļūstam
+          - "**piekļuvām**"
+          - piekļūsim
+      - id: second person plural
+        values:
+          - piekļūstat
+          - "**piekļuvāt**"
+          - "piekļūsiet, piekļūsit"
+      - id: third person plural
+        values:
+          - piekļūst
+          - "**piekļuva**"
+          - piekļūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piekļuvis**"
+          - "esmu **piekļuvusi**"
+          - "biju **piekļuvis**"
+          - "biju **piekļuvusi**"
+          - "būšu **piekļuvis**"
+          - "būšu **piekļuvusi**"
+      - id: second person singular
+        values:
+          - "esi **piekļuvis**"
+          - "esi **piekļuvusi**"
+          - "biji **piekļuvis**"
+          - "biji **piekļuvusi**"
+          - "būsi **piekļuvis**"
+          - "būsi **piekļuvusi**"
+      - id: third person singular
+        values:
+          - "ir **piekļuvis**"
+          - "ir **piekļuvusi**"
+          - "bija **piekļuvis**"
+          - "bija **piekļuvusi**"
+          - "būs **piekļuvis**"
+          - "būs **piekļuvusi**"
+      - id: first person plural
+        values:
+          - "esam **piekļuvuši**"
+          - "esam **piekļuvušas**"
+          - "bijām **piekļuvuši**"
+          - "bijām **piekļuvušas**"
+          - "būsim **piekļuvuši**"
+          - "būsim **piekļuvušas**"
+      - id: second person plural
+        values:
+          - "esat **piekļuvuši**"
+          - "esat **piekļuvušas**"
+          - "bijāt **piekļuvuši**"
+          - "bijāt **piekļuvušas**"
+          - "būsiet **piekļuvuši**, būsit **piekļuvuši**"
+          - "būsiet **piekļuvušas**, būsit **piekļuvušas**"
+      - id: third person plural
+        values:
+          - "ir **piekļuvuši**"
+          - "ir **piekļuvušas**"
+          - "bija **piekļuvuši**"
+          - "bija **piekļuvušas**"
+          - "būs **piekļuvuši**"
+          - "būs **piekļuvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piekļūsti
+      - id: first person plural
+        values:
+          - piekļūsim
+      - id: second person plural
+        values:
+          - piekļūstiet
+      - id: third person, singular and plural
+        values:
+          - lai piekļūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piekļūstot
+          - piekļūšot
+      - id: second person, singular and plural
+        values:
+          - piekļūstot
+          - piekļūšot
+      - id: third person, singular and plural
+        values:
+          - piekļūstot
+          - piekļūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piekļuvis**"
+          - "esot **piekļuvuši**"
+          - "esot **piekļuvusi**"
+          - "esot **piekļuvušas**"
+      - id: perfect future
+        values:
+          - "būšot **piekļuvis**"
+          - "būšot **piekļuvuši**"
+          - "būšot **piekļuvusi**"
+          - "būšot **piekļuvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piekļūtu
+          - piekļūtu
+          - piekļūtu
+          - piekļūtu
+      - id: past
+        values:
+          - "būtu **piekļuvis**"
+          - "būtu **piekļuvuši**"
+          - "būtu **piekļuvusi**"
+          - "būtu **piekļuvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiekļūst
+      - id: past
+        values:
+          - bija jāpiekļūst
+      - id: future
+        values:
+          - būs jāpiekļūst
+      - id: reported
+        values:
+          - esot jāpiekļūst
+      - id: conditional
+        values:
+          - būtu jāpiekļūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piekļūstošs
+          - piekļūstoši
+          - piekļūstoša
+          - piekļūstošas
+      - id: partly declinable
+        values:
+          - piekļūdams
+          - piekļūdami
+          - piekļūdama
+          - piekļūdamas
+      - id: indeclinable -ot
+        values:
+          - piekļūstot
+          - piekļūstot
+          - piekļūstot
+          - piekļūstot
+      - id: indeclinable -am
+        values:
+          - piekļūstam
+          - piekļūstam
+          - piekļūstam
+          - piekļūstam
+      - id: past active
+        values:
+          - "**piekļuvis**"
+          - "**piekļuvuši**"
+          - "**piekļuvusi**"
+          - "**piekļuvušas**"
+      - id: present passive
+        values:
+          - piekļūstams
+          - piekļūstami
+          - piekļūstama
+          - piekļūstamas
+      - id: past passive
+        values:
+          - piekļūts
+          - piekļūti
+          - piekļūta
+          - piekļūtas

@@ -1,0 +1,244 @@
+entry: vilt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**viļu**"
+          - "**vīlu**"
+          - vilšu
+      - id: second person singular
+        values:
+          - vil
+          - "**vīli**"
+          - vilsi
+      - id: third person singular
+        values:
+          - "**viļ**"
+          - "**vīla**"
+          - vils
+      - id: first person plural
+        values:
+          - "**viļam**"
+          - "**vīlām**"
+          - vilsim
+      - id: second person plural
+        values:
+          - "**viļat**"
+          - "**vīlāt**"
+          - "vilsiet, vilsit"
+      - id: third person plural
+        values:
+          - "**viļ**"
+          - "**vīla**"
+          - vils
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vīlis**"
+          - "esmu **vīlusi**"
+          - "biju **vīlis**"
+          - "biju **vīlusi**"
+          - "būšu **vīlis**"
+          - "būšu **vīlusi**"
+      - id: second person singular
+        values:
+          - "esi **vīlis**"
+          - "esi **vīlusi**"
+          - "biji **vīlis**"
+          - "biji **vīlusi**"
+          - "būsi **vīlis**"
+          - "būsi **vīlusi**"
+      - id: third person singular
+        values:
+          - "ir **vīlis**"
+          - "ir **vīlusi**"
+          - "bija **vīlis**"
+          - "bija **vīlusi**"
+          - "būs **vīlis**"
+          - "būs **vīlusi**"
+      - id: first person plural
+        values:
+          - "esam **vīluši**"
+          - "esam **vīlušas**"
+          - "bijām **vīluši**"
+          - "bijām **vīlušas**"
+          - "būsim **vīluši**"
+          - "būsim **vīlušas**"
+      - id: second person plural
+        values:
+          - "esat **vīluši**"
+          - "esat **vīlušas**"
+          - "bijāt **vīluši**"
+          - "bijāt **vīlušas**"
+          - "būsiet **vīluši**, būsit **vīluši**"
+          - "būsiet **vīlušas**, būsit **vīlušas**"
+      - id: third person plural
+        values:
+          - "ir **vīluši**"
+          - "ir **vīlušas**"
+          - "bija **vīluši**"
+          - "bija **vīlušas**"
+          - "būs **vīluši**"
+          - "būs **vīlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vil
+      - id: first person plural
+        values:
+          - vilsim
+      - id: second person plural
+        values:
+          - viliet
+      - id: third person, singular and plural
+        values:
+          - "lai **viļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**viļot**"
+          - vilšot
+      - id: second person, singular and plural
+        values:
+          - "**viļot**"
+          - vilšot
+      - id: third person, singular and plural
+        values:
+          - "**viļot**"
+          - vilšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vīlis**"
+          - "esot **vīluši**"
+          - "esot **vīlusi**"
+          - "esot **vīlušas**"
+      - id: perfect future
+        values:
+          - "būšot **vīlis**"
+          - "būšot **vīluši**"
+          - "būšot **vīlusi**"
+          - "būšot **vīlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - viltu
+          - viltu
+          - viltu
+          - viltu
+      - id: past
+        values:
+          - "būtu **vīlis**"
+          - "būtu **vīluši**"
+          - "būtu **vīlusi**"
+          - "būtu **vīlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāviļ**"
+      - id: past
+        values:
+          - "bija **jāviļ**"
+      - id: future
+        values:
+          - "būs **jāviļ**"
+      - id: reported
+        values:
+          - "esot **jāviļ**"
+      - id: conditional
+        values:
+          - "būtu **jāviļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**viļošs**"
+          - "**viļoši**"
+          - "**viļoša**"
+          - "**viļošas**"
+      - id: partly declinable
+        values:
+          - vildams
+          - vildami
+          - vildama
+          - vildamas
+      - id: indeclinable -ot
+        values:
+          - "**viļot**"
+          - "**viļot**"
+          - "**viļot**"
+          - "**viļot**"
+      - id: indeclinable -am
+        values:
+          - "**viļam**"
+          - "**viļam**"
+          - "**viļam**"
+          - "**viļam**"
+      - id: past active
+        values:
+          - "**vīlis**"
+          - "**vīluši**"
+          - "**vīlusi**"
+          - "**vīlušas**"
+      - id: present passive
+        values:
+          - "**viļams**"
+          - "**viļami**"
+          - "**viļama**"
+          - "**viļamas**"
+      - id: past passive
+        values:
+          - vilts
+          - vilti
+          - vilta
+          - viltas

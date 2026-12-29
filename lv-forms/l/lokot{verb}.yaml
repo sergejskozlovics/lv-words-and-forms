@@ -1,0 +1,244 @@
+entry: lokot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - lokoju
+          - lokoju
+          - lokošu
+      - id: second person singular
+        values:
+          - loko
+          - lokoji
+          - lokosi
+      - id: third person singular
+        values:
+          - loko
+          - lokoja
+          - lokos
+      - id: first person plural
+        values:
+          - lokojam
+          - lokojām
+          - lokosim
+      - id: second person plural
+        values:
+          - lokojat
+          - lokojāt
+          - "lokosiet, lokosit"
+      - id: third person plural
+        values:
+          - loko
+          - lokoja
+          - lokos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu lokojis
+          - esmu lokojusi
+          - biju lokojis
+          - biju lokojusi
+          - būšu lokojis
+          - būšu lokojusi
+      - id: second person singular
+        values:
+          - esi lokojis
+          - esi lokojusi
+          - biji lokojis
+          - biji lokojusi
+          - būsi lokojis
+          - būsi lokojusi
+      - id: third person singular
+        values:
+          - ir lokojis
+          - ir lokojusi
+          - bija lokojis
+          - bija lokojusi
+          - būs lokojis
+          - būs lokojusi
+      - id: first person plural
+        values:
+          - esam lokojuši
+          - esam lokojušas
+          - bijām lokojuši
+          - bijām lokojušas
+          - būsim lokojuši
+          - būsim lokojušas
+      - id: second person plural
+        values:
+          - esat lokojuši
+          - esat lokojušas
+          - bijāt lokojuši
+          - bijāt lokojušas
+          - "būsiet lokojuši, būsit lokojuši"
+          - "būsiet lokojušas, būsit lokojušas"
+      - id: third person plural
+        values:
+          - ir lokojuši
+          - ir lokojušas
+          - bija lokojuši
+          - bija lokojušas
+          - būs lokojuši
+          - būs lokojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - loko
+      - id: first person plural
+        values:
+          - "lokosim, lokojam"
+      - id: second person plural
+        values:
+          - lokojiet
+      - id: third person, singular and plural
+        values:
+          - lai loko
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - lokojot
+          - lokošot
+      - id: second person, singular and plural
+        values:
+          - lokojot
+          - lokošot
+      - id: third person, singular and plural
+        values:
+          - lokojot
+          - lokošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot lokojis
+          - esot lokojuši
+          - esot lokojusi
+          - esot lokojušas
+      - id: perfect future
+        values:
+          - būšot lokojis
+          - būšot lokojuši
+          - būšot lokojusi
+          - būšot lokojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lokotu
+          - lokotu
+          - lokotu
+          - lokotu
+      - id: past
+        values:
+          - būtu lokojis
+          - būtu lokojuši
+          - būtu lokojusi
+          - būtu lokojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāloko
+      - id: past
+        values:
+          - bija jāloko
+      - id: future
+        values:
+          - būs jāloko
+      - id: reported
+        values:
+          - esot jāloko
+      - id: conditional
+        values:
+          - būtu jāloko
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - lokojošs
+          - lokojoši
+          - lokojoša
+          - lokojošas
+      - id: partly declinable
+        values:
+          - lokodams
+          - lokodami
+          - lokodama
+          - lokodamas
+      - id: indeclinable -ot
+        values:
+          - lokojot
+          - lokojot
+          - lokojot
+          - lokojot
+      - id: indeclinable -am
+        values:
+          - lokojam
+          - lokojam
+          - lokojam
+          - lokojam
+      - id: past active
+        values:
+          - lokojis
+          - lokojuši
+          - lokojusi
+          - lokojušas
+      - id: present passive
+        values:
+          - lokojams
+          - lokojami
+          - lokojama
+          - lokojamas
+      - id: past passive
+        values:
+          - lokots
+          - lokoti
+          - lokota
+          - lokotas

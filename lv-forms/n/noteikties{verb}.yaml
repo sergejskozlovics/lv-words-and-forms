@@ -1,0 +1,244 @@
+entry: noteikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noteicos**"
+          - "**noteicos**"
+          - noteikšos
+      - id: second person singular
+        values:
+          - "**noteicies**"
+          - "**noteicies**"
+          - noteiksies
+      - id: third person singular
+        values:
+          - "**noteicas**"
+          - "**noteicās**"
+          - noteiksies
+      - id: first person plural
+        values:
+          - "**noteicamies**"
+          - "**noteicāmies**"
+          - noteiksimies
+      - id: second person plural
+        values:
+          - "**noteicaties**"
+          - "**noteicāties**"
+          - "noteiksieties, noteiksities"
+      - id: third person plural
+        values:
+          - "**noteicas**"
+          - "**noteicās**"
+          - noteiksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noteicies**"
+          - esmu noteikusies
+          - "biju **noteicies**"
+          - biju noteikusies
+          - "būšu **noteicies**"
+          - būšu noteikusies
+      - id: second person singular
+        values:
+          - "esi **noteicies**"
+          - esi noteikusies
+          - "biji **noteicies**"
+          - biji noteikusies
+          - "būsi **noteicies**"
+          - būsi noteikusies
+      - id: third person singular
+        values:
+          - "ir **noteicies**"
+          - ir noteikusies
+          - "bija **noteicies**"
+          - bija noteikusies
+          - "būs **noteicies**"
+          - būs noteikusies
+      - id: first person plural
+        values:
+          - esam noteikušies
+          - esam noteikušās
+          - bijām noteikušies
+          - bijām noteikušās
+          - būsim noteikušies
+          - būsim noteikušās
+      - id: second person plural
+        values:
+          - esat noteikušies
+          - esat noteikušās
+          - bijāt noteikušies
+          - bijāt noteikušās
+          - "būsiet noteikušies, būsit noteikušies"
+          - "būsiet noteikušās, būsit noteikušās"
+      - id: third person plural
+        values:
+          - ir noteikušies
+          - ir noteikušās
+          - bija noteikušies
+          - bija noteikušās
+          - būs noteikušies
+          - būs noteikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noteicies**"
+      - id: first person plural
+        values:
+          - "noteiksimies, **noteicamies**"
+      - id: second person plural
+        values:
+          - "**noteicieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **noteicas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noteicoties**"
+          - noteikšoties
+      - id: second person, singular and plural
+        values:
+          - "**noteicoties**"
+          - noteikšoties
+      - id: third person, singular and plural
+        values:
+          - "**noteicoties**"
+          - noteikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noteicies**"
+          - esot noteikušies
+          - esot noteikusies
+          - esot noteikušās
+      - id: perfect future
+        values:
+          - "būšot **noteicies**"
+          - būšot noteikušies
+          - būšot noteikusies
+          - būšot noteikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noteiktos
+          - noteiktos
+          - noteiktos
+          - noteiktos
+      - id: past
+        values:
+          - "būtu **noteicies**"
+          - būtu noteikušies
+          - būtu noteikusies
+          - būtu noteikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoteicas**"
+      - id: past
+        values:
+          - "bija **jānoteicas**"
+      - id: future
+        values:
+          - "būs **jānoteicas**"
+      - id: reported
+        values:
+          - "esot **jānoteicas**"
+      - id: conditional
+        values:
+          - "būtu **jānoteicas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noteicošies**"
+          - "**noteicošies**"
+          - "**noteicošās**"
+          - "**noteicošās**"
+      - id: partly declinable
+        values:
+          - noteikdamies
+          - noteikdamies
+          - noteikdamās
+          - noteikdamās
+      - id: indeclinable -ot
+        values:
+          - "**noteicoties**"
+          - "**noteicoties**"
+          - "**noteicoties**"
+          - "**noteicoties**"
+      - id: indeclinable -am
+        values:
+          - "**noteicamies**"
+          - "**noteicamies**"
+          - "**noteicamies**"
+          - "**noteicamies**"
+      - id: past active
+        values:
+          - "**noteicies**"
+          - noteikušies
+          - noteikusies
+          - noteikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

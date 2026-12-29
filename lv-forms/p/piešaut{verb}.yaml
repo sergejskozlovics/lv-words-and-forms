@@ -1,0 +1,244 @@
+entry: piešaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piešauju**"
+          - "**piešāvu**"
+          - piešaušu
+      - id: second person singular
+        values:
+          - "**piešauj**"
+          - "**piešāvi**"
+          - piešausi
+      - id: third person singular
+        values:
+          - "**piešauj**"
+          - "**piešāva**"
+          - piešaus
+      - id: first person plural
+        values:
+          - "**piešaujam**"
+          - "**piešāvām**"
+          - piešausim
+      - id: second person plural
+        values:
+          - "**piešaujat**"
+          - "**piešāvāt**"
+          - "piešausiet, piešausit"
+      - id: third person plural
+        values:
+          - "**piešauj**"
+          - "**piešāva**"
+          - piešaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piešāvis**"
+          - "esmu **piešāvusi**"
+          - "biju **piešāvis**"
+          - "biju **piešāvusi**"
+          - "būšu **piešāvis**"
+          - "būšu **piešāvusi**"
+      - id: second person singular
+        values:
+          - "esi **piešāvis**"
+          - "esi **piešāvusi**"
+          - "biji **piešāvis**"
+          - "biji **piešāvusi**"
+          - "būsi **piešāvis**"
+          - "būsi **piešāvusi**"
+      - id: third person singular
+        values:
+          - "ir **piešāvis**"
+          - "ir **piešāvusi**"
+          - "bija **piešāvis**"
+          - "bija **piešāvusi**"
+          - "būs **piešāvis**"
+          - "būs **piešāvusi**"
+      - id: first person plural
+        values:
+          - "esam **piešāvuši**"
+          - "esam **piešāvušas**"
+          - "bijām **piešāvuši**"
+          - "bijām **piešāvušas**"
+          - "būsim **piešāvuši**"
+          - "būsim **piešāvušas**"
+      - id: second person plural
+        values:
+          - "esat **piešāvuši**"
+          - "esat **piešāvušas**"
+          - "bijāt **piešāvuši**"
+          - "bijāt **piešāvušas**"
+          - "būsiet **piešāvuši**, būsit **piešāvuši**"
+          - "būsiet **piešāvušas**, būsit **piešāvušas**"
+      - id: third person plural
+        values:
+          - "ir **piešāvuši**"
+          - "ir **piešāvušas**"
+          - "bija **piešāvuši**"
+          - "bija **piešāvušas**"
+          - "būs **piešāvuši**"
+          - "būs **piešāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piešauj**"
+      - id: first person plural
+        values:
+          - piešausim
+      - id: second person plural
+        values:
+          - "**piešaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piešauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piešaujot**"
+          - piešaušot
+      - id: second person, singular and plural
+        values:
+          - "**piešaujot**"
+          - piešaušot
+      - id: third person, singular and plural
+        values:
+          - "**piešaujot**"
+          - piešaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piešāvis**"
+          - "esot **piešāvuši**"
+          - "esot **piešāvusi**"
+          - "esot **piešāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **piešāvis**"
+          - "būšot **piešāvuši**"
+          - "būšot **piešāvusi**"
+          - "būšot **piešāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piešautu
+          - piešautu
+          - piešautu
+          - piešautu
+      - id: past
+        values:
+          - "būtu **piešāvis**"
+          - "būtu **piešāvuši**"
+          - "būtu **piešāvusi**"
+          - "būtu **piešāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiešauj**"
+      - id: past
+        values:
+          - "bija **jāpiešauj**"
+      - id: future
+        values:
+          - "būs **jāpiešauj**"
+      - id: reported
+        values:
+          - "esot **jāpiešauj**"
+      - id: conditional
+        values:
+          - "būtu **jāpiešauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piešaujošs**"
+          - "**piešaujoši**"
+          - "**piešaujoša**"
+          - "**piešaujošas**"
+      - id: partly declinable
+        values:
+          - piešaudams
+          - piešaudami
+          - piešaudama
+          - piešaudamas
+      - id: indeclinable -ot
+        values:
+          - "**piešaujot**"
+          - "**piešaujot**"
+          - "**piešaujot**"
+          - "**piešaujot**"
+      - id: indeclinable -am
+        values:
+          - "**piešaujam**"
+          - "**piešaujam**"
+          - "**piešaujam**"
+          - "**piešaujam**"
+      - id: past active
+        values:
+          - "**piešāvis**"
+          - "**piešāvuši**"
+          - "**piešāvusi**"
+          - "**piešāvušas**"
+      - id: present passive
+        values:
+          - "**piešaujams**"
+          - "**piešaujami**"
+          - "**piešaujama**"
+          - "**piešaujamas**"
+      - id: past passive
+        values:
+          - piešauts
+          - piešauti
+          - piešauta
+          - piešautas

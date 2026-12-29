@@ -1,0 +1,244 @@
+entry: izspurgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izspurdzu**, izspurgstu"
+          - "**izspurdzu**, izspurgu"
+          - izspurgšu
+      - id: second person singular
+        values:
+          - "**izspurdz**, izspurgsti"
+          - "**izspurdzi**, izspurgi"
+          - izspurgsi
+      - id: third person singular
+        values:
+          - "**izspurdz**, izspurgst"
+          - "**izspurdza**, izspurga"
+          - izspurgs
+      - id: first person plural
+        values:
+          - "**izspurdzam**, izspurgstam"
+          - "**izspurdzām**, izspurgām"
+          - izspurgsim
+      - id: second person plural
+        values:
+          - "**izspurdzat**, izspurgstat"
+          - "**izspurdzāt**, izspurgāt"
+          - "izspurgsiet, izspurgsit"
+      - id: third person plural
+        values:
+          - "**izspurdz**, izspurgst"
+          - "**izspurdza**, izspurga"
+          - izspurgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izspurdzis**"
+          - esmu izspurgusi
+          - "biju **izspurdzis**"
+          - biju izspurgusi
+          - "būšu **izspurdzis**"
+          - būšu izspurgusi
+      - id: second person singular
+        values:
+          - "esi **izspurdzis**"
+          - esi izspurgusi
+          - "biji **izspurdzis**"
+          - biji izspurgusi
+          - "būsi **izspurdzis**"
+          - būsi izspurgusi
+      - id: third person singular
+        values:
+          - "ir **izspurdzis**"
+          - ir izspurgusi
+          - "bija **izspurdzis**"
+          - bija izspurgusi
+          - "būs **izspurdzis**"
+          - būs izspurgusi
+      - id: first person plural
+        values:
+          - esam izspurguši
+          - esam izspurgušas
+          - bijām izspurguši
+          - bijām izspurgušas
+          - būsim izspurguši
+          - būsim izspurgušas
+      - id: second person plural
+        values:
+          - esat izspurguši
+          - esat izspurgušas
+          - bijāt izspurguši
+          - bijāt izspurgušas
+          - "būsiet izspurguši, būsit izspurguši"
+          - "būsiet izspurgušas, būsit izspurgušas"
+      - id: third person plural
+        values:
+          - ir izspurguši
+          - ir izspurgušas
+          - bija izspurguši
+          - bija izspurgušas
+          - būs izspurguši
+          - būs izspurgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izspurdz**, izspurgsti"
+      - id: first person plural
+        values:
+          - izspurgsim
+      - id: second person plural
+        values:
+          - "**izspurdziet**, izspurgstiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **izspurdz**, lai izspurgst"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izspurdzot**, izspurgstot"
+          - izspurgšot
+      - id: second person, singular and plural
+        values:
+          - "**izspurdzot**, izspurgstot"
+          - izspurgšot
+      - id: third person, singular and plural
+        values:
+          - "**izspurdzot**, izspurgstot"
+          - izspurgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izspurdzis**"
+          - esot izspurguši
+          - esot izspurgusi
+          - esot izspurgušas
+      - id: perfect future
+        values:
+          - "būšot **izspurdzis**"
+          - būšot izspurguši
+          - būšot izspurgusi
+          - būšot izspurgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izspurgtu
+          - izspurgtu
+          - izspurgtu
+          - izspurgtu
+      - id: past
+        values:
+          - "būtu **izspurdzis**"
+          - būtu izspurguši
+          - būtu izspurgusi
+          - būtu izspurgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizspurdz**, jāizspurgst"
+      - id: past
+        values:
+          - "bija **jāizspurdz**, bija jāizspurgst"
+      - id: future
+        values:
+          - "būs **jāizspurdz**, būs jāizspurgst"
+      - id: reported
+        values:
+          - "esot **jāizspurdz**, esot jāizspurgst"
+      - id: conditional
+        values:
+          - "būtu **jāizspurdz**, būtu jāizspurgst"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izspurdzošs**, izspurgstošs"
+          - "**izspurdzoši**, izspurgstoši"
+          - "**izspurdzoša**, izspurgstoša"
+          - "**izspurdzošas**, izspurgstošas"
+      - id: partly declinable
+        values:
+          - izspurgdams
+          - izspurgdami
+          - izspurgdama
+          - izspurgdamas
+      - id: indeclinable -ot
+        values:
+          - "**izspurdzot**, izspurgstot"
+          - "**izspurdzot**, izspurgstot"
+          - "**izspurdzot**, izspurgstot"
+          - "**izspurdzot**, izspurgstot"
+      - id: indeclinable -am
+        values:
+          - "**izspurdzam**, izspurgstam"
+          - "**izspurdzam**, izspurgstam"
+          - "**izspurdzam**, izspurgstam"
+          - "**izspurdzam**, izspurgstam"
+      - id: past active
+        values:
+          - "**izspurdzis**"
+          - izspurguši
+          - izspurgusi
+          - izspurgušas
+      - id: present passive
+        values:
+          - "**izspurdzams**, izspurgstams"
+          - "**izspurdzami**, izspurgstami"
+          - "**izspurdzama**, izspurgstama"
+          - "**izspurdzamas**, izspurgstamas"
+      - id: past passive
+        values:
+          - izspurgts
+          - izspurgti
+          - izspurgta
+          - izspurgtas

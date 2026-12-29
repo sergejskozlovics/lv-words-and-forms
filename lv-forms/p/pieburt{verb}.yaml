@@ -1,0 +1,244 @@
+entry: pieburt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pieburu
+          - "**piebūru**"
+          - pieburšu
+      - id: second person singular
+        values:
+          - piebur
+          - "**piebūri**"
+          - piebursi
+      - id: third person singular
+        values:
+          - piebur
+          - "**piebūra**"
+          - pieburs
+      - id: first person plural
+        values:
+          - pieburam
+          - "**piebūrām**"
+          - piebursim
+      - id: second person plural
+        values:
+          - pieburat
+          - "**piebūrāt**"
+          - "piebursiet, piebursit"
+      - id: third person plural
+        values:
+          - piebur
+          - "**piebūra**"
+          - pieburs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piebūris**"
+          - "esmu **piebūrusi**"
+          - "biju **piebūris**"
+          - "biju **piebūrusi**"
+          - "būšu **piebūris**"
+          - "būšu **piebūrusi**"
+      - id: second person singular
+        values:
+          - "esi **piebūris**"
+          - "esi **piebūrusi**"
+          - "biji **piebūris**"
+          - "biji **piebūrusi**"
+          - "būsi **piebūris**"
+          - "būsi **piebūrusi**"
+      - id: third person singular
+        values:
+          - "ir **piebūris**"
+          - "ir **piebūrusi**"
+          - "bija **piebūris**"
+          - "bija **piebūrusi**"
+          - "būs **piebūris**"
+          - "būs **piebūrusi**"
+      - id: first person plural
+        values:
+          - "esam **piebūruši**"
+          - "esam **piebūrušas**"
+          - "bijām **piebūruši**"
+          - "bijām **piebūrušas**"
+          - "būsim **piebūruši**"
+          - "būsim **piebūrušas**"
+      - id: second person plural
+        values:
+          - "esat **piebūruši**"
+          - "esat **piebūrušas**"
+          - "bijāt **piebūruši**"
+          - "bijāt **piebūrušas**"
+          - "būsiet **piebūruši**, būsit **piebūruši**"
+          - "būsiet **piebūrušas**, būsit **piebūrušas**"
+      - id: third person plural
+        values:
+          - "ir **piebūruši**"
+          - "ir **piebūrušas**"
+          - "bija **piebūruši**"
+          - "bija **piebūrušas**"
+          - "būs **piebūruši**"
+          - "būs **piebūrušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piebur
+      - id: first person plural
+        values:
+          - "piebursim, pieburam"
+      - id: second person plural
+        values:
+          - pieburiet
+      - id: third person, singular and plural
+        values:
+          - lai piebur
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pieburot
+          - pieburšot
+      - id: second person, singular and plural
+        values:
+          - pieburot
+          - pieburšot
+      - id: third person, singular and plural
+        values:
+          - pieburot
+          - pieburšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piebūris**"
+          - "esot **piebūruši**"
+          - "esot **piebūrusi**"
+          - "esot **piebūrušas**"
+      - id: perfect future
+        values:
+          - "būšot **piebūris**"
+          - "būšot **piebūruši**"
+          - "būšot **piebūrusi**"
+          - "būšot **piebūrušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieburtu
+          - pieburtu
+          - pieburtu
+          - pieburtu
+      - id: past
+        values:
+          - "būtu **piebūris**"
+          - "būtu **piebūruši**"
+          - "būtu **piebūrusi**"
+          - "būtu **piebūrušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiebur
+      - id: past
+        values:
+          - bija jāpiebur
+      - id: future
+        values:
+          - būs jāpiebur
+      - id: reported
+        values:
+          - esot jāpiebur
+      - id: conditional
+        values:
+          - būtu jāpiebur
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pieburošs
+          - pieburoši
+          - pieburoša
+          - pieburošas
+      - id: partly declinable
+        values:
+          - pieburdams
+          - pieburdami
+          - pieburdama
+          - pieburdamas
+      - id: indeclinable -ot
+        values:
+          - pieburot
+          - pieburot
+          - pieburot
+          - pieburot
+      - id: indeclinable -am
+        values:
+          - pieburam
+          - pieburam
+          - pieburam
+          - pieburam
+      - id: past active
+        values:
+          - "**piebūris**"
+          - "**piebūruši**"
+          - "**piebūrusi**"
+          - "**piebūrušas**"
+      - id: present passive
+        values:
+          - pieburams
+          - pieburami
+          - pieburama
+          - pieburamas
+      - id: past passive
+        values:
+          - pieburts
+          - pieburti
+          - pieburta
+          - pieburtas

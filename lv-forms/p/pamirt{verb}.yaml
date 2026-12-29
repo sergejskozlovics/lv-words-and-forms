@@ -1,0 +1,244 @@
+entry: pamirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pamirstu
+          - pamiru
+          - pamiršu
+      - id: second person singular
+        values:
+          - pamirsti
+          - pamiri
+          - pamirsi
+      - id: third person singular
+        values:
+          - pamirst
+          - pamira
+          - pamirs
+      - id: first person plural
+        values:
+          - pamirstam
+          - pamirām
+          - pamirsim
+      - id: second person plural
+        values:
+          - pamirstat
+          - pamirāt
+          - "pamirsiet, pamirsit"
+      - id: third person plural
+        values:
+          - pamirst
+          - pamira
+          - pamirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pamiris
+          - esmu pamirusi
+          - biju pamiris
+          - biju pamirusi
+          - būšu pamiris
+          - būšu pamirusi
+      - id: second person singular
+        values:
+          - esi pamiris
+          - esi pamirusi
+          - biji pamiris
+          - biji pamirusi
+          - būsi pamiris
+          - būsi pamirusi
+      - id: third person singular
+        values:
+          - ir pamiris
+          - ir pamirusi
+          - bija pamiris
+          - bija pamirusi
+          - būs pamiris
+          - būs pamirusi
+      - id: first person plural
+        values:
+          - esam pamiruši
+          - esam pamirušas
+          - bijām pamiruši
+          - bijām pamirušas
+          - būsim pamiruši
+          - būsim pamirušas
+      - id: second person plural
+        values:
+          - esat pamiruši
+          - esat pamirušas
+          - bijāt pamiruši
+          - bijāt pamirušas
+          - "būsiet pamiruši, būsit pamiruši"
+          - "būsiet pamirušas, būsit pamirušas"
+      - id: third person plural
+        values:
+          - ir pamiruši
+          - ir pamirušas
+          - bija pamiruši
+          - bija pamirušas
+          - būs pamiruši
+          - būs pamirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pamirsti
+      - id: first person plural
+        values:
+          - pamirsim
+      - id: second person plural
+        values:
+          - pamirstiet
+      - id: third person, singular and plural
+        values:
+          - lai pamirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pamirstot
+          - pamiršot
+      - id: second person, singular and plural
+        values:
+          - pamirstot
+          - pamiršot
+      - id: third person, singular and plural
+        values:
+          - pamirstot
+          - pamiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pamiris
+          - esot pamiruši
+          - esot pamirusi
+          - esot pamirušas
+      - id: perfect future
+        values:
+          - būšot pamiris
+          - būšot pamiruši
+          - būšot pamirusi
+          - būšot pamirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pamirtu
+          - pamirtu
+          - pamirtu
+          - pamirtu
+      - id: past
+        values:
+          - būtu pamiris
+          - būtu pamiruši
+          - būtu pamirusi
+          - būtu pamirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpamirst
+      - id: past
+        values:
+          - bija jāpamirst
+      - id: future
+        values:
+          - būs jāpamirst
+      - id: reported
+        values:
+          - esot jāpamirst
+      - id: conditional
+        values:
+          - būtu jāpamirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pamirstošs
+          - pamirstoši
+          - pamirstoša
+          - pamirstošas
+      - id: partly declinable
+        values:
+          - pamirdams
+          - pamirdami
+          - pamirdama
+          - pamirdamas
+      - id: indeclinable -ot
+        values:
+          - pamirstot
+          - pamirstot
+          - pamirstot
+          - pamirstot
+      - id: indeclinable -am
+        values:
+          - pamirstam
+          - pamirstam
+          - pamirstam
+          - pamirstam
+      - id: past active
+        values:
+          - pamiris
+          - pamiruši
+          - pamirusi
+          - pamirušas
+      - id: present passive
+        values:
+          - pamirstams
+          - pamirstami
+          - pamirstama
+          - pamirstamas
+      - id: past passive
+        values:
+          - pamirts
+          - pamirti
+          - pamirta
+          - pamirtas

@@ -1,0 +1,244 @@
+entry: atlikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atliekos**"
+          - atlikos
+          - atlikšos
+      - id: second person singular
+        values:
+          - "**atliecies**"
+          - atlikies
+          - atliksies
+      - id: third person singular
+        values:
+          - "**atliekas**"
+          - atlikās
+          - atliksies
+      - id: first person plural
+        values:
+          - "**atliekamies**"
+          - atlikāmies
+          - atliksimies
+      - id: second person plural
+        values:
+          - "**atliekaties**"
+          - atlikāties
+          - "atliksieties, atliksities"
+      - id: third person plural
+        values:
+          - "**atliekas**"
+          - atlikās
+          - atliksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atlicies**"
+          - esmu atlikusies
+          - "biju **atlicies**"
+          - biju atlikusies
+          - "būšu **atlicies**"
+          - būšu atlikusies
+      - id: second person singular
+        values:
+          - "esi **atlicies**"
+          - esi atlikusies
+          - "biji **atlicies**"
+          - biji atlikusies
+          - "būsi **atlicies**"
+          - būsi atlikusies
+      - id: third person singular
+        values:
+          - "ir **atlicies**"
+          - ir atlikusies
+          - "bija **atlicies**"
+          - bija atlikusies
+          - "būs **atlicies**"
+          - būs atlikusies
+      - id: first person plural
+        values:
+          - esam atlikušies
+          - esam atlikušās
+          - bijām atlikušies
+          - bijām atlikušās
+          - būsim atlikušies
+          - būsim atlikušās
+      - id: second person plural
+        values:
+          - esat atlikušies
+          - esat atlikušās
+          - bijāt atlikušies
+          - bijāt atlikušās
+          - "būsiet atlikušies, būsit atlikušies"
+          - "būsiet atlikušās, būsit atlikušās"
+      - id: third person plural
+        values:
+          - ir atlikušies
+          - ir atlikušās
+          - bija atlikušies
+          - bija atlikušās
+          - būs atlikušies
+          - būs atlikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atliecies**"
+      - id: first person plural
+        values:
+          - atliksimies
+      - id: second person plural
+        values:
+          - "**atliecieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atliekas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atliekoties**"
+          - atlikšoties
+      - id: second person, singular and plural
+        values:
+          - "**atliekoties**"
+          - atlikšoties
+      - id: third person, singular and plural
+        values:
+          - "**atliekoties**"
+          - atlikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atlicies**"
+          - esot atlikušies
+          - esot atlikusies
+          - esot atlikušās
+      - id: perfect future
+        values:
+          - "būšot **atlicies**"
+          - būšot atlikušies
+          - būšot atlikusies
+          - būšot atlikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atliktos
+          - atliktos
+          - atliktos
+          - atliktos
+      - id: past
+        values:
+          - "būtu **atlicies**"
+          - būtu atlikušies
+          - būtu atlikusies
+          - būtu atlikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatliekas**"
+      - id: past
+        values:
+          - "bija **jāatliekas**"
+      - id: future
+        values:
+          - "būs **jāatliekas**"
+      - id: reported
+        values:
+          - "esot **jāatliekas**"
+      - id: conditional
+        values:
+          - "būtu **jāatliekas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atliekošies**"
+          - "**atliekošies**"
+          - "**atliekošās**"
+          - "**atliekošās**"
+      - id: partly declinable
+        values:
+          - atlikdamies
+          - atlikdamies
+          - atlikdamās
+          - atlikdamās
+      - id: indeclinable -ot
+        values:
+          - "**atliekoties**"
+          - "**atliekoties**"
+          - "**atliekoties**"
+          - "**atliekoties**"
+      - id: indeclinable -am
+        values:
+          - "**atliekamies**"
+          - "**atliekamies**"
+          - "**atliekamies**"
+          - "**atliekamies**"
+      - id: past active
+        values:
+          - "**atlicies**"
+          - atlikušies
+          - atlikusies
+          - atlikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

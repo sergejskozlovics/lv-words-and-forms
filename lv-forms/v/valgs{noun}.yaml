@@ -1,0 +1,75 @@
+entry: valgs
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - valgs
+          - valgi
+      - id: genitive
+        values:
+          - valga
+          - valgu
+      - id: dative
+        values:
+          - valgam
+          - valgiem
+      - id: accusative
+        values:
+          - valgu
+          - valgus
+      - id: instrumental
+        values:
+          - ar valgu
+          - ar valgiem
+      - id: locative
+        values:
+          - valgā
+          - valgos
+      - id: vocative
+        values:
+          - "valgs, valg"
+          - valgi
+  - type: diminutive forms
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - "**valdziņš**"
+          - "**valdziņi**"
+      - id: genitive
+        values:
+          - "**valdziņa**"
+          - "**valdziņu**"
+      - id: dative
+        values:
+          - "**valdziņam**"
+          - "**valdziņiem**"
+      - id: accusative
+        values:
+          - "**valdziņu**"
+          - "**valdziņus**"
+      - id: instrumental
+        values:
+          - "ar **valdziņu**"
+          - "ar **valdziņiem**"
+      - id: locative
+        values:
+          - "**valdziņā**"
+          - "**valdziņos**"
+      - id: vocative
+        values:
+          - "**valdziņ**"
+          - "**valdziņi**"

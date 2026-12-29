@@ -1,0 +1,244 @@
+entry: noaugt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - noaugu
+          - noaugu
+          - noaugšu
+      - id: second person singular
+        values:
+          - "**noaudz**"
+          - noaugi
+          - noaugsi
+      - id: third person singular
+        values:
+          - noaug
+          - noauga
+          - noaugs
+      - id: first person plural
+        values:
+          - noaugam
+          - noaugām
+          - noaugsim
+      - id: second person plural
+        values:
+          - noaugat
+          - noaugāt
+          - "noaugsiet, noaugsit"
+      - id: third person plural
+        values:
+          - noaug
+          - noauga
+          - noaugs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noaudzis**"
+          - esmu noaugusi
+          - "biju **noaudzis**"
+          - biju noaugusi
+          - "būšu **noaudzis**"
+          - būšu noaugusi
+      - id: second person singular
+        values:
+          - "esi **noaudzis**"
+          - esi noaugusi
+          - "biji **noaudzis**"
+          - biji noaugusi
+          - "būsi **noaudzis**"
+          - būsi noaugusi
+      - id: third person singular
+        values:
+          - "ir **noaudzis**"
+          - ir noaugusi
+          - "bija **noaudzis**"
+          - bija noaugusi
+          - "būs **noaudzis**"
+          - būs noaugusi
+      - id: first person plural
+        values:
+          - esam noauguši
+          - esam noaugušas
+          - bijām noauguši
+          - bijām noaugušas
+          - būsim noauguši
+          - būsim noaugušas
+      - id: second person plural
+        values:
+          - esat noauguši
+          - esat noaugušas
+          - bijāt noauguši
+          - bijāt noaugušas
+          - "būsiet noauguši, būsit noauguši"
+          - "būsiet noaugušas, būsit noaugušas"
+      - id: third person plural
+        values:
+          - ir noauguši
+          - ir noaugušas
+          - bija noauguši
+          - bija noaugušas
+          - būs noauguši
+          - būs noaugušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noaudz**"
+      - id: first person plural
+        values:
+          - noaugsim
+      - id: second person plural
+        values:
+          - "**noaudziet**"
+      - id: third person, singular and plural
+        values:
+          - lai noaug
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - noaugot
+          - noaugšot
+      - id: second person, singular and plural
+        values:
+          - noaugot
+          - noaugšot
+      - id: third person, singular and plural
+        values:
+          - noaugot
+          - noaugšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noaudzis**"
+          - esot noauguši
+          - esot noaugusi
+          - esot noaugušas
+      - id: perfect future
+        values:
+          - "būšot **noaudzis**"
+          - būšot noauguši
+          - būšot noaugusi
+          - būšot noaugušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noaugtu
+          - noaugtu
+          - noaugtu
+          - noaugtu
+      - id: past
+        values:
+          - "būtu **noaudzis**"
+          - būtu noauguši
+          - būtu noaugusi
+          - būtu noaugušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānoaug
+      - id: past
+        values:
+          - bija jānoaug
+      - id: future
+        values:
+          - būs jānoaug
+      - id: reported
+        values:
+          - esot jānoaug
+      - id: conditional
+        values:
+          - būtu jānoaug
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - noaugošs
+          - noaugoši
+          - noaugoša
+          - noaugošas
+      - id: partly declinable
+        values:
+          - noaugdams
+          - noaugdami
+          - noaugdama
+          - noaugdamas
+      - id: indeclinable -ot
+        values:
+          - noaugot
+          - noaugot
+          - noaugot
+          - noaugot
+      - id: indeclinable -am
+        values:
+          - noaugam
+          - noaugam
+          - noaugam
+          - noaugam
+      - id: past active
+        values:
+          - "**noaudzis**"
+          - noauguši
+          - noaugusi
+          - noaugušas
+      - id: present passive
+        values:
+          - noaugams
+          - noaugami
+          - noaugama
+          - noaugamas
+      - id: past passive
+        values:
+          - noaugts
+          - noaugti
+          - noaugta
+          - noaugtas

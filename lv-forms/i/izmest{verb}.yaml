@@ -1,0 +1,244 @@
+entry: izmest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izmetu**"
+          - "**izmetu**"
+          - "**izmetīšu**"
+      - id: second person singular
+        values:
+          - "**izmet**"
+          - "**izmeti**"
+          - "**izmetīsi**"
+      - id: third person singular
+        values:
+          - "**izmet**"
+          - "**izmeta**"
+          - "**izmetīs**"
+      - id: first person plural
+        values:
+          - "**izmetam**"
+          - "**izmetām**"
+          - "**izmetīsim**"
+      - id: second person plural
+        values:
+          - "**izmetat**"
+          - "**izmetāt**"
+          - "**izmetīsiet**, **izmetīsit**"
+      - id: third person plural
+        values:
+          - "**izmet**"
+          - "**izmeta**"
+          - "**izmetīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izmetis**"
+          - "esmu **izmetusi**"
+          - "biju **izmetis**"
+          - "biju **izmetusi**"
+          - "būšu **izmetis**"
+          - "būšu **izmetusi**"
+      - id: second person singular
+        values:
+          - "esi **izmetis**"
+          - "esi **izmetusi**"
+          - "biji **izmetis**"
+          - "biji **izmetusi**"
+          - "būsi **izmetis**"
+          - "būsi **izmetusi**"
+      - id: third person singular
+        values:
+          - "ir **izmetis**"
+          - "ir **izmetusi**"
+          - "bija **izmetis**"
+          - "bija **izmetusi**"
+          - "būs **izmetis**"
+          - "būs **izmetusi**"
+      - id: first person plural
+        values:
+          - "esam **izmetuši**"
+          - "esam **izmetušas**"
+          - "bijām **izmetuši**"
+          - "bijām **izmetušas**"
+          - "būsim **izmetuši**"
+          - "būsim **izmetušas**"
+      - id: second person plural
+        values:
+          - "esat **izmetuši**"
+          - "esat **izmetušas**"
+          - "bijāt **izmetuši**"
+          - "bijāt **izmetušas**"
+          - "būsiet **izmetuši**, būsit **izmetuši**"
+          - "būsiet **izmetušas**, būsit **izmetušas**"
+      - id: third person plural
+        values:
+          - "ir **izmetuši**"
+          - "ir **izmetušas**"
+          - "bija **izmetuši**"
+          - "bija **izmetušas**"
+          - "būs **izmetuši**"
+          - "būs **izmetušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izmet**"
+      - id: first person plural
+        values:
+          - "**izmetīsim**"
+      - id: second person plural
+        values:
+          - "**izmetiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izmet**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izmetot**"
+          - "**izmetīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izmetot**"
+          - "**izmetīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izmetot**"
+          - "**izmetīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izmetis**"
+          - "esot **izmetuši**"
+          - "esot **izmetusi**"
+          - "esot **izmetušas**"
+      - id: perfect future
+        values:
+          - "būšot **izmetis**"
+          - "būšot **izmetuši**"
+          - "būšot **izmetusi**"
+          - "būšot **izmetušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izmestu
+          - izmestu
+          - izmestu
+          - izmestu
+      - id: past
+        values:
+          - "būtu **izmetis**"
+          - "būtu **izmetuši**"
+          - "būtu **izmetusi**"
+          - "būtu **izmetušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizmet**"
+      - id: past
+        values:
+          - "bija **jāizmet**"
+      - id: future
+        values:
+          - "būs **jāizmet**"
+      - id: reported
+        values:
+          - "esot **jāizmet**"
+      - id: conditional
+        values:
+          - "būtu **jāizmet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izmetošs**"
+          - "**izmetoši**"
+          - "**izmetoša**"
+          - "**izmetošas**"
+      - id: partly declinable
+        values:
+          - "**izmezdams**"
+          - "**izmezdami**"
+          - "**izmezdama**"
+          - "**izmezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izmetot**"
+          - "**izmetot**"
+          - "**izmetot**"
+          - "**izmetot**"
+      - id: indeclinable -am
+        values:
+          - "**izmetam**"
+          - "**izmetam**"
+          - "**izmetam**"
+          - "**izmetam**"
+      - id: past active
+        values:
+          - "**izmetis**"
+          - "**izmetuši**"
+          - "**izmetusi**"
+          - "**izmetušas**"
+      - id: present passive
+        values:
+          - "**izmetams**"
+          - "**izmetami**"
+          - "**izmetama**"
+          - "**izmetamas**"
+      - id: past passive
+        values:
+          - izmests
+          - izmesti
+          - izmesta
+          - izmestas

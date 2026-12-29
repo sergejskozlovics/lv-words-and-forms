@@ -1,0 +1,244 @@
+entry: iežņaugt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iežņaudzu**"
+          - "**iežņaudzu**"
+          - iežņaugšu
+      - id: second person singular
+        values:
+          - "**iežņaudz**"
+          - "**iežņaudzi**"
+          - iežņaugsi
+      - id: third person singular
+        values:
+          - "**iežņaudz**"
+          - "**iežņaudza**"
+          - iežņaugs
+      - id: first person plural
+        values:
+          - "**iežņaudzam**"
+          - "**iežņaudzām**"
+          - iežņaugsim
+      - id: second person plural
+        values:
+          - "**iežņaudzat**"
+          - "**iežņaudzāt**"
+          - "iežņaugsiet, iežņaugsit"
+      - id: third person plural
+        values:
+          - "**iežņaudz**"
+          - "**iežņaudza**"
+          - iežņaugs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iežņaudzis**"
+          - esmu iežņaugusi
+          - "biju **iežņaudzis**"
+          - biju iežņaugusi
+          - "būšu **iežņaudzis**"
+          - būšu iežņaugusi
+      - id: second person singular
+        values:
+          - "esi **iežņaudzis**"
+          - esi iežņaugusi
+          - "biji **iežņaudzis**"
+          - biji iežņaugusi
+          - "būsi **iežņaudzis**"
+          - būsi iežņaugusi
+      - id: third person singular
+        values:
+          - "ir **iežņaudzis**"
+          - ir iežņaugusi
+          - "bija **iežņaudzis**"
+          - bija iežņaugusi
+          - "būs **iežņaudzis**"
+          - būs iežņaugusi
+      - id: first person plural
+        values:
+          - esam iežņauguši
+          - esam iežņaugušas
+          - bijām iežņauguši
+          - bijām iežņaugušas
+          - būsim iežņauguši
+          - būsim iežņaugušas
+      - id: second person plural
+        values:
+          - esat iežņauguši
+          - esat iežņaugušas
+          - bijāt iežņauguši
+          - bijāt iežņaugušas
+          - "būsiet iežņauguši, būsit iežņauguši"
+          - "būsiet iežņaugušas, būsit iežņaugušas"
+      - id: third person plural
+        values:
+          - ir iežņauguši
+          - ir iežņaugušas
+          - bija iežņauguši
+          - bija iežņaugušas
+          - būs iežņauguši
+          - būs iežņaugušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iežņaudz**"
+      - id: first person plural
+        values:
+          - iežņaugsim
+      - id: second person plural
+        values:
+          - "**iežņaudziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iežņaudz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iežņaudzot**"
+          - iežņaugšot
+      - id: second person, singular and plural
+        values:
+          - "**iežņaudzot**"
+          - iežņaugšot
+      - id: third person, singular and plural
+        values:
+          - "**iežņaudzot**"
+          - iežņaugšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iežņaudzis**"
+          - esot iežņauguši
+          - esot iežņaugusi
+          - esot iežņaugušas
+      - id: perfect future
+        values:
+          - "būšot **iežņaudzis**"
+          - būšot iežņauguši
+          - būšot iežņaugusi
+          - būšot iežņaugušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iežņaugtu
+          - iežņaugtu
+          - iežņaugtu
+          - iežņaugtu
+      - id: past
+        values:
+          - "būtu **iežņaudzis**"
+          - būtu iežņauguši
+          - būtu iežņaugusi
+          - būtu iežņaugušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiežņaudz**"
+      - id: past
+        values:
+          - "bija **jāiežņaudz**"
+      - id: future
+        values:
+          - "būs **jāiežņaudz**"
+      - id: reported
+        values:
+          - "esot **jāiežņaudz**"
+      - id: conditional
+        values:
+          - "būtu **jāiežņaudz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iežņaudzošs**"
+          - "**iežņaudzoši**"
+          - "**iežņaudzoša**"
+          - "**iežņaudzošas**"
+      - id: partly declinable
+        values:
+          - iežņaugdams
+          - iežņaugdami
+          - iežņaugdama
+          - iežņaugdamas
+      - id: indeclinable -ot
+        values:
+          - "**iežņaudzot**"
+          - "**iežņaudzot**"
+          - "**iežņaudzot**"
+          - "**iežņaudzot**"
+      - id: indeclinable -am
+        values:
+          - "**iežņaudzam**"
+          - "**iežņaudzam**"
+          - "**iežņaudzam**"
+          - "**iežņaudzam**"
+      - id: past active
+        values:
+          - "**iežņaudzis**"
+          - iežņauguši
+          - iežņaugusi
+          - iežņaugušas
+      - id: present passive
+        values:
+          - "**iežņaudzams**"
+          - "**iežņaudzami**"
+          - "**iežņaudzama**"
+          - "**iežņaudzamas**"
+      - id: past passive
+        values:
+          - iežņaugts
+          - iežņaugti
+          - iežņaugta
+          - iežņaugtas

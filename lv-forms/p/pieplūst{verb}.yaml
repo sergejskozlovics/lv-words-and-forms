@@ -1,0 +1,244 @@
+entry: pieplūst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pieplūstu
+          - "**pieplūdu**"
+          - "**pieplūdīšu**"
+      - id: second person singular
+        values:
+          - pieplūsti
+          - "**pieplūdi**"
+          - "**pieplūdīsi**"
+      - id: third person singular
+        values:
+          - pieplūst
+          - "**pieplūda**"
+          - "**pieplūdīs**"
+      - id: first person plural
+        values:
+          - pieplūstam
+          - "**pieplūdām**"
+          - "**pieplūdīsim**"
+      - id: second person plural
+        values:
+          - pieplūstat
+          - "**pieplūdāt**"
+          - "**pieplūdīsiet**, **pieplūdīsit**"
+      - id: third person plural
+        values:
+          - pieplūst
+          - "**pieplūda**"
+          - "**pieplūdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pieplūdis**"
+          - "esmu **pieplūdusi**"
+          - "biju **pieplūdis**"
+          - "biju **pieplūdusi**"
+          - "būšu **pieplūdis**"
+          - "būšu **pieplūdusi**"
+      - id: second person singular
+        values:
+          - "esi **pieplūdis**"
+          - "esi **pieplūdusi**"
+          - "biji **pieplūdis**"
+          - "biji **pieplūdusi**"
+          - "būsi **pieplūdis**"
+          - "būsi **pieplūdusi**"
+      - id: third person singular
+        values:
+          - "ir **pieplūdis**"
+          - "ir **pieplūdusi**"
+          - "bija **pieplūdis**"
+          - "bija **pieplūdusi**"
+          - "būs **pieplūdis**"
+          - "būs **pieplūdusi**"
+      - id: first person plural
+        values:
+          - "esam **pieplūduši**"
+          - "esam **pieplūdušas**"
+          - "bijām **pieplūduši**"
+          - "bijām **pieplūdušas**"
+          - "būsim **pieplūduši**"
+          - "būsim **pieplūdušas**"
+      - id: second person plural
+        values:
+          - "esat **pieplūduši**"
+          - "esat **pieplūdušas**"
+          - "bijāt **pieplūduši**"
+          - "bijāt **pieplūdušas**"
+          - "būsiet **pieplūduši**, būsit **pieplūduši**"
+          - "būsiet **pieplūdušas**, būsit **pieplūdušas**"
+      - id: third person plural
+        values:
+          - "ir **pieplūduši**"
+          - "ir **pieplūdušas**"
+          - "bija **pieplūduši**"
+          - "bija **pieplūdušas**"
+          - "būs **pieplūduši**"
+          - "būs **pieplūdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pieplūsti
+      - id: first person plural
+        values:
+          - "**pieplūdīsim**, pieplūstam"
+      - id: second person plural
+        values:
+          - pieplūstiet
+      - id: third person, singular and plural
+        values:
+          - lai pieplūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pieplūstot
+          - "**pieplūdīšot**"
+      - id: second person, singular and plural
+        values:
+          - pieplūstot
+          - "**pieplūdīšot**"
+      - id: third person, singular and plural
+        values:
+          - pieplūstot
+          - "**pieplūdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pieplūdis**"
+          - "esot **pieplūduši**"
+          - "esot **pieplūdusi**"
+          - "esot **pieplūdušas**"
+      - id: perfect future
+        values:
+          - "būšot **pieplūdis**"
+          - "būšot **pieplūduši**"
+          - "būšot **pieplūdusi**"
+          - "būšot **pieplūdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieplūstu
+          - pieplūstu
+          - pieplūstu
+          - pieplūstu
+      - id: past
+        values:
+          - "būtu **pieplūdis**"
+          - "būtu **pieplūduši**"
+          - "būtu **pieplūdusi**"
+          - "būtu **pieplūdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpieplūst
+      - id: past
+        values:
+          - bija jāpieplūst
+      - id: future
+        values:
+          - būs jāpieplūst
+      - id: reported
+        values:
+          - esot jāpieplūst
+      - id: conditional
+        values:
+          - būtu jāpieplūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pieplūstošs
+          - pieplūstoši
+          - pieplūstoša
+          - pieplūstošas
+      - id: partly declinable
+        values:
+          - "**pieplūzdams**"
+          - "**pieplūzdami**"
+          - "**pieplūzdama**"
+          - "**pieplūzdamas**"
+      - id: indeclinable -ot
+        values:
+          - pieplūstot
+          - pieplūstot
+          - pieplūstot
+          - pieplūstot
+      - id: indeclinable -am
+        values:
+          - pieplūstam
+          - pieplūstam
+          - pieplūstam
+          - pieplūstam
+      - id: past active
+        values:
+          - "**pieplūdis**"
+          - "**pieplūduši**"
+          - "**pieplūdusi**"
+          - "**pieplūdušas**"
+      - id: present passive
+        values:
+          - pieplūstams
+          - pieplūstami
+          - pieplūstama
+          - pieplūstamas
+      - id: past passive
+        values:
+          - pieplūsts
+          - pieplūsti
+          - pieplūsta
+          - pieplūstas

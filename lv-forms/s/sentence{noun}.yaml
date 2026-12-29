@@ -1,0 +1,39 @@
+entry: sentence
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - sentence
+          - sentences
+      - id: genitive
+        values:
+          - sentences
+          - "**sentenču**"
+      - id: dative
+        values:
+          - sentencei
+          - sentencēm
+      - id: accusative
+        values:
+          - sentenci
+          - sentences
+      - id: instrumental
+        values:
+          - ar sentenci
+          - ar sentencēm
+      - id: locative
+        values:
+          - sentencē
+          - sentencēs
+      - id: vocative
+        values:
+          - "sentence, sentenc"
+          - sentences

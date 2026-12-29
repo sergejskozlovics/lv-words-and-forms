@@ -1,0 +1,244 @@
+entry: saost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saožu**"
+          - "**saodu**"
+          - "**saodīšu**"
+      - id: second person singular
+        values:
+          - "**saod**"
+          - "**saodi**"
+          - "**saodīsi**"
+      - id: third person singular
+        values:
+          - "**saož**"
+          - "**saoda**"
+          - "**saodīs**"
+      - id: first person plural
+        values:
+          - "**saožam**"
+          - "**saodām**"
+          - "**saodīsim**"
+      - id: second person plural
+        values:
+          - "**saožat**"
+          - "**saodāt**"
+          - "**saodīsiet**, **saodīsit**"
+      - id: third person plural
+        values:
+          - "**saož**"
+          - "**saoda**"
+          - "**saodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saodis**"
+          - "esmu **saodusi**"
+          - "biju **saodis**"
+          - "biju **saodusi**"
+          - "būšu **saodis**"
+          - "būšu **saodusi**"
+      - id: second person singular
+        values:
+          - "esi **saodis**"
+          - "esi **saodusi**"
+          - "biji **saodis**"
+          - "biji **saodusi**"
+          - "būsi **saodis**"
+          - "būsi **saodusi**"
+      - id: third person singular
+        values:
+          - "ir **saodis**"
+          - "ir **saodusi**"
+          - "bija **saodis**"
+          - "bija **saodusi**"
+          - "būs **saodis**"
+          - "būs **saodusi**"
+      - id: first person plural
+        values:
+          - "esam **saoduši**"
+          - "esam **saodušas**"
+          - "bijām **saoduši**"
+          - "bijām **saodušas**"
+          - "būsim **saoduši**"
+          - "būsim **saodušas**"
+      - id: second person plural
+        values:
+          - "esat **saoduši**"
+          - "esat **saodušas**"
+          - "bijāt **saoduši**"
+          - "bijāt **saodušas**"
+          - "būsiet **saoduši**, būsit **saoduši**"
+          - "būsiet **saodušas**, būsit **saodušas**"
+      - id: third person plural
+        values:
+          - "ir **saoduši**"
+          - "ir **saodušas**"
+          - "bija **saoduši**"
+          - "bija **saodušas**"
+          - "būs **saoduši**"
+          - "būs **saodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saod**"
+      - id: first person plural
+        values:
+          - "**saodīsim**, **saožam**"
+      - id: second person plural
+        values:
+          - "**saodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **saož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saožot**"
+          - "**saodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**saožot**"
+          - "**saodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**saožot**"
+          - "**saodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saodis**"
+          - "esot **saoduši**"
+          - "esot **saodusi**"
+          - "esot **saodušas**"
+      - id: perfect future
+        values:
+          - "būšot **saodis**"
+          - "būšot **saoduši**"
+          - "būšot **saodusi**"
+          - "būšot **saodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saostu
+          - saostu
+          - saostu
+          - saostu
+      - id: past
+        values:
+          - "būtu **saodis**"
+          - "būtu **saoduši**"
+          - "būtu **saodusi**"
+          - "būtu **saodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaož**"
+      - id: past
+        values:
+          - "bija **jāsaož**"
+      - id: future
+        values:
+          - "būs **jāsaož**"
+      - id: reported
+        values:
+          - "esot **jāsaož**"
+      - id: conditional
+        values:
+          - "būtu **jāsaož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saožošs**"
+          - "**saožoši**"
+          - "**saožoša**"
+          - "**saožošas**"
+      - id: partly declinable
+        values:
+          - "**saozdams**"
+          - "**saozdami**"
+          - "**saozdama**"
+          - "**saozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**saožot**"
+          - "**saožot**"
+          - "**saožot**"
+          - "**saožot**"
+      - id: indeclinable -am
+        values:
+          - "**saožam**"
+          - "**saožam**"
+          - "**saožam**"
+          - "**saožam**"
+      - id: past active
+        values:
+          - "**saodis**"
+          - "**saoduši**"
+          - "**saodusi**"
+          - "**saodušas**"
+      - id: present passive
+        values:
+          - "**saožams**"
+          - "**saožami**"
+          - "**saožama**"
+          - "**saožamas**"
+      - id: past passive
+        values:
+          - saosts
+          - saosti
+          - saosta
+          - saostas

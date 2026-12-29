@@ -1,0 +1,244 @@
+entry: piebilst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piebilstu
+          - "**piebildu**"
+          - "**piebildīšu**"
+      - id: second person singular
+        values:
+          - piebilsti
+          - "**piebildi**"
+          - "**piebildīsi**"
+      - id: third person singular
+        values:
+          - piebilst
+          - "**piebilda**"
+          - "**piebildīs**"
+      - id: first person plural
+        values:
+          - piebilstam
+          - "**piebildām**"
+          - "**piebildīsim**"
+      - id: second person plural
+        values:
+          - piebilstat
+          - "**piebildāt**"
+          - "**piebildīsiet**, **piebildīsit**"
+      - id: third person plural
+        values:
+          - piebilst
+          - "**piebilda**"
+          - "**piebildīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piebildis**"
+          - "esmu **piebildusi**"
+          - "biju **piebildis**"
+          - "biju **piebildusi**"
+          - "būšu **piebildis**"
+          - "būšu **piebildusi**"
+      - id: second person singular
+        values:
+          - "esi **piebildis**"
+          - "esi **piebildusi**"
+          - "biji **piebildis**"
+          - "biji **piebildusi**"
+          - "būsi **piebildis**"
+          - "būsi **piebildusi**"
+      - id: third person singular
+        values:
+          - "ir **piebildis**"
+          - "ir **piebildusi**"
+          - "bija **piebildis**"
+          - "bija **piebildusi**"
+          - "būs **piebildis**"
+          - "būs **piebildusi**"
+      - id: first person plural
+        values:
+          - "esam **piebilduši**"
+          - "esam **piebildušas**"
+          - "bijām **piebilduši**"
+          - "bijām **piebildušas**"
+          - "būsim **piebilduši**"
+          - "būsim **piebildušas**"
+      - id: second person plural
+        values:
+          - "esat **piebilduši**"
+          - "esat **piebildušas**"
+          - "bijāt **piebilduši**"
+          - "bijāt **piebildušas**"
+          - "būsiet **piebilduši**, būsit **piebilduši**"
+          - "būsiet **piebildušas**, būsit **piebildušas**"
+      - id: third person plural
+        values:
+          - "ir **piebilduši**"
+          - "ir **piebildušas**"
+          - "bija **piebilduši**"
+          - "bija **piebildušas**"
+          - "būs **piebilduši**"
+          - "būs **piebildušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piebilsti
+      - id: first person plural
+        values:
+          - "**piebildīsim**"
+      - id: second person plural
+        values:
+          - piebilstiet
+      - id: third person, singular and plural
+        values:
+          - lai piebilst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piebilstot
+          - "**piebildīšot**"
+      - id: second person, singular and plural
+        values:
+          - piebilstot
+          - "**piebildīšot**"
+      - id: third person, singular and plural
+        values:
+          - piebilstot
+          - "**piebildīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piebildis**"
+          - "esot **piebilduši**"
+          - "esot **piebildusi**"
+          - "esot **piebildušas**"
+      - id: perfect future
+        values:
+          - "būšot **piebildis**"
+          - "būšot **piebilduši**"
+          - "būšot **piebildusi**"
+          - "būšot **piebildušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piebilstu
+          - piebilstu
+          - piebilstu
+          - piebilstu
+      - id: past
+        values:
+          - "būtu **piebildis**"
+          - "būtu **piebilduši**"
+          - "būtu **piebildusi**"
+          - "būtu **piebildušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiebilst
+      - id: past
+        values:
+          - bija jāpiebilst
+      - id: future
+        values:
+          - būs jāpiebilst
+      - id: reported
+        values:
+          - esot jāpiebilst
+      - id: conditional
+        values:
+          - būtu jāpiebilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piebilstošs
+          - piebilstoši
+          - piebilstoša
+          - piebilstošas
+      - id: partly declinable
+        values:
+          - "**piebilzdams**"
+          - "**piebilzdami**"
+          - "**piebilzdama**"
+          - "**piebilzdamas**"
+      - id: indeclinable -ot
+        values:
+          - piebilstot
+          - piebilstot
+          - piebilstot
+          - piebilstot
+      - id: indeclinable -am
+        values:
+          - piebilstam
+          - piebilstam
+          - piebilstam
+          - piebilstam
+      - id: past active
+        values:
+          - "**piebildis**"
+          - "**piebilduši**"
+          - "**piebildusi**"
+          - "**piebildušas**"
+      - id: present passive
+        values:
+          - piebilstams
+          - piebilstami
+          - piebilstama
+          - piebilstamas
+      - id: past passive
+        values:
+          - piebilsts
+          - piebilsti
+          - piebilsta
+          - piebilstas

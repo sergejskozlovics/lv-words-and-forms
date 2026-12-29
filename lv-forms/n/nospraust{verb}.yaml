@@ -1,0 +1,244 @@
+entry: nospraust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nospraužu**"
+          - "**nospraudu**"
+          - "**nospraudīšu**"
+      - id: second person singular
+        values:
+          - "**nospraud**"
+          - "**nospraudi**"
+          - "**nospraudīsi**"
+      - id: third person singular
+        values:
+          - "**nosprauž**"
+          - "**nosprauda**"
+          - "**nospraudīs**"
+      - id: first person plural
+        values:
+          - "**nospraužam**"
+          - "**nospraudām**"
+          - "**nospraudīsim**"
+      - id: second person plural
+        values:
+          - "**nospraužat**"
+          - "**nospraudāt**"
+          - "**nospraudīsiet**, **nospraudīsit**"
+      - id: third person plural
+        values:
+          - "**nosprauž**"
+          - "**nosprauda**"
+          - "**nospraudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nospraudis**"
+          - "esmu **nospraudusi**"
+          - "biju **nospraudis**"
+          - "biju **nospraudusi**"
+          - "būšu **nospraudis**"
+          - "būšu **nospraudusi**"
+      - id: second person singular
+        values:
+          - "esi **nospraudis**"
+          - "esi **nospraudusi**"
+          - "biji **nospraudis**"
+          - "biji **nospraudusi**"
+          - "būsi **nospraudis**"
+          - "būsi **nospraudusi**"
+      - id: third person singular
+        values:
+          - "ir **nospraudis**"
+          - "ir **nospraudusi**"
+          - "bija **nospraudis**"
+          - "bija **nospraudusi**"
+          - "būs **nospraudis**"
+          - "būs **nospraudusi**"
+      - id: first person plural
+        values:
+          - "esam **nosprauduši**"
+          - "esam **nospraudušas**"
+          - "bijām **nosprauduši**"
+          - "bijām **nospraudušas**"
+          - "būsim **nosprauduši**"
+          - "būsim **nospraudušas**"
+      - id: second person plural
+        values:
+          - "esat **nosprauduši**"
+          - "esat **nospraudušas**"
+          - "bijāt **nosprauduši**"
+          - "bijāt **nospraudušas**"
+          - "būsiet **nosprauduši**, būsit **nosprauduši**"
+          - "būsiet **nospraudušas**, būsit **nospraudušas**"
+      - id: third person plural
+        values:
+          - "ir **nosprauduši**"
+          - "ir **nospraudušas**"
+          - "bija **nosprauduši**"
+          - "bija **nospraudušas**"
+          - "būs **nosprauduši**"
+          - "būs **nospraudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nospraud**"
+      - id: first person plural
+        values:
+          - "**nospraudīsim**"
+      - id: second person plural
+        values:
+          - "**nospraudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nosprauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nospraužot**"
+          - "**nospraudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**nospraužot**"
+          - "**nospraudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**nospraužot**"
+          - "**nospraudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nospraudis**"
+          - "esot **nosprauduši**"
+          - "esot **nospraudusi**"
+          - "esot **nospraudušas**"
+      - id: perfect future
+        values:
+          - "būšot **nospraudis**"
+          - "būšot **nosprauduši**"
+          - "būšot **nospraudusi**"
+          - "būšot **nospraudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nospraustu
+          - nospraustu
+          - nospraustu
+          - nospraustu
+      - id: past
+        values:
+          - "būtu **nospraudis**"
+          - "būtu **nosprauduši**"
+          - "būtu **nospraudusi**"
+          - "būtu **nospraudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānosprauž**"
+      - id: past
+        values:
+          - "bija **jānosprauž**"
+      - id: future
+        values:
+          - "būs **jānosprauž**"
+      - id: reported
+        values:
+          - "esot **jānosprauž**"
+      - id: conditional
+        values:
+          - "būtu **jānosprauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nospraužošs**"
+          - "**nospraužoši**"
+          - "**nospraužoša**"
+          - "**nospraužošas**"
+      - id: partly declinable
+        values:
+          - "**nosprauzdams**"
+          - "**nosprauzdami**"
+          - "**nosprauzdama**"
+          - "**nosprauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**nospraužot**"
+          - "**nospraužot**"
+          - "**nospraužot**"
+          - "**nospraužot**"
+      - id: indeclinable -am
+        values:
+          - "**nospraužam**"
+          - "**nospraužam**"
+          - "**nospraužam**"
+          - "**nospraužam**"
+      - id: past active
+        values:
+          - "**nospraudis**"
+          - "**nosprauduši**"
+          - "**nospraudusi**"
+          - "**nospraudušas**"
+      - id: present passive
+        values:
+          - "**nospraužams**"
+          - "**nospraužami**"
+          - "**nospraužama**"
+          - "**nospraužamas**"
+      - id: past passive
+        values:
+          - nosprausts
+          - nosprausti
+          - nosprausta
+          - nospraustas

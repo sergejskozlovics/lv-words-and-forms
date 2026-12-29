@@ -1,0 +1,244 @@
+entry: aizspert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - aizsperu
+          - "**aizspēru**"
+          - aizsperšu
+      - id: second person singular
+        values:
+          - aizsper
+          - "**aizspēri**"
+          - aizspersi
+      - id: third person singular
+        values:
+          - aizsper
+          - "**aizspēra**"
+          - aizspers
+      - id: first person plural
+        values:
+          - aizsperam
+          - "**aizspērām**"
+          - aizspersim
+      - id: second person plural
+        values:
+          - aizsperat
+          - "**aizspērāt**"
+          - "aizspersiet, aizspersit"
+      - id: third person plural
+        values:
+          - aizsper
+          - "**aizspēra**"
+          - aizspers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizspēris**"
+          - "esmu **aizspērusi**"
+          - "biju **aizspēris**"
+          - "biju **aizspērusi**"
+          - "būšu **aizspēris**"
+          - "būšu **aizspērusi**"
+      - id: second person singular
+        values:
+          - "esi **aizspēris**"
+          - "esi **aizspērusi**"
+          - "biji **aizspēris**"
+          - "biji **aizspērusi**"
+          - "būsi **aizspēris**"
+          - "būsi **aizspērusi**"
+      - id: third person singular
+        values:
+          - "ir **aizspēris**"
+          - "ir **aizspērusi**"
+          - "bija **aizspēris**"
+          - "bija **aizspērusi**"
+          - "būs **aizspēris**"
+          - "būs **aizspērusi**"
+      - id: first person plural
+        values:
+          - "esam **aizspēruši**"
+          - "esam **aizspērušas**"
+          - "bijām **aizspēruši**"
+          - "bijām **aizspērušas**"
+          - "būsim **aizspēruši**"
+          - "būsim **aizspērušas**"
+      - id: second person plural
+        values:
+          - "esat **aizspēruši**"
+          - "esat **aizspērušas**"
+          - "bijāt **aizspēruši**"
+          - "bijāt **aizspērušas**"
+          - "būsiet **aizspēruši**, būsit **aizspēruši**"
+          - "būsiet **aizspērušas**, būsit **aizspērušas**"
+      - id: third person plural
+        values:
+          - "ir **aizspēruši**"
+          - "ir **aizspērušas**"
+          - "bija **aizspēruši**"
+          - "bija **aizspērušas**"
+          - "būs **aizspēruši**"
+          - "būs **aizspērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - aizsper
+      - id: first person plural
+        values:
+          - aizspersim
+      - id: second person plural
+        values:
+          - aizsperiet
+      - id: third person, singular and plural
+        values:
+          - lai aizsper
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - aizsperot
+          - aizsperšot
+      - id: second person, singular and plural
+        values:
+          - aizsperot
+          - aizsperšot
+      - id: third person, singular and plural
+        values:
+          - aizsperot
+          - aizsperšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizspēris**"
+          - "esot **aizspēruši**"
+          - "esot **aizspērusi**"
+          - "esot **aizspērušas**"
+      - id: perfect future
+        values:
+          - "būšot **aizspēris**"
+          - "būšot **aizspēruši**"
+          - "būšot **aizspērusi**"
+          - "būšot **aizspērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizspertu
+          - aizspertu
+          - aizspertu
+          - aizspertu
+      - id: past
+        values:
+          - "būtu **aizspēris**"
+          - "būtu **aizspēruši**"
+          - "būtu **aizspērusi**"
+          - "būtu **aizspērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāaizsper
+      - id: past
+        values:
+          - bija jāaizsper
+      - id: future
+        values:
+          - būs jāaizsper
+      - id: reported
+        values:
+          - esot jāaizsper
+      - id: conditional
+        values:
+          - būtu jāaizsper
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - aizsperošs
+          - aizsperoši
+          - aizsperoša
+          - aizsperošas
+      - id: partly declinable
+        values:
+          - aizsperdams
+          - aizsperdami
+          - aizsperdama
+          - aizsperdamas
+      - id: indeclinable -ot
+        values:
+          - aizsperot
+          - aizsperot
+          - aizsperot
+          - aizsperot
+      - id: indeclinable -am
+        values:
+          - aizsperam
+          - aizsperam
+          - aizsperam
+          - aizsperam
+      - id: past active
+        values:
+          - "**aizspēris**"
+          - "**aizspēruši**"
+          - "**aizspērusi**"
+          - "**aizspērušas**"
+      - id: present passive
+        values:
+          - aizsperams
+          - aizsperami
+          - aizsperama
+          - aizsperamas
+      - id: past passive
+        values:
+          - aizsperts
+          - aizsperti
+          - aizsperta
+          - aizspertas

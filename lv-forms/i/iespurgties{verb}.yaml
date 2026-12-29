@@ -1,0 +1,244 @@
+entry: iespurgties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iespurdzos**, iespurgstos"
+          - "**iespurdzos**, iespurgos"
+          - iespurgšos
+      - id: second person singular
+        values:
+          - "**iespurdzies**, iespurgsties"
+          - "**iespurdzies**, iespurgies"
+          - iespurgsies
+      - id: third person singular
+        values:
+          - "**iespurdzas**, iespurgstas"
+          - "**iespurdzās**, iespurgās"
+          - iespurgsies
+      - id: first person plural
+        values:
+          - "**iespurdzamies**, iespurgstamies"
+          - "**iespurdzāmies**, iespurgāmies"
+          - iespurgsimies
+      - id: second person plural
+        values:
+          - "**iespurdzaties**, iespurgstaties"
+          - "**iespurdzāties**, iespurgāties"
+          - "iespurgsieties, iespurgsities"
+      - id: third person plural
+        values:
+          - "**iespurdzas**, iespurgstas"
+          - "**iespurdzās**, iespurgās"
+          - iespurgsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iespurdzies**"
+          - esmu iespurgusies
+          - "biju **iespurdzies**"
+          - biju iespurgusies
+          - "būšu **iespurdzies**"
+          - būšu iespurgusies
+      - id: second person singular
+        values:
+          - "esi **iespurdzies**"
+          - esi iespurgusies
+          - "biji **iespurdzies**"
+          - biji iespurgusies
+          - "būsi **iespurdzies**"
+          - būsi iespurgusies
+      - id: third person singular
+        values:
+          - "ir **iespurdzies**"
+          - ir iespurgusies
+          - "bija **iespurdzies**"
+          - bija iespurgusies
+          - "būs **iespurdzies**"
+          - būs iespurgusies
+      - id: first person plural
+        values:
+          - esam iespurgušies
+          - esam iespurgušās
+          - bijām iespurgušies
+          - bijām iespurgušās
+          - būsim iespurgušies
+          - būsim iespurgušās
+      - id: second person plural
+        values:
+          - esat iespurgušies
+          - esat iespurgušās
+          - bijāt iespurgušies
+          - bijāt iespurgušās
+          - "būsiet iespurgušies, būsit iespurgušies"
+          - "būsiet iespurgušās, būsit iespurgušās"
+      - id: third person plural
+        values:
+          - ir iespurgušies
+          - ir iespurgušās
+          - bija iespurgušies
+          - bija iespurgušās
+          - būs iespurgušies
+          - būs iespurgušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iespurdzies**, iespurgsties"
+      - id: first person plural
+        values:
+          - "iespurgsimies, **iespurdzamies**, iespurgstamies"
+      - id: second person plural
+        values:
+          - "**iespurdzieties**, iespurgstieties"
+      - id: third person, singular and plural
+        values:
+          - "lai **iespurdzas**, lai iespurgstas"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iespurdzoties**, iespurgstoties"
+          - iespurgšoties
+      - id: second person, singular and plural
+        values:
+          - "**iespurdzoties**, iespurgstoties"
+          - iespurgšoties
+      - id: third person, singular and plural
+        values:
+          - "**iespurdzoties**, iespurgstoties"
+          - iespurgšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iespurdzies**"
+          - esot iespurgušies
+          - esot iespurgusies
+          - esot iespurgušās
+      - id: perfect future
+        values:
+          - "būšot **iespurdzies**"
+          - būšot iespurgušies
+          - būšot iespurgusies
+          - būšot iespurgušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iespurgtos
+          - iespurgtos
+          - iespurgtos
+          - iespurgtos
+      - id: past
+        values:
+          - "būtu **iespurdzies**"
+          - būtu iespurgušies
+          - būtu iespurgusies
+          - būtu iespurgušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiespurdzas**, jāiespurgstas"
+      - id: past
+        values:
+          - "bija **jāiespurdzas**, bija jāiespurgstas"
+      - id: future
+        values:
+          - "būs **jāiespurdzas**, būs jāiespurgstas"
+      - id: reported
+        values:
+          - "esot **jāiespurdzas**, esot jāiespurgstas"
+      - id: conditional
+        values:
+          - "būtu **jāiespurdzas**, būtu jāiespurgstas"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iespurdzošies**"
+          - "**iespurdzošies**"
+          - "**iespurdzošās**"
+          - "**iespurdzošās**"
+      - id: partly declinable
+        values:
+          - iespurgdamies
+          - iespurgdamies
+          - iespurgdamās
+          - iespurgdamās
+      - id: indeclinable -ot
+        values:
+          - "**iespurdzoties**, iespurgstoties"
+          - "**iespurdzoties**, iespurgstoties"
+          - "**iespurdzoties**, iespurgstoties"
+          - "**iespurdzoties**, iespurgstoties"
+      - id: indeclinable -am
+        values:
+          - "**iespurdzamies**, iespurgstamies"
+          - "**iespurdzamies**, iespurgstamies"
+          - "**iespurdzamies**, iespurgstamies"
+          - "**iespurdzamies**, iespurgstamies"
+      - id: past active
+        values:
+          - "**iespurdzies**"
+          - iespurgušies
+          - iespurgusies
+          - iespurgušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: jukt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**jūku**"
+          - juku
+          - jukšu
+      - id: second person singular
+        values:
+          - "**jūc**"
+          - juki
+          - juksi
+      - id: third person singular
+        values:
+          - "**jūk**"
+          - juka
+          - juks
+      - id: first person plural
+        values:
+          - "**jūkam**"
+          - jukām
+          - juksim
+      - id: second person plural
+        values:
+          - "**jūkat**"
+          - jukāt
+          - "juksiet, juksit"
+      - id: third person plural
+        values:
+          - "**jūk**"
+          - juka
+          - juks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **jucis**"
+          - esmu jukusi
+          - "biju **jucis**"
+          - biju jukusi
+          - "būšu **jucis**"
+          - būšu jukusi
+      - id: second person singular
+        values:
+          - "esi **jucis**"
+          - esi jukusi
+          - "biji **jucis**"
+          - biji jukusi
+          - "būsi **jucis**"
+          - būsi jukusi
+      - id: third person singular
+        values:
+          - "ir **jucis**"
+          - ir jukusi
+          - "bija **jucis**"
+          - bija jukusi
+          - "būs **jucis**"
+          - būs jukusi
+      - id: first person plural
+        values:
+          - esam jukuši
+          - esam jukušas
+          - bijām jukuši
+          - bijām jukušas
+          - būsim jukuši
+          - būsim jukušas
+      - id: second person plural
+        values:
+          - esat jukuši
+          - esat jukušas
+          - bijāt jukuši
+          - bijāt jukušas
+          - "būsiet jukuši, būsit jukuši"
+          - "būsiet jukušas, būsit jukušas"
+      - id: third person plural
+        values:
+          - ir jukuši
+          - ir jukušas
+          - bija jukuši
+          - bija jukušas
+          - būs jukuši
+          - būs jukušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**jūc**"
+      - id: first person plural
+        values:
+          - juksim
+      - id: second person plural
+        values:
+          - "**jūciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **jūk**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**jūkot**"
+          - jukšot
+      - id: second person, singular and plural
+        values:
+          - "**jūkot**"
+          - jukšot
+      - id: third person, singular and plural
+        values:
+          - "**jūkot**"
+          - jukšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **jucis**"
+          - esot jukuši
+          - esot jukusi
+          - esot jukušas
+      - id: perfect future
+        values:
+          - "būšot **jucis**"
+          - būšot jukuši
+          - būšot jukusi
+          - būšot jukušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - juktu
+          - juktu
+          - juktu
+          - juktu
+      - id: past
+        values:
+          - "būtu **jucis**"
+          - būtu jukuši
+          - būtu jukusi
+          - būtu jukušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jājūk**"
+      - id: past
+        values:
+          - "bija **jājūk**"
+      - id: future
+        values:
+          - "būs **jājūk**"
+      - id: reported
+        values:
+          - "esot **jājūk**"
+      - id: conditional
+        values:
+          - "būtu **jājūk**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**jūkošs**"
+          - "**jūkoši**"
+          - "**jūkoša**"
+          - "**jūkošas**"
+      - id: partly declinable
+        values:
+          - jukdams
+          - jukdami
+          - jukdama
+          - jukdamas
+      - id: indeclinable -ot
+        values:
+          - "**jūkot**"
+          - "**jūkot**"
+          - "**jūkot**"
+          - "**jūkot**"
+      - id: indeclinable -am
+        values:
+          - "**jūkam**"
+          - "**jūkam**"
+          - "**jūkam**"
+          - "**jūkam**"
+      - id: past active
+        values:
+          - "**jucis**"
+          - jukuši
+          - jukusi
+          - jukušas
+      - id: present passive
+        values:
+          - "**jūkams**"
+          - "**jūkami**"
+          - "**jūkama**"
+          - "**jūkamas**"
+      - id: past passive
+        values:
+          - jukts
+          - jukti
+          - jukta
+          - juktas

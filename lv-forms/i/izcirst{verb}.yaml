@@ -1,0 +1,244 @@
+entry: izcirst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izcērtu**"
+          - "**izcirtu**"
+          - "**izcirtīšu**"
+      - id: second person singular
+        values:
+          - "**izcērt**"
+          - "**izcirti**"
+          - "**izcirtīsi**"
+      - id: third person singular
+        values:
+          - "**izcērt**"
+          - "**izcirta**"
+          - "**izcirtīs**"
+      - id: first person plural
+        values:
+          - "**izcērtam**"
+          - "**izcirtām**"
+          - "**izcirtīsim**"
+      - id: second person plural
+        values:
+          - "**izcērtat**"
+          - "**izcirtāt**"
+          - "**izcirtīsiet**, **izcirtīsit**"
+      - id: third person plural
+        values:
+          - "**izcērt**"
+          - "**izcirta**"
+          - "**izcirtīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izcirtis**"
+          - "esmu **izcirtusi**"
+          - "biju **izcirtis**"
+          - "biju **izcirtusi**"
+          - "būšu **izcirtis**"
+          - "būšu **izcirtusi**"
+      - id: second person singular
+        values:
+          - "esi **izcirtis**"
+          - "esi **izcirtusi**"
+          - "biji **izcirtis**"
+          - "biji **izcirtusi**"
+          - "būsi **izcirtis**"
+          - "būsi **izcirtusi**"
+      - id: third person singular
+        values:
+          - "ir **izcirtis**"
+          - "ir **izcirtusi**"
+          - "bija **izcirtis**"
+          - "bija **izcirtusi**"
+          - "būs **izcirtis**"
+          - "būs **izcirtusi**"
+      - id: first person plural
+        values:
+          - "esam **izcirtuši**"
+          - "esam **izcirtušas**"
+          - "bijām **izcirtuši**"
+          - "bijām **izcirtušas**"
+          - "būsim **izcirtuši**"
+          - "būsim **izcirtušas**"
+      - id: second person plural
+        values:
+          - "esat **izcirtuši**"
+          - "esat **izcirtušas**"
+          - "bijāt **izcirtuši**"
+          - "bijāt **izcirtušas**"
+          - "būsiet **izcirtuši**, būsit **izcirtuši**"
+          - "būsiet **izcirtušas**, būsit **izcirtušas**"
+      - id: third person plural
+        values:
+          - "ir **izcirtuši**"
+          - "ir **izcirtušas**"
+          - "bija **izcirtuši**"
+          - "bija **izcirtušas**"
+          - "būs **izcirtuši**"
+          - "būs **izcirtušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izcērt**"
+      - id: first person plural
+        values:
+          - "**izcirtīsim**"
+      - id: second person plural
+        values:
+          - "**izcērtiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izcērt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izcērtot**"
+          - "**izcirtīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izcērtot**"
+          - "**izcirtīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izcērtot**"
+          - "**izcirtīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izcirtis**"
+          - "esot **izcirtuši**"
+          - "esot **izcirtusi**"
+          - "esot **izcirtušas**"
+      - id: perfect future
+        values:
+          - "būšot **izcirtis**"
+          - "būšot **izcirtuši**"
+          - "būšot **izcirtusi**"
+          - "būšot **izcirtušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izcirstu
+          - izcirstu
+          - izcirstu
+          - izcirstu
+      - id: past
+        values:
+          - "būtu **izcirtis**"
+          - "būtu **izcirtuši**"
+          - "būtu **izcirtusi**"
+          - "būtu **izcirtušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizcērt**"
+      - id: past
+        values:
+          - "bija **jāizcērt**"
+      - id: future
+        values:
+          - "būs **jāizcērt**"
+      - id: reported
+        values:
+          - "esot **jāizcērt**"
+      - id: conditional
+        values:
+          - "būtu **jāizcērt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izcērtošs**"
+          - "**izcērtoši**"
+          - "**izcērtoša**"
+          - "**izcērtošas**"
+      - id: partly declinable
+        values:
+          - "**izcirzdams**"
+          - "**izcirzdami**"
+          - "**izcirzdama**"
+          - "**izcirzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izcērtot**"
+          - "**izcērtot**"
+          - "**izcērtot**"
+          - "**izcērtot**"
+      - id: indeclinable -am
+        values:
+          - "**izcērtam**"
+          - "**izcērtam**"
+          - "**izcērtam**"
+          - "**izcērtam**"
+      - id: past active
+        values:
+          - "**izcirtis**"
+          - "**izcirtuši**"
+          - "**izcirtusi**"
+          - "**izcirtušas**"
+      - id: present passive
+        values:
+          - "**izcērtams**"
+          - "**izcērtami**"
+          - "**izcērtama**"
+          - "**izcērtamas**"
+      - id: past passive
+        values:
+          - izcirsts
+          - izcirsti
+          - izcirsta
+          - izcirstas

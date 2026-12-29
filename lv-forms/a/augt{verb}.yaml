@@ -1,0 +1,244 @@
+entry: augt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - augu
+          - augu
+          - augšu
+      - id: second person singular
+        values:
+          - "**audz**"
+          - augi
+          - augsi
+      - id: third person singular
+        values:
+          - aug
+          - auga
+          - augs
+      - id: first person plural
+        values:
+          - augam
+          - augām
+          - augsim
+      - id: second person plural
+        values:
+          - augat
+          - augāt
+          - "augsiet, augsit"
+      - id: third person plural
+        values:
+          - aug
+          - auga
+          - augs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **audzis**"
+          - esmu augusi
+          - "biju **audzis**"
+          - biju augusi
+          - "būšu **audzis**"
+          - būšu augusi
+      - id: second person singular
+        values:
+          - "esi **audzis**"
+          - esi augusi
+          - "biji **audzis**"
+          - biji augusi
+          - "būsi **audzis**"
+          - būsi augusi
+      - id: third person singular
+        values:
+          - "ir **audzis**"
+          - ir augusi
+          - "bija **audzis**"
+          - bija augusi
+          - "būs **audzis**"
+          - būs augusi
+      - id: first person plural
+        values:
+          - esam auguši
+          - esam augušas
+          - bijām auguši
+          - bijām augušas
+          - būsim auguši
+          - būsim augušas
+      - id: second person plural
+        values:
+          - esat auguši
+          - esat augušas
+          - bijāt auguši
+          - bijāt augušas
+          - "būsiet auguši, būsit auguši"
+          - "būsiet augušas, būsit augušas"
+      - id: third person plural
+        values:
+          - ir auguši
+          - ir augušas
+          - bija auguši
+          - bija augušas
+          - būs auguši
+          - būs augušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**audz**"
+      - id: first person plural
+        values:
+          - augsim
+      - id: second person plural
+        values:
+          - "**audziet**"
+      - id: third person, singular and plural
+        values:
+          - lai aug
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - augot
+          - augšot
+      - id: second person, singular and plural
+        values:
+          - augot
+          - augšot
+      - id: third person, singular and plural
+        values:
+          - augot
+          - augšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **audzis**"
+          - esot auguši
+          - esot augusi
+          - esot augušas
+      - id: perfect future
+        values:
+          - "būšot **audzis**"
+          - būšot auguši
+          - būšot augusi
+          - būšot augušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - augtu
+          - augtu
+          - augtu
+          - augtu
+      - id: past
+        values:
+          - "būtu **audzis**"
+          - būtu auguši
+          - būtu augusi
+          - būtu augušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāaug
+      - id: past
+        values:
+          - bija jāaug
+      - id: future
+        values:
+          - būs jāaug
+      - id: reported
+        values:
+          - esot jāaug
+      - id: conditional
+        values:
+          - būtu jāaug
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - augošs
+          - augoši
+          - augoša
+          - augošas
+      - id: partly declinable
+        values:
+          - augdams
+          - augdami
+          - augdama
+          - augdamas
+      - id: indeclinable -ot
+        values:
+          - augot
+          - augot
+          - augot
+          - augot
+      - id: indeclinable -am
+        values:
+          - augam
+          - augam
+          - augam
+          - augam
+      - id: past active
+        values:
+          - "**audzis**"
+          - auguši
+          - augusi
+          - augušas
+      - id: present passive
+        values:
+          - augams
+          - augami
+          - augama
+          - augamas
+      - id: past passive
+        values:
+          - augts
+          - augti
+          - augta
+          - augtas

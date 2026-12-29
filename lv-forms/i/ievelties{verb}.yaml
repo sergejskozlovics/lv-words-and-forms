@@ -1,0 +1,244 @@
+entry: ievelties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ieveļos**"
+          - "**ievēlos**"
+          - ievelšos
+      - id: second person singular
+        values:
+          - ievelies
+          - "**ievēlies**"
+          - ievelsies
+      - id: third person singular
+        values:
+          - "**ieveļas**"
+          - "**ievēlās**"
+          - ievelsies
+      - id: first person plural
+        values:
+          - "**ieveļamies**"
+          - "**ievēlāmies**"
+          - ievelsimies
+      - id: second person plural
+        values:
+          - "**ieveļaties**"
+          - "**ievēlāties**"
+          - "ievelsieties, ievelsities"
+      - id: third person plural
+        values:
+          - "**ieveļas**"
+          - "**ievēlās**"
+          - ievelsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ievēlies**"
+          - "esmu **ievēlusies**"
+          - "biju **ievēlies**"
+          - "biju **ievēlusies**"
+          - "būšu **ievēlies**"
+          - "būšu **ievēlusies**"
+      - id: second person singular
+        values:
+          - "esi **ievēlies**"
+          - "esi **ievēlusies**"
+          - "biji **ievēlies**"
+          - "biji **ievēlusies**"
+          - "būsi **ievēlies**"
+          - "būsi **ievēlusies**"
+      - id: third person singular
+        values:
+          - "ir **ievēlies**"
+          - "ir **ievēlusies**"
+          - "bija **ievēlies**"
+          - "bija **ievēlusies**"
+          - "būs **ievēlies**"
+          - "būs **ievēlusies**"
+      - id: first person plural
+        values:
+          - "esam **ievēlušies**"
+          - "esam **ievēlušās**"
+          - "bijām **ievēlušies**"
+          - "bijām **ievēlušās**"
+          - "būsim **ievēlušies**"
+          - "būsim **ievēlušās**"
+      - id: second person plural
+        values:
+          - "esat **ievēlušies**"
+          - "esat **ievēlušās**"
+          - "bijāt **ievēlušies**"
+          - "bijāt **ievēlušās**"
+          - "būsiet **ievēlušies**, būsit **ievēlušies**"
+          - "būsiet **ievēlušās**, būsit **ievēlušās**"
+      - id: third person plural
+        values:
+          - "ir **ievēlušies**"
+          - "ir **ievēlušās**"
+          - "bija **ievēlušies**"
+          - "bija **ievēlušās**"
+          - "būs **ievēlušies**"
+          - "būs **ievēlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ievelies
+      - id: first person plural
+        values:
+          - "ievelsimies, **ieveļamies**"
+      - id: second person plural
+        values:
+          - ievelieties
+      - id: third person, singular and plural
+        values:
+          - "lai **ieveļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ieveļoties**"
+          - ievelšoties
+      - id: second person, singular and plural
+        values:
+          - "**ieveļoties**"
+          - ievelšoties
+      - id: third person, singular and plural
+        values:
+          - "**ieveļoties**"
+          - ievelšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ievēlies**"
+          - "esot **ievēlušies**"
+          - "esot **ievēlusies**"
+          - "esot **ievēlušās**"
+      - id: perfect future
+        values:
+          - "būšot **ievēlies**"
+          - "būšot **ievēlušies**"
+          - "būšot **ievēlusies**"
+          - "būšot **ievēlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieveltos
+          - ieveltos
+          - ieveltos
+          - ieveltos
+      - id: past
+        values:
+          - "būtu **ievēlies**"
+          - "būtu **ievēlušies**"
+          - "būtu **ievēlusies**"
+          - "būtu **ievēlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāieveļas**"
+      - id: past
+        values:
+          - "bija **jāieveļas**"
+      - id: future
+        values:
+          - "būs **jāieveļas**"
+      - id: reported
+        values:
+          - "esot **jāieveļas**"
+      - id: conditional
+        values:
+          - "būtu **jāieveļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ieveļošies**"
+          - "**ieveļošies**"
+          - "**ieveļošās**"
+          - "**ieveļošās**"
+      - id: partly declinable
+        values:
+          - ieveldamies
+          - ieveldamies
+          - ieveldamās
+          - ieveldamās
+      - id: indeclinable -ot
+        values:
+          - "**ieveļoties**"
+          - "**ieveļoties**"
+          - "**ieveļoties**"
+          - "**ieveļoties**"
+      - id: indeclinable -am
+        values:
+          - "**ieveļamies**"
+          - "**ieveļamies**"
+          - "**ieveļamies**"
+          - "**ieveļamies**"
+      - id: past active
+        values:
+          - "**ievēlies**"
+          - "**ievēlušies**"
+          - "**ievēlusies**"
+          - "**ievēlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: apriet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apreju**"
+          - "**aprēju**"
+          - apriešu
+      - id: second person singular
+        values:
+          - "**aprej**"
+          - "**aprēji**"
+          - apriesi
+      - id: third person singular
+        values:
+          - "**aprej**"
+          - "**aprēja**"
+          - apries
+      - id: first person plural
+        values:
+          - "**aprejam**"
+          - "**aprējām**"
+          - apriesim
+      - id: second person plural
+        values:
+          - "**aprejat**"
+          - "**aprējāt**"
+          - "apriesiet, apriesit"
+      - id: third person plural
+        values:
+          - "**aprej**"
+          - "**aprēja**"
+          - apries
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aprējis**"
+          - "esmu **aprējusi**"
+          - "biju **aprējis**"
+          - "biju **aprējusi**"
+          - "būšu **aprējis**"
+          - "būšu **aprējusi**"
+      - id: second person singular
+        values:
+          - "esi **aprējis**"
+          - "esi **aprējusi**"
+          - "biji **aprējis**"
+          - "biji **aprējusi**"
+          - "būsi **aprējis**"
+          - "būsi **aprējusi**"
+      - id: third person singular
+        values:
+          - "ir **aprējis**"
+          - "ir **aprējusi**"
+          - "bija **aprējis**"
+          - "bija **aprējusi**"
+          - "būs **aprējis**"
+          - "būs **aprējusi**"
+      - id: first person plural
+        values:
+          - "esam **aprējuši**"
+          - "esam **aprējušas**"
+          - "bijām **aprējuši**"
+          - "bijām **aprējušas**"
+          - "būsim **aprējuši**"
+          - "būsim **aprējušas**"
+      - id: second person plural
+        values:
+          - "esat **aprējuši**"
+          - "esat **aprējušas**"
+          - "bijāt **aprējuši**"
+          - "bijāt **aprējušas**"
+          - "būsiet **aprējuši**, būsit **aprējuši**"
+          - "būsiet **aprējušas**, būsit **aprējušas**"
+      - id: third person plural
+        values:
+          - "ir **aprējuši**"
+          - "ir **aprējušas**"
+          - "bija **aprējuši**"
+          - "bija **aprējušas**"
+          - "būs **aprējuši**"
+          - "būs **aprējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aprej**"
+      - id: first person plural
+        values:
+          - "apriesim, **aprejam**"
+      - id: second person plural
+        values:
+          - "**aprejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aprej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aprejot**"
+          - apriešot
+      - id: second person, singular and plural
+        values:
+          - "**aprejot**"
+          - apriešot
+      - id: third person, singular and plural
+        values:
+          - "**aprejot**"
+          - apriešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aprējis**"
+          - "esot **aprējuši**"
+          - "esot **aprējusi**"
+          - "esot **aprējušas**"
+      - id: perfect future
+        values:
+          - "būšot **aprējis**"
+          - "būšot **aprējuši**"
+          - "būšot **aprējusi**"
+          - "būšot **aprējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aprietu
+          - aprietu
+          - aprietu
+          - aprietu
+      - id: past
+        values:
+          - "būtu **aprējis**"
+          - "būtu **aprējuši**"
+          - "būtu **aprējusi**"
+          - "būtu **aprējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaprej**"
+      - id: past
+        values:
+          - "bija **jāaprej**"
+      - id: future
+        values:
+          - "būs **jāaprej**"
+      - id: reported
+        values:
+          - "esot **jāaprej**"
+      - id: conditional
+        values:
+          - "būtu **jāaprej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aprejošs**"
+          - "**aprejoši**"
+          - "**aprejoša**"
+          - "**aprejošas**"
+      - id: partly declinable
+        values:
+          - apriedams
+          - apriedami
+          - apriedama
+          - apriedamas
+      - id: indeclinable -ot
+        values:
+          - "**aprejot**"
+          - "**aprejot**"
+          - "**aprejot**"
+          - "**aprejot**"
+      - id: indeclinable -am
+        values:
+          - "**aprejam**"
+          - "**aprejam**"
+          - "**aprejam**"
+          - "**aprejam**"
+      - id: past active
+        values:
+          - "**aprējis**"
+          - "**aprējuši**"
+          - "**aprējusi**"
+          - "**aprējušas**"
+      - id: present passive
+        values:
+          - "**aprejams**"
+          - "**aprejami**"
+          - "**aprejama**"
+          - "**aprejamas**"
+      - id: past passive
+        values:
+          - apriets
+          - aprieti
+          - aprieta
+          - aprietas

@@ -1,0 +1,244 @@
+entry: birzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**birstu**"
+          - birzu
+          - birzīšu
+      - id: second person singular
+        values:
+          - "**birsti**"
+          - birzi
+          - birzīsi
+      - id: third person singular
+        values:
+          - "**birst**"
+          - birza
+          - birzīs
+      - id: first person plural
+        values:
+          - "**birstam**"
+          - birzām
+          - birzīsim
+      - id: second person plural
+        values:
+          - "**birstat**"
+          - birzāt
+          - "birzīsiet, birzīsit"
+      - id: third person plural
+        values:
+          - "**birst**"
+          - birza
+          - birzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu birzis
+          - esmu birzusi
+          - biju birzis
+          - biju birzusi
+          - būšu birzis
+          - būšu birzusi
+      - id: second person singular
+        values:
+          - esi birzis
+          - esi birzusi
+          - biji birzis
+          - biji birzusi
+          - būsi birzis
+          - būsi birzusi
+      - id: third person singular
+        values:
+          - ir birzis
+          - ir birzusi
+          - bija birzis
+          - bija birzusi
+          - būs birzis
+          - būs birzusi
+      - id: first person plural
+        values:
+          - esam birzuši
+          - esam birzušas
+          - bijām birzuši
+          - bijām birzušas
+          - būsim birzuši
+          - būsim birzušas
+      - id: second person plural
+        values:
+          - esat birzuši
+          - esat birzušas
+          - bijāt birzuši
+          - bijāt birzušas
+          - "būsiet birzuši, būsit birzuši"
+          - "būsiet birzušas, būsit birzušas"
+      - id: third person plural
+        values:
+          - ir birzuši
+          - ir birzušas
+          - bija birzuši
+          - bija birzušas
+          - būs birzuši
+          - būs birzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**birsti**"
+      - id: first person plural
+        values:
+          - "birzīsim, **birstam**"
+      - id: second person plural
+        values:
+          - "**birstiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **birst**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**birstot**"
+          - birzīšot
+      - id: second person, singular and plural
+        values:
+          - "**birstot**"
+          - birzīšot
+      - id: third person, singular and plural
+        values:
+          - "**birstot**"
+          - birzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot birzis
+          - esot birzuši
+          - esot birzusi
+          - esot birzušas
+      - id: perfect future
+        values:
+          - būšot birzis
+          - būšot birzuši
+          - būšot birzusi
+          - būšot birzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - birztu
+          - birztu
+          - birztu
+          - birztu
+      - id: past
+        values:
+          - būtu birzis
+          - būtu birzuši
+          - būtu birzusi
+          - būtu birzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jābirst**"
+      - id: past
+        values:
+          - "bija **jābirst**"
+      - id: future
+        values:
+          - "būs **jābirst**"
+      - id: reported
+        values:
+          - "esot **jābirst**"
+      - id: conditional
+        values:
+          - "būtu **jābirst**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**birstošs**"
+          - "**birstoši**"
+          - "**birstoša**"
+          - "**birstošas**"
+      - id: partly declinable
+        values:
+          - birzdams
+          - birzdami
+          - birzdama
+          - birzdamas
+      - id: indeclinable -ot
+        values:
+          - "**birstot**"
+          - "**birstot**"
+          - "**birstot**"
+          - "**birstot**"
+      - id: indeclinable -am
+        values:
+          - "**birstam**"
+          - "**birstam**"
+          - "**birstam**"
+          - "**birstam**"
+      - id: past active
+        values:
+          - birzis
+          - birzuši
+          - birzusi
+          - birzušas
+      - id: present passive
+        values:
+          - "**birstams**"
+          - "**birstami**"
+          - "**birstama**"
+          - "**birstamas**"
+      - id: past passive
+        values:
+          - birzts
+          - birzti
+          - birzta
+          - birztas

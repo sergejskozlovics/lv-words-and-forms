@@ -1,0 +1,244 @@
+entry: atvemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atvemju
+          - "**atvēmu**"
+          - atvemšu
+      - id: second person singular
+        values:
+          - atvem
+          - "**atvēmi**"
+          - atvemsi
+      - id: third person singular
+        values:
+          - atvemj
+          - "**atvēma**"
+          - atvems
+      - id: first person plural
+        values:
+          - atvemjam
+          - "**atvēmām**"
+          - atvemsim
+      - id: second person plural
+        values:
+          - atvemjat
+          - "**atvēmāt**"
+          - "atvemsiet, atvemsit"
+      - id: third person plural
+        values:
+          - atvemj
+          - "**atvēma**"
+          - atvems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atvēmis**"
+          - "esmu **atvēmusi**"
+          - "biju **atvēmis**"
+          - "biju **atvēmusi**"
+          - "būšu **atvēmis**"
+          - "būšu **atvēmusi**"
+      - id: second person singular
+        values:
+          - "esi **atvēmis**"
+          - "esi **atvēmusi**"
+          - "biji **atvēmis**"
+          - "biji **atvēmusi**"
+          - "būsi **atvēmis**"
+          - "būsi **atvēmusi**"
+      - id: third person singular
+        values:
+          - "ir **atvēmis**"
+          - "ir **atvēmusi**"
+          - "bija **atvēmis**"
+          - "bija **atvēmusi**"
+          - "būs **atvēmis**"
+          - "būs **atvēmusi**"
+      - id: first person plural
+        values:
+          - "esam **atvēmuši**"
+          - "esam **atvēmušas**"
+          - "bijām **atvēmuši**"
+          - "bijām **atvēmušas**"
+          - "būsim **atvēmuši**"
+          - "būsim **atvēmušas**"
+      - id: second person plural
+        values:
+          - "esat **atvēmuši**"
+          - "esat **atvēmušas**"
+          - "bijāt **atvēmuši**"
+          - "bijāt **atvēmušas**"
+          - "būsiet **atvēmuši**, būsit **atvēmuši**"
+          - "būsiet **atvēmušas**, būsit **atvēmušas**"
+      - id: third person plural
+        values:
+          - "ir **atvēmuši**"
+          - "ir **atvēmušas**"
+          - "bija **atvēmuši**"
+          - "bija **atvēmušas**"
+          - "būs **atvēmuši**"
+          - "būs **atvēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atvem
+      - id: first person plural
+        values:
+          - "atvemsim, atvemjam"
+      - id: second person plural
+        values:
+          - atvemiet
+      - id: third person, singular and plural
+        values:
+          - lai atvemj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atvemjot
+          - atvemšot
+      - id: second person, singular and plural
+        values:
+          - atvemjot
+          - atvemšot
+      - id: third person, singular and plural
+        values:
+          - atvemjot
+          - atvemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atvēmis**"
+          - "esot **atvēmuši**"
+          - "esot **atvēmusi**"
+          - "esot **atvēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **atvēmis**"
+          - "būšot **atvēmuši**"
+          - "būšot **atvēmusi**"
+          - "būšot **atvēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atvemtu
+          - atvemtu
+          - atvemtu
+          - atvemtu
+      - id: past
+        values:
+          - "būtu **atvēmis**"
+          - "būtu **atvēmuši**"
+          - "būtu **atvēmusi**"
+          - "būtu **atvēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatvemj
+      - id: past
+        values:
+          - bija jāatvemj
+      - id: future
+        values:
+          - būs jāatvemj
+      - id: reported
+        values:
+          - esot jāatvemj
+      - id: conditional
+        values:
+          - būtu jāatvemj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atvemjošs
+          - atvemjoši
+          - atvemjoša
+          - atvemjošas
+      - id: partly declinable
+        values:
+          - atvemdams
+          - atvemdami
+          - atvemdama
+          - atvemdamas
+      - id: indeclinable -ot
+        values:
+          - atvemjot
+          - atvemjot
+          - atvemjot
+          - atvemjot
+      - id: indeclinable -am
+        values:
+          - atvemjam
+          - atvemjam
+          - atvemjam
+          - atvemjam
+      - id: past active
+        values:
+          - "**atvēmis**"
+          - "**atvēmuši**"
+          - "**atvēmusi**"
+          - "**atvēmušas**"
+      - id: present passive
+        values:
+          - atvemjams
+          - atvemjami
+          - atvemjama
+          - atvemjamas
+      - id: past passive
+        values:
+          - atvemts
+          - atvemti
+          - atvemta
+          - atvemtas

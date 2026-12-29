@@ -1,0 +1,244 @@
+entry: nomirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nomirstu
+          - nomiru
+          - nomiršu
+      - id: second person singular
+        values:
+          - nomirsti
+          - nomiri
+          - nomirsi
+      - id: third person singular
+        values:
+          - nomirst
+          - nomira
+          - nomirs
+      - id: first person plural
+        values:
+          - nomirstam
+          - nomirām
+          - nomirsim
+      - id: second person plural
+        values:
+          - nomirstat
+          - nomirāt
+          - "nomirsiet, nomirsit"
+      - id: third person plural
+        values:
+          - nomirst
+          - nomira
+          - nomirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nomiris
+          - esmu nomirusi
+          - biju nomiris
+          - biju nomirusi
+          - būšu nomiris
+          - būšu nomirusi
+      - id: second person singular
+        values:
+          - esi nomiris
+          - esi nomirusi
+          - biji nomiris
+          - biji nomirusi
+          - būsi nomiris
+          - būsi nomirusi
+      - id: third person singular
+        values:
+          - ir nomiris
+          - ir nomirusi
+          - bija nomiris
+          - bija nomirusi
+          - būs nomiris
+          - būs nomirusi
+      - id: first person plural
+        values:
+          - esam nomiruši
+          - esam nomirušas
+          - bijām nomiruši
+          - bijām nomirušas
+          - būsim nomiruši
+          - būsim nomirušas
+      - id: second person plural
+        values:
+          - esat nomiruši
+          - esat nomirušas
+          - bijāt nomiruši
+          - bijāt nomirušas
+          - "būsiet nomiruši, būsit nomiruši"
+          - "būsiet nomirušas, būsit nomirušas"
+      - id: third person plural
+        values:
+          - ir nomiruši
+          - ir nomirušas
+          - bija nomiruši
+          - bija nomirušas
+          - būs nomiruši
+          - būs nomirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nomirsti
+      - id: first person plural
+        values:
+          - nomirsim
+      - id: second person plural
+        values:
+          - nomirstiet
+      - id: third person, singular and plural
+        values:
+          - lai nomirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nomirstot
+          - nomiršot
+      - id: second person, singular and plural
+        values:
+          - nomirstot
+          - nomiršot
+      - id: third person, singular and plural
+        values:
+          - nomirstot
+          - nomiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nomiris
+          - esot nomiruši
+          - esot nomirusi
+          - esot nomirušas
+      - id: perfect future
+        values:
+          - būšot nomiris
+          - būšot nomiruši
+          - būšot nomirusi
+          - būšot nomirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nomirtu
+          - nomirtu
+          - nomirtu
+          - nomirtu
+      - id: past
+        values:
+          - būtu nomiris
+          - būtu nomiruši
+          - būtu nomirusi
+          - būtu nomirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānomirst
+      - id: past
+        values:
+          - bija jānomirst
+      - id: future
+        values:
+          - būs jānomirst
+      - id: reported
+        values:
+          - esot jānomirst
+      - id: conditional
+        values:
+          - būtu jānomirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nomirstošs
+          - nomirstoši
+          - nomirstoša
+          - nomirstošas
+      - id: partly declinable
+        values:
+          - nomirdams
+          - nomirdami
+          - nomirdama
+          - nomirdamas
+      - id: indeclinable -ot
+        values:
+          - nomirstot
+          - nomirstot
+          - nomirstot
+          - nomirstot
+      - id: indeclinable -am
+        values:
+          - nomirstam
+          - nomirstam
+          - nomirstam
+          - nomirstam
+      - id: past active
+        values:
+          - nomiris
+          - nomiruši
+          - nomirusi
+          - nomirušas
+      - id: present passive
+        values:
+          - nomirstams
+          - nomirstami
+          - nomirstama
+          - nomirstamas
+      - id: past passive
+        values:
+          - nomirts
+          - nomirti
+          - nomirta
+          - nomirtas

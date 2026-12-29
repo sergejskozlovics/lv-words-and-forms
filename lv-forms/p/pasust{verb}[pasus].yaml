@@ -1,0 +1,245 @@
+entry: pasust
+part-of-speech: verb
+conjugation: 1
+variant: pasus
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pasusu
+          - pasusu
+          - pasusīšu
+      - id: second person singular
+        values:
+          - pasus
+          - pasusi
+          - pasusīsi
+      - id: third person singular
+        values:
+          - pasus
+          - pasusa
+          - pasusīs
+      - id: first person plural
+        values:
+          - pasusam
+          - pasusām
+          - pasusīsim
+      - id: second person plural
+        values:
+          - pasusat
+          - pasusāt
+          - "pasusīsiet, pasusīsit"
+      - id: third person plural
+        values:
+          - pasus
+          - pasusa
+          - pasusīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pasusis
+          - esmu pasususi
+          - biju pasusis
+          - biju pasususi
+          - būšu pasusis
+          - būšu pasususi
+      - id: second person singular
+        values:
+          - esi pasusis
+          - esi pasususi
+          - biji pasusis
+          - biji pasususi
+          - būsi pasusis
+          - būsi pasususi
+      - id: third person singular
+        values:
+          - ir pasusis
+          - ir pasususi
+          - bija pasusis
+          - bija pasususi
+          - būs pasusis
+          - būs pasususi
+      - id: first person plural
+        values:
+          - esam pasusuši
+          - esam pasusušas
+          - bijām pasusuši
+          - bijām pasusušas
+          - būsim pasusuši
+          - būsim pasusušas
+      - id: second person plural
+        values:
+          - esat pasusuši
+          - esat pasusušas
+          - bijāt pasusuši
+          - bijāt pasusušas
+          - "būsiet pasusuši, būsit pasusuši"
+          - "būsiet pasusušas, būsit pasusušas"
+      - id: third person plural
+        values:
+          - ir pasusuši
+          - ir pasusušas
+          - bija pasusuši
+          - bija pasusušas
+          - būs pasusuši
+          - būs pasusušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pasus
+      - id: first person plural
+        values:
+          - "pasusīsim, pasusam"
+      - id: second person plural
+        values:
+          - pasusiet
+      - id: third person, singular and plural
+        values:
+          - lai pasus
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pasusot
+          - pasusīšot
+      - id: second person, singular and plural
+        values:
+          - pasusot
+          - pasusīšot
+      - id: third person, singular and plural
+        values:
+          - pasusot
+          - pasusīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pasusis
+          - esot pasusuši
+          - esot pasususi
+          - esot pasusušas
+      - id: perfect future
+        values:
+          - būšot pasusis
+          - būšot pasusuši
+          - būšot pasususi
+          - būšot pasusušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasustu
+          - pasustu
+          - pasustu
+          - pasustu
+      - id: past
+        values:
+          - būtu pasusis
+          - būtu pasusuši
+          - būtu pasususi
+          - būtu pasusušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpasus
+      - id: past
+        values:
+          - bija jāpasus
+      - id: future
+        values:
+          - būs jāpasus
+      - id: reported
+        values:
+          - esot jāpasus
+      - id: conditional
+        values:
+          - būtu jāpasus
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pasusošs
+          - pasusoši
+          - pasusoša
+          - pasusošas
+      - id: partly declinable
+        values:
+          - pasusdams
+          - pasusdami
+          - pasusdama
+          - pasusdamas
+      - id: indeclinable -ot
+        values:
+          - pasusot
+          - pasusot
+          - pasusot
+          - pasusot
+      - id: indeclinable -am
+        values:
+          - pasusam
+          - pasusam
+          - pasusam
+          - pasusam
+      - id: past active
+        values:
+          - pasusis
+          - pasusuši
+          - pasususi
+          - pasusušas
+      - id: present passive
+        values:
+          - pasusams
+          - pasusami
+          - pasusama
+          - pasusamas
+      - id: past passive
+        values:
+          - pasusts
+          - pasusti
+          - pasusta
+          - pasustas

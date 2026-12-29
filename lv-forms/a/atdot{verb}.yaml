@@ -1,0 +1,244 @@
+entry: atdot
+part-of-speech: verb
+conjugation: irregular
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atdodu**"
+          - "**atdevu**"
+          - "**atdošu**"
+      - id: second person singular
+        values:
+          - "**atdod**"
+          - "**atdevi**"
+          - "**atdosi**"
+      - id: third person singular
+        values:
+          - "**atdod**"
+          - "**atdeva**"
+          - "**atdos**"
+      - id: first person plural
+        values:
+          - "**atdodam**"
+          - "**atdevām**"
+          - "**atdosim**"
+      - id: second person plural
+        values:
+          - "**atdodat**"
+          - "**atdevāt**"
+          - "**atdosiet**, **atdosit**"
+      - id: third person plural
+        values:
+          - "**atdod**"
+          - "**atdeva**"
+          - "**atdos**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atdevis**"
+          - "esmu **atdevusi**"
+          - "biju **atdevis**"
+          - "biju **atdevusi**"
+          - "būšu **atdevis**"
+          - "būšu **atdevusi**"
+      - id: second person singular
+        values:
+          - "esi **atdevis**"
+          - "esi **atdevusi**"
+          - "biji **atdevis**"
+          - "biji **atdevusi**"
+          - "būsi **atdevis**"
+          - "būsi **atdevusi**"
+      - id: third person singular
+        values:
+          - "ir **atdevis**"
+          - "ir **atdevusi**"
+          - "bija **atdevis**"
+          - "bija **atdevusi**"
+          - "būs **atdevis**"
+          - "būs **atdevusi**"
+      - id: first person plural
+        values:
+          - "esam **atdevuši**"
+          - "esam **atdevušas**"
+          - "bijām **atdevuši**"
+          - "bijām **atdevušas**"
+          - "būsim **atdevuši**"
+          - "būsim **atdevušas**"
+      - id: second person plural
+        values:
+          - "esat **atdevuši**"
+          - "esat **atdevušas**"
+          - "bijāt **atdevuši**"
+          - "bijāt **atdevušas**"
+          - "būsiet **atdevuši**, būsit **atdevuši**"
+          - "būsiet **atdevušas**, būsit **atdevušas**"
+      - id: third person plural
+        values:
+          - "ir **atdevuši**"
+          - "ir **atdevušas**"
+          - "bija **atdevuši**"
+          - "bija **atdevušas**"
+          - "būs **atdevuši**"
+          - "būs **atdevušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atdod**"
+      - id: first person plural
+        values:
+          - "**atdosim**"
+      - id: second person plural
+        values:
+          - "**atdodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atdod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atdodot**"
+          - "**atdošot**"
+      - id: second person, singular and plural
+        values:
+          - "**atdodot**"
+          - "**atdošot**"
+      - id: third person, singular and plural
+        values:
+          - "**atdodot**"
+          - "**atdošot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atdevis**"
+          - "esot **atdevuši**"
+          - "esot **atdevusi**"
+          - "esot **atdevušas**"
+      - id: perfect future
+        values:
+          - "būšot **atdevis**"
+          - "būšot **atdevuši**"
+          - "būšot **atdevusi**"
+          - "būšot **atdevušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**atdotu**"
+          - "**atdotu**"
+          - "**atdotu**"
+          - "**atdotu**"
+      - id: past
+        values:
+          - "būtu **atdevis**"
+          - "būtu **atdevuši**"
+          - "būtu **atdevusi**"
+          - "būtu **atdevušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatdod**"
+      - id: past
+        values:
+          - "bija **jāatdod**"
+      - id: future
+        values:
+          - "būs **jāatdod**"
+      - id: reported
+        values:
+          - "esot **jāatdod**"
+      - id: conditional
+        values:
+          - "būtu **jāatdod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atdodošs**"
+          - "**atdodoši**"
+          - "**atdodoša**"
+          - "**atdodošas**"
+      - id: partly declinable
+        values:
+          - "**atdodams**"
+          - "**atdodami**"
+          - "**atdodama**"
+          - "**atdodamas**"
+      - id: indeclinable -ot
+        values:
+          - "**atdodot**"
+          - "**atdodot**"
+          - "**atdodot**"
+          - "**atdodot**"
+      - id: indeclinable -am
+        values:
+          - "**atdodam**"
+          - "**atdodam**"
+          - "**atdodam**"
+          - "**atdodam**"
+      - id: past active
+        values:
+          - "**atdevis**"
+          - "**atdevuši**"
+          - "**atdevusi**"
+          - "**atdevušas**"
+      - id: present passive
+        values:
+          - "**atdodams**"
+          - "**atdodami**"
+          - "**atdodama**"
+          - "**atdodamas**"
+      - id: past passive
+        values:
+          - "**atdots**"
+          - "**atdoti**"
+          - "**atdota**"
+          - "**atdotas**"

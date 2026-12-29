@@ -1,0 +1,244 @@
+entry: piekalst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piekalstu
+          - "**piekaltu**"
+          - "**piekaltīšu**"
+      - id: second person singular
+        values:
+          - piekalsti
+          - "**piekalti**"
+          - "**piekaltīsi**"
+      - id: third person singular
+        values:
+          - piekalst
+          - "**piekalta**"
+          - "**piekaltīs**"
+      - id: first person plural
+        values:
+          - piekalstam
+          - "**piekaltām**"
+          - "**piekaltīsim**"
+      - id: second person plural
+        values:
+          - piekalstat
+          - "**piekaltāt**"
+          - "**piekaltīsiet**, **piekaltīsit**"
+      - id: third person plural
+        values:
+          - piekalst
+          - "**piekalta**"
+          - "**piekaltīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piekaltis**"
+          - "esmu **piekaltusi**"
+          - "biju **piekaltis**"
+          - "biju **piekaltusi**"
+          - "būšu **piekaltis**"
+          - "būšu **piekaltusi**"
+      - id: second person singular
+        values:
+          - "esi **piekaltis**"
+          - "esi **piekaltusi**"
+          - "biji **piekaltis**"
+          - "biji **piekaltusi**"
+          - "būsi **piekaltis**"
+          - "būsi **piekaltusi**"
+      - id: third person singular
+        values:
+          - "ir **piekaltis**"
+          - "ir **piekaltusi**"
+          - "bija **piekaltis**"
+          - "bija **piekaltusi**"
+          - "būs **piekaltis**"
+          - "būs **piekaltusi**"
+      - id: first person plural
+        values:
+          - "esam **piekaltuši**"
+          - "esam **piekaltušas**"
+          - "bijām **piekaltuši**"
+          - "bijām **piekaltušas**"
+          - "būsim **piekaltuši**"
+          - "būsim **piekaltušas**"
+      - id: second person plural
+        values:
+          - "esat **piekaltuši**"
+          - "esat **piekaltušas**"
+          - "bijāt **piekaltuši**"
+          - "bijāt **piekaltušas**"
+          - "būsiet **piekaltuši**, būsit **piekaltuši**"
+          - "būsiet **piekaltušas**, būsit **piekaltušas**"
+      - id: third person plural
+        values:
+          - "ir **piekaltuši**"
+          - "ir **piekaltušas**"
+          - "bija **piekaltuši**"
+          - "bija **piekaltušas**"
+          - "būs **piekaltuši**"
+          - "būs **piekaltušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piekalsti
+      - id: first person plural
+        values:
+          - "**piekaltīsim**"
+      - id: second person plural
+        values:
+          - piekalstiet
+      - id: third person, singular and plural
+        values:
+          - lai piekalst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piekalstot
+          - "**piekaltīšot**"
+      - id: second person, singular and plural
+        values:
+          - piekalstot
+          - "**piekaltīšot**"
+      - id: third person, singular and plural
+        values:
+          - piekalstot
+          - "**piekaltīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piekaltis**"
+          - "esot **piekaltuši**"
+          - "esot **piekaltusi**"
+          - "esot **piekaltušas**"
+      - id: perfect future
+        values:
+          - "būšot **piekaltis**"
+          - "būšot **piekaltuši**"
+          - "būšot **piekaltusi**"
+          - "būšot **piekaltušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piekalstu
+          - piekalstu
+          - piekalstu
+          - piekalstu
+      - id: past
+        values:
+          - "būtu **piekaltis**"
+          - "būtu **piekaltuši**"
+          - "būtu **piekaltusi**"
+          - "būtu **piekaltušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiekalst
+      - id: past
+        values:
+          - bija jāpiekalst
+      - id: future
+        values:
+          - būs jāpiekalst
+      - id: reported
+        values:
+          - esot jāpiekalst
+      - id: conditional
+        values:
+          - būtu jāpiekalst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piekalstošs
+          - piekalstoši
+          - piekalstoša
+          - piekalstošas
+      - id: partly declinable
+        values:
+          - "**piekalzdams**"
+          - "**piekalzdami**"
+          - "**piekalzdama**"
+          - "**piekalzdamas**"
+      - id: indeclinable -ot
+        values:
+          - piekalstot
+          - piekalstot
+          - piekalstot
+          - piekalstot
+      - id: indeclinable -am
+        values:
+          - piekalstam
+          - piekalstam
+          - piekalstam
+          - piekalstam
+      - id: past active
+        values:
+          - "**piekaltis**"
+          - "**piekaltuši**"
+          - "**piekaltusi**"
+          - "**piekaltušas**"
+      - id: present passive
+        values:
+          - piekalstams
+          - piekalstami
+          - piekalstama
+          - piekalstamas
+      - id: past passive
+        values:
+          - piekalsts
+          - piekalsti
+          - piekalsta
+          - piekalstas

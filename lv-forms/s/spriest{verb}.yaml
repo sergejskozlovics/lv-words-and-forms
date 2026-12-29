@@ -1,0 +1,244 @@
+entry: spriest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**spriežu**"
+          - "**spriedu**"
+          - "**spriedīšu**"
+      - id: second person singular
+        values:
+          - "**spried**"
+          - "**spriedi**"
+          - "**spriedīsi**"
+      - id: third person singular
+        values:
+          - "**spriež**"
+          - "**sprieda**"
+          - "**spriedīs**"
+      - id: first person plural
+        values:
+          - "**spriežam**"
+          - "**spriedām**"
+          - "**spriedīsim**"
+      - id: second person plural
+        values:
+          - "**spriežat**"
+          - "**spriedāt**"
+          - "**spriedīsiet**, **spriedīsit**"
+      - id: third person plural
+        values:
+          - "**spriež**"
+          - "**sprieda**"
+          - "**spriedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **spriedis**"
+          - "esmu **spriedusi**"
+          - "biju **spriedis**"
+          - "biju **spriedusi**"
+          - "būšu **spriedis**"
+          - "būšu **spriedusi**"
+      - id: second person singular
+        values:
+          - "esi **spriedis**"
+          - "esi **spriedusi**"
+          - "biji **spriedis**"
+          - "biji **spriedusi**"
+          - "būsi **spriedis**"
+          - "būsi **spriedusi**"
+      - id: third person singular
+        values:
+          - "ir **spriedis**"
+          - "ir **spriedusi**"
+          - "bija **spriedis**"
+          - "bija **spriedusi**"
+          - "būs **spriedis**"
+          - "būs **spriedusi**"
+      - id: first person plural
+        values:
+          - "esam **sprieduši**"
+          - "esam **spriedušas**"
+          - "bijām **sprieduši**"
+          - "bijām **spriedušas**"
+          - "būsim **sprieduši**"
+          - "būsim **spriedušas**"
+      - id: second person plural
+        values:
+          - "esat **sprieduši**"
+          - "esat **spriedušas**"
+          - "bijāt **sprieduši**"
+          - "bijāt **spriedušas**"
+          - "būsiet **sprieduši**, būsit **sprieduši**"
+          - "būsiet **spriedušas**, būsit **spriedušas**"
+      - id: third person plural
+        values:
+          - "ir **sprieduši**"
+          - "ir **spriedušas**"
+          - "bija **sprieduši**"
+          - "bija **spriedušas**"
+          - "būs **sprieduši**"
+          - "būs **spriedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**spried**"
+      - id: first person plural
+        values:
+          - "**spriedīsim**"
+      - id: second person plural
+        values:
+          - "**spriediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **spriež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**spriežot**"
+          - "**spriedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**spriežot**"
+          - "**spriedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**spriežot**"
+          - "**spriedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **spriedis**"
+          - "esot **sprieduši**"
+          - "esot **spriedusi**"
+          - "esot **spriedušas**"
+      - id: perfect future
+        values:
+          - "būšot **spriedis**"
+          - "būšot **sprieduši**"
+          - "būšot **spriedusi**"
+          - "būšot **spriedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spriestu
+          - spriestu
+          - spriestu
+          - spriestu
+      - id: past
+        values:
+          - "būtu **spriedis**"
+          - "būtu **sprieduši**"
+          - "būtu **spriedusi**"
+          - "būtu **spriedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāspriež**"
+      - id: past
+        values:
+          - "bija **jāspriež**"
+      - id: future
+        values:
+          - "būs **jāspriež**"
+      - id: reported
+        values:
+          - "esot **jāspriež**"
+      - id: conditional
+        values:
+          - "būtu **jāspriež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**spriežošs**"
+          - "**spriežoši**"
+          - "**spriežoša**"
+          - "**spriežošas**"
+      - id: partly declinable
+        values:
+          - "**spriezdams**"
+          - "**spriezdami**"
+          - "**spriezdama**"
+          - "**spriezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**spriežot**"
+          - "**spriežot**"
+          - "**spriežot**"
+          - "**spriežot**"
+      - id: indeclinable -am
+        values:
+          - "**spriežam**"
+          - "**spriežam**"
+          - "**spriežam**"
+          - "**spriežam**"
+      - id: past active
+        values:
+          - "**spriedis**"
+          - "**sprieduši**"
+          - "**spriedusi**"
+          - "**spriedušas**"
+      - id: present passive
+        values:
+          - "**spriežams**"
+          - "**spriežami**"
+          - "**spriežama**"
+          - "**spriežamas**"
+      - id: past passive
+        values:
+          - spriests
+          - spriesti
+          - spriesta
+          - spriestas

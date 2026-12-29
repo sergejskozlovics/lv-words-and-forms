@@ -1,0 +1,244 @@
+entry: sašaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sašauju**"
+          - "**sašāvu**"
+          - sašaušu
+      - id: second person singular
+        values:
+          - "**sašauj**"
+          - "**sašāvi**"
+          - sašausi
+      - id: third person singular
+        values:
+          - "**sašauj**"
+          - "**sašāva**"
+          - sašaus
+      - id: first person plural
+        values:
+          - "**sašaujam**"
+          - "**sašāvām**"
+          - sašausim
+      - id: second person plural
+        values:
+          - "**sašaujat**"
+          - "**sašāvāt**"
+          - "sašausiet, sašausit"
+      - id: third person plural
+        values:
+          - "**sašauj**"
+          - "**sašāva**"
+          - sašaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sašāvis**"
+          - "esmu **sašāvusi**"
+          - "biju **sašāvis**"
+          - "biju **sašāvusi**"
+          - "būšu **sašāvis**"
+          - "būšu **sašāvusi**"
+      - id: second person singular
+        values:
+          - "esi **sašāvis**"
+          - "esi **sašāvusi**"
+          - "biji **sašāvis**"
+          - "biji **sašāvusi**"
+          - "būsi **sašāvis**"
+          - "būsi **sašāvusi**"
+      - id: third person singular
+        values:
+          - "ir **sašāvis**"
+          - "ir **sašāvusi**"
+          - "bija **sašāvis**"
+          - "bija **sašāvusi**"
+          - "būs **sašāvis**"
+          - "būs **sašāvusi**"
+      - id: first person plural
+        values:
+          - "esam **sašāvuši**"
+          - "esam **sašāvušas**"
+          - "bijām **sašāvuši**"
+          - "bijām **sašāvušas**"
+          - "būsim **sašāvuši**"
+          - "būsim **sašāvušas**"
+      - id: second person plural
+        values:
+          - "esat **sašāvuši**"
+          - "esat **sašāvušas**"
+          - "bijāt **sašāvuši**"
+          - "bijāt **sašāvušas**"
+          - "būsiet **sašāvuši**, būsit **sašāvuši**"
+          - "būsiet **sašāvušas**, būsit **sašāvušas**"
+      - id: third person plural
+        values:
+          - "ir **sašāvuši**"
+          - "ir **sašāvušas**"
+          - "bija **sašāvuši**"
+          - "bija **sašāvušas**"
+          - "būs **sašāvuši**"
+          - "būs **sašāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sašauj**"
+      - id: first person plural
+        values:
+          - sašausim
+      - id: second person plural
+        values:
+          - "**sašaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sašauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sašaujot**"
+          - sašaušot
+      - id: second person, singular and plural
+        values:
+          - "**sašaujot**"
+          - sašaušot
+      - id: third person, singular and plural
+        values:
+          - "**sašaujot**"
+          - sašaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sašāvis**"
+          - "esot **sašāvuši**"
+          - "esot **sašāvusi**"
+          - "esot **sašāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **sašāvis**"
+          - "būšot **sašāvuši**"
+          - "būšot **sašāvusi**"
+          - "būšot **sašāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sašautu
+          - sašautu
+          - sašautu
+          - sašautu
+      - id: past
+        values:
+          - "būtu **sašāvis**"
+          - "būtu **sašāvuši**"
+          - "būtu **sašāvusi**"
+          - "būtu **sašāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsašauj**"
+      - id: past
+        values:
+          - "bija **jāsašauj**"
+      - id: future
+        values:
+          - "būs **jāsašauj**"
+      - id: reported
+        values:
+          - "esot **jāsašauj**"
+      - id: conditional
+        values:
+          - "būtu **jāsašauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sašaujošs**"
+          - "**sašaujoši**"
+          - "**sašaujoša**"
+          - "**sašaujošas**"
+      - id: partly declinable
+        values:
+          - sašaudams
+          - sašaudami
+          - sašaudama
+          - sašaudamas
+      - id: indeclinable -ot
+        values:
+          - "**sašaujot**"
+          - "**sašaujot**"
+          - "**sašaujot**"
+          - "**sašaujot**"
+      - id: indeclinable -am
+        values:
+          - "**sašaujam**"
+          - "**sašaujam**"
+          - "**sašaujam**"
+          - "**sašaujam**"
+      - id: past active
+        values:
+          - "**sašāvis**"
+          - "**sašāvuši**"
+          - "**sašāvusi**"
+          - "**sašāvušas**"
+      - id: present passive
+        values:
+          - "**sašaujams**"
+          - "**sašaujami**"
+          - "**sašaujama**"
+          - "**sašaujamas**"
+      - id: past passive
+        values:
+          - sašauts
+          - sašauti
+          - sašauta
+          - sašautas

@@ -1,0 +1,244 @@
+entry: palīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - palīstu
+          - "**paliju**"
+          - palīšu
+      - id: second person singular
+        values:
+          - palīsti
+          - "**paliji**"
+          - palīsi
+      - id: third person singular
+        values:
+          - palīst
+          - "**palija**"
+          - palīs
+      - id: first person plural
+        values:
+          - palīstam
+          - "**palijām**"
+          - palīsim
+      - id: second person plural
+        values:
+          - palīstat
+          - "**palijāt**"
+          - "palīsiet, palīsit"
+      - id: third person plural
+        values:
+          - palīst
+          - "**palija**"
+          - palīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **palijis**"
+          - "esmu **palijusi**"
+          - "biju **palijis**"
+          - "biju **palijusi**"
+          - "būšu **palijis**"
+          - "būšu **palijusi**"
+      - id: second person singular
+        values:
+          - "esi **palijis**"
+          - "esi **palijusi**"
+          - "biji **palijis**"
+          - "biji **palijusi**"
+          - "būsi **palijis**"
+          - "būsi **palijusi**"
+      - id: third person singular
+        values:
+          - "ir **palijis**"
+          - "ir **palijusi**"
+          - "bija **palijis**"
+          - "bija **palijusi**"
+          - "būs **palijis**"
+          - "būs **palijusi**"
+      - id: first person plural
+        values:
+          - "esam **palijuši**"
+          - "esam **palijušas**"
+          - "bijām **palijuši**"
+          - "bijām **palijušas**"
+          - "būsim **palijuši**"
+          - "būsim **palijušas**"
+      - id: second person plural
+        values:
+          - "esat **palijuši**"
+          - "esat **palijušas**"
+          - "bijāt **palijuši**"
+          - "bijāt **palijušas**"
+          - "būsiet **palijuši**, būsit **palijuši**"
+          - "būsiet **palijušas**, būsit **palijušas**"
+      - id: third person plural
+        values:
+          - "ir **palijuši**"
+          - "ir **palijušas**"
+          - "bija **palijuši**"
+          - "bija **palijušas**"
+          - "būs **palijuši**"
+          - "būs **palijušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - palīsti
+      - id: first person plural
+        values:
+          - palīsim
+      - id: second person plural
+        values:
+          - palīstiet
+      - id: third person, singular and plural
+        values:
+          - lai palīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - palīstot
+          - palīšot
+      - id: second person, singular and plural
+        values:
+          - palīstot
+          - palīšot
+      - id: third person, singular and plural
+        values:
+          - palīstot
+          - palīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **palijis**"
+          - "esot **palijuši**"
+          - "esot **palijusi**"
+          - "esot **palijušas**"
+      - id: perfect future
+        values:
+          - "būšot **palijis**"
+          - "būšot **palijuši**"
+          - "būšot **palijusi**"
+          - "būšot **palijušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - palītu
+          - palītu
+          - palītu
+          - palītu
+      - id: past
+        values:
+          - "būtu **palijis**"
+          - "būtu **palijuši**"
+          - "būtu **palijusi**"
+          - "būtu **palijušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpalīst
+      - id: past
+        values:
+          - bija jāpalīst
+      - id: future
+        values:
+          - būs jāpalīst
+      - id: reported
+        values:
+          - esot jāpalīst
+      - id: conditional
+        values:
+          - būtu jāpalīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - palīstošs
+          - palīstoši
+          - palīstoša
+          - palīstošas
+      - id: partly declinable
+        values:
+          - palīdams
+          - palīdami
+          - palīdama
+          - palīdamas
+      - id: indeclinable -ot
+        values:
+          - palīstot
+          - palīstot
+          - palīstot
+          - palīstot
+      - id: indeclinable -am
+        values:
+          - palīstam
+          - palīstam
+          - palīstam
+          - palīstam
+      - id: past active
+        values:
+          - "**palijis**"
+          - "**palijuši**"
+          - "**palijusi**"
+          - "**palijušas**"
+      - id: present passive
+        values:
+          - palīstams
+          - palīstami
+          - palīstama
+          - palīstamas
+      - id: past passive
+        values:
+          - palīts
+          - palīti
+          - palīta
+          - palītas

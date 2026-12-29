@@ -1,0 +1,244 @@
+entry: pievilties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieviļos**"
+          - "**pievīlos**"
+          - pievilšos
+      - id: second person singular
+        values:
+          - pievilies
+          - "**pievīlies**"
+          - pievilsies
+      - id: third person singular
+        values:
+          - "**pieviļas**"
+          - "**pievīlās**"
+          - pievilsies
+      - id: first person plural
+        values:
+          - "**pieviļamies**"
+          - "**pievīlāmies**"
+          - pievilsimies
+      - id: second person plural
+        values:
+          - "**pieviļaties**"
+          - "**pievīlāties**"
+          - "pievilsieties, pievilsities"
+      - id: third person plural
+        values:
+          - "**pieviļas**"
+          - "**pievīlās**"
+          - pievilsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pievīlies**"
+          - "esmu **pievīlusies**"
+          - "biju **pievīlies**"
+          - "biju **pievīlusies**"
+          - "būšu **pievīlies**"
+          - "būšu **pievīlusies**"
+      - id: second person singular
+        values:
+          - "esi **pievīlies**"
+          - "esi **pievīlusies**"
+          - "biji **pievīlies**"
+          - "biji **pievīlusies**"
+          - "būsi **pievīlies**"
+          - "būsi **pievīlusies**"
+      - id: third person singular
+        values:
+          - "ir **pievīlies**"
+          - "ir **pievīlusies**"
+          - "bija **pievīlies**"
+          - "bija **pievīlusies**"
+          - "būs **pievīlies**"
+          - "būs **pievīlusies**"
+      - id: first person plural
+        values:
+          - "esam **pievīlušies**"
+          - "esam **pievīlušās**"
+          - "bijām **pievīlušies**"
+          - "bijām **pievīlušās**"
+          - "būsim **pievīlušies**"
+          - "būsim **pievīlušās**"
+      - id: second person plural
+        values:
+          - "esat **pievīlušies**"
+          - "esat **pievīlušās**"
+          - "bijāt **pievīlušies**"
+          - "bijāt **pievīlušās**"
+          - "būsiet **pievīlušies**, būsit **pievīlušies**"
+          - "būsiet **pievīlušās**, būsit **pievīlušās**"
+      - id: third person plural
+        values:
+          - "ir **pievīlušies**"
+          - "ir **pievīlušās**"
+          - "bija **pievīlušies**"
+          - "bija **pievīlušās**"
+          - "būs **pievīlušies**"
+          - "būs **pievīlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pievilies
+      - id: first person plural
+        values:
+          - pievilsimies
+      - id: second person plural
+        values:
+          - pievilieties
+      - id: third person, singular and plural
+        values:
+          - "lai **pieviļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieviļoties**"
+          - pievilšoties
+      - id: second person, singular and plural
+        values:
+          - "**pieviļoties**"
+          - pievilšoties
+      - id: third person, singular and plural
+        values:
+          - "**pieviļoties**"
+          - pievilšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pievīlies**"
+          - "esot **pievīlušies**"
+          - "esot **pievīlusies**"
+          - "esot **pievīlušās**"
+      - id: perfect future
+        values:
+          - "būšot **pievīlies**"
+          - "būšot **pievīlušies**"
+          - "būšot **pievīlusies**"
+          - "būšot **pievīlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieviltos
+          - pieviltos
+          - pieviltos
+          - pieviltos
+      - id: past
+        values:
+          - "būtu **pievīlies**"
+          - "būtu **pievīlušies**"
+          - "būtu **pievīlusies**"
+          - "būtu **pievīlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpieviļas**"
+      - id: past
+        values:
+          - "bija **jāpieviļas**"
+      - id: future
+        values:
+          - "būs **jāpieviļas**"
+      - id: reported
+        values:
+          - "esot **jāpieviļas**"
+      - id: conditional
+        values:
+          - "būtu **jāpieviļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieviļošies**"
+          - "**pieviļošies**"
+          - "**pieviļošās**"
+          - "**pieviļošās**"
+      - id: partly declinable
+        values:
+          - pievildamies
+          - pievildamies
+          - pievildamās
+          - pievildamās
+      - id: indeclinable -ot
+        values:
+          - "**pieviļoties**"
+          - "**pieviļoties**"
+          - "**pieviļoties**"
+          - "**pieviļoties**"
+      - id: indeclinable -am
+        values:
+          - "**pieviļamies**"
+          - "**pieviļamies**"
+          - "**pieviļamies**"
+          - "**pieviļamies**"
+      - id: past active
+        values:
+          - "**pievīlies**"
+          - "**pievīlušies**"
+          - "**pievīlusies**"
+          - "**pievīlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

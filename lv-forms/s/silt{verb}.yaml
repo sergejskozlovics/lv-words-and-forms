@@ -1,0 +1,244 @@
+entry: silt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - silstu
+          - silu
+          - silšu
+      - id: second person singular
+        values:
+          - silsti
+          - sili
+          - silsi
+      - id: third person singular
+        values:
+          - silst
+          - sila
+          - sils
+      - id: first person plural
+        values:
+          - silstam
+          - silām
+          - silsim
+      - id: second person plural
+        values:
+          - silstat
+          - silāt
+          - "silsiet, silsit"
+      - id: third person plural
+        values:
+          - silst
+          - sila
+          - sils
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu silis
+          - esmu silusi
+          - biju silis
+          - biju silusi
+          - būšu silis
+          - būšu silusi
+      - id: second person singular
+        values:
+          - esi silis
+          - esi silusi
+          - biji silis
+          - biji silusi
+          - būsi silis
+          - būsi silusi
+      - id: third person singular
+        values:
+          - ir silis
+          - ir silusi
+          - bija silis
+          - bija silusi
+          - būs silis
+          - būs silusi
+      - id: first person plural
+        values:
+          - esam siluši
+          - esam silušas
+          - bijām siluši
+          - bijām silušas
+          - būsim siluši
+          - būsim silušas
+      - id: second person plural
+        values:
+          - esat siluši
+          - esat silušas
+          - bijāt siluši
+          - bijāt silušas
+          - "būsiet siluši, būsit siluši"
+          - "būsiet silušas, būsit silušas"
+      - id: third person plural
+        values:
+          - ir siluši
+          - ir silušas
+          - bija siluši
+          - bija silušas
+          - būs siluši
+          - būs silušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - silsti
+      - id: first person plural
+        values:
+          - silsim
+      - id: second person plural
+        values:
+          - silstiet
+      - id: third person, singular and plural
+        values:
+          - lai silst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - silstot
+          - silšot
+      - id: second person, singular and plural
+        values:
+          - silstot
+          - silšot
+      - id: third person, singular and plural
+        values:
+          - silstot
+          - silšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot silis
+          - esot siluši
+          - esot silusi
+          - esot silušas
+      - id: perfect future
+        values:
+          - būšot silis
+          - būšot siluši
+          - būšot silusi
+          - būšot silušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - siltu
+          - siltu
+          - siltu
+          - siltu
+      - id: past
+        values:
+          - būtu silis
+          - būtu siluši
+          - būtu silusi
+          - būtu silušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsilst
+      - id: past
+        values:
+          - bija jāsilst
+      - id: future
+        values:
+          - būs jāsilst
+      - id: reported
+        values:
+          - esot jāsilst
+      - id: conditional
+        values:
+          - būtu jāsilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - silstošs
+          - silstoši
+          - silstoša
+          - silstošas
+      - id: partly declinable
+        values:
+          - sildams
+          - sildami
+          - sildama
+          - sildamas
+      - id: indeclinable -ot
+        values:
+          - silstot
+          - silstot
+          - silstot
+          - silstot
+      - id: indeclinable -am
+        values:
+          - silstam
+          - silstam
+          - silstam
+          - silstam
+      - id: past active
+        values:
+          - silis
+          - siluši
+          - silusi
+          - silušas
+      - id: present passive
+        values:
+          - silstams
+          - silstami
+          - silstama
+          - silstamas
+      - id: past passive
+        values:
+          - silts
+          - silti
+          - silta
+          - siltas

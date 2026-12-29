@@ -1,0 +1,244 @@
+entry: burt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - buru
+          - "**būru**"
+          - buršu
+      - id: second person singular
+        values:
+          - bur
+          - "**būri**"
+          - bursi
+      - id: third person singular
+        values:
+          - bur
+          - "**būra**"
+          - burs
+      - id: first person plural
+        values:
+          - buram
+          - "**būrām**"
+          - bursim
+      - id: second person plural
+        values:
+          - burat
+          - "**būrāt**"
+          - "bursiet, bursit"
+      - id: third person plural
+        values:
+          - bur
+          - "**būra**"
+          - burs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **būris**"
+          - "esmu **būrusi**"
+          - "biju **būris**"
+          - "biju **būrusi**"
+          - "būšu **būris**"
+          - "būšu **būrusi**"
+      - id: second person singular
+        values:
+          - "esi **būris**"
+          - "esi **būrusi**"
+          - "biji **būris**"
+          - "biji **būrusi**"
+          - "būsi **būris**"
+          - "būsi **būrusi**"
+      - id: third person singular
+        values:
+          - "ir **būris**"
+          - "ir **būrusi**"
+          - "bija **būris**"
+          - "bija **būrusi**"
+          - "būs **būris**"
+          - "būs **būrusi**"
+      - id: first person plural
+        values:
+          - "esam **būruši**"
+          - "esam **būrušas**"
+          - "bijām **būruši**"
+          - "bijām **būrušas**"
+          - "būsim **būruši**"
+          - "būsim **būrušas**"
+      - id: second person plural
+        values:
+          - "esat **būruši**"
+          - "esat **būrušas**"
+          - "bijāt **būruši**"
+          - "bijāt **būrušas**"
+          - "būsiet **būruši**, būsit **būruši**"
+          - "būsiet **būrušas**, būsit **būrušas**"
+      - id: third person plural
+        values:
+          - "ir **būruši**"
+          - "ir **būrušas**"
+          - "bija **būruši**"
+          - "bija **būrušas**"
+          - "būs **būruši**"
+          - "būs **būrušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - bur
+      - id: first person plural
+        values:
+          - bursim
+      - id: second person plural
+        values:
+          - buriet
+      - id: third person, singular and plural
+        values:
+          - lai bur
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - burot
+          - buršot
+      - id: second person, singular and plural
+        values:
+          - burot
+          - buršot
+      - id: third person, singular and plural
+        values:
+          - burot
+          - buršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **būris**"
+          - "esot **būruši**"
+          - "esot **būrusi**"
+          - "esot **būrušas**"
+      - id: perfect future
+        values:
+          - "būšot **būris**"
+          - "būšot **būruši**"
+          - "būšot **būrusi**"
+          - "būšot **būrušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - burtu
+          - burtu
+          - burtu
+          - burtu
+      - id: past
+        values:
+          - "būtu **būris**"
+          - "būtu **būruši**"
+          - "būtu **būrusi**"
+          - "būtu **būrušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jābur
+      - id: past
+        values:
+          - bija jābur
+      - id: future
+        values:
+          - būs jābur
+      - id: reported
+        values:
+          - esot jābur
+      - id: conditional
+        values:
+          - būtu jābur
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - burošs
+          - buroši
+          - buroša
+          - burošas
+      - id: partly declinable
+        values:
+          - burdams
+          - burdami
+          - burdama
+          - burdamas
+      - id: indeclinable -ot
+        values:
+          - burot
+          - burot
+          - burot
+          - burot
+      - id: indeclinable -am
+        values:
+          - buram
+          - buram
+          - buram
+          - buram
+      - id: past active
+        values:
+          - "**būris**"
+          - "**būruši**"
+          - "**būrusi**"
+          - "**būrušas**"
+      - id: present passive
+        values:
+          - burams
+          - burami
+          - burama
+          - buramas
+      - id: past passive
+        values:
+          - burts
+          - burti
+          - burta
+          - burtas

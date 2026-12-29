@@ -1,0 +1,244 @@
+entry: kraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**krauju**"
+          - "**krāvu**"
+          - kraušu
+      - id: second person singular
+        values:
+          - "**krauj**"
+          - "**krāvi**"
+          - krausi
+      - id: third person singular
+        values:
+          - "**krauj**"
+          - "**krāva**"
+          - kraus
+      - id: first person plural
+        values:
+          - "**kraujam**"
+          - "**krāvām**"
+          - krausim
+      - id: second person plural
+        values:
+          - "**kraujat**"
+          - "**krāvāt**"
+          - "krausiet, krausit"
+      - id: third person plural
+        values:
+          - "**krauj**"
+          - "**krāva**"
+          - kraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **krāvis**"
+          - "esmu **krāvusi**"
+          - "biju **krāvis**"
+          - "biju **krāvusi**"
+          - "būšu **krāvis**"
+          - "būšu **krāvusi**"
+      - id: second person singular
+        values:
+          - "esi **krāvis**"
+          - "esi **krāvusi**"
+          - "biji **krāvis**"
+          - "biji **krāvusi**"
+          - "būsi **krāvis**"
+          - "būsi **krāvusi**"
+      - id: third person singular
+        values:
+          - "ir **krāvis**"
+          - "ir **krāvusi**"
+          - "bija **krāvis**"
+          - "bija **krāvusi**"
+          - "būs **krāvis**"
+          - "būs **krāvusi**"
+      - id: first person plural
+        values:
+          - "esam **krāvuši**"
+          - "esam **krāvušas**"
+          - "bijām **krāvuši**"
+          - "bijām **krāvušas**"
+          - "būsim **krāvuši**"
+          - "būsim **krāvušas**"
+      - id: second person plural
+        values:
+          - "esat **krāvuši**"
+          - "esat **krāvušas**"
+          - "bijāt **krāvuši**"
+          - "bijāt **krāvušas**"
+          - "būsiet **krāvuši**, būsit **krāvuši**"
+          - "būsiet **krāvušas**, būsit **krāvušas**"
+      - id: third person plural
+        values:
+          - "ir **krāvuši**"
+          - "ir **krāvušas**"
+          - "bija **krāvuši**"
+          - "bija **krāvušas**"
+          - "būs **krāvuši**"
+          - "būs **krāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**krauj**"
+      - id: first person plural
+        values:
+          - krausim
+      - id: second person plural
+        values:
+          - "**kraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **krauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kraujot**"
+          - kraušot
+      - id: second person, singular and plural
+        values:
+          - "**kraujot**"
+          - kraušot
+      - id: third person, singular and plural
+        values:
+          - "**kraujot**"
+          - kraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **krāvis**"
+          - "esot **krāvuši**"
+          - "esot **krāvusi**"
+          - "esot **krāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **krāvis**"
+          - "būšot **krāvuši**"
+          - "būšot **krāvusi**"
+          - "būšot **krāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - krautu
+          - krautu
+          - krautu
+          - krautu
+      - id: past
+        values:
+          - "būtu **krāvis**"
+          - "būtu **krāvuši**"
+          - "būtu **krāvusi**"
+          - "būtu **krāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākrauj**"
+      - id: past
+        values:
+          - "bija **jākrauj**"
+      - id: future
+        values:
+          - "būs **jākrauj**"
+      - id: reported
+        values:
+          - "esot **jākrauj**"
+      - id: conditional
+        values:
+          - "būtu **jākrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kraujošs**"
+          - "**kraujoši**"
+          - "**kraujoša**"
+          - "**kraujošas**"
+      - id: partly declinable
+        values:
+          - kraudams
+          - kraudami
+          - kraudama
+          - kraudamas
+      - id: indeclinable -ot
+        values:
+          - "**kraujot**"
+          - "**kraujot**"
+          - "**kraujot**"
+          - "**kraujot**"
+      - id: indeclinable -am
+        values:
+          - "**kraujam**"
+          - "**kraujam**"
+          - "**kraujam**"
+          - "**kraujam**"
+      - id: past active
+        values:
+          - "**krāvis**"
+          - "**krāvuši**"
+          - "**krāvusi**"
+          - "**krāvušas**"
+      - id: present passive
+        values:
+          - "**kraujams**"
+          - "**kraujami**"
+          - "**kraujama**"
+          - "**kraujamas**"
+      - id: past passive
+        values:
+          - krauts
+          - krauti
+          - krauta
+          - krautas

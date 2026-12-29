@@ -1,0 +1,244 @@
+entry: šūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**šuju**"
+          - "**šuvu**"
+          - šūšu
+      - id: second person singular
+        values:
+          - "**šuj**"
+          - "**šuvi**"
+          - šūsi
+      - id: third person singular
+        values:
+          - "**šuj**"
+          - "**šuva**"
+          - šūs
+      - id: first person plural
+        values:
+          - "**šujam**"
+          - "**šuvām**"
+          - šūsim
+      - id: second person plural
+        values:
+          - "**šujat**"
+          - "**šuvāt**"
+          - "šūsiet, šūsit"
+      - id: third person plural
+        values:
+          - "**šuj**"
+          - "**šuva**"
+          - šūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **šuvis**"
+          - "esmu **šuvusi**"
+          - "biju **šuvis**"
+          - "biju **šuvusi**"
+          - "būšu **šuvis**"
+          - "būšu **šuvusi**"
+      - id: second person singular
+        values:
+          - "esi **šuvis**"
+          - "esi **šuvusi**"
+          - "biji **šuvis**"
+          - "biji **šuvusi**"
+          - "būsi **šuvis**"
+          - "būsi **šuvusi**"
+      - id: third person singular
+        values:
+          - "ir **šuvis**"
+          - "ir **šuvusi**"
+          - "bija **šuvis**"
+          - "bija **šuvusi**"
+          - "būs **šuvis**"
+          - "būs **šuvusi**"
+      - id: first person plural
+        values:
+          - "esam **šuvuši**"
+          - "esam **šuvušas**"
+          - "bijām **šuvuši**"
+          - "bijām **šuvušas**"
+          - "būsim **šuvuši**"
+          - "būsim **šuvušas**"
+      - id: second person plural
+        values:
+          - "esat **šuvuši**"
+          - "esat **šuvušas**"
+          - "bijāt **šuvuši**"
+          - "bijāt **šuvušas**"
+          - "būsiet **šuvuši**, būsit **šuvuši**"
+          - "būsiet **šuvušas**, būsit **šuvušas**"
+      - id: third person plural
+        values:
+          - "ir **šuvuši**"
+          - "ir **šuvušas**"
+          - "bija **šuvuši**"
+          - "bija **šuvušas**"
+          - "būs **šuvuši**"
+          - "būs **šuvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**šuj**"
+      - id: first person plural
+        values:
+          - šūsim
+      - id: second person plural
+        values:
+          - "**šujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **šuj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**šujot**"
+          - šūšot
+      - id: second person, singular and plural
+        values:
+          - "**šujot**"
+          - šūšot
+      - id: third person, singular and plural
+        values:
+          - "**šujot**"
+          - šūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **šuvis**"
+          - "esot **šuvuši**"
+          - "esot **šuvusi**"
+          - "esot **šuvušas**"
+      - id: perfect future
+        values:
+          - "būšot **šuvis**"
+          - "būšot **šuvuši**"
+          - "būšot **šuvusi**"
+          - "būšot **šuvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - šūtu
+          - šūtu
+          - šūtu
+          - šūtu
+      - id: past
+        values:
+          - "būtu **šuvis**"
+          - "būtu **šuvuši**"
+          - "būtu **šuvusi**"
+          - "būtu **šuvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāšuj**"
+      - id: past
+        values:
+          - "bija **jāšuj**"
+      - id: future
+        values:
+          - "būs **jāšuj**"
+      - id: reported
+        values:
+          - "esot **jāšuj**"
+      - id: conditional
+        values:
+          - "būtu **jāšuj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**šujošs**"
+          - "**šujoši**"
+          - "**šujoša**"
+          - "**šujošas**"
+      - id: partly declinable
+        values:
+          - šūdams
+          - šūdami
+          - šūdama
+          - šūdamas
+      - id: indeclinable -ot
+        values:
+          - "**šujot**"
+          - "**šujot**"
+          - "**šujot**"
+          - "**šujot**"
+      - id: indeclinable -am
+        values:
+          - "**šujam**"
+          - "**šujam**"
+          - "**šujam**"
+          - "**šujam**"
+      - id: past active
+        values:
+          - "**šuvis**"
+          - "**šuvuši**"
+          - "**šuvusi**"
+          - "**šuvušas**"
+      - id: present passive
+        values:
+          - "**šujams**"
+          - "**šujami**"
+          - "**šujama**"
+          - "**šujamas**"
+      - id: past passive
+        values:
+          - šūts
+          - šūti
+          - šūta
+          - šūtas

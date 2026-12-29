@@ -1,0 +1,244 @@
+entry: sēsties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sēžos**, sēstos"
+          - "**sēdos**"
+          - "**sēdīšos**"
+      - id: second person singular
+        values:
+          - "**sēdies**, sēsties"
+          - "**sēdies**"
+          - "**sēdīsies**"
+      - id: third person singular
+        values:
+          - "**sēžas**, sēstas"
+          - "**sēdās**"
+          - "**sēdīsies**"
+      - id: first person plural
+        values:
+          - "**sēžamies**, sēstamies"
+          - "**sēdāmies**"
+          - "**sēdīsimies**"
+      - id: second person plural
+        values:
+          - "**sēžaties**, sēstaties"
+          - "**sēdāties**"
+          - "**sēdīsieties**, **sēdīsities**"
+      - id: third person plural
+        values:
+          - "**sēžas**, sēstas"
+          - "**sēdās**"
+          - "**sēdīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sēdies**"
+          - "esmu **sēdusies**"
+          - "biju **sēdies**"
+          - "biju **sēdusies**"
+          - "būšu **sēdies**"
+          - "būšu **sēdusies**"
+      - id: second person singular
+        values:
+          - "esi **sēdies**"
+          - "esi **sēdusies**"
+          - "biji **sēdies**"
+          - "biji **sēdusies**"
+          - "būsi **sēdies**"
+          - "būsi **sēdusies**"
+      - id: third person singular
+        values:
+          - "ir **sēdies**"
+          - "ir **sēdusies**"
+          - "bija **sēdies**"
+          - "bija **sēdusies**"
+          - "būs **sēdies**"
+          - "būs **sēdusies**"
+      - id: first person plural
+        values:
+          - "esam **sēdušies**"
+          - "esam **sēdušās**"
+          - "bijām **sēdušies**"
+          - "bijām **sēdušās**"
+          - "būsim **sēdušies**"
+          - "būsim **sēdušās**"
+      - id: second person plural
+        values:
+          - "esat **sēdušies**"
+          - "esat **sēdušās**"
+          - "bijāt **sēdušies**"
+          - "bijāt **sēdušās**"
+          - "būsiet **sēdušies**, būsit **sēdušies**"
+          - "būsiet **sēdušās**, būsit **sēdušās**"
+      - id: third person plural
+        values:
+          - "ir **sēdušies**"
+          - "ir **sēdušās**"
+          - "bija **sēdušies**"
+          - "bija **sēdušās**"
+          - "būs **sēdušies**"
+          - "būs **sēdušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sēdies**, sēsties"
+      - id: first person plural
+        values:
+          - "**sēdīsimies**, **sēžamies**, sēstamies"
+      - id: second person plural
+        values:
+          - "**sēdieties**, sēstieties"
+      - id: third person, singular and plural
+        values:
+          - "lai **sēžas**, lai sēstas"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sēžoties**, sēstoties"
+          - "**sēdīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**sēžoties**, sēstoties"
+          - "**sēdīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**sēžoties**, sēstoties"
+          - "**sēdīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sēdies**"
+          - "esot **sēdušies**"
+          - "esot **sēdusies**"
+          - "esot **sēdušās**"
+      - id: perfect future
+        values:
+          - "būšot **sēdies**"
+          - "būšot **sēdušies**"
+          - "būšot **sēdusies**"
+          - "būšot **sēdušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sēstos
+          - sēstos
+          - sēstos
+          - sēstos
+      - id: past
+        values:
+          - "būtu **sēdies**"
+          - "būtu **sēdušies**"
+          - "būtu **sēdusies**"
+          - "būtu **sēdušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsēžas**, jāsēstas"
+      - id: past
+        values:
+          - "bija **jāsēžas**, bija jāsēstas"
+      - id: future
+        values:
+          - "būs **jāsēžas**, būs jāsēstas"
+      - id: reported
+        values:
+          - "esot **jāsēžas**, esot jāsēstas"
+      - id: conditional
+        values:
+          - "būtu **jāsēžas**, būtu jāsēstas"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sēžošies**"
+          - "**sēžošies**"
+          - "**sēžošās**"
+          - "**sēžošās**"
+      - id: partly declinable
+        values:
+          - "**sēzdamies**"
+          - "**sēzdamies**"
+          - "**sēzdamās**"
+          - "**sēzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**sēžoties**, sēstoties"
+          - "**sēžoties**, sēstoties"
+          - "**sēžoties**, sēstoties"
+          - "**sēžoties**, sēstoties"
+      - id: indeclinable -am
+        values:
+          - "**sēžamies**, sēstamies"
+          - "**sēžamies**, sēstamies"
+          - "**sēžamies**, sēstamies"
+          - "**sēžamies**, sēstamies"
+      - id: past active
+        values:
+          - "**sēdies**"
+          - "**sēdušies**"
+          - "**sēdusies**"
+          - "**sēdušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

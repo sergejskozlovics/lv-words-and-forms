@@ -1,0 +1,244 @@
+entry: atglaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atglaužu**"
+          - "**atglaudu**"
+          - "**atglaudīšu**"
+      - id: second person singular
+        values:
+          - "**atglaud**"
+          - "**atglaudi**"
+          - "**atglaudīsi**"
+      - id: third person singular
+        values:
+          - "**atglauž**"
+          - "**atglauda**"
+          - "**atglaudīs**"
+      - id: first person plural
+        values:
+          - "**atglaužam**"
+          - "**atglaudām**"
+          - "**atglaudīsim**"
+      - id: second person plural
+        values:
+          - "**atglaužat**"
+          - "**atglaudāt**"
+          - "**atglaudīsiet**, **atglaudīsit**"
+      - id: third person plural
+        values:
+          - "**atglauž**"
+          - "**atglauda**"
+          - "**atglaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atglaudis**"
+          - "esmu **atglaudusi**"
+          - "biju **atglaudis**"
+          - "biju **atglaudusi**"
+          - "būšu **atglaudis**"
+          - "būšu **atglaudusi**"
+      - id: second person singular
+        values:
+          - "esi **atglaudis**"
+          - "esi **atglaudusi**"
+          - "biji **atglaudis**"
+          - "biji **atglaudusi**"
+          - "būsi **atglaudis**"
+          - "būsi **atglaudusi**"
+      - id: third person singular
+        values:
+          - "ir **atglaudis**"
+          - "ir **atglaudusi**"
+          - "bija **atglaudis**"
+          - "bija **atglaudusi**"
+          - "būs **atglaudis**"
+          - "būs **atglaudusi**"
+      - id: first person plural
+        values:
+          - "esam **atglauduši**"
+          - "esam **atglaudušas**"
+          - "bijām **atglauduši**"
+          - "bijām **atglaudušas**"
+          - "būsim **atglauduši**"
+          - "būsim **atglaudušas**"
+      - id: second person plural
+        values:
+          - "esat **atglauduši**"
+          - "esat **atglaudušas**"
+          - "bijāt **atglauduši**"
+          - "bijāt **atglaudušas**"
+          - "būsiet **atglauduši**, būsit **atglauduši**"
+          - "būsiet **atglaudušas**, būsit **atglaudušas**"
+      - id: third person plural
+        values:
+          - "ir **atglauduši**"
+          - "ir **atglaudušas**"
+          - "bija **atglauduši**"
+          - "bija **atglaudušas**"
+          - "būs **atglauduši**"
+          - "būs **atglaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atglaud**"
+      - id: first person plural
+        values:
+          - "**atglaudīsim**"
+      - id: second person plural
+        values:
+          - "**atglaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atglauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atglaužot**"
+          - "**atglaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**atglaužot**"
+          - "**atglaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**atglaužot**"
+          - "**atglaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atglaudis**"
+          - "esot **atglauduši**"
+          - "esot **atglaudusi**"
+          - "esot **atglaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **atglaudis**"
+          - "būšot **atglauduši**"
+          - "būšot **atglaudusi**"
+          - "būšot **atglaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atglaustu
+          - atglaustu
+          - atglaustu
+          - atglaustu
+      - id: past
+        values:
+          - "būtu **atglaudis**"
+          - "būtu **atglauduši**"
+          - "būtu **atglaudusi**"
+          - "būtu **atglaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatglauž**"
+      - id: past
+        values:
+          - "bija **jāatglauž**"
+      - id: future
+        values:
+          - "būs **jāatglauž**"
+      - id: reported
+        values:
+          - "esot **jāatglauž**"
+      - id: conditional
+        values:
+          - "būtu **jāatglauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atglaužošs**"
+          - "**atglaužoši**"
+          - "**atglaužoša**"
+          - "**atglaužošas**"
+      - id: partly declinable
+        values:
+          - "**atglauzdams**"
+          - "**atglauzdami**"
+          - "**atglauzdama**"
+          - "**atglauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**atglaužot**"
+          - "**atglaužot**"
+          - "**atglaužot**"
+          - "**atglaužot**"
+      - id: indeclinable -am
+        values:
+          - "**atglaužam**"
+          - "**atglaužam**"
+          - "**atglaužam**"
+          - "**atglaužam**"
+      - id: past active
+        values:
+          - "**atglaudis**"
+          - "**atglauduši**"
+          - "**atglaudusi**"
+          - "**atglaudušas**"
+      - id: present passive
+        values:
+          - "**atglaužams**"
+          - "**atglaužami**"
+          - "**atglaužama**"
+          - "**atglaužamas**"
+      - id: past passive
+        values:
+          - atglausts
+          - atglausti
+          - atglausta
+          - atglaustas

@@ -1,0 +1,244 @@
+entry: spēlēties
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - spēlējos
+          - spēlējos
+          - spēlēšos
+      - id: second person singular
+        values:
+          - spēlējies
+          - spēlējies
+          - spēlēsies
+      - id: third person singular
+        values:
+          - spēlējas
+          - spēlējās
+          - spēlēsies
+      - id: first person plural
+        values:
+          - spēlējamies
+          - spēlējāmies
+          - spēlēsimies
+      - id: second person plural
+        values:
+          - spēlējaties
+          - spēlējāties
+          - "spēlēsieties, spēlēsities"
+      - id: third person plural
+        values:
+          - spēlējas
+          - spēlējās
+          - spēlēsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu spēlējies
+          - esmu spēlējusies
+          - biju spēlējies
+          - biju spēlējusies
+          - būšu spēlējies
+          - būšu spēlējusies
+      - id: second person singular
+        values:
+          - esi spēlējies
+          - esi spēlējusies
+          - biji spēlējies
+          - biji spēlējusies
+          - būsi spēlējies
+          - būsi spēlējusies
+      - id: third person singular
+        values:
+          - ir spēlējies
+          - ir spēlējusies
+          - bija spēlējies
+          - bija spēlējusies
+          - būs spēlējies
+          - būs spēlējusies
+      - id: first person plural
+        values:
+          - esam spēlējušies
+          - esam spēlējušās
+          - bijām spēlējušies
+          - bijām spēlējušās
+          - būsim spēlējušies
+          - būsim spēlējušās
+      - id: second person plural
+        values:
+          - esat spēlējušies
+          - esat spēlējušās
+          - bijāt spēlējušies
+          - bijāt spēlējušās
+          - "būsiet spēlējušies, būsit spēlējušies"
+          - "būsiet spēlējušās, būsit spēlējušās"
+      - id: third person plural
+        values:
+          - ir spēlējušies
+          - ir spēlējušās
+          - bija spēlējušies
+          - bija spēlējušās
+          - būs spēlējušies
+          - būs spēlējušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - spēlējies
+      - id: first person plural
+        values:
+          - spēlēsimies
+      - id: second person plural
+        values:
+          - spēlējieties
+      - id: third person, singular and plural
+        values:
+          - lai spēlējas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - spēlējoties
+          - spēlēšoties
+      - id: second person, singular and plural
+        values:
+          - spēlējoties
+          - spēlēšoties
+      - id: third person, singular and plural
+        values:
+          - spēlējoties
+          - spēlēšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot spēlējies
+          - esot spēlējušies
+          - esot spēlējusies
+          - esot spēlējušās
+      - id: perfect future
+        values:
+          - būšot spēlējies
+          - būšot spēlējušies
+          - būšot spēlējusies
+          - būšot spēlējušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spēlētos
+          - spēlētos
+          - spēlētos
+          - spēlētos
+      - id: past
+        values:
+          - būtu spēlējies
+          - būtu spēlējušies
+          - būtu spēlējusies
+          - būtu spēlējušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāspēlējas
+      - id: past
+        values:
+          - bija jāspēlējas
+      - id: future
+        values:
+          - būs jāspēlējas
+      - id: reported
+        values:
+          - esot jāspēlējas
+      - id: conditional
+        values:
+          - būtu jāspēlējas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - spēlējošies
+          - spēlējošies
+          - spēlējošās
+          - spēlējošās
+      - id: partly declinable
+        values:
+          - spēlēdamies
+          - spēlēdamies
+          - spēlēdamās
+          - spēlēdamās
+      - id: indeclinable -ot
+        values:
+          - spēlējoties
+          - spēlējoties
+          - spēlējoties
+          - spēlējoties
+      - id: indeclinable -am
+        values:
+          - spēlējamies
+          - spēlējamies
+          - spēlējamies
+          - spēlējamies
+      - id: past active
+        values:
+          - spēlējies
+          - spēlējušies
+          - spēlējusies
+          - spēlējušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

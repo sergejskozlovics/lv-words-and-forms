@@ -1,0 +1,244 @@
+entry: atbilst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atbilstu
+          - "**atbildu**"
+          - "**atbildīšu**"
+      - id: second person singular
+        values:
+          - atbilsti
+          - "**atbildi**"
+          - "**atbildīsi**"
+      - id: third person singular
+        values:
+          - atbilst
+          - "**atbilda**"
+          - "**atbildīs**"
+      - id: first person plural
+        values:
+          - atbilstam
+          - "**atbildām**"
+          - "**atbildīsim**"
+      - id: second person plural
+        values:
+          - atbilstat
+          - "**atbildāt**"
+          - "**atbildīsiet**, **atbildīsit**"
+      - id: third person plural
+        values:
+          - atbilst
+          - "**atbilda**"
+          - "**atbildīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atbildis**"
+          - "esmu **atbildusi**"
+          - "biju **atbildis**"
+          - "biju **atbildusi**"
+          - "būšu **atbildis**"
+          - "būšu **atbildusi**"
+      - id: second person singular
+        values:
+          - "esi **atbildis**"
+          - "esi **atbildusi**"
+          - "biji **atbildis**"
+          - "biji **atbildusi**"
+          - "būsi **atbildis**"
+          - "būsi **atbildusi**"
+      - id: third person singular
+        values:
+          - "ir **atbildis**"
+          - "ir **atbildusi**"
+          - "bija **atbildis**"
+          - "bija **atbildusi**"
+          - "būs **atbildis**"
+          - "būs **atbildusi**"
+      - id: first person plural
+        values:
+          - "esam **atbilduši**"
+          - "esam **atbildušas**"
+          - "bijām **atbilduši**"
+          - "bijām **atbildušas**"
+          - "būsim **atbilduši**"
+          - "būsim **atbildušas**"
+      - id: second person plural
+        values:
+          - "esat **atbilduši**"
+          - "esat **atbildušas**"
+          - "bijāt **atbilduši**"
+          - "bijāt **atbildušas**"
+          - "būsiet **atbilduši**, būsit **atbilduši**"
+          - "būsiet **atbildušas**, būsit **atbildušas**"
+      - id: third person plural
+        values:
+          - "ir **atbilduši**"
+          - "ir **atbildušas**"
+          - "bija **atbilduši**"
+          - "bija **atbildušas**"
+          - "būs **atbilduši**"
+          - "būs **atbildušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atbilsti
+      - id: first person plural
+        values:
+          - "**atbildīsim**"
+      - id: second person plural
+        values:
+          - atbilstiet
+      - id: third person, singular and plural
+        values:
+          - lai atbilst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atbilstot
+          - "**atbildīšot**"
+      - id: second person, singular and plural
+        values:
+          - atbilstot
+          - "**atbildīšot**"
+      - id: third person, singular and plural
+        values:
+          - atbilstot
+          - "**atbildīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atbildis**"
+          - "esot **atbilduši**"
+          - "esot **atbildusi**"
+          - "esot **atbildušas**"
+      - id: perfect future
+        values:
+          - "būšot **atbildis**"
+          - "būšot **atbilduši**"
+          - "būšot **atbildusi**"
+          - "būšot **atbildušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atbilstu
+          - atbilstu
+          - atbilstu
+          - atbilstu
+      - id: past
+        values:
+          - "būtu **atbildis**"
+          - "būtu **atbilduši**"
+          - "būtu **atbildusi**"
+          - "būtu **atbildušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatbilst
+      - id: past
+        values:
+          - bija jāatbilst
+      - id: future
+        values:
+          - būs jāatbilst
+      - id: reported
+        values:
+          - esot jāatbilst
+      - id: conditional
+        values:
+          - būtu jāatbilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atbilstošs
+          - atbilstoši
+          - atbilstoša
+          - atbilstošas
+      - id: partly declinable
+        values:
+          - "**atbilzdams**"
+          - "**atbilzdami**"
+          - "**atbilzdama**"
+          - "**atbilzdamas**"
+      - id: indeclinable -ot
+        values:
+          - atbilstot
+          - atbilstot
+          - atbilstot
+          - atbilstot
+      - id: indeclinable -am
+        values:
+          - atbilstam
+          - atbilstam
+          - atbilstam
+          - atbilstam
+      - id: past active
+        values:
+          - "**atbildis**"
+          - "**atbilduši**"
+          - "**atbildusi**"
+          - "**atbildušas**"
+      - id: present passive
+        values:
+          - atbilstams
+          - atbilstami
+          - atbilstama
+          - atbilstamas
+      - id: past passive
+        values:
+          - atbilsts
+          - atbilsti
+          - atbilsta
+          - atbilstas

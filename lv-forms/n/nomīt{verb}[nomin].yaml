@@ -1,0 +1,245 @@
+entry: nomīt
+part-of-speech: verb
+conjugation: 1
+variant: nomin
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nominu**"
+          - "**nominu**"
+          - nomīšu
+      - id: second person singular
+        values:
+          - "**nomin**"
+          - "**nomini**"
+          - nomīsi
+      - id: third person singular
+        values:
+          - "**nomin**"
+          - "**nomina**"
+          - nomīs
+      - id: first person plural
+        values:
+          - "**nominam**"
+          - "**nominām**"
+          - nomīsim
+      - id: second person plural
+        values:
+          - "**nominat**"
+          - "**nomināt**"
+          - "nomīsiet, nomīsit"
+      - id: third person plural
+        values:
+          - "**nomin**"
+          - "**nomina**"
+          - nomīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nominis**"
+          - "esmu **nominusi**"
+          - "biju **nominis**"
+          - "biju **nominusi**"
+          - "būšu **nominis**"
+          - "būšu **nominusi**"
+      - id: second person singular
+        values:
+          - "esi **nominis**"
+          - "esi **nominusi**"
+          - "biji **nominis**"
+          - "biji **nominusi**"
+          - "būsi **nominis**"
+          - "būsi **nominusi**"
+      - id: third person singular
+        values:
+          - "ir **nominis**"
+          - "ir **nominusi**"
+          - "bija **nominis**"
+          - "bija **nominusi**"
+          - "būs **nominis**"
+          - "būs **nominusi**"
+      - id: first person plural
+        values:
+          - "esam **nominuši**"
+          - "esam **nominušas**"
+          - "bijām **nominuši**"
+          - "bijām **nominušas**"
+          - "būsim **nominuši**"
+          - "būsim **nominušas**"
+      - id: second person plural
+        values:
+          - "esat **nominuši**"
+          - "esat **nominušas**"
+          - "bijāt **nominuši**"
+          - "bijāt **nominušas**"
+          - "būsiet **nominuši**, būsit **nominuši**"
+          - "būsiet **nominušas**, būsit **nominušas**"
+      - id: third person plural
+        values:
+          - "ir **nominuši**"
+          - "ir **nominušas**"
+          - "bija **nominuši**"
+          - "bija **nominušas**"
+          - "būs **nominuši**"
+          - "būs **nominušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nomin**"
+      - id: first person plural
+        values:
+          - "nomīsim, **nominam**"
+      - id: second person plural
+        values:
+          - "**nominiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nomin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nominot**"
+          - nomīšot
+      - id: second person, singular and plural
+        values:
+          - "**nominot**"
+          - nomīšot
+      - id: third person, singular and plural
+        values:
+          - "**nominot**"
+          - nomīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nominis**"
+          - "esot **nominuši**"
+          - "esot **nominusi**"
+          - "esot **nominušas**"
+      - id: perfect future
+        values:
+          - "būšot **nominis**"
+          - "būšot **nominuši**"
+          - "būšot **nominusi**"
+          - "būšot **nominušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nomītu
+          - nomītu
+          - nomītu
+          - nomītu
+      - id: past
+        values:
+          - "būtu **nominis**"
+          - "būtu **nominuši**"
+          - "būtu **nominusi**"
+          - "būtu **nominušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānomin**"
+      - id: past
+        values:
+          - "bija **jānomin**"
+      - id: future
+        values:
+          - "būs **jānomin**"
+      - id: reported
+        values:
+          - "esot **jānomin**"
+      - id: conditional
+        values:
+          - "būtu **jānomin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nominošs**"
+          - "**nominoši**"
+          - "**nominoša**"
+          - "**nominošas**"
+      - id: partly declinable
+        values:
+          - nomīdams
+          - nomīdami
+          - nomīdama
+          - nomīdamas
+      - id: indeclinable -ot
+        values:
+          - "**nominot**"
+          - "**nominot**"
+          - "**nominot**"
+          - "**nominot**"
+      - id: indeclinable -am
+        values:
+          - "**nominam**"
+          - "**nominam**"
+          - "**nominam**"
+          - "**nominam**"
+      - id: past active
+        values:
+          - "**nominis**"
+          - "**nominuši**"
+          - "**nominusi**"
+          - "**nominušas**"
+      - id: present passive
+        values:
+          - "**nominams**"
+          - "**nominami**"
+          - "**nominama**"
+          - "**nominamas**"
+      - id: past passive
+        values:
+          - nomīts
+          - nomīti
+          - nomīta
+          - nomītas

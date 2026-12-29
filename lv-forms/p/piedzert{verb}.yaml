@@ -1,0 +1,244 @@
+entry: piedzert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piedzeru
+          - "**piedzēru**"
+          - piedzeršu
+      - id: second person singular
+        values:
+          - piedzer
+          - "**piedzēri**"
+          - piedzersi
+      - id: third person singular
+        values:
+          - piedzer
+          - "**piedzēra**"
+          - piedzers
+      - id: first person plural
+        values:
+          - piedzeram
+          - "**piedzērām**"
+          - piedzersim
+      - id: second person plural
+        values:
+          - piedzerat
+          - "**piedzērāt**"
+          - "piedzersiet, piedzersit"
+      - id: third person plural
+        values:
+          - piedzer
+          - "**piedzēra**"
+          - piedzers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piedzēris**"
+          - "esmu **piedzērusi**"
+          - "biju **piedzēris**"
+          - "biju **piedzērusi**"
+          - "būšu **piedzēris**"
+          - "būšu **piedzērusi**"
+      - id: second person singular
+        values:
+          - "esi **piedzēris**"
+          - "esi **piedzērusi**"
+          - "biji **piedzēris**"
+          - "biji **piedzērusi**"
+          - "būsi **piedzēris**"
+          - "būsi **piedzērusi**"
+      - id: third person singular
+        values:
+          - "ir **piedzēris**"
+          - "ir **piedzērusi**"
+          - "bija **piedzēris**"
+          - "bija **piedzērusi**"
+          - "būs **piedzēris**"
+          - "būs **piedzērusi**"
+      - id: first person plural
+        values:
+          - "esam **piedzēruši**"
+          - "esam **piedzērušas**"
+          - "bijām **piedzēruši**"
+          - "bijām **piedzērušas**"
+          - "būsim **piedzēruši**"
+          - "būsim **piedzērušas**"
+      - id: second person plural
+        values:
+          - "esat **piedzēruši**"
+          - "esat **piedzērušas**"
+          - "bijāt **piedzēruši**"
+          - "bijāt **piedzērušas**"
+          - "būsiet **piedzēruši**, būsit **piedzēruši**"
+          - "būsiet **piedzērušas**, būsit **piedzērušas**"
+      - id: third person plural
+        values:
+          - "ir **piedzēruši**"
+          - "ir **piedzērušas**"
+          - "bija **piedzēruši**"
+          - "bija **piedzērušas**"
+          - "būs **piedzēruši**"
+          - "būs **piedzērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piedzer
+      - id: first person plural
+        values:
+          - "piedzersim, piedzeram"
+      - id: second person plural
+        values:
+          - piedzeriet
+      - id: third person, singular and plural
+        values:
+          - lai piedzer
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piedzerot
+          - piedzeršot
+      - id: second person, singular and plural
+        values:
+          - piedzerot
+          - piedzeršot
+      - id: third person, singular and plural
+        values:
+          - piedzerot
+          - piedzeršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piedzēris**"
+          - "esot **piedzēruši**"
+          - "esot **piedzērusi**"
+          - "esot **piedzērušas**"
+      - id: perfect future
+        values:
+          - "būšot **piedzēris**"
+          - "būšot **piedzēruši**"
+          - "būšot **piedzērusi**"
+          - "būšot **piedzērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piedzertu
+          - piedzertu
+          - piedzertu
+          - piedzertu
+      - id: past
+        values:
+          - "būtu **piedzēris**"
+          - "būtu **piedzēruši**"
+          - "būtu **piedzērusi**"
+          - "būtu **piedzērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiedzer
+      - id: past
+        values:
+          - bija jāpiedzer
+      - id: future
+        values:
+          - būs jāpiedzer
+      - id: reported
+        values:
+          - esot jāpiedzer
+      - id: conditional
+        values:
+          - būtu jāpiedzer
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piedzerošs
+          - piedzeroši
+          - piedzeroša
+          - piedzerošas
+      - id: partly declinable
+        values:
+          - piedzerdams
+          - piedzerdami
+          - piedzerdama
+          - piedzerdamas
+      - id: indeclinable -ot
+        values:
+          - piedzerot
+          - piedzerot
+          - piedzerot
+          - piedzerot
+      - id: indeclinable -am
+        values:
+          - piedzeram
+          - piedzeram
+          - piedzeram
+          - piedzeram
+      - id: past active
+        values:
+          - "**piedzēris**"
+          - "**piedzēruši**"
+          - "**piedzērusi**"
+          - "**piedzērušas**"
+      - id: present passive
+        values:
+          - piedzerams
+          - piedzerami
+          - piedzerama
+          - piedzeramas
+      - id: past passive
+        values:
+          - piedzerts
+          - piedzerti
+          - piedzerta
+          - piedzertas

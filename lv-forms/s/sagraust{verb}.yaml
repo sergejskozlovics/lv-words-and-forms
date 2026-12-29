@@ -1,0 +1,244 @@
+entry: sagraust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sagraužu**"
+          - "**sagrauzu**"
+          - "**sagrauzīšu**"
+      - id: second person singular
+        values:
+          - "**sagrauz**"
+          - "**sagrauzi**"
+          - "**sagrauzīsi**"
+      - id: third person singular
+        values:
+          - "**sagrauž**"
+          - "**sagrauza**"
+          - "**sagrauzīs**"
+      - id: first person plural
+        values:
+          - "**sagraužam**"
+          - "**sagrauzām**"
+          - "**sagrauzīsim**"
+      - id: second person plural
+        values:
+          - "**sagraužat**"
+          - "**sagrauzāt**"
+          - "**sagrauzīsiet**, **sagrauzīsit**"
+      - id: third person plural
+        values:
+          - "**sagrauž**"
+          - "**sagrauza**"
+          - "**sagrauzīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sagrauzis**"
+          - "esmu **sagrauzusi**"
+          - "biju **sagrauzis**"
+          - "biju **sagrauzusi**"
+          - "būšu **sagrauzis**"
+          - "būšu **sagrauzusi**"
+      - id: second person singular
+        values:
+          - "esi **sagrauzis**"
+          - "esi **sagrauzusi**"
+          - "biji **sagrauzis**"
+          - "biji **sagrauzusi**"
+          - "būsi **sagrauzis**"
+          - "būsi **sagrauzusi**"
+      - id: third person singular
+        values:
+          - "ir **sagrauzis**"
+          - "ir **sagrauzusi**"
+          - "bija **sagrauzis**"
+          - "bija **sagrauzusi**"
+          - "būs **sagrauzis**"
+          - "būs **sagrauzusi**"
+      - id: first person plural
+        values:
+          - "esam **sagrauzuši**"
+          - "esam **sagrauzušas**"
+          - "bijām **sagrauzuši**"
+          - "bijām **sagrauzušas**"
+          - "būsim **sagrauzuši**"
+          - "būsim **sagrauzušas**"
+      - id: second person plural
+        values:
+          - "esat **sagrauzuši**"
+          - "esat **sagrauzušas**"
+          - "bijāt **sagrauzuši**"
+          - "bijāt **sagrauzušas**"
+          - "būsiet **sagrauzuši**, būsit **sagrauzuši**"
+          - "būsiet **sagrauzušas**, būsit **sagrauzušas**"
+      - id: third person plural
+        values:
+          - "ir **sagrauzuši**"
+          - "ir **sagrauzušas**"
+          - "bija **sagrauzuši**"
+          - "bija **sagrauzušas**"
+          - "būs **sagrauzuši**"
+          - "būs **sagrauzušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sagrauz**"
+      - id: first person plural
+        values:
+          - "**sagrauzīsim**, **sagraužam**"
+      - id: second person plural
+        values:
+          - "**sagrauziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sagrauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sagraužot**"
+          - "**sagrauzīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sagraužot**"
+          - "**sagrauzīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sagraužot**"
+          - "**sagrauzīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sagrauzis**"
+          - "esot **sagrauzuši**"
+          - "esot **sagrauzusi**"
+          - "esot **sagrauzušas**"
+      - id: perfect future
+        values:
+          - "būšot **sagrauzis**"
+          - "būšot **sagrauzuši**"
+          - "būšot **sagrauzusi**"
+          - "būšot **sagrauzušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sagraustu
+          - sagraustu
+          - sagraustu
+          - sagraustu
+      - id: past
+        values:
+          - "būtu **sagrauzis**"
+          - "būtu **sagrauzuši**"
+          - "būtu **sagrauzusi**"
+          - "būtu **sagrauzušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsagrauž**"
+      - id: past
+        values:
+          - "bija **jāsagrauž**"
+      - id: future
+        values:
+          - "būs **jāsagrauž**"
+      - id: reported
+        values:
+          - "esot **jāsagrauž**"
+      - id: conditional
+        values:
+          - "būtu **jāsagrauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sagraužošs**"
+          - "**sagraužoši**"
+          - "**sagraužoša**"
+          - "**sagraužošas**"
+      - id: partly declinable
+        values:
+          - "**sagrauzdams**"
+          - "**sagrauzdami**"
+          - "**sagrauzdama**"
+          - "**sagrauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sagraužot**"
+          - "**sagraužot**"
+          - "**sagraužot**"
+          - "**sagraužot**"
+      - id: indeclinable -am
+        values:
+          - "**sagraužam**"
+          - "**sagraužam**"
+          - "**sagraužam**"
+          - "**sagraužam**"
+      - id: past active
+        values:
+          - "**sagrauzis**"
+          - "**sagrauzuši**"
+          - "**sagrauzusi**"
+          - "**sagrauzušas**"
+      - id: present passive
+        values:
+          - "**sagraužams**"
+          - "**sagraužami**"
+          - "**sagraužama**"
+          - "**sagraužamas**"
+      - id: past passive
+        values:
+          - sagrausts
+          - sagrausti
+          - sagrausta
+          - sagraustas

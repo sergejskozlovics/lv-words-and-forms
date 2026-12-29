@@ -1,0 +1,244 @@
+entry: uzrast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzrodu**"
+          - "**uzradu**"
+          - "**uzradīšu**"
+      - id: second person singular
+        values:
+          - "**uzrodi**"
+          - "**uzradi**"
+          - "**uzradīsi**"
+      - id: third person singular
+        values:
+          - "**uzrod**"
+          - "**uzrada**"
+          - "**uzradīs**"
+      - id: first person plural
+        values:
+          - "**uzrodam**"
+          - "**uzradām**"
+          - "**uzradīsim**"
+      - id: second person plural
+        values:
+          - "**uzrodat**"
+          - "**uzradāt**"
+          - "**uzradīsiet**, **uzradīsit**"
+      - id: third person plural
+        values:
+          - "**uzrod**"
+          - "**uzrada**"
+          - "**uzradīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzradis**"
+          - "esmu **uzradusi**"
+          - "biju **uzradis**"
+          - "biju **uzradusi**"
+          - "būšu **uzradis**"
+          - "būšu **uzradusi**"
+      - id: second person singular
+        values:
+          - "esi **uzradis**"
+          - "esi **uzradusi**"
+          - "biji **uzradis**"
+          - "biji **uzradusi**"
+          - "būsi **uzradis**"
+          - "būsi **uzradusi**"
+      - id: third person singular
+        values:
+          - "ir **uzradis**"
+          - "ir **uzradusi**"
+          - "bija **uzradis**"
+          - "bija **uzradusi**"
+          - "būs **uzradis**"
+          - "būs **uzradusi**"
+      - id: first person plural
+        values:
+          - "esam **uzraduši**"
+          - "esam **uzradušas**"
+          - "bijām **uzraduši**"
+          - "bijām **uzradušas**"
+          - "būsim **uzraduši**"
+          - "būsim **uzradušas**"
+      - id: second person plural
+        values:
+          - "esat **uzraduši**"
+          - "esat **uzradušas**"
+          - "bijāt **uzraduši**"
+          - "bijāt **uzradušas**"
+          - "būsiet **uzraduši**, būsit **uzraduši**"
+          - "būsiet **uzradušas**, būsit **uzradušas**"
+      - id: third person plural
+        values:
+          - "ir **uzraduši**"
+          - "ir **uzradušas**"
+          - "bija **uzraduši**"
+          - "bija **uzradušas**"
+          - "būs **uzraduši**"
+          - "būs **uzradušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzrodi**"
+      - id: first person plural
+        values:
+          - "**uzradīsim**, **uzrodam**"
+      - id: second person plural
+        values:
+          - "**uzrodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzrod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzrodot**"
+          - "**uzradīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**uzrodot**"
+          - "**uzradīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**uzrodot**"
+          - "**uzradīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzradis**"
+          - "esot **uzraduši**"
+          - "esot **uzradusi**"
+          - "esot **uzradušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzradis**"
+          - "būšot **uzraduši**"
+          - "būšot **uzradusi**"
+          - "būšot **uzradušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzrastu
+          - uzrastu
+          - uzrastu
+          - uzrastu
+      - id: past
+        values:
+          - "būtu **uzradis**"
+          - "būtu **uzraduši**"
+          - "būtu **uzradusi**"
+          - "būtu **uzradušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzrod**"
+      - id: past
+        values:
+          - "bija **jāuzrod**"
+      - id: future
+        values:
+          - "būs **jāuzrod**"
+      - id: reported
+        values:
+          - "esot **jāuzrod**"
+      - id: conditional
+        values:
+          - "būtu **jāuzrod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzrodošs**"
+          - "**uzrodoši**"
+          - "**uzrodoša**"
+          - "**uzrodošas**"
+      - id: partly declinable
+        values:
+          - "**uzrazdams**"
+          - "**uzrazdami**"
+          - "**uzrazdama**"
+          - "**uzrazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**uzrodot**"
+          - "**uzrodot**"
+          - "**uzrodot**"
+          - "**uzrodot**"
+      - id: indeclinable -am
+        values:
+          - "**uzrodam**"
+          - "**uzrodam**"
+          - "**uzrodam**"
+          - "**uzrodam**"
+      - id: past active
+        values:
+          - "**uzradis**"
+          - "**uzraduši**"
+          - "**uzradusi**"
+          - "**uzradušas**"
+      - id: present passive
+        values:
+          - "**uzrodams**"
+          - "**uzrodami**"
+          - "**uzrodama**"
+          - "**uzrodamas**"
+      - id: past passive
+        values:
+          - uzrasts
+          - uzrasti
+          - uzrasta
+          - uzrastas

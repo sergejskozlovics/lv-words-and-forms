@@ -1,0 +1,244 @@
+entry: izēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izēdu**"
+          - "**izēdu**"
+          - "**izēdīšu**"
+      - id: second person singular
+        values:
+          - "**izēd**"
+          - "**izēdi**"
+          - "**izēdīsi**"
+      - id: third person singular
+        values:
+          - "**izēd**"
+          - "**izēda**"
+          - "**izēdīs**"
+      - id: first person plural
+        values:
+          - "**izēdam**"
+          - "**izēdām**"
+          - "**izēdīsim**"
+      - id: second person plural
+        values:
+          - "**izēdat**"
+          - "**izēdāt**"
+          - "**izēdīsiet**, **izēdīsit**"
+      - id: third person plural
+        values:
+          - "**izēd**"
+          - "**izēda**"
+          - "**izēdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izēdis**"
+          - "esmu **izēdusi**"
+          - "biju **izēdis**"
+          - "biju **izēdusi**"
+          - "būšu **izēdis**"
+          - "būšu **izēdusi**"
+      - id: second person singular
+        values:
+          - "esi **izēdis**"
+          - "esi **izēdusi**"
+          - "biji **izēdis**"
+          - "biji **izēdusi**"
+          - "būsi **izēdis**"
+          - "būsi **izēdusi**"
+      - id: third person singular
+        values:
+          - "ir **izēdis**"
+          - "ir **izēdusi**"
+          - "bija **izēdis**"
+          - "bija **izēdusi**"
+          - "būs **izēdis**"
+          - "būs **izēdusi**"
+      - id: first person plural
+        values:
+          - "esam **izēduši**"
+          - "esam **izēdušas**"
+          - "bijām **izēduši**"
+          - "bijām **izēdušas**"
+          - "būsim **izēduši**"
+          - "būsim **izēdušas**"
+      - id: second person plural
+        values:
+          - "esat **izēduši**"
+          - "esat **izēdušas**"
+          - "bijāt **izēduši**"
+          - "bijāt **izēdušas**"
+          - "būsiet **izēduši**, būsit **izēduši**"
+          - "būsiet **izēdušas**, būsit **izēdušas**"
+      - id: third person plural
+        values:
+          - "ir **izēduši**"
+          - "ir **izēdušas**"
+          - "bija **izēduši**"
+          - "bija **izēdušas**"
+          - "būs **izēduši**"
+          - "būs **izēdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izēd**"
+      - id: first person plural
+        values:
+          - "**izēdīsim**"
+      - id: second person plural
+        values:
+          - "**izēdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izēd**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izēdot**"
+          - "**izēdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izēdot**"
+          - "**izēdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izēdot**"
+          - "**izēdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izēdis**"
+          - "esot **izēduši**"
+          - "esot **izēdusi**"
+          - "esot **izēdušas**"
+      - id: perfect future
+        values:
+          - "būšot **izēdis**"
+          - "būšot **izēduši**"
+          - "būšot **izēdusi**"
+          - "būšot **izēdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izēstu
+          - izēstu
+          - izēstu
+          - izēstu
+      - id: past
+        values:
+          - "būtu **izēdis**"
+          - "būtu **izēduši**"
+          - "būtu **izēdusi**"
+          - "būtu **izēdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizēd**"
+      - id: past
+        values:
+          - "bija **jāizēd**"
+      - id: future
+        values:
+          - "būs **jāizēd**"
+      - id: reported
+        values:
+          - "esot **jāizēd**"
+      - id: conditional
+        values:
+          - "būtu **jāizēd**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izēdošs**"
+          - "**izēdoši**"
+          - "**izēdoša**"
+          - "**izēdošas**"
+      - id: partly declinable
+        values:
+          - "**izēzdams**"
+          - "**izēzdami**"
+          - "**izēzdama**"
+          - "**izēzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izēdot**"
+          - "**izēdot**"
+          - "**izēdot**"
+          - "**izēdot**"
+      - id: indeclinable -am
+        values:
+          - "**izēdam**"
+          - "**izēdam**"
+          - "**izēdam**"
+          - "**izēdam**"
+      - id: past active
+        values:
+          - "**izēdis**"
+          - "**izēduši**"
+          - "**izēdusi**"
+          - "**izēdušas**"
+      - id: present passive
+        values:
+          - "**izēdams**"
+          - "**izēdami**"
+          - "**izēdama**"
+          - "**izēdamas**"
+      - id: past passive
+        values:
+          - izēsts
+          - izēsti
+          - izēsta
+          - izēstas

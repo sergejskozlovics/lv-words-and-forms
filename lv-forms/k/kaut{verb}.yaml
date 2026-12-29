@@ -1,0 +1,244 @@
+entry: kaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kauju**"
+          - "**kāvu**"
+          - kaušu
+      - id: second person singular
+        values:
+          - "**kauj**"
+          - "**kāvi**"
+          - kausi
+      - id: third person singular
+        values:
+          - "**kauj**"
+          - "**kāva**"
+          - kaus
+      - id: first person plural
+        values:
+          - "**kaujam**"
+          - "**kāvām**"
+          - kausim
+      - id: second person plural
+        values:
+          - "**kaujat**"
+          - "**kāvāt**"
+          - "kausiet, kausit"
+      - id: third person plural
+        values:
+          - "**kauj**"
+          - "**kāva**"
+          - kaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **kāvis**"
+          - "esmu **kāvusi**"
+          - "biju **kāvis**"
+          - "biju **kāvusi**"
+          - "būšu **kāvis**"
+          - "būšu **kāvusi**"
+      - id: second person singular
+        values:
+          - "esi **kāvis**"
+          - "esi **kāvusi**"
+          - "biji **kāvis**"
+          - "biji **kāvusi**"
+          - "būsi **kāvis**"
+          - "būsi **kāvusi**"
+      - id: third person singular
+        values:
+          - "ir **kāvis**"
+          - "ir **kāvusi**"
+          - "bija **kāvis**"
+          - "bija **kāvusi**"
+          - "būs **kāvis**"
+          - "būs **kāvusi**"
+      - id: first person plural
+        values:
+          - "esam **kāvuši**"
+          - "esam **kāvušas**"
+          - "bijām **kāvuši**"
+          - "bijām **kāvušas**"
+          - "būsim **kāvuši**"
+          - "būsim **kāvušas**"
+      - id: second person plural
+        values:
+          - "esat **kāvuši**"
+          - "esat **kāvušas**"
+          - "bijāt **kāvuši**"
+          - "bijāt **kāvušas**"
+          - "būsiet **kāvuši**, būsit **kāvuši**"
+          - "būsiet **kāvušas**, būsit **kāvušas**"
+      - id: third person plural
+        values:
+          - "ir **kāvuši**"
+          - "ir **kāvušas**"
+          - "bija **kāvuši**"
+          - "bija **kāvušas**"
+          - "būs **kāvuši**"
+          - "būs **kāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**kauj**"
+      - id: first person plural
+        values:
+          - kausim
+      - id: second person plural
+        values:
+          - "**kaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **kauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kaujot**"
+          - kaušot
+      - id: second person, singular and plural
+        values:
+          - "**kaujot**"
+          - kaušot
+      - id: third person, singular and plural
+        values:
+          - "**kaujot**"
+          - kaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **kāvis**"
+          - "esot **kāvuši**"
+          - "esot **kāvusi**"
+          - "esot **kāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **kāvis**"
+          - "būšot **kāvuši**"
+          - "būšot **kāvusi**"
+          - "būšot **kāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kautu
+          - kautu
+          - kautu
+          - kautu
+      - id: past
+        values:
+          - "būtu **kāvis**"
+          - "būtu **kāvuši**"
+          - "būtu **kāvusi**"
+          - "būtu **kāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākauj**"
+      - id: past
+        values:
+          - "bija **jākauj**"
+      - id: future
+        values:
+          - "būs **jākauj**"
+      - id: reported
+        values:
+          - "esot **jākauj**"
+      - id: conditional
+        values:
+          - "būtu **jākauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kaujošs**"
+          - "**kaujoši**"
+          - "**kaujoša**"
+          - "**kaujošas**"
+      - id: partly declinable
+        values:
+          - kaudams
+          - kaudami
+          - kaudama
+          - kaudamas
+      - id: indeclinable -ot
+        values:
+          - "**kaujot**"
+          - "**kaujot**"
+          - "**kaujot**"
+          - "**kaujot**"
+      - id: indeclinable -am
+        values:
+          - "**kaujam**"
+          - "**kaujam**"
+          - "**kaujam**"
+          - "**kaujam**"
+      - id: past active
+        values:
+          - "**kāvis**"
+          - "**kāvuši**"
+          - "**kāvusi**"
+          - "**kāvušas**"
+      - id: present passive
+        values:
+          - "**kaujams**"
+          - "**kaujami**"
+          - "**kaujama**"
+          - "**kaujamas**"
+      - id: past passive
+        values:
+          - kauts
+          - kauti
+          - kauta
+          - kautas

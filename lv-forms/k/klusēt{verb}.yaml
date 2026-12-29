@@ -1,0 +1,364 @@
+entry: klusēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - klusēju
+          - klusēju
+          - klusēšu
+      - id: second person singular
+        values:
+          - klusē
+          - klusēji
+          - klusēsi
+      - id: third person singular
+        values:
+          - klusē
+          - klusēja
+          - klusēs
+      - id: first person plural
+        values:
+          - klusējam
+          - klusējām
+          - klusēsim
+      - id: second person plural
+        values:
+          - klusējat
+          - klusējāt
+          - "klusēsiet, klusēsit"
+      - id: third person plural
+        values:
+          - klusē
+          - klusēja
+          - klusēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - klusu
+          - klusēju
+          - klusēšu
+      - id: second person singular
+        values:
+          - klusi
+          - klusēji
+          - klusēsi
+      - id: third person singular
+        values:
+          - klus
+          - klusēja
+          - klusēs
+      - id: first person plural
+        values:
+          - klusam
+          - klusējām
+          - klusēsim
+      - id: second person plural
+        values:
+          - klusat
+          - klusējāt
+          - "klusēsiet, klusēsit"
+      - id: third person plural
+        values:
+          - klus
+          - klusēja
+          - klusēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu klusējis
+          - esmu klusējusi
+          - biju klusējis
+          - biju klusējusi
+          - būšu klusējis
+          - būšu klusējusi
+      - id: second person singular
+        values:
+          - esi klusējis
+          - esi klusējusi
+          - biji klusējis
+          - biji klusējusi
+          - būsi klusējis
+          - būsi klusējusi
+      - id: third person singular
+        values:
+          - ir klusējis
+          - ir klusējusi
+          - bija klusējis
+          - bija klusējusi
+          - būs klusējis
+          - būs klusējusi
+      - id: first person plural
+        values:
+          - esam klusējuši
+          - esam klusējušas
+          - bijām klusējuši
+          - bijām klusējušas
+          - būsim klusējuši
+          - būsim klusējušas
+      - id: second person plural
+        values:
+          - esat klusējuši
+          - esat klusējušas
+          - bijāt klusējuši
+          - bijāt klusējušas
+          - "būsiet klusējuši, būsit klusējuši"
+          - "būsiet klusējušas, būsit klusējušas"
+      - id: third person plural
+        values:
+          - ir klusējuši
+          - ir klusējušas
+          - bija klusējuši
+          - bija klusējušas
+          - būs klusējuši
+          - būs klusējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - klusē
+          - klusi
+      - id: first person plural
+        values:
+          - klusēsim
+          - klusēsim
+      - id: second person plural
+        values:
+          - klusējiet
+          - klusiet
+      - id: third person, singular and plural
+        values:
+          - lai klusē
+          - lai klus
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - klusējot
+          - klusēšot
+      - id: second person, singular and plural
+        values:
+          - klusējot
+          - klusēšot
+      - id: third person, singular and plural
+        values:
+          - klusējot
+          - klusēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - klusot
+          - klusēšot
+      - id: second person, singular and plural
+        values:
+          - klusot
+          - klusēšot
+      - id: third person, singular and plural
+        values:
+          - klusot
+          - klusēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot klusējis
+          - esot klusējuši
+          - esot klusējusi
+          - esot klusējušas
+      - id: perfect future
+        values:
+          - būšot klusējis
+          - būšot klusējuši
+          - būšot klusējusi
+          - būšot klusējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - klusētu
+          - klusētu
+          - klusētu
+          - klusētu
+      - id: past
+        values:
+          - būtu klusējis
+          - būtu klusējuši
+          - būtu klusējusi
+          - būtu klusējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāklusē
+          - jāklus
+      - id: past
+        values:
+          - bija jāklusē
+          - bija jāklus
+      - id: future
+        values:
+          - būs jāklusē
+          - būs jāklus
+      - id: reported
+        values:
+          - esot jāklusē
+          - esot jāklus
+      - id: conditional
+        values:
+          - būtu jāklusē
+          - būtu jāklus
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - klusējošs
+          - klusējoši
+          - klusējoša
+          - klusējošas
+      - id: partly declinable
+        values:
+          - klusēdams
+          - klusēdami
+          - klusēdama
+          - klusēdamas
+      - id: indeclinable -ot
+        values:
+          - klusējot
+          - klusējot
+          - klusējot
+          - klusējot
+      - id: indeclinable -am
+        values:
+          - klusējam
+          - klusējam
+          - klusējam
+          - klusējam
+      - id: past active
+        values:
+          - klusējis
+          - klusējuši
+          - klusējusi
+          - klusējušas
+      - id: present passive
+        values:
+          - klusējams
+          - klusējami
+          - klusējama
+          - klusējamas
+      - id: past passive
+        values:
+          - klusēts
+          - klusēti
+          - klusēta
+          - klusētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - klusošs
+          - klusoši
+          - klusoša
+          - klusošas
+      - id: partly declinable
+        values:
+          - klusēdams
+          - klusēdami
+          - klusēdama
+          - klusēdamas
+      - id: indeclinable -ot
+        values:
+          - klusot
+          - klusot
+          - klusot
+          - klusot
+      - id: indeclinable -am
+        values:
+          - klusam
+          - klusam
+          - klusam
+          - klusam
+      - id: past active
+        values:
+          - klusējis
+          - klusējuši
+          - klusējusi
+          - klusējušas
+      - id: present passive
+        values:
+          - klusams
+          - klusami
+          - klusama
+          - klusamas
+      - id: past passive
+        values:
+          - klusēts
+          - klusēti
+          - klusēta
+          - klusētas

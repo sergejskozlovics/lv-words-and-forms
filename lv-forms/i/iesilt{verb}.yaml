@@ -1,0 +1,244 @@
+entry: iesilt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iesilstu
+          - iesilu
+          - iesilšu
+      - id: second person singular
+        values:
+          - iesilsti
+          - iesili
+          - iesilsi
+      - id: third person singular
+        values:
+          - iesilst
+          - iesila
+          - iesils
+      - id: first person plural
+        values:
+          - iesilstam
+          - iesilām
+          - iesilsim
+      - id: second person plural
+        values:
+          - iesilstat
+          - iesilāt
+          - "iesilsiet, iesilsit"
+      - id: third person plural
+        values:
+          - iesilst
+          - iesila
+          - iesils
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu iesilis
+          - esmu iesilusi
+          - biju iesilis
+          - biju iesilusi
+          - būšu iesilis
+          - būšu iesilusi
+      - id: second person singular
+        values:
+          - esi iesilis
+          - esi iesilusi
+          - biji iesilis
+          - biji iesilusi
+          - būsi iesilis
+          - būsi iesilusi
+      - id: third person singular
+        values:
+          - ir iesilis
+          - ir iesilusi
+          - bija iesilis
+          - bija iesilusi
+          - būs iesilis
+          - būs iesilusi
+      - id: first person plural
+        values:
+          - esam iesiluši
+          - esam iesilušas
+          - bijām iesiluši
+          - bijām iesilušas
+          - būsim iesiluši
+          - būsim iesilušas
+      - id: second person plural
+        values:
+          - esat iesiluši
+          - esat iesilušas
+          - bijāt iesiluši
+          - bijāt iesilušas
+          - "būsiet iesiluši, būsit iesiluši"
+          - "būsiet iesilušas, būsit iesilušas"
+      - id: third person plural
+        values:
+          - ir iesiluši
+          - ir iesilušas
+          - bija iesiluši
+          - bija iesilušas
+          - būs iesiluši
+          - būs iesilušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iesilsti
+      - id: first person plural
+        values:
+          - iesilsim
+      - id: second person plural
+        values:
+          - iesilstiet
+      - id: third person, singular and plural
+        values:
+          - lai iesilst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iesilstot
+          - iesilšot
+      - id: second person, singular and plural
+        values:
+          - iesilstot
+          - iesilšot
+      - id: third person, singular and plural
+        values:
+          - iesilstot
+          - iesilšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot iesilis
+          - esot iesiluši
+          - esot iesilusi
+          - esot iesilušas
+      - id: perfect future
+        values:
+          - būšot iesilis
+          - būšot iesiluši
+          - būšot iesilusi
+          - būšot iesilušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iesiltu
+          - iesiltu
+          - iesiltu
+          - iesiltu
+      - id: past
+        values:
+          - būtu iesilis
+          - būtu iesiluši
+          - būtu iesilusi
+          - būtu iesilušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiesilst
+      - id: past
+        values:
+          - bija jāiesilst
+      - id: future
+        values:
+          - būs jāiesilst
+      - id: reported
+        values:
+          - esot jāiesilst
+      - id: conditional
+        values:
+          - būtu jāiesilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iesilstošs
+          - iesilstoši
+          - iesilstoša
+          - iesilstošas
+      - id: partly declinable
+        values:
+          - iesildams
+          - iesildami
+          - iesildama
+          - iesildamas
+      - id: indeclinable -ot
+        values:
+          - iesilstot
+          - iesilstot
+          - iesilstot
+          - iesilstot
+      - id: indeclinable -am
+        values:
+          - iesilstam
+          - iesilstam
+          - iesilstam
+          - iesilstam
+      - id: past active
+        values:
+          - iesilis
+          - iesiluši
+          - iesilusi
+          - iesilušas
+      - id: present passive
+        values:
+          - iesilstams
+          - iesilstami
+          - iesilstama
+          - iesilstamas
+      - id: past passive
+        values:
+          - iesilts
+          - iesilti
+          - iesilta
+          - iesiltas

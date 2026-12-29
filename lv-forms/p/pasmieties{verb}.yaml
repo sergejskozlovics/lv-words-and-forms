@@ -1,0 +1,244 @@
+entry: pasmieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pasmejos**"
+          - "**pasmējos**"
+          - pasmiešos
+      - id: second person singular
+        values:
+          - "**pasmejies**"
+          - "**pasmējies**"
+          - pasmiesies
+      - id: third person singular
+        values:
+          - "**pasmejas**"
+          - "**pasmējās**"
+          - pasmiesies
+      - id: first person plural
+        values:
+          - "**pasmejamies**"
+          - "**pasmējāmies**"
+          - pasmiesimies
+      - id: second person plural
+        values:
+          - "**pasmejaties**"
+          - "**pasmējāties**"
+          - "pasmiesieties, pasmiesities"
+      - id: third person plural
+        values:
+          - "**pasmejas**"
+          - "**pasmējās**"
+          - pasmiesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pasmējies**"
+          - "esmu **pasmējusies**"
+          - "biju **pasmējies**"
+          - "biju **pasmējusies**"
+          - "būšu **pasmējies**"
+          - "būšu **pasmējusies**"
+      - id: second person singular
+        values:
+          - "esi **pasmējies**"
+          - "esi **pasmējusies**"
+          - "biji **pasmējies**"
+          - "biji **pasmējusies**"
+          - "būsi **pasmējies**"
+          - "būsi **pasmējusies**"
+      - id: third person singular
+        values:
+          - "ir **pasmējies**"
+          - "ir **pasmējusies**"
+          - "bija **pasmējies**"
+          - "bija **pasmējusies**"
+          - "būs **pasmējies**"
+          - "būs **pasmējusies**"
+      - id: first person plural
+        values:
+          - "esam **pasmējušies**"
+          - "esam **pasmējušās**"
+          - "bijām **pasmējušies**"
+          - "bijām **pasmējušās**"
+          - "būsim **pasmējušies**"
+          - "būsim **pasmējušās**"
+      - id: second person plural
+        values:
+          - "esat **pasmējušies**"
+          - "esat **pasmējušās**"
+          - "bijāt **pasmējušies**"
+          - "bijāt **pasmējušās**"
+          - "būsiet **pasmējušies**, būsit **pasmējušies**"
+          - "būsiet **pasmējušās**, būsit **pasmējušās**"
+      - id: third person plural
+        values:
+          - "ir **pasmējušies**"
+          - "ir **pasmējušās**"
+          - "bija **pasmējušies**"
+          - "bija **pasmējušās**"
+          - "būs **pasmējušies**"
+          - "būs **pasmējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pasmejies**"
+      - id: first person plural
+        values:
+          - "pasmiesimies, **pasmejamies**"
+      - id: second person plural
+        values:
+          - "**pasmejieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pasmejas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pasmejoties**"
+          - pasmiešoties
+      - id: second person, singular and plural
+        values:
+          - "**pasmejoties**"
+          - pasmiešoties
+      - id: third person, singular and plural
+        values:
+          - "**pasmejoties**"
+          - pasmiešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pasmējies**"
+          - "esot **pasmējušies**"
+          - "esot **pasmējusies**"
+          - "esot **pasmējušās**"
+      - id: perfect future
+        values:
+          - "būšot **pasmējies**"
+          - "būšot **pasmējušies**"
+          - "būšot **pasmējusies**"
+          - "būšot **pasmējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasmietos
+          - pasmietos
+          - pasmietos
+          - pasmietos
+      - id: past
+        values:
+          - "būtu **pasmējies**"
+          - "būtu **pasmējušies**"
+          - "būtu **pasmējusies**"
+          - "būtu **pasmējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpasmejas**"
+      - id: past
+        values:
+          - "bija **jāpasmejas**"
+      - id: future
+        values:
+          - "būs **jāpasmejas**"
+      - id: reported
+        values:
+          - "esot **jāpasmejas**"
+      - id: conditional
+        values:
+          - "būtu **jāpasmejas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pasmejošies**"
+          - "**pasmejošies**"
+          - "**pasmejošās**"
+          - "**pasmejošās**"
+      - id: partly declinable
+        values:
+          - pasmiedamies
+          - pasmiedamies
+          - pasmiedamās
+          - pasmiedamās
+      - id: indeclinable -ot
+        values:
+          - "**pasmejoties**"
+          - "**pasmejoties**"
+          - "**pasmejoties**"
+          - "**pasmejoties**"
+      - id: indeclinable -am
+        values:
+          - "**pasmejamies**"
+          - "**pasmejamies**"
+          - "**pasmejamies**"
+          - "**pasmejamies**"
+      - id: past active
+        values:
+          - "**pasmējies**"
+          - "**pasmējušies**"
+          - "**pasmējusies**"
+          - "**pasmējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

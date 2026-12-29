@@ -1,0 +1,244 @@
+entry: noilgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - noilgstu
+          - noilgu
+          - noilgšu
+      - id: second person singular
+        values:
+          - noilgsti
+          - noilgi
+          - noilgsi
+      - id: third person singular
+        values:
+          - noilgst
+          - noilga
+          - noilgs
+      - id: first person plural
+        values:
+          - noilgstam
+          - noilgām
+          - noilgsim
+      - id: second person plural
+        values:
+          - noilgstat
+          - noilgāt
+          - "noilgsiet, noilgsit"
+      - id: third person plural
+        values:
+          - noilgst
+          - noilga
+          - noilgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noildzis**"
+          - esmu noilgusi
+          - "biju **noildzis**"
+          - biju noilgusi
+          - "būšu **noildzis**"
+          - būšu noilgusi
+      - id: second person singular
+        values:
+          - "esi **noildzis**"
+          - esi noilgusi
+          - "biji **noildzis**"
+          - biji noilgusi
+          - "būsi **noildzis**"
+          - būsi noilgusi
+      - id: third person singular
+        values:
+          - "ir **noildzis**"
+          - ir noilgusi
+          - "bija **noildzis**"
+          - bija noilgusi
+          - "būs **noildzis**"
+          - būs noilgusi
+      - id: first person plural
+        values:
+          - esam noilguši
+          - esam noilgušas
+          - bijām noilguši
+          - bijām noilgušas
+          - būsim noilguši
+          - būsim noilgušas
+      - id: second person plural
+        values:
+          - esat noilguši
+          - esat noilgušas
+          - bijāt noilguši
+          - bijāt noilgušas
+          - "būsiet noilguši, būsit noilguši"
+          - "būsiet noilgušas, būsit noilgušas"
+      - id: third person plural
+        values:
+          - ir noilguši
+          - ir noilgušas
+          - bija noilguši
+          - bija noilgušas
+          - būs noilguši
+          - būs noilgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - noilgsti
+      - id: first person plural
+        values:
+          - noilgsim
+      - id: second person plural
+        values:
+          - noilgstiet
+      - id: third person, singular and plural
+        values:
+          - lai noilgst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - noilgstot
+          - noilgšot
+      - id: second person, singular and plural
+        values:
+          - noilgstot
+          - noilgšot
+      - id: third person, singular and plural
+        values:
+          - noilgstot
+          - noilgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noildzis**"
+          - esot noilguši
+          - esot noilgusi
+          - esot noilgušas
+      - id: perfect future
+        values:
+          - "būšot **noildzis**"
+          - būšot noilguši
+          - būšot noilgusi
+          - būšot noilgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noilgtu
+          - noilgtu
+          - noilgtu
+          - noilgtu
+      - id: past
+        values:
+          - "būtu **noildzis**"
+          - būtu noilguši
+          - būtu noilgusi
+          - būtu noilgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānoilgst
+      - id: past
+        values:
+          - bija jānoilgst
+      - id: future
+        values:
+          - būs jānoilgst
+      - id: reported
+        values:
+          - esot jānoilgst
+      - id: conditional
+        values:
+          - būtu jānoilgst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - noilgstošs
+          - noilgstoši
+          - noilgstoša
+          - noilgstošas
+      - id: partly declinable
+        values:
+          - noilgdams
+          - noilgdami
+          - noilgdama
+          - noilgdamas
+      - id: indeclinable -ot
+        values:
+          - noilgstot
+          - noilgstot
+          - noilgstot
+          - noilgstot
+      - id: indeclinable -am
+        values:
+          - noilgstam
+          - noilgstam
+          - noilgstam
+          - noilgstam
+      - id: past active
+        values:
+          - "**noildzis**"
+          - noilguši
+          - noilgusi
+          - noilgušas
+      - id: present passive
+        values:
+          - noilgstams
+          - noilgstami
+          - noilgstama
+          - noilgstamas
+      - id: past passive
+        values:
+          - noilgts
+          - noilgti
+          - noilgta
+          - noilgtas

@@ -1,0 +1,244 @@
+entry: post
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pošu**"
+          - posu
+          - posīšu
+      - id: second person singular
+        values:
+          - pos
+          - posi
+          - posīsi
+      - id: third person singular
+        values:
+          - "**poš**"
+          - posa
+          - posīs
+      - id: first person plural
+        values:
+          - "**pošam**"
+          - posām
+          - posīsim
+      - id: second person plural
+        values:
+          - "**pošat**"
+          - posāt
+          - "posīsiet, posīsit"
+      - id: third person plural
+        values:
+          - "**poš**"
+          - posa
+          - posīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu posis
+          - esmu posusi
+          - biju posis
+          - biju posusi
+          - būšu posis
+          - būšu posusi
+      - id: second person singular
+        values:
+          - esi posis
+          - esi posusi
+          - biji posis
+          - biji posusi
+          - būsi posis
+          - būsi posusi
+      - id: third person singular
+        values:
+          - ir posis
+          - ir posusi
+          - bija posis
+          - bija posusi
+          - būs posis
+          - būs posusi
+      - id: first person plural
+        values:
+          - esam posuši
+          - esam posušas
+          - bijām posuši
+          - bijām posušas
+          - būsim posuši
+          - būsim posušas
+      - id: second person plural
+        values:
+          - esat posuši
+          - esat posušas
+          - bijāt posuši
+          - bijāt posušas
+          - "būsiet posuši, būsit posuši"
+          - "būsiet posušas, būsit posušas"
+      - id: third person plural
+        values:
+          - ir posuši
+          - ir posušas
+          - bija posuši
+          - bija posušas
+          - būs posuši
+          - būs posušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pos
+      - id: first person plural
+        values:
+          - posīsim
+      - id: second person plural
+        values:
+          - posiet
+      - id: third person, singular and plural
+        values:
+          - "lai **poš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pošot**"
+          - posīšot
+      - id: second person, singular and plural
+        values:
+          - "**pošot**"
+          - posīšot
+      - id: third person, singular and plural
+        values:
+          - "**pošot**"
+          - posīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot posis
+          - esot posuši
+          - esot posusi
+          - esot posušas
+      - id: perfect future
+        values:
+          - būšot posis
+          - būšot posuši
+          - būšot posusi
+          - būšot posušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - postu
+          - postu
+          - postu
+          - postu
+      - id: past
+        values:
+          - būtu posis
+          - būtu posuši
+          - būtu posusi
+          - būtu posušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpoš**"
+      - id: past
+        values:
+          - "bija **jāpoš**"
+      - id: future
+        values:
+          - "būs **jāpoš**"
+      - id: reported
+        values:
+          - "esot **jāpoš**"
+      - id: conditional
+        values:
+          - "būtu **jāpoš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pošošs**"
+          - "**pošoši**"
+          - "**pošoša**"
+          - "**pošošas**"
+      - id: partly declinable
+        values:
+          - posdams
+          - posdami
+          - posdama
+          - posdamas
+      - id: indeclinable -ot
+        values:
+          - "**pošot**"
+          - "**pošot**"
+          - "**pošot**"
+          - "**pošot**"
+      - id: indeclinable -am
+        values:
+          - "**pošam**"
+          - "**pošam**"
+          - "**pošam**"
+          - "**pošam**"
+      - id: past active
+        values:
+          - posis
+          - posuši
+          - posusi
+          - posušas
+      - id: present passive
+        values:
+          - "**pošams**"
+          - "**pošami**"
+          - "**pošama**"
+          - "**pošamas**"
+      - id: past passive
+        values:
+          - posts
+          - posti
+          - posta
+          - postas

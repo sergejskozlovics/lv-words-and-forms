@@ -1,0 +1,39 @@
+entry: defaults
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - defaults
+          - defaulti
+      - id: genitive
+        values:
+          - defaulta
+          - defaultu
+      - id: dative
+        values:
+          - defaultam
+          - defaultiem
+      - id: accusative
+        values:
+          - defaultu
+          - defaultus
+      - id: instrumental
+        values:
+          - ar defaultu
+          - ar defaultiem
+      - id: locative
+        values:
+          - defaultā
+          - defaultos
+      - id: vocative
+        values:
+          - "defaults, default"
+          - defaulti

@@ -1,0 +1,244 @@
+entry: piecelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieceļu**"
+          - "**piecēlu**"
+          - piecelšu
+      - id: second person singular
+        values:
+          - piecel
+          - "**piecēli**"
+          - piecelsi
+      - id: third person singular
+        values:
+          - "**pieceļ**"
+          - "**piecēla**"
+          - piecels
+      - id: first person plural
+        values:
+          - "**pieceļam**"
+          - "**piecēlām**"
+          - piecelsim
+      - id: second person plural
+        values:
+          - "**pieceļat**"
+          - "**piecēlāt**"
+          - "piecelsiet, piecelsit"
+      - id: third person plural
+        values:
+          - "**pieceļ**"
+          - "**piecēla**"
+          - piecels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piecēlis**"
+          - "esmu **piecēlusi**"
+          - "biju **piecēlis**"
+          - "biju **piecēlusi**"
+          - "būšu **piecēlis**"
+          - "būšu **piecēlusi**"
+      - id: second person singular
+        values:
+          - "esi **piecēlis**"
+          - "esi **piecēlusi**"
+          - "biji **piecēlis**"
+          - "biji **piecēlusi**"
+          - "būsi **piecēlis**"
+          - "būsi **piecēlusi**"
+      - id: third person singular
+        values:
+          - "ir **piecēlis**"
+          - "ir **piecēlusi**"
+          - "bija **piecēlis**"
+          - "bija **piecēlusi**"
+          - "būs **piecēlis**"
+          - "būs **piecēlusi**"
+      - id: first person plural
+        values:
+          - "esam **piecēluši**"
+          - "esam **piecēlušas**"
+          - "bijām **piecēluši**"
+          - "bijām **piecēlušas**"
+          - "būsim **piecēluši**"
+          - "būsim **piecēlušas**"
+      - id: second person plural
+        values:
+          - "esat **piecēluši**"
+          - "esat **piecēlušas**"
+          - "bijāt **piecēluši**"
+          - "bijāt **piecēlušas**"
+          - "būsiet **piecēluši**, būsit **piecēluši**"
+          - "būsiet **piecēlušas**, būsit **piecēlušas**"
+      - id: third person plural
+        values:
+          - "ir **piecēluši**"
+          - "ir **piecēlušas**"
+          - "bija **piecēluši**"
+          - "bija **piecēlušas**"
+          - "būs **piecēluši**"
+          - "būs **piecēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piecel
+      - id: first person plural
+        values:
+          - "piecelsim, **pieceļam**"
+      - id: second person plural
+        values:
+          - pieceliet
+      - id: third person, singular and plural
+        values:
+          - "lai **pieceļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieceļot**"
+          - piecelšot
+      - id: second person, singular and plural
+        values:
+          - "**pieceļot**"
+          - piecelšot
+      - id: third person, singular and plural
+        values:
+          - "**pieceļot**"
+          - piecelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piecēlis**"
+          - "esot **piecēluši**"
+          - "esot **piecēlusi**"
+          - "esot **piecēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **piecēlis**"
+          - "būšot **piecēluši**"
+          - "būšot **piecēlusi**"
+          - "būšot **piecēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieceltu
+          - pieceltu
+          - pieceltu
+          - pieceltu
+      - id: past
+        values:
+          - "būtu **piecēlis**"
+          - "būtu **piecēluši**"
+          - "būtu **piecēlusi**"
+          - "būtu **piecēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpieceļ**"
+      - id: past
+        values:
+          - "bija **jāpieceļ**"
+      - id: future
+        values:
+          - "būs **jāpieceļ**"
+      - id: reported
+        values:
+          - "esot **jāpieceļ**"
+      - id: conditional
+        values:
+          - "būtu **jāpieceļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieceļošs**"
+          - "**pieceļoši**"
+          - "**pieceļoša**"
+          - "**pieceļošas**"
+      - id: partly declinable
+        values:
+          - pieceldams
+          - pieceldami
+          - pieceldama
+          - pieceldamas
+      - id: indeclinable -ot
+        values:
+          - "**pieceļot**"
+          - "**pieceļot**"
+          - "**pieceļot**"
+          - "**pieceļot**"
+      - id: indeclinable -am
+        values:
+          - "**pieceļam**"
+          - "**pieceļam**"
+          - "**pieceļam**"
+          - "**pieceļam**"
+      - id: past active
+        values:
+          - "**piecēlis**"
+          - "**piecēluši**"
+          - "**piecēlusi**"
+          - "**piecēlušas**"
+      - id: present passive
+        values:
+          - "**pieceļams**"
+          - "**pieceļami**"
+          - "**pieceļama**"
+          - "**pieceļamas**"
+      - id: past passive
+        values:
+          - piecelts
+          - piecelti
+          - piecelta
+          - pieceltas

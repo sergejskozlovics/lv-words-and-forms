@@ -1,0 +1,244 @@
+entry: mirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mirstu
+          - miru
+          - miršu
+      - id: second person singular
+        values:
+          - mirsti
+          - miri
+          - mirsi
+      - id: third person singular
+        values:
+          - mirst
+          - mira
+          - mirs
+      - id: first person plural
+        values:
+          - mirstam
+          - mirām
+          - mirsim
+      - id: second person plural
+        values:
+          - mirstat
+          - mirāt
+          - "mirsiet, mirsit"
+      - id: third person plural
+        values:
+          - mirst
+          - mira
+          - mirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu miris
+          - esmu mirusi
+          - biju miris
+          - biju mirusi
+          - būšu miris
+          - būšu mirusi
+      - id: second person singular
+        values:
+          - esi miris
+          - esi mirusi
+          - biji miris
+          - biji mirusi
+          - būsi miris
+          - būsi mirusi
+      - id: third person singular
+        values:
+          - ir miris
+          - ir mirusi
+          - bija miris
+          - bija mirusi
+          - būs miris
+          - būs mirusi
+      - id: first person plural
+        values:
+          - esam miruši
+          - esam mirušas
+          - bijām miruši
+          - bijām mirušas
+          - būsim miruši
+          - būsim mirušas
+      - id: second person plural
+        values:
+          - esat miruši
+          - esat mirušas
+          - bijāt miruši
+          - bijāt mirušas
+          - "būsiet miruši, būsit miruši"
+          - "būsiet mirušas, būsit mirušas"
+      - id: third person plural
+        values:
+          - ir miruši
+          - ir mirušas
+          - bija miruši
+          - bija mirušas
+          - būs miruši
+          - būs mirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mirsti
+      - id: first person plural
+        values:
+          - mirsim
+      - id: second person plural
+        values:
+          - mirstiet
+      - id: third person, singular and plural
+        values:
+          - lai mirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - mirstot
+          - miršot
+      - id: second person, singular and plural
+        values:
+          - mirstot
+          - miršot
+      - id: third person, singular and plural
+        values:
+          - mirstot
+          - miršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot miris
+          - esot miruši
+          - esot mirusi
+          - esot mirušas
+      - id: perfect future
+        values:
+          - būšot miris
+          - būšot miruši
+          - būšot mirusi
+          - būšot mirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mirtu
+          - mirtu
+          - mirtu
+          - mirtu
+      - id: past
+        values:
+          - būtu miris
+          - būtu miruši
+          - būtu mirusi
+          - būtu mirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmirst
+      - id: past
+        values:
+          - bija jāmirst
+      - id: future
+        values:
+          - būs jāmirst
+      - id: reported
+        values:
+          - esot jāmirst
+      - id: conditional
+        values:
+          - būtu jāmirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mirstošs
+          - mirstoši
+          - mirstoša
+          - mirstošas
+      - id: partly declinable
+        values:
+          - mirdams
+          - mirdami
+          - mirdama
+          - mirdamas
+      - id: indeclinable -ot
+        values:
+          - mirstot
+          - mirstot
+          - mirstot
+          - mirstot
+      - id: indeclinable -am
+        values:
+          - mirstam
+          - mirstam
+          - mirstam
+          - mirstam
+      - id: past active
+        values:
+          - miris
+          - miruši
+          - mirusi
+          - mirušas
+      - id: present passive
+        values:
+          - mirstams
+          - mirstami
+          - mirstama
+          - mirstamas
+      - id: past passive
+        values:
+          - mirts
+          - mirti
+          - mirta
+          - mirtas

@@ -1,0 +1,244 @@
+entry: ierūgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ierūgstu
+          - ierūgu
+          - ierūgšu
+      - id: second person singular
+        values:
+          - ierūgsti
+          - ierūgi
+          - ierūgsi
+      - id: third person singular
+        values:
+          - ierūgst
+          - ierūga
+          - ierūgs
+      - id: first person plural
+        values:
+          - ierūgstam
+          - ierūgām
+          - ierūgsim
+      - id: second person plural
+        values:
+          - ierūgstat
+          - ierūgāt
+          - "ierūgsiet, ierūgsit"
+      - id: third person plural
+        values:
+          - ierūgst
+          - ierūga
+          - ierūgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ierūdzis**"
+          - esmu ierūgusi
+          - "biju **ierūdzis**"
+          - biju ierūgusi
+          - "būšu **ierūdzis**"
+          - būšu ierūgusi
+      - id: second person singular
+        values:
+          - "esi **ierūdzis**"
+          - esi ierūgusi
+          - "biji **ierūdzis**"
+          - biji ierūgusi
+          - "būsi **ierūdzis**"
+          - būsi ierūgusi
+      - id: third person singular
+        values:
+          - "ir **ierūdzis**"
+          - ir ierūgusi
+          - "bija **ierūdzis**"
+          - bija ierūgusi
+          - "būs **ierūdzis**"
+          - būs ierūgusi
+      - id: first person plural
+        values:
+          - esam ierūguši
+          - esam ierūgušas
+          - bijām ierūguši
+          - bijām ierūgušas
+          - būsim ierūguši
+          - būsim ierūgušas
+      - id: second person plural
+        values:
+          - esat ierūguši
+          - esat ierūgušas
+          - bijāt ierūguši
+          - bijāt ierūgušas
+          - "būsiet ierūguši, būsit ierūguši"
+          - "būsiet ierūgušas, būsit ierūgušas"
+      - id: third person plural
+        values:
+          - ir ierūguši
+          - ir ierūgušas
+          - bija ierūguši
+          - bija ierūgušas
+          - būs ierūguši
+          - būs ierūgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ierūgsti
+      - id: first person plural
+        values:
+          - ierūgsim
+      - id: second person plural
+        values:
+          - ierūgstiet
+      - id: third person, singular and plural
+        values:
+          - lai ierūgst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ierūgstot
+          - ierūgšot
+      - id: second person, singular and plural
+        values:
+          - ierūgstot
+          - ierūgšot
+      - id: third person, singular and plural
+        values:
+          - ierūgstot
+          - ierūgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ierūdzis**"
+          - esot ierūguši
+          - esot ierūgusi
+          - esot ierūgušas
+      - id: perfect future
+        values:
+          - "būšot **ierūdzis**"
+          - būšot ierūguši
+          - būšot ierūgusi
+          - būšot ierūgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ierūgtu
+          - ierūgtu
+          - ierūgtu
+          - ierūgtu
+      - id: past
+        values:
+          - "būtu **ierūdzis**"
+          - būtu ierūguši
+          - būtu ierūgusi
+          - būtu ierūgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāierūgst
+      - id: past
+        values:
+          - bija jāierūgst
+      - id: future
+        values:
+          - būs jāierūgst
+      - id: reported
+        values:
+          - esot jāierūgst
+      - id: conditional
+        values:
+          - būtu jāierūgst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ierūgstošs
+          - ierūgstoši
+          - ierūgstoša
+          - ierūgstošas
+      - id: partly declinable
+        values:
+          - ierūgdams
+          - ierūgdami
+          - ierūgdama
+          - ierūgdamas
+      - id: indeclinable -ot
+        values:
+          - ierūgstot
+          - ierūgstot
+          - ierūgstot
+          - ierūgstot
+      - id: indeclinable -am
+        values:
+          - ierūgstam
+          - ierūgstam
+          - ierūgstam
+          - ierūgstam
+      - id: past active
+        values:
+          - "**ierūdzis**"
+          - ierūguši
+          - ierūgusi
+          - ierūgušas
+      - id: present passive
+        values:
+          - ierūgstams
+          - ierūgstami
+          - ierūgstama
+          - ierūgstamas
+      - id: past passive
+        values:
+          - ierūgts
+          - ierūgti
+          - ierūgta
+          - ierūgtas

@@ -1,0 +1,244 @@
+entry: pārvest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pārvedu**"
+          - "**pārvedu**"
+          - "**pārvedīšu**"
+      - id: second person singular
+        values:
+          - "**pārved**"
+          - "**pārvedi**"
+          - "**pārvedīsi**"
+      - id: third person singular
+        values:
+          - "**pārved**"
+          - "**pārveda**"
+          - "**pārvedīs**"
+      - id: first person plural
+        values:
+          - "**pārvedam**"
+          - "**pārvedām**"
+          - "**pārvedīsim**"
+      - id: second person plural
+        values:
+          - "**pārvedat**"
+          - "**pārvedāt**"
+          - "**pārvedīsiet**, **pārvedīsit**"
+      - id: third person plural
+        values:
+          - "**pārved**"
+          - "**pārveda**"
+          - "**pārvedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārvedis**"
+          - "esmu **pārvedusi**"
+          - "biju **pārvedis**"
+          - "biju **pārvedusi**"
+          - "būšu **pārvedis**"
+          - "būšu **pārvedusi**"
+      - id: second person singular
+        values:
+          - "esi **pārvedis**"
+          - "esi **pārvedusi**"
+          - "biji **pārvedis**"
+          - "biji **pārvedusi**"
+          - "būsi **pārvedis**"
+          - "būsi **pārvedusi**"
+      - id: third person singular
+        values:
+          - "ir **pārvedis**"
+          - "ir **pārvedusi**"
+          - "bija **pārvedis**"
+          - "bija **pārvedusi**"
+          - "būs **pārvedis**"
+          - "būs **pārvedusi**"
+      - id: first person plural
+        values:
+          - "esam **pārveduši**"
+          - "esam **pārvedušas**"
+          - "bijām **pārveduši**"
+          - "bijām **pārvedušas**"
+          - "būsim **pārveduši**"
+          - "būsim **pārvedušas**"
+      - id: second person plural
+        values:
+          - "esat **pārveduši**"
+          - "esat **pārvedušas**"
+          - "bijāt **pārveduši**"
+          - "bijāt **pārvedušas**"
+          - "būsiet **pārveduši**, būsit **pārveduši**"
+          - "būsiet **pārvedušas**, būsit **pārvedušas**"
+      - id: third person plural
+        values:
+          - "ir **pārveduši**"
+          - "ir **pārvedušas**"
+          - "bija **pārveduši**"
+          - "bija **pārvedušas**"
+          - "būs **pārveduši**"
+          - "būs **pārvedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pārved**"
+      - id: first person plural
+        values:
+          - "**pārvedīsim**"
+      - id: second person plural
+        values:
+          - "**pārvediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pārved**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pārvedot**"
+          - "**pārvedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pārvedot**"
+          - "**pārvedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pārvedot**"
+          - "**pārvedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārvedis**"
+          - "esot **pārveduši**"
+          - "esot **pārvedusi**"
+          - "esot **pārvedušas**"
+      - id: perfect future
+        values:
+          - "būšot **pārvedis**"
+          - "būšot **pārveduši**"
+          - "būšot **pārvedusi**"
+          - "būšot **pārvedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārvestu
+          - pārvestu
+          - pārvestu
+          - pārvestu
+      - id: past
+        values:
+          - "būtu **pārvedis**"
+          - "būtu **pārveduši**"
+          - "būtu **pārvedusi**"
+          - "būtu **pārvedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpārved**"
+      - id: past
+        values:
+          - "bija **jāpārved**"
+      - id: future
+        values:
+          - "būs **jāpārved**"
+      - id: reported
+        values:
+          - "esot **jāpārved**"
+      - id: conditional
+        values:
+          - "būtu **jāpārved**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pārvedošs**"
+          - "**pārvedoši**"
+          - "**pārvedoša**"
+          - "**pārvedošas**"
+      - id: partly declinable
+        values:
+          - "**pārvezdams**"
+          - "**pārvezdami**"
+          - "**pārvezdama**"
+          - "**pārvezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pārvedot**"
+          - "**pārvedot**"
+          - "**pārvedot**"
+          - "**pārvedot**"
+      - id: indeclinable -am
+        values:
+          - "**pārvedam**"
+          - "**pārvedam**"
+          - "**pārvedam**"
+          - "**pārvedam**"
+      - id: past active
+        values:
+          - "**pārvedis**"
+          - "**pārveduši**"
+          - "**pārvedusi**"
+          - "**pārvedušas**"
+      - id: present passive
+        values:
+          - "**pārvedams**"
+          - "**pārvedami**"
+          - "**pārvedama**"
+          - "**pārvedamas**"
+      - id: past passive
+        values:
+          - pārvests
+          - pārvesti
+          - pārvesta
+          - pārvestas

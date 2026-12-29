@@ -1,0 +1,244 @@
+entry: rakties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**rokos**"
+          - rakos
+          - rakšos
+      - id: second person singular
+        values:
+          - "**rocies**"
+          - rakies
+          - raksies
+      - id: third person singular
+        values:
+          - "**rokas**"
+          - rakās
+          - raksies
+      - id: first person plural
+        values:
+          - "**rokamies**"
+          - rakāmies
+          - raksimies
+      - id: second person plural
+        values:
+          - "**rokaties**"
+          - rakāties
+          - "raksieties, raksities"
+      - id: third person plural
+        values:
+          - "**rokas**"
+          - rakās
+          - raksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **racies**"
+          - esmu rakusies
+          - "biju **racies**"
+          - biju rakusies
+          - "būšu **racies**"
+          - būšu rakusies
+      - id: second person singular
+        values:
+          - "esi **racies**"
+          - esi rakusies
+          - "biji **racies**"
+          - biji rakusies
+          - "būsi **racies**"
+          - būsi rakusies
+      - id: third person singular
+        values:
+          - "ir **racies**"
+          - ir rakusies
+          - "bija **racies**"
+          - bija rakusies
+          - "būs **racies**"
+          - būs rakusies
+      - id: first person plural
+        values:
+          - esam rakušies
+          - esam rakušās
+          - bijām rakušies
+          - bijām rakušās
+          - būsim rakušies
+          - būsim rakušās
+      - id: second person plural
+        values:
+          - esat rakušies
+          - esat rakušās
+          - bijāt rakušies
+          - bijāt rakušās
+          - "būsiet rakušies, būsit rakušies"
+          - "būsiet rakušās, būsit rakušās"
+      - id: third person plural
+        values:
+          - ir rakušies
+          - ir rakušās
+          - bija rakušies
+          - bija rakušās
+          - būs rakušies
+          - būs rakušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**rocies**"
+      - id: first person plural
+        values:
+          - raksimies
+      - id: second person plural
+        values:
+          - "**rocieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **rokas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**rokoties**"
+          - rakšoties
+      - id: second person, singular and plural
+        values:
+          - "**rokoties**"
+          - rakšoties
+      - id: third person, singular and plural
+        values:
+          - "**rokoties**"
+          - rakšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **racies**"
+          - esot rakušies
+          - esot rakusies
+          - esot rakušās
+      - id: perfect future
+        values:
+          - "būšot **racies**"
+          - būšot rakušies
+          - būšot rakusies
+          - būšot rakušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - raktos
+          - raktos
+          - raktos
+          - raktos
+      - id: past
+        values:
+          - "būtu **racies**"
+          - būtu rakušies
+          - būtu rakusies
+          - būtu rakušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārokas**"
+      - id: past
+        values:
+          - "bija **jārokas**"
+      - id: future
+        values:
+          - "būs **jārokas**"
+      - id: reported
+        values:
+          - "esot **jārokas**"
+      - id: conditional
+        values:
+          - "būtu **jārokas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**rokošies**"
+          - "**rokošies**"
+          - "**rokošās**"
+          - "**rokošās**"
+      - id: partly declinable
+        values:
+          - rakdamies
+          - rakdamies
+          - rakdamās
+          - rakdamās
+      - id: indeclinable -ot
+        values:
+          - "**rokoties**"
+          - "**rokoties**"
+          - "**rokoties**"
+          - "**rokoties**"
+      - id: indeclinable -am
+        values:
+          - "**rokamies**"
+          - "**rokamies**"
+          - "**rokamies**"
+          - "**rokamies**"
+      - id: past active
+        values:
+          - "**racies**"
+          - rakušies
+          - rakusies
+          - rakušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

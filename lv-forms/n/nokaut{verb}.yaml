@@ -1,0 +1,244 @@
+entry: nokaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nokauju**"
+          - "**nokāvu**"
+          - nokaušu
+      - id: second person singular
+        values:
+          - "**nokauj**"
+          - "**nokāvi**"
+          - nokausi
+      - id: third person singular
+        values:
+          - "**nokauj**"
+          - "**nokāva**"
+          - nokaus
+      - id: first person plural
+        values:
+          - "**nokaujam**"
+          - "**nokāvām**"
+          - nokausim
+      - id: second person plural
+        values:
+          - "**nokaujat**"
+          - "**nokāvāt**"
+          - "nokausiet, nokausit"
+      - id: third person plural
+        values:
+          - "**nokauj**"
+          - "**nokāva**"
+          - nokaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nokāvis**"
+          - "esmu **nokāvusi**"
+          - "biju **nokāvis**"
+          - "biju **nokāvusi**"
+          - "būšu **nokāvis**"
+          - "būšu **nokāvusi**"
+      - id: second person singular
+        values:
+          - "esi **nokāvis**"
+          - "esi **nokāvusi**"
+          - "biji **nokāvis**"
+          - "biji **nokāvusi**"
+          - "būsi **nokāvis**"
+          - "būsi **nokāvusi**"
+      - id: third person singular
+        values:
+          - "ir **nokāvis**"
+          - "ir **nokāvusi**"
+          - "bija **nokāvis**"
+          - "bija **nokāvusi**"
+          - "būs **nokāvis**"
+          - "būs **nokāvusi**"
+      - id: first person plural
+        values:
+          - "esam **nokāvuši**"
+          - "esam **nokāvušas**"
+          - "bijām **nokāvuši**"
+          - "bijām **nokāvušas**"
+          - "būsim **nokāvuši**"
+          - "būsim **nokāvušas**"
+      - id: second person plural
+        values:
+          - "esat **nokāvuši**"
+          - "esat **nokāvušas**"
+          - "bijāt **nokāvuši**"
+          - "bijāt **nokāvušas**"
+          - "būsiet **nokāvuši**, būsit **nokāvuši**"
+          - "būsiet **nokāvušas**, būsit **nokāvušas**"
+      - id: third person plural
+        values:
+          - "ir **nokāvuši**"
+          - "ir **nokāvušas**"
+          - "bija **nokāvuši**"
+          - "bija **nokāvušas**"
+          - "būs **nokāvuši**"
+          - "būs **nokāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nokauj**"
+      - id: first person plural
+        values:
+          - "nokausim, **nokaujam**"
+      - id: second person plural
+        values:
+          - "**nokaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nokauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nokaujot**"
+          - nokaušot
+      - id: second person, singular and plural
+        values:
+          - "**nokaujot**"
+          - nokaušot
+      - id: third person, singular and plural
+        values:
+          - "**nokaujot**"
+          - nokaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nokāvis**"
+          - "esot **nokāvuši**"
+          - "esot **nokāvusi**"
+          - "esot **nokāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **nokāvis**"
+          - "būšot **nokāvuši**"
+          - "būšot **nokāvusi**"
+          - "būšot **nokāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokautu
+          - nokautu
+          - nokautu
+          - nokautu
+      - id: past
+        values:
+          - "būtu **nokāvis**"
+          - "būtu **nokāvuši**"
+          - "būtu **nokāvusi**"
+          - "būtu **nokāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānokauj**"
+      - id: past
+        values:
+          - "bija **jānokauj**"
+      - id: future
+        values:
+          - "būs **jānokauj**"
+      - id: reported
+        values:
+          - "esot **jānokauj**"
+      - id: conditional
+        values:
+          - "būtu **jānokauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nokaujošs**"
+          - "**nokaujoši**"
+          - "**nokaujoša**"
+          - "**nokaujošas**"
+      - id: partly declinable
+        values:
+          - nokaudams
+          - nokaudami
+          - nokaudama
+          - nokaudamas
+      - id: indeclinable -ot
+        values:
+          - "**nokaujot**"
+          - "**nokaujot**"
+          - "**nokaujot**"
+          - "**nokaujot**"
+      - id: indeclinable -am
+        values:
+          - "**nokaujam**"
+          - "**nokaujam**"
+          - "**nokaujam**"
+          - "**nokaujam**"
+      - id: past active
+        values:
+          - "**nokāvis**"
+          - "**nokāvuši**"
+          - "**nokāvusi**"
+          - "**nokāvušas**"
+      - id: present passive
+        values:
+          - "**nokaujams**"
+          - "**nokaujami**"
+          - "**nokaujama**"
+          - "**nokaujamas**"
+      - id: past passive
+        values:
+          - nokauts
+          - nokauti
+          - nokauta
+          - nokautas

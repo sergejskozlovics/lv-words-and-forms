@@ -1,0 +1,244 @@
+entry: testēt
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - testēju
+          - testēju
+          - testēšu
+      - id: second person singular
+        values:
+          - testē
+          - testēji
+          - testēsi
+      - id: third person singular
+        values:
+          - testē
+          - testēja
+          - testēs
+      - id: first person plural
+        values:
+          - testējam
+          - testējām
+          - testēsim
+      - id: second person plural
+        values:
+          - testējat
+          - testējāt
+          - "testēsiet, testēsit"
+      - id: third person plural
+        values:
+          - testē
+          - testēja
+          - testēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu testējis
+          - esmu testējusi
+          - biju testējis
+          - biju testējusi
+          - būšu testējis
+          - būšu testējusi
+      - id: second person singular
+        values:
+          - esi testējis
+          - esi testējusi
+          - biji testējis
+          - biji testējusi
+          - būsi testējis
+          - būsi testējusi
+      - id: third person singular
+        values:
+          - ir testējis
+          - ir testējusi
+          - bija testējis
+          - bija testējusi
+          - būs testējis
+          - būs testējusi
+      - id: first person plural
+        values:
+          - esam testējuši
+          - esam testējušas
+          - bijām testējuši
+          - bijām testējušas
+          - būsim testējuši
+          - būsim testējušas
+      - id: second person plural
+        values:
+          - esat testējuši
+          - esat testējušas
+          - bijāt testējuši
+          - bijāt testējušas
+          - "būsiet testējuši, būsit testējuši"
+          - "būsiet testējušas, būsit testējušas"
+      - id: third person plural
+        values:
+          - ir testējuši
+          - ir testējušas
+          - bija testējuši
+          - bija testējušas
+          - būs testējuši
+          - būs testējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - testē
+      - id: first person plural
+        values:
+          - "testēsim, testējam"
+      - id: second person plural
+        values:
+          - testējiet
+      - id: third person, singular and plural
+        values:
+          - lai testē
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - testējot
+          - testēšot
+      - id: second person, singular and plural
+        values:
+          - testējot
+          - testēšot
+      - id: third person, singular and plural
+        values:
+          - testējot
+          - testēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot testējis
+          - esot testējuši
+          - esot testējusi
+          - esot testējušas
+      - id: perfect future
+        values:
+          - būšot testējis
+          - būšot testējuši
+          - būšot testējusi
+          - būšot testējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - testētu
+          - testētu
+          - testētu
+          - testētu
+      - id: past
+        values:
+          - būtu testējis
+          - būtu testējuši
+          - būtu testējusi
+          - būtu testējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātestē
+      - id: past
+        values:
+          - bija jātestē
+      - id: future
+        values:
+          - būs jātestē
+      - id: reported
+        values:
+          - esot jātestē
+      - id: conditional
+        values:
+          - būtu jātestē
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - testējošs
+          - testējoši
+          - testējoša
+          - testējošas
+      - id: partly declinable
+        values:
+          - testēdams
+          - testēdami
+          - testēdama
+          - testēdamas
+      - id: indeclinable -ot
+        values:
+          - testējot
+          - testējot
+          - testējot
+          - testējot
+      - id: indeclinable -am
+        values:
+          - testējam
+          - testējam
+          - testējam
+          - testējam
+      - id: past active
+        values:
+          - testējis
+          - testējuši
+          - testējusi
+          - testējušas
+      - id: present passive
+        values:
+          - testējams
+          - testējami
+          - testējama
+          - testējamas
+      - id: past passive
+        values:
+          - testēts
+          - testēti
+          - testēta
+          - testētas

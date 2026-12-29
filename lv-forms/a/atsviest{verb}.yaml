@@ -1,0 +1,244 @@
+entry: atsviest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atsviežu**"
+          - "**atsviedu**"
+          - "**atsviedīšu**"
+      - id: second person singular
+        values:
+          - "**atsvied**"
+          - "**atsviedi**"
+          - "**atsviedīsi**"
+      - id: third person singular
+        values:
+          - "**atsviež**"
+          - "**atsvieda**"
+          - "**atsviedīs**"
+      - id: first person plural
+        values:
+          - "**atsviežam**"
+          - "**atsviedām**"
+          - "**atsviedīsim**"
+      - id: second person plural
+        values:
+          - "**atsviežat**"
+          - "**atsviedāt**"
+          - "**atsviedīsiet**, **atsviedīsit**"
+      - id: third person plural
+        values:
+          - "**atsviež**"
+          - "**atsvieda**"
+          - "**atsviedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atsviedis**"
+          - "esmu **atsviedusi**"
+          - "biju **atsviedis**"
+          - "biju **atsviedusi**"
+          - "būšu **atsviedis**"
+          - "būšu **atsviedusi**"
+      - id: second person singular
+        values:
+          - "esi **atsviedis**"
+          - "esi **atsviedusi**"
+          - "biji **atsviedis**"
+          - "biji **atsviedusi**"
+          - "būsi **atsviedis**"
+          - "būsi **atsviedusi**"
+      - id: third person singular
+        values:
+          - "ir **atsviedis**"
+          - "ir **atsviedusi**"
+          - "bija **atsviedis**"
+          - "bija **atsviedusi**"
+          - "būs **atsviedis**"
+          - "būs **atsviedusi**"
+      - id: first person plural
+        values:
+          - "esam **atsvieduši**"
+          - "esam **atsviedušas**"
+          - "bijām **atsvieduši**"
+          - "bijām **atsviedušas**"
+          - "būsim **atsvieduši**"
+          - "būsim **atsviedušas**"
+      - id: second person plural
+        values:
+          - "esat **atsvieduši**"
+          - "esat **atsviedušas**"
+          - "bijāt **atsvieduši**"
+          - "bijāt **atsviedušas**"
+          - "būsiet **atsvieduši**, būsit **atsvieduši**"
+          - "būsiet **atsviedušas**, būsit **atsviedušas**"
+      - id: third person plural
+        values:
+          - "ir **atsvieduši**"
+          - "ir **atsviedušas**"
+          - "bija **atsvieduši**"
+          - "bija **atsviedušas**"
+          - "būs **atsvieduši**"
+          - "būs **atsviedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atsvied**"
+      - id: first person plural
+        values:
+          - "**atsviedīsim**, **atsviežam**"
+      - id: second person plural
+        values:
+          - "**atsviediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atsviež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atsviežot**"
+          - "**atsviedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**atsviežot**"
+          - "**atsviedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**atsviežot**"
+          - "**atsviedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atsviedis**"
+          - "esot **atsvieduši**"
+          - "esot **atsviedusi**"
+          - "esot **atsviedušas**"
+      - id: perfect future
+        values:
+          - "būšot **atsviedis**"
+          - "būšot **atsvieduši**"
+          - "būšot **atsviedusi**"
+          - "būšot **atsviedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atsviestu
+          - atsviestu
+          - atsviestu
+          - atsviestu
+      - id: past
+        values:
+          - "būtu **atsviedis**"
+          - "būtu **atsvieduši**"
+          - "būtu **atsviedusi**"
+          - "būtu **atsviedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatsviež**"
+      - id: past
+        values:
+          - "bija **jāatsviež**"
+      - id: future
+        values:
+          - "būs **jāatsviež**"
+      - id: reported
+        values:
+          - "esot **jāatsviež**"
+      - id: conditional
+        values:
+          - "būtu **jāatsviež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atsviežošs**"
+          - "**atsviežoši**"
+          - "**atsviežoša**"
+          - "**atsviežošas**"
+      - id: partly declinable
+        values:
+          - "**atsviezdams**"
+          - "**atsviezdami**"
+          - "**atsviezdama**"
+          - "**atsviezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**atsviežot**"
+          - "**atsviežot**"
+          - "**atsviežot**"
+          - "**atsviežot**"
+      - id: indeclinable -am
+        values:
+          - "**atsviežam**"
+          - "**atsviežam**"
+          - "**atsviežam**"
+          - "**atsviežam**"
+      - id: past active
+        values:
+          - "**atsviedis**"
+          - "**atsvieduši**"
+          - "**atsviedusi**"
+          - "**atsviedušas**"
+      - id: present passive
+        values:
+          - "**atsviežams**"
+          - "**atsviežami**"
+          - "**atsviežama**"
+          - "**atsviežamas**"
+      - id: past passive
+        values:
+          - atsviests
+          - atsviesti
+          - atsviesta
+          - atsviestas

@@ -1,0 +1,244 @@
+entry: velties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**veļos**"
+          - "**vēlos**"
+          - velšos
+      - id: second person singular
+        values:
+          - velies
+          - "**vēlies**"
+          - velsies
+      - id: third person singular
+        values:
+          - "**veļas**"
+          - "**vēlās**"
+          - velsies
+      - id: first person plural
+        values:
+          - "**veļamies**"
+          - "**vēlāmies**"
+          - velsimies
+      - id: second person plural
+        values:
+          - "**veļaties**"
+          - "**vēlāties**"
+          - "velsieties, velsities"
+      - id: third person plural
+        values:
+          - "**veļas**"
+          - "**vēlās**"
+          - velsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vēlies**"
+          - "esmu **vēlusies**"
+          - "biju **vēlies**"
+          - "biju **vēlusies**"
+          - "būšu **vēlies**"
+          - "būšu **vēlusies**"
+      - id: second person singular
+        values:
+          - "esi **vēlies**"
+          - "esi **vēlusies**"
+          - "biji **vēlies**"
+          - "biji **vēlusies**"
+          - "būsi **vēlies**"
+          - "būsi **vēlusies**"
+      - id: third person singular
+        values:
+          - "ir **vēlies**"
+          - "ir **vēlusies**"
+          - "bija **vēlies**"
+          - "bija **vēlusies**"
+          - "būs **vēlies**"
+          - "būs **vēlusies**"
+      - id: first person plural
+        values:
+          - "esam **vēlušies**"
+          - "esam **vēlušās**"
+          - "bijām **vēlušies**"
+          - "bijām **vēlušās**"
+          - "būsim **vēlušies**"
+          - "būsim **vēlušās**"
+      - id: second person plural
+        values:
+          - "esat **vēlušies**"
+          - "esat **vēlušās**"
+          - "bijāt **vēlušies**"
+          - "bijāt **vēlušās**"
+          - "būsiet **vēlušies**, būsit **vēlušies**"
+          - "būsiet **vēlušās**, būsit **vēlušās**"
+      - id: third person plural
+        values:
+          - "ir **vēlušies**"
+          - "ir **vēlušās**"
+          - "bija **vēlušies**"
+          - "bija **vēlušās**"
+          - "būs **vēlušies**"
+          - "būs **vēlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - velies
+      - id: first person plural
+        values:
+          - velsimies
+      - id: second person plural
+        values:
+          - velieties
+      - id: third person, singular and plural
+        values:
+          - "lai **veļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**veļoties**"
+          - velšoties
+      - id: second person, singular and plural
+        values:
+          - "**veļoties**"
+          - velšoties
+      - id: third person, singular and plural
+        values:
+          - "**veļoties**"
+          - velšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vēlies**"
+          - "esot **vēlušies**"
+          - "esot **vēlusies**"
+          - "esot **vēlušās**"
+      - id: perfect future
+        values:
+          - "būšot **vēlies**"
+          - "būšot **vēlušies**"
+          - "būšot **vēlusies**"
+          - "būšot **vēlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - veltos
+          - veltos
+          - veltos
+          - veltos
+      - id: past
+        values:
+          - "būtu **vēlies**"
+          - "būtu **vēlušies**"
+          - "būtu **vēlusies**"
+          - "būtu **vēlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāveļas**"
+      - id: past
+        values:
+          - "bija **jāveļas**"
+      - id: future
+        values:
+          - "būs **jāveļas**"
+      - id: reported
+        values:
+          - "esot **jāveļas**"
+      - id: conditional
+        values:
+          - "būtu **jāveļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**veļošies**"
+          - "**veļošies**"
+          - "**veļošās**"
+          - "**veļošās**"
+      - id: partly declinable
+        values:
+          - veldamies
+          - veldamies
+          - veldamās
+          - veldamās
+      - id: indeclinable -ot
+        values:
+          - "**veļoties**"
+          - "**veļoties**"
+          - "**veļoties**"
+          - "**veļoties**"
+      - id: indeclinable -am
+        values:
+          - "**veļamies**"
+          - "**veļamies**"
+          - "**veļamies**"
+          - "**veļamies**"
+      - id: past active
+        values:
+          - "**vēlies**"
+          - "**vēlušies**"
+          - "**vēlusies**"
+          - "**vēlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

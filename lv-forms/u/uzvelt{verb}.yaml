@@ -1,0 +1,244 @@
+entry: uzvelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzveļu**"
+          - "**uzvēlu**"
+          - uzvelšu
+      - id: second person singular
+        values:
+          - uzvel
+          - "**uzvēli**"
+          - uzvelsi
+      - id: third person singular
+        values:
+          - "**uzveļ**"
+          - "**uzvēla**"
+          - uzvels
+      - id: first person plural
+        values:
+          - "**uzveļam**"
+          - "**uzvēlām**"
+          - uzvelsim
+      - id: second person plural
+        values:
+          - "**uzveļat**"
+          - "**uzvēlāt**"
+          - "uzvelsiet, uzvelsit"
+      - id: third person plural
+        values:
+          - "**uzveļ**"
+          - "**uzvēla**"
+          - uzvels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzvēlis**"
+          - "esmu **uzvēlusi**"
+          - "biju **uzvēlis**"
+          - "biju **uzvēlusi**"
+          - "būšu **uzvēlis**"
+          - "būšu **uzvēlusi**"
+      - id: second person singular
+        values:
+          - "esi **uzvēlis**"
+          - "esi **uzvēlusi**"
+          - "biji **uzvēlis**"
+          - "biji **uzvēlusi**"
+          - "būsi **uzvēlis**"
+          - "būsi **uzvēlusi**"
+      - id: third person singular
+        values:
+          - "ir **uzvēlis**"
+          - "ir **uzvēlusi**"
+          - "bija **uzvēlis**"
+          - "bija **uzvēlusi**"
+          - "būs **uzvēlis**"
+          - "būs **uzvēlusi**"
+      - id: first person plural
+        values:
+          - "esam **uzvēluši**"
+          - "esam **uzvēlušas**"
+          - "bijām **uzvēluši**"
+          - "bijām **uzvēlušas**"
+          - "būsim **uzvēluši**"
+          - "būsim **uzvēlušas**"
+      - id: second person plural
+        values:
+          - "esat **uzvēluši**"
+          - "esat **uzvēlušas**"
+          - "bijāt **uzvēluši**"
+          - "bijāt **uzvēlušas**"
+          - "būsiet **uzvēluši**, būsit **uzvēluši**"
+          - "būsiet **uzvēlušas**, būsit **uzvēlušas**"
+      - id: third person plural
+        values:
+          - "ir **uzvēluši**"
+          - "ir **uzvēlušas**"
+          - "bija **uzvēluši**"
+          - "bija **uzvēlušas**"
+          - "būs **uzvēluši**"
+          - "būs **uzvēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uzvel
+      - id: first person plural
+        values:
+          - uzvelsim
+      - id: second person plural
+        values:
+          - uzveliet
+      - id: third person, singular and plural
+        values:
+          - "lai **uzveļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzveļot**"
+          - uzvelšot
+      - id: second person, singular and plural
+        values:
+          - "**uzveļot**"
+          - uzvelšot
+      - id: third person, singular and plural
+        values:
+          - "**uzveļot**"
+          - uzvelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzvēlis**"
+          - "esot **uzvēluši**"
+          - "esot **uzvēlusi**"
+          - "esot **uzvēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzvēlis**"
+          - "būšot **uzvēluši**"
+          - "būšot **uzvēlusi**"
+          - "būšot **uzvēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzveltu
+          - uzveltu
+          - uzveltu
+          - uzveltu
+      - id: past
+        values:
+          - "būtu **uzvēlis**"
+          - "būtu **uzvēluši**"
+          - "būtu **uzvēlusi**"
+          - "būtu **uzvēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzveļ**"
+      - id: past
+        values:
+          - "bija **jāuzveļ**"
+      - id: future
+        values:
+          - "būs **jāuzveļ**"
+      - id: reported
+        values:
+          - "esot **jāuzveļ**"
+      - id: conditional
+        values:
+          - "būtu **jāuzveļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzveļošs**"
+          - "**uzveļoši**"
+          - "**uzveļoša**"
+          - "**uzveļošas**"
+      - id: partly declinable
+        values:
+          - uzveldams
+          - uzveldami
+          - uzveldama
+          - uzveldamas
+      - id: indeclinable -ot
+        values:
+          - "**uzveļot**"
+          - "**uzveļot**"
+          - "**uzveļot**"
+          - "**uzveļot**"
+      - id: indeclinable -am
+        values:
+          - "**uzveļam**"
+          - "**uzveļam**"
+          - "**uzveļam**"
+          - "**uzveļam**"
+      - id: past active
+        values:
+          - "**uzvēlis**"
+          - "**uzvēluši**"
+          - "**uzvēlusi**"
+          - "**uzvēlušas**"
+      - id: present passive
+        values:
+          - "**uzveļams**"
+          - "**uzveļami**"
+          - "**uzveļama**"
+          - "**uzveļamas**"
+      - id: past passive
+        values:
+          - uzvelts
+          - uzvelti
+          - uzvelta
+          - uzveltas

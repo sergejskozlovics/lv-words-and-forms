@@ -1,0 +1,244 @@
+entry: piebirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piebirstu
+          - piebiru
+          - piebiršu
+      - id: second person singular
+        values:
+          - piebirsti
+          - piebiri
+          - piebirsi
+      - id: third person singular
+        values:
+          - piebirst
+          - piebira
+          - piebirs
+      - id: first person plural
+        values:
+          - piebirstam
+          - piebirām
+          - piebirsim
+      - id: second person plural
+        values:
+          - piebirstat
+          - piebirāt
+          - "piebirsiet, piebirsit"
+      - id: third person plural
+        values:
+          - piebirst
+          - piebira
+          - piebirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu piebiris
+          - esmu piebirusi
+          - biju piebiris
+          - biju piebirusi
+          - būšu piebiris
+          - būšu piebirusi
+      - id: second person singular
+        values:
+          - esi piebiris
+          - esi piebirusi
+          - biji piebiris
+          - biji piebirusi
+          - būsi piebiris
+          - būsi piebirusi
+      - id: third person singular
+        values:
+          - ir piebiris
+          - ir piebirusi
+          - bija piebiris
+          - bija piebirusi
+          - būs piebiris
+          - būs piebirusi
+      - id: first person plural
+        values:
+          - esam piebiruši
+          - esam piebirušas
+          - bijām piebiruši
+          - bijām piebirušas
+          - būsim piebiruši
+          - būsim piebirušas
+      - id: second person plural
+        values:
+          - esat piebiruši
+          - esat piebirušas
+          - bijāt piebiruši
+          - bijāt piebirušas
+          - "būsiet piebiruši, būsit piebiruši"
+          - "būsiet piebirušas, būsit piebirušas"
+      - id: third person plural
+        values:
+          - ir piebiruši
+          - ir piebirušas
+          - bija piebiruši
+          - bija piebirušas
+          - būs piebiruši
+          - būs piebirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piebirsti
+      - id: first person plural
+        values:
+          - piebirsim
+      - id: second person plural
+        values:
+          - piebirstiet
+      - id: third person, singular and plural
+        values:
+          - lai piebirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piebirstot
+          - piebiršot
+      - id: second person, singular and plural
+        values:
+          - piebirstot
+          - piebiršot
+      - id: third person, singular and plural
+        values:
+          - piebirstot
+          - piebiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot piebiris
+          - esot piebiruši
+          - esot piebirusi
+          - esot piebirušas
+      - id: perfect future
+        values:
+          - būšot piebiris
+          - būšot piebiruši
+          - būšot piebirusi
+          - būšot piebirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piebirtu
+          - piebirtu
+          - piebirtu
+          - piebirtu
+      - id: past
+        values:
+          - būtu piebiris
+          - būtu piebiruši
+          - būtu piebirusi
+          - būtu piebirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiebirst
+      - id: past
+        values:
+          - bija jāpiebirst
+      - id: future
+        values:
+          - būs jāpiebirst
+      - id: reported
+        values:
+          - esot jāpiebirst
+      - id: conditional
+        values:
+          - būtu jāpiebirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piebirstošs
+          - piebirstoši
+          - piebirstoša
+          - piebirstošas
+      - id: partly declinable
+        values:
+          - piebirdams
+          - piebirdami
+          - piebirdama
+          - piebirdamas
+      - id: indeclinable -ot
+        values:
+          - piebirstot
+          - piebirstot
+          - piebirstot
+          - piebirstot
+      - id: indeclinable -am
+        values:
+          - piebirstam
+          - piebirstam
+          - piebirstam
+          - piebirstam
+      - id: past active
+        values:
+          - piebiris
+          - piebiruši
+          - piebirusi
+          - piebirušas
+      - id: present passive
+        values:
+          - piebirstams
+          - piebirstami
+          - piebirstama
+          - piebirstamas
+      - id: past passive
+        values:
+          - piebirts
+          - piebirti
+          - piebirta
+          - piebirtas

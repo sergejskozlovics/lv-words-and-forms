@@ -1,0 +1,244 @@
+entry: slieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**slejos**, slienos"
+          - "**slējos**"
+          - sliešos
+      - id: second person singular
+        values:
+          - "**slejies**, slienies"
+          - "**slējies**"
+          - sliesies
+      - id: third person singular
+        values:
+          - "**slejas**, slienas"
+          - "**slējās**"
+          - sliesies
+      - id: first person plural
+        values:
+          - "**slejamies**, slienamies"
+          - "**slējāmies**"
+          - sliesimies
+      - id: second person plural
+        values:
+          - "**slejaties**, slienaties"
+          - "**slējāties**"
+          - "sliesieties, sliesities"
+      - id: third person plural
+        values:
+          - "**slejas**, slienas"
+          - "**slējās**"
+          - sliesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **slējies**"
+          - "esmu **slējusies**"
+          - "biju **slējies**"
+          - "biju **slējusies**"
+          - "būšu **slējies**"
+          - "būšu **slējusies**"
+      - id: second person singular
+        values:
+          - "esi **slējies**"
+          - "esi **slējusies**"
+          - "biji **slējies**"
+          - "biji **slējusies**"
+          - "būsi **slējies**"
+          - "būsi **slējusies**"
+      - id: third person singular
+        values:
+          - "ir **slējies**"
+          - "ir **slējusies**"
+          - "bija **slējies**"
+          - "bija **slējusies**"
+          - "būs **slējies**"
+          - "būs **slējusies**"
+      - id: first person plural
+        values:
+          - "esam **slējušies**"
+          - "esam **slējušās**"
+          - "bijām **slējušies**"
+          - "bijām **slējušās**"
+          - "būsim **slējušies**"
+          - "būsim **slējušās**"
+      - id: second person plural
+        values:
+          - "esat **slējušies**"
+          - "esat **slējušās**"
+          - "bijāt **slējušies**"
+          - "bijāt **slējušās**"
+          - "būsiet **slējušies**, būsit **slējušies**"
+          - "būsiet **slējušās**, būsit **slējušās**"
+      - id: third person plural
+        values:
+          - "ir **slējušies**"
+          - "ir **slējušās**"
+          - "bija **slējušies**"
+          - "bija **slējušās**"
+          - "būs **slējušies**"
+          - "būs **slējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**slejies**, slienies"
+      - id: first person plural
+        values:
+          - sliesimies
+      - id: second person plural
+        values:
+          - "**slejieties**, slienieties"
+      - id: third person, singular and plural
+        values:
+          - "lai **slejas**, lai slienas"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**slejoties**, slienoties"
+          - sliešoties
+      - id: second person, singular and plural
+        values:
+          - "**slejoties**, slienoties"
+          - sliešoties
+      - id: third person, singular and plural
+        values:
+          - "**slejoties**, slienoties"
+          - sliešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **slējies**"
+          - "esot **slējušies**"
+          - "esot **slējusies**"
+          - "esot **slējušās**"
+      - id: perfect future
+        values:
+          - "būšot **slējies**"
+          - "būšot **slējušies**"
+          - "būšot **slējusies**"
+          - "būšot **slējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - slietos
+          - slietos
+          - slietos
+          - slietos
+      - id: past
+        values:
+          - "būtu **slējies**"
+          - "būtu **slējušies**"
+          - "būtu **slējusies**"
+          - "būtu **slējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāslejas**, jāslienas"
+      - id: past
+        values:
+          - "bija **jāslejas**, bija jāslienas"
+      - id: future
+        values:
+          - "būs **jāslejas**, būs jāslienas"
+      - id: reported
+        values:
+          - "esot **jāslejas**, esot jāslienas"
+      - id: conditional
+        values:
+          - "būtu **jāslejas**, būtu jāslienas"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**slejošies**"
+          - "**slejošies**"
+          - "**slejošās**"
+          - "**slejošās**"
+      - id: partly declinable
+        values:
+          - sliedamies
+          - sliedamies
+          - sliedamās
+          - sliedamās
+      - id: indeclinable -ot
+        values:
+          - "**slejoties**, slienoties"
+          - "**slejoties**, slienoties"
+          - "**slejoties**, slienoties"
+          - "**slejoties**, slienoties"
+      - id: indeclinable -am
+        values:
+          - "**slejamies**, slienamies"
+          - "**slejamies**, slienamies"
+          - "**slejamies**, slienamies"
+          - "**slejamies**, slienamies"
+      - id: past active
+        values:
+          - "**slējies**"
+          - "**slējušies**"
+          - "**slējusies**"
+          - "**slējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

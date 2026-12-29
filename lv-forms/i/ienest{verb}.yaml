@@ -1,0 +1,244 @@
+entry: ienest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ienesu
+          - ienesu
+          - ienesīšu
+      - id: second person singular
+        values:
+          - ienes
+          - ienesi
+          - ienesīsi
+      - id: third person singular
+        values:
+          - ienes
+          - ienesa
+          - ienesīs
+      - id: first person plural
+        values:
+          - ienesam
+          - ienesām
+          - ienesīsim
+      - id: second person plural
+        values:
+          - ienesat
+          - ienesāt
+          - "ienesīsiet, ienesīsit"
+      - id: third person plural
+        values:
+          - ienes
+          - ienesa
+          - ienesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu ienesis
+          - esmu ienesusi
+          - biju ienesis
+          - biju ienesusi
+          - būšu ienesis
+          - būšu ienesusi
+      - id: second person singular
+        values:
+          - esi ienesis
+          - esi ienesusi
+          - biji ienesis
+          - biji ienesusi
+          - būsi ienesis
+          - būsi ienesusi
+      - id: third person singular
+        values:
+          - ir ienesis
+          - ir ienesusi
+          - bija ienesis
+          - bija ienesusi
+          - būs ienesis
+          - būs ienesusi
+      - id: first person plural
+        values:
+          - esam ienesuši
+          - esam ienesušas
+          - bijām ienesuši
+          - bijām ienesušas
+          - būsim ienesuši
+          - būsim ienesušas
+      - id: second person plural
+        values:
+          - esat ienesuši
+          - esat ienesušas
+          - bijāt ienesuši
+          - bijāt ienesušas
+          - "būsiet ienesuši, būsit ienesuši"
+          - "būsiet ienesušas, būsit ienesušas"
+      - id: third person plural
+        values:
+          - ir ienesuši
+          - ir ienesušas
+          - bija ienesuši
+          - bija ienesušas
+          - būs ienesuši
+          - būs ienesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ienes
+      - id: first person plural
+        values:
+          - ienesīsim
+      - id: second person plural
+        values:
+          - ienesiet
+      - id: third person, singular and plural
+        values:
+          - lai ienes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ienesot
+          - ienesīšot
+      - id: second person, singular and plural
+        values:
+          - ienesot
+          - ienesīšot
+      - id: third person, singular and plural
+        values:
+          - ienesot
+          - ienesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot ienesis
+          - esot ienesuši
+          - esot ienesusi
+          - esot ienesušas
+      - id: perfect future
+        values:
+          - būšot ienesis
+          - būšot ienesuši
+          - būšot ienesusi
+          - būšot ienesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ienestu
+          - ienestu
+          - ienestu
+          - ienestu
+      - id: past
+        values:
+          - būtu ienesis
+          - būtu ienesuši
+          - būtu ienesusi
+          - būtu ienesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāienes
+      - id: past
+        values:
+          - bija jāienes
+      - id: future
+        values:
+          - būs jāienes
+      - id: reported
+        values:
+          - esot jāienes
+      - id: conditional
+        values:
+          - būtu jāienes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ienesošs
+          - ienesoši
+          - ienesoša
+          - ienesošas
+      - id: partly declinable
+        values:
+          - ienesdams
+          - ienesdami
+          - ienesdama
+          - ienesdamas
+      - id: indeclinable -ot
+        values:
+          - ienesot
+          - ienesot
+          - ienesot
+          - ienesot
+      - id: indeclinable -am
+        values:
+          - ienesam
+          - ienesam
+          - ienesam
+          - ienesam
+      - id: past active
+        values:
+          - ienesis
+          - ienesuši
+          - ienesusi
+          - ienesušas
+      - id: present passive
+        values:
+          - ienesams
+          - ienesami
+          - ienesama
+          - ienesamas
+      - id: past passive
+        values:
+          - ienests
+          - ienesti
+          - ienesta
+          - ienestas

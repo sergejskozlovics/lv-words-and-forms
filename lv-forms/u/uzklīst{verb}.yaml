@@ -1,0 +1,244 @@
+entry: uzklīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - uzklīstu
+          - "**uzklīdu**"
+          - "**uzklīdīšu**"
+      - id: second person singular
+        values:
+          - uzklīsti
+          - "**uzklīdi**"
+          - "**uzklīdīsi**"
+      - id: third person singular
+        values:
+          - uzklīst
+          - "**uzklīda**"
+          - "**uzklīdīs**"
+      - id: first person plural
+        values:
+          - uzklīstam
+          - "**uzklīdām**"
+          - "**uzklīdīsim**"
+      - id: second person plural
+        values:
+          - uzklīstat
+          - "**uzklīdāt**"
+          - "**uzklīdīsiet**, **uzklīdīsit**"
+      - id: third person plural
+        values:
+          - uzklīst
+          - "**uzklīda**"
+          - "**uzklīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzklīdis**"
+          - "esmu **uzklīdusi**"
+          - "biju **uzklīdis**"
+          - "biju **uzklīdusi**"
+          - "būšu **uzklīdis**"
+          - "būšu **uzklīdusi**"
+      - id: second person singular
+        values:
+          - "esi **uzklīdis**"
+          - "esi **uzklīdusi**"
+          - "biji **uzklīdis**"
+          - "biji **uzklīdusi**"
+          - "būsi **uzklīdis**"
+          - "būsi **uzklīdusi**"
+      - id: third person singular
+        values:
+          - "ir **uzklīdis**"
+          - "ir **uzklīdusi**"
+          - "bija **uzklīdis**"
+          - "bija **uzklīdusi**"
+          - "būs **uzklīdis**"
+          - "būs **uzklīdusi**"
+      - id: first person plural
+        values:
+          - "esam **uzklīduši**"
+          - "esam **uzklīdušas**"
+          - "bijām **uzklīduši**"
+          - "bijām **uzklīdušas**"
+          - "būsim **uzklīduši**"
+          - "būsim **uzklīdušas**"
+      - id: second person plural
+        values:
+          - "esat **uzklīduši**"
+          - "esat **uzklīdušas**"
+          - "bijāt **uzklīduši**"
+          - "bijāt **uzklīdušas**"
+          - "būsiet **uzklīduši**, būsit **uzklīduši**"
+          - "būsiet **uzklīdušas**, būsit **uzklīdušas**"
+      - id: third person plural
+        values:
+          - "ir **uzklīduši**"
+          - "ir **uzklīdušas**"
+          - "bija **uzklīduši**"
+          - "bija **uzklīdušas**"
+          - "būs **uzklīduši**"
+          - "būs **uzklīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uzklīsti
+      - id: first person plural
+        values:
+          - "**uzklīdīsim**, uzklīstam"
+      - id: second person plural
+        values:
+          - uzklīstiet
+      - id: third person, singular and plural
+        values:
+          - lai uzklīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - uzklīstot
+          - "**uzklīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - uzklīstot
+          - "**uzklīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - uzklīstot
+          - "**uzklīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzklīdis**"
+          - "esot **uzklīduši**"
+          - "esot **uzklīdusi**"
+          - "esot **uzklīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzklīdis**"
+          - "būšot **uzklīduši**"
+          - "būšot **uzklīdusi**"
+          - "būšot **uzklīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzklīstu
+          - uzklīstu
+          - uzklīstu
+          - uzklīstu
+      - id: past
+        values:
+          - "būtu **uzklīdis**"
+          - "būtu **uzklīduši**"
+          - "būtu **uzklīdusi**"
+          - "būtu **uzklīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāuzklīst
+      - id: past
+        values:
+          - bija jāuzklīst
+      - id: future
+        values:
+          - būs jāuzklīst
+      - id: reported
+        values:
+          - esot jāuzklīst
+      - id: conditional
+        values:
+          - būtu jāuzklīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - uzklīstošs
+          - uzklīstoši
+          - uzklīstoša
+          - uzklīstošas
+      - id: partly declinable
+        values:
+          - "**uzklīzdams**"
+          - "**uzklīzdami**"
+          - "**uzklīzdama**"
+          - "**uzklīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - uzklīstot
+          - uzklīstot
+          - uzklīstot
+          - uzklīstot
+      - id: indeclinable -am
+        values:
+          - uzklīstam
+          - uzklīstam
+          - uzklīstam
+          - uzklīstam
+      - id: past active
+        values:
+          - "**uzklīdis**"
+          - "**uzklīduši**"
+          - "**uzklīdusi**"
+          - "**uzklīdušas**"
+      - id: present passive
+        values:
+          - uzklīstams
+          - uzklīstami
+          - uzklīstama
+          - uzklīstamas
+      - id: past passive
+        values:
+          - uzklīsts
+          - uzklīsti
+          - uzklīsta
+          - uzklīstas

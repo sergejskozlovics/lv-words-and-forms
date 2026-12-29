@@ -1,0 +1,244 @@
+entry: sasliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sasleju**, saslienu"
+          - "**saslēju**"
+          - sasliešu
+      - id: second person singular
+        values:
+          - "**saslej**, saslien"
+          - "**saslēji**"
+          - sasliesi
+      - id: third person singular
+        values:
+          - "**saslej**, saslien"
+          - "**saslēja**"
+          - saslies
+      - id: first person plural
+        values:
+          - "**saslejam**, saslienam"
+          - "**saslējām**"
+          - sasliesim
+      - id: second person plural
+        values:
+          - "**saslejat**, saslienat"
+          - "**saslējāt**"
+          - "sasliesiet, sasliesit"
+      - id: third person plural
+        values:
+          - "**saslej**, saslien"
+          - "**saslēja**"
+          - saslies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saslējis**"
+          - "esmu **saslējusi**"
+          - "biju **saslējis**"
+          - "biju **saslējusi**"
+          - "būšu **saslējis**"
+          - "būšu **saslējusi**"
+      - id: second person singular
+        values:
+          - "esi **saslējis**"
+          - "esi **saslējusi**"
+          - "biji **saslējis**"
+          - "biji **saslējusi**"
+          - "būsi **saslējis**"
+          - "būsi **saslējusi**"
+      - id: third person singular
+        values:
+          - "ir **saslējis**"
+          - "ir **saslējusi**"
+          - "bija **saslējis**"
+          - "bija **saslējusi**"
+          - "būs **saslējis**"
+          - "būs **saslējusi**"
+      - id: first person plural
+        values:
+          - "esam **saslējuši**"
+          - "esam **saslējušas**"
+          - "bijām **saslējuši**"
+          - "bijām **saslējušas**"
+          - "būsim **saslējuši**"
+          - "būsim **saslējušas**"
+      - id: second person plural
+        values:
+          - "esat **saslējuši**"
+          - "esat **saslējušas**"
+          - "bijāt **saslējuši**"
+          - "bijāt **saslējušas**"
+          - "būsiet **saslējuši**, būsit **saslējuši**"
+          - "būsiet **saslējušas**, būsit **saslējušas**"
+      - id: third person plural
+        values:
+          - "ir **saslējuši**"
+          - "ir **saslējušas**"
+          - "bija **saslējuši**"
+          - "bija **saslējušas**"
+          - "būs **saslējuši**"
+          - "būs **saslējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saslej**, saslien"
+      - id: first person plural
+        values:
+          - sasliesim
+      - id: second person plural
+        values:
+          - "**saslejiet**, saslieniet"
+      - id: third person, singular and plural
+        values:
+          - "lai **saslej**, lai saslien"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saslejot**, saslienot"
+          - sasliešot
+      - id: second person, singular and plural
+        values:
+          - "**saslejot**, saslienot"
+          - sasliešot
+      - id: third person, singular and plural
+        values:
+          - "**saslejot**, saslienot"
+          - sasliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saslējis**"
+          - "esot **saslējuši**"
+          - "esot **saslējusi**"
+          - "esot **saslējušas**"
+      - id: perfect future
+        values:
+          - "būšot **saslējis**"
+          - "būšot **saslējuši**"
+          - "būšot **saslējusi**"
+          - "būšot **saslējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saslietu
+          - saslietu
+          - saslietu
+          - saslietu
+      - id: past
+        values:
+          - "būtu **saslējis**"
+          - "būtu **saslējuši**"
+          - "būtu **saslējusi**"
+          - "būtu **saslējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaslej**, jāsaslien"
+      - id: past
+        values:
+          - "bija **jāsaslej**, bija jāsaslien"
+      - id: future
+        values:
+          - "būs **jāsaslej**, būs jāsaslien"
+      - id: reported
+        values:
+          - "esot **jāsaslej**, esot jāsaslien"
+      - id: conditional
+        values:
+          - "būtu **jāsaslej**, būtu jāsaslien"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saslejošs**, saslienošs"
+          - "**saslejoši**, saslienoši"
+          - "**saslejoša**, saslienoša"
+          - "**saslejošas**, saslienošas"
+      - id: partly declinable
+        values:
+          - sasliedams
+          - sasliedami
+          - sasliedama
+          - sasliedamas
+      - id: indeclinable -ot
+        values:
+          - "**saslejot**, saslienot"
+          - "**saslejot**, saslienot"
+          - "**saslejot**, saslienot"
+          - "**saslejot**, saslienot"
+      - id: indeclinable -am
+        values:
+          - "**saslejam**, saslienam"
+          - "**saslejam**, saslienam"
+          - "**saslejam**, saslienam"
+          - "**saslejam**, saslienam"
+      - id: past active
+        values:
+          - "**saslējis**"
+          - "**saslējuši**"
+          - "**saslējusi**"
+          - "**saslējušas**"
+      - id: present passive
+        values:
+          - "**saslejams**, saslienams"
+          - "**saslejami**, saslienami"
+          - "**saslejama**, saslienama"
+          - "**saslejamas**, saslienamas"
+      - id: past passive
+        values:
+          - sasliets
+          - saslieti
+          - saslieta
+          - saslietas

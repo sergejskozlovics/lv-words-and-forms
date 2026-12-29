@@ -1,0 +1,244 @@
+entry: snigt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sniegu**"
+          - snigu
+          - snigšu
+      - id: second person singular
+        values:
+          - "**sniedz**"
+          - snigi
+          - snigsi
+      - id: third person singular
+        values:
+          - "**snieg**"
+          - sniga
+          - snigs
+      - id: first person plural
+        values:
+          - "**sniegam**"
+          - snigām
+          - snigsim
+      - id: second person plural
+        values:
+          - "**sniegat**"
+          - snigāt
+          - "snigsiet, snigsit"
+      - id: third person plural
+        values:
+          - "**snieg**"
+          - sniga
+          - snigs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **snidzis**"
+          - esmu snigusi
+          - "biju **snidzis**"
+          - biju snigusi
+          - "būšu **snidzis**"
+          - būšu snigusi
+      - id: second person singular
+        values:
+          - "esi **snidzis**"
+          - esi snigusi
+          - "biji **snidzis**"
+          - biji snigusi
+          - "būsi **snidzis**"
+          - būsi snigusi
+      - id: third person singular
+        values:
+          - "ir **snidzis**"
+          - ir snigusi
+          - "bija **snidzis**"
+          - bija snigusi
+          - "būs **snidzis**"
+          - būs snigusi
+      - id: first person plural
+        values:
+          - esam sniguši
+          - esam snigušas
+          - bijām sniguši
+          - bijām snigušas
+          - būsim sniguši
+          - būsim snigušas
+      - id: second person plural
+        values:
+          - esat sniguši
+          - esat snigušas
+          - bijāt sniguši
+          - bijāt snigušas
+          - "būsiet sniguši, būsit sniguši"
+          - "būsiet snigušas, būsit snigušas"
+      - id: third person plural
+        values:
+          - ir sniguši
+          - ir snigušas
+          - bija sniguši
+          - bija snigušas
+          - būs sniguši
+          - būs snigušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sniedz**"
+      - id: first person plural
+        values:
+          - snigsim
+      - id: second person plural
+        values:
+          - "**sniedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **snieg**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sniegot**"
+          - snigšot
+      - id: second person, singular and plural
+        values:
+          - "**sniegot**"
+          - snigšot
+      - id: third person, singular and plural
+        values:
+          - "**sniegot**"
+          - snigšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **snidzis**"
+          - esot sniguši
+          - esot snigusi
+          - esot snigušas
+      - id: perfect future
+        values:
+          - "būšot **snidzis**"
+          - būšot sniguši
+          - būšot snigusi
+          - būšot snigušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - snigtu
+          - snigtu
+          - snigtu
+          - snigtu
+      - id: past
+        values:
+          - "būtu **snidzis**"
+          - būtu sniguši
+          - būtu snigusi
+          - būtu snigušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsnieg**"
+      - id: past
+        values:
+          - "bija **jāsnieg**"
+      - id: future
+        values:
+          - "būs **jāsnieg**"
+      - id: reported
+        values:
+          - "esot **jāsnieg**"
+      - id: conditional
+        values:
+          - "būtu **jāsnieg**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sniegošs**"
+          - "**sniegoši**"
+          - "**sniegoša**"
+          - "**sniegošas**"
+      - id: partly declinable
+        values:
+          - snigdams
+          - snigdami
+          - snigdama
+          - snigdamas
+      - id: indeclinable -ot
+        values:
+          - "**sniegot**"
+          - "**sniegot**"
+          - "**sniegot**"
+          - "**sniegot**"
+      - id: indeclinable -am
+        values:
+          - "**sniegam**"
+          - "**sniegam**"
+          - "**sniegam**"
+          - "**sniegam**"
+      - id: past active
+        values:
+          - "**snidzis**"
+          - sniguši
+          - snigusi
+          - snigušas
+      - id: present passive
+        values:
+          - "**sniegams**"
+          - "**sniegami**"
+          - "**sniegama**"
+          - "**sniegamas**"
+      - id: past passive
+        values:
+          - snigts
+          - snigti
+          - snigta
+          - snigtas

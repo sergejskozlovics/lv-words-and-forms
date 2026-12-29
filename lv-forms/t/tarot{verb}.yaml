@@ -1,0 +1,244 @@
+entry: tarot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - taroju
+          - taroju
+          - tarošu
+      - id: second person singular
+        values:
+          - taro
+          - taroji
+          - tarosi
+      - id: third person singular
+        values:
+          - taro
+          - taroja
+          - taros
+      - id: first person plural
+        values:
+          - tarojam
+          - tarojām
+          - tarosim
+      - id: second person plural
+        values:
+          - tarojat
+          - tarojāt
+          - "tarosiet, tarosit"
+      - id: third person plural
+        values:
+          - taro
+          - taroja
+          - taros
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu tarojis
+          - esmu tarojusi
+          - biju tarojis
+          - biju tarojusi
+          - būšu tarojis
+          - būšu tarojusi
+      - id: second person singular
+        values:
+          - esi tarojis
+          - esi tarojusi
+          - biji tarojis
+          - biji tarojusi
+          - būsi tarojis
+          - būsi tarojusi
+      - id: third person singular
+        values:
+          - ir tarojis
+          - ir tarojusi
+          - bija tarojis
+          - bija tarojusi
+          - būs tarojis
+          - būs tarojusi
+      - id: first person plural
+        values:
+          - esam tarojuši
+          - esam tarojušas
+          - bijām tarojuši
+          - bijām tarojušas
+          - būsim tarojuši
+          - būsim tarojušas
+      - id: second person plural
+        values:
+          - esat tarojuši
+          - esat tarojušas
+          - bijāt tarojuši
+          - bijāt tarojušas
+          - "būsiet tarojuši, būsit tarojuši"
+          - "būsiet tarojušas, būsit tarojušas"
+      - id: third person plural
+        values:
+          - ir tarojuši
+          - ir tarojušas
+          - bija tarojuši
+          - bija tarojušas
+          - būs tarojuši
+          - būs tarojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - taro
+      - id: first person plural
+        values:
+          - "tarosim, tarojam"
+      - id: second person plural
+        values:
+          - tarojiet
+      - id: third person, singular and plural
+        values:
+          - lai taro
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - tarojot
+          - tarošot
+      - id: second person, singular and plural
+        values:
+          - tarojot
+          - tarošot
+      - id: third person, singular and plural
+        values:
+          - tarojot
+          - tarošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot tarojis
+          - esot tarojuši
+          - esot tarojusi
+          - esot tarojušas
+      - id: perfect future
+        values:
+          - būšot tarojis
+          - būšot tarojuši
+          - būšot tarojusi
+          - būšot tarojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tarotu
+          - tarotu
+          - tarotu
+          - tarotu
+      - id: past
+        values:
+          - būtu tarojis
+          - būtu tarojuši
+          - būtu tarojusi
+          - būtu tarojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātaro
+      - id: past
+        values:
+          - bija jātaro
+      - id: future
+        values:
+          - būs jātaro
+      - id: reported
+        values:
+          - esot jātaro
+      - id: conditional
+        values:
+          - būtu jātaro
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - tarojošs
+          - tarojoši
+          - tarojoša
+          - tarojošas
+      - id: partly declinable
+        values:
+          - tarodams
+          - tarodami
+          - tarodama
+          - tarodamas
+      - id: indeclinable -ot
+        values:
+          - tarojot
+          - tarojot
+          - tarojot
+          - tarojot
+      - id: indeclinable -am
+        values:
+          - tarojam
+          - tarojam
+          - tarojam
+          - tarojam
+      - id: past active
+        values:
+          - tarojis
+          - tarojuši
+          - tarojusi
+          - tarojušas
+      - id: present passive
+        values:
+          - tarojams
+          - tarojami
+          - tarojama
+          - tarojamas
+      - id: past passive
+        values:
+          - tarots
+          - taroti
+          - tarota
+          - tarotas

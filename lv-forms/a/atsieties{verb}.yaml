@@ -1,0 +1,244 @@
+entry: atsieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atsienos**"
+          - "**atsējos**"
+          - atsiešos
+      - id: second person singular
+        values:
+          - "**atsienies**"
+          - "**atsējies**"
+          - atsiesies
+      - id: third person singular
+        values:
+          - "**atsienas**"
+          - "**atsējās**"
+          - atsiesies
+      - id: first person plural
+        values:
+          - "**atsienamies**"
+          - "**atsējāmies**"
+          - atsiesimies
+      - id: second person plural
+        values:
+          - "**atsienaties**"
+          - "**atsējāties**"
+          - "atsiesieties, atsiesities"
+      - id: third person plural
+        values:
+          - "**atsienas**"
+          - "**atsējās**"
+          - atsiesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atsējies**"
+          - "esmu **atsējusies**"
+          - "biju **atsējies**"
+          - "biju **atsējusies**"
+          - "būšu **atsējies**"
+          - "būšu **atsējusies**"
+      - id: second person singular
+        values:
+          - "esi **atsējies**"
+          - "esi **atsējusies**"
+          - "biji **atsējies**"
+          - "biji **atsējusies**"
+          - "būsi **atsējies**"
+          - "būsi **atsējusies**"
+      - id: third person singular
+        values:
+          - "ir **atsējies**"
+          - "ir **atsējusies**"
+          - "bija **atsējies**"
+          - "bija **atsējusies**"
+          - "būs **atsējies**"
+          - "būs **atsējusies**"
+      - id: first person plural
+        values:
+          - "esam **atsējušies**"
+          - "esam **atsējušās**"
+          - "bijām **atsējušies**"
+          - "bijām **atsējušās**"
+          - "būsim **atsējušies**"
+          - "būsim **atsējušās**"
+      - id: second person plural
+        values:
+          - "esat **atsējušies**"
+          - "esat **atsējušās**"
+          - "bijāt **atsējušies**"
+          - "bijāt **atsējušās**"
+          - "būsiet **atsējušies**, būsit **atsējušies**"
+          - "būsiet **atsējušās**, būsit **atsējušās**"
+      - id: third person plural
+        values:
+          - "ir **atsējušies**"
+          - "ir **atsējušās**"
+          - "bija **atsējušies**"
+          - "bija **atsējušās**"
+          - "būs **atsējušies**"
+          - "būs **atsējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atsienies**"
+      - id: first person plural
+        values:
+          - "atsiesimies, **atsienamies**"
+      - id: second person plural
+        values:
+          - "**atsienieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atsienas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atsienoties**"
+          - atsiešoties
+      - id: second person, singular and plural
+        values:
+          - "**atsienoties**"
+          - atsiešoties
+      - id: third person, singular and plural
+        values:
+          - "**atsienoties**"
+          - atsiešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atsējies**"
+          - "esot **atsējušies**"
+          - "esot **atsējusies**"
+          - "esot **atsējušās**"
+      - id: perfect future
+        values:
+          - "būšot **atsējies**"
+          - "būšot **atsējušies**"
+          - "būšot **atsējusies**"
+          - "būšot **atsējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atsietos
+          - atsietos
+          - atsietos
+          - atsietos
+      - id: past
+        values:
+          - "būtu **atsējies**"
+          - "būtu **atsējušies**"
+          - "būtu **atsējusies**"
+          - "būtu **atsējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatsienas**"
+      - id: past
+        values:
+          - "bija **jāatsienas**"
+      - id: future
+        values:
+          - "būs **jāatsienas**"
+      - id: reported
+        values:
+          - "esot **jāatsienas**"
+      - id: conditional
+        values:
+          - "būtu **jāatsienas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atsienošies**"
+          - "**atsienošies**"
+          - "**atsienošās**"
+          - "**atsienošās**"
+      - id: partly declinable
+        values:
+          - atsiedamies
+          - atsiedamies
+          - atsiedamās
+          - atsiedamās
+      - id: indeclinable -ot
+        values:
+          - "**atsienoties**"
+          - "**atsienoties**"
+          - "**atsienoties**"
+          - "**atsienoties**"
+      - id: indeclinable -am
+        values:
+          - "**atsienamies**"
+          - "**atsienamies**"
+          - "**atsienamies**"
+          - "**atsienamies**"
+      - id: past active
+        values:
+          - "**atsējies**"
+          - "**atsējušies**"
+          - "**atsējusies**"
+          - "**atsējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

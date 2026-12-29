@@ -1,0 +1,244 @@
+entry: šķīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - šķīstu
+          - "**šķīdu**"
+          - "**šķīdīšu**"
+      - id: second person singular
+        values:
+          - šķīsti
+          - "**šķīdi**"
+          - "**šķīdīsi**"
+      - id: third person singular
+        values:
+          - šķīst
+          - "**šķīda**"
+          - "**šķīdīs**"
+      - id: first person plural
+        values:
+          - šķīstam
+          - "**šķīdām**"
+          - "**šķīdīsim**"
+      - id: second person plural
+        values:
+          - šķīstat
+          - "**šķīdāt**"
+          - "**šķīdīsiet**, **šķīdīsit**"
+      - id: third person plural
+        values:
+          - šķīst
+          - "**šķīda**"
+          - "**šķīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **šķīdis**"
+          - "esmu **šķīdusi**"
+          - "biju **šķīdis**"
+          - "biju **šķīdusi**"
+          - "būšu **šķīdis**"
+          - "būšu **šķīdusi**"
+      - id: second person singular
+        values:
+          - "esi **šķīdis**"
+          - "esi **šķīdusi**"
+          - "biji **šķīdis**"
+          - "biji **šķīdusi**"
+          - "būsi **šķīdis**"
+          - "būsi **šķīdusi**"
+      - id: third person singular
+        values:
+          - "ir **šķīdis**"
+          - "ir **šķīdusi**"
+          - "bija **šķīdis**"
+          - "bija **šķīdusi**"
+          - "būs **šķīdis**"
+          - "būs **šķīdusi**"
+      - id: first person plural
+        values:
+          - "esam **šķīduši**"
+          - "esam **šķīdušas**"
+          - "bijām **šķīduši**"
+          - "bijām **šķīdušas**"
+          - "būsim **šķīduši**"
+          - "būsim **šķīdušas**"
+      - id: second person plural
+        values:
+          - "esat **šķīduši**"
+          - "esat **šķīdušas**"
+          - "bijāt **šķīduši**"
+          - "bijāt **šķīdušas**"
+          - "būsiet **šķīduši**, būsit **šķīduši**"
+          - "būsiet **šķīdušas**, būsit **šķīdušas**"
+      - id: third person plural
+        values:
+          - "ir **šķīduši**"
+          - "ir **šķīdušas**"
+          - "bija **šķīduši**"
+          - "bija **šķīdušas**"
+          - "būs **šķīduši**"
+          - "būs **šķīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - šķīsti
+      - id: first person plural
+        values:
+          - "**šķīdīsim**"
+      - id: second person plural
+        values:
+          - šķīstiet
+      - id: third person, singular and plural
+        values:
+          - lai šķīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - šķīstot
+          - "**šķīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - šķīstot
+          - "**šķīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - šķīstot
+          - "**šķīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **šķīdis**"
+          - "esot **šķīduši**"
+          - "esot **šķīdusi**"
+          - "esot **šķīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **šķīdis**"
+          - "būšot **šķīduši**"
+          - "būšot **šķīdusi**"
+          - "būšot **šķīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - šķīstu
+          - šķīstu
+          - šķīstu
+          - šķīstu
+      - id: past
+        values:
+          - "būtu **šķīdis**"
+          - "būtu **šķīduši**"
+          - "būtu **šķīdusi**"
+          - "būtu **šķīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāšķīst
+      - id: past
+        values:
+          - bija jāšķīst
+      - id: future
+        values:
+          - būs jāšķīst
+      - id: reported
+        values:
+          - esot jāšķīst
+      - id: conditional
+        values:
+          - būtu jāšķīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - šķīstošs
+          - šķīstoši
+          - šķīstoša
+          - šķīstošas
+      - id: partly declinable
+        values:
+          - "**šķīzdams**"
+          - "**šķīzdami**"
+          - "**šķīzdama**"
+          - "**šķīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - šķīstot
+          - šķīstot
+          - šķīstot
+          - šķīstot
+      - id: indeclinable -am
+        values:
+          - šķīstam
+          - šķīstam
+          - šķīstam
+          - šķīstam
+      - id: past active
+        values:
+          - "**šķīdis**"
+          - "**šķīduši**"
+          - "**šķīdusi**"
+          - "**šķīdušas**"
+      - id: present passive
+        values:
+          - šķīstams
+          - šķīstami
+          - šķīstama
+          - šķīstamas
+      - id: past passive
+        values:
+          - šķīsts
+          - šķīsti
+          - šķīsta
+          - šķīstas

@@ -1,0 +1,244 @@
+entry: vilkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**velku**"
+          - vilku
+          - vilkšu
+      - id: second person singular
+        values:
+          - "**velc**"
+          - vilki
+          - vilksi
+      - id: third person singular
+        values:
+          - "**velk**"
+          - vilka
+          - vilks
+      - id: first person plural
+        values:
+          - "**velkam**"
+          - vilkām
+          - vilksim
+      - id: second person plural
+        values:
+          - "**velkat**"
+          - vilkāt
+          - "vilksiet, vilksit"
+      - id: third person plural
+        values:
+          - "**velk**"
+          - vilka
+          - vilks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vilcis**"
+          - esmu vilkusi
+          - "biju **vilcis**"
+          - biju vilkusi
+          - "būšu **vilcis**"
+          - būšu vilkusi
+      - id: second person singular
+        values:
+          - "esi **vilcis**"
+          - esi vilkusi
+          - "biji **vilcis**"
+          - biji vilkusi
+          - "būsi **vilcis**"
+          - būsi vilkusi
+      - id: third person singular
+        values:
+          - "ir **vilcis**"
+          - ir vilkusi
+          - "bija **vilcis**"
+          - bija vilkusi
+          - "būs **vilcis**"
+          - būs vilkusi
+      - id: first person plural
+        values:
+          - esam vilkuši
+          - esam vilkušas
+          - bijām vilkuši
+          - bijām vilkušas
+          - būsim vilkuši
+          - būsim vilkušas
+      - id: second person plural
+        values:
+          - esat vilkuši
+          - esat vilkušas
+          - bijāt vilkuši
+          - bijāt vilkušas
+          - "būsiet vilkuši, būsit vilkuši"
+          - "būsiet vilkušas, būsit vilkušas"
+      - id: third person plural
+        values:
+          - ir vilkuši
+          - ir vilkušas
+          - bija vilkuši
+          - bija vilkušas
+          - būs vilkuši
+          - būs vilkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**velc**"
+      - id: first person plural
+        values:
+          - vilksim
+      - id: second person plural
+        values:
+          - "**velciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **velk**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**velkot**"
+          - vilkšot
+      - id: second person, singular and plural
+        values:
+          - "**velkot**"
+          - vilkšot
+      - id: third person, singular and plural
+        values:
+          - "**velkot**"
+          - vilkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vilcis**"
+          - esot vilkuši
+          - esot vilkusi
+          - esot vilkušas
+      - id: perfect future
+        values:
+          - "būšot **vilcis**"
+          - būšot vilkuši
+          - būšot vilkusi
+          - būšot vilkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vilktu
+          - vilktu
+          - vilktu
+          - vilktu
+      - id: past
+        values:
+          - "būtu **vilcis**"
+          - būtu vilkuši
+          - būtu vilkusi
+          - būtu vilkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāvelk**"
+      - id: past
+        values:
+          - "bija **jāvelk**"
+      - id: future
+        values:
+          - "būs **jāvelk**"
+      - id: reported
+        values:
+          - "esot **jāvelk**"
+      - id: conditional
+        values:
+          - "būtu **jāvelk**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**velkošs**"
+          - "**velkoši**"
+          - "**velkoša**"
+          - "**velkošas**"
+      - id: partly declinable
+        values:
+          - vilkdams
+          - vilkdami
+          - vilkdama
+          - vilkdamas
+      - id: indeclinable -ot
+        values:
+          - "**velkot**"
+          - "**velkot**"
+          - "**velkot**"
+          - "**velkot**"
+      - id: indeclinable -am
+        values:
+          - "**velkam**"
+          - "**velkam**"
+          - "**velkam**"
+          - "**velkam**"
+      - id: past active
+        values:
+          - "**vilcis**"
+          - vilkuši
+          - vilkusi
+          - vilkušas
+      - id: present passive
+        values:
+          - "**velkams**"
+          - "**velkami**"
+          - "**velkama**"
+          - "**velkamas**"
+      - id: past passive
+        values:
+          - vilkts
+          - vilkti
+          - vilkta
+          - vilktas

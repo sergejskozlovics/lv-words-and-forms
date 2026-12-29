@@ -1,0 +1,244 @@
+entry: riest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**riešu**"
+          - "**rietu**, riesu"
+          - "**rietīšu**, riesīšu"
+      - id: second person singular
+        values:
+          - "**riet**, ries"
+          - "**rieti**, riesi"
+          - "**rietīsi**, riesīsi"
+      - id: third person singular
+        values:
+          - "**rieš**"
+          - "**rieta**, riesa"
+          - "**rietīs**, riesīs"
+      - id: first person plural
+        values:
+          - "**riešam**"
+          - "**rietām**, riesām"
+          - "**rietīsim**, riesīsim"
+      - id: second person plural
+        values:
+          - "**riešat**"
+          - "**rietāt**, riesāt"
+          - "**rietīsiet**, **rietīsit**, riesīsiet, riesīsit"
+      - id: third person plural
+        values:
+          - "**rieš**"
+          - "**rieta**, riesa"
+          - "**rietīs**, riesīs"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **rietis**, esmu riesis"
+          - "esmu **rietusi**, esmu riesusi"
+          - "biju **rietis**, biju riesis"
+          - "biju **rietusi**, biju riesusi"
+          - "būšu **rietis**, būšu riesis"
+          - "būšu **rietusi**, būšu riesusi"
+      - id: second person singular
+        values:
+          - "esi **rietis**, esi riesis"
+          - "esi **rietusi**, esi riesusi"
+          - "biji **rietis**, biji riesis"
+          - "biji **rietusi**, biji riesusi"
+          - "būsi **rietis**, būsi riesis"
+          - "būsi **rietusi**, būsi riesusi"
+      - id: third person singular
+        values:
+          - "ir **rietis**, ir riesis"
+          - "ir **rietusi**, ir riesusi"
+          - "bija **rietis**, bija riesis"
+          - "bija **rietusi**, bija riesusi"
+          - "būs **rietis**, būs riesis"
+          - "būs **rietusi**, būs riesusi"
+      - id: first person plural
+        values:
+          - "esam **rietuši**, esam riesuši"
+          - "esam **rietušas**, esam riesušas"
+          - "bijām **rietuši**, bijām riesuši"
+          - "bijām **rietušas**, bijām riesušas"
+          - "būsim **rietuši**, būsim riesuši"
+          - "būsim **rietušas**, būsim riesušas"
+      - id: second person plural
+        values:
+          - "esat **rietuši**, esat riesuši"
+          - "esat **rietušas**, esat riesušas"
+          - "bijāt **rietuši**, bijāt riesuši"
+          - "bijāt **rietušas**, bijāt riesušas"
+          - "būsiet **rietuši**, būsiet riesuši, būsit **rietuši**, būsit riesuši"
+          - "būsiet **rietušas**, būsiet riesušas, būsit **rietušas**, būsit riesušas"
+      - id: third person plural
+        values:
+          - "ir **rietuši**, ir riesuši"
+          - "ir **rietušas**, ir riesušas"
+          - "bija **rietuši**, bija riesuši"
+          - "bija **rietušas**, bija riesušas"
+          - "būs **rietuši**, būs riesuši"
+          - "būs **rietušas**, būs riesušas"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**riet**, ries"
+      - id: first person plural
+        values:
+          - "**rietīsim**, riesīsim, **riešam**"
+      - id: second person plural
+        values:
+          - "**rietiet**, riesiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **rieš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**riešot**"
+          - "**rietīšot**, riesīšot"
+      - id: second person, singular and plural
+        values:
+          - "**riešot**"
+          - "**rietīšot**, riesīšot"
+      - id: third person, singular and plural
+        values:
+          - "**riešot**"
+          - "**rietīšot**, riesīšot"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **rietis**, esot riesis"
+          - "esot **rietuši**, esot riesuši"
+          - "esot **rietusi**, esot riesusi"
+          - "esot **rietušas**, esot riesušas"
+      - id: perfect future
+        values:
+          - "būšot **rietis**, būšot riesis"
+          - "būšot **rietuši**, būšot riesuši"
+          - "būšot **rietusi**, būšot riesusi"
+          - "būšot **rietušas**, būšot riesušas"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - riestu
+          - riestu
+          - riestu
+          - riestu
+      - id: past
+        values:
+          - "būtu **rietis**, būtu riesis"
+          - "būtu **rietuši**, būtu riesuši"
+          - "būtu **rietusi**, būtu riesusi"
+          - "būtu **rietušas**, būtu riesušas"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārieš**"
+      - id: past
+        values:
+          - "bija **jārieš**"
+      - id: future
+        values:
+          - "būs **jārieš**"
+      - id: reported
+        values:
+          - "esot **jārieš**"
+      - id: conditional
+        values:
+          - "būtu **jārieš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**riešošs**"
+          - "**riešoši**"
+          - "**riešoša**"
+          - "**riešošas**"
+      - id: partly declinable
+        values:
+          - "**riezdams**, riesdams"
+          - "**riezdami**, riesdami"
+          - "**riezdama**, riesdama"
+          - "**riezdamas**, riesdamas"
+      - id: indeclinable -ot
+        values:
+          - "**riešot**"
+          - "**riešot**"
+          - "**riešot**"
+          - "**riešot**"
+      - id: indeclinable -am
+        values:
+          - "**riešam**"
+          - "**riešam**"
+          - "**riešam**"
+          - "**riešam**"
+      - id: past active
+        values:
+          - "**rietis**, riesis"
+          - "**rietuši**, riesuši"
+          - "**rietusi**, riesusi"
+          - "**rietušas**, riesušas"
+      - id: present passive
+        values:
+          - "**riešams**"
+          - "**riešami**"
+          - "**riešama**"
+          - "**riešamas**"
+      - id: past passive
+        values:
+          - riests
+          - riesti
+          - riesta
+          - riestas

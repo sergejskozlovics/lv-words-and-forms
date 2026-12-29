@@ -1,0 +1,244 @@
+entry: ieņemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ieņemu
+          - "**ieņēmu**"
+          - ieņemšu
+      - id: second person singular
+        values:
+          - ieņem
+          - "**ieņēmi**"
+          - ieņemsi
+      - id: third person singular
+        values:
+          - ieņem
+          - "**ieņēma**"
+          - ieņems
+      - id: first person plural
+        values:
+          - ieņemam
+          - "**ieņēmām**"
+          - ieņemsim
+      - id: second person plural
+        values:
+          - ieņemat
+          - "**ieņēmāt**"
+          - "ieņemsiet, ieņemsit"
+      - id: third person plural
+        values:
+          - ieņem
+          - "**ieņēma**"
+          - ieņems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieņēmis**"
+          - "esmu **ieņēmusi**"
+          - "biju **ieņēmis**"
+          - "biju **ieņēmusi**"
+          - "būšu **ieņēmis**"
+          - "būšu **ieņēmusi**"
+      - id: second person singular
+        values:
+          - "esi **ieņēmis**"
+          - "esi **ieņēmusi**"
+          - "biji **ieņēmis**"
+          - "biji **ieņēmusi**"
+          - "būsi **ieņēmis**"
+          - "būsi **ieņēmusi**"
+      - id: third person singular
+        values:
+          - "ir **ieņēmis**"
+          - "ir **ieņēmusi**"
+          - "bija **ieņēmis**"
+          - "bija **ieņēmusi**"
+          - "būs **ieņēmis**"
+          - "būs **ieņēmusi**"
+      - id: first person plural
+        values:
+          - "esam **ieņēmuši**"
+          - "esam **ieņēmušas**"
+          - "bijām **ieņēmuši**"
+          - "bijām **ieņēmušas**"
+          - "būsim **ieņēmuši**"
+          - "būsim **ieņēmušas**"
+      - id: second person plural
+        values:
+          - "esat **ieņēmuši**"
+          - "esat **ieņēmušas**"
+          - "bijāt **ieņēmuši**"
+          - "bijāt **ieņēmušas**"
+          - "būsiet **ieņēmuši**, būsit **ieņēmuši**"
+          - "būsiet **ieņēmušas**, būsit **ieņēmušas**"
+      - id: third person plural
+        values:
+          - "ir **ieņēmuši**"
+          - "ir **ieņēmušas**"
+          - "bija **ieņēmuši**"
+          - "bija **ieņēmušas**"
+          - "būs **ieņēmuši**"
+          - "būs **ieņēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ieņem
+      - id: first person plural
+        values:
+          - ieņemsim
+      - id: second person plural
+        values:
+          - ieņemiet
+      - id: third person, singular and plural
+        values:
+          - lai ieņem
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ieņemot
+          - ieņemšot
+      - id: second person, singular and plural
+        values:
+          - ieņemot
+          - ieņemšot
+      - id: third person, singular and plural
+        values:
+          - ieņemot
+          - ieņemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieņēmis**"
+          - "esot **ieņēmuši**"
+          - "esot **ieņēmusi**"
+          - "esot **ieņēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **ieņēmis**"
+          - "būšot **ieņēmuši**"
+          - "būšot **ieņēmusi**"
+          - "būšot **ieņēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieņemtu
+          - ieņemtu
+          - ieņemtu
+          - ieņemtu
+      - id: past
+        values:
+          - "būtu **ieņēmis**"
+          - "būtu **ieņēmuši**"
+          - "būtu **ieņēmusi**"
+          - "būtu **ieņēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāieņem
+      - id: past
+        values:
+          - bija jāieņem
+      - id: future
+        values:
+          - būs jāieņem
+      - id: reported
+        values:
+          - esot jāieņem
+      - id: conditional
+        values:
+          - būtu jāieņem
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ieņemošs
+          - ieņemoši
+          - ieņemoša
+          - ieņemošas
+      - id: partly declinable
+        values:
+          - ieņemdams
+          - ieņemdami
+          - ieņemdama
+          - ieņemdamas
+      - id: indeclinable -ot
+        values:
+          - ieņemot
+          - ieņemot
+          - ieņemot
+          - ieņemot
+      - id: indeclinable -am
+        values:
+          - ieņemam
+          - ieņemam
+          - ieņemam
+          - ieņemam
+      - id: past active
+        values:
+          - "**ieņēmis**"
+          - "**ieņēmuši**"
+          - "**ieņēmusi**"
+          - "**ieņēmušas**"
+      - id: present passive
+        values:
+          - ieņemams
+          - ieņemami
+          - ieņemama
+          - ieņemamas
+      - id: past passive
+        values:
+          - ieņemts
+          - ieņemti
+          - ieņemta
+          - ieņemtas

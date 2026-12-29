@@ -1,0 +1,244 @@
+entry: izkauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izkaujos**"
+          - "**izkāvos**"
+          - izkaušos
+      - id: second person singular
+        values:
+          - "**izkaujies**"
+          - "**izkāvies**"
+          - izkausies
+      - id: third person singular
+        values:
+          - "**izkaujas**"
+          - "**izkāvās**"
+          - izkausies
+      - id: first person plural
+        values:
+          - "**izkaujamies**"
+          - "**izkāvāmies**"
+          - izkausimies
+      - id: second person plural
+        values:
+          - "**izkaujaties**"
+          - "**izkāvāties**"
+          - "izkausieties, izkausities"
+      - id: third person plural
+        values:
+          - "**izkaujas**"
+          - "**izkāvās**"
+          - izkausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izkāvies**"
+          - "esmu **izkāvusies**"
+          - "biju **izkāvies**"
+          - "biju **izkāvusies**"
+          - "būšu **izkāvies**"
+          - "būšu **izkāvusies**"
+      - id: second person singular
+        values:
+          - "esi **izkāvies**"
+          - "esi **izkāvusies**"
+          - "biji **izkāvies**"
+          - "biji **izkāvusies**"
+          - "būsi **izkāvies**"
+          - "būsi **izkāvusies**"
+      - id: third person singular
+        values:
+          - "ir **izkāvies**"
+          - "ir **izkāvusies**"
+          - "bija **izkāvies**"
+          - "bija **izkāvusies**"
+          - "būs **izkāvies**"
+          - "būs **izkāvusies**"
+      - id: first person plural
+        values:
+          - "esam **izkāvušies**"
+          - "esam **izkāvušās**"
+          - "bijām **izkāvušies**"
+          - "bijām **izkāvušās**"
+          - "būsim **izkāvušies**"
+          - "būsim **izkāvušās**"
+      - id: second person plural
+        values:
+          - "esat **izkāvušies**"
+          - "esat **izkāvušās**"
+          - "bijāt **izkāvušies**"
+          - "bijāt **izkāvušās**"
+          - "būsiet **izkāvušies**, būsit **izkāvušies**"
+          - "būsiet **izkāvušās**, būsit **izkāvušās**"
+      - id: third person plural
+        values:
+          - "ir **izkāvušies**"
+          - "ir **izkāvušās**"
+          - "bija **izkāvušies**"
+          - "bija **izkāvušās**"
+          - "būs **izkāvušies**"
+          - "būs **izkāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izkaujies**"
+      - id: first person plural
+        values:
+          - "izkausimies, **izkaujamies**"
+      - id: second person plural
+        values:
+          - "**izkaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izkaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izkaujoties**"
+          - izkaušoties
+      - id: second person, singular and plural
+        values:
+          - "**izkaujoties**"
+          - izkaušoties
+      - id: third person, singular and plural
+        values:
+          - "**izkaujoties**"
+          - izkaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izkāvies**"
+          - "esot **izkāvušies**"
+          - "esot **izkāvusies**"
+          - "esot **izkāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **izkāvies**"
+          - "būšot **izkāvušies**"
+          - "būšot **izkāvusies**"
+          - "būšot **izkāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izkautos
+          - izkautos
+          - izkautos
+          - izkautos
+      - id: past
+        values:
+          - "būtu **izkāvies**"
+          - "būtu **izkāvušies**"
+          - "būtu **izkāvusies**"
+          - "būtu **izkāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizkaujas**"
+      - id: past
+        values:
+          - "bija **jāizkaujas**"
+      - id: future
+        values:
+          - "būs **jāizkaujas**"
+      - id: reported
+        values:
+          - "esot **jāizkaujas**"
+      - id: conditional
+        values:
+          - "būtu **jāizkaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izkaujošies**"
+          - "**izkaujošies**"
+          - "**izkaujošās**"
+          - "**izkaujošās**"
+      - id: partly declinable
+        values:
+          - izkaudamies
+          - izkaudamies
+          - izkaudamās
+          - izkaudamās
+      - id: indeclinable -ot
+        values:
+          - "**izkaujoties**"
+          - "**izkaujoties**"
+          - "**izkaujoties**"
+          - "**izkaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**izkaujamies**"
+          - "**izkaujamies**"
+          - "**izkaujamies**"
+          - "**izkaujamies**"
+      - id: past active
+        values:
+          - "**izkāvies**"
+          - "**izkāvušies**"
+          - "**izkāvusies**"
+          - "**izkāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

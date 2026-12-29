@@ -1,0 +1,244 @@
+entry: svempt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - svempju
+          - svempu
+          - svempšu
+      - id: second person singular
+        values:
+          - svemp
+          - svempi
+          - svempsi
+      - id: third person singular
+        values:
+          - svempj
+          - svempa
+          - svemps
+      - id: first person plural
+        values:
+          - svempjam
+          - svempām
+          - svempsim
+      - id: second person plural
+        values:
+          - svempjat
+          - svempāt
+          - "svempsiet, svempsit"
+      - id: third person plural
+        values:
+          - svempj
+          - svempa
+          - svemps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu svempis
+          - esmu svempusi
+          - biju svempis
+          - biju svempusi
+          - būšu svempis
+          - būšu svempusi
+      - id: second person singular
+        values:
+          - esi svempis
+          - esi svempusi
+          - biji svempis
+          - biji svempusi
+          - būsi svempis
+          - būsi svempusi
+      - id: third person singular
+        values:
+          - ir svempis
+          - ir svempusi
+          - bija svempis
+          - bija svempusi
+          - būs svempis
+          - būs svempusi
+      - id: first person plural
+        values:
+          - esam svempuši
+          - esam svempušas
+          - bijām svempuši
+          - bijām svempušas
+          - būsim svempuši
+          - būsim svempušas
+      - id: second person plural
+        values:
+          - esat svempuši
+          - esat svempušas
+          - bijāt svempuši
+          - bijāt svempušas
+          - "būsiet svempuši, būsit svempuši"
+          - "būsiet svempušas, būsit svempušas"
+      - id: third person plural
+        values:
+          - ir svempuši
+          - ir svempušas
+          - bija svempuši
+          - bija svempušas
+          - būs svempuši
+          - būs svempušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - svemp
+      - id: first person plural
+        values:
+          - "svempsim, svempjam"
+      - id: second person plural
+        values:
+          - svempiet
+      - id: third person, singular and plural
+        values:
+          - lai svempj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - svempjot
+          - svempšot
+      - id: second person, singular and plural
+        values:
+          - svempjot
+          - svempšot
+      - id: third person, singular and plural
+        values:
+          - svempjot
+          - svempšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot svempis
+          - esot svempuši
+          - esot svempusi
+          - esot svempušas
+      - id: perfect future
+        values:
+          - būšot svempis
+          - būšot svempuši
+          - būšot svempusi
+          - būšot svempušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - svemptu
+          - svemptu
+          - svemptu
+          - svemptu
+      - id: past
+        values:
+          - būtu svempis
+          - būtu svempuši
+          - būtu svempusi
+          - būtu svempušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsvempj
+      - id: past
+        values:
+          - bija jāsvempj
+      - id: future
+        values:
+          - būs jāsvempj
+      - id: reported
+        values:
+          - esot jāsvempj
+      - id: conditional
+        values:
+          - būtu jāsvempj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - svempjošs
+          - svempjoši
+          - svempjoša
+          - svempjošas
+      - id: partly declinable
+        values:
+          - svempdams
+          - svempdami
+          - svempdama
+          - svempdamas
+      - id: indeclinable -ot
+        values:
+          - svempjot
+          - svempjot
+          - svempjot
+          - svempjot
+      - id: indeclinable -am
+        values:
+          - svempjam
+          - svempjam
+          - svempjam
+          - svempjam
+      - id: past active
+        values:
+          - svempis
+          - svempuši
+          - svempusi
+          - svempušas
+      - id: present passive
+        values:
+          - svempjams
+          - svempjami
+          - svempjama
+          - svempjamas
+      - id: past passive
+        values:
+          - svempts
+          - svempti
+          - svempta
+          - svemptas

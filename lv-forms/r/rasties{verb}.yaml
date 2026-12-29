@@ -1,0 +1,244 @@
+entry: rasties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**rodos**"
+          - "**rados**"
+          - "**radīšos**"
+      - id: second person singular
+        values:
+          - "**rodies**"
+          - "**radies**"
+          - "**radīsies**"
+      - id: third person singular
+        values:
+          - "**rodas**"
+          - "**radās**"
+          - "**radīsies**"
+      - id: first person plural
+        values:
+          - "**rodamies**"
+          - "**radāmies**"
+          - "**radīsimies**"
+      - id: second person plural
+        values:
+          - "**rodaties**"
+          - "**radāties**"
+          - "**radīsieties**, **radīsities**"
+      - id: third person plural
+        values:
+          - "**rodas**"
+          - "**radās**"
+          - "**radīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **radies**"
+          - "esmu **radusies**"
+          - "biju **radies**"
+          - "biju **radusies**"
+          - "būšu **radies**"
+          - "būšu **radusies**"
+      - id: second person singular
+        values:
+          - "esi **radies**"
+          - "esi **radusies**"
+          - "biji **radies**"
+          - "biji **radusies**"
+          - "būsi **radies**"
+          - "būsi **radusies**"
+      - id: third person singular
+        values:
+          - "ir **radies**"
+          - "ir **radusies**"
+          - "bija **radies**"
+          - "bija **radusies**"
+          - "būs **radies**"
+          - "būs **radusies**"
+      - id: first person plural
+        values:
+          - "esam **radušies**"
+          - "esam **radušās**"
+          - "bijām **radušies**"
+          - "bijām **radušās**"
+          - "būsim **radušies**"
+          - "būsim **radušās**"
+      - id: second person plural
+        values:
+          - "esat **radušies**"
+          - "esat **radušās**"
+          - "bijāt **radušies**"
+          - "bijāt **radušās**"
+          - "būsiet **radušies**, būsit **radušies**"
+          - "būsiet **radušās**, būsit **radušās**"
+      - id: third person plural
+        values:
+          - "ir **radušies**"
+          - "ir **radušās**"
+          - "bija **radušies**"
+          - "bija **radušās**"
+          - "būs **radušies**"
+          - "būs **radušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**rodies**"
+      - id: first person plural
+        values:
+          - "**radīsimies**, **rodamies**"
+      - id: second person plural
+        values:
+          - "**rodieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **rodas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**rodoties**"
+          - "**radīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**rodoties**"
+          - "**radīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**rodoties**"
+          - "**radīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **radies**"
+          - "esot **radušies**"
+          - "esot **radusies**"
+          - "esot **radušās**"
+      - id: perfect future
+        values:
+          - "būšot **radies**"
+          - "būšot **radušies**"
+          - "būšot **radusies**"
+          - "būšot **radušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - rastos
+          - rastos
+          - rastos
+          - rastos
+      - id: past
+        values:
+          - "būtu **radies**"
+          - "būtu **radušies**"
+          - "būtu **radusies**"
+          - "būtu **radušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārodas**"
+      - id: past
+        values:
+          - "bija **jārodas**"
+      - id: future
+        values:
+          - "būs **jārodas**"
+      - id: reported
+        values:
+          - "esot **jārodas**"
+      - id: conditional
+        values:
+          - "būtu **jārodas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**rodošies**"
+          - "**rodošies**"
+          - "**rodošās**"
+          - "**rodošās**"
+      - id: partly declinable
+        values:
+          - "**razdamies**"
+          - "**razdamies**"
+          - "**razdamās**"
+          - "**razdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**rodoties**"
+          - "**rodoties**"
+          - "**rodoties**"
+          - "**rodoties**"
+      - id: indeclinable -am
+        values:
+          - "**rodamies**"
+          - "**rodamies**"
+          - "**rodamies**"
+          - "**rodamies**"
+      - id: past active
+        values:
+          - "**radies**"
+          - "**radušies**"
+          - "**radusies**"
+          - "**radušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

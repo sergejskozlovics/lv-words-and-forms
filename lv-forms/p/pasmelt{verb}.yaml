@@ -1,0 +1,244 @@
+entry: pasmelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pasmeļu**"
+          - "**pasmēlu**"
+          - pasmelšu
+      - id: second person singular
+        values:
+          - pasmel
+          - "**pasmēli**"
+          - pasmelsi
+      - id: third person singular
+        values:
+          - "**pasmeļ**"
+          - "**pasmēla**"
+          - pasmels
+      - id: first person plural
+        values:
+          - "**pasmeļam**"
+          - "**pasmēlām**"
+          - pasmelsim
+      - id: second person plural
+        values:
+          - "**pasmeļat**"
+          - "**pasmēlāt**"
+          - "pasmelsiet, pasmelsit"
+      - id: third person plural
+        values:
+          - "**pasmeļ**"
+          - "**pasmēla**"
+          - pasmels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pasmēlis**"
+          - "esmu **pasmēlusi**"
+          - "biju **pasmēlis**"
+          - "biju **pasmēlusi**"
+          - "būšu **pasmēlis**"
+          - "būšu **pasmēlusi**"
+      - id: second person singular
+        values:
+          - "esi **pasmēlis**"
+          - "esi **pasmēlusi**"
+          - "biji **pasmēlis**"
+          - "biji **pasmēlusi**"
+          - "būsi **pasmēlis**"
+          - "būsi **pasmēlusi**"
+      - id: third person singular
+        values:
+          - "ir **pasmēlis**"
+          - "ir **pasmēlusi**"
+          - "bija **pasmēlis**"
+          - "bija **pasmēlusi**"
+          - "būs **pasmēlis**"
+          - "būs **pasmēlusi**"
+      - id: first person plural
+        values:
+          - "esam **pasmēluši**"
+          - "esam **pasmēlušas**"
+          - "bijām **pasmēluši**"
+          - "bijām **pasmēlušas**"
+          - "būsim **pasmēluši**"
+          - "būsim **pasmēlušas**"
+      - id: second person plural
+        values:
+          - "esat **pasmēluši**"
+          - "esat **pasmēlušas**"
+          - "bijāt **pasmēluši**"
+          - "bijāt **pasmēlušas**"
+          - "būsiet **pasmēluši**, būsit **pasmēluši**"
+          - "būsiet **pasmēlušas**, būsit **pasmēlušas**"
+      - id: third person plural
+        values:
+          - "ir **pasmēluši**"
+          - "ir **pasmēlušas**"
+          - "bija **pasmēluši**"
+          - "bija **pasmēlušas**"
+          - "būs **pasmēluši**"
+          - "būs **pasmēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pasmel
+      - id: first person plural
+        values:
+          - "pasmelsim, **pasmeļam**"
+      - id: second person plural
+        values:
+          - pasmeliet
+      - id: third person, singular and plural
+        values:
+          - "lai **pasmeļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pasmeļot**"
+          - pasmelšot
+      - id: second person, singular and plural
+        values:
+          - "**pasmeļot**"
+          - pasmelšot
+      - id: third person, singular and plural
+        values:
+          - "**pasmeļot**"
+          - pasmelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pasmēlis**"
+          - "esot **pasmēluši**"
+          - "esot **pasmēlusi**"
+          - "esot **pasmēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **pasmēlis**"
+          - "būšot **pasmēluši**"
+          - "būšot **pasmēlusi**"
+          - "būšot **pasmēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasmeltu
+          - pasmeltu
+          - pasmeltu
+          - pasmeltu
+      - id: past
+        values:
+          - "būtu **pasmēlis**"
+          - "būtu **pasmēluši**"
+          - "būtu **pasmēlusi**"
+          - "būtu **pasmēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpasmeļ**"
+      - id: past
+        values:
+          - "bija **jāpasmeļ**"
+      - id: future
+        values:
+          - "būs **jāpasmeļ**"
+      - id: reported
+        values:
+          - "esot **jāpasmeļ**"
+      - id: conditional
+        values:
+          - "būtu **jāpasmeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pasmeļošs**"
+          - "**pasmeļoši**"
+          - "**pasmeļoša**"
+          - "**pasmeļošas**"
+      - id: partly declinable
+        values:
+          - pasmeldams
+          - pasmeldami
+          - pasmeldama
+          - pasmeldamas
+      - id: indeclinable -ot
+        values:
+          - "**pasmeļot**"
+          - "**pasmeļot**"
+          - "**pasmeļot**"
+          - "**pasmeļot**"
+      - id: indeclinable -am
+        values:
+          - "**pasmeļam**"
+          - "**pasmeļam**"
+          - "**pasmeļam**"
+          - "**pasmeļam**"
+      - id: past active
+        values:
+          - "**pasmēlis**"
+          - "**pasmēluši**"
+          - "**pasmēlusi**"
+          - "**pasmēlušas**"
+      - id: present passive
+        values:
+          - "**pasmeļams**"
+          - "**pasmeļami**"
+          - "**pasmeļama**"
+          - "**pasmeļamas**"
+      - id: past passive
+        values:
+          - pasmelts
+          - pasmelti
+          - pasmelta
+          - pasmeltas

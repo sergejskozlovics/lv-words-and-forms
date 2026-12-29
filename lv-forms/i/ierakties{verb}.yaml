@@ -1,0 +1,244 @@
+entry: ierakties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ierokos**"
+          - ierakos
+          - ierakšos
+      - id: second person singular
+        values:
+          - "**ierocies**"
+          - ierakies
+          - ieraksies
+      - id: third person singular
+        values:
+          - "**ierokas**"
+          - ierakās
+          - ieraksies
+      - id: first person plural
+        values:
+          - "**ierokamies**"
+          - ierakāmies
+          - ieraksimies
+      - id: second person plural
+        values:
+          - "**ierokaties**"
+          - ierakāties
+          - "ieraksieties, ieraksities"
+      - id: third person plural
+        values:
+          - "**ierokas**"
+          - ierakās
+          - ieraksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieracies**"
+          - esmu ierakusies
+          - "biju **ieracies**"
+          - biju ierakusies
+          - "būšu **ieracies**"
+          - būšu ierakusies
+      - id: second person singular
+        values:
+          - "esi **ieracies**"
+          - esi ierakusies
+          - "biji **ieracies**"
+          - biji ierakusies
+          - "būsi **ieracies**"
+          - būsi ierakusies
+      - id: third person singular
+        values:
+          - "ir **ieracies**"
+          - ir ierakusies
+          - "bija **ieracies**"
+          - bija ierakusies
+          - "būs **ieracies**"
+          - būs ierakusies
+      - id: first person plural
+        values:
+          - esam ierakušies
+          - esam ierakušās
+          - bijām ierakušies
+          - bijām ierakušās
+          - būsim ierakušies
+          - būsim ierakušās
+      - id: second person plural
+        values:
+          - esat ierakušies
+          - esat ierakušās
+          - bijāt ierakušies
+          - bijāt ierakušās
+          - "būsiet ierakušies, būsit ierakušies"
+          - "būsiet ierakušās, būsit ierakušās"
+      - id: third person plural
+        values:
+          - ir ierakušies
+          - ir ierakušās
+          - bija ierakušies
+          - bija ierakušās
+          - būs ierakušies
+          - būs ierakušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ierocies**"
+      - id: first person plural
+        values:
+          - "ieraksimies, **ierokamies**"
+      - id: second person plural
+        values:
+          - "**ierocieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ierokas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ierokoties**"
+          - ierakšoties
+      - id: second person, singular and plural
+        values:
+          - "**ierokoties**"
+          - ierakšoties
+      - id: third person, singular and plural
+        values:
+          - "**ierokoties**"
+          - ierakšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieracies**"
+          - esot ierakušies
+          - esot ierakusies
+          - esot ierakušās
+      - id: perfect future
+        values:
+          - "būšot **ieracies**"
+          - būšot ierakušies
+          - būšot ierakusies
+          - būšot ierakušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieraktos
+          - ieraktos
+          - ieraktos
+          - ieraktos
+      - id: past
+        values:
+          - "būtu **ieracies**"
+          - būtu ierakušies
+          - būtu ierakusies
+          - būtu ierakušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāierokas**"
+      - id: past
+        values:
+          - "bija **jāierokas**"
+      - id: future
+        values:
+          - "būs **jāierokas**"
+      - id: reported
+        values:
+          - "esot **jāierokas**"
+      - id: conditional
+        values:
+          - "būtu **jāierokas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ierokošies**"
+          - "**ierokošies**"
+          - "**ierokošās**"
+          - "**ierokošās**"
+      - id: partly declinable
+        values:
+          - ierakdamies
+          - ierakdamies
+          - ierakdamās
+          - ierakdamās
+      - id: indeclinable -ot
+        values:
+          - "**ierokoties**"
+          - "**ierokoties**"
+          - "**ierokoties**"
+          - "**ierokoties**"
+      - id: indeclinable -am
+        values:
+          - "**ierokamies**"
+          - "**ierokamies**"
+          - "**ierokamies**"
+          - "**ierokamies**"
+      - id: past active
+        values:
+          - "**ieracies**"
+          - ierakušies
+          - ierakusies
+          - ierakušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

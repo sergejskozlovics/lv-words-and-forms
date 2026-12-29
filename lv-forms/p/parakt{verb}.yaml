@@ -1,0 +1,244 @@
+entry: parakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paroku**"
+          - paraku
+          - parakšu
+      - id: second person singular
+        values:
+          - "**paroc**"
+          - paraki
+          - paraksi
+      - id: third person singular
+        values:
+          - "**parok**"
+          - paraka
+          - paraks
+      - id: first person plural
+        values:
+          - "**parokam**"
+          - parakām
+          - paraksim
+      - id: second person plural
+        values:
+          - "**parokat**"
+          - parakāt
+          - "paraksiet, paraksit"
+      - id: third person plural
+        values:
+          - "**parok**"
+          - paraka
+          - paraks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paracis**"
+          - esmu parakusi
+          - "biju **paracis**"
+          - biju parakusi
+          - "būšu **paracis**"
+          - būšu parakusi
+      - id: second person singular
+        values:
+          - "esi **paracis**"
+          - esi parakusi
+          - "biji **paracis**"
+          - biji parakusi
+          - "būsi **paracis**"
+          - būsi parakusi
+      - id: third person singular
+        values:
+          - "ir **paracis**"
+          - ir parakusi
+          - "bija **paracis**"
+          - bija parakusi
+          - "būs **paracis**"
+          - būs parakusi
+      - id: first person plural
+        values:
+          - esam parakuši
+          - esam parakušas
+          - bijām parakuši
+          - bijām parakušas
+          - būsim parakuši
+          - būsim parakušas
+      - id: second person plural
+        values:
+          - esat parakuši
+          - esat parakušas
+          - bijāt parakuši
+          - bijāt parakušas
+          - "būsiet parakuši, būsit parakuši"
+          - "būsiet parakušas, būsit parakušas"
+      - id: third person plural
+        values:
+          - ir parakuši
+          - ir parakušas
+          - bija parakuši
+          - bija parakušas
+          - būs parakuši
+          - būs parakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paroc**"
+      - id: first person plural
+        values:
+          - paraksim
+      - id: second person plural
+        values:
+          - "**parociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **parok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**parokot**"
+          - parakšot
+      - id: second person, singular and plural
+        values:
+          - "**parokot**"
+          - parakšot
+      - id: third person, singular and plural
+        values:
+          - "**parokot**"
+          - parakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paracis**"
+          - esot parakuši
+          - esot parakusi
+          - esot parakušas
+      - id: perfect future
+        values:
+          - "būšot **paracis**"
+          - būšot parakuši
+          - būšot parakusi
+          - būšot parakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paraktu
+          - paraktu
+          - paraktu
+          - paraktu
+      - id: past
+        values:
+          - "būtu **paracis**"
+          - būtu parakuši
+          - būtu parakusi
+          - būtu parakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāparok**"
+      - id: past
+        values:
+          - "bija **jāparok**"
+      - id: future
+        values:
+          - "būs **jāparok**"
+      - id: reported
+        values:
+          - "esot **jāparok**"
+      - id: conditional
+        values:
+          - "būtu **jāparok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**parokošs**"
+          - "**parokoši**"
+          - "**parokoša**"
+          - "**parokošas**"
+      - id: partly declinable
+        values:
+          - parakdams
+          - parakdami
+          - parakdama
+          - parakdamas
+      - id: indeclinable -ot
+        values:
+          - "**parokot**"
+          - "**parokot**"
+          - "**parokot**"
+          - "**parokot**"
+      - id: indeclinable -am
+        values:
+          - "**parokam**"
+          - "**parokam**"
+          - "**parokam**"
+          - "**parokam**"
+      - id: past active
+        values:
+          - "**paracis**"
+          - parakuši
+          - parakusi
+          - parakušas
+      - id: present passive
+        values:
+          - "**parokams**"
+          - "**parokami**"
+          - "**parokama**"
+          - "**parokamas**"
+      - id: past passive
+        values:
+          - parakts
+          - parakti
+          - parakta
+          - paraktas

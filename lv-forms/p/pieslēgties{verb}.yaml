@@ -1,0 +1,244 @@
+entry: pieslēgties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieslēdzos**"
+          - "**pieslēdzos**"
+          - pieslēgšos
+      - id: second person singular
+        values:
+          - "**pieslēdzies**"
+          - "**pieslēdzies**"
+          - pieslēgsies
+      - id: third person singular
+        values:
+          - "**pieslēdzas**"
+          - "**pieslēdzās**"
+          - pieslēgsies
+      - id: first person plural
+        values:
+          - "**pieslēdzamies**"
+          - "**pieslēdzāmies**"
+          - pieslēgsimies
+      - id: second person plural
+        values:
+          - "**pieslēdzaties**"
+          - "**pieslēdzāties**"
+          - "pieslēgsieties, pieslēgsities"
+      - id: third person plural
+        values:
+          - "**pieslēdzas**"
+          - "**pieslēdzās**"
+          - pieslēgsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pieslēdzies**"
+          - esmu pieslēgusies
+          - "biju **pieslēdzies**"
+          - biju pieslēgusies
+          - "būšu **pieslēdzies**"
+          - būšu pieslēgusies
+      - id: second person singular
+        values:
+          - "esi **pieslēdzies**"
+          - esi pieslēgusies
+          - "biji **pieslēdzies**"
+          - biji pieslēgusies
+          - "būsi **pieslēdzies**"
+          - būsi pieslēgusies
+      - id: third person singular
+        values:
+          - "ir **pieslēdzies**"
+          - ir pieslēgusies
+          - "bija **pieslēdzies**"
+          - bija pieslēgusies
+          - "būs **pieslēdzies**"
+          - būs pieslēgusies
+      - id: first person plural
+        values:
+          - esam pieslēgušies
+          - esam pieslēgušās
+          - bijām pieslēgušies
+          - bijām pieslēgušās
+          - būsim pieslēgušies
+          - būsim pieslēgušās
+      - id: second person plural
+        values:
+          - esat pieslēgušies
+          - esat pieslēgušās
+          - bijāt pieslēgušies
+          - bijāt pieslēgušās
+          - "būsiet pieslēgušies, būsit pieslēgušies"
+          - "būsiet pieslēgušās, būsit pieslēgušās"
+      - id: third person plural
+        values:
+          - ir pieslēgušies
+          - ir pieslēgušās
+          - bija pieslēgušies
+          - bija pieslēgušās
+          - būs pieslēgušies
+          - būs pieslēgušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pieslēdzies**"
+      - id: first person plural
+        values:
+          - pieslēgsimies
+      - id: second person plural
+        values:
+          - "**pieslēdzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pieslēdzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieslēdzoties**"
+          - pieslēgšoties
+      - id: second person, singular and plural
+        values:
+          - "**pieslēdzoties**"
+          - pieslēgšoties
+      - id: third person, singular and plural
+        values:
+          - "**pieslēdzoties**"
+          - pieslēgšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pieslēdzies**"
+          - esot pieslēgušies
+          - esot pieslēgusies
+          - esot pieslēgušās
+      - id: perfect future
+        values:
+          - "būšot **pieslēdzies**"
+          - būšot pieslēgušies
+          - būšot pieslēgusies
+          - būšot pieslēgušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieslēgtos
+          - pieslēgtos
+          - pieslēgtos
+          - pieslēgtos
+      - id: past
+        values:
+          - "būtu **pieslēdzies**"
+          - būtu pieslēgušies
+          - būtu pieslēgusies
+          - būtu pieslēgušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpieslēdzas**"
+      - id: past
+        values:
+          - "bija **jāpieslēdzas**"
+      - id: future
+        values:
+          - "būs **jāpieslēdzas**"
+      - id: reported
+        values:
+          - "esot **jāpieslēdzas**"
+      - id: conditional
+        values:
+          - "būtu **jāpieslēdzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieslēdzošies**"
+          - "**pieslēdzošies**"
+          - "**pieslēdzošās**"
+          - "**pieslēdzošās**"
+      - id: partly declinable
+        values:
+          - pieslēgdamies
+          - pieslēgdamies
+          - pieslēgdamās
+          - pieslēgdamās
+      - id: indeclinable -ot
+        values:
+          - "**pieslēdzoties**"
+          - "**pieslēdzoties**"
+          - "**pieslēdzoties**"
+          - "**pieslēdzoties**"
+      - id: indeclinable -am
+        values:
+          - "**pieslēdzamies**"
+          - "**pieslēdzamies**"
+          - "**pieslēdzamies**"
+          - "**pieslēdzamies**"
+      - id: past active
+        values:
+          - "**pieslēdzies**"
+          - pieslēgušies
+          - pieslēgusies
+          - pieslēgušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

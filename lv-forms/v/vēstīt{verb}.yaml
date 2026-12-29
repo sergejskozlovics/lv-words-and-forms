@@ -1,0 +1,364 @@
+entry: vēstīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vēstu
+          - vēstīju
+          - vēstīšu
+      - id: second person singular
+        values:
+          - vēsti
+          - vēstīji
+          - vēstīsi
+      - id: third person singular
+        values:
+          - vēsta
+          - vēstīja
+          - vēstīs
+      - id: first person plural
+        values:
+          - vēstām
+          - vēstījām
+          - vēstīsim
+      - id: second person plural
+        values:
+          - vēstāt
+          - vēstījāt
+          - "vēstīsiet, vēstīsit"
+      - id: third person plural
+        values:
+          - vēsta
+          - vēstīja
+          - vēstīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vēstīju
+          - vēstīju
+          - vēstīšu
+      - id: second person singular
+        values:
+          - vēstī
+          - vēstīji
+          - vēstīsi
+      - id: third person singular
+        values:
+          - vēstī
+          - vēstīja
+          - vēstīs
+      - id: first person plural
+        values:
+          - vēstījam
+          - vēstījām
+          - vēstīsim
+      - id: second person plural
+        values:
+          - vēstījat
+          - vēstījāt
+          - "vēstīsiet, vēstīsit"
+      - id: third person plural
+        values:
+          - vēstī
+          - vēstīja
+          - vēstīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu vēstījis
+          - esmu vēstījusi
+          - biju vēstījis
+          - biju vēstījusi
+          - būšu vēstījis
+          - būšu vēstījusi
+      - id: second person singular
+        values:
+          - esi vēstījis
+          - esi vēstījusi
+          - biji vēstījis
+          - biji vēstījusi
+          - būsi vēstījis
+          - būsi vēstījusi
+      - id: third person singular
+        values:
+          - ir vēstījis
+          - ir vēstījusi
+          - bija vēstījis
+          - bija vēstījusi
+          - būs vēstījis
+          - būs vēstījusi
+      - id: first person plural
+        values:
+          - esam vēstījuši
+          - esam vēstījušas
+          - bijām vēstījuši
+          - bijām vēstījušas
+          - būsim vēstījuši
+          - būsim vēstījušas
+      - id: second person plural
+        values:
+          - esat vēstījuši
+          - esat vēstījušas
+          - bijāt vēstījuši
+          - bijāt vēstījušas
+          - "būsiet vēstījuši, būsit vēstījuši"
+          - "būsiet vēstījušas, būsit vēstījušas"
+      - id: third person plural
+        values:
+          - ir vēstījuši
+          - ir vēstījušas
+          - bija vēstījuši
+          - bija vēstījušas
+          - būs vēstījuši
+          - būs vēstījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - vēsti
+          - vēstī
+      - id: first person plural
+        values:
+          - vēstīsim
+          - vēstīsim
+      - id: second person plural
+        values:
+          - vēstiet
+          - vēstījiet
+      - id: third person, singular and plural
+        values:
+          - lai vēsta
+          - lai vēstī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vēstot
+          - vēstīšot
+      - id: second person, singular and plural
+        values:
+          - vēstot
+          - vēstīšot
+      - id: third person, singular and plural
+        values:
+          - vēstot
+          - vēstīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vēstījot
+          - vēstīšot
+      - id: second person, singular and plural
+        values:
+          - vēstījot
+          - vēstīšot
+      - id: third person, singular and plural
+        values:
+          - vēstījot
+          - vēstīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot vēstījis
+          - esot vēstījuši
+          - esot vēstījusi
+          - esot vēstījušas
+      - id: perfect future
+        values:
+          - būšot vēstījis
+          - būšot vēstījuši
+          - būšot vēstījusi
+          - būšot vēstījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vēstītu
+          - vēstītu
+          - vēstītu
+          - vēstītu
+      - id: past
+        values:
+          - būtu vēstījis
+          - būtu vēstījuši
+          - būtu vēstījusi
+          - būtu vēstījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāvēsta
+          - jāvēstī
+      - id: past
+        values:
+          - bija jāvēsta
+          - bija jāvēstī
+      - id: future
+        values:
+          - būs jāvēsta
+          - būs jāvēstī
+      - id: reported
+        values:
+          - esot jāvēsta
+          - esot jāvēstī
+      - id: conditional
+        values:
+          - būtu jāvēsta
+          - būtu jāvēstī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vēstošs
+          - vēstoši
+          - vēstoša
+          - vēstošas
+      - id: partly declinable
+        values:
+          - vēstīdams
+          - vēstīdami
+          - vēstīdama
+          - vēstīdamas
+      - id: indeclinable -ot
+        values:
+          - vēstot
+          - vēstot
+          - vēstot
+          - vēstot
+      - id: indeclinable -am
+        values:
+          - vēstām
+          - vēstām
+          - vēstām
+          - vēstām
+      - id: past active
+        values:
+          - vēstījis
+          - vēstījuši
+          - vēstījusi
+          - vēstījušas
+      - id: present passive
+        values:
+          - vēstāms
+          - vēstāmi
+          - vēstāma
+          - vēstāmas
+      - id: past passive
+        values:
+          - vēstīts
+          - vēstīti
+          - vēstīta
+          - vēstītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vēstījošs
+          - vēstījoši
+          - vēstījoša
+          - vēstījošas
+      - id: partly declinable
+        values:
+          - vēstīdams
+          - vēstīdami
+          - vēstīdama
+          - vēstīdamas
+      - id: indeclinable -ot
+        values:
+          - vēstījot
+          - vēstījot
+          - vēstījot
+          - vēstījot
+      - id: indeclinable -am
+        values:
+          - vēstījam
+          - vēstījam
+          - vēstījam
+          - vēstījam
+      - id: past active
+        values:
+          - vēstījis
+          - vēstījuši
+          - vēstījusi
+          - vēstījušas
+      - id: present passive
+        values:
+          - vēstījams
+          - vēstījami
+          - vēstījama
+          - vēstījamas
+      - id: past passive
+        values:
+          - vēstīts
+          - vēstīti
+          - vēstīta
+          - vēstītas

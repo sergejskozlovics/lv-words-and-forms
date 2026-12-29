@@ -1,0 +1,244 @@
+entry: pierakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieroku**"
+          - pieraku
+          - pierakšu
+      - id: second person singular
+        values:
+          - "**pieroc**"
+          - pieraki
+          - pieraksi
+      - id: third person singular
+        values:
+          - "**pierok**"
+          - pieraka
+          - pieraks
+      - id: first person plural
+        values:
+          - "**pierokam**"
+          - pierakām
+          - pieraksim
+      - id: second person plural
+        values:
+          - "**pierokat**"
+          - pierakāt
+          - "pieraksiet, pieraksit"
+      - id: third person plural
+        values:
+          - "**pierok**"
+          - pieraka
+          - pieraks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pieracis**"
+          - esmu pierakusi
+          - "biju **pieracis**"
+          - biju pierakusi
+          - "būšu **pieracis**"
+          - būšu pierakusi
+      - id: second person singular
+        values:
+          - "esi **pieracis**"
+          - esi pierakusi
+          - "biji **pieracis**"
+          - biji pierakusi
+          - "būsi **pieracis**"
+          - būsi pierakusi
+      - id: third person singular
+        values:
+          - "ir **pieracis**"
+          - ir pierakusi
+          - "bija **pieracis**"
+          - bija pierakusi
+          - "būs **pieracis**"
+          - būs pierakusi
+      - id: first person plural
+        values:
+          - esam pierakuši
+          - esam pierakušas
+          - bijām pierakuši
+          - bijām pierakušas
+          - būsim pierakuši
+          - būsim pierakušas
+      - id: second person plural
+        values:
+          - esat pierakuši
+          - esat pierakušas
+          - bijāt pierakuši
+          - bijāt pierakušas
+          - "būsiet pierakuši, būsit pierakuši"
+          - "būsiet pierakušas, būsit pierakušas"
+      - id: third person plural
+        values:
+          - ir pierakuši
+          - ir pierakušas
+          - bija pierakuši
+          - bija pierakušas
+          - būs pierakuši
+          - būs pierakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pieroc**"
+      - id: first person plural
+        values:
+          - pieraksim
+      - id: second person plural
+        values:
+          - "**pierociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pierok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pierokot**"
+          - pierakšot
+      - id: second person, singular and plural
+        values:
+          - "**pierokot**"
+          - pierakšot
+      - id: third person, singular and plural
+        values:
+          - "**pierokot**"
+          - pierakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pieracis**"
+          - esot pierakuši
+          - esot pierakusi
+          - esot pierakušas
+      - id: perfect future
+        values:
+          - "būšot **pieracis**"
+          - būšot pierakuši
+          - būšot pierakusi
+          - būšot pierakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieraktu
+          - pieraktu
+          - pieraktu
+          - pieraktu
+      - id: past
+        values:
+          - "būtu **pieracis**"
+          - būtu pierakuši
+          - būtu pierakusi
+          - būtu pierakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpierok**"
+      - id: past
+        values:
+          - "bija **jāpierok**"
+      - id: future
+        values:
+          - "būs **jāpierok**"
+      - id: reported
+        values:
+          - "esot **jāpierok**"
+      - id: conditional
+        values:
+          - "būtu **jāpierok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pierokošs**"
+          - "**pierokoši**"
+          - "**pierokoša**"
+          - "**pierokošas**"
+      - id: partly declinable
+        values:
+          - pierakdams
+          - pierakdami
+          - pierakdama
+          - pierakdamas
+      - id: indeclinable -ot
+        values:
+          - "**pierokot**"
+          - "**pierokot**"
+          - "**pierokot**"
+          - "**pierokot**"
+      - id: indeclinable -am
+        values:
+          - "**pierokam**"
+          - "**pierokam**"
+          - "**pierokam**"
+          - "**pierokam**"
+      - id: past active
+        values:
+          - "**pieracis**"
+          - pierakuši
+          - pierakusi
+          - pierakušas
+      - id: present passive
+        values:
+          - "**pierokams**"
+          - "**pierokami**"
+          - "**pierokama**"
+          - "**pierokamas**"
+      - id: past passive
+        values:
+          - pierakts
+          - pierakti
+          - pierakta
+          - pieraktas

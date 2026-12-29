@@ -1,0 +1,245 @@
+entry: sust
+part-of-speech: verb
+conjugation: 1
+variant: sūt
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sūtu**"
+          - "**sutu**"
+          - "**sutīšu**"
+      - id: second person singular
+        values:
+          - "**sūti**"
+          - "**suti**"
+          - "**sutīsi**"
+      - id: third person singular
+        values:
+          - "**sūt**"
+          - "**suta**"
+          - "**sutīs**"
+      - id: first person plural
+        values:
+          - "**sūtam**"
+          - "**sutām**"
+          - "**sutīsim**"
+      - id: second person plural
+        values:
+          - "**sūtat**"
+          - "**sutāt**"
+          - "**sutīsiet**, **sutīsit**"
+      - id: third person plural
+        values:
+          - "**sūt**"
+          - "**suta**"
+          - "**sutīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sutis**"
+          - "esmu **sutusi**"
+          - "biju **sutis**"
+          - "biju **sutusi**"
+          - "būšu **sutis**"
+          - "būšu **sutusi**"
+      - id: second person singular
+        values:
+          - "esi **sutis**"
+          - "esi **sutusi**"
+          - "biji **sutis**"
+          - "biji **sutusi**"
+          - "būsi **sutis**"
+          - "būsi **sutusi**"
+      - id: third person singular
+        values:
+          - "ir **sutis**"
+          - "ir **sutusi**"
+          - "bija **sutis**"
+          - "bija **sutusi**"
+          - "būs **sutis**"
+          - "būs **sutusi**"
+      - id: first person plural
+        values:
+          - "esam **sutuši**"
+          - "esam **sutušas**"
+          - "bijām **sutuši**"
+          - "bijām **sutušas**"
+          - "būsim **sutuši**"
+          - "būsim **sutušas**"
+      - id: second person plural
+        values:
+          - "esat **sutuši**"
+          - "esat **sutušas**"
+          - "bijāt **sutuši**"
+          - "bijāt **sutušas**"
+          - "būsiet **sutuši**, būsit **sutuši**"
+          - "būsiet **sutušas**, būsit **sutušas**"
+      - id: third person plural
+        values:
+          - "ir **sutuši**"
+          - "ir **sutušas**"
+          - "bija **sutuši**"
+          - "bija **sutušas**"
+          - "būs **sutuši**"
+          - "būs **sutušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sūti**"
+      - id: first person plural
+        values:
+          - "**sutīsim**, **sūtam**"
+      - id: second person plural
+        values:
+          - "**sūtiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sūt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sūtot**"
+          - "**sutīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sūtot**"
+          - "**sutīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sūtot**"
+          - "**sutīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sutis**"
+          - "esot **sutuši**"
+          - "esot **sutusi**"
+          - "esot **sutušas**"
+      - id: perfect future
+        values:
+          - "būšot **sutis**"
+          - "būšot **sutuši**"
+          - "būšot **sutusi**"
+          - "būšot **sutušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sustu
+          - sustu
+          - sustu
+          - sustu
+      - id: past
+        values:
+          - "būtu **sutis**"
+          - "būtu **sutuši**"
+          - "būtu **sutusi**"
+          - "būtu **sutušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsūt**"
+      - id: past
+        values:
+          - "bija **jāsūt**"
+      - id: future
+        values:
+          - "būs **jāsūt**"
+      - id: reported
+        values:
+          - "esot **jāsūt**"
+      - id: conditional
+        values:
+          - "būtu **jāsūt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sūtošs**"
+          - "**sūtoši**"
+          - "**sūtoša**"
+          - "**sūtošas**"
+      - id: partly declinable
+        values:
+          - "**suzdams**"
+          - "**suzdami**"
+          - "**suzdama**"
+          - "**suzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sūtot**"
+          - "**sūtot**"
+          - "**sūtot**"
+          - "**sūtot**"
+      - id: indeclinable -am
+        values:
+          - "**sūtam**"
+          - "**sūtam**"
+          - "**sūtam**"
+          - "**sūtam**"
+      - id: past active
+        values:
+          - "**sutis**"
+          - "**sutuši**"
+          - "**sutusi**"
+          - "**sutušas**"
+      - id: present passive
+        values:
+          - "**sūtams**"
+          - "**sūtami**"
+          - "**sūtama**"
+          - "**sūtamas**"
+      - id: past passive
+        values:
+          - susts
+          - susti
+          - susta
+          - sustas

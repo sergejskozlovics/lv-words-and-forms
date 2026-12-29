@@ -1,0 +1,244 @@
+entry: rieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**rejos**"
+          - "**rējos**"
+          - riešos
+      - id: second person singular
+        values:
+          - "**rejies**"
+          - "**rējies**"
+          - riesies
+      - id: third person singular
+        values:
+          - "**rejas**"
+          - "**rējās**"
+          - riesies
+      - id: first person plural
+        values:
+          - "**rejamies**"
+          - "**rējāmies**"
+          - riesimies
+      - id: second person plural
+        values:
+          - "**rejaties**"
+          - "**rējāties**"
+          - "riesieties, riesities"
+      - id: third person plural
+        values:
+          - "**rejas**"
+          - "**rējās**"
+          - riesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **rējies**"
+          - "esmu **rējusies**"
+          - "biju **rējies**"
+          - "biju **rējusies**"
+          - "būšu **rējies**"
+          - "būšu **rējusies**"
+      - id: second person singular
+        values:
+          - "esi **rējies**"
+          - "esi **rējusies**"
+          - "biji **rējies**"
+          - "biji **rējusies**"
+          - "būsi **rējies**"
+          - "būsi **rējusies**"
+      - id: third person singular
+        values:
+          - "ir **rējies**"
+          - "ir **rējusies**"
+          - "bija **rējies**"
+          - "bija **rējusies**"
+          - "būs **rējies**"
+          - "būs **rējusies**"
+      - id: first person plural
+        values:
+          - "esam **rējušies**"
+          - "esam **rējušās**"
+          - "bijām **rējušies**"
+          - "bijām **rējušās**"
+          - "būsim **rējušies**"
+          - "būsim **rējušās**"
+      - id: second person plural
+        values:
+          - "esat **rējušies**"
+          - "esat **rējušās**"
+          - "bijāt **rējušies**"
+          - "bijāt **rējušās**"
+          - "būsiet **rējušies**, būsit **rējušies**"
+          - "būsiet **rējušās**, būsit **rējušās**"
+      - id: third person plural
+        values:
+          - "ir **rējušies**"
+          - "ir **rējušās**"
+          - "bija **rējušies**"
+          - "bija **rējušās**"
+          - "būs **rējušies**"
+          - "būs **rējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**rejies**"
+      - id: first person plural
+        values:
+          - riesimies
+      - id: second person plural
+        values:
+          - "**rejieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **rejas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**rejoties**"
+          - riešoties
+      - id: second person, singular and plural
+        values:
+          - "**rejoties**"
+          - riešoties
+      - id: third person, singular and plural
+        values:
+          - "**rejoties**"
+          - riešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **rējies**"
+          - "esot **rējušies**"
+          - "esot **rējusies**"
+          - "esot **rējušās**"
+      - id: perfect future
+        values:
+          - "būšot **rējies**"
+          - "būšot **rējušies**"
+          - "būšot **rējusies**"
+          - "būšot **rējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - rietos
+          - rietos
+          - rietos
+          - rietos
+      - id: past
+        values:
+          - "būtu **rējies**"
+          - "būtu **rējušies**"
+          - "būtu **rējusies**"
+          - "būtu **rējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārejas**"
+      - id: past
+        values:
+          - "bija **jārejas**"
+      - id: future
+        values:
+          - "būs **jārejas**"
+      - id: reported
+        values:
+          - "esot **jārejas**"
+      - id: conditional
+        values:
+          - "būtu **jārejas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**rejošies**"
+          - "**rejošies**"
+          - "**rejošās**"
+          - "**rejošās**"
+      - id: partly declinable
+        values:
+          - riedamies
+          - riedamies
+          - riedamās
+          - riedamās
+      - id: indeclinable -ot
+        values:
+          - "**rejoties**"
+          - "**rejoties**"
+          - "**rejoties**"
+          - "**rejoties**"
+      - id: indeclinable -am
+        values:
+          - "**rejamies**"
+          - "**rejamies**"
+          - "**rejamies**"
+          - "**rejamies**"
+      - id: past active
+        values:
+          - "**rējies**"
+          - "**rējušies**"
+          - "**rējusies**"
+          - "**rējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

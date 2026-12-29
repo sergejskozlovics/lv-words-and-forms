@@ -1,0 +1,244 @@
+entry: atļauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atļaujos**"
+          - "**atļāvos**"
+          - atļaušos
+      - id: second person singular
+        values:
+          - "**atļaujies**"
+          - "**atļāvies**"
+          - atļausies
+      - id: third person singular
+        values:
+          - "**atļaujas**"
+          - "**atļāvās**"
+          - atļausies
+      - id: first person plural
+        values:
+          - "**atļaujamies**"
+          - "**atļāvāmies**"
+          - atļausimies
+      - id: second person plural
+        values:
+          - "**atļaujaties**"
+          - "**atļāvāties**"
+          - "atļausieties, atļausities"
+      - id: third person plural
+        values:
+          - "**atļaujas**"
+          - "**atļāvās**"
+          - atļausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atļāvies**"
+          - "esmu **atļāvusies**"
+          - "biju **atļāvies**"
+          - "biju **atļāvusies**"
+          - "būšu **atļāvies**"
+          - "būšu **atļāvusies**"
+      - id: second person singular
+        values:
+          - "esi **atļāvies**"
+          - "esi **atļāvusies**"
+          - "biji **atļāvies**"
+          - "biji **atļāvusies**"
+          - "būsi **atļāvies**"
+          - "būsi **atļāvusies**"
+      - id: third person singular
+        values:
+          - "ir **atļāvies**"
+          - "ir **atļāvusies**"
+          - "bija **atļāvies**"
+          - "bija **atļāvusies**"
+          - "būs **atļāvies**"
+          - "būs **atļāvusies**"
+      - id: first person plural
+        values:
+          - "esam **atļāvušies**"
+          - "esam **atļāvušās**"
+          - "bijām **atļāvušies**"
+          - "bijām **atļāvušās**"
+          - "būsim **atļāvušies**"
+          - "būsim **atļāvušās**"
+      - id: second person plural
+        values:
+          - "esat **atļāvušies**"
+          - "esat **atļāvušās**"
+          - "bijāt **atļāvušies**"
+          - "bijāt **atļāvušās**"
+          - "būsiet **atļāvušies**, būsit **atļāvušies**"
+          - "būsiet **atļāvušās**, būsit **atļāvušās**"
+      - id: third person plural
+        values:
+          - "ir **atļāvušies**"
+          - "ir **atļāvušās**"
+          - "bija **atļāvušies**"
+          - "bija **atļāvušās**"
+          - "būs **atļāvušies**"
+          - "būs **atļāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atļaujies**"
+      - id: first person plural
+        values:
+          - atļausimies
+      - id: second person plural
+        values:
+          - "**atļaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atļaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atļaujoties**"
+          - atļaušoties
+      - id: second person, singular and plural
+        values:
+          - "**atļaujoties**"
+          - atļaušoties
+      - id: third person, singular and plural
+        values:
+          - "**atļaujoties**"
+          - atļaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atļāvies**"
+          - "esot **atļāvušies**"
+          - "esot **atļāvusies**"
+          - "esot **atļāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **atļāvies**"
+          - "būšot **atļāvušies**"
+          - "būšot **atļāvusies**"
+          - "būšot **atļāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atļautos
+          - atļautos
+          - atļautos
+          - atļautos
+      - id: past
+        values:
+          - "būtu **atļāvies**"
+          - "būtu **atļāvušies**"
+          - "būtu **atļāvusies**"
+          - "būtu **atļāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatļaujas**"
+      - id: past
+        values:
+          - "bija **jāatļaujas**"
+      - id: future
+        values:
+          - "būs **jāatļaujas**"
+      - id: reported
+        values:
+          - "esot **jāatļaujas**"
+      - id: conditional
+        values:
+          - "būtu **jāatļaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atļaujošies**"
+          - "**atļaujošies**"
+          - "**atļaujošās**"
+          - "**atļaujošās**"
+      - id: partly declinable
+        values:
+          - atļaudamies
+          - atļaudamies
+          - atļaudamās
+          - atļaudamās
+      - id: indeclinable -ot
+        values:
+          - "**atļaujoties**"
+          - "**atļaujoties**"
+          - "**atļaujoties**"
+          - "**atļaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**atļaujamies**"
+          - "**atļaujamies**"
+          - "**atļaujamies**"
+          - "**atļaujamies**"
+      - id: past active
+        values:
+          - "**atļāvies**"
+          - "**atļāvušies**"
+          - "**atļāvusies**"
+          - "**atļāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

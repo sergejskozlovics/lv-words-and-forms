@@ -1,0 +1,244 @@
+entry: vilkties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**velkos**"
+          - vilkos
+          - vilkšos
+      - id: second person singular
+        values:
+          - "**velcies**"
+          - vilkies
+          - vilksies
+      - id: third person singular
+        values:
+          - "**velkas**"
+          - vilkās
+          - vilksies
+      - id: first person plural
+        values:
+          - "**velkamies**"
+          - vilkāmies
+          - vilksimies
+      - id: second person plural
+        values:
+          - "**velkaties**"
+          - vilkāties
+          - "vilksieties, vilksities"
+      - id: third person plural
+        values:
+          - "**velkas**"
+          - vilkās
+          - vilksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vilcies**"
+          - esmu vilkusies
+          - "biju **vilcies**"
+          - biju vilkusies
+          - "būšu **vilcies**"
+          - būšu vilkusies
+      - id: second person singular
+        values:
+          - "esi **vilcies**"
+          - esi vilkusies
+          - "biji **vilcies**"
+          - biji vilkusies
+          - "būsi **vilcies**"
+          - būsi vilkusies
+      - id: third person singular
+        values:
+          - "ir **vilcies**"
+          - ir vilkusies
+          - "bija **vilcies**"
+          - bija vilkusies
+          - "būs **vilcies**"
+          - būs vilkusies
+      - id: first person plural
+        values:
+          - esam vilkušies
+          - esam vilkušās
+          - bijām vilkušies
+          - bijām vilkušās
+          - būsim vilkušies
+          - būsim vilkušās
+      - id: second person plural
+        values:
+          - esat vilkušies
+          - esat vilkušās
+          - bijāt vilkušies
+          - bijāt vilkušās
+          - "būsiet vilkušies, būsit vilkušies"
+          - "būsiet vilkušās, būsit vilkušās"
+      - id: third person plural
+        values:
+          - ir vilkušies
+          - ir vilkušās
+          - bija vilkušies
+          - bija vilkušās
+          - būs vilkušies
+          - būs vilkušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**velcies**"
+      - id: first person plural
+        values:
+          - "vilksimies, **velkamies**"
+      - id: second person plural
+        values:
+          - "**velcieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **velkas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**velkoties**"
+          - vilkšoties
+      - id: second person, singular and plural
+        values:
+          - "**velkoties**"
+          - vilkšoties
+      - id: third person, singular and plural
+        values:
+          - "**velkoties**"
+          - vilkšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vilcies**"
+          - esot vilkušies
+          - esot vilkusies
+          - esot vilkušās
+      - id: perfect future
+        values:
+          - "būšot **vilcies**"
+          - būšot vilkušies
+          - būšot vilkusies
+          - būšot vilkušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vilktos
+          - vilktos
+          - vilktos
+          - vilktos
+      - id: past
+        values:
+          - "būtu **vilcies**"
+          - būtu vilkušies
+          - būtu vilkusies
+          - būtu vilkušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāvelkas**"
+      - id: past
+        values:
+          - "bija **jāvelkas**"
+      - id: future
+        values:
+          - "būs **jāvelkas**"
+      - id: reported
+        values:
+          - "esot **jāvelkas**"
+      - id: conditional
+        values:
+          - "būtu **jāvelkas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**velkošies**"
+          - "**velkošies**"
+          - "**velkošās**"
+          - "**velkošās**"
+      - id: partly declinable
+        values:
+          - vilkdamies
+          - vilkdamies
+          - vilkdamās
+          - vilkdamās
+      - id: indeclinable -ot
+        values:
+          - "**velkoties**"
+          - "**velkoties**"
+          - "**velkoties**"
+          - "**velkoties**"
+      - id: indeclinable -am
+        values:
+          - "**velkamies**"
+          - "**velkamies**"
+          - "**velkamies**"
+          - "**velkamies**"
+      - id: past active
+        values:
+          - "**vilcies**"
+          - vilkušies
+          - vilkusies
+          - vilkušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

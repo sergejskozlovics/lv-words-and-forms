@@ -1,0 +1,244 @@
+entry: sekties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sokos**, **secos**"
+          - "**secos**"
+          - sekšos
+      - id: second person singular
+        values:
+          - "**secies**, **socies**"
+          - "**secies**"
+          - seksies
+      - id: third person singular
+        values:
+          - "**sokas**, **secas**"
+          - "**secās**"
+          - seksies
+      - id: first person plural
+        values:
+          - "**sokamies**, **secamies**"
+          - "**secāmies**"
+          - seksimies
+      - id: second person plural
+        values:
+          - "**sokaties**, **secaties**"
+          - "**secāties**"
+          - "seksieties, seksities"
+      - id: third person plural
+        values:
+          - "**sokas**, **secas**"
+          - "**secās**"
+          - seksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **secies**"
+          - esmu sekusies
+          - "biju **secies**"
+          - biju sekusies
+          - "būšu **secies**"
+          - būšu sekusies
+      - id: second person singular
+        values:
+          - "esi **secies**"
+          - esi sekusies
+          - "biji **secies**"
+          - biji sekusies
+          - "būsi **secies**"
+          - būsi sekusies
+      - id: third person singular
+        values:
+          - "ir **secies**"
+          - ir sekusies
+          - "bija **secies**"
+          - bija sekusies
+          - "būs **secies**"
+          - būs sekusies
+      - id: first person plural
+        values:
+          - esam sekušies
+          - esam sekušās
+          - bijām sekušies
+          - bijām sekušās
+          - būsim sekušies
+          - būsim sekušās
+      - id: second person plural
+        values:
+          - esat sekušies
+          - esat sekušās
+          - bijāt sekušies
+          - bijāt sekušās
+          - "būsiet sekušies, būsit sekušies"
+          - "būsiet sekušās, būsit sekušās"
+      - id: third person plural
+        values:
+          - ir sekušies
+          - ir sekušās
+          - bija sekušies
+          - bija sekušās
+          - būs sekušies
+          - būs sekušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**secies**, **socies**"
+      - id: first person plural
+        values:
+          - "seksimies, **sokamies**, **secamies**"
+      - id: second person plural
+        values:
+          - "**secieties**, **societies**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sokas**, lai **secas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sokoties**, **secoties**"
+          - sekšoties
+      - id: second person, singular and plural
+        values:
+          - "**sokoties**, **secoties**"
+          - sekšoties
+      - id: third person, singular and plural
+        values:
+          - "**sokoties**, **secoties**"
+          - sekšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **secies**"
+          - esot sekušies
+          - esot sekusies
+          - esot sekušās
+      - id: perfect future
+        values:
+          - "būšot **secies**"
+          - būšot sekušies
+          - būšot sekusies
+          - būšot sekušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sektos
+          - sektos
+          - sektos
+          - sektos
+      - id: past
+        values:
+          - "būtu **secies**"
+          - būtu sekušies
+          - būtu sekusies
+          - būtu sekušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsokas**, **jāsecas**"
+      - id: past
+        values:
+          - "bija **jāsokas**, bija **jāsecas**"
+      - id: future
+        values:
+          - "būs **jāsokas**, būs **jāsecas**"
+      - id: reported
+        values:
+          - "esot **jāsokas**, esot **jāsecas**"
+      - id: conditional
+        values:
+          - "būtu **jāsokas**, būtu **jāsecas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sekošies
+          - sekošies
+          - sekošās
+          - sekošās
+      - id: partly declinable
+        values:
+          - sekdamies
+          - sekdamies
+          - sekdamās
+          - sekdamās
+      - id: indeclinable -ot
+        values:
+          - "**sokoties**, **secoties**"
+          - "**sokoties**, **secoties**"
+          - "**sokoties**, **secoties**"
+          - "**sokoties**, **secoties**"
+      - id: indeclinable -am
+        values:
+          - "**sokamies**, **secamies**"
+          - "**sokamies**, **secamies**"
+          - "**sokamies**, **secamies**"
+          - "**sokamies**, **secamies**"
+      - id: past active
+        values:
+          - "**secies**"
+          - sekušies
+          - sekusies
+          - sekušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

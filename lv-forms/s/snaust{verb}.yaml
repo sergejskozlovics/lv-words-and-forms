@@ -1,0 +1,244 @@
+entry: snaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**snaužu**"
+          - "**snaudu**"
+          - "**snaudīšu**"
+      - id: second person singular
+        values:
+          - "**snaud**"
+          - "**snaudi**"
+          - "**snaudīsi**"
+      - id: third person singular
+        values:
+          - "**snauž**"
+          - "**snauda**"
+          - "**snaudīs**"
+      - id: first person plural
+        values:
+          - "**snaužam**"
+          - "**snaudām**"
+          - "**snaudīsim**"
+      - id: second person plural
+        values:
+          - "**snaužat**"
+          - "**snaudāt**"
+          - "**snaudīsiet**, **snaudīsit**"
+      - id: third person plural
+        values:
+          - "**snauž**"
+          - "**snauda**"
+          - "**snaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **snaudis**"
+          - "esmu **snaudusi**"
+          - "biju **snaudis**"
+          - "biju **snaudusi**"
+          - "būšu **snaudis**"
+          - "būšu **snaudusi**"
+      - id: second person singular
+        values:
+          - "esi **snaudis**"
+          - "esi **snaudusi**"
+          - "biji **snaudis**"
+          - "biji **snaudusi**"
+          - "būsi **snaudis**"
+          - "būsi **snaudusi**"
+      - id: third person singular
+        values:
+          - "ir **snaudis**"
+          - "ir **snaudusi**"
+          - "bija **snaudis**"
+          - "bija **snaudusi**"
+          - "būs **snaudis**"
+          - "būs **snaudusi**"
+      - id: first person plural
+        values:
+          - "esam **snauduši**"
+          - "esam **snaudušas**"
+          - "bijām **snauduši**"
+          - "bijām **snaudušas**"
+          - "būsim **snauduši**"
+          - "būsim **snaudušas**"
+      - id: second person plural
+        values:
+          - "esat **snauduši**"
+          - "esat **snaudušas**"
+          - "bijāt **snauduši**"
+          - "bijāt **snaudušas**"
+          - "būsiet **snauduši**, būsit **snauduši**"
+          - "būsiet **snaudušas**, būsit **snaudušas**"
+      - id: third person plural
+        values:
+          - "ir **snauduši**"
+          - "ir **snaudušas**"
+          - "bija **snauduši**"
+          - "bija **snaudušas**"
+          - "būs **snauduši**"
+          - "būs **snaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**snaud**"
+      - id: first person plural
+        values:
+          - "**snaudīsim**"
+      - id: second person plural
+        values:
+          - "**snaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **snauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**snaužot**"
+          - "**snaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**snaužot**"
+          - "**snaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**snaužot**"
+          - "**snaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **snaudis**"
+          - "esot **snauduši**"
+          - "esot **snaudusi**"
+          - "esot **snaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **snaudis**"
+          - "būšot **snauduši**"
+          - "būšot **snaudusi**"
+          - "būšot **snaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - snaustu
+          - snaustu
+          - snaustu
+          - snaustu
+      - id: past
+        values:
+          - "būtu **snaudis**"
+          - "būtu **snauduši**"
+          - "būtu **snaudusi**"
+          - "būtu **snaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsnauž**"
+      - id: past
+        values:
+          - "bija **jāsnauž**"
+      - id: future
+        values:
+          - "būs **jāsnauž**"
+      - id: reported
+        values:
+          - "esot **jāsnauž**"
+      - id: conditional
+        values:
+          - "būtu **jāsnauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**snaužošs**"
+          - "**snaužoši**"
+          - "**snaužoša**"
+          - "**snaužošas**"
+      - id: partly declinable
+        values:
+          - "**snauzdams**"
+          - "**snauzdami**"
+          - "**snauzdama**"
+          - "**snauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**snaužot**"
+          - "**snaužot**"
+          - "**snaužot**"
+          - "**snaužot**"
+      - id: indeclinable -am
+        values:
+          - "**snaužam**"
+          - "**snaužam**"
+          - "**snaužam**"
+          - "**snaužam**"
+      - id: past active
+        values:
+          - "**snaudis**"
+          - "**snauduši**"
+          - "**snaudusi**"
+          - "**snaudušas**"
+      - id: present passive
+        values:
+          - "**snaužams**"
+          - "**snaužami**"
+          - "**snaužama**"
+          - "**snaužamas**"
+      - id: past passive
+        values:
+          - snausts
+          - snausti
+          - snausta
+          - snaustas

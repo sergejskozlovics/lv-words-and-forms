@@ -1,0 +1,244 @@
+entry: nomesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nometos**"
+          - "**nometos**"
+          - "**nometīšos**"
+      - id: second person singular
+        values:
+          - "**nometies**"
+          - "**nometies**"
+          - "**nometīsies**"
+      - id: third person singular
+        values:
+          - "**nometas**"
+          - "**nometās**"
+          - "**nometīsies**"
+      - id: first person plural
+        values:
+          - "**nometamies**"
+          - "**nometāmies**"
+          - "**nometīsimies**"
+      - id: second person plural
+        values:
+          - "**nometaties**"
+          - "**nometāties**"
+          - "**nometīsieties**, **nometīsities**"
+      - id: third person plural
+        values:
+          - "**nometas**"
+          - "**nometās**"
+          - "**nometīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nometies**"
+          - "esmu **nometusies**"
+          - "biju **nometies**"
+          - "biju **nometusies**"
+          - "būšu **nometies**"
+          - "būšu **nometusies**"
+      - id: second person singular
+        values:
+          - "esi **nometies**"
+          - "esi **nometusies**"
+          - "biji **nometies**"
+          - "biji **nometusies**"
+          - "būsi **nometies**"
+          - "būsi **nometusies**"
+      - id: third person singular
+        values:
+          - "ir **nometies**"
+          - "ir **nometusies**"
+          - "bija **nometies**"
+          - "bija **nometusies**"
+          - "būs **nometies**"
+          - "būs **nometusies**"
+      - id: first person plural
+        values:
+          - "esam **nometušies**"
+          - "esam **nometušās**"
+          - "bijām **nometušies**"
+          - "bijām **nometušās**"
+          - "būsim **nometušies**"
+          - "būsim **nometušās**"
+      - id: second person plural
+        values:
+          - "esat **nometušies**"
+          - "esat **nometušās**"
+          - "bijāt **nometušies**"
+          - "bijāt **nometušās**"
+          - "būsiet **nometušies**, būsit **nometušies**"
+          - "būsiet **nometušās**, būsit **nometušās**"
+      - id: third person plural
+        values:
+          - "ir **nometušies**"
+          - "ir **nometušās**"
+          - "bija **nometušies**"
+          - "bija **nometušās**"
+          - "būs **nometušies**"
+          - "būs **nometušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nometies**"
+      - id: first person plural
+        values:
+          - "**nometīsimies**, **nometamies**"
+      - id: second person plural
+        values:
+          - "**nometieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nometas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nometoties**"
+          - "**nometīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**nometoties**"
+          - "**nometīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**nometoties**"
+          - "**nometīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nometies**"
+          - "esot **nometušies**"
+          - "esot **nometusies**"
+          - "esot **nometušās**"
+      - id: perfect future
+        values:
+          - "būšot **nometies**"
+          - "būšot **nometušies**"
+          - "būšot **nometusies**"
+          - "būšot **nometušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nomestos
+          - nomestos
+          - nomestos
+          - nomestos
+      - id: past
+        values:
+          - "būtu **nometies**"
+          - "būtu **nometušies**"
+          - "būtu **nometusies**"
+          - "būtu **nometušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānometas**"
+      - id: past
+        values:
+          - "bija **jānometas**"
+      - id: future
+        values:
+          - "būs **jānometas**"
+      - id: reported
+        values:
+          - "esot **jānometas**"
+      - id: conditional
+        values:
+          - "būtu **jānometas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nometošies**"
+          - "**nometošies**"
+          - "**nometošās**"
+          - "**nometošās**"
+      - id: partly declinable
+        values:
+          - "**nomezdamies**"
+          - "**nomezdamies**"
+          - "**nomezdamās**"
+          - "**nomezdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**nometoties**"
+          - "**nometoties**"
+          - "**nometoties**"
+          - "**nometoties**"
+      - id: indeclinable -am
+        values:
+          - "**nometamies**"
+          - "**nometamies**"
+          - "**nometamies**"
+          - "**nometamies**"
+      - id: past active
+        values:
+          - "**nometies**"
+          - "**nometušies**"
+          - "**nometusies**"
+          - "**nometušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

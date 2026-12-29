@@ -1,0 +1,244 @@
+entry: pasnaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pasnaužu**"
+          - "**pasnaudu**"
+          - "**pasnaudīšu**"
+      - id: second person singular
+        values:
+          - "**pasnaud**"
+          - "**pasnaudi**"
+          - "**pasnaudīsi**"
+      - id: third person singular
+        values:
+          - "**pasnauž**"
+          - "**pasnauda**"
+          - "**pasnaudīs**"
+      - id: first person plural
+        values:
+          - "**pasnaužam**"
+          - "**pasnaudām**"
+          - "**pasnaudīsim**"
+      - id: second person plural
+        values:
+          - "**pasnaužat**"
+          - "**pasnaudāt**"
+          - "**pasnaudīsiet**, **pasnaudīsit**"
+      - id: third person plural
+        values:
+          - "**pasnauž**"
+          - "**pasnauda**"
+          - "**pasnaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pasnaudis**"
+          - "esmu **pasnaudusi**"
+          - "biju **pasnaudis**"
+          - "biju **pasnaudusi**"
+          - "būšu **pasnaudis**"
+          - "būšu **pasnaudusi**"
+      - id: second person singular
+        values:
+          - "esi **pasnaudis**"
+          - "esi **pasnaudusi**"
+          - "biji **pasnaudis**"
+          - "biji **pasnaudusi**"
+          - "būsi **pasnaudis**"
+          - "būsi **pasnaudusi**"
+      - id: third person singular
+        values:
+          - "ir **pasnaudis**"
+          - "ir **pasnaudusi**"
+          - "bija **pasnaudis**"
+          - "bija **pasnaudusi**"
+          - "būs **pasnaudis**"
+          - "būs **pasnaudusi**"
+      - id: first person plural
+        values:
+          - "esam **pasnauduši**"
+          - "esam **pasnaudušas**"
+          - "bijām **pasnauduši**"
+          - "bijām **pasnaudušas**"
+          - "būsim **pasnauduši**"
+          - "būsim **pasnaudušas**"
+      - id: second person plural
+        values:
+          - "esat **pasnauduši**"
+          - "esat **pasnaudušas**"
+          - "bijāt **pasnauduši**"
+          - "bijāt **pasnaudušas**"
+          - "būsiet **pasnauduši**, būsit **pasnauduši**"
+          - "būsiet **pasnaudušas**, būsit **pasnaudušas**"
+      - id: third person plural
+        values:
+          - "ir **pasnauduši**"
+          - "ir **pasnaudušas**"
+          - "bija **pasnauduši**"
+          - "bija **pasnaudušas**"
+          - "būs **pasnauduši**"
+          - "būs **pasnaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pasnaud**"
+      - id: first person plural
+        values:
+          - "**pasnaudīsim**"
+      - id: second person plural
+        values:
+          - "**pasnaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pasnauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pasnaužot**"
+          - "**pasnaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pasnaužot**"
+          - "**pasnaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pasnaužot**"
+          - "**pasnaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pasnaudis**"
+          - "esot **pasnauduši**"
+          - "esot **pasnaudusi**"
+          - "esot **pasnaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **pasnaudis**"
+          - "būšot **pasnauduši**"
+          - "būšot **pasnaudusi**"
+          - "būšot **pasnaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasnaustu
+          - pasnaustu
+          - pasnaustu
+          - pasnaustu
+      - id: past
+        values:
+          - "būtu **pasnaudis**"
+          - "būtu **pasnauduši**"
+          - "būtu **pasnaudusi**"
+          - "būtu **pasnaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpasnauž**"
+      - id: past
+        values:
+          - "bija **jāpasnauž**"
+      - id: future
+        values:
+          - "būs **jāpasnauž**"
+      - id: reported
+        values:
+          - "esot **jāpasnauž**"
+      - id: conditional
+        values:
+          - "būtu **jāpasnauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pasnaužošs**"
+          - "**pasnaužoši**"
+          - "**pasnaužoša**"
+          - "**pasnaužošas**"
+      - id: partly declinable
+        values:
+          - "**pasnauzdams**"
+          - "**pasnauzdami**"
+          - "**pasnauzdama**"
+          - "**pasnauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pasnaužot**"
+          - "**pasnaužot**"
+          - "**pasnaužot**"
+          - "**pasnaužot**"
+      - id: indeclinable -am
+        values:
+          - "**pasnaužam**"
+          - "**pasnaužam**"
+          - "**pasnaužam**"
+          - "**pasnaužam**"
+      - id: past active
+        values:
+          - "**pasnaudis**"
+          - "**pasnauduši**"
+          - "**pasnaudusi**"
+          - "**pasnaudušas**"
+      - id: present passive
+        values:
+          - "**pasnaužams**"
+          - "**pasnaužami**"
+          - "**pasnaužama**"
+          - "**pasnaužamas**"
+      - id: past passive
+        values:
+          - pasnausts
+          - pasnausti
+          - pasnausta
+          - pasnaustas

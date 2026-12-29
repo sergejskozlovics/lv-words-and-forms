@@ -1,0 +1,244 @@
+entry: posties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pošos**"
+          - posos
+          - posīšos
+      - id: second person singular
+        values:
+          - posies
+          - posies
+          - posīsies
+      - id: third person singular
+        values:
+          - "**pošas**"
+          - posās
+          - posīsies
+      - id: first person plural
+        values:
+          - "**pošamies**"
+          - posāmies
+          - posīsimies
+      - id: second person plural
+        values:
+          - "**pošaties**"
+          - posāties
+          - "posīsieties, posīsities"
+      - id: third person plural
+        values:
+          - "**pošas**"
+          - posās
+          - posīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu posies
+          - esmu posusies
+          - biju posies
+          - biju posusies
+          - būšu posies
+          - būšu posusies
+      - id: second person singular
+        values:
+          - esi posies
+          - esi posusies
+          - biji posies
+          - biji posusies
+          - būsi posies
+          - būsi posusies
+      - id: third person singular
+        values:
+          - ir posies
+          - ir posusies
+          - bija posies
+          - bija posusies
+          - būs posies
+          - būs posusies
+      - id: first person plural
+        values:
+          - esam posušies
+          - esam posušās
+          - bijām posušies
+          - bijām posušās
+          - būsim posušies
+          - būsim posušās
+      - id: second person plural
+        values:
+          - esat posušies
+          - esat posušās
+          - bijāt posušies
+          - bijāt posušās
+          - "būsiet posušies, būsit posušies"
+          - "būsiet posušās, būsit posušās"
+      - id: third person plural
+        values:
+          - ir posušies
+          - ir posušās
+          - bija posušies
+          - bija posušās
+          - būs posušies
+          - būs posušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - posies
+      - id: first person plural
+        values:
+          - "posīsimies, **pošamies**"
+      - id: second person plural
+        values:
+          - posieties
+      - id: third person, singular and plural
+        values:
+          - "lai **pošas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pošoties**"
+          - posīšoties
+      - id: second person, singular and plural
+        values:
+          - "**pošoties**"
+          - posīšoties
+      - id: third person, singular and plural
+        values:
+          - "**pošoties**"
+          - posīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot posies
+          - esot posušies
+          - esot posusies
+          - esot posušās
+      - id: perfect future
+        values:
+          - būšot posies
+          - būšot posušies
+          - būšot posusies
+          - būšot posušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - postos
+          - postos
+          - postos
+          - postos
+      - id: past
+        values:
+          - būtu posies
+          - būtu posušies
+          - būtu posusies
+          - būtu posušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpošas**"
+      - id: past
+        values:
+          - "bija **jāpošas**"
+      - id: future
+        values:
+          - "būs **jāpošas**"
+      - id: reported
+        values:
+          - "esot **jāpošas**"
+      - id: conditional
+        values:
+          - "būtu **jāpošas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pošošies**"
+          - "**pošošies**"
+          - "**pošošās**"
+          - "**pošošās**"
+      - id: partly declinable
+        values:
+          - "**pozdamies**"
+          - "**pozdamies**"
+          - "**pozdamās**"
+          - "**pozdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**pošoties**"
+          - "**pošoties**"
+          - "**pošoties**"
+          - "**pošoties**"
+      - id: indeclinable -am
+        values:
+          - "**pošamies**"
+          - "**pošamies**"
+          - "**pošamies**"
+          - "**pošamies**"
+      - id: past active
+        values:
+          - posies
+          - posušies
+          - posusies
+          - posušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

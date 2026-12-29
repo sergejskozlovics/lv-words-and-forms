@@ -1,0 +1,244 @@
+entry: kulēt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kulu
+          - kulēju
+          - kulēšu
+      - id: second person singular
+        values:
+          - kuli
+          - kulēji
+          - kulēsi
+      - id: third person singular
+        values:
+          - kul
+          - kulēja
+          - kulēs
+      - id: first person plural
+        values:
+          - kulam
+          - kulējām
+          - kulēsim
+      - id: second person plural
+        values:
+          - kulat
+          - kulējāt
+          - "kulēsiet, kulēsit"
+      - id: third person plural
+        values:
+          - kul
+          - kulēja
+          - kulēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu kulējis
+          - esmu kulējusi
+          - biju kulējis
+          - biju kulējusi
+          - būšu kulējis
+          - būšu kulējusi
+      - id: second person singular
+        values:
+          - esi kulējis
+          - esi kulējusi
+          - biji kulējis
+          - biji kulējusi
+          - būsi kulējis
+          - būsi kulējusi
+      - id: third person singular
+        values:
+          - ir kulējis
+          - ir kulējusi
+          - bija kulējis
+          - bija kulējusi
+          - būs kulējis
+          - būs kulējusi
+      - id: first person plural
+        values:
+          - esam kulējuši
+          - esam kulējušas
+          - bijām kulējuši
+          - bijām kulējušas
+          - būsim kulējuši
+          - būsim kulējušas
+      - id: second person plural
+        values:
+          - esat kulējuši
+          - esat kulējušas
+          - bijāt kulējuši
+          - bijāt kulējušas
+          - "būsiet kulējuši, būsit kulējuši"
+          - "būsiet kulējušas, būsit kulējušas"
+      - id: third person plural
+        values:
+          - ir kulējuši
+          - ir kulējušas
+          - bija kulējuši
+          - bija kulējušas
+          - būs kulējuši
+          - būs kulējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kuli
+      - id: first person plural
+        values:
+          - "kulēsim, kulam"
+      - id: second person plural
+        values:
+          - kuliet
+      - id: third person, singular and plural
+        values:
+          - lai kul
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - kulot
+          - kulēšot
+      - id: second person, singular and plural
+        values:
+          - kulot
+          - kulēšot
+      - id: third person, singular and plural
+        values:
+          - kulot
+          - kulēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot kulējis
+          - esot kulējuši
+          - esot kulējusi
+          - esot kulējušas
+      - id: perfect future
+        values:
+          - būšot kulējis
+          - būšot kulējuši
+          - būšot kulējusi
+          - būšot kulējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kulētu
+          - kulētu
+          - kulētu
+          - kulētu
+      - id: past
+        values:
+          - būtu kulējis
+          - būtu kulējuši
+          - būtu kulējusi
+          - būtu kulējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jākul
+      - id: past
+        values:
+          - bija jākul
+      - id: future
+        values:
+          - būs jākul
+      - id: reported
+        values:
+          - esot jākul
+      - id: conditional
+        values:
+          - būtu jākul
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kulošs
+          - kuloši
+          - kuloša
+          - kulošas
+      - id: partly declinable
+        values:
+          - kulēdams
+          - kulēdami
+          - kulēdama
+          - kulēdamas
+      - id: indeclinable -ot
+        values:
+          - kulot
+          - kulot
+          - kulot
+          - kulot
+      - id: indeclinable -am
+        values:
+          - kulam
+          - kulam
+          - kulam
+          - kulam
+      - id: past active
+        values:
+          - kulējis
+          - kulējuši
+          - kulējusi
+          - kulējušas
+      - id: present passive
+        values:
+          - kulams
+          - kulami
+          - kulama
+          - kulamas
+      - id: past passive
+        values:
+          - kulēts
+          - kulēti
+          - kulēta
+          - kulētas

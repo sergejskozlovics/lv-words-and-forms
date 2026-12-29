@@ -1,0 +1,244 @@
+entry: apbirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - apbirstu
+          - apbiru
+          - apbiršu
+      - id: second person singular
+        values:
+          - apbirsti
+          - apbiri
+          - apbirsi
+      - id: third person singular
+        values:
+          - apbirst
+          - apbira
+          - apbirs
+      - id: first person plural
+        values:
+          - apbirstam
+          - apbirām
+          - apbirsim
+      - id: second person plural
+        values:
+          - apbirstat
+          - apbirāt
+          - "apbirsiet, apbirsit"
+      - id: third person plural
+        values:
+          - apbirst
+          - apbira
+          - apbirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu apbiris
+          - esmu apbirusi
+          - biju apbiris
+          - biju apbirusi
+          - būšu apbiris
+          - būšu apbirusi
+      - id: second person singular
+        values:
+          - esi apbiris
+          - esi apbirusi
+          - biji apbiris
+          - biji apbirusi
+          - būsi apbiris
+          - būsi apbirusi
+      - id: third person singular
+        values:
+          - ir apbiris
+          - ir apbirusi
+          - bija apbiris
+          - bija apbirusi
+          - būs apbiris
+          - būs apbirusi
+      - id: first person plural
+        values:
+          - esam apbiruši
+          - esam apbirušas
+          - bijām apbiruši
+          - bijām apbirušas
+          - būsim apbiruši
+          - būsim apbirušas
+      - id: second person plural
+        values:
+          - esat apbiruši
+          - esat apbirušas
+          - bijāt apbiruši
+          - bijāt apbirušas
+          - "būsiet apbiruši, būsit apbiruši"
+          - "būsiet apbirušas, būsit apbirušas"
+      - id: third person plural
+        values:
+          - ir apbiruši
+          - ir apbirušas
+          - bija apbiruši
+          - bija apbirušas
+          - būs apbiruši
+          - būs apbirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apbirsti
+      - id: first person plural
+        values:
+          - "apbirsim, apbirstam"
+      - id: second person plural
+        values:
+          - apbirstiet
+      - id: third person, singular and plural
+        values:
+          - lai apbirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - apbirstot
+          - apbiršot
+      - id: second person, singular and plural
+        values:
+          - apbirstot
+          - apbiršot
+      - id: third person, singular and plural
+        values:
+          - apbirstot
+          - apbiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot apbiris
+          - esot apbiruši
+          - esot apbirusi
+          - esot apbirušas
+      - id: perfect future
+        values:
+          - būšot apbiris
+          - būšot apbiruši
+          - būšot apbirusi
+          - būšot apbirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apbirtu
+          - apbirtu
+          - apbirtu
+          - apbirtu
+      - id: past
+        values:
+          - būtu apbiris
+          - būtu apbiruši
+          - būtu apbirusi
+          - būtu apbirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāapbirst
+      - id: past
+        values:
+          - bija jāapbirst
+      - id: future
+        values:
+          - būs jāapbirst
+      - id: reported
+        values:
+          - esot jāapbirst
+      - id: conditional
+        values:
+          - būtu jāapbirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - apbirstošs
+          - apbirstoši
+          - apbirstoša
+          - apbirstošas
+      - id: partly declinable
+        values:
+          - apbirdams
+          - apbirdami
+          - apbirdama
+          - apbirdamas
+      - id: indeclinable -ot
+        values:
+          - apbirstot
+          - apbirstot
+          - apbirstot
+          - apbirstot
+      - id: indeclinable -am
+        values:
+          - apbirstam
+          - apbirstam
+          - apbirstam
+          - apbirstam
+      - id: past active
+        values:
+          - apbiris
+          - apbiruši
+          - apbirusi
+          - apbirušas
+      - id: present passive
+        values:
+          - apbirstams
+          - apbirstami
+          - apbirstama
+          - apbirstamas
+      - id: past passive
+        values:
+          - apbirts
+          - apbirti
+          - apbirta
+          - apbirtas

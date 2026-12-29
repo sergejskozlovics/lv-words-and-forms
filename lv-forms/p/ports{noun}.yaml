@@ -1,0 +1,39 @@
+entry: ports
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - ports
+          - porti
+      - id: genitive
+        values:
+          - porta
+          - portu
+      - id: dative
+        values:
+          - portam
+          - portiem
+      - id: accusative
+        values:
+          - portu
+          - portus
+      - id: instrumental
+        values:
+          - ar portu
+          - ar portiem
+      - id: locative
+        values:
+          - portā
+          - portos
+      - id: vocative
+        values:
+          - "ports, port"
+          - porti

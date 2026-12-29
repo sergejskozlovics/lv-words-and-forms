@@ -1,0 +1,244 @@
+entry: atslēgties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atslēdzos**"
+          - "**atslēdzos**"
+          - atslēgšos
+      - id: second person singular
+        values:
+          - "**atslēdzies**"
+          - "**atslēdzies**"
+          - atslēgsies
+      - id: third person singular
+        values:
+          - "**atslēdzas**"
+          - "**atslēdzās**"
+          - atslēgsies
+      - id: first person plural
+        values:
+          - "**atslēdzamies**"
+          - "**atslēdzāmies**"
+          - atslēgsimies
+      - id: second person plural
+        values:
+          - "**atslēdzaties**"
+          - "**atslēdzāties**"
+          - "atslēgsieties, atslēgsities"
+      - id: third person plural
+        values:
+          - "**atslēdzas**"
+          - "**atslēdzās**"
+          - atslēgsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atslēdzies**"
+          - esmu atslēgusies
+          - "biju **atslēdzies**"
+          - biju atslēgusies
+          - "būšu **atslēdzies**"
+          - būšu atslēgusies
+      - id: second person singular
+        values:
+          - "esi **atslēdzies**"
+          - esi atslēgusies
+          - "biji **atslēdzies**"
+          - biji atslēgusies
+          - "būsi **atslēdzies**"
+          - būsi atslēgusies
+      - id: third person singular
+        values:
+          - "ir **atslēdzies**"
+          - ir atslēgusies
+          - "bija **atslēdzies**"
+          - bija atslēgusies
+          - "būs **atslēdzies**"
+          - būs atslēgusies
+      - id: first person plural
+        values:
+          - esam atslēgušies
+          - esam atslēgušās
+          - bijām atslēgušies
+          - bijām atslēgušās
+          - būsim atslēgušies
+          - būsim atslēgušās
+      - id: second person plural
+        values:
+          - esat atslēgušies
+          - esat atslēgušās
+          - bijāt atslēgušies
+          - bijāt atslēgušās
+          - "būsiet atslēgušies, būsit atslēgušies"
+          - "būsiet atslēgušās, būsit atslēgušās"
+      - id: third person plural
+        values:
+          - ir atslēgušies
+          - ir atslēgušās
+          - bija atslēgušies
+          - bija atslēgušās
+          - būs atslēgušies
+          - būs atslēgušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atslēdzies**"
+      - id: first person plural
+        values:
+          - atslēgsimies
+      - id: second person plural
+        values:
+          - "**atslēdzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atslēdzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atslēdzoties**"
+          - atslēgšoties
+      - id: second person, singular and plural
+        values:
+          - "**atslēdzoties**"
+          - atslēgšoties
+      - id: third person, singular and plural
+        values:
+          - "**atslēdzoties**"
+          - atslēgšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atslēdzies**"
+          - esot atslēgušies
+          - esot atslēgusies
+          - esot atslēgušās
+      - id: perfect future
+        values:
+          - "būšot **atslēdzies**"
+          - būšot atslēgušies
+          - būšot atslēgusies
+          - būšot atslēgušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atslēgtos
+          - atslēgtos
+          - atslēgtos
+          - atslēgtos
+      - id: past
+        values:
+          - "būtu **atslēdzies**"
+          - būtu atslēgušies
+          - būtu atslēgusies
+          - būtu atslēgušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatslēdzas**"
+      - id: past
+        values:
+          - "bija **jāatslēdzas**"
+      - id: future
+        values:
+          - "būs **jāatslēdzas**"
+      - id: reported
+        values:
+          - "esot **jāatslēdzas**"
+      - id: conditional
+        values:
+          - "būtu **jāatslēdzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atslēdzošies**"
+          - "**atslēdzošies**"
+          - "**atslēdzošās**"
+          - "**atslēdzošās**"
+      - id: partly declinable
+        values:
+          - atslēgdamies
+          - atslēgdamies
+          - atslēgdamās
+          - atslēgdamās
+      - id: indeclinable -ot
+        values:
+          - "**atslēdzoties**"
+          - "**atslēdzoties**"
+          - "**atslēdzoties**"
+          - "**atslēdzoties**"
+      - id: indeclinable -am
+        values:
+          - "**atslēdzamies**"
+          - "**atslēdzamies**"
+          - "**atslēdzamies**"
+          - "**atslēdzamies**"
+      - id: past active
+        values:
+          - "**atslēdzies**"
+          - atslēgušies
+          - atslēgusies
+          - atslēgušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: nesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nesos
+          - nesos
+          - nesīšos
+      - id: second person singular
+        values:
+          - nesies
+          - nesies
+          - nesīsies
+      - id: third person singular
+        values:
+          - nesas
+          - nesās
+          - nesīsies
+      - id: first person plural
+        values:
+          - nesamies
+          - nesāmies
+          - nesīsimies
+      - id: second person plural
+        values:
+          - nesaties
+          - nesāties
+          - "nesīsieties, nesīsities"
+      - id: third person plural
+        values:
+          - nesas
+          - nesās
+          - nesīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nesies
+          - esmu nesusies
+          - biju nesies
+          - biju nesusies
+          - būšu nesies
+          - būšu nesusies
+      - id: second person singular
+        values:
+          - esi nesies
+          - esi nesusies
+          - biji nesies
+          - biji nesusies
+          - būsi nesies
+          - būsi nesusies
+      - id: third person singular
+        values:
+          - ir nesies
+          - ir nesusies
+          - bija nesies
+          - bija nesusies
+          - būs nesies
+          - būs nesusies
+      - id: first person plural
+        values:
+          - esam nesušies
+          - esam nesušās
+          - bijām nesušies
+          - bijām nesušās
+          - būsim nesušies
+          - būsim nesušās
+      - id: second person plural
+        values:
+          - esat nesušies
+          - esat nesušās
+          - bijāt nesušies
+          - bijāt nesušās
+          - "būsiet nesušies, būsit nesušies"
+          - "būsiet nesušās, būsit nesušās"
+      - id: third person plural
+        values:
+          - ir nesušies
+          - ir nesušās
+          - bija nesušies
+          - bija nesušās
+          - būs nesušies
+          - būs nesušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nesies
+      - id: first person plural
+        values:
+          - "nesīsimies, nesamies"
+      - id: second person plural
+        values:
+          - nesieties
+      - id: third person, singular and plural
+        values:
+          - lai nesas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nesoties
+          - nesīšoties
+      - id: second person, singular and plural
+        values:
+          - nesoties
+          - nesīšoties
+      - id: third person, singular and plural
+        values:
+          - nesoties
+          - nesīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nesies
+          - esot nesušies
+          - esot nesusies
+          - esot nesušās
+      - id: perfect future
+        values:
+          - būšot nesies
+          - būšot nesušies
+          - būšot nesusies
+          - būšot nesušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nestos
+          - nestos
+          - nestos
+          - nestos
+      - id: past
+        values:
+          - būtu nesies
+          - būtu nesušies
+          - būtu nesusies
+          - būtu nesušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānesas
+      - id: past
+        values:
+          - bija jānesas
+      - id: future
+        values:
+          - būs jānesas
+      - id: reported
+        values:
+          - esot jānesas
+      - id: conditional
+        values:
+          - būtu jānesas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nesošies
+          - nesošies
+          - nesošās
+          - nesošās
+      - id: partly declinable
+        values:
+          - "**nezdamies**"
+          - "**nezdamies**"
+          - "**nezdamās**"
+          - "**nezdamās**"
+      - id: indeclinable -ot
+        values:
+          - nesoties
+          - nesoties
+          - nesoties
+          - nesoties
+      - id: indeclinable -am
+        values:
+          - nesamies
+          - nesamies
+          - nesamies
+          - nesamies
+      - id: past active
+        values:
+          - nesies
+          - nesušies
+          - nesusies
+          - nesušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

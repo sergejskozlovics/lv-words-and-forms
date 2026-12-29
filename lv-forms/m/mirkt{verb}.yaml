@@ -1,0 +1,244 @@
+entry: mirkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mirkstu
+          - mirku
+          - mirkšu
+      - id: second person singular
+        values:
+          - mirksti
+          - mirki
+          - mirksi
+      - id: third person singular
+        values:
+          - mirkst
+          - mirka
+          - mirks
+      - id: first person plural
+        values:
+          - mirkstam
+          - mirkām
+          - mirksim
+      - id: second person plural
+        values:
+          - mirkstat
+          - mirkāt
+          - "mirksiet, mirksit"
+      - id: third person plural
+        values:
+          - mirkst
+          - mirka
+          - mirks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **mircis**"
+          - esmu mirkusi
+          - "biju **mircis**"
+          - biju mirkusi
+          - "būšu **mircis**"
+          - būšu mirkusi
+      - id: second person singular
+        values:
+          - "esi **mircis**"
+          - esi mirkusi
+          - "biji **mircis**"
+          - biji mirkusi
+          - "būsi **mircis**"
+          - būsi mirkusi
+      - id: third person singular
+        values:
+          - "ir **mircis**"
+          - ir mirkusi
+          - "bija **mircis**"
+          - bija mirkusi
+          - "būs **mircis**"
+          - būs mirkusi
+      - id: first person plural
+        values:
+          - esam mirkuši
+          - esam mirkušas
+          - bijām mirkuši
+          - bijām mirkušas
+          - būsim mirkuši
+          - būsim mirkušas
+      - id: second person plural
+        values:
+          - esat mirkuši
+          - esat mirkušas
+          - bijāt mirkuši
+          - bijāt mirkušas
+          - "būsiet mirkuši, būsit mirkuši"
+          - "būsiet mirkušas, būsit mirkušas"
+      - id: third person plural
+        values:
+          - ir mirkuši
+          - ir mirkušas
+          - bija mirkuši
+          - bija mirkušas
+          - būs mirkuši
+          - būs mirkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mirksti
+      - id: first person plural
+        values:
+          - mirksim
+      - id: second person plural
+        values:
+          - mirkstiet
+      - id: third person, singular and plural
+        values:
+          - lai mirkst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - mirkstot
+          - mirkšot
+      - id: second person, singular and plural
+        values:
+          - mirkstot
+          - mirkšot
+      - id: third person, singular and plural
+        values:
+          - mirkstot
+          - mirkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **mircis**"
+          - esot mirkuši
+          - esot mirkusi
+          - esot mirkušas
+      - id: perfect future
+        values:
+          - "būšot **mircis**"
+          - būšot mirkuši
+          - būšot mirkusi
+          - būšot mirkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mirktu
+          - mirktu
+          - mirktu
+          - mirktu
+      - id: past
+        values:
+          - "būtu **mircis**"
+          - būtu mirkuši
+          - būtu mirkusi
+          - būtu mirkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmirkst
+      - id: past
+        values:
+          - bija jāmirkst
+      - id: future
+        values:
+          - būs jāmirkst
+      - id: reported
+        values:
+          - esot jāmirkst
+      - id: conditional
+        values:
+          - būtu jāmirkst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mirkstošs
+          - mirkstoši
+          - mirkstoša
+          - mirkstošas
+      - id: partly declinable
+        values:
+          - mirkdams
+          - mirkdami
+          - mirkdama
+          - mirkdamas
+      - id: indeclinable -ot
+        values:
+          - mirkstot
+          - mirkstot
+          - mirkstot
+          - mirkstot
+      - id: indeclinable -am
+        values:
+          - mirkstam
+          - mirkstam
+          - mirkstam
+          - mirkstam
+      - id: past active
+        values:
+          - "**mircis**"
+          - mirkuši
+          - mirkusi
+          - mirkušas
+      - id: present passive
+        values:
+          - mirkstams
+          - mirkstami
+          - mirkstama
+          - mirkstamas
+      - id: past passive
+        values:
+          - mirkts
+          - mirkti
+          - mirkta
+          - mirktas

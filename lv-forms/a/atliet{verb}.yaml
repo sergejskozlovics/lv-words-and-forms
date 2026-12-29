@@ -1,0 +1,244 @@
+entry: atliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atleju**"
+          - "**atlēju**"
+          - atliešu
+      - id: second person singular
+        values:
+          - "**atlej**"
+          - "**atlēji**"
+          - atliesi
+      - id: third person singular
+        values:
+          - "**atlej**"
+          - "**atlēja**"
+          - atlies
+      - id: first person plural
+        values:
+          - "**atlejam**"
+          - "**atlējām**"
+          - atliesim
+      - id: second person plural
+        values:
+          - "**atlejat**"
+          - "**atlējāt**"
+          - "atliesiet, atliesit"
+      - id: third person plural
+        values:
+          - "**atlej**"
+          - "**atlēja**"
+          - atlies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atlējis**"
+          - "esmu **atlējusi**"
+          - "biju **atlējis**"
+          - "biju **atlējusi**"
+          - "būšu **atlējis**"
+          - "būšu **atlējusi**"
+      - id: second person singular
+        values:
+          - "esi **atlējis**"
+          - "esi **atlējusi**"
+          - "biji **atlējis**"
+          - "biji **atlējusi**"
+          - "būsi **atlējis**"
+          - "būsi **atlējusi**"
+      - id: third person singular
+        values:
+          - "ir **atlējis**"
+          - "ir **atlējusi**"
+          - "bija **atlējis**"
+          - "bija **atlējusi**"
+          - "būs **atlējis**"
+          - "būs **atlējusi**"
+      - id: first person plural
+        values:
+          - "esam **atlējuši**"
+          - "esam **atlējušas**"
+          - "bijām **atlējuši**"
+          - "bijām **atlējušas**"
+          - "būsim **atlējuši**"
+          - "būsim **atlējušas**"
+      - id: second person plural
+        values:
+          - "esat **atlējuši**"
+          - "esat **atlējušas**"
+          - "bijāt **atlējuši**"
+          - "bijāt **atlējušas**"
+          - "būsiet **atlējuši**, būsit **atlējuši**"
+          - "būsiet **atlējušas**, būsit **atlējušas**"
+      - id: third person plural
+        values:
+          - "ir **atlējuši**"
+          - "ir **atlējušas**"
+          - "bija **atlējuši**"
+          - "bija **atlējušas**"
+          - "būs **atlējuši**"
+          - "būs **atlējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atlej**"
+      - id: first person plural
+        values:
+          - "atliesim, **atlejam**"
+      - id: second person plural
+        values:
+          - "**atlejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atlej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atlejot**"
+          - atliešot
+      - id: second person, singular and plural
+        values:
+          - "**atlejot**"
+          - atliešot
+      - id: third person, singular and plural
+        values:
+          - "**atlejot**"
+          - atliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atlējis**"
+          - "esot **atlējuši**"
+          - "esot **atlējusi**"
+          - "esot **atlējušas**"
+      - id: perfect future
+        values:
+          - "būšot **atlējis**"
+          - "būšot **atlējuši**"
+          - "būšot **atlējusi**"
+          - "būšot **atlējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atlietu
+          - atlietu
+          - atlietu
+          - atlietu
+      - id: past
+        values:
+          - "būtu **atlējis**"
+          - "būtu **atlējuši**"
+          - "būtu **atlējusi**"
+          - "būtu **atlējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatlej**"
+      - id: past
+        values:
+          - "bija **jāatlej**"
+      - id: future
+        values:
+          - "būs **jāatlej**"
+      - id: reported
+        values:
+          - "esot **jāatlej**"
+      - id: conditional
+        values:
+          - "būtu **jāatlej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atlejošs**"
+          - "**atlejoši**"
+          - "**atlejoša**"
+          - "**atlejošas**"
+      - id: partly declinable
+        values:
+          - atliedams
+          - atliedami
+          - atliedama
+          - atliedamas
+      - id: indeclinable -ot
+        values:
+          - "**atlejot**"
+          - "**atlejot**"
+          - "**atlejot**"
+          - "**atlejot**"
+      - id: indeclinable -am
+        values:
+          - "**atlejam**"
+          - "**atlejam**"
+          - "**atlejam**"
+          - "**atlejam**"
+      - id: past active
+        values:
+          - "**atlējis**"
+          - "**atlējuši**"
+          - "**atlējusi**"
+          - "**atlējušas**"
+      - id: present passive
+        values:
+          - "**atlejams**"
+          - "**atlejami**"
+          - "**atlejama**"
+          - "**atlejamas**"
+      - id: past passive
+        values:
+          - atliets
+          - atlieti
+          - atlieta
+          - atlietas

@@ -1,0 +1,244 @@
+entry: aizvest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizvedu**"
+          - "**aizvedu**"
+          - "**aizvedīšu**"
+      - id: second person singular
+        values:
+          - "**aizved**"
+          - "**aizvedi**"
+          - "**aizvedīsi**"
+      - id: third person singular
+        values:
+          - "**aizved**"
+          - "**aizveda**"
+          - "**aizvedīs**"
+      - id: first person plural
+        values:
+          - "**aizvedam**"
+          - "**aizvedām**"
+          - "**aizvedīsim**"
+      - id: second person plural
+        values:
+          - "**aizvedat**"
+          - "**aizvedāt**"
+          - "**aizvedīsiet**, **aizvedīsit**"
+      - id: third person plural
+        values:
+          - "**aizved**"
+          - "**aizveda**"
+          - "**aizvedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizvedis**"
+          - "esmu **aizvedusi**"
+          - "biju **aizvedis**"
+          - "biju **aizvedusi**"
+          - "būšu **aizvedis**"
+          - "būšu **aizvedusi**"
+      - id: second person singular
+        values:
+          - "esi **aizvedis**"
+          - "esi **aizvedusi**"
+          - "biji **aizvedis**"
+          - "biji **aizvedusi**"
+          - "būsi **aizvedis**"
+          - "būsi **aizvedusi**"
+      - id: third person singular
+        values:
+          - "ir **aizvedis**"
+          - "ir **aizvedusi**"
+          - "bija **aizvedis**"
+          - "bija **aizvedusi**"
+          - "būs **aizvedis**"
+          - "būs **aizvedusi**"
+      - id: first person plural
+        values:
+          - "esam **aizveduši**"
+          - "esam **aizvedušas**"
+          - "bijām **aizveduši**"
+          - "bijām **aizvedušas**"
+          - "būsim **aizveduši**"
+          - "būsim **aizvedušas**"
+      - id: second person plural
+        values:
+          - "esat **aizveduši**"
+          - "esat **aizvedušas**"
+          - "bijāt **aizveduši**"
+          - "bijāt **aizvedušas**"
+          - "būsiet **aizveduši**, būsit **aizveduši**"
+          - "būsiet **aizvedušas**, būsit **aizvedušas**"
+      - id: third person plural
+        values:
+          - "ir **aizveduši**"
+          - "ir **aizvedušas**"
+          - "bija **aizveduši**"
+          - "bija **aizvedušas**"
+          - "būs **aizveduši**"
+          - "būs **aizvedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizved**"
+      - id: first person plural
+        values:
+          - "**aizvedīsim**"
+      - id: second person plural
+        values:
+          - "**aizvediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizved**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizvedot**"
+          - "**aizvedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**aizvedot**"
+          - "**aizvedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**aizvedot**"
+          - "**aizvedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizvedis**"
+          - "esot **aizveduši**"
+          - "esot **aizvedusi**"
+          - "esot **aizvedušas**"
+      - id: perfect future
+        values:
+          - "būšot **aizvedis**"
+          - "būšot **aizveduši**"
+          - "būšot **aizvedusi**"
+          - "būšot **aizvedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizvestu
+          - aizvestu
+          - aizvestu
+          - aizvestu
+      - id: past
+        values:
+          - "būtu **aizvedis**"
+          - "būtu **aizveduši**"
+          - "būtu **aizvedusi**"
+          - "būtu **aizvedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizved**"
+      - id: past
+        values:
+          - "bija **jāaizved**"
+      - id: future
+        values:
+          - "būs **jāaizved**"
+      - id: reported
+        values:
+          - "esot **jāaizved**"
+      - id: conditional
+        values:
+          - "būtu **jāaizved**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizvedošs**"
+          - "**aizvedoši**"
+          - "**aizvedoša**"
+          - "**aizvedošas**"
+      - id: partly declinable
+        values:
+          - "**aizvezdams**"
+          - "**aizvezdami**"
+          - "**aizvezdama**"
+          - "**aizvezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**aizvedot**"
+          - "**aizvedot**"
+          - "**aizvedot**"
+          - "**aizvedot**"
+      - id: indeclinable -am
+        values:
+          - "**aizvedam**"
+          - "**aizvedam**"
+          - "**aizvedam**"
+          - "**aizvedam**"
+      - id: past active
+        values:
+          - "**aizvedis**"
+          - "**aizveduši**"
+          - "**aizvedusi**"
+          - "**aizvedušas**"
+      - id: present passive
+        values:
+          - "**aizvedams**"
+          - "**aizvedami**"
+          - "**aizvedama**"
+          - "**aizvedamas**"
+      - id: past passive
+        values:
+          - aizvests
+          - aizvesti
+          - aizvesta
+          - aizvestas

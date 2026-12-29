@@ -1,0 +1,244 @@
+entry: veikt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**veicu**"
+          - "**veicu**"
+          - veikšu
+      - id: second person singular
+        values:
+          - "**veic**"
+          - "**veici**"
+          - veiksi
+      - id: third person singular
+        values:
+          - "**veic**"
+          - "**veica**"
+          - veiks
+      - id: first person plural
+        values:
+          - "**veicam**"
+          - "**veicām**"
+          - veiksim
+      - id: second person plural
+        values:
+          - "**veicat**"
+          - "**veicāt**"
+          - "veiksiet, veiksit"
+      - id: third person plural
+        values:
+          - "**veic**"
+          - "**veica**"
+          - veiks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **veicis**"
+          - esmu veikusi
+          - "biju **veicis**"
+          - biju veikusi
+          - "būšu **veicis**"
+          - būšu veikusi
+      - id: second person singular
+        values:
+          - "esi **veicis**"
+          - esi veikusi
+          - "biji **veicis**"
+          - biji veikusi
+          - "būsi **veicis**"
+          - būsi veikusi
+      - id: third person singular
+        values:
+          - "ir **veicis**"
+          - ir veikusi
+          - "bija **veicis**"
+          - bija veikusi
+          - "būs **veicis**"
+          - būs veikusi
+      - id: first person plural
+        values:
+          - esam veikuši
+          - esam veikušas
+          - bijām veikuši
+          - bijām veikušas
+          - būsim veikuši
+          - būsim veikušas
+      - id: second person plural
+        values:
+          - esat veikuši
+          - esat veikušas
+          - bijāt veikuši
+          - bijāt veikušas
+          - "būsiet veikuši, būsit veikuši"
+          - "būsiet veikušas, būsit veikušas"
+      - id: third person plural
+        values:
+          - ir veikuši
+          - ir veikušas
+          - bija veikuši
+          - bija veikušas
+          - būs veikuši
+          - būs veikušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**veic**"
+      - id: first person plural
+        values:
+          - veiksim
+      - id: second person plural
+        values:
+          - "**veiciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **veic**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**veicot**"
+          - veikšot
+      - id: second person, singular and plural
+        values:
+          - "**veicot**"
+          - veikšot
+      - id: third person, singular and plural
+        values:
+          - "**veicot**"
+          - veikšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **veicis**"
+          - esot veikuši
+          - esot veikusi
+          - esot veikušas
+      - id: perfect future
+        values:
+          - "būšot **veicis**"
+          - būšot veikuši
+          - būšot veikusi
+          - būšot veikušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - veiktu
+          - veiktu
+          - veiktu
+          - veiktu
+      - id: past
+        values:
+          - "būtu **veicis**"
+          - būtu veikuši
+          - būtu veikusi
+          - būtu veikušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāveic**"
+      - id: past
+        values:
+          - "bija **jāveic**"
+      - id: future
+        values:
+          - "būs **jāveic**"
+      - id: reported
+        values:
+          - "esot **jāveic**"
+      - id: conditional
+        values:
+          - "būtu **jāveic**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**veicošs**"
+          - "**veicoši**"
+          - "**veicoša**"
+          - "**veicošas**"
+      - id: partly declinable
+        values:
+          - veikdams
+          - veikdami
+          - veikdama
+          - veikdamas
+      - id: indeclinable -ot
+        values:
+          - "**veicot**"
+          - "**veicot**"
+          - "**veicot**"
+          - "**veicot**"
+      - id: indeclinable -am
+        values:
+          - "**veicam**"
+          - "**veicam**"
+          - "**veicam**"
+          - "**veicam**"
+      - id: past active
+        values:
+          - "**veicis**"
+          - veikuši
+          - veikusi
+          - veikušas
+      - id: present passive
+        values:
+          - "**veicams**"
+          - "**veicami**"
+          - "**veicama**"
+          - "**veicamas**"
+      - id: past passive
+        values:
+          - veikts
+          - veikti
+          - veikta
+          - veiktas

@@ -1,0 +1,244 @@
+entry: piebērt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieberu**"
+          - piebēru
+          - piebēršu
+      - id: second person singular
+        values:
+          - "**pieber**"
+          - piebēri
+          - piebērsi
+      - id: third person singular
+        values:
+          - "**pieber**"
+          - piebēra
+          - piebērs
+      - id: first person plural
+        values:
+          - "**pieberam**"
+          - piebērām
+          - piebērsim
+      - id: second person plural
+        values:
+          - "**pieberat**"
+          - piebērāt
+          - "piebērsiet, piebērsit"
+      - id: third person plural
+        values:
+          - "**pieber**"
+          - piebēra
+          - piebērs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu piebēris
+          - esmu piebērusi
+          - biju piebēris
+          - biju piebērusi
+          - būšu piebēris
+          - būšu piebērusi
+      - id: second person singular
+        values:
+          - esi piebēris
+          - esi piebērusi
+          - biji piebēris
+          - biji piebērusi
+          - būsi piebēris
+          - būsi piebērusi
+      - id: third person singular
+        values:
+          - ir piebēris
+          - ir piebērusi
+          - bija piebēris
+          - bija piebērusi
+          - būs piebēris
+          - būs piebērusi
+      - id: first person plural
+        values:
+          - esam piebēruši
+          - esam piebērušas
+          - bijām piebēruši
+          - bijām piebērušas
+          - būsim piebēruši
+          - būsim piebērušas
+      - id: second person plural
+        values:
+          - esat piebēruši
+          - esat piebērušas
+          - bijāt piebēruši
+          - bijāt piebērušas
+          - "būsiet piebēruši, būsit piebēruši"
+          - "būsiet piebērušas, būsit piebērušas"
+      - id: third person plural
+        values:
+          - ir piebēruši
+          - ir piebērušas
+          - bija piebēruši
+          - bija piebērušas
+          - būs piebēruši
+          - būs piebērušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pieber**"
+      - id: first person plural
+        values:
+          - "piebērsim, **pieberam**"
+      - id: second person plural
+        values:
+          - "**pieberiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pieber**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieberot**"
+          - piebēršot
+      - id: second person, singular and plural
+        values:
+          - "**pieberot**"
+          - piebēršot
+      - id: third person, singular and plural
+        values:
+          - "**pieberot**"
+          - piebēršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot piebēris
+          - esot piebēruši
+          - esot piebērusi
+          - esot piebērušas
+      - id: perfect future
+        values:
+          - būšot piebēris
+          - būšot piebēruši
+          - būšot piebērusi
+          - būšot piebērušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piebērtu
+          - piebērtu
+          - piebērtu
+          - piebērtu
+      - id: past
+        values:
+          - būtu piebēris
+          - būtu piebēruši
+          - būtu piebērusi
+          - būtu piebērušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpieber**"
+      - id: past
+        values:
+          - "bija **jāpieber**"
+      - id: future
+        values:
+          - "būs **jāpieber**"
+      - id: reported
+        values:
+          - "esot **jāpieber**"
+      - id: conditional
+        values:
+          - "būtu **jāpieber**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieberošs**"
+          - "**pieberoši**"
+          - "**pieberoša**"
+          - "**pieberošas**"
+      - id: partly declinable
+        values:
+          - piebērdams
+          - piebērdami
+          - piebērdama
+          - piebērdamas
+      - id: indeclinable -ot
+        values:
+          - "**pieberot**"
+          - "**pieberot**"
+          - "**pieberot**"
+          - "**pieberot**"
+      - id: indeclinable -am
+        values:
+          - "**pieberam**"
+          - "**pieberam**"
+          - "**pieberam**"
+          - "**pieberam**"
+      - id: past active
+        values:
+          - piebēris
+          - piebēruši
+          - piebērusi
+          - piebērušas
+      - id: present passive
+        values:
+          - "**pieberams**"
+          - "**pieberami**"
+          - "**pieberama**"
+          - "**pieberamas**"
+      - id: past passive
+        values:
+          - piebērts
+          - piebērti
+          - piebērta
+          - piebērtas

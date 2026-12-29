@@ -1,0 +1,244 @@
+entry: vērsties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**vēršos**"
+          - "vērsos, **vērtos**"
+          - "vērsīšos, **vērtīšos**"
+      - id: second person singular
+        values:
+          - "vērsies, **vērties**"
+          - "vērsies, **vērties**"
+          - "vērsīsies, **vērtīsies**"
+      - id: third person singular
+        values:
+          - "**vēršas**"
+          - "vērsās, **vērtās**"
+          - "vērsīsies, **vērtīsies**"
+      - id: first person plural
+        values:
+          - "**vēršamies**"
+          - "vērsāmies, **vērtāmies**"
+          - "vērsīsimies, **vērtīsimies**"
+      - id: second person plural
+        values:
+          - "**vēršaties**"
+          - "vērsāties, **vērtāties**"
+          - "vērsīsieties, vērsīsities, **vērtīsieties**, **vērtīsities**"
+      - id: third person plural
+        values:
+          - "**vēršas**"
+          - "vērsās, **vērtās**"
+          - "vērsīsies, **vērtīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu vērsies, esmu **vērties**"
+          - "esmu vērsusies, esmu **vērtusies**"
+          - "biju vērsies, biju **vērties**"
+          - "biju vērsusies, biju **vērtusies**"
+          - "būšu vērsies, būšu **vērties**"
+          - "būšu vērsusies, būšu **vērtusies**"
+      - id: second person singular
+        values:
+          - "esi vērsies, esi **vērties**"
+          - "esi vērsusies, esi **vērtusies**"
+          - "biji vērsies, biji **vērties**"
+          - "biji vērsusies, biji **vērtusies**"
+          - "būsi vērsies, būsi **vērties**"
+          - "būsi vērsusies, būsi **vērtusies**"
+      - id: third person singular
+        values:
+          - "ir vērsies, ir **vērties**"
+          - "ir vērsusies, ir **vērtusies**"
+          - "bija vērsies, bija **vērties**"
+          - "bija vērsusies, bija **vērtusies**"
+          - "būs vērsies, būs **vērties**"
+          - "būs vērsusies, būs **vērtusies**"
+      - id: first person plural
+        values:
+          - "esam vērsušies, esam **vērtušies**"
+          - "esam vērsušās, esam **vērtušās**"
+          - "bijām vērsušies, bijām **vērtušies**"
+          - "bijām vērsušās, bijām **vērtušās**"
+          - "būsim vērsušies, būsim **vērtušies**"
+          - "būsim vērsušās, būsim **vērtušās**"
+      - id: second person plural
+        values:
+          - "esat vērsušies, esat **vērtušies**"
+          - "esat vērsušās, esat **vērtušās**"
+          - "bijāt vērsušies, bijāt **vērtušies**"
+          - "bijāt vērsušās, bijāt **vērtušās**"
+          - "būsiet vērsušies, būsiet **vērtušies**, būsit vērsušies, būsit **vērtušies**"
+          - "būsiet vērsušās, būsiet **vērtušās**, būsit vērsušās, būsit **vērtušās**"
+      - id: third person plural
+        values:
+          - "ir vērsušies, ir **vērtušies**"
+          - "ir vērsušās, ir **vērtušās**"
+          - "bija vērsušies, bija **vērtušies**"
+          - "bija vērsušās, bija **vērtušās**"
+          - "būs vērsušies, būs **vērtušies**"
+          - "būs vērsušās, būs **vērtušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "vērsies, **vērties**"
+      - id: first person plural
+        values:
+          - "vērsīsimies, **vērtīsimies**, **vēršamies**"
+      - id: second person plural
+        values:
+          - "vērsieties, **vērtieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **vēršas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**vēršoties**"
+          - "vērsīšoties, **vērtīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**vēršoties**"
+          - "vērsīšoties, **vērtīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**vēršoties**"
+          - "vērsīšoties, **vērtīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot vērsies, esot **vērties**"
+          - "esot vērsušies, esot **vērtušies**"
+          - "esot vērsusies, esot **vērtusies**"
+          - "esot vērsušās, esot **vērtušās**"
+      - id: perfect future
+        values:
+          - "būšot vērsies, būšot **vērties**"
+          - "būšot vērsušies, būšot **vērtušies**"
+          - "būšot vērsusies, būšot **vērtusies**"
+          - "būšot vērsušās, būšot **vērtušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vērstos
+          - vērstos
+          - vērstos
+          - vērstos
+      - id: past
+        values:
+          - "būtu vērsies, būtu **vērties**"
+          - "būtu vērsušies, būtu **vērtušies**"
+          - "būtu vērsusies, būtu **vērtusies**"
+          - "būtu vērsušās, būtu **vērtušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāvēršas**"
+      - id: past
+        values:
+          - "bija **jāvēršas**"
+      - id: future
+        values:
+          - "būs **jāvēršas**"
+      - id: reported
+        values:
+          - "esot **jāvēršas**"
+      - id: conditional
+        values:
+          - "būtu **jāvēršas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**vēršošies**"
+          - "**vēršošies**"
+          - "**vēršošās**"
+          - "**vēršošās**"
+      - id: partly declinable
+        values:
+          - "**vērzdamies**"
+          - "**vērzdamies**"
+          - "**vērzdamās**"
+          - "**vērzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**vēršoties**"
+          - "**vēršoties**"
+          - "**vēršoties**"
+          - "**vēršoties**"
+      - id: indeclinable -am
+        values:
+          - "**vēršamies**"
+          - "**vēršamies**"
+          - "**vēršamies**"
+          - "**vēršamies**"
+      - id: past active
+        values:
+          - "vērsies, **vērties**"
+          - "vērsušies, **vērtušies**"
+          - "vērsusies, **vērtusies**"
+          - "vērsušās, **vērtušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

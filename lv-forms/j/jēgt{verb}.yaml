@@ -1,0 +1,244 @@
+entry: jēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**jēdzu**"
+          - "**jēdzu**"
+          - jēgšu
+      - id: second person singular
+        values:
+          - "**jēdz**"
+          - "**jēdzi**"
+          - jēgsi
+      - id: third person singular
+        values:
+          - "**jēdz**"
+          - "**jēdza**"
+          - jēgs
+      - id: first person plural
+        values:
+          - "**jēdzam**"
+          - "**jēdzām**"
+          - jēgsim
+      - id: second person plural
+        values:
+          - "**jēdzat**"
+          - "**jēdzāt**"
+          - "jēgsiet, jēgsit"
+      - id: third person plural
+        values:
+          - "**jēdz**"
+          - "**jēdza**"
+          - jēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **jēdzis**"
+          - esmu jēgusi
+          - "biju **jēdzis**"
+          - biju jēgusi
+          - "būšu **jēdzis**"
+          - būšu jēgusi
+      - id: second person singular
+        values:
+          - "esi **jēdzis**"
+          - esi jēgusi
+          - "biji **jēdzis**"
+          - biji jēgusi
+          - "būsi **jēdzis**"
+          - būsi jēgusi
+      - id: third person singular
+        values:
+          - "ir **jēdzis**"
+          - ir jēgusi
+          - "bija **jēdzis**"
+          - bija jēgusi
+          - "būs **jēdzis**"
+          - būs jēgusi
+      - id: first person plural
+        values:
+          - esam jēguši
+          - esam jēgušas
+          - bijām jēguši
+          - bijām jēgušas
+          - būsim jēguši
+          - būsim jēgušas
+      - id: second person plural
+        values:
+          - esat jēguši
+          - esat jēgušas
+          - bijāt jēguši
+          - bijāt jēgušas
+          - "būsiet jēguši, būsit jēguši"
+          - "būsiet jēgušas, būsit jēgušas"
+      - id: third person plural
+        values:
+          - ir jēguši
+          - ir jēgušas
+          - bija jēguši
+          - bija jēgušas
+          - būs jēguši
+          - būs jēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**jēdz**"
+      - id: first person plural
+        values:
+          - "jēgsim, **jēdzam**"
+      - id: second person plural
+        values:
+          - "**jēdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **jēdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**jēdzot**"
+          - jēgšot
+      - id: second person, singular and plural
+        values:
+          - "**jēdzot**"
+          - jēgšot
+      - id: third person, singular and plural
+        values:
+          - "**jēdzot**"
+          - jēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **jēdzis**"
+          - esot jēguši
+          - esot jēgusi
+          - esot jēgušas
+      - id: perfect future
+        values:
+          - "būšot **jēdzis**"
+          - būšot jēguši
+          - būšot jēgusi
+          - būšot jēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - jēgtu
+          - jēgtu
+          - jēgtu
+          - jēgtu
+      - id: past
+        values:
+          - "būtu **jēdzis**"
+          - būtu jēguši
+          - būtu jēgusi
+          - būtu jēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jājēdz**"
+      - id: past
+        values:
+          - "bija **jājēdz**"
+      - id: future
+        values:
+          - "būs **jājēdz**"
+      - id: reported
+        values:
+          - "esot **jājēdz**"
+      - id: conditional
+        values:
+          - "būtu **jājēdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**jēdzošs**"
+          - "**jēdzoši**"
+          - "**jēdzoša**"
+          - "**jēdzošas**"
+      - id: partly declinable
+        values:
+          - jēgdams
+          - jēgdami
+          - jēgdama
+          - jēgdamas
+      - id: indeclinable -ot
+        values:
+          - "**jēdzot**"
+          - "**jēdzot**"
+          - "**jēdzot**"
+          - "**jēdzot**"
+      - id: indeclinable -am
+        values:
+          - "**jēdzam**"
+          - "**jēdzam**"
+          - "**jēdzam**"
+          - "**jēdzam**"
+      - id: past active
+        values:
+          - "**jēdzis**"
+          - jēguši
+          - jēgusi
+          - jēgušas
+      - id: present passive
+        values:
+          - "**jēdzams**"
+          - "**jēdzami**"
+          - "**jēdzama**"
+          - "**jēdzamas**"
+      - id: past passive
+        values:
+          - jēgts
+          - jēgti
+          - jēgta
+          - jēgtas

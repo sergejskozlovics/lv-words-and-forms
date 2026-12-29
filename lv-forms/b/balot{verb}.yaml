@@ -1,0 +1,244 @@
+entry: balot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - baloju
+          - baloju
+          - balošu
+      - id: second person singular
+        values:
+          - balo
+          - baloji
+          - balosi
+      - id: third person singular
+        values:
+          - balo
+          - baloja
+          - balos
+      - id: first person plural
+        values:
+          - balojam
+          - balojām
+          - balosim
+      - id: second person plural
+        values:
+          - balojat
+          - balojāt
+          - "balosiet, balosit"
+      - id: third person plural
+        values:
+          - balo
+          - baloja
+          - balos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu balojis
+          - esmu balojusi
+          - biju balojis
+          - biju balojusi
+          - būšu balojis
+          - būšu balojusi
+      - id: second person singular
+        values:
+          - esi balojis
+          - esi balojusi
+          - biji balojis
+          - biji balojusi
+          - būsi balojis
+          - būsi balojusi
+      - id: third person singular
+        values:
+          - ir balojis
+          - ir balojusi
+          - bija balojis
+          - bija balojusi
+          - būs balojis
+          - būs balojusi
+      - id: first person plural
+        values:
+          - esam balojuši
+          - esam balojušas
+          - bijām balojuši
+          - bijām balojušas
+          - būsim balojuši
+          - būsim balojušas
+      - id: second person plural
+        values:
+          - esat balojuši
+          - esat balojušas
+          - bijāt balojuši
+          - bijāt balojušas
+          - "būsiet balojuši, būsit balojuši"
+          - "būsiet balojušas, būsit balojušas"
+      - id: third person plural
+        values:
+          - ir balojuši
+          - ir balojušas
+          - bija balojuši
+          - bija balojušas
+          - būs balojuši
+          - būs balojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - balo
+      - id: first person plural
+        values:
+          - balosim
+      - id: second person plural
+        values:
+          - balojiet
+      - id: third person, singular and plural
+        values:
+          - lai balo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - balojot
+          - balošot
+      - id: second person, singular and plural
+        values:
+          - balojot
+          - balošot
+      - id: third person, singular and plural
+        values:
+          - balojot
+          - balošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot balojis
+          - esot balojuši
+          - esot balojusi
+          - esot balojušas
+      - id: perfect future
+        values:
+          - būšot balojis
+          - būšot balojuši
+          - būšot balojusi
+          - būšot balojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - balotu
+          - balotu
+          - balotu
+          - balotu
+      - id: past
+        values:
+          - būtu balojis
+          - būtu balojuši
+          - būtu balojusi
+          - būtu balojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jābalo
+      - id: past
+        values:
+          - bija jābalo
+      - id: future
+        values:
+          - būs jābalo
+      - id: reported
+        values:
+          - esot jābalo
+      - id: conditional
+        values:
+          - būtu jābalo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - balojošs
+          - balojoši
+          - balojoša
+          - balojošas
+      - id: partly declinable
+        values:
+          - balodams
+          - balodami
+          - balodama
+          - balodamas
+      - id: indeclinable -ot
+        values:
+          - balojot
+          - balojot
+          - balojot
+          - balojot
+      - id: indeclinable -am
+        values:
+          - balojam
+          - balojam
+          - balojam
+          - balojam
+      - id: past active
+        values:
+          - balojis
+          - balojuši
+          - balojusi
+          - balojušas
+      - id: present passive
+        values:
+          - balojams
+          - balojami
+          - balojama
+          - balojamas
+      - id: past passive
+        values:
+          - balots
+          - baloti
+          - balota
+          - balotas

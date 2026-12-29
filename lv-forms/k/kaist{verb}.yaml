@@ -1,0 +1,244 @@
+entry: kaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kaistu
+          - "**kaitu**, kaisu"
+          - "**kaitīšu**, kaisīšu"
+      - id: second person singular
+        values:
+          - kaisti
+          - "**kaiti**, kaisi"
+          - "**kaitīsi**, kaisīsi"
+      - id: third person singular
+        values:
+          - kaist
+          - "**kaita**, kaisa"
+          - "**kaitīs**, kaisīs"
+      - id: first person plural
+        values:
+          - kaistam
+          - "**kaitām**, kaisām"
+          - "**kaitīsim**, kaisīsim"
+      - id: second person plural
+        values:
+          - kaistat
+          - "**kaitāt**, kaisāt"
+          - "**kaitīsiet**, **kaitīsit**, kaisīsiet, kaisīsit"
+      - id: third person plural
+        values:
+          - kaist
+          - "**kaita**, kaisa"
+          - "**kaitīs**, kaisīs"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **kaitis**, esmu kaisis"
+          - "esmu **kaitusi**, esmu kaisusi"
+          - "biju **kaitis**, biju kaisis"
+          - "biju **kaitusi**, biju kaisusi"
+          - "būšu **kaitis**, būšu kaisis"
+          - "būšu **kaitusi**, būšu kaisusi"
+      - id: second person singular
+        values:
+          - "esi **kaitis**, esi kaisis"
+          - "esi **kaitusi**, esi kaisusi"
+          - "biji **kaitis**, biji kaisis"
+          - "biji **kaitusi**, biji kaisusi"
+          - "būsi **kaitis**, būsi kaisis"
+          - "būsi **kaitusi**, būsi kaisusi"
+      - id: third person singular
+        values:
+          - "ir **kaitis**, ir kaisis"
+          - "ir **kaitusi**, ir kaisusi"
+          - "bija **kaitis**, bija kaisis"
+          - "bija **kaitusi**, bija kaisusi"
+          - "būs **kaitis**, būs kaisis"
+          - "būs **kaitusi**, būs kaisusi"
+      - id: first person plural
+        values:
+          - "esam **kaituši**, esam kaisuši"
+          - "esam **kaitušas**, esam kaisušas"
+          - "bijām **kaituši**, bijām kaisuši"
+          - "bijām **kaitušas**, bijām kaisušas"
+          - "būsim **kaituši**, būsim kaisuši"
+          - "būsim **kaitušas**, būsim kaisušas"
+      - id: second person plural
+        values:
+          - "esat **kaituši**, esat kaisuši"
+          - "esat **kaitušas**, esat kaisušas"
+          - "bijāt **kaituši**, bijāt kaisuši"
+          - "bijāt **kaitušas**, bijāt kaisušas"
+          - "būsiet **kaituši**, būsiet kaisuši, būsit **kaituši**, būsit kaisuši"
+          - "būsiet **kaitušas**, būsiet kaisušas, būsit **kaitušas**, būsit kaisušas"
+      - id: third person plural
+        values:
+          - "ir **kaituši**, ir kaisuši"
+          - "ir **kaitušas**, ir kaisušas"
+          - "bija **kaituši**, bija kaisuši"
+          - "bija **kaitušas**, bija kaisušas"
+          - "būs **kaituši**, būs kaisuši"
+          - "būs **kaitušas**, būs kaisušas"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kaisti
+      - id: first person plural
+        values:
+          - "**kaitīsim**, kaisīsim, kaistam"
+      - id: second person plural
+        values:
+          - kaistiet
+      - id: third person, singular and plural
+        values:
+          - lai kaist
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - kaistot
+          - "**kaitīšot**, kaisīšot"
+      - id: second person, singular and plural
+        values:
+          - kaistot
+          - "**kaitīšot**, kaisīšot"
+      - id: third person, singular and plural
+        values:
+          - kaistot
+          - "**kaitīšot**, kaisīšot"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **kaitis**, esot kaisis"
+          - "esot **kaituši**, esot kaisuši"
+          - "esot **kaitusi**, esot kaisusi"
+          - "esot **kaitušas**, esot kaisušas"
+      - id: perfect future
+        values:
+          - "būšot **kaitis**, būšot kaisis"
+          - "būšot **kaituši**, būšot kaisuši"
+          - "būšot **kaitusi**, būšot kaisusi"
+          - "būšot **kaitušas**, būšot kaisušas"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kaistu
+          - kaistu
+          - kaistu
+          - kaistu
+      - id: past
+        values:
+          - "būtu **kaitis**, būtu kaisis"
+          - "būtu **kaituši**, būtu kaisuši"
+          - "būtu **kaitusi**, būtu kaisusi"
+          - "būtu **kaitušas**, būtu kaisušas"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jākaist
+      - id: past
+        values:
+          - bija jākaist
+      - id: future
+        values:
+          - būs jākaist
+      - id: reported
+        values:
+          - esot jākaist
+      - id: conditional
+        values:
+          - būtu jākaist
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kaistošs
+          - kaistoši
+          - kaistoša
+          - kaistošas
+      - id: partly declinable
+        values:
+          - "**kaizdams**, kaisdams"
+          - "**kaizdami**, kaisdami"
+          - "**kaizdama**, kaisdama"
+          - "**kaizdamas**, kaisdamas"
+      - id: indeclinable -ot
+        values:
+          - kaistot
+          - kaistot
+          - kaistot
+          - kaistot
+      - id: indeclinable -am
+        values:
+          - kaistam
+          - kaistam
+          - kaistam
+          - kaistam
+      - id: past active
+        values:
+          - "**kaitis**, kaisis"
+          - "**kaituši**, kaisuši"
+          - "**kaitusi**, kaisusi"
+          - "**kaitušas**, kaisušas"
+      - id: present passive
+        values:
+          - kaistams
+          - kaistami
+          - kaistama
+          - kaistamas
+      - id: past passive
+        values:
+          - kaists
+          - kaisti
+          - kaista
+          - kaistas

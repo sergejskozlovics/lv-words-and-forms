@@ -1,0 +1,364 @@
+entry: slodzīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - slogu
+          - slodzīju
+          - slodzīšu
+      - id: second person singular
+        values:
+          - slogi
+          - slodzīji
+          - slodzīsi
+      - id: third person singular
+        values:
+          - sloga
+          - slodzīja
+          - slodzīs
+      - id: first person plural
+        values:
+          - slogām
+          - slodzījām
+          - slodzīsim
+      - id: second person plural
+        values:
+          - slogāt
+          - slodzījāt
+          - "slodzīsiet, slodzīsit"
+      - id: third person plural
+        values:
+          - sloga
+          - slodzīja
+          - slodzīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - slodzīju
+          - slodzīju
+          - slodzīšu
+      - id: second person singular
+        values:
+          - slodzī
+          - slodzīji
+          - slodzīsi
+      - id: third person singular
+        values:
+          - slodzī
+          - slodzīja
+          - slodzīs
+      - id: first person plural
+        values:
+          - slodzījam
+          - slodzījām
+          - slodzīsim
+      - id: second person plural
+        values:
+          - slodzījat
+          - slodzījāt
+          - "slodzīsiet, slodzīsit"
+      - id: third person plural
+        values:
+          - slodzī
+          - slodzīja
+          - slodzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu slodzījis
+          - esmu slodzījusi
+          - biju slodzījis
+          - biju slodzījusi
+          - būšu slodzījis
+          - būšu slodzījusi
+      - id: second person singular
+        values:
+          - esi slodzījis
+          - esi slodzījusi
+          - biji slodzījis
+          - biji slodzījusi
+          - būsi slodzījis
+          - būsi slodzījusi
+      - id: third person singular
+        values:
+          - ir slodzījis
+          - ir slodzījusi
+          - bija slodzījis
+          - bija slodzījusi
+          - būs slodzījis
+          - būs slodzījusi
+      - id: first person plural
+        values:
+          - esam slodzījuši
+          - esam slodzījušas
+          - bijām slodzījuši
+          - bijām slodzījušas
+          - būsim slodzījuši
+          - būsim slodzījušas
+      - id: second person plural
+        values:
+          - esat slodzījuši
+          - esat slodzījušas
+          - bijāt slodzījuši
+          - bijāt slodzījušas
+          - "būsiet slodzījuši, būsit slodzījuši"
+          - "būsiet slodzījušas, būsit slodzījušas"
+      - id: third person plural
+        values:
+          - ir slodzījuši
+          - ir slodzījušas
+          - bija slodzījuši
+          - bija slodzījušas
+          - būs slodzījuši
+          - būs slodzījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - slogi
+          - slodzī
+      - id: first person plural
+        values:
+          - "slodzīsim, slogām"
+          - "slodzīsim, slodzījam"
+      - id: second person plural
+        values:
+          - slogiet
+          - slodzījiet
+      - id: third person, singular and plural
+        values:
+          - lai sloga
+          - lai slodzī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - slogot
+          - slodzīšot
+      - id: second person, singular and plural
+        values:
+          - slogot
+          - slodzīšot
+      - id: third person, singular and plural
+        values:
+          - slogot
+          - slodzīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - slodzījot
+          - slodzīšot
+      - id: second person, singular and plural
+        values:
+          - slodzījot
+          - slodzīšot
+      - id: third person, singular and plural
+        values:
+          - slodzījot
+          - slodzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot slodzījis
+          - esot slodzījuši
+          - esot slodzījusi
+          - esot slodzījušas
+      - id: perfect future
+        values:
+          - būšot slodzījis
+          - būšot slodzījuši
+          - būšot slodzījusi
+          - būšot slodzījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - slodzītu
+          - slodzītu
+          - slodzītu
+          - slodzītu
+      - id: past
+        values:
+          - būtu slodzījis
+          - būtu slodzījuši
+          - būtu slodzījusi
+          - būtu slodzījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāsloga
+          - jāslodzī
+      - id: past
+        values:
+          - bija jāsloga
+          - bija jāslodzī
+      - id: future
+        values:
+          - būs jāsloga
+          - būs jāslodzī
+      - id: reported
+        values:
+          - esot jāsloga
+          - esot jāslodzī
+      - id: conditional
+        values:
+          - būtu jāsloga
+          - būtu jāslodzī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - slogošs
+          - slogoši
+          - slogoša
+          - slogošas
+      - id: partly declinable
+        values:
+          - slodzīdams
+          - slodzīdami
+          - slodzīdama
+          - slodzīdamas
+      - id: indeclinable -ot
+        values:
+          - slogot
+          - slogot
+          - slogot
+          - slogot
+      - id: indeclinable -am
+        values:
+          - slogām
+          - slogām
+          - slogām
+          - slogām
+      - id: past active
+        values:
+          - slodzījis
+          - slodzījuši
+          - slodzījusi
+          - slodzījušas
+      - id: present passive
+        values:
+          - slogāms
+          - slogāmi
+          - slogāma
+          - slogāmas
+      - id: past passive
+        values:
+          - slodzīts
+          - slodzīti
+          - slodzīta
+          - slodzītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - slodzījošs
+          - slodzījoši
+          - slodzījoša
+          - slodzījošas
+      - id: partly declinable
+        values:
+          - slodzīdams
+          - slodzīdami
+          - slodzīdama
+          - slodzīdamas
+      - id: indeclinable -ot
+        values:
+          - slodzījot
+          - slodzījot
+          - slodzījot
+          - slodzījot
+      - id: indeclinable -am
+        values:
+          - slodzījam
+          - slodzījam
+          - slodzījam
+          - slodzījam
+      - id: past active
+        values:
+          - slodzījis
+          - slodzījuši
+          - slodzījusi
+          - slodzījušas
+      - id: present passive
+        values:
+          - slodzījams
+          - slodzījami
+          - slodzījama
+          - slodzījamas
+      - id: past passive
+        values:
+          - slodzīts
+          - slodzīti
+          - slodzīta
+          - slodzītas

@@ -1,0 +1,244 @@
+entry: sasmelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sasmeļu**"
+          - "**sasmēlu**"
+          - sasmelšu
+      - id: second person singular
+        values:
+          - sasmel
+          - "**sasmēli**"
+          - sasmelsi
+      - id: third person singular
+        values:
+          - "**sasmeļ**"
+          - "**sasmēla**"
+          - sasmels
+      - id: first person plural
+        values:
+          - "**sasmeļam**"
+          - "**sasmēlām**"
+          - sasmelsim
+      - id: second person plural
+        values:
+          - "**sasmeļat**"
+          - "**sasmēlāt**"
+          - "sasmelsiet, sasmelsit"
+      - id: third person plural
+        values:
+          - "**sasmeļ**"
+          - "**sasmēla**"
+          - sasmels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sasmēlis**"
+          - "esmu **sasmēlusi**"
+          - "biju **sasmēlis**"
+          - "biju **sasmēlusi**"
+          - "būšu **sasmēlis**"
+          - "būšu **sasmēlusi**"
+      - id: second person singular
+        values:
+          - "esi **sasmēlis**"
+          - "esi **sasmēlusi**"
+          - "biji **sasmēlis**"
+          - "biji **sasmēlusi**"
+          - "būsi **sasmēlis**"
+          - "būsi **sasmēlusi**"
+      - id: third person singular
+        values:
+          - "ir **sasmēlis**"
+          - "ir **sasmēlusi**"
+          - "bija **sasmēlis**"
+          - "bija **sasmēlusi**"
+          - "būs **sasmēlis**"
+          - "būs **sasmēlusi**"
+      - id: first person plural
+        values:
+          - "esam **sasmēluši**"
+          - "esam **sasmēlušas**"
+          - "bijām **sasmēluši**"
+          - "bijām **sasmēlušas**"
+          - "būsim **sasmēluši**"
+          - "būsim **sasmēlušas**"
+      - id: second person plural
+        values:
+          - "esat **sasmēluši**"
+          - "esat **sasmēlušas**"
+          - "bijāt **sasmēluši**"
+          - "bijāt **sasmēlušas**"
+          - "būsiet **sasmēluši**, būsit **sasmēluši**"
+          - "būsiet **sasmēlušas**, būsit **sasmēlušas**"
+      - id: third person plural
+        values:
+          - "ir **sasmēluši**"
+          - "ir **sasmēlušas**"
+          - "bija **sasmēluši**"
+          - "bija **sasmēlušas**"
+          - "būs **sasmēluši**"
+          - "būs **sasmēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sasmel
+      - id: first person plural
+        values:
+          - sasmelsim
+      - id: second person plural
+        values:
+          - sasmeliet
+      - id: third person, singular and plural
+        values:
+          - "lai **sasmeļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sasmeļot**"
+          - sasmelšot
+      - id: second person, singular and plural
+        values:
+          - "**sasmeļot**"
+          - sasmelšot
+      - id: third person, singular and plural
+        values:
+          - "**sasmeļot**"
+          - sasmelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sasmēlis**"
+          - "esot **sasmēluši**"
+          - "esot **sasmēlusi**"
+          - "esot **sasmēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **sasmēlis**"
+          - "būšot **sasmēluši**"
+          - "būšot **sasmēlusi**"
+          - "būšot **sasmēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sasmeltu
+          - sasmeltu
+          - sasmeltu
+          - sasmeltu
+      - id: past
+        values:
+          - "būtu **sasmēlis**"
+          - "būtu **sasmēluši**"
+          - "būtu **sasmēlusi**"
+          - "būtu **sasmēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsasmeļ**"
+      - id: past
+        values:
+          - "bija **jāsasmeļ**"
+      - id: future
+        values:
+          - "būs **jāsasmeļ**"
+      - id: reported
+        values:
+          - "esot **jāsasmeļ**"
+      - id: conditional
+        values:
+          - "būtu **jāsasmeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sasmeļošs**"
+          - "**sasmeļoši**"
+          - "**sasmeļoša**"
+          - "**sasmeļošas**"
+      - id: partly declinable
+        values:
+          - sasmeldams
+          - sasmeldami
+          - sasmeldama
+          - sasmeldamas
+      - id: indeclinable -ot
+        values:
+          - "**sasmeļot**"
+          - "**sasmeļot**"
+          - "**sasmeļot**"
+          - "**sasmeļot**"
+      - id: indeclinable -am
+        values:
+          - "**sasmeļam**"
+          - "**sasmeļam**"
+          - "**sasmeļam**"
+          - "**sasmeļam**"
+      - id: past active
+        values:
+          - "**sasmēlis**"
+          - "**sasmēluši**"
+          - "**sasmēlusi**"
+          - "**sasmēlušas**"
+      - id: present passive
+        values:
+          - "**sasmeļams**"
+          - "**sasmeļami**"
+          - "**sasmeļama**"
+          - "**sasmeļamas**"
+      - id: past passive
+        values:
+          - sasmelts
+          - sasmelti
+          - sasmelta
+          - sasmeltas

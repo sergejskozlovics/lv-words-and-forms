@@ -1,0 +1,39 @@
+entry: paciente
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - paciente
+          - pacientes
+      - id: genitive
+        values:
+          - pacientes
+          - "**pacienšu**"
+      - id: dative
+        values:
+          - pacientei
+          - pacientēm
+      - id: accusative
+        values:
+          - pacienti
+          - pacientes
+      - id: instrumental
+        values:
+          - ar pacienti
+          - ar pacientēm
+      - id: locative
+        values:
+          - pacientē
+          - pacientēs
+      - id: vocative
+        values:
+          - "paciente, pacient"
+          - pacientes

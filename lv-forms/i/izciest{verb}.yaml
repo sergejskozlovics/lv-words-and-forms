@@ -1,0 +1,244 @@
+entry: izciest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izciešu**"
+          - "**izcietu**"
+          - "**izcietīšu**"
+      - id: second person singular
+        values:
+          - "**izciet**"
+          - "**izcieti**"
+          - "**izcietīsi**"
+      - id: third person singular
+        values:
+          - "**izcieš**"
+          - "**izcieta**"
+          - "**izcietīs**"
+      - id: first person plural
+        values:
+          - "**izciešam**"
+          - "**izcietām**"
+          - "**izcietīsim**"
+      - id: second person plural
+        values:
+          - "**izciešat**"
+          - "**izcietāt**"
+          - "**izcietīsiet**, **izcietīsit**"
+      - id: third person plural
+        values:
+          - "**izcieš**"
+          - "**izcieta**"
+          - "**izcietīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izcietis**"
+          - "esmu **izcietusi**"
+          - "biju **izcietis**"
+          - "biju **izcietusi**"
+          - "būšu **izcietis**"
+          - "būšu **izcietusi**"
+      - id: second person singular
+        values:
+          - "esi **izcietis**"
+          - "esi **izcietusi**"
+          - "biji **izcietis**"
+          - "biji **izcietusi**"
+          - "būsi **izcietis**"
+          - "būsi **izcietusi**"
+      - id: third person singular
+        values:
+          - "ir **izcietis**"
+          - "ir **izcietusi**"
+          - "bija **izcietis**"
+          - "bija **izcietusi**"
+          - "būs **izcietis**"
+          - "būs **izcietusi**"
+      - id: first person plural
+        values:
+          - "esam **izcietuši**"
+          - "esam **izcietušas**"
+          - "bijām **izcietuši**"
+          - "bijām **izcietušas**"
+          - "būsim **izcietuši**"
+          - "būsim **izcietušas**"
+      - id: second person plural
+        values:
+          - "esat **izcietuši**"
+          - "esat **izcietušas**"
+          - "bijāt **izcietuši**"
+          - "bijāt **izcietušas**"
+          - "būsiet **izcietuši**, būsit **izcietuši**"
+          - "būsiet **izcietušas**, būsit **izcietušas**"
+      - id: third person plural
+        values:
+          - "ir **izcietuši**"
+          - "ir **izcietušas**"
+          - "bija **izcietuši**"
+          - "bija **izcietušas**"
+          - "būs **izcietuši**"
+          - "būs **izcietušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izciet**"
+      - id: first person plural
+        values:
+          - "**izcietīsim**"
+      - id: second person plural
+        values:
+          - "**izcietiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izcieš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izciešot**"
+          - "**izcietīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izciešot**"
+          - "**izcietīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izciešot**"
+          - "**izcietīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izcietis**"
+          - "esot **izcietuši**"
+          - "esot **izcietusi**"
+          - "esot **izcietušas**"
+      - id: perfect future
+        values:
+          - "būšot **izcietis**"
+          - "būšot **izcietuši**"
+          - "būšot **izcietusi**"
+          - "būšot **izcietušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izciestu
+          - izciestu
+          - izciestu
+          - izciestu
+      - id: past
+        values:
+          - "būtu **izcietis**"
+          - "būtu **izcietuši**"
+          - "būtu **izcietusi**"
+          - "būtu **izcietušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizcieš**"
+      - id: past
+        values:
+          - "bija **jāizcieš**"
+      - id: future
+        values:
+          - "būs **jāizcieš**"
+      - id: reported
+        values:
+          - "esot **jāizcieš**"
+      - id: conditional
+        values:
+          - "būtu **jāizcieš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izciešošs**"
+          - "**izciešoši**"
+          - "**izciešoša**"
+          - "**izciešošas**"
+      - id: partly declinable
+        values:
+          - "**izciezdams**"
+          - "**izciezdami**"
+          - "**izciezdama**"
+          - "**izciezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izciešot**"
+          - "**izciešot**"
+          - "**izciešot**"
+          - "**izciešot**"
+      - id: indeclinable -am
+        values:
+          - "**izciešam**"
+          - "**izciešam**"
+          - "**izciešam**"
+          - "**izciešam**"
+      - id: past active
+        values:
+          - "**izcietis**"
+          - "**izcietuši**"
+          - "**izcietusi**"
+          - "**izcietušas**"
+      - id: present passive
+        values:
+          - "**izciešams**"
+          - "**izciešami**"
+          - "**izciešama**"
+          - "**izciešamas**"
+      - id: past passive
+        values:
+          - izciests
+          - izciesti
+          - izciesta
+          - izciestas

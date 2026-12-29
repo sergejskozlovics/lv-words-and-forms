@@ -1,0 +1,244 @@
+entry: gaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**gaužu**"
+          - "**gaudu**"
+          - "**gaudīšu**"
+      - id: second person singular
+        values:
+          - "**gaud**"
+          - "**gaudi**"
+          - "**gaudīsi**"
+      - id: third person singular
+        values:
+          - "**gauž**"
+          - "**gauda**"
+          - "**gaudīs**"
+      - id: first person plural
+        values:
+          - "**gaužam**"
+          - "**gaudām**"
+          - "**gaudīsim**"
+      - id: second person plural
+        values:
+          - "**gaužat**"
+          - "**gaudāt**"
+          - "**gaudīsiet**, **gaudīsit**"
+      - id: third person plural
+        values:
+          - "**gauž**"
+          - "**gauda**"
+          - "**gaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **gaudis**"
+          - "esmu **gaudusi**"
+          - "biju **gaudis**"
+          - "biju **gaudusi**"
+          - "būšu **gaudis**"
+          - "būšu **gaudusi**"
+      - id: second person singular
+        values:
+          - "esi **gaudis**"
+          - "esi **gaudusi**"
+          - "biji **gaudis**"
+          - "biji **gaudusi**"
+          - "būsi **gaudis**"
+          - "būsi **gaudusi**"
+      - id: third person singular
+        values:
+          - "ir **gaudis**"
+          - "ir **gaudusi**"
+          - "bija **gaudis**"
+          - "bija **gaudusi**"
+          - "būs **gaudis**"
+          - "būs **gaudusi**"
+      - id: first person plural
+        values:
+          - "esam **gauduši**"
+          - "esam **gaudušas**"
+          - "bijām **gauduši**"
+          - "bijām **gaudušas**"
+          - "būsim **gauduši**"
+          - "būsim **gaudušas**"
+      - id: second person plural
+        values:
+          - "esat **gauduši**"
+          - "esat **gaudušas**"
+          - "bijāt **gauduši**"
+          - "bijāt **gaudušas**"
+          - "būsiet **gauduši**, būsit **gauduši**"
+          - "būsiet **gaudušas**, būsit **gaudušas**"
+      - id: third person plural
+        values:
+          - "ir **gauduši**"
+          - "ir **gaudušas**"
+          - "bija **gauduši**"
+          - "bija **gaudušas**"
+          - "būs **gauduši**"
+          - "būs **gaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**gaud**"
+      - id: first person plural
+        values:
+          - "**gaudīsim**, **gaužam**"
+      - id: second person plural
+        values:
+          - "**gaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **gauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**gaužot**"
+          - "**gaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**gaužot**"
+          - "**gaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**gaužot**"
+          - "**gaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **gaudis**"
+          - "esot **gauduši**"
+          - "esot **gaudusi**"
+          - "esot **gaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **gaudis**"
+          - "būšot **gauduši**"
+          - "būšot **gaudusi**"
+          - "būšot **gaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gaustu
+          - gaustu
+          - gaustu
+          - gaustu
+      - id: past
+        values:
+          - "būtu **gaudis**"
+          - "būtu **gauduši**"
+          - "būtu **gaudusi**"
+          - "būtu **gaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāgauž**"
+      - id: past
+        values:
+          - "bija **jāgauž**"
+      - id: future
+        values:
+          - "būs **jāgauž**"
+      - id: reported
+        values:
+          - "esot **jāgauž**"
+      - id: conditional
+        values:
+          - "būtu **jāgauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**gaužošs**"
+          - "**gaužoši**"
+          - "**gaužoša**"
+          - "**gaužošas**"
+      - id: partly declinable
+        values:
+          - "**gauzdams**"
+          - "**gauzdami**"
+          - "**gauzdama**"
+          - "**gauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**gaužot**"
+          - "**gaužot**"
+          - "**gaužot**"
+          - "**gaužot**"
+      - id: indeclinable -am
+        values:
+          - "**gaužam**"
+          - "**gaužam**"
+          - "**gaužam**"
+          - "**gaužam**"
+      - id: past active
+        values:
+          - "**gaudis**"
+          - "**gauduši**"
+          - "**gaudusi**"
+          - "**gaudušas**"
+      - id: present passive
+        values:
+          - "**gaužams**"
+          - "**gaužami**"
+          - "**gaužama**"
+          - "**gaužamas**"
+      - id: past passive
+        values:
+          - gausts
+          - gausti
+          - gausta
+          - gaustas

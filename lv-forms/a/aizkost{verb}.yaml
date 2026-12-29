@@ -1,0 +1,244 @@
+entry: aizkost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizkožu**"
+          - "**aizkodu**"
+          - "**aizkodīšu**"
+      - id: second person singular
+        values:
+          - "**aizkod**"
+          - "**aizkodi**"
+          - "**aizkodīsi**"
+      - id: third person singular
+        values:
+          - "**aizkož**"
+          - "**aizkoda**"
+          - "**aizkodīs**"
+      - id: first person plural
+        values:
+          - "**aizkožam**"
+          - "**aizkodām**"
+          - "**aizkodīsim**"
+      - id: second person plural
+        values:
+          - "**aizkožat**"
+          - "**aizkodāt**"
+          - "**aizkodīsiet**, **aizkodīsit**"
+      - id: third person plural
+        values:
+          - "**aizkož**"
+          - "**aizkoda**"
+          - "**aizkodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizkodis**"
+          - "esmu **aizkodusi**"
+          - "biju **aizkodis**"
+          - "biju **aizkodusi**"
+          - "būšu **aizkodis**"
+          - "būšu **aizkodusi**"
+      - id: second person singular
+        values:
+          - "esi **aizkodis**"
+          - "esi **aizkodusi**"
+          - "biji **aizkodis**"
+          - "biji **aizkodusi**"
+          - "būsi **aizkodis**"
+          - "būsi **aizkodusi**"
+      - id: third person singular
+        values:
+          - "ir **aizkodis**"
+          - "ir **aizkodusi**"
+          - "bija **aizkodis**"
+          - "bija **aizkodusi**"
+          - "būs **aizkodis**"
+          - "būs **aizkodusi**"
+      - id: first person plural
+        values:
+          - "esam **aizkoduši**"
+          - "esam **aizkodušas**"
+          - "bijām **aizkoduši**"
+          - "bijām **aizkodušas**"
+          - "būsim **aizkoduši**"
+          - "būsim **aizkodušas**"
+      - id: second person plural
+        values:
+          - "esat **aizkoduši**"
+          - "esat **aizkodušas**"
+          - "bijāt **aizkoduši**"
+          - "bijāt **aizkodušas**"
+          - "būsiet **aizkoduši**, būsit **aizkoduši**"
+          - "būsiet **aizkodušas**, būsit **aizkodušas**"
+      - id: third person plural
+        values:
+          - "ir **aizkoduši**"
+          - "ir **aizkodušas**"
+          - "bija **aizkoduši**"
+          - "bija **aizkodušas**"
+          - "būs **aizkoduši**"
+          - "būs **aizkodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizkod**"
+      - id: first person plural
+        values:
+          - "**aizkodīsim**, **aizkožam**"
+      - id: second person plural
+        values:
+          - "**aizkodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizkož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizkožot**"
+          - "**aizkodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**aizkožot**"
+          - "**aizkodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**aizkožot**"
+          - "**aizkodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizkodis**"
+          - "esot **aizkoduši**"
+          - "esot **aizkodusi**"
+          - "esot **aizkodušas**"
+      - id: perfect future
+        values:
+          - "būšot **aizkodis**"
+          - "būšot **aizkoduši**"
+          - "būšot **aizkodusi**"
+          - "būšot **aizkodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizkostu
+          - aizkostu
+          - aizkostu
+          - aizkostu
+      - id: past
+        values:
+          - "būtu **aizkodis**"
+          - "būtu **aizkoduši**"
+          - "būtu **aizkodusi**"
+          - "būtu **aizkodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizkož**"
+      - id: past
+        values:
+          - "bija **jāaizkož**"
+      - id: future
+        values:
+          - "būs **jāaizkož**"
+      - id: reported
+        values:
+          - "esot **jāaizkož**"
+      - id: conditional
+        values:
+          - "būtu **jāaizkož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizkožošs**"
+          - "**aizkožoši**"
+          - "**aizkožoša**"
+          - "**aizkožošas**"
+      - id: partly declinable
+        values:
+          - "**aizkozdams**"
+          - "**aizkozdami**"
+          - "**aizkozdama**"
+          - "**aizkozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**aizkožot**"
+          - "**aizkožot**"
+          - "**aizkožot**"
+          - "**aizkožot**"
+      - id: indeclinable -am
+        values:
+          - "**aizkožam**"
+          - "**aizkožam**"
+          - "**aizkožam**"
+          - "**aizkožam**"
+      - id: past active
+        values:
+          - "**aizkodis**"
+          - "**aizkoduši**"
+          - "**aizkodusi**"
+          - "**aizkodušas**"
+      - id: present passive
+        values:
+          - "**aizkožams**"
+          - "**aizkožami**"
+          - "**aizkožama**"
+          - "**aizkožamas**"
+      - id: past passive
+        values:
+          - aizkosts
+          - aizkosti
+          - aizkosta
+          - aizkostas

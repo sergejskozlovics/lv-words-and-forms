@@ -1,0 +1,244 @@
+entry: atnest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atnesu
+          - atnesu
+          - atnesīšu
+      - id: second person singular
+        values:
+          - atnes
+          - atnesi
+          - atnesīsi
+      - id: third person singular
+        values:
+          - atnes
+          - atnesa
+          - atnesīs
+      - id: first person plural
+        values:
+          - atnesam
+          - atnesām
+          - atnesīsim
+      - id: second person plural
+        values:
+          - atnesat
+          - atnesāt
+          - "atnesīsiet, atnesīsit"
+      - id: third person plural
+        values:
+          - atnes
+          - atnesa
+          - atnesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu atnesis
+          - esmu atnesusi
+          - biju atnesis
+          - biju atnesusi
+          - būšu atnesis
+          - būšu atnesusi
+      - id: second person singular
+        values:
+          - esi atnesis
+          - esi atnesusi
+          - biji atnesis
+          - biji atnesusi
+          - būsi atnesis
+          - būsi atnesusi
+      - id: third person singular
+        values:
+          - ir atnesis
+          - ir atnesusi
+          - bija atnesis
+          - bija atnesusi
+          - būs atnesis
+          - būs atnesusi
+      - id: first person plural
+        values:
+          - esam atnesuši
+          - esam atnesušas
+          - bijām atnesuši
+          - bijām atnesušas
+          - būsim atnesuši
+          - būsim atnesušas
+      - id: second person plural
+        values:
+          - esat atnesuši
+          - esat atnesušas
+          - bijāt atnesuši
+          - bijāt atnesušas
+          - "būsiet atnesuši, būsit atnesuši"
+          - "būsiet atnesušas, būsit atnesušas"
+      - id: third person plural
+        values:
+          - ir atnesuši
+          - ir atnesušas
+          - bija atnesuši
+          - bija atnesušas
+          - būs atnesuši
+          - būs atnesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atnes
+      - id: first person plural
+        values:
+          - atnesīsim
+      - id: second person plural
+        values:
+          - atnesiet
+      - id: third person, singular and plural
+        values:
+          - lai atnes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atnesot
+          - atnesīšot
+      - id: second person, singular and plural
+        values:
+          - atnesot
+          - atnesīšot
+      - id: third person, singular and plural
+        values:
+          - atnesot
+          - atnesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot atnesis
+          - esot atnesuši
+          - esot atnesusi
+          - esot atnesušas
+      - id: perfect future
+        values:
+          - būšot atnesis
+          - būšot atnesuši
+          - būšot atnesusi
+          - būšot atnesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atnestu
+          - atnestu
+          - atnestu
+          - atnestu
+      - id: past
+        values:
+          - būtu atnesis
+          - būtu atnesuši
+          - būtu atnesusi
+          - būtu atnesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatnes
+      - id: past
+        values:
+          - bija jāatnes
+      - id: future
+        values:
+          - būs jāatnes
+      - id: reported
+        values:
+          - esot jāatnes
+      - id: conditional
+        values:
+          - būtu jāatnes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atnesošs
+          - atnesoši
+          - atnesoša
+          - atnesošas
+      - id: partly declinable
+        values:
+          - atnesdams
+          - atnesdami
+          - atnesdama
+          - atnesdamas
+      - id: indeclinable -ot
+        values:
+          - atnesot
+          - atnesot
+          - atnesot
+          - atnesot
+      - id: indeclinable -am
+        values:
+          - atnesam
+          - atnesam
+          - atnesam
+          - atnesam
+      - id: past active
+        values:
+          - atnesis
+          - atnesuši
+          - atnesusi
+          - atnesušas
+      - id: present passive
+        values:
+          - atnesams
+          - atnesami
+          - atnesama
+          - atnesamas
+      - id: past passive
+        values:
+          - atnests
+          - atnesti
+          - atnesta
+          - atnestas

@@ -1,0 +1,244 @@
+entry: pierimt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pierimstu
+          - pierimu
+          - pierimšu
+      - id: second person singular
+        values:
+          - pierimsti
+          - pierimi
+          - pierimsi
+      - id: third person singular
+        values:
+          - pierimst
+          - pierima
+          - pierims
+      - id: first person plural
+        values:
+          - pierimstam
+          - pierimām
+          - pierimsim
+      - id: second person plural
+        values:
+          - pierimstat
+          - pierimāt
+          - "pierimsiet, pierimsit"
+      - id: third person plural
+        values:
+          - pierimst
+          - pierima
+          - pierims
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pierimis
+          - esmu pierimusi
+          - biju pierimis
+          - biju pierimusi
+          - būšu pierimis
+          - būšu pierimusi
+      - id: second person singular
+        values:
+          - esi pierimis
+          - esi pierimusi
+          - biji pierimis
+          - biji pierimusi
+          - būsi pierimis
+          - būsi pierimusi
+      - id: third person singular
+        values:
+          - ir pierimis
+          - ir pierimusi
+          - bija pierimis
+          - bija pierimusi
+          - būs pierimis
+          - būs pierimusi
+      - id: first person plural
+        values:
+          - esam pierimuši
+          - esam pierimušas
+          - bijām pierimuši
+          - bijām pierimušas
+          - būsim pierimuši
+          - būsim pierimušas
+      - id: second person plural
+        values:
+          - esat pierimuši
+          - esat pierimušas
+          - bijāt pierimuši
+          - bijāt pierimušas
+          - "būsiet pierimuši, būsit pierimuši"
+          - "būsiet pierimušas, būsit pierimušas"
+      - id: third person plural
+        values:
+          - ir pierimuši
+          - ir pierimušas
+          - bija pierimuši
+          - bija pierimušas
+          - būs pierimuši
+          - būs pierimušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pierimsti
+      - id: first person plural
+        values:
+          - "pierimsim, pierimstam"
+      - id: second person plural
+        values:
+          - pierimstiet
+      - id: third person, singular and plural
+        values:
+          - lai pierimst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pierimstot
+          - pierimšot
+      - id: second person, singular and plural
+        values:
+          - pierimstot
+          - pierimšot
+      - id: third person, singular and plural
+        values:
+          - pierimstot
+          - pierimšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pierimis
+          - esot pierimuši
+          - esot pierimusi
+          - esot pierimušas
+      - id: perfect future
+        values:
+          - būšot pierimis
+          - būšot pierimuši
+          - būšot pierimusi
+          - būšot pierimušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pierimtu
+          - pierimtu
+          - pierimtu
+          - pierimtu
+      - id: past
+        values:
+          - būtu pierimis
+          - būtu pierimuši
+          - būtu pierimusi
+          - būtu pierimušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpierimst
+      - id: past
+        values:
+          - bija jāpierimst
+      - id: future
+        values:
+          - būs jāpierimst
+      - id: reported
+        values:
+          - esot jāpierimst
+      - id: conditional
+        values:
+          - būtu jāpierimst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pierimstošs
+          - pierimstoši
+          - pierimstoša
+          - pierimstošas
+      - id: partly declinable
+        values:
+          - pierimdams
+          - pierimdami
+          - pierimdama
+          - pierimdamas
+      - id: indeclinable -ot
+        values:
+          - pierimstot
+          - pierimstot
+          - pierimstot
+          - pierimstot
+      - id: indeclinable -am
+        values:
+          - pierimstam
+          - pierimstam
+          - pierimstam
+          - pierimstam
+      - id: past active
+        values:
+          - pierimis
+          - pierimuši
+          - pierimusi
+          - pierimušas
+      - id: present passive
+        values:
+          - pierimstams
+          - pierimstami
+          - pierimstama
+          - pierimstamas
+      - id: past passive
+        values:
+          - pierimts
+          - pierimti
+          - pierimta
+          - pierimtas

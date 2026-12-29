@@ -1,0 +1,244 @@
+entry: aizmesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizmetos**"
+          - "**aizmetos**"
+          - "**aizmetīšos**"
+      - id: second person singular
+        values:
+          - "**aizmeties**"
+          - "**aizmeties**"
+          - "**aizmetīsies**"
+      - id: third person singular
+        values:
+          - "**aizmetas**"
+          - "**aizmetās**"
+          - "**aizmetīsies**"
+      - id: first person plural
+        values:
+          - "**aizmetamies**"
+          - "**aizmetāmies**"
+          - "**aizmetīsimies**"
+      - id: second person plural
+        values:
+          - "**aizmetaties**"
+          - "**aizmetāties**"
+          - "**aizmetīsieties**, **aizmetīsities**"
+      - id: third person plural
+        values:
+          - "**aizmetas**"
+          - "**aizmetās**"
+          - "**aizmetīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizmeties**"
+          - "esmu **aizmetusies**"
+          - "biju **aizmeties**"
+          - "biju **aizmetusies**"
+          - "būšu **aizmeties**"
+          - "būšu **aizmetusies**"
+      - id: second person singular
+        values:
+          - "esi **aizmeties**"
+          - "esi **aizmetusies**"
+          - "biji **aizmeties**"
+          - "biji **aizmetusies**"
+          - "būsi **aizmeties**"
+          - "būsi **aizmetusies**"
+      - id: third person singular
+        values:
+          - "ir **aizmeties**"
+          - "ir **aizmetusies**"
+          - "bija **aizmeties**"
+          - "bija **aizmetusies**"
+          - "būs **aizmeties**"
+          - "būs **aizmetusies**"
+      - id: first person plural
+        values:
+          - "esam **aizmetušies**"
+          - "esam **aizmetušās**"
+          - "bijām **aizmetušies**"
+          - "bijām **aizmetušās**"
+          - "būsim **aizmetušies**"
+          - "būsim **aizmetušās**"
+      - id: second person plural
+        values:
+          - "esat **aizmetušies**"
+          - "esat **aizmetušās**"
+          - "bijāt **aizmetušies**"
+          - "bijāt **aizmetušās**"
+          - "būsiet **aizmetušies**, būsit **aizmetušies**"
+          - "būsiet **aizmetušās**, būsit **aizmetušās**"
+      - id: third person plural
+        values:
+          - "ir **aizmetušies**"
+          - "ir **aizmetušās**"
+          - "bija **aizmetušies**"
+          - "bija **aizmetušās**"
+          - "būs **aizmetušies**"
+          - "būs **aizmetušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizmeties**"
+      - id: first person plural
+        values:
+          - "**aizmetīsimies**, **aizmetamies**"
+      - id: second person plural
+        values:
+          - "**aizmetieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizmetas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizmetoties**"
+          - "**aizmetīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**aizmetoties**"
+          - "**aizmetīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**aizmetoties**"
+          - "**aizmetīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizmeties**"
+          - "esot **aizmetušies**"
+          - "esot **aizmetusies**"
+          - "esot **aizmetušās**"
+      - id: perfect future
+        values:
+          - "būšot **aizmeties**"
+          - "būšot **aizmetušies**"
+          - "būšot **aizmetusies**"
+          - "būšot **aizmetušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizmestos
+          - aizmestos
+          - aizmestos
+          - aizmestos
+      - id: past
+        values:
+          - "būtu **aizmeties**"
+          - "būtu **aizmetušies**"
+          - "būtu **aizmetusies**"
+          - "būtu **aizmetušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizmetas**"
+      - id: past
+        values:
+          - "bija **jāaizmetas**"
+      - id: future
+        values:
+          - "būs **jāaizmetas**"
+      - id: reported
+        values:
+          - "esot **jāaizmetas**"
+      - id: conditional
+        values:
+          - "būtu **jāaizmetas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizmetošies**"
+          - "**aizmetošies**"
+          - "**aizmetošās**"
+          - "**aizmetošās**"
+      - id: partly declinable
+        values:
+          - "**aizmezdamies**"
+          - "**aizmezdamies**"
+          - "**aizmezdamās**"
+          - "**aizmezdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**aizmetoties**"
+          - "**aizmetoties**"
+          - "**aizmetoties**"
+          - "**aizmetoties**"
+      - id: indeclinable -am
+        values:
+          - "**aizmetamies**"
+          - "**aizmetamies**"
+          - "**aizmetamies**"
+          - "**aizmetamies**"
+      - id: past active
+        values:
+          - "**aizmeties**"
+          - "**aizmetušies**"
+          - "**aizmetusies**"
+          - "**aizmetušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

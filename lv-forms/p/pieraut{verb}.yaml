@@ -1,0 +1,244 @@
+entry: pieraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pierauju**"
+          - "**pierāvu**"
+          - pieraušu
+      - id: second person singular
+        values:
+          - "**pierauj**"
+          - "**pierāvi**"
+          - pierausi
+      - id: third person singular
+        values:
+          - "**pierauj**"
+          - "**pierāva**"
+          - pieraus
+      - id: first person plural
+        values:
+          - "**pieraujam**"
+          - "**pierāvām**"
+          - pierausim
+      - id: second person plural
+        values:
+          - "**pieraujat**"
+          - "**pierāvāt**"
+          - "pierausiet, pierausit"
+      - id: third person plural
+        values:
+          - "**pierauj**"
+          - "**pierāva**"
+          - pieraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pierāvis**"
+          - "esmu **pierāvusi**"
+          - "biju **pierāvis**"
+          - "biju **pierāvusi**"
+          - "būšu **pierāvis**"
+          - "būšu **pierāvusi**"
+      - id: second person singular
+        values:
+          - "esi **pierāvis**"
+          - "esi **pierāvusi**"
+          - "biji **pierāvis**"
+          - "biji **pierāvusi**"
+          - "būsi **pierāvis**"
+          - "būsi **pierāvusi**"
+      - id: third person singular
+        values:
+          - "ir **pierāvis**"
+          - "ir **pierāvusi**"
+          - "bija **pierāvis**"
+          - "bija **pierāvusi**"
+          - "būs **pierāvis**"
+          - "būs **pierāvusi**"
+      - id: first person plural
+        values:
+          - "esam **pierāvuši**"
+          - "esam **pierāvušas**"
+          - "bijām **pierāvuši**"
+          - "bijām **pierāvušas**"
+          - "būsim **pierāvuši**"
+          - "būsim **pierāvušas**"
+      - id: second person plural
+        values:
+          - "esat **pierāvuši**"
+          - "esat **pierāvušas**"
+          - "bijāt **pierāvuši**"
+          - "bijāt **pierāvušas**"
+          - "būsiet **pierāvuši**, būsit **pierāvuši**"
+          - "būsiet **pierāvušas**, būsit **pierāvušas**"
+      - id: third person plural
+        values:
+          - "ir **pierāvuši**"
+          - "ir **pierāvušas**"
+          - "bija **pierāvuši**"
+          - "bija **pierāvušas**"
+          - "būs **pierāvuši**"
+          - "būs **pierāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pierauj**"
+      - id: first person plural
+        values:
+          - pierausim
+      - id: second person plural
+        values:
+          - "**pieraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pierauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieraujot**"
+          - pieraušot
+      - id: second person, singular and plural
+        values:
+          - "**pieraujot**"
+          - pieraušot
+      - id: third person, singular and plural
+        values:
+          - "**pieraujot**"
+          - pieraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pierāvis**"
+          - "esot **pierāvuši**"
+          - "esot **pierāvusi**"
+          - "esot **pierāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **pierāvis**"
+          - "būšot **pierāvuši**"
+          - "būšot **pierāvusi**"
+          - "būšot **pierāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pierautu
+          - pierautu
+          - pierautu
+          - pierautu
+      - id: past
+        values:
+          - "būtu **pierāvis**"
+          - "būtu **pierāvuši**"
+          - "būtu **pierāvusi**"
+          - "būtu **pierāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpierauj**"
+      - id: past
+        values:
+          - "bija **jāpierauj**"
+      - id: future
+        values:
+          - "būs **jāpierauj**"
+      - id: reported
+        values:
+          - "esot **jāpierauj**"
+      - id: conditional
+        values:
+          - "būtu **jāpierauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieraujošs**"
+          - "**pieraujoši**"
+          - "**pieraujoša**"
+          - "**pieraujošas**"
+      - id: partly declinable
+        values:
+          - pieraudams
+          - pieraudami
+          - pieraudama
+          - pieraudamas
+      - id: indeclinable -ot
+        values:
+          - "**pieraujot**"
+          - "**pieraujot**"
+          - "**pieraujot**"
+          - "**pieraujot**"
+      - id: indeclinable -am
+        values:
+          - "**pieraujam**"
+          - "**pieraujam**"
+          - "**pieraujam**"
+          - "**pieraujam**"
+      - id: past active
+        values:
+          - "**pierāvis**"
+          - "**pierāvuši**"
+          - "**pierāvusi**"
+          - "**pierāvušas**"
+      - id: present passive
+        values:
+          - "**pieraujams**"
+          - "**pieraujami**"
+          - "**pieraujama**"
+          - "**pieraujamas**"
+      - id: past passive
+        values:
+          - pierauts
+          - pierauti
+          - pierauta
+          - pierautas

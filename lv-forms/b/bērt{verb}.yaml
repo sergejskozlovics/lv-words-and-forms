@@ -1,0 +1,244 @@
+entry: bērt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**beru**"
+          - bēru
+          - bēršu
+      - id: second person singular
+        values:
+          - "**ber**"
+          - bēri
+          - bērsi
+      - id: third person singular
+        values:
+          - "**ber**"
+          - bēra
+          - bērs
+      - id: first person plural
+        values:
+          - "**beram**"
+          - bērām
+          - bērsim
+      - id: second person plural
+        values:
+          - "**berat**"
+          - bērāt
+          - "bērsiet, bērsit"
+      - id: third person plural
+        values:
+          - "**ber**"
+          - bēra
+          - bērs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu bēris
+          - esmu bērusi
+          - biju bēris
+          - biju bērusi
+          - būšu bēris
+          - būšu bērusi
+      - id: second person singular
+        values:
+          - esi bēris
+          - esi bērusi
+          - biji bēris
+          - biji bērusi
+          - būsi bēris
+          - būsi bērusi
+      - id: third person singular
+        values:
+          - ir bēris
+          - ir bērusi
+          - bija bēris
+          - bija bērusi
+          - būs bēris
+          - būs bērusi
+      - id: first person plural
+        values:
+          - esam bēruši
+          - esam bērušas
+          - bijām bēruši
+          - bijām bērušas
+          - būsim bēruši
+          - būsim bērušas
+      - id: second person plural
+        values:
+          - esat bēruši
+          - esat bērušas
+          - bijāt bēruši
+          - bijāt bērušas
+          - "būsiet bēruši, būsit bēruši"
+          - "būsiet bērušas, būsit bērušas"
+      - id: third person plural
+        values:
+          - ir bēruši
+          - ir bērušas
+          - bija bēruši
+          - bija bērušas
+          - būs bēruši
+          - būs bērušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ber**"
+      - id: first person plural
+        values:
+          - bērsim
+      - id: second person plural
+        values:
+          - "**beriet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ber**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**berot**"
+          - bēršot
+      - id: second person, singular and plural
+        values:
+          - "**berot**"
+          - bēršot
+      - id: third person, singular and plural
+        values:
+          - "**berot**"
+          - bēršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot bēris
+          - esot bēruši
+          - esot bērusi
+          - esot bērušas
+      - id: perfect future
+        values:
+          - būšot bēris
+          - būšot bēruši
+          - būšot bērusi
+          - būšot bērušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bērtu
+          - bērtu
+          - bērtu
+          - bērtu
+      - id: past
+        values:
+          - būtu bēris
+          - būtu bēruši
+          - būtu bērusi
+          - būtu bērušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāber**"
+      - id: past
+        values:
+          - "bija **jāber**"
+      - id: future
+        values:
+          - "būs **jāber**"
+      - id: reported
+        values:
+          - "esot **jāber**"
+      - id: conditional
+        values:
+          - "būtu **jāber**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**berošs**"
+          - "**beroši**"
+          - "**beroša**"
+          - "**berošas**"
+      - id: partly declinable
+        values:
+          - bērdams
+          - bērdami
+          - bērdama
+          - bērdamas
+      - id: indeclinable -ot
+        values:
+          - "**berot**"
+          - "**berot**"
+          - "**berot**"
+          - "**berot**"
+      - id: indeclinable -am
+        values:
+          - "**beram**"
+          - "**beram**"
+          - "**beram**"
+          - "**beram**"
+      - id: past active
+        values:
+          - bēris
+          - bēruši
+          - bērusi
+          - bērušas
+      - id: present passive
+        values:
+          - "**berams**"
+          - "**berami**"
+          - "**berama**"
+          - "**beramas**"
+      - id: past passive
+        values:
+          - bērts
+          - bērti
+          - bērta
+          - bērtas

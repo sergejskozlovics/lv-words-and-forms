@@ -1,0 +1,244 @@
+entry: lipt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**līpu**"
+          - lipu
+          - lipšu
+      - id: second person singular
+        values:
+          - "**līp**"
+          - lipi
+          - lipsi
+      - id: third person singular
+        values:
+          - "**līp**"
+          - lipa
+          - lips
+      - id: first person plural
+        values:
+          - "**līpam**"
+          - lipām
+          - lipsim
+      - id: second person plural
+        values:
+          - "**līpat**"
+          - lipāt
+          - "lipsiet, lipsit"
+      - id: third person plural
+        values:
+          - "**līp**"
+          - lipa
+          - lips
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu lipis
+          - esmu lipusi
+          - biju lipis
+          - biju lipusi
+          - būšu lipis
+          - būšu lipusi
+      - id: second person singular
+        values:
+          - esi lipis
+          - esi lipusi
+          - biji lipis
+          - biji lipusi
+          - būsi lipis
+          - būsi lipusi
+      - id: third person singular
+        values:
+          - ir lipis
+          - ir lipusi
+          - bija lipis
+          - bija lipusi
+          - būs lipis
+          - būs lipusi
+      - id: first person plural
+        values:
+          - esam lipuši
+          - esam lipušas
+          - bijām lipuši
+          - bijām lipušas
+          - būsim lipuši
+          - būsim lipušas
+      - id: second person plural
+        values:
+          - esat lipuši
+          - esat lipušas
+          - bijāt lipuši
+          - bijāt lipušas
+          - "būsiet lipuši, būsit lipuši"
+          - "būsiet lipušas, būsit lipušas"
+      - id: third person plural
+        values:
+          - ir lipuši
+          - ir lipušas
+          - bija lipuši
+          - bija lipušas
+          - būs lipuši
+          - būs lipušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**līp**"
+      - id: first person plural
+        values:
+          - lipsim
+      - id: second person plural
+        values:
+          - "**līpiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **līp**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**līpot**"
+          - lipšot
+      - id: second person, singular and plural
+        values:
+          - "**līpot**"
+          - lipšot
+      - id: third person, singular and plural
+        values:
+          - "**līpot**"
+          - lipšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot lipis
+          - esot lipuši
+          - esot lipusi
+          - esot lipušas
+      - id: perfect future
+        values:
+          - būšot lipis
+          - būšot lipuši
+          - būšot lipusi
+          - būšot lipušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - liptu
+          - liptu
+          - liptu
+          - liptu
+      - id: past
+        values:
+          - būtu lipis
+          - būtu lipuši
+          - būtu lipusi
+          - būtu lipušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālīp**"
+      - id: past
+        values:
+          - "bija **jālīp**"
+      - id: future
+        values:
+          - "būs **jālīp**"
+      - id: reported
+        values:
+          - "esot **jālīp**"
+      - id: conditional
+        values:
+          - "būtu **jālīp**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**līpošs**"
+          - "**līpoši**"
+          - "**līpoša**"
+          - "**līpošas**"
+      - id: partly declinable
+        values:
+          - lipdams
+          - lipdami
+          - lipdama
+          - lipdamas
+      - id: indeclinable -ot
+        values:
+          - "**līpot**"
+          - "**līpot**"
+          - "**līpot**"
+          - "**līpot**"
+      - id: indeclinable -am
+        values:
+          - "**līpam**"
+          - "**līpam**"
+          - "**līpam**"
+          - "**līpam**"
+      - id: past active
+        values:
+          - lipis
+          - lipuši
+          - lipusi
+          - lipušas
+      - id: present passive
+        values:
+          - "**līpams**"
+          - "**līpami**"
+          - "**līpama**"
+          - "**līpamas**"
+      - id: past passive
+        values:
+          - lipts
+          - lipti
+          - lipta
+          - liptas

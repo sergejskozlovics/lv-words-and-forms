@@ -1,0 +1,244 @@
+entry: lēkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**lecu**"
+          - "**lēcu**"
+          - lēkšu
+      - id: second person singular
+        values:
+          - "**lec**"
+          - "**lēci**"
+          - lēksi
+      - id: third person singular
+        values:
+          - "**lec**"
+          - "**lēca**"
+          - lēks
+      - id: first person plural
+        values:
+          - "**lecam**"
+          - "**lēcām**"
+          - lēksim
+      - id: second person plural
+        values:
+          - "**lecat**"
+          - "**lēcāt**"
+          - "lēksiet, lēksit"
+      - id: third person plural
+        values:
+          - "**lec**"
+          - "**lēca**"
+          - lēks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **lēcis**"
+          - esmu lēkusi
+          - "biju **lēcis**"
+          - biju lēkusi
+          - "būšu **lēcis**"
+          - būšu lēkusi
+      - id: second person singular
+        values:
+          - "esi **lēcis**"
+          - esi lēkusi
+          - "biji **lēcis**"
+          - biji lēkusi
+          - "būsi **lēcis**"
+          - būsi lēkusi
+      - id: third person singular
+        values:
+          - "ir **lēcis**"
+          - ir lēkusi
+          - "bija **lēcis**"
+          - bija lēkusi
+          - "būs **lēcis**"
+          - būs lēkusi
+      - id: first person plural
+        values:
+          - esam lēkuši
+          - esam lēkušas
+          - bijām lēkuši
+          - bijām lēkušas
+          - būsim lēkuši
+          - būsim lēkušas
+      - id: second person plural
+        values:
+          - esat lēkuši
+          - esat lēkušas
+          - bijāt lēkuši
+          - bijāt lēkušas
+          - "būsiet lēkuši, būsit lēkuši"
+          - "būsiet lēkušas, būsit lēkušas"
+      - id: third person plural
+        values:
+          - ir lēkuši
+          - ir lēkušas
+          - bija lēkuši
+          - bija lēkušas
+          - būs lēkuši
+          - būs lēkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**lec**"
+      - id: first person plural
+        values:
+          - lēksim
+      - id: second person plural
+        values:
+          - "**leciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **lec**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**lecot**"
+          - lēkšot
+      - id: second person, singular and plural
+        values:
+          - "**lecot**"
+          - lēkšot
+      - id: third person, singular and plural
+        values:
+          - "**lecot**"
+          - lēkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **lēcis**"
+          - esot lēkuši
+          - esot lēkusi
+          - esot lēkušas
+      - id: perfect future
+        values:
+          - "būšot **lēcis**"
+          - būšot lēkuši
+          - būšot lēkusi
+          - būšot lēkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lēktu
+          - lēktu
+          - lēktu
+          - lēktu
+      - id: past
+        values:
+          - "būtu **lēcis**"
+          - būtu lēkuši
+          - būtu lēkusi
+          - būtu lēkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālec**"
+      - id: past
+        values:
+          - "bija **jālec**"
+      - id: future
+        values:
+          - "būs **jālec**"
+      - id: reported
+        values:
+          - "esot **jālec**"
+      - id: conditional
+        values:
+          - "būtu **jālec**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**lecošs**"
+          - "**lecoši**"
+          - "**lecoša**"
+          - "**lecošas**"
+      - id: partly declinable
+        values:
+          - lēkdams
+          - lēkdami
+          - lēkdama
+          - lēkdamas
+      - id: indeclinable -ot
+        values:
+          - "**lecot**"
+          - "**lecot**"
+          - "**lecot**"
+          - "**lecot**"
+      - id: indeclinable -am
+        values:
+          - "**lecam**"
+          - "**lecam**"
+          - "**lecam**"
+          - "**lecam**"
+      - id: past active
+        values:
+          - "**lēcis**"
+          - lēkuši
+          - lēkusi
+          - lēkušas
+      - id: present passive
+        values:
+          - "**lecams**"
+          - "**lecami**"
+          - "**lecama**"
+          - "**lecamas**"
+      - id: past passive
+        values:
+          - lēkts
+          - lēkti
+          - lēkta
+          - lēktas

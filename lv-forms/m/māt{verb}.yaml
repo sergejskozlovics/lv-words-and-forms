@@ -1,0 +1,244 @@
+entry: māt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**māju**"
+          - "**māju**"
+          - māšu
+      - id: second person singular
+        values:
+          - "**māj**"
+          - "**māji**"
+          - māsi
+      - id: third person singular
+        values:
+          - "**māj**"
+          - "**māja**"
+          - mās
+      - id: first person plural
+        values:
+          - "**mājam**"
+          - "**mājām**"
+          - māsim
+      - id: second person plural
+        values:
+          - "**mājat**"
+          - "**mājāt**"
+          - "māsiet, māsit"
+      - id: third person plural
+        values:
+          - "**māj**"
+          - "**māja**"
+          - mās
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **mājis**"
+          - "esmu **mājusi**"
+          - "biju **mājis**"
+          - "biju **mājusi**"
+          - "būšu **mājis**"
+          - "būšu **mājusi**"
+      - id: second person singular
+        values:
+          - "esi **mājis**"
+          - "esi **mājusi**"
+          - "biji **mājis**"
+          - "biji **mājusi**"
+          - "būsi **mājis**"
+          - "būsi **mājusi**"
+      - id: third person singular
+        values:
+          - "ir **mājis**"
+          - "ir **mājusi**"
+          - "bija **mājis**"
+          - "bija **mājusi**"
+          - "būs **mājis**"
+          - "būs **mājusi**"
+      - id: first person plural
+        values:
+          - "esam **mājuši**"
+          - "esam **mājušas**"
+          - "bijām **mājuši**"
+          - "bijām **mājušas**"
+          - "būsim **mājuši**"
+          - "būsim **mājušas**"
+      - id: second person plural
+        values:
+          - "esat **mājuši**"
+          - "esat **mājušas**"
+          - "bijāt **mājuši**"
+          - "bijāt **mājušas**"
+          - "būsiet **mājuši**, būsit **mājuši**"
+          - "būsiet **mājušas**, būsit **mājušas**"
+      - id: third person plural
+        values:
+          - "ir **mājuši**"
+          - "ir **mājušas**"
+          - "bija **mājuši**"
+          - "bija **mājušas**"
+          - "būs **mājuši**"
+          - "būs **mājušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**māj**"
+      - id: first person plural
+        values:
+          - māsim
+      - id: second person plural
+        values:
+          - "**mājiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **māj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**mājot**"
+          - māšot
+      - id: second person, singular and plural
+        values:
+          - "**mājot**"
+          - māšot
+      - id: third person, singular and plural
+        values:
+          - "**mājot**"
+          - māšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **mājis**"
+          - "esot **mājuši**"
+          - "esot **mājusi**"
+          - "esot **mājušas**"
+      - id: perfect future
+        values:
+          - "būšot **mājis**"
+          - "būšot **mājuši**"
+          - "būšot **mājusi**"
+          - "būšot **mājušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mātu
+          - mātu
+          - mātu
+          - mātu
+      - id: past
+        values:
+          - "būtu **mājis**"
+          - "būtu **mājuši**"
+          - "būtu **mājusi**"
+          - "būtu **mājušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmāj**"
+      - id: past
+        values:
+          - "bija **jāmāj**"
+      - id: future
+        values:
+          - "būs **jāmāj**"
+      - id: reported
+        values:
+          - "esot **jāmāj**"
+      - id: conditional
+        values:
+          - "būtu **jāmāj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**mājošs**"
+          - "**mājoši**"
+          - "**mājoša**"
+          - "**mājošas**"
+      - id: partly declinable
+        values:
+          - mādams
+          - mādami
+          - mādama
+          - mādamas
+      - id: indeclinable -ot
+        values:
+          - "**mājot**"
+          - "**mājot**"
+          - "**mājot**"
+          - "**mājot**"
+      - id: indeclinable -am
+        values:
+          - "**mājam**"
+          - "**mājam**"
+          - "**mājam**"
+          - "**mājam**"
+      - id: past active
+        values:
+          - "**mājis**"
+          - "**mājuši**"
+          - "**mājusi**"
+          - "**mājušas**"
+      - id: present passive
+        values:
+          - "**mājams**"
+          - "**mājami**"
+          - "**mājama**"
+          - "**mājamas**"
+      - id: past passive
+        values:
+          - māts
+          - māti
+          - māta
+          - mātas

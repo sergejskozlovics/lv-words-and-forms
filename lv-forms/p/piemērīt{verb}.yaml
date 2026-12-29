@@ -1,0 +1,364 @@
+entry: piemērīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piemēru
+          - piemērīju
+          - piemērīšu
+      - id: second person singular
+        values:
+          - piemēri
+          - piemērīji
+          - piemērīsi
+      - id: third person singular
+        values:
+          - piemēra
+          - piemērīja
+          - piemērīs
+      - id: first person plural
+        values:
+          - piemērām
+          - piemērījām
+          - piemērīsim
+      - id: second person plural
+        values:
+          - piemērāt
+          - piemērījāt
+          - "piemērīsiet, piemērīsit"
+      - id: third person plural
+        values:
+          - piemēra
+          - piemērīja
+          - piemērīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piemērīju
+          - piemērīju
+          - piemērīšu
+      - id: second person singular
+        values:
+          - piemērī
+          - piemērīji
+          - piemērīsi
+      - id: third person singular
+        values:
+          - piemērī
+          - piemērīja
+          - piemērīs
+      - id: first person plural
+        values:
+          - piemērījam
+          - piemērījām
+          - piemērīsim
+      - id: second person plural
+        values:
+          - piemērījat
+          - piemērījāt
+          - "piemērīsiet, piemērīsit"
+      - id: third person plural
+        values:
+          - piemērī
+          - piemērīja
+          - piemērīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu piemērījis
+          - esmu piemērījusi
+          - biju piemērījis
+          - biju piemērījusi
+          - būšu piemērījis
+          - būšu piemērījusi
+      - id: second person singular
+        values:
+          - esi piemērījis
+          - esi piemērījusi
+          - biji piemērījis
+          - biji piemērījusi
+          - būsi piemērījis
+          - būsi piemērījusi
+      - id: third person singular
+        values:
+          - ir piemērījis
+          - ir piemērījusi
+          - bija piemērījis
+          - bija piemērījusi
+          - būs piemērījis
+          - būs piemērījusi
+      - id: first person plural
+        values:
+          - esam piemērījuši
+          - esam piemērījušas
+          - bijām piemērījuši
+          - bijām piemērījušas
+          - būsim piemērījuši
+          - būsim piemērījušas
+      - id: second person plural
+        values:
+          - esat piemērījuši
+          - esat piemērījušas
+          - bijāt piemērījuši
+          - bijāt piemērījušas
+          - "būsiet piemērījuši, būsit piemērījuši"
+          - "būsiet piemērījušas, būsit piemērījušas"
+      - id: third person plural
+        values:
+          - ir piemērījuši
+          - ir piemērījušas
+          - bija piemērījuši
+          - bija piemērījušas
+          - būs piemērījuši
+          - būs piemērījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - piemēri
+          - piemērī
+      - id: first person plural
+        values:
+          - piemērīsim
+          - piemērīsim
+      - id: second person plural
+        values:
+          - piemēriet
+          - piemērījiet
+      - id: third person, singular and plural
+        values:
+          - lai piemēra
+          - lai piemērī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piemērot
+          - piemērīšot
+      - id: second person, singular and plural
+        values:
+          - piemērot
+          - piemērīšot
+      - id: third person, singular and plural
+        values:
+          - piemērot
+          - piemērīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piemērījot
+          - piemērīšot
+      - id: second person, singular and plural
+        values:
+          - piemērījot
+          - piemērīšot
+      - id: third person, singular and plural
+        values:
+          - piemērījot
+          - piemērīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot piemērījis
+          - esot piemērījuši
+          - esot piemērījusi
+          - esot piemērījušas
+      - id: perfect future
+        values:
+          - būšot piemērījis
+          - būšot piemērījuši
+          - būšot piemērījusi
+          - būšot piemērījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piemērītu
+          - piemērītu
+          - piemērītu
+          - piemērītu
+      - id: past
+        values:
+          - būtu piemērījis
+          - būtu piemērījuši
+          - būtu piemērījusi
+          - būtu piemērījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāpiemēra
+          - jāpiemērī
+      - id: past
+        values:
+          - bija jāpiemēra
+          - bija jāpiemērī
+      - id: future
+        values:
+          - būs jāpiemēra
+          - būs jāpiemērī
+      - id: reported
+        values:
+          - esot jāpiemēra
+          - esot jāpiemērī
+      - id: conditional
+        values:
+          - būtu jāpiemēra
+          - būtu jāpiemērī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piemērošs
+          - piemēroši
+          - piemēroša
+          - piemērošas
+      - id: partly declinable
+        values:
+          - piemērīdams
+          - piemērīdami
+          - piemērīdama
+          - piemērīdamas
+      - id: indeclinable -ot
+        values:
+          - piemērot
+          - piemērot
+          - piemērot
+          - piemērot
+      - id: indeclinable -am
+        values:
+          - piemērām
+          - piemērām
+          - piemērām
+          - piemērām
+      - id: past active
+        values:
+          - piemērījis
+          - piemērījuši
+          - piemērījusi
+          - piemērījušas
+      - id: present passive
+        values:
+          - piemērāms
+          - piemērāmi
+          - piemērāma
+          - piemērāmas
+      - id: past passive
+        values:
+          - piemērīts
+          - piemērīti
+          - piemērīta
+          - piemērītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piemērījošs
+          - piemērījoši
+          - piemērījoša
+          - piemērījošas
+      - id: partly declinable
+        values:
+          - piemērīdams
+          - piemērīdami
+          - piemērīdama
+          - piemērīdamas
+      - id: indeclinable -ot
+        values:
+          - piemērījot
+          - piemērījot
+          - piemērījot
+          - piemērījot
+      - id: indeclinable -am
+        values:
+          - piemērījam
+          - piemērījam
+          - piemērījam
+          - piemērījam
+      - id: past active
+        values:
+          - piemērījis
+          - piemērījuši
+          - piemērījusi
+          - piemērījušas
+      - id: present passive
+        values:
+          - piemērījams
+          - piemērījami
+          - piemērījama
+          - piemērījamas
+      - id: past passive
+        values:
+          - piemērīts
+          - piemērīti
+          - piemērīta
+          - piemērītas

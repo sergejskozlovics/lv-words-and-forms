@@ -1,0 +1,364 @@
+entry: kveldēt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kveldu
+          - kveldēju
+          - kveldēšu
+      - id: second person singular
+        values:
+          - kveldi
+          - kveldēji
+          - kveldēsi
+      - id: third person singular
+        values:
+          - kveld
+          - kveldēja
+          - kveldēs
+      - id: first person plural
+        values:
+          - kveldam
+          - kveldējām
+          - kveldēsim
+      - id: second person plural
+        values:
+          - kveldat
+          - kveldējāt
+          - "kveldēsiet, kveldēsit"
+      - id: third person plural
+        values:
+          - kveld
+          - kveldēja
+          - kveldēs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kveldēju
+          - kveldēju
+          - kveldēšu
+      - id: second person singular
+        values:
+          - kveldē
+          - kveldēji
+          - kveldēsi
+      - id: third person singular
+        values:
+          - kveldē
+          - kveldēja
+          - kveldēs
+      - id: first person plural
+        values:
+          - kveldējam
+          - kveldējām
+          - kveldēsim
+      - id: second person plural
+        values:
+          - kveldējat
+          - kveldējāt
+          - "kveldēsiet, kveldēsit"
+      - id: third person plural
+        values:
+          - kveldē
+          - kveldēja
+          - kveldēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu kveldējis
+          - esmu kveldējusi
+          - biju kveldējis
+          - biju kveldējusi
+          - būšu kveldējis
+          - būšu kveldējusi
+      - id: second person singular
+        values:
+          - esi kveldējis
+          - esi kveldējusi
+          - biji kveldējis
+          - biji kveldējusi
+          - būsi kveldējis
+          - būsi kveldējusi
+      - id: third person singular
+        values:
+          - ir kveldējis
+          - ir kveldējusi
+          - bija kveldējis
+          - bija kveldējusi
+          - būs kveldējis
+          - būs kveldējusi
+      - id: first person plural
+        values:
+          - esam kveldējuši
+          - esam kveldējušas
+          - bijām kveldējuši
+          - bijām kveldējušas
+          - būsim kveldējuši
+          - būsim kveldējušas
+      - id: second person plural
+        values:
+          - esat kveldējuši
+          - esat kveldējušas
+          - bijāt kveldējuši
+          - bijāt kveldējušas
+          - "būsiet kveldējuši, būsit kveldējuši"
+          - "būsiet kveldējušas, būsit kveldējušas"
+      - id: third person plural
+        values:
+          - ir kveldējuši
+          - ir kveldējušas
+          - bija kveldējuši
+          - bija kveldējušas
+          - būs kveldējuši
+          - būs kveldējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - kveldi
+          - kveldē
+      - id: first person plural
+        values:
+          - kveldēsim
+          - kveldēsim
+      - id: second person plural
+        values:
+          - kveldiet
+          - kveldējiet
+      - id: third person, singular and plural
+        values:
+          - lai kveld
+          - lai kveldē
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - kveldot
+          - kveldēšot
+      - id: second person, singular and plural
+        values:
+          - kveldot
+          - kveldēšot
+      - id: third person, singular and plural
+        values:
+          - kveldot
+          - kveldēšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - kveldējot
+          - kveldēšot
+      - id: second person, singular and plural
+        values:
+          - kveldējot
+          - kveldēšot
+      - id: third person, singular and plural
+        values:
+          - kveldējot
+          - kveldēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot kveldējis
+          - esot kveldējuši
+          - esot kveldējusi
+          - esot kveldējušas
+      - id: perfect future
+        values:
+          - būšot kveldējis
+          - būšot kveldējuši
+          - būšot kveldējusi
+          - būšot kveldējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kveldētu
+          - kveldētu
+          - kveldētu
+          - kveldētu
+      - id: past
+        values:
+          - būtu kveldējis
+          - būtu kveldējuši
+          - būtu kveldējusi
+          - būtu kveldējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jākveld
+          - jākveldē
+      - id: past
+        values:
+          - bija jākveld
+          - bija jākveldē
+      - id: future
+        values:
+          - būs jākveld
+          - būs jākveldē
+      - id: reported
+        values:
+          - esot jākveld
+          - esot jākveldē
+      - id: conditional
+        values:
+          - būtu jākveld
+          - būtu jākveldē
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kveldošs
+          - kveldoši
+          - kveldoša
+          - kveldošas
+      - id: partly declinable
+        values:
+          - kveldēdams
+          - kveldēdami
+          - kveldēdama
+          - kveldēdamas
+      - id: indeclinable -ot
+        values:
+          - kveldot
+          - kveldot
+          - kveldot
+          - kveldot
+      - id: indeclinable -am
+        values:
+          - kveldam
+          - kveldam
+          - kveldam
+          - kveldam
+      - id: past active
+        values:
+          - kveldējis
+          - kveldējuši
+          - kveldējusi
+          - kveldējušas
+      - id: present passive
+        values:
+          - kveldams
+          - kveldami
+          - kveldama
+          - kveldamas
+      - id: past passive
+        values:
+          - kveldēts
+          - kveldēti
+          - kveldēta
+          - kveldētas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kveldējošs
+          - kveldējoši
+          - kveldējoša
+          - kveldējošas
+      - id: partly declinable
+        values:
+          - kveldēdams
+          - kveldēdami
+          - kveldēdama
+          - kveldēdamas
+      - id: indeclinable -ot
+        values:
+          - kveldējot
+          - kveldējot
+          - kveldējot
+          - kveldējot
+      - id: indeclinable -am
+        values:
+          - kveldējam
+          - kveldējam
+          - kveldējam
+          - kveldējam
+      - id: past active
+        values:
+          - kveldējis
+          - kveldējuši
+          - kveldējusi
+          - kveldējušas
+      - id: present passive
+        values:
+          - kveldējams
+          - kveldējami
+          - kveldējama
+          - kveldējamas
+      - id: past passive
+        values:
+          - kveldēts
+          - kveldēti
+          - kveldēta
+          - kveldētas

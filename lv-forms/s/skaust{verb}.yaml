@@ -1,0 +1,244 @@
+entry: skaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**skaužu**"
+          - "**skaudu**"
+          - "**skaudīšu**"
+      - id: second person singular
+        values:
+          - "**skaud**"
+          - "**skaudi**"
+          - "**skaudīsi**"
+      - id: third person singular
+        values:
+          - "**skauž**"
+          - "**skauda**"
+          - "**skaudīs**"
+      - id: first person plural
+        values:
+          - "**skaužam**"
+          - "**skaudām**"
+          - "**skaudīsim**"
+      - id: second person plural
+        values:
+          - "**skaužat**"
+          - "**skaudāt**"
+          - "**skaudīsiet**, **skaudīsit**"
+      - id: third person plural
+        values:
+          - "**skauž**"
+          - "**skauda**"
+          - "**skaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **skaudis**"
+          - "esmu **skaudusi**"
+          - "biju **skaudis**"
+          - "biju **skaudusi**"
+          - "būšu **skaudis**"
+          - "būšu **skaudusi**"
+      - id: second person singular
+        values:
+          - "esi **skaudis**"
+          - "esi **skaudusi**"
+          - "biji **skaudis**"
+          - "biji **skaudusi**"
+          - "būsi **skaudis**"
+          - "būsi **skaudusi**"
+      - id: third person singular
+        values:
+          - "ir **skaudis**"
+          - "ir **skaudusi**"
+          - "bija **skaudis**"
+          - "bija **skaudusi**"
+          - "būs **skaudis**"
+          - "būs **skaudusi**"
+      - id: first person plural
+        values:
+          - "esam **skauduši**"
+          - "esam **skaudušas**"
+          - "bijām **skauduši**"
+          - "bijām **skaudušas**"
+          - "būsim **skauduši**"
+          - "būsim **skaudušas**"
+      - id: second person plural
+        values:
+          - "esat **skauduši**"
+          - "esat **skaudušas**"
+          - "bijāt **skauduši**"
+          - "bijāt **skaudušas**"
+          - "būsiet **skauduši**, būsit **skauduši**"
+          - "būsiet **skaudušas**, būsit **skaudušas**"
+      - id: third person plural
+        values:
+          - "ir **skauduši**"
+          - "ir **skaudušas**"
+          - "bija **skauduši**"
+          - "bija **skaudušas**"
+          - "būs **skauduši**"
+          - "būs **skaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**skaud**"
+      - id: first person plural
+        values:
+          - "**skaudīsim**"
+      - id: second person plural
+        values:
+          - "**skaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **skauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**skaužot**"
+          - "**skaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**skaužot**"
+          - "**skaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**skaužot**"
+          - "**skaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **skaudis**"
+          - "esot **skauduši**"
+          - "esot **skaudusi**"
+          - "esot **skaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **skaudis**"
+          - "būšot **skauduši**"
+          - "būšot **skaudusi**"
+          - "būšot **skaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - skaustu
+          - skaustu
+          - skaustu
+          - skaustu
+      - id: past
+        values:
+          - "būtu **skaudis**"
+          - "būtu **skauduši**"
+          - "būtu **skaudusi**"
+          - "būtu **skaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāskauž**"
+      - id: past
+        values:
+          - "bija **jāskauž**"
+      - id: future
+        values:
+          - "būs **jāskauž**"
+      - id: reported
+        values:
+          - "esot **jāskauž**"
+      - id: conditional
+        values:
+          - "būtu **jāskauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**skaužošs**"
+          - "**skaužoši**"
+          - "**skaužoša**"
+          - "**skaužošas**"
+      - id: partly declinable
+        values:
+          - "**skauzdams**"
+          - "**skauzdami**"
+          - "**skauzdama**"
+          - "**skauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**skaužot**"
+          - "**skaužot**"
+          - "**skaužot**"
+          - "**skaužot**"
+      - id: indeclinable -am
+        values:
+          - "**skaužam**"
+          - "**skaužam**"
+          - "**skaužam**"
+          - "**skaužam**"
+      - id: past active
+        values:
+          - "**skaudis**"
+          - "**skauduši**"
+          - "**skaudusi**"
+          - "**skaudušas**"
+      - id: present passive
+        values:
+          - "**skaužams**"
+          - "**skaužami**"
+          - "**skaužama**"
+          - "**skaužamas**"
+      - id: past passive
+        values:
+          - skausts
+          - skausti
+          - skausta
+          - skaustas

@@ -1,0 +1,244 @@
+entry: sapampt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sapampstu
+          - sapampu
+          - sapampšu
+      - id: second person singular
+        values:
+          - sapampsti
+          - sapampi
+          - sapampsi
+      - id: third person singular
+        values:
+          - sapampst
+          - sapampa
+          - sapamps
+      - id: first person plural
+        values:
+          - sapampstam
+          - sapampām
+          - sapampsim
+      - id: second person plural
+        values:
+          - sapampstat
+          - sapampāt
+          - "sapampsiet, sapampsit"
+      - id: third person plural
+        values:
+          - sapampst
+          - sapampa
+          - sapamps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sapampis
+          - esmu sapampusi
+          - biju sapampis
+          - biju sapampusi
+          - būšu sapampis
+          - būšu sapampusi
+      - id: second person singular
+        values:
+          - esi sapampis
+          - esi sapampusi
+          - biji sapampis
+          - biji sapampusi
+          - būsi sapampis
+          - būsi sapampusi
+      - id: third person singular
+        values:
+          - ir sapampis
+          - ir sapampusi
+          - bija sapampis
+          - bija sapampusi
+          - būs sapampis
+          - būs sapampusi
+      - id: first person plural
+        values:
+          - esam sapampuši
+          - esam sapampušas
+          - bijām sapampuši
+          - bijām sapampušas
+          - būsim sapampuši
+          - būsim sapampušas
+      - id: second person plural
+        values:
+          - esat sapampuši
+          - esat sapampušas
+          - bijāt sapampuši
+          - bijāt sapampušas
+          - "būsiet sapampuši, būsit sapampuši"
+          - "būsiet sapampušas, būsit sapampušas"
+      - id: third person plural
+        values:
+          - ir sapampuši
+          - ir sapampušas
+          - bija sapampuši
+          - bija sapampušas
+          - būs sapampuši
+          - būs sapampušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sapampsti
+      - id: first person plural
+        values:
+          - "sapampsim, sapampstam"
+      - id: second person plural
+        values:
+          - sapampstiet
+      - id: third person, singular and plural
+        values:
+          - lai sapampst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sapampstot
+          - sapampšot
+      - id: second person, singular and plural
+        values:
+          - sapampstot
+          - sapampšot
+      - id: third person, singular and plural
+        values:
+          - sapampstot
+          - sapampšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sapampis
+          - esot sapampuši
+          - esot sapampusi
+          - esot sapampušas
+      - id: perfect future
+        values:
+          - būšot sapampis
+          - būšot sapampuši
+          - būšot sapampusi
+          - būšot sapampušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sapamptu
+          - sapamptu
+          - sapamptu
+          - sapamptu
+      - id: past
+        values:
+          - būtu sapampis
+          - būtu sapampuši
+          - būtu sapampusi
+          - būtu sapampušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsapampst
+      - id: past
+        values:
+          - bija jāsapampst
+      - id: future
+        values:
+          - būs jāsapampst
+      - id: reported
+        values:
+          - esot jāsapampst
+      - id: conditional
+        values:
+          - būtu jāsapampst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sapampstošs
+          - sapampstoši
+          - sapampstoša
+          - sapampstošas
+      - id: partly declinable
+        values:
+          - sapampdams
+          - sapampdami
+          - sapampdama
+          - sapampdamas
+      - id: indeclinable -ot
+        values:
+          - sapampstot
+          - sapampstot
+          - sapampstot
+          - sapampstot
+      - id: indeclinable -am
+        values:
+          - sapampstam
+          - sapampstam
+          - sapampstam
+          - sapampstam
+      - id: past active
+        values:
+          - sapampis
+          - sapampuši
+          - sapampusi
+          - sapampušas
+      - id: present passive
+        values:
+          - sapampstams
+          - sapampstami
+          - sapampstama
+          - sapampstamas
+      - id: past passive
+        values:
+          - sapampts
+          - sapampti
+          - sapampta
+          - sapamptas

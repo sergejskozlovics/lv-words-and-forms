@@ -1,0 +1,244 @@
+entry: izplūst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izplūstu
+          - "**izplūdu**"
+          - "**izplūdīšu**"
+      - id: second person singular
+        values:
+          - izplūsti
+          - "**izplūdi**"
+          - "**izplūdīsi**"
+      - id: third person singular
+        values:
+          - izplūst
+          - "**izplūda**"
+          - "**izplūdīs**"
+      - id: first person plural
+        values:
+          - izplūstam
+          - "**izplūdām**"
+          - "**izplūdīsim**"
+      - id: second person plural
+        values:
+          - izplūstat
+          - "**izplūdāt**"
+          - "**izplūdīsiet**, **izplūdīsit**"
+      - id: third person plural
+        values:
+          - izplūst
+          - "**izplūda**"
+          - "**izplūdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izplūdis**"
+          - "esmu **izplūdusi**"
+          - "biju **izplūdis**"
+          - "biju **izplūdusi**"
+          - "būšu **izplūdis**"
+          - "būšu **izplūdusi**"
+      - id: second person singular
+        values:
+          - "esi **izplūdis**"
+          - "esi **izplūdusi**"
+          - "biji **izplūdis**"
+          - "biji **izplūdusi**"
+          - "būsi **izplūdis**"
+          - "būsi **izplūdusi**"
+      - id: third person singular
+        values:
+          - "ir **izplūdis**"
+          - "ir **izplūdusi**"
+          - "bija **izplūdis**"
+          - "bija **izplūdusi**"
+          - "būs **izplūdis**"
+          - "būs **izplūdusi**"
+      - id: first person plural
+        values:
+          - "esam **izplūduši**"
+          - "esam **izplūdušas**"
+          - "bijām **izplūduši**"
+          - "bijām **izplūdušas**"
+          - "būsim **izplūduši**"
+          - "būsim **izplūdušas**"
+      - id: second person plural
+        values:
+          - "esat **izplūduši**"
+          - "esat **izplūdušas**"
+          - "bijāt **izplūduši**"
+          - "bijāt **izplūdušas**"
+          - "būsiet **izplūduši**, būsit **izplūduši**"
+          - "būsiet **izplūdušas**, būsit **izplūdušas**"
+      - id: third person plural
+        values:
+          - "ir **izplūduši**"
+          - "ir **izplūdušas**"
+          - "bija **izplūduši**"
+          - "bija **izplūdušas**"
+          - "būs **izplūduši**"
+          - "būs **izplūdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izplūsti
+      - id: first person plural
+        values:
+          - "**izplūdīsim**"
+      - id: second person plural
+        values:
+          - izplūstiet
+      - id: third person, singular and plural
+        values:
+          - lai izplūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izplūstot
+          - "**izplūdīšot**"
+      - id: second person, singular and plural
+        values:
+          - izplūstot
+          - "**izplūdīšot**"
+      - id: third person, singular and plural
+        values:
+          - izplūstot
+          - "**izplūdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izplūdis**"
+          - "esot **izplūduši**"
+          - "esot **izplūdusi**"
+          - "esot **izplūdušas**"
+      - id: perfect future
+        values:
+          - "būšot **izplūdis**"
+          - "būšot **izplūduši**"
+          - "būšot **izplūdusi**"
+          - "būšot **izplūdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izplūstu
+          - izplūstu
+          - izplūstu
+          - izplūstu
+      - id: past
+        values:
+          - "būtu **izplūdis**"
+          - "būtu **izplūduši**"
+          - "būtu **izplūdusi**"
+          - "būtu **izplūdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizplūst
+      - id: past
+        values:
+          - bija jāizplūst
+      - id: future
+        values:
+          - būs jāizplūst
+      - id: reported
+        values:
+          - esot jāizplūst
+      - id: conditional
+        values:
+          - būtu jāizplūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izplūstošs
+          - izplūstoši
+          - izplūstoša
+          - izplūstošas
+      - id: partly declinable
+        values:
+          - "**izplūzdams**"
+          - "**izplūzdami**"
+          - "**izplūzdama**"
+          - "**izplūzdamas**"
+      - id: indeclinable -ot
+        values:
+          - izplūstot
+          - izplūstot
+          - izplūstot
+          - izplūstot
+      - id: indeclinable -am
+        values:
+          - izplūstam
+          - izplūstam
+          - izplūstam
+          - izplūstam
+      - id: past active
+        values:
+          - "**izplūdis**"
+          - "**izplūduši**"
+          - "**izplūdusi**"
+          - "**izplūdušas**"
+      - id: present passive
+        values:
+          - izplūstams
+          - izplūstami
+          - izplūstama
+          - izplūstamas
+      - id: past passive
+        values:
+          - izplūsts
+          - izplūsti
+          - izplūsta
+          - izplūstas

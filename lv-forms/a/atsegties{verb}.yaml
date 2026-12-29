@@ -1,0 +1,244 @@
+entry: atsegties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atsedzos**"
+          - "**atsedzos**"
+          - atsegšos
+      - id: second person singular
+        values:
+          - "**atsedzies**"
+          - "**atsedzies**"
+          - atsegsies
+      - id: third person singular
+        values:
+          - "**atsedzas**"
+          - "**atsedzās**"
+          - atsegsies
+      - id: first person plural
+        values:
+          - "**atsedzamies**"
+          - "**atsedzāmies**"
+          - atsegsimies
+      - id: second person plural
+        values:
+          - "**atsedzaties**"
+          - "**atsedzāties**"
+          - "atsegsieties, atsegsities"
+      - id: third person plural
+        values:
+          - "**atsedzas**"
+          - "**atsedzās**"
+          - atsegsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atsedzies**"
+          - esmu atsegusies
+          - "biju **atsedzies**"
+          - biju atsegusies
+          - "būšu **atsedzies**"
+          - būšu atsegusies
+      - id: second person singular
+        values:
+          - "esi **atsedzies**"
+          - esi atsegusies
+          - "biji **atsedzies**"
+          - biji atsegusies
+          - "būsi **atsedzies**"
+          - būsi atsegusies
+      - id: third person singular
+        values:
+          - "ir **atsedzies**"
+          - ir atsegusies
+          - "bija **atsedzies**"
+          - bija atsegusies
+          - "būs **atsedzies**"
+          - būs atsegusies
+      - id: first person plural
+        values:
+          - esam atsegušies
+          - esam atsegušās
+          - bijām atsegušies
+          - bijām atsegušās
+          - būsim atsegušies
+          - būsim atsegušās
+      - id: second person plural
+        values:
+          - esat atsegušies
+          - esat atsegušās
+          - bijāt atsegušies
+          - bijāt atsegušās
+          - "būsiet atsegušies, būsit atsegušies"
+          - "būsiet atsegušās, būsit atsegušās"
+      - id: third person plural
+        values:
+          - ir atsegušies
+          - ir atsegušās
+          - bija atsegušies
+          - bija atsegušās
+          - būs atsegušies
+          - būs atsegušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atsedzies**"
+      - id: first person plural
+        values:
+          - "atsegsimies, **atsedzamies**"
+      - id: second person plural
+        values:
+          - "**atsedzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atsedzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atsedzoties**"
+          - atsegšoties
+      - id: second person, singular and plural
+        values:
+          - "**atsedzoties**"
+          - atsegšoties
+      - id: third person, singular and plural
+        values:
+          - "**atsedzoties**"
+          - atsegšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atsedzies**"
+          - esot atsegušies
+          - esot atsegusies
+          - esot atsegušās
+      - id: perfect future
+        values:
+          - "būšot **atsedzies**"
+          - būšot atsegušies
+          - būšot atsegusies
+          - būšot atsegušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atsegtos
+          - atsegtos
+          - atsegtos
+          - atsegtos
+      - id: past
+        values:
+          - "būtu **atsedzies**"
+          - būtu atsegušies
+          - būtu atsegusies
+          - būtu atsegušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatsedzas**"
+      - id: past
+        values:
+          - "bija **jāatsedzas**"
+      - id: future
+        values:
+          - "būs **jāatsedzas**"
+      - id: reported
+        values:
+          - "esot **jāatsedzas**"
+      - id: conditional
+        values:
+          - "būtu **jāatsedzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atsedzošies**"
+          - "**atsedzošies**"
+          - "**atsedzošās**"
+          - "**atsedzošās**"
+      - id: partly declinable
+        values:
+          - atsegdamies
+          - atsegdamies
+          - atsegdamās
+          - atsegdamās
+      - id: indeclinable -ot
+        values:
+          - "**atsedzoties**"
+          - "**atsedzoties**"
+          - "**atsedzoties**"
+          - "**atsedzoties**"
+      - id: indeclinable -am
+        values:
+          - "**atsedzamies**"
+          - "**atsedzamies**"
+          - "**atsedzamies**"
+          - "**atsedzamies**"
+      - id: past active
+        values:
+          - "**atsedzies**"
+          - atsegušies
+          - atsegusies
+          - atsegušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

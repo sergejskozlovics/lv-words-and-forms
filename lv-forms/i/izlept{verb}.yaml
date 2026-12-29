@@ -1,0 +1,244 @@
+entry: izlept
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izlepu
+          - izlepu
+          - izlepšu
+      - id: second person singular
+        values:
+          - izlep
+          - izlepi
+          - izlepsi
+      - id: third person singular
+        values:
+          - izlep
+          - izlepa
+          - izleps
+      - id: first person plural
+        values:
+          - izlepam
+          - izlepām
+          - izlepsim
+      - id: second person plural
+        values:
+          - izlepat
+          - izlepāt
+          - "izlepsiet, izlepsit"
+      - id: third person plural
+        values:
+          - izlep
+          - izlepa
+          - izleps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izlepis
+          - esmu izlepusi
+          - biju izlepis
+          - biju izlepusi
+          - būšu izlepis
+          - būšu izlepusi
+      - id: second person singular
+        values:
+          - esi izlepis
+          - esi izlepusi
+          - biji izlepis
+          - biji izlepusi
+          - būsi izlepis
+          - būsi izlepusi
+      - id: third person singular
+        values:
+          - ir izlepis
+          - ir izlepusi
+          - bija izlepis
+          - bija izlepusi
+          - būs izlepis
+          - būs izlepusi
+      - id: first person plural
+        values:
+          - esam izlepuši
+          - esam izlepušas
+          - bijām izlepuši
+          - bijām izlepušas
+          - būsim izlepuši
+          - būsim izlepušas
+      - id: second person plural
+        values:
+          - esat izlepuši
+          - esat izlepušas
+          - bijāt izlepuši
+          - bijāt izlepušas
+          - "būsiet izlepuši, būsit izlepuši"
+          - "būsiet izlepušas, būsit izlepušas"
+      - id: third person plural
+        values:
+          - ir izlepuši
+          - ir izlepušas
+          - bija izlepuši
+          - bija izlepušas
+          - būs izlepuši
+          - būs izlepušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izlep
+      - id: first person plural
+        values:
+          - izlepsim
+      - id: second person plural
+        values:
+          - izlepiet
+      - id: third person, singular and plural
+        values:
+          - lai izlep
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izlepot
+          - izlepšot
+      - id: second person, singular and plural
+        values:
+          - izlepot
+          - izlepšot
+      - id: third person, singular and plural
+        values:
+          - izlepot
+          - izlepšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izlepis
+          - esot izlepuši
+          - esot izlepusi
+          - esot izlepušas
+      - id: perfect future
+        values:
+          - būšot izlepis
+          - būšot izlepuši
+          - būšot izlepusi
+          - būšot izlepušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izleptu
+          - izleptu
+          - izleptu
+          - izleptu
+      - id: past
+        values:
+          - būtu izlepis
+          - būtu izlepuši
+          - būtu izlepusi
+          - būtu izlepušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizlep
+      - id: past
+        values:
+          - bija jāizlep
+      - id: future
+        values:
+          - būs jāizlep
+      - id: reported
+        values:
+          - esot jāizlep
+      - id: conditional
+        values:
+          - būtu jāizlep
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izlepošs
+          - izlepoši
+          - izlepoša
+          - izlepošas
+      - id: partly declinable
+        values:
+          - izlepdams
+          - izlepdami
+          - izlepdama
+          - izlepdamas
+      - id: indeclinable -ot
+        values:
+          - izlepot
+          - izlepot
+          - izlepot
+          - izlepot
+      - id: indeclinable -am
+        values:
+          - izlepam
+          - izlepam
+          - izlepam
+          - izlepam
+      - id: past active
+        values:
+          - izlepis
+          - izlepuši
+          - izlepusi
+          - izlepušas
+      - id: present passive
+        values:
+          - izlepams
+          - izlepami
+          - izlepama
+          - izlepamas
+      - id: past passive
+        values:
+          - izlepts
+          - izlepti
+          - izlepta
+          - izleptas

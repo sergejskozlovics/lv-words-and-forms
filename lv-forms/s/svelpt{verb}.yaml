@@ -1,0 +1,244 @@
+entry: svelpt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - svelpju
+          - svelpu
+          - svelpšu
+      - id: second person singular
+        values:
+          - svelp
+          - svelpi
+          - svelpsi
+      - id: third person singular
+        values:
+          - svelpj
+          - svelpa
+          - svelps
+      - id: first person plural
+        values:
+          - svelpjam
+          - svelpām
+          - svelpsim
+      - id: second person plural
+        values:
+          - svelpjat
+          - svelpāt
+          - "svelpsiet, svelpsit"
+      - id: third person plural
+        values:
+          - svelpj
+          - svelpa
+          - svelps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu svelpis
+          - esmu svelpusi
+          - biju svelpis
+          - biju svelpusi
+          - būšu svelpis
+          - būšu svelpusi
+      - id: second person singular
+        values:
+          - esi svelpis
+          - esi svelpusi
+          - biji svelpis
+          - biji svelpusi
+          - būsi svelpis
+          - būsi svelpusi
+      - id: third person singular
+        values:
+          - ir svelpis
+          - ir svelpusi
+          - bija svelpis
+          - bija svelpusi
+          - būs svelpis
+          - būs svelpusi
+      - id: first person plural
+        values:
+          - esam svelpuši
+          - esam svelpušas
+          - bijām svelpuši
+          - bijām svelpušas
+          - būsim svelpuši
+          - būsim svelpušas
+      - id: second person plural
+        values:
+          - esat svelpuši
+          - esat svelpušas
+          - bijāt svelpuši
+          - bijāt svelpušas
+          - "būsiet svelpuši, būsit svelpuši"
+          - "būsiet svelpušas, būsit svelpušas"
+      - id: third person plural
+        values:
+          - ir svelpuši
+          - ir svelpušas
+          - bija svelpuši
+          - bija svelpušas
+          - būs svelpuši
+          - būs svelpušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - svelp
+      - id: first person plural
+        values:
+          - svelpsim
+      - id: second person plural
+        values:
+          - svelpiet
+      - id: third person, singular and plural
+        values:
+          - lai svelpj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - svelpjot
+          - svelpšot
+      - id: second person, singular and plural
+        values:
+          - svelpjot
+          - svelpšot
+      - id: third person, singular and plural
+        values:
+          - svelpjot
+          - svelpšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot svelpis
+          - esot svelpuši
+          - esot svelpusi
+          - esot svelpušas
+      - id: perfect future
+        values:
+          - būšot svelpis
+          - būšot svelpuši
+          - būšot svelpusi
+          - būšot svelpušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - svelptu
+          - svelptu
+          - svelptu
+          - svelptu
+      - id: past
+        values:
+          - būtu svelpis
+          - būtu svelpuši
+          - būtu svelpusi
+          - būtu svelpušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsvelpj
+      - id: past
+        values:
+          - bija jāsvelpj
+      - id: future
+        values:
+          - būs jāsvelpj
+      - id: reported
+        values:
+          - esot jāsvelpj
+      - id: conditional
+        values:
+          - būtu jāsvelpj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - svelpjošs
+          - svelpjoši
+          - svelpjoša
+          - svelpjošas
+      - id: partly declinable
+        values:
+          - svelpdams
+          - svelpdami
+          - svelpdama
+          - svelpdamas
+      - id: indeclinable -ot
+        values:
+          - svelpjot
+          - svelpjot
+          - svelpjot
+          - svelpjot
+      - id: indeclinable -am
+        values:
+          - svelpjam
+          - svelpjam
+          - svelpjam
+          - svelpjam
+      - id: past active
+        values:
+          - svelpis
+          - svelpuši
+          - svelpusi
+          - svelpušas
+      - id: present passive
+        values:
+          - svelpjams
+          - svelpjami
+          - svelpjama
+          - svelpjamas
+      - id: past passive
+        values:
+          - svelpts
+          - svelpti
+          - svelpta
+          - svelptas

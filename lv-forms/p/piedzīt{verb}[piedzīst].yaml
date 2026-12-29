@@ -1,0 +1,245 @@
+entry: piedzīt
+part-of-speech: verb
+conjugation: 1
+variant: piedzīst
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piedzīstu
+          - "**piedziju**"
+          - piedzīšu
+      - id: second person singular
+        values:
+          - piedzīsti
+          - "**piedziji**"
+          - piedzīsi
+      - id: third person singular
+        values:
+          - piedzīst
+          - "**piedzija**"
+          - piedzīs
+      - id: first person plural
+        values:
+          - piedzīstam
+          - "**piedzijām**"
+          - piedzīsim
+      - id: second person plural
+        values:
+          - piedzīstat
+          - "**piedzijāt**"
+          - "piedzīsiet, piedzīsit"
+      - id: third person plural
+        values:
+          - piedzīst
+          - "**piedzija**"
+          - piedzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piedzijis**"
+          - "esmu **piedzijusi**"
+          - "biju **piedzijis**"
+          - "biju **piedzijusi**"
+          - "būšu **piedzijis**"
+          - "būšu **piedzijusi**"
+      - id: second person singular
+        values:
+          - "esi **piedzijis**"
+          - "esi **piedzijusi**"
+          - "biji **piedzijis**"
+          - "biji **piedzijusi**"
+          - "būsi **piedzijis**"
+          - "būsi **piedzijusi**"
+      - id: third person singular
+        values:
+          - "ir **piedzijis**"
+          - "ir **piedzijusi**"
+          - "bija **piedzijis**"
+          - "bija **piedzijusi**"
+          - "būs **piedzijis**"
+          - "būs **piedzijusi**"
+      - id: first person plural
+        values:
+          - "esam **piedzijuši**"
+          - "esam **piedzijušas**"
+          - "bijām **piedzijuši**"
+          - "bijām **piedzijušas**"
+          - "būsim **piedzijuši**"
+          - "būsim **piedzijušas**"
+      - id: second person plural
+        values:
+          - "esat **piedzijuši**"
+          - "esat **piedzijušas**"
+          - "bijāt **piedzijuši**"
+          - "bijāt **piedzijušas**"
+          - "būsiet **piedzijuši**, būsit **piedzijuši**"
+          - "būsiet **piedzijušas**, būsit **piedzijušas**"
+      - id: third person plural
+        values:
+          - "ir **piedzijuši**"
+          - "ir **piedzijušas**"
+          - "bija **piedzijuši**"
+          - "bija **piedzijušas**"
+          - "būs **piedzijuši**"
+          - "būs **piedzijušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piedzīsti
+      - id: first person plural
+        values:
+          - "piedzīsim, piedzīstam"
+      - id: second person plural
+        values:
+          - piedzīstiet
+      - id: third person, singular and plural
+        values:
+          - lai piedzīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piedzīstot
+          - piedzīšot
+      - id: second person, singular and plural
+        values:
+          - piedzīstot
+          - piedzīšot
+      - id: third person, singular and plural
+        values:
+          - piedzīstot
+          - piedzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piedzijis**"
+          - "esot **piedzijuši**"
+          - "esot **piedzijusi**"
+          - "esot **piedzijušas**"
+      - id: perfect future
+        values:
+          - "būšot **piedzijis**"
+          - "būšot **piedzijuši**"
+          - "būšot **piedzijusi**"
+          - "būšot **piedzijušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piedzītu
+          - piedzītu
+          - piedzītu
+          - piedzītu
+      - id: past
+        values:
+          - "būtu **piedzijis**"
+          - "būtu **piedzijuši**"
+          - "būtu **piedzijusi**"
+          - "būtu **piedzijušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiedzīst
+      - id: past
+        values:
+          - bija jāpiedzīst
+      - id: future
+        values:
+          - būs jāpiedzīst
+      - id: reported
+        values:
+          - esot jāpiedzīst
+      - id: conditional
+        values:
+          - būtu jāpiedzīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piedzīstošs
+          - piedzīstoši
+          - piedzīstoša
+          - piedzīstošas
+      - id: partly declinable
+        values:
+          - piedzīdams
+          - piedzīdami
+          - piedzīdama
+          - piedzīdamas
+      - id: indeclinable -ot
+        values:
+          - piedzīstot
+          - piedzīstot
+          - piedzīstot
+          - piedzīstot
+      - id: indeclinable -am
+        values:
+          - piedzīstam
+          - piedzīstam
+          - piedzīstam
+          - piedzīstam
+      - id: past active
+        values:
+          - "**piedzijis**"
+          - "**piedzijuši**"
+          - "**piedzijusi**"
+          - "**piedzijušas**"
+      - id: present passive
+        values:
+          - piedzīstams
+          - piedzīstami
+          - piedzīstama
+          - piedzīstamas
+      - id: past passive
+        values:
+          - piedzīts
+          - piedzīti
+          - piedzīta
+          - piedzītas

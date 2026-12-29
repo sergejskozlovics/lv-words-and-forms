@@ -1,0 +1,244 @@
+entry: nonest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nonesu
+          - nonesu
+          - nonesīšu
+      - id: second person singular
+        values:
+          - nones
+          - nonesi
+          - nonesīsi
+      - id: third person singular
+        values:
+          - nones
+          - nonesa
+          - nonesīs
+      - id: first person plural
+        values:
+          - nonesam
+          - nonesām
+          - nonesīsim
+      - id: second person plural
+        values:
+          - nonesat
+          - nonesāt
+          - "nonesīsiet, nonesīsit"
+      - id: third person plural
+        values:
+          - nones
+          - nonesa
+          - nonesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nonesis
+          - esmu nonesusi
+          - biju nonesis
+          - biju nonesusi
+          - būšu nonesis
+          - būšu nonesusi
+      - id: second person singular
+        values:
+          - esi nonesis
+          - esi nonesusi
+          - biji nonesis
+          - biji nonesusi
+          - būsi nonesis
+          - būsi nonesusi
+      - id: third person singular
+        values:
+          - ir nonesis
+          - ir nonesusi
+          - bija nonesis
+          - bija nonesusi
+          - būs nonesis
+          - būs nonesusi
+      - id: first person plural
+        values:
+          - esam nonesuši
+          - esam nonesušas
+          - bijām nonesuši
+          - bijām nonesušas
+          - būsim nonesuši
+          - būsim nonesušas
+      - id: second person plural
+        values:
+          - esat nonesuši
+          - esat nonesušas
+          - bijāt nonesuši
+          - bijāt nonesušas
+          - "būsiet nonesuši, būsit nonesuši"
+          - "būsiet nonesušas, būsit nonesušas"
+      - id: third person plural
+        values:
+          - ir nonesuši
+          - ir nonesušas
+          - bija nonesuši
+          - bija nonesušas
+          - būs nonesuši
+          - būs nonesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nones
+      - id: first person plural
+        values:
+          - nonesīsim
+      - id: second person plural
+        values:
+          - nonesiet
+      - id: third person, singular and plural
+        values:
+          - lai nones
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nonesot
+          - nonesīšot
+      - id: second person, singular and plural
+        values:
+          - nonesot
+          - nonesīšot
+      - id: third person, singular and plural
+        values:
+          - nonesot
+          - nonesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nonesis
+          - esot nonesuši
+          - esot nonesusi
+          - esot nonesušas
+      - id: perfect future
+        values:
+          - būšot nonesis
+          - būšot nonesuši
+          - būšot nonesusi
+          - būšot nonesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nonestu
+          - nonestu
+          - nonestu
+          - nonestu
+      - id: past
+        values:
+          - būtu nonesis
+          - būtu nonesuši
+          - būtu nonesusi
+          - būtu nonesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānones
+      - id: past
+        values:
+          - bija jānones
+      - id: future
+        values:
+          - būs jānones
+      - id: reported
+        values:
+          - esot jānones
+      - id: conditional
+        values:
+          - būtu jānones
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nonesošs
+          - nonesoši
+          - nonesoša
+          - nonesošas
+      - id: partly declinable
+        values:
+          - nonesdams
+          - nonesdami
+          - nonesdama
+          - nonesdamas
+      - id: indeclinable -ot
+        values:
+          - nonesot
+          - nonesot
+          - nonesot
+          - nonesot
+      - id: indeclinable -am
+        values:
+          - nonesam
+          - nonesam
+          - nonesam
+          - nonesam
+      - id: past active
+        values:
+          - nonesis
+          - nonesuši
+          - nonesusi
+          - nonesušas
+      - id: present passive
+        values:
+          - nonesams
+          - nonesami
+          - nonesama
+          - nonesamas
+      - id: past passive
+        values:
+          - nonests
+          - nonesti
+          - nonesta
+          - nonestas

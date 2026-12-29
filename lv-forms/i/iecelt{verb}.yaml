@@ -1,0 +1,244 @@
+entry: iecelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ieceļu**"
+          - "**iecēlu**"
+          - iecelšu
+      - id: second person singular
+        values:
+          - iecel
+          - "**iecēli**"
+          - iecelsi
+      - id: third person singular
+        values:
+          - "**ieceļ**"
+          - "**iecēla**"
+          - iecels
+      - id: first person plural
+        values:
+          - "**ieceļam**"
+          - "**iecēlām**"
+          - iecelsim
+      - id: second person plural
+        values:
+          - "**ieceļat**"
+          - "**iecēlāt**"
+          - "iecelsiet, iecelsit"
+      - id: third person plural
+        values:
+          - "**ieceļ**"
+          - "**iecēla**"
+          - iecels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iecēlis**"
+          - "esmu **iecēlusi**"
+          - "biju **iecēlis**"
+          - "biju **iecēlusi**"
+          - "būšu **iecēlis**"
+          - "būšu **iecēlusi**"
+      - id: second person singular
+        values:
+          - "esi **iecēlis**"
+          - "esi **iecēlusi**"
+          - "biji **iecēlis**"
+          - "biji **iecēlusi**"
+          - "būsi **iecēlis**"
+          - "būsi **iecēlusi**"
+      - id: third person singular
+        values:
+          - "ir **iecēlis**"
+          - "ir **iecēlusi**"
+          - "bija **iecēlis**"
+          - "bija **iecēlusi**"
+          - "būs **iecēlis**"
+          - "būs **iecēlusi**"
+      - id: first person plural
+        values:
+          - "esam **iecēluši**"
+          - "esam **iecēlušas**"
+          - "bijām **iecēluši**"
+          - "bijām **iecēlušas**"
+          - "būsim **iecēluši**"
+          - "būsim **iecēlušas**"
+      - id: second person plural
+        values:
+          - "esat **iecēluši**"
+          - "esat **iecēlušas**"
+          - "bijāt **iecēluši**"
+          - "bijāt **iecēlušas**"
+          - "būsiet **iecēluši**, būsit **iecēluši**"
+          - "būsiet **iecēlušas**, būsit **iecēlušas**"
+      - id: third person plural
+        values:
+          - "ir **iecēluši**"
+          - "ir **iecēlušas**"
+          - "bija **iecēluši**"
+          - "bija **iecēlušas**"
+          - "būs **iecēluši**"
+          - "būs **iecēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iecel
+      - id: first person plural
+        values:
+          - iecelsim
+      - id: second person plural
+        values:
+          - ieceliet
+      - id: third person, singular and plural
+        values:
+          - "lai **ieceļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ieceļot**"
+          - iecelšot
+      - id: second person, singular and plural
+        values:
+          - "**ieceļot**"
+          - iecelšot
+      - id: third person, singular and plural
+        values:
+          - "**ieceļot**"
+          - iecelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iecēlis**"
+          - "esot **iecēluši**"
+          - "esot **iecēlusi**"
+          - "esot **iecēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **iecēlis**"
+          - "būšot **iecēluši**"
+          - "būšot **iecēlusi**"
+          - "būšot **iecēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieceltu
+          - ieceltu
+          - ieceltu
+          - ieceltu
+      - id: past
+        values:
+          - "būtu **iecēlis**"
+          - "būtu **iecēluši**"
+          - "būtu **iecēlusi**"
+          - "būtu **iecēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāieceļ**"
+      - id: past
+        values:
+          - "bija **jāieceļ**"
+      - id: future
+        values:
+          - "būs **jāieceļ**"
+      - id: reported
+        values:
+          - "esot **jāieceļ**"
+      - id: conditional
+        values:
+          - "būtu **jāieceļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ieceļošs**"
+          - "**ieceļoši**"
+          - "**ieceļoša**"
+          - "**ieceļošas**"
+      - id: partly declinable
+        values:
+          - ieceldams
+          - ieceldami
+          - ieceldama
+          - ieceldamas
+      - id: indeclinable -ot
+        values:
+          - "**ieceļot**"
+          - "**ieceļot**"
+          - "**ieceļot**"
+          - "**ieceļot**"
+      - id: indeclinable -am
+        values:
+          - "**ieceļam**"
+          - "**ieceļam**"
+          - "**ieceļam**"
+          - "**ieceļam**"
+      - id: past active
+        values:
+          - "**iecēlis**"
+          - "**iecēluši**"
+          - "**iecēlusi**"
+          - "**iecēlušas**"
+      - id: present passive
+        values:
+          - "**ieceļams**"
+          - "**ieceļami**"
+          - "**ieceļama**"
+          - "**ieceļamas**"
+      - id: past passive
+        values:
+          - iecelts
+          - iecelti
+          - iecelta
+          - ieceltas

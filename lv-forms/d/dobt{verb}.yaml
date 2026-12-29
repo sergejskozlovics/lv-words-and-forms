@@ -1,0 +1,244 @@
+entry: dobt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - dobju
+          - dobu
+          - dobšu
+      - id: second person singular
+        values:
+          - dob
+          - dobi
+          - dobsi
+      - id: third person singular
+        values:
+          - dobj
+          - doba
+          - dobs
+      - id: first person plural
+        values:
+          - dobjam
+          - dobām
+          - dobsim
+      - id: second person plural
+        values:
+          - dobjat
+          - dobāt
+          - "dobsiet, dobsit"
+      - id: third person plural
+        values:
+          - dobj
+          - doba
+          - dobs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu dobis
+          - esmu dobusi
+          - biju dobis
+          - biju dobusi
+          - būšu dobis
+          - būšu dobusi
+      - id: second person singular
+        values:
+          - esi dobis
+          - esi dobusi
+          - biji dobis
+          - biji dobusi
+          - būsi dobis
+          - būsi dobusi
+      - id: third person singular
+        values:
+          - ir dobis
+          - ir dobusi
+          - bija dobis
+          - bija dobusi
+          - būs dobis
+          - būs dobusi
+      - id: first person plural
+        values:
+          - esam dobuši
+          - esam dobušas
+          - bijām dobuši
+          - bijām dobušas
+          - būsim dobuši
+          - būsim dobušas
+      - id: second person plural
+        values:
+          - esat dobuši
+          - esat dobušas
+          - bijāt dobuši
+          - bijāt dobušas
+          - "būsiet dobuši, būsit dobuši"
+          - "būsiet dobušas, būsit dobušas"
+      - id: third person plural
+        values:
+          - ir dobuši
+          - ir dobušas
+          - bija dobuši
+          - bija dobušas
+          - būs dobuši
+          - būs dobušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - dob
+      - id: first person plural
+        values:
+          - dobsim
+      - id: second person plural
+        values:
+          - dobiet
+      - id: third person, singular and plural
+        values:
+          - lai dobj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - dobjot
+          - dobšot
+      - id: second person, singular and plural
+        values:
+          - dobjot
+          - dobšot
+      - id: third person, singular and plural
+        values:
+          - dobjot
+          - dobšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot dobis
+          - esot dobuši
+          - esot dobusi
+          - esot dobušas
+      - id: perfect future
+        values:
+          - būšot dobis
+          - būšot dobuši
+          - būšot dobusi
+          - būšot dobušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dobtu
+          - dobtu
+          - dobtu
+          - dobtu
+      - id: past
+        values:
+          - būtu dobis
+          - būtu dobuši
+          - būtu dobusi
+          - būtu dobušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jādobj
+      - id: past
+        values:
+          - bija jādobj
+      - id: future
+        values:
+          - būs jādobj
+      - id: reported
+        values:
+          - esot jādobj
+      - id: conditional
+        values:
+          - būtu jādobj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dobjošs
+          - dobjoši
+          - dobjoša
+          - dobjošas
+      - id: partly declinable
+        values:
+          - dobdams
+          - dobdami
+          - dobdama
+          - dobdamas
+      - id: indeclinable -ot
+        values:
+          - dobjot
+          - dobjot
+          - dobjot
+          - dobjot
+      - id: indeclinable -am
+        values:
+          - dobjam
+          - dobjam
+          - dobjam
+          - dobjam
+      - id: past active
+        values:
+          - dobis
+          - dobuši
+          - dobusi
+          - dobušas
+      - id: present passive
+        values:
+          - dobjams
+          - dobjami
+          - dobjama
+          - dobjamas
+      - id: past passive
+        values:
+          - dobts
+          - dobti
+          - dobta
+          - dobtas

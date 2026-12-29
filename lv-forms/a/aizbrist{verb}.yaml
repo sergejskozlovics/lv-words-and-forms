@@ -1,0 +1,244 @@
+entry: aizbrist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizbrienu**"
+          - "**aizbridu**"
+          - "**aizbridīšu**"
+      - id: second person singular
+        values:
+          - "**aizbrien**"
+          - "**aizbridi**"
+          - "**aizbridīsi**"
+      - id: third person singular
+        values:
+          - "**aizbrien**"
+          - "**aizbrida**"
+          - "**aizbridīs**"
+      - id: first person plural
+        values:
+          - "**aizbrienam**"
+          - "**aizbridām**"
+          - "**aizbridīsim**"
+      - id: second person plural
+        values:
+          - "**aizbrienat**"
+          - "**aizbridāt**"
+          - "**aizbridīsiet**, **aizbridīsit**"
+      - id: third person plural
+        values:
+          - "**aizbrien**"
+          - "**aizbrida**"
+          - "**aizbridīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizbridis**"
+          - "esmu **aizbridusi**"
+          - "biju **aizbridis**"
+          - "biju **aizbridusi**"
+          - "būšu **aizbridis**"
+          - "būšu **aizbridusi**"
+      - id: second person singular
+        values:
+          - "esi **aizbridis**"
+          - "esi **aizbridusi**"
+          - "biji **aizbridis**"
+          - "biji **aizbridusi**"
+          - "būsi **aizbridis**"
+          - "būsi **aizbridusi**"
+      - id: third person singular
+        values:
+          - "ir **aizbridis**"
+          - "ir **aizbridusi**"
+          - "bija **aizbridis**"
+          - "bija **aizbridusi**"
+          - "būs **aizbridis**"
+          - "būs **aizbridusi**"
+      - id: first person plural
+        values:
+          - "esam **aizbriduši**"
+          - "esam **aizbridušas**"
+          - "bijām **aizbriduši**"
+          - "bijām **aizbridušas**"
+          - "būsim **aizbriduši**"
+          - "būsim **aizbridušas**"
+      - id: second person plural
+        values:
+          - "esat **aizbriduši**"
+          - "esat **aizbridušas**"
+          - "bijāt **aizbriduši**"
+          - "bijāt **aizbridušas**"
+          - "būsiet **aizbriduši**, būsit **aizbriduši**"
+          - "būsiet **aizbridušas**, būsit **aizbridušas**"
+      - id: third person plural
+        values:
+          - "ir **aizbriduši**"
+          - "ir **aizbridušas**"
+          - "bija **aizbriduši**"
+          - "bija **aizbridušas**"
+          - "būs **aizbriduši**"
+          - "būs **aizbridušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizbrien**"
+      - id: first person plural
+        values:
+          - "**aizbridīsim**"
+      - id: second person plural
+        values:
+          - "**aizbrieniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizbrien**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizbrienot**"
+          - "**aizbridīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**aizbrienot**"
+          - "**aizbridīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**aizbrienot**"
+          - "**aizbridīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizbridis**"
+          - "esot **aizbriduši**"
+          - "esot **aizbridusi**"
+          - "esot **aizbridušas**"
+      - id: perfect future
+        values:
+          - "būšot **aizbridis**"
+          - "būšot **aizbriduši**"
+          - "būšot **aizbridusi**"
+          - "būšot **aizbridušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizbristu
+          - aizbristu
+          - aizbristu
+          - aizbristu
+      - id: past
+        values:
+          - "būtu **aizbridis**"
+          - "būtu **aizbriduši**"
+          - "būtu **aizbridusi**"
+          - "būtu **aizbridušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizbrien**"
+      - id: past
+        values:
+          - "bija **jāaizbrien**"
+      - id: future
+        values:
+          - "būs **jāaizbrien**"
+      - id: reported
+        values:
+          - "esot **jāaizbrien**"
+      - id: conditional
+        values:
+          - "būtu **jāaizbrien**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizbrienošs**"
+          - "**aizbrienoši**"
+          - "**aizbrienoša**"
+          - "**aizbrienošas**"
+      - id: partly declinable
+        values:
+          - "**aizbrizdams**"
+          - "**aizbrizdami**"
+          - "**aizbrizdama**"
+          - "**aizbrizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**aizbrienot**"
+          - "**aizbrienot**"
+          - "**aizbrienot**"
+          - "**aizbrienot**"
+      - id: indeclinable -am
+        values:
+          - "**aizbrienam**"
+          - "**aizbrienam**"
+          - "**aizbrienam**"
+          - "**aizbrienam**"
+      - id: past active
+        values:
+          - "**aizbridis**"
+          - "**aizbriduši**"
+          - "**aizbridusi**"
+          - "**aizbridušas**"
+      - id: present passive
+        values:
+          - "**aizbrienams**"
+          - "**aizbrienami**"
+          - "**aizbrienama**"
+          - "**aizbrienamas**"
+      - id: past passive
+        values:
+          - aizbrists
+          - aizbristi
+          - aizbrista
+          - aizbristas

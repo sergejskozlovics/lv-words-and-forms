@@ -1,0 +1,244 @@
+entry: vīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**viju**"
+          - "**viju**"
+          - vīšu
+      - id: second person singular
+        values:
+          - "**vij**"
+          - "**viji**"
+          - vīsi
+      - id: third person singular
+        values:
+          - "**vij**"
+          - "**vija**"
+          - vīs
+      - id: first person plural
+        values:
+          - "**vijam**"
+          - "**vijām**"
+          - vīsim
+      - id: second person plural
+        values:
+          - "**vijat**"
+          - "**vijāt**"
+          - "vīsiet, vīsit"
+      - id: third person plural
+        values:
+          - "**vij**"
+          - "**vija**"
+          - vīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vijis**"
+          - "esmu **vijusi**"
+          - "biju **vijis**"
+          - "biju **vijusi**"
+          - "būšu **vijis**"
+          - "būšu **vijusi**"
+      - id: second person singular
+        values:
+          - "esi **vijis**"
+          - "esi **vijusi**"
+          - "biji **vijis**"
+          - "biji **vijusi**"
+          - "būsi **vijis**"
+          - "būsi **vijusi**"
+      - id: third person singular
+        values:
+          - "ir **vijis**"
+          - "ir **vijusi**"
+          - "bija **vijis**"
+          - "bija **vijusi**"
+          - "būs **vijis**"
+          - "būs **vijusi**"
+      - id: first person plural
+        values:
+          - "esam **vijuši**"
+          - "esam **vijušas**"
+          - "bijām **vijuši**"
+          - "bijām **vijušas**"
+          - "būsim **vijuši**"
+          - "būsim **vijušas**"
+      - id: second person plural
+        values:
+          - "esat **vijuši**"
+          - "esat **vijušas**"
+          - "bijāt **vijuši**"
+          - "bijāt **vijušas**"
+          - "būsiet **vijuši**, būsit **vijuši**"
+          - "būsiet **vijušas**, būsit **vijušas**"
+      - id: third person plural
+        values:
+          - "ir **vijuši**"
+          - "ir **vijušas**"
+          - "bija **vijuši**"
+          - "bija **vijušas**"
+          - "būs **vijuši**"
+          - "būs **vijušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**vij**"
+      - id: first person plural
+        values:
+          - vīsim
+      - id: second person plural
+        values:
+          - "**vijiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **vij**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**vijot**"
+          - vīšot
+      - id: second person, singular and plural
+        values:
+          - "**vijot**"
+          - vīšot
+      - id: third person, singular and plural
+        values:
+          - "**vijot**"
+          - vīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vijis**"
+          - "esot **vijuši**"
+          - "esot **vijusi**"
+          - "esot **vijušas**"
+      - id: perfect future
+        values:
+          - "būšot **vijis**"
+          - "būšot **vijuši**"
+          - "būšot **vijusi**"
+          - "būšot **vijušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vītu
+          - vītu
+          - vītu
+          - vītu
+      - id: past
+        values:
+          - "būtu **vijis**"
+          - "būtu **vijuši**"
+          - "būtu **vijusi**"
+          - "būtu **vijušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāvij**"
+      - id: past
+        values:
+          - "bija **jāvij**"
+      - id: future
+        values:
+          - "būs **jāvij**"
+      - id: reported
+        values:
+          - "esot **jāvij**"
+      - id: conditional
+        values:
+          - "būtu **jāvij**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**vijošs**"
+          - "**vijoši**"
+          - "**vijoša**"
+          - "**vijošas**"
+      - id: partly declinable
+        values:
+          - vīdams
+          - vīdami
+          - vīdama
+          - vīdamas
+      - id: indeclinable -ot
+        values:
+          - "**vijot**"
+          - "**vijot**"
+          - "**vijot**"
+          - "**vijot**"
+      - id: indeclinable -am
+        values:
+          - "**vijam**"
+          - "**vijam**"
+          - "**vijam**"
+          - "**vijam**"
+      - id: past active
+        values:
+          - "**vijis**"
+          - "**vijuši**"
+          - "**vijusi**"
+          - "**vijušas**"
+      - id: present passive
+        values:
+          - "**vijams**"
+          - "**vijami**"
+          - "**vijama**"
+          - "**vijamas**"
+      - id: past passive
+        values:
+          - vīts
+          - vīti
+          - vīta
+          - vītas

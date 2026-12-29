@@ -1,0 +1,244 @@
+entry: izprast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izprotu**"
+          - "**izpratu**"
+          - "**izpratīšu**"
+      - id: second person singular
+        values:
+          - "**izproti**"
+          - "**izprati**"
+          - "**izpratīsi**"
+      - id: third person singular
+        values:
+          - "**izprot**"
+          - "**izprata**"
+          - "**izpratīs**"
+      - id: first person plural
+        values:
+          - "**izprotam**"
+          - "**izpratām**"
+          - "**izpratīsim**"
+      - id: second person plural
+        values:
+          - "**izprotat**"
+          - "**izpratāt**"
+          - "**izpratīsiet**, **izpratīsit**"
+      - id: third person plural
+        values:
+          - "**izprot**"
+          - "**izprata**"
+          - "**izpratīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izpratis**"
+          - "esmu **izpratusi**"
+          - "biju **izpratis**"
+          - "biju **izpratusi**"
+          - "būšu **izpratis**"
+          - "būšu **izpratusi**"
+      - id: second person singular
+        values:
+          - "esi **izpratis**"
+          - "esi **izpratusi**"
+          - "biji **izpratis**"
+          - "biji **izpratusi**"
+          - "būsi **izpratis**"
+          - "būsi **izpratusi**"
+      - id: third person singular
+        values:
+          - "ir **izpratis**"
+          - "ir **izpratusi**"
+          - "bija **izpratis**"
+          - "bija **izpratusi**"
+          - "būs **izpratis**"
+          - "būs **izpratusi**"
+      - id: first person plural
+        values:
+          - "esam **izpratuši**"
+          - "esam **izpratušas**"
+          - "bijām **izpratuši**"
+          - "bijām **izpratušas**"
+          - "būsim **izpratuši**"
+          - "būsim **izpratušas**"
+      - id: second person plural
+        values:
+          - "esat **izpratuši**"
+          - "esat **izpratušas**"
+          - "bijāt **izpratuši**"
+          - "bijāt **izpratušas**"
+          - "būsiet **izpratuši**, būsit **izpratuši**"
+          - "būsiet **izpratušas**, būsit **izpratušas**"
+      - id: third person plural
+        values:
+          - "ir **izpratuši**"
+          - "ir **izpratušas**"
+          - "bija **izpratuši**"
+          - "bija **izpratušas**"
+          - "būs **izpratuši**"
+          - "būs **izpratušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izproti**"
+      - id: first person plural
+        values:
+          - "**izpratīsim**"
+      - id: second person plural
+        values:
+          - "**izprotiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izprot**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izprotot**"
+          - "**izpratīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izprotot**"
+          - "**izpratīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izprotot**"
+          - "**izpratīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izpratis**"
+          - "esot **izpratuši**"
+          - "esot **izpratusi**"
+          - "esot **izpratušas**"
+      - id: perfect future
+        values:
+          - "būšot **izpratis**"
+          - "būšot **izpratuši**"
+          - "būšot **izpratusi**"
+          - "būšot **izpratušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izprastu
+          - izprastu
+          - izprastu
+          - izprastu
+      - id: past
+        values:
+          - "būtu **izpratis**"
+          - "būtu **izpratuši**"
+          - "būtu **izpratusi**"
+          - "būtu **izpratušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizprot**"
+      - id: past
+        values:
+          - "bija **jāizprot**"
+      - id: future
+        values:
+          - "būs **jāizprot**"
+      - id: reported
+        values:
+          - "esot **jāizprot**"
+      - id: conditional
+        values:
+          - "būtu **jāizprot**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izprotošs**"
+          - "**izprotoši**"
+          - "**izprotoša**"
+          - "**izprotošas**"
+      - id: partly declinable
+        values:
+          - "**izprazdams**"
+          - "**izprazdami**"
+          - "**izprazdama**"
+          - "**izprazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izprotot**"
+          - "**izprotot**"
+          - "**izprotot**"
+          - "**izprotot**"
+      - id: indeclinable -am
+        values:
+          - "**izprotam**"
+          - "**izprotam**"
+          - "**izprotam**"
+          - "**izprotam**"
+      - id: past active
+        values:
+          - "**izpratis**"
+          - "**izpratuši**"
+          - "**izpratusi**"
+          - "**izpratušas**"
+      - id: present passive
+        values:
+          - "**izprotams**"
+          - "**izprotami**"
+          - "**izprotama**"
+          - "**izprotamas**"
+      - id: past passive
+        values:
+          - izprasts
+          - izprasti
+          - izprasta
+          - izprastas

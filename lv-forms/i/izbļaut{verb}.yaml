@@ -1,0 +1,244 @@
+entry: izbļaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izbļauju**"
+          - "**izbļāvu**"
+          - izbļaušu
+      - id: second person singular
+        values:
+          - "**izbļauj**"
+          - "**izbļāvi**"
+          - izbļausi
+      - id: third person singular
+        values:
+          - "**izbļauj**"
+          - "**izbļāva**"
+          - izbļaus
+      - id: first person plural
+        values:
+          - "**izbļaujam**"
+          - "**izbļāvām**"
+          - izbļausim
+      - id: second person plural
+        values:
+          - "**izbļaujat**"
+          - "**izbļāvāt**"
+          - "izbļausiet, izbļausit"
+      - id: third person plural
+        values:
+          - "**izbļauj**"
+          - "**izbļāva**"
+          - izbļaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izbļāvis**"
+          - "esmu **izbļāvusi**"
+          - "biju **izbļāvis**"
+          - "biju **izbļāvusi**"
+          - "būšu **izbļāvis**"
+          - "būšu **izbļāvusi**"
+      - id: second person singular
+        values:
+          - "esi **izbļāvis**"
+          - "esi **izbļāvusi**"
+          - "biji **izbļāvis**"
+          - "biji **izbļāvusi**"
+          - "būsi **izbļāvis**"
+          - "būsi **izbļāvusi**"
+      - id: third person singular
+        values:
+          - "ir **izbļāvis**"
+          - "ir **izbļāvusi**"
+          - "bija **izbļāvis**"
+          - "bija **izbļāvusi**"
+          - "būs **izbļāvis**"
+          - "būs **izbļāvusi**"
+      - id: first person plural
+        values:
+          - "esam **izbļāvuši**"
+          - "esam **izbļāvušas**"
+          - "bijām **izbļāvuši**"
+          - "bijām **izbļāvušas**"
+          - "būsim **izbļāvuši**"
+          - "būsim **izbļāvušas**"
+      - id: second person plural
+        values:
+          - "esat **izbļāvuši**"
+          - "esat **izbļāvušas**"
+          - "bijāt **izbļāvuši**"
+          - "bijāt **izbļāvušas**"
+          - "būsiet **izbļāvuši**, būsit **izbļāvuši**"
+          - "būsiet **izbļāvušas**, būsit **izbļāvušas**"
+      - id: third person plural
+        values:
+          - "ir **izbļāvuši**"
+          - "ir **izbļāvušas**"
+          - "bija **izbļāvuši**"
+          - "bija **izbļāvušas**"
+          - "būs **izbļāvuši**"
+          - "būs **izbļāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izbļauj**"
+      - id: first person plural
+        values:
+          - izbļausim
+      - id: second person plural
+        values:
+          - "**izbļaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izbļauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izbļaujot**"
+          - izbļaušot
+      - id: second person, singular and plural
+        values:
+          - "**izbļaujot**"
+          - izbļaušot
+      - id: third person, singular and plural
+        values:
+          - "**izbļaujot**"
+          - izbļaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izbļāvis**"
+          - "esot **izbļāvuši**"
+          - "esot **izbļāvusi**"
+          - "esot **izbļāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **izbļāvis**"
+          - "būšot **izbļāvuši**"
+          - "būšot **izbļāvusi**"
+          - "būšot **izbļāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izbļautu
+          - izbļautu
+          - izbļautu
+          - izbļautu
+      - id: past
+        values:
+          - "būtu **izbļāvis**"
+          - "būtu **izbļāvuši**"
+          - "būtu **izbļāvusi**"
+          - "būtu **izbļāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizbļauj**"
+      - id: past
+        values:
+          - "bija **jāizbļauj**"
+      - id: future
+        values:
+          - "būs **jāizbļauj**"
+      - id: reported
+        values:
+          - "esot **jāizbļauj**"
+      - id: conditional
+        values:
+          - "būtu **jāizbļauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izbļaujošs**"
+          - "**izbļaujoši**"
+          - "**izbļaujoša**"
+          - "**izbļaujošas**"
+      - id: partly declinable
+        values:
+          - izbļaudams
+          - izbļaudami
+          - izbļaudama
+          - izbļaudamas
+      - id: indeclinable -ot
+        values:
+          - "**izbļaujot**"
+          - "**izbļaujot**"
+          - "**izbļaujot**"
+          - "**izbļaujot**"
+      - id: indeclinable -am
+        values:
+          - "**izbļaujam**"
+          - "**izbļaujam**"
+          - "**izbļaujam**"
+          - "**izbļaujam**"
+      - id: past active
+        values:
+          - "**izbļāvis**"
+          - "**izbļāvuši**"
+          - "**izbļāvusi**"
+          - "**izbļāvušas**"
+      - id: present passive
+        values:
+          - "**izbļaujams**"
+          - "**izbļaujami**"
+          - "**izbļaujama**"
+          - "**izbļaujamas**"
+      - id: past passive
+        values:
+          - izbļauts
+          - izbļauti
+          - izbļauta
+          - izbļautas

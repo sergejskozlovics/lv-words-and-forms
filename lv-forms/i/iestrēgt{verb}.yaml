@@ -1,0 +1,244 @@
+entry: iestrēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "iestrēgstu, **iestrēdzu**"
+          - "iestrēgu, **iestrēdzu**"
+          - iestrēgšu
+      - id: second person singular
+        values:
+          - "iestrēgsti, **iestrēdz**"
+          - "iestrēgi, **iestrēdzi**"
+          - iestrēgsi
+      - id: third person singular
+        values:
+          - "iestrēgst, **iestrēdz**"
+          - "iestrēga, **iestrēdza**"
+          - iestrēgs
+      - id: first person plural
+        values:
+          - "iestrēgstam, **iestrēdzam**"
+          - "iestrēgām, **iestrēdzām**"
+          - iestrēgsim
+      - id: second person plural
+        values:
+          - "iestrēgstat, **iestrēdzat**"
+          - "iestrēgāt, **iestrēdzāt**"
+          - "iestrēgsiet, iestrēgsit"
+      - id: third person plural
+        values:
+          - "iestrēgst, **iestrēdz**"
+          - "iestrēga, **iestrēdza**"
+          - iestrēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iestrēdzis**"
+          - esmu iestrēgusi
+          - "biju **iestrēdzis**"
+          - biju iestrēgusi
+          - "būšu **iestrēdzis**"
+          - būšu iestrēgusi
+      - id: second person singular
+        values:
+          - "esi **iestrēdzis**"
+          - esi iestrēgusi
+          - "biji **iestrēdzis**"
+          - biji iestrēgusi
+          - "būsi **iestrēdzis**"
+          - būsi iestrēgusi
+      - id: third person singular
+        values:
+          - "ir **iestrēdzis**"
+          - ir iestrēgusi
+          - "bija **iestrēdzis**"
+          - bija iestrēgusi
+          - "būs **iestrēdzis**"
+          - būs iestrēgusi
+      - id: first person plural
+        values:
+          - esam iestrēguši
+          - esam iestrēgušas
+          - bijām iestrēguši
+          - bijām iestrēgušas
+          - būsim iestrēguši
+          - būsim iestrēgušas
+      - id: second person plural
+        values:
+          - esat iestrēguši
+          - esat iestrēgušas
+          - bijāt iestrēguši
+          - bijāt iestrēgušas
+          - "būsiet iestrēguši, būsit iestrēguši"
+          - "būsiet iestrēgušas, būsit iestrēgušas"
+      - id: third person plural
+        values:
+          - ir iestrēguši
+          - ir iestrēgušas
+          - bija iestrēguši
+          - bija iestrēgušas
+          - būs iestrēguši
+          - būs iestrēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "iestrēgsti, **iestrēdz**"
+      - id: first person plural
+        values:
+          - "iestrēgsim, iestrēgstam, **iestrēdzam**"
+      - id: second person plural
+        values:
+          - "iestrēgstiet, **iestrēdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai iestrēgst, lai **iestrēdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "iestrēgstot, **iestrēdzot**"
+          - iestrēgšot
+      - id: second person, singular and plural
+        values:
+          - "iestrēgstot, **iestrēdzot**"
+          - iestrēgšot
+      - id: third person, singular and plural
+        values:
+          - "iestrēgstot, **iestrēdzot**"
+          - iestrēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iestrēdzis**"
+          - esot iestrēguši
+          - esot iestrēgusi
+          - esot iestrēgušas
+      - id: perfect future
+        values:
+          - "būšot **iestrēdzis**"
+          - būšot iestrēguši
+          - būšot iestrēgusi
+          - būšot iestrēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iestrēgtu
+          - iestrēgtu
+          - iestrēgtu
+          - iestrēgtu
+      - id: past
+        values:
+          - "būtu **iestrēdzis**"
+          - būtu iestrēguši
+          - būtu iestrēgusi
+          - būtu iestrēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "jāiestrēgst, **jāiestrēdz**"
+      - id: past
+        values:
+          - "bija jāiestrēgst, bija **jāiestrēdz**"
+      - id: future
+        values:
+          - "būs jāiestrēgst, būs **jāiestrēdz**"
+      - id: reported
+        values:
+          - "esot jāiestrēgst, esot **jāiestrēdz**"
+      - id: conditional
+        values:
+          - "būtu jāiestrēgst, būtu **jāiestrēdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "iestrēgstošs, **iestrēdzošs**"
+          - "iestrēgstoši, **iestrēdzoši**"
+          - "iestrēgstoša, **iestrēdzoša**"
+          - "iestrēgstošas, **iestrēdzošas**"
+      - id: partly declinable
+        values:
+          - iestrēgdams
+          - iestrēgdami
+          - iestrēgdama
+          - iestrēgdamas
+      - id: indeclinable -ot
+        values:
+          - "iestrēgstot, **iestrēdzot**"
+          - "iestrēgstot, **iestrēdzot**"
+          - "iestrēgstot, **iestrēdzot**"
+          - "iestrēgstot, **iestrēdzot**"
+      - id: indeclinable -am
+        values:
+          - "iestrēgstam, **iestrēdzam**"
+          - "iestrēgstam, **iestrēdzam**"
+          - "iestrēgstam, **iestrēdzam**"
+          - "iestrēgstam, **iestrēdzam**"
+      - id: past active
+        values:
+          - "**iestrēdzis**"
+          - iestrēguši
+          - iestrēgusi
+          - iestrēgušas
+      - id: present passive
+        values:
+          - "iestrēgstams, **iestrēdzams**"
+          - "iestrēgstami, **iestrēdzami**"
+          - "iestrēgstama, **iestrēdzama**"
+          - "iestrēgstamas, **iestrēdzamas**"
+      - id: past passive
+        values:
+          - iestrēgts
+          - iestrēgti
+          - iestrēgta
+          - iestrēgtas

@@ -1,0 +1,39 @@
+entry: specs
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - specs
+          - speci
+      - id: genitive
+        values:
+          - speca
+          - specu
+      - id: dative
+        values:
+          - specam
+          - speciem
+      - id: accusative
+        values:
+          - specu
+          - specus
+      - id: instrumental
+        values:
+          - ar specu
+          - ar speciem
+      - id: locative
+        values:
+          - specā
+          - specos
+      - id: vocative
+        values:
+          - "specs, spec"
+          - speci

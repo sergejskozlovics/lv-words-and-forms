@@ -1,0 +1,244 @@
+entry: izrausties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izraušos**"
+          - izrausos
+          - izrausīšos
+      - id: second person singular
+        values:
+          - izrausies
+          - izrausies
+          - izrausīsies
+      - id: third person singular
+        values:
+          - "**izraušas**"
+          - izrausās
+          - izrausīsies
+      - id: first person plural
+        values:
+          - "**izraušamies**"
+          - izrausāmies
+          - izrausīsimies
+      - id: second person plural
+        values:
+          - "**izraušaties**"
+          - izrausāties
+          - "izrausīsieties, izrausīsities"
+      - id: third person plural
+        values:
+          - "**izraušas**"
+          - izrausās
+          - izrausīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izrausies
+          - esmu izraususies
+          - biju izrausies
+          - biju izraususies
+          - būšu izrausies
+          - būšu izraususies
+      - id: second person singular
+        values:
+          - esi izrausies
+          - esi izraususies
+          - biji izrausies
+          - biji izraususies
+          - būsi izrausies
+          - būsi izraususies
+      - id: third person singular
+        values:
+          - ir izrausies
+          - ir izraususies
+          - bija izrausies
+          - bija izraususies
+          - būs izrausies
+          - būs izraususies
+      - id: first person plural
+        values:
+          - esam izrausušies
+          - esam izrausušās
+          - bijām izrausušies
+          - bijām izrausušās
+          - būsim izrausušies
+          - būsim izrausušās
+      - id: second person plural
+        values:
+          - esat izrausušies
+          - esat izrausušās
+          - bijāt izrausušies
+          - bijāt izrausušās
+          - "būsiet izrausušies, būsit izrausušies"
+          - "būsiet izrausušās, būsit izrausušās"
+      - id: third person plural
+        values:
+          - ir izrausušies
+          - ir izrausušās
+          - bija izrausušies
+          - bija izrausušās
+          - būs izrausušies
+          - būs izrausušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izrausies
+      - id: first person plural
+        values:
+          - "izrausīsimies, **izraušamies**"
+      - id: second person plural
+        values:
+          - izrausieties
+      - id: third person, singular and plural
+        values:
+          - "lai **izraušas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izraušoties**"
+          - izrausīšoties
+      - id: second person, singular and plural
+        values:
+          - "**izraušoties**"
+          - izrausīšoties
+      - id: third person, singular and plural
+        values:
+          - "**izraušoties**"
+          - izrausīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izrausies
+          - esot izrausušies
+          - esot izraususies
+          - esot izrausušās
+      - id: perfect future
+        values:
+          - būšot izrausies
+          - būšot izrausušies
+          - būšot izraususies
+          - būšot izrausušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izraustos
+          - izraustos
+          - izraustos
+          - izraustos
+      - id: past
+        values:
+          - būtu izrausies
+          - būtu izrausušies
+          - būtu izraususies
+          - būtu izrausušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizraušas**"
+      - id: past
+        values:
+          - "bija **jāizraušas**"
+      - id: future
+        values:
+          - "būs **jāizraušas**"
+      - id: reported
+        values:
+          - "esot **jāizraušas**"
+      - id: conditional
+        values:
+          - "būtu **jāizraušas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izraušošies**"
+          - "**izraušošies**"
+          - "**izraušošās**"
+          - "**izraušošās**"
+      - id: partly declinable
+        values:
+          - "**izrauzdamies**"
+          - "**izrauzdamies**"
+          - "**izrauzdamās**"
+          - "**izrauzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**izraušoties**"
+          - "**izraušoties**"
+          - "**izraušoties**"
+          - "**izraušoties**"
+      - id: indeclinable -am
+        values:
+          - "**izraušamies**"
+          - "**izraušamies**"
+          - "**izraušamies**"
+          - "**izraušamies**"
+      - id: past active
+        values:
+          - izrausies
+          - izrausušies
+          - izraususies
+          - izrausušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

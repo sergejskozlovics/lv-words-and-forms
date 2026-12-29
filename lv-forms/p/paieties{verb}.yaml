@@ -1,0 +1,244 @@
+entry: paieties
+part-of-speech: verb
+conjugation: irregular
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paejos**"
+          - "**pagājos**"
+          - "**paiešos**"
+      - id: second person singular
+        values:
+          - "**paejies**"
+          - "**pagājies**"
+          - "**paiesies**"
+      - id: third person singular
+        values:
+          - "**paietas**"
+          - "**pagājās**"
+          - "**paiesies**"
+      - id: first person plural
+        values:
+          - "**paejamies**"
+          - "**pagājāmies**"
+          - "**paiesimies**"
+      - id: second person plural
+        values:
+          - "**paejaties**"
+          - "**pagājāties**"
+          - "**paiesieties**, **paiesities**"
+      - id: third person plural
+        values:
+          - "**paietas**"
+          - "**pagājās**"
+          - "**paiesies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pagājies**"
+          - "esmu **pagājusies**"
+          - "biju **pagājies**"
+          - "biju **pagājusies**"
+          - "būšu **pagājies**"
+          - "būšu **pagājusies**"
+      - id: second person singular
+        values:
+          - "esi **pagājies**"
+          - "esi **pagājusies**"
+          - "biji **pagājies**"
+          - "biji **pagājusies**"
+          - "būsi **pagājies**"
+          - "būsi **pagājusies**"
+      - id: third person singular
+        values:
+          - "ir **pagājies**"
+          - "ir **pagājusies**"
+          - "bija **pagājies**"
+          - "bija **pagājusies**"
+          - "būs **pagājies**"
+          - "būs **pagājusies**"
+      - id: first person plural
+        values:
+          - "esam **pagājušies**"
+          - "esam **pagājušās**"
+          - "bijām **pagājušies**"
+          - "bijām **pagājušās**"
+          - "būsim **pagājušies**"
+          - "būsim **pagājušās**"
+      - id: second person plural
+        values:
+          - "esat **pagājušies**"
+          - "esat **pagājušās**"
+          - "bijāt **pagājušies**"
+          - "bijāt **pagājušās**"
+          - "būsiet **pagājušies**, būsit **pagājušies**"
+          - "būsiet **pagājušās**, būsit **pagājušās**"
+      - id: third person plural
+        values:
+          - "ir **pagājušies**"
+          - "ir **pagājušās**"
+          - "bija **pagājušies**"
+          - "bija **pagājušās**"
+          - "būs **pagājušies**"
+          - "būs **pagājušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paejies**"
+      - id: first person plural
+        values:
+          - "**paiesimies**"
+      - id: second person plural
+        values:
+          - "**paejieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paietas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paejoties**"
+          - "**paiešoties**"
+      - id: second person, singular and plural
+        values:
+          - "**paejoties**"
+          - "**paiešoties**"
+      - id: third person, singular and plural
+        values:
+          - "**paejoties**"
+          - "**paiešoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pagājies**"
+          - "esot **pagājušies**"
+          - "esot **pagājusies**"
+          - "esot **pagājušās**"
+      - id: perfect future
+        values:
+          - "būšot **pagājies**"
+          - "būšot **pagājušies**"
+          - "būšot **pagājusies**"
+          - "būšot **pagājušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**paietos**"
+          - "**paietos**"
+          - "**paietos**"
+          - "**paietos**"
+      - id: past
+        values:
+          - "būtu **pagājies**"
+          - "būtu **pagājušies**"
+          - "būtu **pagājusies**"
+          - "būtu **pagājušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaietas**"
+      - id: past
+        values:
+          - "bija **jāpaietas**"
+      - id: future
+        values:
+          - "būs **jāpaietas**"
+      - id: reported
+        values:
+          - "esot **jāpaietas**"
+      - id: conditional
+        values:
+          - "būtu **jāpaietas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paejošies**"
+          - "**paejošies**"
+          - "**paejošās**"
+          - "**paejošās**"
+      - id: partly declinable
+        values:
+          - "**paiedamies**"
+          - "**paiedamies**"
+          - "**paiedamās**"
+          - "**paiedamās**"
+      - id: indeclinable -ot
+        values:
+          - "**paejoties**"
+          - "**paejoties**"
+          - "**paejoties**"
+          - "**paejoties**"
+      - id: indeclinable -am
+        values:
+          - "**paejamies**"
+          - "**paejamies**"
+          - "**paejamies**"
+          - "**paejamies**"
+      - id: past active
+        values:
+          - "**pagājies**"
+          - "**pagājušies**"
+          - "**pagājusies**"
+          - "**pagājušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

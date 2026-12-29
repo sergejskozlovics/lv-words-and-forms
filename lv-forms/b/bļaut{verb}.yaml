@@ -1,0 +1,244 @@
+entry: bļaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**bļauju**"
+          - "**bļāvu**"
+          - bļaušu
+      - id: second person singular
+        values:
+          - "**bļauj**"
+          - "**bļāvi**"
+          - bļausi
+      - id: third person singular
+        values:
+          - "**bļauj**"
+          - "**bļāva**"
+          - bļaus
+      - id: first person plural
+        values:
+          - "**bļaujam**"
+          - "**bļāvām**"
+          - bļausim
+      - id: second person plural
+        values:
+          - "**bļaujat**"
+          - "**bļāvāt**"
+          - "bļausiet, bļausit"
+      - id: third person plural
+        values:
+          - "**bļauj**"
+          - "**bļāva**"
+          - bļaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **bļāvis**"
+          - "esmu **bļāvusi**"
+          - "biju **bļāvis**"
+          - "biju **bļāvusi**"
+          - "būšu **bļāvis**"
+          - "būšu **bļāvusi**"
+      - id: second person singular
+        values:
+          - "esi **bļāvis**"
+          - "esi **bļāvusi**"
+          - "biji **bļāvis**"
+          - "biji **bļāvusi**"
+          - "būsi **bļāvis**"
+          - "būsi **bļāvusi**"
+      - id: third person singular
+        values:
+          - "ir **bļāvis**"
+          - "ir **bļāvusi**"
+          - "bija **bļāvis**"
+          - "bija **bļāvusi**"
+          - "būs **bļāvis**"
+          - "būs **bļāvusi**"
+      - id: first person plural
+        values:
+          - "esam **bļāvuši**"
+          - "esam **bļāvušas**"
+          - "bijām **bļāvuši**"
+          - "bijām **bļāvušas**"
+          - "būsim **bļāvuši**"
+          - "būsim **bļāvušas**"
+      - id: second person plural
+        values:
+          - "esat **bļāvuši**"
+          - "esat **bļāvušas**"
+          - "bijāt **bļāvuši**"
+          - "bijāt **bļāvušas**"
+          - "būsiet **bļāvuši**, būsit **bļāvuši**"
+          - "būsiet **bļāvušas**, būsit **bļāvušas**"
+      - id: third person plural
+        values:
+          - "ir **bļāvuši**"
+          - "ir **bļāvušas**"
+          - "bija **bļāvuši**"
+          - "bija **bļāvušas**"
+          - "būs **bļāvuši**"
+          - "būs **bļāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**bļauj**"
+      - id: first person plural
+        values:
+          - bļausim
+      - id: second person plural
+        values:
+          - "**bļaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **bļauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**bļaujot**"
+          - bļaušot
+      - id: second person, singular and plural
+        values:
+          - "**bļaujot**"
+          - bļaušot
+      - id: third person, singular and plural
+        values:
+          - "**bļaujot**"
+          - bļaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **bļāvis**"
+          - "esot **bļāvuši**"
+          - "esot **bļāvusi**"
+          - "esot **bļāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **bļāvis**"
+          - "būšot **bļāvuši**"
+          - "būšot **bļāvusi**"
+          - "būšot **bļāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bļautu
+          - bļautu
+          - bļautu
+          - bļautu
+      - id: past
+        values:
+          - "būtu **bļāvis**"
+          - "būtu **bļāvuši**"
+          - "būtu **bļāvusi**"
+          - "būtu **bļāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jābļauj**"
+      - id: past
+        values:
+          - "bija **jābļauj**"
+      - id: future
+        values:
+          - "būs **jābļauj**"
+      - id: reported
+        values:
+          - "esot **jābļauj**"
+      - id: conditional
+        values:
+          - "būtu **jābļauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**bļaujošs**"
+          - "**bļaujoši**"
+          - "**bļaujoša**"
+          - "**bļaujošas**"
+      - id: partly declinable
+        values:
+          - bļaudams
+          - bļaudami
+          - bļaudama
+          - bļaudamas
+      - id: indeclinable -ot
+        values:
+          - "**bļaujot**"
+          - "**bļaujot**"
+          - "**bļaujot**"
+          - "**bļaujot**"
+      - id: indeclinable -am
+        values:
+          - "**bļaujam**"
+          - "**bļaujam**"
+          - "**bļaujam**"
+          - "**bļaujam**"
+      - id: past active
+        values:
+          - "**bļāvis**"
+          - "**bļāvuši**"
+          - "**bļāvusi**"
+          - "**bļāvušas**"
+      - id: present passive
+        values:
+          - "**bļaujams**"
+          - "**bļaujami**"
+          - "**bļaujama**"
+          - "**bļaujamas**"
+      - id: past passive
+        values:
+          - bļauts
+          - bļauti
+          - bļauta
+          - bļautas

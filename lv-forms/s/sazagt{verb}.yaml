@@ -1,0 +1,244 @@
+entry: sazagt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sazogu**"
+          - sazagu
+          - sazagšu
+      - id: second person singular
+        values:
+          - "**sazodz**"
+          - sazagi
+          - sazagsi
+      - id: third person singular
+        values:
+          - "**sazog**"
+          - sazaga
+          - sazags
+      - id: first person plural
+        values:
+          - "**sazogam**"
+          - sazagām
+          - sazagsim
+      - id: second person plural
+        values:
+          - "**sazogat**"
+          - sazagāt
+          - "sazagsiet, sazagsit"
+      - id: third person plural
+        values:
+          - "**sazog**"
+          - sazaga
+          - sazags
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sazadzis**"
+          - esmu sazagusi
+          - "biju **sazadzis**"
+          - biju sazagusi
+          - "būšu **sazadzis**"
+          - būšu sazagusi
+      - id: second person singular
+        values:
+          - "esi **sazadzis**"
+          - esi sazagusi
+          - "biji **sazadzis**"
+          - biji sazagusi
+          - "būsi **sazadzis**"
+          - būsi sazagusi
+      - id: third person singular
+        values:
+          - "ir **sazadzis**"
+          - ir sazagusi
+          - "bija **sazadzis**"
+          - bija sazagusi
+          - "būs **sazadzis**"
+          - būs sazagusi
+      - id: first person plural
+        values:
+          - esam sazaguši
+          - esam sazagušas
+          - bijām sazaguši
+          - bijām sazagušas
+          - būsim sazaguši
+          - būsim sazagušas
+      - id: second person plural
+        values:
+          - esat sazaguši
+          - esat sazagušas
+          - bijāt sazaguši
+          - bijāt sazagušas
+          - "būsiet sazaguši, būsit sazaguši"
+          - "būsiet sazagušas, būsit sazagušas"
+      - id: third person plural
+        values:
+          - ir sazaguši
+          - ir sazagušas
+          - bija sazaguši
+          - bija sazagušas
+          - būs sazaguši
+          - būs sazagušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sazodz**"
+      - id: first person plural
+        values:
+          - sazagsim
+      - id: second person plural
+        values:
+          - "**sazodziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sazog**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sazogot**"
+          - sazagšot
+      - id: second person, singular and plural
+        values:
+          - "**sazogot**"
+          - sazagšot
+      - id: third person, singular and plural
+        values:
+          - "**sazogot**"
+          - sazagšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sazadzis**"
+          - esot sazaguši
+          - esot sazagusi
+          - esot sazagušas
+      - id: perfect future
+        values:
+          - "būšot **sazadzis**"
+          - būšot sazaguši
+          - būšot sazagusi
+          - būšot sazagušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sazagtu
+          - sazagtu
+          - sazagtu
+          - sazagtu
+      - id: past
+        values:
+          - "būtu **sazadzis**"
+          - būtu sazaguši
+          - būtu sazagusi
+          - būtu sazagušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsazog**"
+      - id: past
+        values:
+          - "bija **jāsazog**"
+      - id: future
+        values:
+          - "būs **jāsazog**"
+      - id: reported
+        values:
+          - "esot **jāsazog**"
+      - id: conditional
+        values:
+          - "būtu **jāsazog**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sazogošs**"
+          - "**sazogoši**"
+          - "**sazogoša**"
+          - "**sazogošas**"
+      - id: partly declinable
+        values:
+          - sazagdams
+          - sazagdami
+          - sazagdama
+          - sazagdamas
+      - id: indeclinable -ot
+        values:
+          - "**sazogot**"
+          - "**sazogot**"
+          - "**sazogot**"
+          - "**sazogot**"
+      - id: indeclinable -am
+        values:
+          - "**sazogam**"
+          - "**sazogam**"
+          - "**sazogam**"
+          - "**sazogam**"
+      - id: past active
+        values:
+          - "**sazadzis**"
+          - sazaguši
+          - sazagusi
+          - sazagušas
+      - id: present passive
+        values:
+          - "**sazogams**"
+          - "**sazogami**"
+          - "**sazogama**"
+          - "**sazogamas**"
+      - id: past passive
+        values:
+          - sazagts
+          - sazagti
+          - sazagta
+          - sazagtas

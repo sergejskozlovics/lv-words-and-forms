@@ -1,0 +1,244 @@
+entry: piesteigties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piesteidzos**"
+          - "**piesteidzos**"
+          - piesteigšos
+      - id: second person singular
+        values:
+          - "**piesteidzies**"
+          - "**piesteidzies**"
+          - piesteigsies
+      - id: third person singular
+        values:
+          - "**piesteidzas**"
+          - "**piesteidzās**"
+          - piesteigsies
+      - id: first person plural
+        values:
+          - "**piesteidzamies**"
+          - "**piesteidzāmies**"
+          - piesteigsimies
+      - id: second person plural
+        values:
+          - "**piesteidzaties**"
+          - "**piesteidzāties**"
+          - "piesteigsieties, piesteigsities"
+      - id: third person plural
+        values:
+          - "**piesteidzas**"
+          - "**piesteidzās**"
+          - piesteigsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piesteidzies**"
+          - esmu piesteigusies
+          - "biju **piesteidzies**"
+          - biju piesteigusies
+          - "būšu **piesteidzies**"
+          - būšu piesteigusies
+      - id: second person singular
+        values:
+          - "esi **piesteidzies**"
+          - esi piesteigusies
+          - "biji **piesteidzies**"
+          - biji piesteigusies
+          - "būsi **piesteidzies**"
+          - būsi piesteigusies
+      - id: third person singular
+        values:
+          - "ir **piesteidzies**"
+          - ir piesteigusies
+          - "bija **piesteidzies**"
+          - bija piesteigusies
+          - "būs **piesteidzies**"
+          - būs piesteigusies
+      - id: first person plural
+        values:
+          - esam piesteigušies
+          - esam piesteigušās
+          - bijām piesteigušies
+          - bijām piesteigušās
+          - būsim piesteigušies
+          - būsim piesteigušās
+      - id: second person plural
+        values:
+          - esat piesteigušies
+          - esat piesteigušās
+          - bijāt piesteigušies
+          - bijāt piesteigušās
+          - "būsiet piesteigušies, būsit piesteigušies"
+          - "būsiet piesteigušās, būsit piesteigušās"
+      - id: third person plural
+        values:
+          - ir piesteigušies
+          - ir piesteigušās
+          - bija piesteigušies
+          - bija piesteigušās
+          - būs piesteigušies
+          - būs piesteigušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piesteidzies**"
+      - id: first person plural
+        values:
+          - "piesteigsimies, **piesteidzamies**"
+      - id: second person plural
+        values:
+          - "**piesteidzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piesteidzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piesteidzoties**"
+          - piesteigšoties
+      - id: second person, singular and plural
+        values:
+          - "**piesteidzoties**"
+          - piesteigšoties
+      - id: third person, singular and plural
+        values:
+          - "**piesteidzoties**"
+          - piesteigšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piesteidzies**"
+          - esot piesteigušies
+          - esot piesteigusies
+          - esot piesteigušās
+      - id: perfect future
+        values:
+          - "būšot **piesteidzies**"
+          - būšot piesteigušies
+          - būšot piesteigusies
+          - būšot piesteigušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piesteigtos
+          - piesteigtos
+          - piesteigtos
+          - piesteigtos
+      - id: past
+        values:
+          - "būtu **piesteidzies**"
+          - būtu piesteigušies
+          - būtu piesteigusies
+          - būtu piesteigušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiesteidzas**"
+      - id: past
+        values:
+          - "bija **jāpiesteidzas**"
+      - id: future
+        values:
+          - "būs **jāpiesteidzas**"
+      - id: reported
+        values:
+          - "esot **jāpiesteidzas**"
+      - id: conditional
+        values:
+          - "būtu **jāpiesteidzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piesteidzošies**"
+          - "**piesteidzošies**"
+          - "**piesteidzošās**"
+          - "**piesteidzošās**"
+      - id: partly declinable
+        values:
+          - piesteigdamies
+          - piesteigdamies
+          - piesteigdamās
+          - piesteigdamās
+      - id: indeclinable -ot
+        values:
+          - "**piesteidzoties**"
+          - "**piesteidzoties**"
+          - "**piesteidzoties**"
+          - "**piesteidzoties**"
+      - id: indeclinable -am
+        values:
+          - "**piesteidzamies**"
+          - "**piesteidzamies**"
+          - "**piesteidzamies**"
+          - "**piesteidzamies**"
+      - id: past active
+        values:
+          - "**piesteidzies**"
+          - piesteigušies
+          - piesteigusies
+          - piesteigušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

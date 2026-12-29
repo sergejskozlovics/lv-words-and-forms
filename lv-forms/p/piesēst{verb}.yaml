@@ -1,0 +1,244 @@
+entry: piesēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piesēstu
+          - "**piesēdu**"
+          - "**piesēdīšu**"
+      - id: second person singular
+        values:
+          - piesēsti
+          - "**piesēdi**"
+          - "**piesēdīsi**"
+      - id: third person singular
+        values:
+          - piesēst
+          - "**piesēda**"
+          - "**piesēdīs**"
+      - id: first person plural
+        values:
+          - piesēstam
+          - "**piesēdām**"
+          - "**piesēdīsim**"
+      - id: second person plural
+        values:
+          - piesēstat
+          - "**piesēdāt**"
+          - "**piesēdīsiet**, **piesēdīsit**"
+      - id: third person plural
+        values:
+          - piesēst
+          - "**piesēda**"
+          - "**piesēdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piesēdis**"
+          - "esmu **piesēdusi**"
+          - "biju **piesēdis**"
+          - "biju **piesēdusi**"
+          - "būšu **piesēdis**"
+          - "būšu **piesēdusi**"
+      - id: second person singular
+        values:
+          - "esi **piesēdis**"
+          - "esi **piesēdusi**"
+          - "biji **piesēdis**"
+          - "biji **piesēdusi**"
+          - "būsi **piesēdis**"
+          - "būsi **piesēdusi**"
+      - id: third person singular
+        values:
+          - "ir **piesēdis**"
+          - "ir **piesēdusi**"
+          - "bija **piesēdis**"
+          - "bija **piesēdusi**"
+          - "būs **piesēdis**"
+          - "būs **piesēdusi**"
+      - id: first person plural
+        values:
+          - "esam **piesēduši**"
+          - "esam **piesēdušas**"
+          - "bijām **piesēduši**"
+          - "bijām **piesēdušas**"
+          - "būsim **piesēduši**"
+          - "būsim **piesēdušas**"
+      - id: second person plural
+        values:
+          - "esat **piesēduši**"
+          - "esat **piesēdušas**"
+          - "bijāt **piesēduši**"
+          - "bijāt **piesēdušas**"
+          - "būsiet **piesēduši**, būsit **piesēduši**"
+          - "būsiet **piesēdušas**, būsit **piesēdušas**"
+      - id: third person plural
+        values:
+          - "ir **piesēduši**"
+          - "ir **piesēdušas**"
+          - "bija **piesēduši**"
+          - "bija **piesēdušas**"
+          - "būs **piesēduši**"
+          - "būs **piesēdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piesēsti
+      - id: first person plural
+        values:
+          - "**piesēdīsim**"
+      - id: second person plural
+        values:
+          - piesēstiet
+      - id: third person, singular and plural
+        values:
+          - lai piesēst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piesēstot
+          - "**piesēdīšot**"
+      - id: second person, singular and plural
+        values:
+          - piesēstot
+          - "**piesēdīšot**"
+      - id: third person, singular and plural
+        values:
+          - piesēstot
+          - "**piesēdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piesēdis**"
+          - "esot **piesēduši**"
+          - "esot **piesēdusi**"
+          - "esot **piesēdušas**"
+      - id: perfect future
+        values:
+          - "būšot **piesēdis**"
+          - "būšot **piesēduši**"
+          - "būšot **piesēdusi**"
+          - "būšot **piesēdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piesēstu
+          - piesēstu
+          - piesēstu
+          - piesēstu
+      - id: past
+        values:
+          - "būtu **piesēdis**"
+          - "būtu **piesēduši**"
+          - "būtu **piesēdusi**"
+          - "būtu **piesēdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiesēst
+      - id: past
+        values:
+          - bija jāpiesēst
+      - id: future
+        values:
+          - būs jāpiesēst
+      - id: reported
+        values:
+          - esot jāpiesēst
+      - id: conditional
+        values:
+          - būtu jāpiesēst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piesēstošs
+          - piesēstoši
+          - piesēstoša
+          - piesēstošas
+      - id: partly declinable
+        values:
+          - "**piesēzdams**"
+          - "**piesēzdami**"
+          - "**piesēzdama**"
+          - "**piesēzdamas**"
+      - id: indeclinable -ot
+        values:
+          - piesēstot
+          - piesēstot
+          - piesēstot
+          - piesēstot
+      - id: indeclinable -am
+        values:
+          - piesēstam
+          - piesēstam
+          - piesēstam
+          - piesēstam
+      - id: past active
+        values:
+          - "**piesēdis**"
+          - "**piesēduši**"
+          - "**piesēdusi**"
+          - "**piesēdušas**"
+      - id: present passive
+        values:
+          - piesēstams
+          - piesēstami
+          - piesēstama
+          - piesēstamas
+      - id: past passive
+        values:
+          - piesēsts
+          - piesēsti
+          - piesēsta
+          - piesēstas

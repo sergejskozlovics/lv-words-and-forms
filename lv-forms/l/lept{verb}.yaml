@@ -1,0 +1,244 @@
+entry: lept
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - lepju
+          - lepu
+          - lepšu
+      - id: second person singular
+        values:
+          - lep
+          - lepi
+          - lepsi
+      - id: third person singular
+        values:
+          - lepj
+          - lepa
+          - leps
+      - id: first person plural
+        values:
+          - lepjam
+          - lepām
+          - lepsim
+      - id: second person plural
+        values:
+          - lepjat
+          - lepāt
+          - "lepsiet, lepsit"
+      - id: third person plural
+        values:
+          - lepj
+          - lepa
+          - leps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu lepis
+          - esmu lepusi
+          - biju lepis
+          - biju lepusi
+          - būšu lepis
+          - būšu lepusi
+      - id: second person singular
+        values:
+          - esi lepis
+          - esi lepusi
+          - biji lepis
+          - biji lepusi
+          - būsi lepis
+          - būsi lepusi
+      - id: third person singular
+        values:
+          - ir lepis
+          - ir lepusi
+          - bija lepis
+          - bija lepusi
+          - būs lepis
+          - būs lepusi
+      - id: first person plural
+        values:
+          - esam lepuši
+          - esam lepušas
+          - bijām lepuši
+          - bijām lepušas
+          - būsim lepuši
+          - būsim lepušas
+      - id: second person plural
+        values:
+          - esat lepuši
+          - esat lepušas
+          - bijāt lepuši
+          - bijāt lepušas
+          - "būsiet lepuši, būsit lepuši"
+          - "būsiet lepušas, būsit lepušas"
+      - id: third person plural
+        values:
+          - ir lepuši
+          - ir lepušas
+          - bija lepuši
+          - bija lepušas
+          - būs lepuši
+          - būs lepušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - lep
+      - id: first person plural
+        values:
+          - "lepsim, lepjam"
+      - id: second person plural
+        values:
+          - lepiet
+      - id: third person, singular and plural
+        values:
+          - lai lepj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - lepjot
+          - lepšot
+      - id: second person, singular and plural
+        values:
+          - lepjot
+          - lepšot
+      - id: third person, singular and plural
+        values:
+          - lepjot
+          - lepšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot lepis
+          - esot lepuši
+          - esot lepusi
+          - esot lepušas
+      - id: perfect future
+        values:
+          - būšot lepis
+          - būšot lepuši
+          - būšot lepusi
+          - būšot lepušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - leptu
+          - leptu
+          - leptu
+          - leptu
+      - id: past
+        values:
+          - būtu lepis
+          - būtu lepuši
+          - būtu lepusi
+          - būtu lepušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jālepj
+      - id: past
+        values:
+          - bija jālepj
+      - id: future
+        values:
+          - būs jālepj
+      - id: reported
+        values:
+          - esot jālepj
+      - id: conditional
+        values:
+          - būtu jālepj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - lepjošs
+          - lepjoši
+          - lepjoša
+          - lepjošas
+      - id: partly declinable
+        values:
+          - lepdams
+          - lepdami
+          - lepdama
+          - lepdamas
+      - id: indeclinable -ot
+        values:
+          - lepjot
+          - lepjot
+          - lepjot
+          - lepjot
+      - id: indeclinable -am
+        values:
+          - lepjam
+          - lepjam
+          - lepjam
+          - lepjam
+      - id: past active
+        values:
+          - lepis
+          - lepuši
+          - lepusi
+          - lepušas
+      - id: present passive
+        values:
+          - lepjams
+          - lepjami
+          - lepjama
+          - lepjamas
+      - id: past passive
+        values:
+          - lepts
+          - lepti
+          - lepta
+          - leptas

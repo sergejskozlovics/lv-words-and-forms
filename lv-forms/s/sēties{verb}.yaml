@@ -1,0 +1,244 @@
+entry: sēties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sējos**"
+          - "**sējos**"
+          - sēšos
+      - id: second person singular
+        values:
+          - "**sējies**"
+          - "**sējies**"
+          - sēsies
+      - id: third person singular
+        values:
+          - "**sējas**"
+          - "**sējās**"
+          - sēsies
+      - id: first person plural
+        values:
+          - "**sējamies**"
+          - "**sējāmies**"
+          - sēsimies
+      - id: second person plural
+        values:
+          - "**sējaties**"
+          - "**sējāties**"
+          - "sēsieties, sēsities"
+      - id: third person plural
+        values:
+          - "**sējas**"
+          - "**sējās**"
+          - sēsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sējies**"
+          - "esmu **sējusies**"
+          - "biju **sējies**"
+          - "biju **sējusies**"
+          - "būšu **sējies**"
+          - "būšu **sējusies**"
+      - id: second person singular
+        values:
+          - "esi **sējies**"
+          - "esi **sējusies**"
+          - "biji **sējies**"
+          - "biji **sējusies**"
+          - "būsi **sējies**"
+          - "būsi **sējusies**"
+      - id: third person singular
+        values:
+          - "ir **sējies**"
+          - "ir **sējusies**"
+          - "bija **sējies**"
+          - "bija **sējusies**"
+          - "būs **sējies**"
+          - "būs **sējusies**"
+      - id: first person plural
+        values:
+          - "esam **sējušies**"
+          - "esam **sējušās**"
+          - "bijām **sējušies**"
+          - "bijām **sējušās**"
+          - "būsim **sējušies**"
+          - "būsim **sējušās**"
+      - id: second person plural
+        values:
+          - "esat **sējušies**"
+          - "esat **sējušās**"
+          - "bijāt **sējušies**"
+          - "bijāt **sējušās**"
+          - "būsiet **sējušies**, būsit **sējušies**"
+          - "būsiet **sējušās**, būsit **sējušās**"
+      - id: third person plural
+        values:
+          - "ir **sējušies**"
+          - "ir **sējušās**"
+          - "bija **sējušies**"
+          - "bija **sējušās**"
+          - "būs **sējušies**"
+          - "būs **sējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sējies**"
+      - id: first person plural
+        values:
+          - sēsimies
+      - id: second person plural
+        values:
+          - "**sējieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sējas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sējoties**"
+          - sēšoties
+      - id: second person, singular and plural
+        values:
+          - "**sējoties**"
+          - sēšoties
+      - id: third person, singular and plural
+        values:
+          - "**sējoties**"
+          - sēšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sējies**"
+          - "esot **sējušies**"
+          - "esot **sējusies**"
+          - "esot **sējušās**"
+      - id: perfect future
+        values:
+          - "būšot **sējies**"
+          - "būšot **sējušies**"
+          - "būšot **sējusies**"
+          - "būšot **sējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sētos
+          - sētos
+          - sētos
+          - sētos
+      - id: past
+        values:
+          - "būtu **sējies**"
+          - "būtu **sējušies**"
+          - "būtu **sējusies**"
+          - "būtu **sējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsējas**"
+      - id: past
+        values:
+          - "bija **jāsējas**"
+      - id: future
+        values:
+          - "būs **jāsējas**"
+      - id: reported
+        values:
+          - "esot **jāsējas**"
+      - id: conditional
+        values:
+          - "būtu **jāsējas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sējošies**"
+          - "**sējošies**"
+          - "**sējošās**"
+          - "**sējošās**"
+      - id: partly declinable
+        values:
+          - sēdamies
+          - sēdamies
+          - sēdamās
+          - sēdamās
+      - id: indeclinable -ot
+        values:
+          - "**sējoties**"
+          - "**sējoties**"
+          - "**sējoties**"
+          - "**sējoties**"
+      - id: indeclinable -am
+        values:
+          - "**sējamies**"
+          - "**sējamies**"
+          - "**sējamies**"
+          - "**sējamies**"
+      - id: past active
+        values:
+          - "**sējies**"
+          - "**sējušies**"
+          - "**sējusies**"
+          - "**sējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

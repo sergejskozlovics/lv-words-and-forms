@@ -1,0 +1,244 @@
+entry: ņemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ņemu
+          - "**ņēmu**"
+          - ņemšu
+      - id: second person singular
+        values:
+          - ņem
+          - "**ņēmi**"
+          - ņemsi
+      - id: third person singular
+        values:
+          - ņem
+          - "**ņēma**"
+          - ņems
+      - id: first person plural
+        values:
+          - ņemam
+          - "**ņēmām**"
+          - ņemsim
+      - id: second person plural
+        values:
+          - ņemat
+          - "**ņēmāt**"
+          - "ņemsiet, ņemsit"
+      - id: third person plural
+        values:
+          - ņem
+          - "**ņēma**"
+          - ņems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ņēmis**"
+          - "esmu **ņēmusi**"
+          - "biju **ņēmis**"
+          - "biju **ņēmusi**"
+          - "būšu **ņēmis**"
+          - "būšu **ņēmusi**"
+      - id: second person singular
+        values:
+          - "esi **ņēmis**"
+          - "esi **ņēmusi**"
+          - "biji **ņēmis**"
+          - "biji **ņēmusi**"
+          - "būsi **ņēmis**"
+          - "būsi **ņēmusi**"
+      - id: third person singular
+        values:
+          - "ir **ņēmis**"
+          - "ir **ņēmusi**"
+          - "bija **ņēmis**"
+          - "bija **ņēmusi**"
+          - "būs **ņēmis**"
+          - "būs **ņēmusi**"
+      - id: first person plural
+        values:
+          - "esam **ņēmuši**"
+          - "esam **ņēmušas**"
+          - "bijām **ņēmuši**"
+          - "bijām **ņēmušas**"
+          - "būsim **ņēmuši**"
+          - "būsim **ņēmušas**"
+      - id: second person plural
+        values:
+          - "esat **ņēmuši**"
+          - "esat **ņēmušas**"
+          - "bijāt **ņēmuši**"
+          - "bijāt **ņēmušas**"
+          - "būsiet **ņēmuši**, būsit **ņēmuši**"
+          - "būsiet **ņēmušas**, būsit **ņēmušas**"
+      - id: third person plural
+        values:
+          - "ir **ņēmuši**"
+          - "ir **ņēmušas**"
+          - "bija **ņēmuši**"
+          - "bija **ņēmušas**"
+          - "būs **ņēmuši**"
+          - "būs **ņēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ņem
+      - id: first person plural
+        values:
+          - ņemsim
+      - id: second person plural
+        values:
+          - ņemiet
+      - id: third person, singular and plural
+        values:
+          - lai ņem
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ņemot
+          - ņemšot
+      - id: second person, singular and plural
+        values:
+          - ņemot
+          - ņemšot
+      - id: third person, singular and plural
+        values:
+          - ņemot
+          - ņemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ņēmis**"
+          - "esot **ņēmuši**"
+          - "esot **ņēmusi**"
+          - "esot **ņēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **ņēmis**"
+          - "būšot **ņēmuši**"
+          - "būšot **ņēmusi**"
+          - "būšot **ņēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ņemtu
+          - ņemtu
+          - ņemtu
+          - ņemtu
+      - id: past
+        values:
+          - "būtu **ņēmis**"
+          - "būtu **ņēmuši**"
+          - "būtu **ņēmusi**"
+          - "būtu **ņēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāņem
+      - id: past
+        values:
+          - bija jāņem
+      - id: future
+        values:
+          - būs jāņem
+      - id: reported
+        values:
+          - esot jāņem
+      - id: conditional
+        values:
+          - būtu jāņem
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ņemošs
+          - ņemoši
+          - ņemoša
+          - ņemošas
+      - id: partly declinable
+        values:
+          - ņemdams
+          - ņemdami
+          - ņemdama
+          - ņemdamas
+      - id: indeclinable -ot
+        values:
+          - ņemot
+          - ņemot
+          - ņemot
+          - ņemot
+      - id: indeclinable -am
+        values:
+          - ņemam
+          - ņemam
+          - ņemam
+          - ņemam
+      - id: past active
+        values:
+          - "**ņēmis**"
+          - "**ņēmuši**"
+          - "**ņēmusi**"
+          - "**ņēmušas**"
+      - id: present passive
+        values:
+          - ņemams
+          - ņemami
+          - ņemama
+          - ņemamas
+      - id: past passive
+        values:
+          - ņemts
+          - ņemti
+          - ņemta
+          - ņemtas

@@ -1,0 +1,244 @@
+entry: atdzīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atdzenu**"
+          - "**atdzinu**"
+          - atdzīšu
+      - id: second person singular
+        values:
+          - "**atdzen**"
+          - "**atdzini**"
+          - atdzīsi
+      - id: third person singular
+        values:
+          - "**atdzen**"
+          - "**atdzina**"
+          - atdzīs
+      - id: first person plural
+        values:
+          - "**atdzenam**"
+          - "**atdzinām**"
+          - atdzīsim
+      - id: second person plural
+        values:
+          - "**atdzenat**"
+          - "**atdzināt**"
+          - "atdzīsiet, atdzīsit"
+      - id: third person plural
+        values:
+          - "**atdzen**"
+          - "**atdzina**"
+          - atdzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atdzinis**"
+          - "esmu **atdzinusi**"
+          - "biju **atdzinis**"
+          - "biju **atdzinusi**"
+          - "būšu **atdzinis**"
+          - "būšu **atdzinusi**"
+      - id: second person singular
+        values:
+          - "esi **atdzinis**"
+          - "esi **atdzinusi**"
+          - "biji **atdzinis**"
+          - "biji **atdzinusi**"
+          - "būsi **atdzinis**"
+          - "būsi **atdzinusi**"
+      - id: third person singular
+        values:
+          - "ir **atdzinis**"
+          - "ir **atdzinusi**"
+          - "bija **atdzinis**"
+          - "bija **atdzinusi**"
+          - "būs **atdzinis**"
+          - "būs **atdzinusi**"
+      - id: first person plural
+        values:
+          - "esam **atdzinuši**"
+          - "esam **atdzinušas**"
+          - "bijām **atdzinuši**"
+          - "bijām **atdzinušas**"
+          - "būsim **atdzinuši**"
+          - "būsim **atdzinušas**"
+      - id: second person plural
+        values:
+          - "esat **atdzinuši**"
+          - "esat **atdzinušas**"
+          - "bijāt **atdzinuši**"
+          - "bijāt **atdzinušas**"
+          - "būsiet **atdzinuši**, būsit **atdzinuši**"
+          - "būsiet **atdzinušas**, būsit **atdzinušas**"
+      - id: third person plural
+        values:
+          - "ir **atdzinuši**"
+          - "ir **atdzinušas**"
+          - "bija **atdzinuši**"
+          - "bija **atdzinušas**"
+          - "būs **atdzinuši**"
+          - "būs **atdzinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atdzen**"
+      - id: first person plural
+        values:
+          - "atdzīsim, **atdzenam**"
+      - id: second person plural
+        values:
+          - "**atdzeniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atdzen**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atdzenot**"
+          - atdzīšot
+      - id: second person, singular and plural
+        values:
+          - "**atdzenot**"
+          - atdzīšot
+      - id: third person, singular and plural
+        values:
+          - "**atdzenot**"
+          - atdzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atdzinis**"
+          - "esot **atdzinuši**"
+          - "esot **atdzinusi**"
+          - "esot **atdzinušas**"
+      - id: perfect future
+        values:
+          - "būšot **atdzinis**"
+          - "būšot **atdzinuši**"
+          - "būšot **atdzinusi**"
+          - "būšot **atdzinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atdzītu
+          - atdzītu
+          - atdzītu
+          - atdzītu
+      - id: past
+        values:
+          - "būtu **atdzinis**"
+          - "būtu **atdzinuši**"
+          - "būtu **atdzinusi**"
+          - "būtu **atdzinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatdzen**"
+      - id: past
+        values:
+          - "bija **jāatdzen**"
+      - id: future
+        values:
+          - "būs **jāatdzen**"
+      - id: reported
+        values:
+          - "esot **jāatdzen**"
+      - id: conditional
+        values:
+          - "būtu **jāatdzen**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atdzenošs**"
+          - "**atdzenoši**"
+          - "**atdzenoša**"
+          - "**atdzenošas**"
+      - id: partly declinable
+        values:
+          - atdzīdams
+          - atdzīdami
+          - atdzīdama
+          - atdzīdamas
+      - id: indeclinable -ot
+        values:
+          - "**atdzenot**"
+          - "**atdzenot**"
+          - "**atdzenot**"
+          - "**atdzenot**"
+      - id: indeclinable -am
+        values:
+          - "**atdzenam**"
+          - "**atdzenam**"
+          - "**atdzenam**"
+          - "**atdzenam**"
+      - id: past active
+        values:
+          - "**atdzinis**"
+          - "**atdzinuši**"
+          - "**atdzinusi**"
+          - "**atdzinušas**"
+      - id: present passive
+        values:
+          - "**atdzenams**"
+          - "**atdzenami**"
+          - "**atdzenama**"
+          - "**atdzenamas**"
+      - id: past passive
+        values:
+          - atdzīts
+          - atdzīti
+          - atdzīta
+          - atdzītas

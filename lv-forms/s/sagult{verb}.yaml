@@ -1,0 +1,244 @@
+entry: sagult
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sagulstu
+          - "**sagūlu**, sagulu"
+          - sagulšu
+      - id: second person singular
+        values:
+          - sagulsti
+          - "**sagūli**, saguli"
+          - sagulsi
+      - id: third person singular
+        values:
+          - sagulst
+          - "**sagūla**, sagula"
+          - saguls
+      - id: first person plural
+        values:
+          - sagulstam
+          - "**sagūlām**, sagulām"
+          - sagulsim
+      - id: second person plural
+        values:
+          - sagulstat
+          - "**sagūlāt**, sagulāt"
+          - "sagulsiet, sagulsit"
+      - id: third person plural
+        values:
+          - sagulst
+          - "**sagūla**, sagula"
+          - saguls
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sagūlis**, esmu sagulis"
+          - "esmu **sagūlusi**, esmu sagulusi"
+          - "biju **sagūlis**, biju sagulis"
+          - "biju **sagūlusi**, biju sagulusi"
+          - "būšu **sagūlis**, būšu sagulis"
+          - "būšu **sagūlusi**, būšu sagulusi"
+      - id: second person singular
+        values:
+          - "esi **sagūlis**, esi sagulis"
+          - "esi **sagūlusi**, esi sagulusi"
+          - "biji **sagūlis**, biji sagulis"
+          - "biji **sagūlusi**, biji sagulusi"
+          - "būsi **sagūlis**, būsi sagulis"
+          - "būsi **sagūlusi**, būsi sagulusi"
+      - id: third person singular
+        values:
+          - "ir **sagūlis**, ir sagulis"
+          - "ir **sagūlusi**, ir sagulusi"
+          - "bija **sagūlis**, bija sagulis"
+          - "bija **sagūlusi**, bija sagulusi"
+          - "būs **sagūlis**, būs sagulis"
+          - "būs **sagūlusi**, būs sagulusi"
+      - id: first person plural
+        values:
+          - "esam **sagūluši**, esam saguluši"
+          - "esam **sagūlušas**, esam sagulušas"
+          - "bijām **sagūluši**, bijām saguluši"
+          - "bijām **sagūlušas**, bijām sagulušas"
+          - "būsim **sagūluši**, būsim saguluši"
+          - "būsim **sagūlušas**, būsim sagulušas"
+      - id: second person plural
+        values:
+          - "esat **sagūluši**, esat saguluši"
+          - "esat **sagūlušas**, esat sagulušas"
+          - "bijāt **sagūluši**, bijāt saguluši"
+          - "bijāt **sagūlušas**, bijāt sagulušas"
+          - "būsiet **sagūluši**, būsiet saguluši, būsit **sagūluši**, būsit saguluši"
+          - "būsiet **sagūlušas**, būsiet sagulušas, būsit **sagūlušas**, būsit sagulušas"
+      - id: third person plural
+        values:
+          - "ir **sagūluši**, ir saguluši"
+          - "ir **sagūlušas**, ir sagulušas"
+          - "bija **sagūluši**, bija saguluši"
+          - "bija **sagūlušas**, bija sagulušas"
+          - "būs **sagūluši**, būs saguluši"
+          - "būs **sagūlušas**, būs sagulušas"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sagulsti
+      - id: first person plural
+        values:
+          - sagulsim
+      - id: second person plural
+        values:
+          - sagulstiet
+      - id: third person, singular and plural
+        values:
+          - lai sagulst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sagulstot
+          - sagulšot
+      - id: second person, singular and plural
+        values:
+          - sagulstot
+          - sagulšot
+      - id: third person, singular and plural
+        values:
+          - sagulstot
+          - sagulšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sagūlis**, esot sagulis"
+          - "esot **sagūluši**, esot saguluši"
+          - "esot **sagūlusi**, esot sagulusi"
+          - "esot **sagūlušas**, esot sagulušas"
+      - id: perfect future
+        values:
+          - "būšot **sagūlis**, būšot sagulis"
+          - "būšot **sagūluši**, būšot saguluši"
+          - "būšot **sagūlusi**, būšot sagulusi"
+          - "būšot **sagūlušas**, būšot sagulušas"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sagultu
+          - sagultu
+          - sagultu
+          - sagultu
+      - id: past
+        values:
+          - "būtu **sagūlis**, būtu sagulis"
+          - "būtu **sagūluši**, būtu saguluši"
+          - "būtu **sagūlusi**, būtu sagulusi"
+          - "būtu **sagūlušas**, būtu sagulušas"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsagulst
+      - id: past
+        values:
+          - bija jāsagulst
+      - id: future
+        values:
+          - būs jāsagulst
+      - id: reported
+        values:
+          - esot jāsagulst
+      - id: conditional
+        values:
+          - būtu jāsagulst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sagulstošs
+          - sagulstoši
+          - sagulstoša
+          - sagulstošas
+      - id: partly declinable
+        values:
+          - saguldams
+          - saguldami
+          - saguldama
+          - saguldamas
+      - id: indeclinable -ot
+        values:
+          - sagulstot
+          - sagulstot
+          - sagulstot
+          - sagulstot
+      - id: indeclinable -am
+        values:
+          - sagulstam
+          - sagulstam
+          - sagulstam
+          - sagulstam
+      - id: past active
+        values:
+          - "**sagūlis**, sagulis"
+          - "**sagūluši**, saguluši"
+          - "**sagūlusi**, sagulusi"
+          - "**sagūlušas**, sagulušas"
+      - id: present passive
+        values:
+          - sagulstams
+          - sagulstami
+          - sagulstama
+          - sagulstamas
+      - id: past passive
+        values:
+          - sagults
+          - sagulti
+          - sagulta
+          - sagultas

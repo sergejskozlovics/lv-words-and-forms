@@ -1,0 +1,244 @@
+entry: izvest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izvedu**"
+          - "**izvedu**"
+          - "**izvedīšu**"
+      - id: second person singular
+        values:
+          - "**izved**"
+          - "**izvedi**"
+          - "**izvedīsi**"
+      - id: third person singular
+        values:
+          - "**izved**"
+          - "**izveda**"
+          - "**izvedīs**"
+      - id: first person plural
+        values:
+          - "**izvedam**"
+          - "**izvedām**"
+          - "**izvedīsim**"
+      - id: second person plural
+        values:
+          - "**izvedat**"
+          - "**izvedāt**"
+          - "**izvedīsiet**, **izvedīsit**"
+      - id: third person plural
+        values:
+          - "**izved**"
+          - "**izveda**"
+          - "**izvedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izvedis**"
+          - "esmu **izvedusi**"
+          - "biju **izvedis**"
+          - "biju **izvedusi**"
+          - "būšu **izvedis**"
+          - "būšu **izvedusi**"
+      - id: second person singular
+        values:
+          - "esi **izvedis**"
+          - "esi **izvedusi**"
+          - "biji **izvedis**"
+          - "biji **izvedusi**"
+          - "būsi **izvedis**"
+          - "būsi **izvedusi**"
+      - id: third person singular
+        values:
+          - "ir **izvedis**"
+          - "ir **izvedusi**"
+          - "bija **izvedis**"
+          - "bija **izvedusi**"
+          - "būs **izvedis**"
+          - "būs **izvedusi**"
+      - id: first person plural
+        values:
+          - "esam **izveduši**"
+          - "esam **izvedušas**"
+          - "bijām **izveduši**"
+          - "bijām **izvedušas**"
+          - "būsim **izveduši**"
+          - "būsim **izvedušas**"
+      - id: second person plural
+        values:
+          - "esat **izveduši**"
+          - "esat **izvedušas**"
+          - "bijāt **izveduši**"
+          - "bijāt **izvedušas**"
+          - "būsiet **izveduši**, būsit **izveduši**"
+          - "būsiet **izvedušas**, būsit **izvedušas**"
+      - id: third person plural
+        values:
+          - "ir **izveduši**"
+          - "ir **izvedušas**"
+          - "bija **izveduši**"
+          - "bija **izvedušas**"
+          - "būs **izveduši**"
+          - "būs **izvedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izved**"
+      - id: first person plural
+        values:
+          - "**izvedīsim**"
+      - id: second person plural
+        values:
+          - "**izvediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izved**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izvedot**"
+          - "**izvedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izvedot**"
+          - "**izvedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izvedot**"
+          - "**izvedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izvedis**"
+          - "esot **izveduši**"
+          - "esot **izvedusi**"
+          - "esot **izvedušas**"
+      - id: perfect future
+        values:
+          - "būšot **izvedis**"
+          - "būšot **izveduši**"
+          - "būšot **izvedusi**"
+          - "būšot **izvedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izvestu
+          - izvestu
+          - izvestu
+          - izvestu
+      - id: past
+        values:
+          - "būtu **izvedis**"
+          - "būtu **izveduši**"
+          - "būtu **izvedusi**"
+          - "būtu **izvedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizved**"
+      - id: past
+        values:
+          - "bija **jāizved**"
+      - id: future
+        values:
+          - "būs **jāizved**"
+      - id: reported
+        values:
+          - "esot **jāizved**"
+      - id: conditional
+        values:
+          - "būtu **jāizved**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izvedošs**"
+          - "**izvedoši**"
+          - "**izvedoša**"
+          - "**izvedošas**"
+      - id: partly declinable
+        values:
+          - "**izvezdams**"
+          - "**izvezdami**"
+          - "**izvezdama**"
+          - "**izvezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izvedot**"
+          - "**izvedot**"
+          - "**izvedot**"
+          - "**izvedot**"
+      - id: indeclinable -am
+        values:
+          - "**izvedam**"
+          - "**izvedam**"
+          - "**izvedam**"
+          - "**izvedam**"
+      - id: past active
+        values:
+          - "**izvedis**"
+          - "**izveduši**"
+          - "**izvedusi**"
+          - "**izvedušas**"
+      - id: present passive
+        values:
+          - "**izvedams**"
+          - "**izvedami**"
+          - "**izvedama**"
+          - "**izvedamas**"
+      - id: past passive
+        values:
+          - izvests
+          - izvesti
+          - izvesta
+          - izvestas

@@ -1,0 +1,244 @@
+entry: pagaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pagaistu
+          - pagaisu
+          - pagaisīšu
+      - id: second person singular
+        values:
+          - pagaisti
+          - pagaisi
+          - pagaisīsi
+      - id: third person singular
+        values:
+          - pagaist
+          - pagaisa
+          - pagaisīs
+      - id: first person plural
+        values:
+          - pagaistam
+          - pagaisām
+          - pagaisīsim
+      - id: second person plural
+        values:
+          - pagaistat
+          - pagaisāt
+          - "pagaisīsiet, pagaisīsit"
+      - id: third person plural
+        values:
+          - pagaist
+          - pagaisa
+          - pagaisīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pagaisis
+          - esmu pagaisusi
+          - biju pagaisis
+          - biju pagaisusi
+          - būšu pagaisis
+          - būšu pagaisusi
+      - id: second person singular
+        values:
+          - esi pagaisis
+          - esi pagaisusi
+          - biji pagaisis
+          - biji pagaisusi
+          - būsi pagaisis
+          - būsi pagaisusi
+      - id: third person singular
+        values:
+          - ir pagaisis
+          - ir pagaisusi
+          - bija pagaisis
+          - bija pagaisusi
+          - būs pagaisis
+          - būs pagaisusi
+      - id: first person plural
+        values:
+          - esam pagaisuši
+          - esam pagaisušas
+          - bijām pagaisuši
+          - bijām pagaisušas
+          - būsim pagaisuši
+          - būsim pagaisušas
+      - id: second person plural
+        values:
+          - esat pagaisuši
+          - esat pagaisušas
+          - bijāt pagaisuši
+          - bijāt pagaisušas
+          - "būsiet pagaisuši, būsit pagaisuši"
+          - "būsiet pagaisušas, būsit pagaisušas"
+      - id: third person plural
+        values:
+          - ir pagaisuši
+          - ir pagaisušas
+          - bija pagaisuši
+          - bija pagaisušas
+          - būs pagaisuši
+          - būs pagaisušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pagaisti
+      - id: first person plural
+        values:
+          - "pagaisīsim, pagaistam"
+      - id: second person plural
+        values:
+          - pagaistiet
+      - id: third person, singular and plural
+        values:
+          - lai pagaist
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pagaistot
+          - pagaisīšot
+      - id: second person, singular and plural
+        values:
+          - pagaistot
+          - pagaisīšot
+      - id: third person, singular and plural
+        values:
+          - pagaistot
+          - pagaisīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pagaisis
+          - esot pagaisuši
+          - esot pagaisusi
+          - esot pagaisušas
+      - id: perfect future
+        values:
+          - būšot pagaisis
+          - būšot pagaisuši
+          - būšot pagaisusi
+          - būšot pagaisušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pagaistu
+          - pagaistu
+          - pagaistu
+          - pagaistu
+      - id: past
+        values:
+          - būtu pagaisis
+          - būtu pagaisuši
+          - būtu pagaisusi
+          - būtu pagaisušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpagaist
+      - id: past
+        values:
+          - bija jāpagaist
+      - id: future
+        values:
+          - būs jāpagaist
+      - id: reported
+        values:
+          - esot jāpagaist
+      - id: conditional
+        values:
+          - būtu jāpagaist
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pagaistošs
+          - pagaistoši
+          - pagaistoša
+          - pagaistošas
+      - id: partly declinable
+        values:
+          - pagaisdams
+          - pagaisdami
+          - pagaisdama
+          - pagaisdamas
+      - id: indeclinable -ot
+        values:
+          - pagaistot
+          - pagaistot
+          - pagaistot
+          - pagaistot
+      - id: indeclinable -am
+        values:
+          - pagaistam
+          - pagaistam
+          - pagaistam
+          - pagaistam
+      - id: past active
+        values:
+          - pagaisis
+          - pagaisuši
+          - pagaisusi
+          - pagaisušas
+      - id: present passive
+        values:
+          - pagaistams
+          - pagaistami
+          - pagaistama
+          - pagaistamas
+      - id: past passive
+        values:
+          - pagaists
+          - pagaisti
+          - pagaista
+          - pagaistas

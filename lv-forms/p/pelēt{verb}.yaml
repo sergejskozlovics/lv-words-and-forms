@@ -1,0 +1,364 @@
+entry: pelēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pelēju
+          - pelēju
+          - pelēšu
+      - id: second person singular
+        values:
+          - pelē
+          - pelēji
+          - pelēsi
+      - id: third person singular
+        values:
+          - pelē
+          - pelēja
+          - pelēs
+      - id: first person plural
+        values:
+          - pelējam
+          - pelējām
+          - pelēsim
+      - id: second person plural
+        values:
+          - pelējat
+          - pelējāt
+          - "pelēsiet, pelēsit"
+      - id: third person plural
+        values:
+          - pelē
+          - pelēja
+          - pelēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pelu
+          - pelēju
+          - pelēšu
+      - id: second person singular
+        values:
+          - peli
+          - pelēji
+          - pelēsi
+      - id: third person singular
+        values:
+          - pel
+          - pelēja
+          - pelēs
+      - id: first person plural
+        values:
+          - pelam
+          - pelējām
+          - pelēsim
+      - id: second person plural
+        values:
+          - pelat
+          - pelējāt
+          - "pelēsiet, pelēsit"
+      - id: third person plural
+        values:
+          - pel
+          - pelēja
+          - pelēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pelējis
+          - esmu pelējusi
+          - biju pelējis
+          - biju pelējusi
+          - būšu pelējis
+          - būšu pelējusi
+      - id: second person singular
+        values:
+          - esi pelējis
+          - esi pelējusi
+          - biji pelējis
+          - biji pelējusi
+          - būsi pelējis
+          - būsi pelējusi
+      - id: third person singular
+        values:
+          - ir pelējis
+          - ir pelējusi
+          - bija pelējis
+          - bija pelējusi
+          - būs pelējis
+          - būs pelējusi
+      - id: first person plural
+        values:
+          - esam pelējuši
+          - esam pelējušas
+          - bijām pelējuši
+          - bijām pelējušas
+          - būsim pelējuši
+          - būsim pelējušas
+      - id: second person plural
+        values:
+          - esat pelējuši
+          - esat pelējušas
+          - bijāt pelējuši
+          - bijāt pelējušas
+          - "būsiet pelējuši, būsit pelējuši"
+          - "būsiet pelējušas, būsit pelējušas"
+      - id: third person plural
+        values:
+          - ir pelējuši
+          - ir pelējušas
+          - bija pelējuši
+          - bija pelējušas
+          - būs pelējuši
+          - būs pelējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - pelē
+          - peli
+      - id: first person plural
+        values:
+          - pelēsim
+          - pelēsim
+      - id: second person plural
+        values:
+          - pelējiet
+          - peliet
+      - id: third person, singular and plural
+        values:
+          - lai pelē
+          - lai pel
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pelējot
+          - pelēšot
+      - id: second person, singular and plural
+        values:
+          - pelējot
+          - pelēšot
+      - id: third person, singular and plural
+        values:
+          - pelējot
+          - pelēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pelot
+          - pelēšot
+      - id: second person, singular and plural
+        values:
+          - pelot
+          - pelēšot
+      - id: third person, singular and plural
+        values:
+          - pelot
+          - pelēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pelējis
+          - esot pelējuši
+          - esot pelējusi
+          - esot pelējušas
+      - id: perfect future
+        values:
+          - būšot pelējis
+          - būšot pelējuši
+          - būšot pelējusi
+          - būšot pelējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pelētu
+          - pelētu
+          - pelētu
+          - pelētu
+      - id: past
+        values:
+          - būtu pelējis
+          - būtu pelējuši
+          - būtu pelējusi
+          - būtu pelējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāpelē
+          - jāpel
+      - id: past
+        values:
+          - bija jāpelē
+          - bija jāpel
+      - id: future
+        values:
+          - būs jāpelē
+          - būs jāpel
+      - id: reported
+        values:
+          - esot jāpelē
+          - esot jāpel
+      - id: conditional
+        values:
+          - būtu jāpelē
+          - būtu jāpel
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pelējošs
+          - pelējoši
+          - pelējoša
+          - pelējošas
+      - id: partly declinable
+        values:
+          - pelēdams
+          - pelēdami
+          - pelēdama
+          - pelēdamas
+      - id: indeclinable -ot
+        values:
+          - pelējot
+          - pelējot
+          - pelējot
+          - pelējot
+      - id: indeclinable -am
+        values:
+          - pelējam
+          - pelējam
+          - pelējam
+          - pelējam
+      - id: past active
+        values:
+          - pelējis
+          - pelējuši
+          - pelējusi
+          - pelējušas
+      - id: present passive
+        values:
+          - pelējams
+          - pelējami
+          - pelējama
+          - pelējamas
+      - id: past passive
+        values:
+          - pelēts
+          - pelēti
+          - pelēta
+          - pelētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pelošs
+          - peloši
+          - peloša
+          - pelošas
+      - id: partly declinable
+        values:
+          - pelēdams
+          - pelēdami
+          - pelēdama
+          - pelēdamas
+      - id: indeclinable -ot
+        values:
+          - pelot
+          - pelot
+          - pelot
+          - pelot
+      - id: indeclinable -am
+        values:
+          - pelam
+          - pelam
+          - pelam
+          - pelam
+      - id: past active
+        values:
+          - pelējis
+          - pelējuši
+          - pelējusi
+          - pelējušas
+      - id: present passive
+        values:
+          - pelams
+          - pelami
+          - pelama
+          - pelamas
+      - id: past passive
+        values:
+          - pelēts
+          - pelēti
+          - pelēta
+          - pelētas

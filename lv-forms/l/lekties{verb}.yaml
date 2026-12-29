@@ -1,0 +1,244 @@
+entry: lekties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**lecos**"
+          - "**lēcos**"
+          - lekšos
+      - id: second person singular
+        values:
+          - "**lecies**"
+          - "**lēcies**"
+          - leksies
+      - id: third person singular
+        values:
+          - "**lecas**"
+          - "**lēcās**"
+          - leksies
+      - id: first person plural
+        values:
+          - "**lecamies**"
+          - "**lēcāmies**"
+          - leksimies
+      - id: second person plural
+        values:
+          - "**lecaties**"
+          - "**lēcāties**"
+          - "leksieties, leksities"
+      - id: third person plural
+        values:
+          - "**lecas**"
+          - "**lēcās**"
+          - leksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **lēcies**"
+          - "esmu **lēkusies**"
+          - "biju **lēcies**"
+          - "biju **lēkusies**"
+          - "būšu **lēcies**"
+          - "būšu **lēkusies**"
+      - id: second person singular
+        values:
+          - "esi **lēcies**"
+          - "esi **lēkusies**"
+          - "biji **lēcies**"
+          - "biji **lēkusies**"
+          - "būsi **lēcies**"
+          - "būsi **lēkusies**"
+      - id: third person singular
+        values:
+          - "ir **lēcies**"
+          - "ir **lēkusies**"
+          - "bija **lēcies**"
+          - "bija **lēkusies**"
+          - "būs **lēcies**"
+          - "būs **lēkusies**"
+      - id: first person plural
+        values:
+          - "esam **lēkušies**"
+          - "esam **lēkušās**"
+          - "bijām **lēkušies**"
+          - "bijām **lēkušās**"
+          - "būsim **lēkušies**"
+          - "būsim **lēkušās**"
+      - id: second person plural
+        values:
+          - "esat **lēkušies**"
+          - "esat **lēkušās**"
+          - "bijāt **lēkušies**"
+          - "bijāt **lēkušās**"
+          - "būsiet **lēkušies**, būsit **lēkušies**"
+          - "būsiet **lēkušās**, būsit **lēkušās**"
+      - id: third person plural
+        values:
+          - "ir **lēkušies**"
+          - "ir **lēkušās**"
+          - "bija **lēkušies**"
+          - "bija **lēkušās**"
+          - "būs **lēkušies**"
+          - "būs **lēkušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**lecies**"
+      - id: first person plural
+        values:
+          - "leksimies, **lecamies**"
+      - id: second person plural
+        values:
+          - "**lecieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **lecas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**lecoties**"
+          - lekšoties
+      - id: second person, singular and plural
+        values:
+          - "**lecoties**"
+          - lekšoties
+      - id: third person, singular and plural
+        values:
+          - "**lecoties**"
+          - lekšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **lēcies**"
+          - "esot **lēkušies**"
+          - "esot **lēkusies**"
+          - "esot **lēkušās**"
+      - id: perfect future
+        values:
+          - "būšot **lēcies**"
+          - "būšot **lēkušies**"
+          - "būšot **lēkusies**"
+          - "būšot **lēkušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lektos
+          - lektos
+          - lektos
+          - lektos
+      - id: past
+        values:
+          - "būtu **lēcies**"
+          - "būtu **lēkušies**"
+          - "būtu **lēkusies**"
+          - "būtu **lēkušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālecas**"
+      - id: past
+        values:
+          - "bija **jālecas**"
+      - id: future
+        values:
+          - "būs **jālecas**"
+      - id: reported
+        values:
+          - "esot **jālecas**"
+      - id: conditional
+        values:
+          - "būtu **jālecas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**lecošies**"
+          - "**lecošies**"
+          - "**lecošās**"
+          - "**lecošās**"
+      - id: partly declinable
+        values:
+          - lekdamies
+          - lekdamies
+          - lekdamās
+          - lekdamās
+      - id: indeclinable -ot
+        values:
+          - "**lecoties**"
+          - "**lecoties**"
+          - "**lecoties**"
+          - "**lecoties**"
+      - id: indeclinable -am
+        values:
+          - "**lecamies**"
+          - "**lecamies**"
+          - "**lecamies**"
+          - "**lecamies**"
+      - id: past active
+        values:
+          - "**lēcies**"
+          - "**lēkušies**"
+          - "**lēkusies**"
+          - "**lēkušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

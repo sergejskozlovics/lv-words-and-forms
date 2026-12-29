@@ -1,0 +1,244 @@
+entry: iesmelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iesmeļu**"
+          - "**iesmēlu**"
+          - iesmelšu
+      - id: second person singular
+        values:
+          - iesmel
+          - "**iesmēli**"
+          - iesmelsi
+      - id: third person singular
+        values:
+          - "**iesmeļ**"
+          - "**iesmēla**"
+          - iesmels
+      - id: first person plural
+        values:
+          - "**iesmeļam**"
+          - "**iesmēlām**"
+          - iesmelsim
+      - id: second person plural
+        values:
+          - "**iesmeļat**"
+          - "**iesmēlāt**"
+          - "iesmelsiet, iesmelsit"
+      - id: third person plural
+        values:
+          - "**iesmeļ**"
+          - "**iesmēla**"
+          - iesmels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iesmēlis**"
+          - "esmu **iesmēlusi**"
+          - "biju **iesmēlis**"
+          - "biju **iesmēlusi**"
+          - "būšu **iesmēlis**"
+          - "būšu **iesmēlusi**"
+      - id: second person singular
+        values:
+          - "esi **iesmēlis**"
+          - "esi **iesmēlusi**"
+          - "biji **iesmēlis**"
+          - "biji **iesmēlusi**"
+          - "būsi **iesmēlis**"
+          - "būsi **iesmēlusi**"
+      - id: third person singular
+        values:
+          - "ir **iesmēlis**"
+          - "ir **iesmēlusi**"
+          - "bija **iesmēlis**"
+          - "bija **iesmēlusi**"
+          - "būs **iesmēlis**"
+          - "būs **iesmēlusi**"
+      - id: first person plural
+        values:
+          - "esam **iesmēluši**"
+          - "esam **iesmēlušas**"
+          - "bijām **iesmēluši**"
+          - "bijām **iesmēlušas**"
+          - "būsim **iesmēluši**"
+          - "būsim **iesmēlušas**"
+      - id: second person plural
+        values:
+          - "esat **iesmēluši**"
+          - "esat **iesmēlušas**"
+          - "bijāt **iesmēluši**"
+          - "bijāt **iesmēlušas**"
+          - "būsiet **iesmēluši**, būsit **iesmēluši**"
+          - "būsiet **iesmēlušas**, būsit **iesmēlušas**"
+      - id: third person plural
+        values:
+          - "ir **iesmēluši**"
+          - "ir **iesmēlušas**"
+          - "bija **iesmēluši**"
+          - "bija **iesmēlušas**"
+          - "būs **iesmēluši**"
+          - "būs **iesmēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iesmel
+      - id: first person plural
+        values:
+          - iesmelsim
+      - id: second person plural
+        values:
+          - iesmeliet
+      - id: third person, singular and plural
+        values:
+          - "lai **iesmeļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iesmeļot**"
+          - iesmelšot
+      - id: second person, singular and plural
+        values:
+          - "**iesmeļot**"
+          - iesmelšot
+      - id: third person, singular and plural
+        values:
+          - "**iesmeļot**"
+          - iesmelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iesmēlis**"
+          - "esot **iesmēluši**"
+          - "esot **iesmēlusi**"
+          - "esot **iesmēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **iesmēlis**"
+          - "būšot **iesmēluši**"
+          - "būšot **iesmēlusi**"
+          - "būšot **iesmēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iesmeltu
+          - iesmeltu
+          - iesmeltu
+          - iesmeltu
+      - id: past
+        values:
+          - "būtu **iesmēlis**"
+          - "būtu **iesmēluši**"
+          - "būtu **iesmēlusi**"
+          - "būtu **iesmēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiesmeļ**"
+      - id: past
+        values:
+          - "bija **jāiesmeļ**"
+      - id: future
+        values:
+          - "būs **jāiesmeļ**"
+      - id: reported
+        values:
+          - "esot **jāiesmeļ**"
+      - id: conditional
+        values:
+          - "būtu **jāiesmeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iesmeļošs**"
+          - "**iesmeļoši**"
+          - "**iesmeļoša**"
+          - "**iesmeļošas**"
+      - id: partly declinable
+        values:
+          - iesmeldams
+          - iesmeldami
+          - iesmeldama
+          - iesmeldamas
+      - id: indeclinable -ot
+        values:
+          - "**iesmeļot**"
+          - "**iesmeļot**"
+          - "**iesmeļot**"
+          - "**iesmeļot**"
+      - id: indeclinable -am
+        values:
+          - "**iesmeļam**"
+          - "**iesmeļam**"
+          - "**iesmeļam**"
+          - "**iesmeļam**"
+      - id: past active
+        values:
+          - "**iesmēlis**"
+          - "**iesmēluši**"
+          - "**iesmēlusi**"
+          - "**iesmēlušas**"
+      - id: present passive
+        values:
+          - "**iesmeļams**"
+          - "**iesmeļami**"
+          - "**iesmeļama**"
+          - "**iesmeļamas**"
+      - id: past passive
+        values:
+          - iesmelts
+          - iesmelti
+          - iesmelta
+          - iesmeltas

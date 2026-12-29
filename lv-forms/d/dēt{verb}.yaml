@@ -1,0 +1,244 @@
+entry: dēt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**dēju**"
+          - "**dēju**"
+          - dēšu
+      - id: second person singular
+        values:
+          - "**dēj**"
+          - "**dēji**"
+          - dēsi
+      - id: third person singular
+        values:
+          - "**dēj**"
+          - "**dēja**"
+          - dēs
+      - id: first person plural
+        values:
+          - "**dējam**"
+          - "**dējām**"
+          - dēsim
+      - id: second person plural
+        values:
+          - "**dējat**"
+          - "**dējāt**"
+          - "dēsiet, dēsit"
+      - id: third person plural
+        values:
+          - "**dēj**"
+          - "**dēja**"
+          - dēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **dējis**"
+          - "esmu **dējusi**"
+          - "biju **dējis**"
+          - "biju **dējusi**"
+          - "būšu **dējis**"
+          - "būšu **dējusi**"
+      - id: second person singular
+        values:
+          - "esi **dējis**"
+          - "esi **dējusi**"
+          - "biji **dējis**"
+          - "biji **dējusi**"
+          - "būsi **dējis**"
+          - "būsi **dējusi**"
+      - id: third person singular
+        values:
+          - "ir **dējis**"
+          - "ir **dējusi**"
+          - "bija **dējis**"
+          - "bija **dējusi**"
+          - "būs **dējis**"
+          - "būs **dējusi**"
+      - id: first person plural
+        values:
+          - "esam **dējuši**"
+          - "esam **dējušas**"
+          - "bijām **dējuši**"
+          - "bijām **dējušas**"
+          - "būsim **dējuši**"
+          - "būsim **dējušas**"
+      - id: second person plural
+        values:
+          - "esat **dējuši**"
+          - "esat **dējušas**"
+          - "bijāt **dējuši**"
+          - "bijāt **dējušas**"
+          - "būsiet **dējuši**, būsit **dējuši**"
+          - "būsiet **dējušas**, būsit **dējušas**"
+      - id: third person plural
+        values:
+          - "ir **dējuši**"
+          - "ir **dējušas**"
+          - "bija **dējuši**"
+          - "bija **dējušas**"
+          - "būs **dējuši**"
+          - "būs **dējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**dēj**"
+      - id: first person plural
+        values:
+          - dēsim
+      - id: second person plural
+        values:
+          - "**dējiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **dēj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**dējot**"
+          - dēšot
+      - id: second person, singular and plural
+        values:
+          - "**dējot**"
+          - dēšot
+      - id: third person, singular and plural
+        values:
+          - "**dējot**"
+          - dēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **dējis**"
+          - "esot **dējuši**"
+          - "esot **dējusi**"
+          - "esot **dējušas**"
+      - id: perfect future
+        values:
+          - "būšot **dējis**"
+          - "būšot **dējuši**"
+          - "būšot **dējusi**"
+          - "būšot **dējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dētu
+          - dētu
+          - dētu
+          - dētu
+      - id: past
+        values:
+          - "būtu **dējis**"
+          - "būtu **dējuši**"
+          - "būtu **dējusi**"
+          - "būtu **dējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jādēj**"
+      - id: past
+        values:
+          - "bija **jādēj**"
+      - id: future
+        values:
+          - "būs **jādēj**"
+      - id: reported
+        values:
+          - "esot **jādēj**"
+      - id: conditional
+        values:
+          - "būtu **jādēj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**dējošs**"
+          - "**dējoši**"
+          - "**dējoša**"
+          - "**dējošas**"
+      - id: partly declinable
+        values:
+          - dēdams
+          - dēdami
+          - dēdama
+          - dēdamas
+      - id: indeclinable -ot
+        values:
+          - "**dējot**"
+          - "**dējot**"
+          - "**dējot**"
+          - "**dējot**"
+      - id: indeclinable -am
+        values:
+          - "**dējam**"
+          - "**dējam**"
+          - "**dējam**"
+          - "**dējam**"
+      - id: past active
+        values:
+          - "**dējis**"
+          - "**dējuši**"
+          - "**dējusi**"
+          - "**dējušas**"
+      - id: present passive
+        values:
+          - "**dējams**"
+          - "**dējami**"
+          - "**dējama**"
+          - "**dējamas**"
+      - id: past passive
+        values:
+          - dēts
+          - dēti
+          - dēta
+          - dētas

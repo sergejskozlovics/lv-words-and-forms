@@ -1,0 +1,244 @@
+entry: pārņemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pārņemu
+          - "**pārņēmu**"
+          - pārņemšu
+      - id: second person singular
+        values:
+          - pārņem
+          - "**pārņēmi**"
+          - pārņemsi
+      - id: third person singular
+        values:
+          - pārņem
+          - "**pārņēma**"
+          - pārņems
+      - id: first person plural
+        values:
+          - pārņemam
+          - "**pārņēmām**"
+          - pārņemsim
+      - id: second person plural
+        values:
+          - pārņemat
+          - "**pārņēmāt**"
+          - "pārņemsiet, pārņemsit"
+      - id: third person plural
+        values:
+          - pārņem
+          - "**pārņēma**"
+          - pārņems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārņēmis**"
+          - "esmu **pārņēmusi**"
+          - "biju **pārņēmis**"
+          - "biju **pārņēmusi**"
+          - "būšu **pārņēmis**"
+          - "būšu **pārņēmusi**"
+      - id: second person singular
+        values:
+          - "esi **pārņēmis**"
+          - "esi **pārņēmusi**"
+          - "biji **pārņēmis**"
+          - "biji **pārņēmusi**"
+          - "būsi **pārņēmis**"
+          - "būsi **pārņēmusi**"
+      - id: third person singular
+        values:
+          - "ir **pārņēmis**"
+          - "ir **pārņēmusi**"
+          - "bija **pārņēmis**"
+          - "bija **pārņēmusi**"
+          - "būs **pārņēmis**"
+          - "būs **pārņēmusi**"
+      - id: first person plural
+        values:
+          - "esam **pārņēmuši**"
+          - "esam **pārņēmušas**"
+          - "bijām **pārņēmuši**"
+          - "bijām **pārņēmušas**"
+          - "būsim **pārņēmuši**"
+          - "būsim **pārņēmušas**"
+      - id: second person plural
+        values:
+          - "esat **pārņēmuši**"
+          - "esat **pārņēmušas**"
+          - "bijāt **pārņēmuši**"
+          - "bijāt **pārņēmušas**"
+          - "būsiet **pārņēmuši**, būsit **pārņēmuši**"
+          - "būsiet **pārņēmušas**, būsit **pārņēmušas**"
+      - id: third person plural
+        values:
+          - "ir **pārņēmuši**"
+          - "ir **pārņēmušas**"
+          - "bija **pārņēmuši**"
+          - "bija **pārņēmušas**"
+          - "būs **pārņēmuši**"
+          - "būs **pārņēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pārņem
+      - id: first person plural
+        values:
+          - pārņemsim
+      - id: second person plural
+        values:
+          - pārņemiet
+      - id: third person, singular and plural
+        values:
+          - lai pārņem
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pārņemot
+          - pārņemšot
+      - id: second person, singular and plural
+        values:
+          - pārņemot
+          - pārņemšot
+      - id: third person, singular and plural
+        values:
+          - pārņemot
+          - pārņemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārņēmis**"
+          - "esot **pārņēmuši**"
+          - "esot **pārņēmusi**"
+          - "esot **pārņēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **pārņēmis**"
+          - "būšot **pārņēmuši**"
+          - "būšot **pārņēmusi**"
+          - "būšot **pārņēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārņemtu
+          - pārņemtu
+          - pārņemtu
+          - pārņemtu
+      - id: past
+        values:
+          - "būtu **pārņēmis**"
+          - "būtu **pārņēmuši**"
+          - "būtu **pārņēmusi**"
+          - "būtu **pārņēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpārņem
+      - id: past
+        values:
+          - bija jāpārņem
+      - id: future
+        values:
+          - būs jāpārņem
+      - id: reported
+        values:
+          - esot jāpārņem
+      - id: conditional
+        values:
+          - būtu jāpārņem
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pārņemošs
+          - pārņemoši
+          - pārņemoša
+          - pārņemošas
+      - id: partly declinable
+        values:
+          - pārņemdams
+          - pārņemdami
+          - pārņemdama
+          - pārņemdamas
+      - id: indeclinable -ot
+        values:
+          - pārņemot
+          - pārņemot
+          - pārņemot
+          - pārņemot
+      - id: indeclinable -am
+        values:
+          - pārņemam
+          - pārņemam
+          - pārņemam
+          - pārņemam
+      - id: past active
+        values:
+          - "**pārņēmis**"
+          - "**pārņēmuši**"
+          - "**pārņēmusi**"
+          - "**pārņēmušas**"
+      - id: present passive
+        values:
+          - pārņemams
+          - pārņemami
+          - pārņemama
+          - pārņemamas
+      - id: past passive
+        values:
+          - pārņemts
+          - pārņemti
+          - pārņemta
+          - pārņemtas

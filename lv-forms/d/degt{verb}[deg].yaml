@@ -1,0 +1,245 @@
+entry: degt
+part-of-speech: verb
+conjugation: 1
+variant: deg
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - degu
+          - degu
+          - degšu
+      - id: second person singular
+        values:
+          - "**dedz**"
+          - degi
+          - degsi
+      - id: third person singular
+        values:
+          - deg
+          - dega
+          - degs
+      - id: first person plural
+        values:
+          - degam
+          - degām
+          - degsim
+      - id: second person plural
+        values:
+          - degat
+          - degāt
+          - "degsiet, degsit"
+      - id: third person plural
+        values:
+          - deg
+          - dega
+          - degs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **dedzis**"
+          - esmu degusi
+          - "biju **dedzis**"
+          - biju degusi
+          - "būšu **dedzis**"
+          - būšu degusi
+      - id: second person singular
+        values:
+          - "esi **dedzis**"
+          - esi degusi
+          - "biji **dedzis**"
+          - biji degusi
+          - "būsi **dedzis**"
+          - būsi degusi
+      - id: third person singular
+        values:
+          - "ir **dedzis**"
+          - ir degusi
+          - "bija **dedzis**"
+          - bija degusi
+          - "būs **dedzis**"
+          - būs degusi
+      - id: first person plural
+        values:
+          - esam deguši
+          - esam degušas
+          - bijām deguši
+          - bijām degušas
+          - būsim deguši
+          - būsim degušas
+      - id: second person plural
+        values:
+          - esat deguši
+          - esat degušas
+          - bijāt deguši
+          - bijāt degušas
+          - "būsiet deguši, būsit deguši"
+          - "būsiet degušas, būsit degušas"
+      - id: third person plural
+        values:
+          - ir deguši
+          - ir degušas
+          - bija deguši
+          - bija degušas
+          - būs deguši
+          - būs degušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**dedz**"
+      - id: first person plural
+        values:
+          - "degsim, degam"
+      - id: second person plural
+        values:
+          - "**dedziet**"
+      - id: third person, singular and plural
+        values:
+          - lai deg
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - degot
+          - degšot
+      - id: second person, singular and plural
+        values:
+          - degot
+          - degšot
+      - id: third person, singular and plural
+        values:
+          - degot
+          - degšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **dedzis**"
+          - esot deguši
+          - esot degusi
+          - esot degušas
+      - id: perfect future
+        values:
+          - "būšot **dedzis**"
+          - būšot deguši
+          - būšot degusi
+          - būšot degušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - degtu
+          - degtu
+          - degtu
+          - degtu
+      - id: past
+        values:
+          - "būtu **dedzis**"
+          - būtu deguši
+          - būtu degusi
+          - būtu degušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jādeg
+      - id: past
+        values:
+          - bija jādeg
+      - id: future
+        values:
+          - būs jādeg
+      - id: reported
+        values:
+          - esot jādeg
+      - id: conditional
+        values:
+          - būtu jādeg
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - degošs
+          - degoši
+          - degoša
+          - degošas
+      - id: partly declinable
+        values:
+          - degdams
+          - degdami
+          - degdama
+          - degdamas
+      - id: indeclinable -ot
+        values:
+          - degot
+          - degot
+          - degot
+          - degot
+      - id: indeclinable -am
+        values:
+          - degam
+          - degam
+          - degam
+          - degam
+      - id: past active
+        values:
+          - "**dedzis**"
+          - deguši
+          - degusi
+          - degušas
+      - id: present passive
+        values:
+          - degams
+          - degami
+          - degama
+          - degamas
+      - id: past passive
+        values:
+          - degts
+          - degti
+          - degta
+          - degtas

@@ -1,0 +1,244 @@
+entry: atjēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atjēdzu**"
+          - "**atjēdzu**"
+          - atjēgšu
+      - id: second person singular
+        values:
+          - "**atjēdz**"
+          - "**atjēdzi**"
+          - atjēgsi
+      - id: third person singular
+        values:
+          - "**atjēdz**"
+          - "**atjēdza**"
+          - atjēgs
+      - id: first person plural
+        values:
+          - "**atjēdzam**"
+          - "**atjēdzām**"
+          - atjēgsim
+      - id: second person plural
+        values:
+          - "**atjēdzat**"
+          - "**atjēdzāt**"
+          - "atjēgsiet, atjēgsit"
+      - id: third person plural
+        values:
+          - "**atjēdz**"
+          - "**atjēdza**"
+          - atjēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atjēdzis**"
+          - esmu atjēgusi
+          - "biju **atjēdzis**"
+          - biju atjēgusi
+          - "būšu **atjēdzis**"
+          - būšu atjēgusi
+      - id: second person singular
+        values:
+          - "esi **atjēdzis**"
+          - esi atjēgusi
+          - "biji **atjēdzis**"
+          - biji atjēgusi
+          - "būsi **atjēdzis**"
+          - būsi atjēgusi
+      - id: third person singular
+        values:
+          - "ir **atjēdzis**"
+          - ir atjēgusi
+          - "bija **atjēdzis**"
+          - bija atjēgusi
+          - "būs **atjēdzis**"
+          - būs atjēgusi
+      - id: first person plural
+        values:
+          - esam atjēguši
+          - esam atjēgušas
+          - bijām atjēguši
+          - bijām atjēgušas
+          - būsim atjēguši
+          - būsim atjēgušas
+      - id: second person plural
+        values:
+          - esat atjēguši
+          - esat atjēgušas
+          - bijāt atjēguši
+          - bijāt atjēgušas
+          - "būsiet atjēguši, būsit atjēguši"
+          - "būsiet atjēgušas, būsit atjēgušas"
+      - id: third person plural
+        values:
+          - ir atjēguši
+          - ir atjēgušas
+          - bija atjēguši
+          - bija atjēgušas
+          - būs atjēguši
+          - būs atjēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atjēdz**"
+      - id: first person plural
+        values:
+          - atjēgsim
+      - id: second person plural
+        values:
+          - "**atjēdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atjēdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atjēdzot**"
+          - atjēgšot
+      - id: second person, singular and plural
+        values:
+          - "**atjēdzot**"
+          - atjēgšot
+      - id: third person, singular and plural
+        values:
+          - "**atjēdzot**"
+          - atjēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atjēdzis**"
+          - esot atjēguši
+          - esot atjēgusi
+          - esot atjēgušas
+      - id: perfect future
+        values:
+          - "būšot **atjēdzis**"
+          - būšot atjēguši
+          - būšot atjēgusi
+          - būšot atjēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atjēgtu
+          - atjēgtu
+          - atjēgtu
+          - atjēgtu
+      - id: past
+        values:
+          - "būtu **atjēdzis**"
+          - būtu atjēguši
+          - būtu atjēgusi
+          - būtu atjēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatjēdz**"
+      - id: past
+        values:
+          - "bija **jāatjēdz**"
+      - id: future
+        values:
+          - "būs **jāatjēdz**"
+      - id: reported
+        values:
+          - "esot **jāatjēdz**"
+      - id: conditional
+        values:
+          - "būtu **jāatjēdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atjēdzošs**"
+          - "**atjēdzoši**"
+          - "**atjēdzoša**"
+          - "**atjēdzošas**"
+      - id: partly declinable
+        values:
+          - atjēgdams
+          - atjēgdami
+          - atjēgdama
+          - atjēgdamas
+      - id: indeclinable -ot
+        values:
+          - "**atjēdzot**"
+          - "**atjēdzot**"
+          - "**atjēdzot**"
+          - "**atjēdzot**"
+      - id: indeclinable -am
+        values:
+          - "**atjēdzam**"
+          - "**atjēdzam**"
+          - "**atjēdzam**"
+          - "**atjēdzam**"
+      - id: past active
+        values:
+          - "**atjēdzis**"
+          - atjēguši
+          - atjēgusi
+          - atjēgušas
+      - id: present passive
+        values:
+          - "**atjēdzams**"
+          - "**atjēdzami**"
+          - "**atjēdzama**"
+          - "**atjēdzamas**"
+      - id: past passive
+        values:
+          - atjēgts
+          - atjēgti
+          - atjēgta
+          - atjēgtas

@@ -1,0 +1,244 @@
+entry: izbēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izbēgu
+          - izbēgu
+          - izbēgšu
+      - id: second person singular
+        values:
+          - "**izbēdz**"
+          - izbēgi
+          - izbēgsi
+      - id: third person singular
+        values:
+          - izbēg
+          - izbēga
+          - izbēgs
+      - id: first person plural
+        values:
+          - izbēgam
+          - izbēgām
+          - izbēgsim
+      - id: second person plural
+        values:
+          - izbēgat
+          - izbēgāt
+          - "izbēgsiet, izbēgsit"
+      - id: third person plural
+        values:
+          - izbēg
+          - izbēga
+          - izbēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izbēdzis**"
+          - esmu izbēgusi
+          - "biju **izbēdzis**"
+          - biju izbēgusi
+          - "būšu **izbēdzis**"
+          - būšu izbēgusi
+      - id: second person singular
+        values:
+          - "esi **izbēdzis**"
+          - esi izbēgusi
+          - "biji **izbēdzis**"
+          - biji izbēgusi
+          - "būsi **izbēdzis**"
+          - būsi izbēgusi
+      - id: third person singular
+        values:
+          - "ir **izbēdzis**"
+          - ir izbēgusi
+          - "bija **izbēdzis**"
+          - bija izbēgusi
+          - "būs **izbēdzis**"
+          - būs izbēgusi
+      - id: first person plural
+        values:
+          - esam izbēguši
+          - esam izbēgušas
+          - bijām izbēguši
+          - bijām izbēgušas
+          - būsim izbēguši
+          - būsim izbēgušas
+      - id: second person plural
+        values:
+          - esat izbēguši
+          - esat izbēgušas
+          - bijāt izbēguši
+          - bijāt izbēgušas
+          - "būsiet izbēguši, būsit izbēguši"
+          - "būsiet izbēgušas, būsit izbēgušas"
+      - id: third person plural
+        values:
+          - ir izbēguši
+          - ir izbēgušas
+          - bija izbēguši
+          - bija izbēgušas
+          - būs izbēguši
+          - būs izbēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izbēdz**"
+      - id: first person plural
+        values:
+          - izbēgsim
+      - id: second person plural
+        values:
+          - "**izbēdziet**"
+      - id: third person, singular and plural
+        values:
+          - lai izbēg
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izbēgot
+          - izbēgšot
+      - id: second person, singular and plural
+        values:
+          - izbēgot
+          - izbēgšot
+      - id: third person, singular and plural
+        values:
+          - izbēgot
+          - izbēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izbēdzis**"
+          - esot izbēguši
+          - esot izbēgusi
+          - esot izbēgušas
+      - id: perfect future
+        values:
+          - "būšot **izbēdzis**"
+          - būšot izbēguši
+          - būšot izbēgusi
+          - būšot izbēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izbēgtu
+          - izbēgtu
+          - izbēgtu
+          - izbēgtu
+      - id: past
+        values:
+          - "būtu **izbēdzis**"
+          - būtu izbēguši
+          - būtu izbēgusi
+          - būtu izbēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizbēg
+      - id: past
+        values:
+          - bija jāizbēg
+      - id: future
+        values:
+          - būs jāizbēg
+      - id: reported
+        values:
+          - esot jāizbēg
+      - id: conditional
+        values:
+          - būtu jāizbēg
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izbēgošs
+          - izbēgoši
+          - izbēgoša
+          - izbēgošas
+      - id: partly declinable
+        values:
+          - izbēgdams
+          - izbēgdami
+          - izbēgdama
+          - izbēgdamas
+      - id: indeclinable -ot
+        values:
+          - izbēgot
+          - izbēgot
+          - izbēgot
+          - izbēgot
+      - id: indeclinable -am
+        values:
+          - izbēgam
+          - izbēgam
+          - izbēgam
+          - izbēgam
+      - id: past active
+        values:
+          - "**izbēdzis**"
+          - izbēguši
+          - izbēgusi
+          - izbēgušas
+      - id: present passive
+        values:
+          - izbēgams
+          - izbēgami
+          - izbēgama
+          - izbēgamas
+      - id: past passive
+        values:
+          - izbēgts
+          - izbēgti
+          - izbēgta
+          - izbēgtas

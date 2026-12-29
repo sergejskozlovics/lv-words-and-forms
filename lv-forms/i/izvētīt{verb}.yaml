@@ -1,0 +1,364 @@
+entry: izvētīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izvētu
+          - izvētīju
+          - izvētīšu
+      - id: second person singular
+        values:
+          - izvēti
+          - izvētīji
+          - izvētīsi
+      - id: third person singular
+        values:
+          - izvēta
+          - izvētīja
+          - izvētīs
+      - id: first person plural
+        values:
+          - izvētām
+          - izvētījām
+          - izvētīsim
+      - id: second person plural
+        values:
+          - izvētāt
+          - izvētījāt
+          - "izvētīsiet, izvētīsit"
+      - id: third person plural
+        values:
+          - izvēta
+          - izvētīja
+          - izvētīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izvētīju
+          - izvētīju
+          - izvētīšu
+      - id: second person singular
+        values:
+          - izvētī
+          - izvētīji
+          - izvētīsi
+      - id: third person singular
+        values:
+          - izvētī
+          - izvētīja
+          - izvētīs
+      - id: first person plural
+        values:
+          - izvētījam
+          - izvētījām
+          - izvētīsim
+      - id: second person plural
+        values:
+          - izvētījat
+          - izvētījāt
+          - "izvētīsiet, izvētīsit"
+      - id: third person plural
+        values:
+          - izvētī
+          - izvētīja
+          - izvētīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izvētījis
+          - esmu izvētījusi
+          - biju izvētījis
+          - biju izvētījusi
+          - būšu izvētījis
+          - būšu izvētījusi
+      - id: second person singular
+        values:
+          - esi izvētījis
+          - esi izvētījusi
+          - biji izvētījis
+          - biji izvētījusi
+          - būsi izvētījis
+          - būsi izvētījusi
+      - id: third person singular
+        values:
+          - ir izvētījis
+          - ir izvētījusi
+          - bija izvētījis
+          - bija izvētījusi
+          - būs izvētījis
+          - būs izvētījusi
+      - id: first person plural
+        values:
+          - esam izvētījuši
+          - esam izvētījušas
+          - bijām izvētījuši
+          - bijām izvētījušas
+          - būsim izvētījuši
+          - būsim izvētījušas
+      - id: second person plural
+        values:
+          - esat izvētījuši
+          - esat izvētījušas
+          - bijāt izvētījuši
+          - bijāt izvētījušas
+          - "būsiet izvētījuši, būsit izvētījuši"
+          - "būsiet izvētījušas, būsit izvētījušas"
+      - id: third person plural
+        values:
+          - ir izvētījuši
+          - ir izvētījušas
+          - bija izvētījuši
+          - bija izvētījušas
+          - būs izvētījuši
+          - būs izvētījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - izvēti
+          - izvētī
+      - id: first person plural
+        values:
+          - "izvētīsim, izvētām"
+          - "izvētīsim, izvētījam"
+      - id: second person plural
+        values:
+          - izvētiet
+          - izvētījiet
+      - id: third person, singular and plural
+        values:
+          - lai izvēta
+          - lai izvētī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izvētot
+          - izvētīšot
+      - id: second person, singular and plural
+        values:
+          - izvētot
+          - izvētīšot
+      - id: third person, singular and plural
+        values:
+          - izvētot
+          - izvētīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izvētījot
+          - izvētīšot
+      - id: second person, singular and plural
+        values:
+          - izvētījot
+          - izvētīšot
+      - id: third person, singular and plural
+        values:
+          - izvētījot
+          - izvētīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izvētījis
+          - esot izvētījuši
+          - esot izvētījusi
+          - esot izvētījušas
+      - id: perfect future
+        values:
+          - būšot izvētījis
+          - būšot izvētījuši
+          - būšot izvētījusi
+          - būšot izvētījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izvētītu
+          - izvētītu
+          - izvētītu
+          - izvētītu
+      - id: past
+        values:
+          - būtu izvētījis
+          - būtu izvētījuši
+          - būtu izvētījusi
+          - būtu izvētījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāizvēta
+          - jāizvētī
+      - id: past
+        values:
+          - bija jāizvēta
+          - bija jāizvētī
+      - id: future
+        values:
+          - būs jāizvēta
+          - būs jāizvētī
+      - id: reported
+        values:
+          - esot jāizvēta
+          - esot jāizvētī
+      - id: conditional
+        values:
+          - būtu jāizvēta
+          - būtu jāizvētī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izvētošs
+          - izvētoši
+          - izvētoša
+          - izvētošas
+      - id: partly declinable
+        values:
+          - izvētīdams
+          - izvētīdami
+          - izvētīdama
+          - izvētīdamas
+      - id: indeclinable -ot
+        values:
+          - izvētot
+          - izvētot
+          - izvētot
+          - izvētot
+      - id: indeclinable -am
+        values:
+          - izvētām
+          - izvētām
+          - izvētām
+          - izvētām
+      - id: past active
+        values:
+          - izvētījis
+          - izvētījuši
+          - izvētījusi
+          - izvētījušas
+      - id: present passive
+        values:
+          - izvētāms
+          - izvētāmi
+          - izvētāma
+          - izvētāmas
+      - id: past passive
+        values:
+          - izvētīts
+          - izvētīti
+          - izvētīta
+          - izvētītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izvētījošs
+          - izvētījoši
+          - izvētījoša
+          - izvētījošas
+      - id: partly declinable
+        values:
+          - izvētīdams
+          - izvētīdami
+          - izvētīdama
+          - izvētīdamas
+      - id: indeclinable -ot
+        values:
+          - izvētījot
+          - izvētījot
+          - izvētījot
+          - izvētījot
+      - id: indeclinable -am
+        values:
+          - izvētījam
+          - izvētījam
+          - izvētījam
+          - izvētījam
+      - id: past active
+        values:
+          - izvētījis
+          - izvētījuši
+          - izvētījusi
+          - izvētījušas
+      - id: present passive
+        values:
+          - izvētījams
+          - izvētījami
+          - izvētījama
+          - izvētījamas
+      - id: past passive
+        values:
+          - izvētīts
+          - izvētīti
+          - izvētīta
+          - izvētītas

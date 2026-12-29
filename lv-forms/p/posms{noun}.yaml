@@ -1,0 +1,39 @@
+entry: posms
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - posms
+          - posmi
+      - id: genitive
+        values:
+          - posma
+          - posmu
+      - id: dative
+        values:
+          - posmam
+          - posmiem
+      - id: accusative
+        values:
+          - posmu
+          - posmus
+      - id: instrumental
+        values:
+          - ar posmu
+          - ar posmiem
+      - id: locative
+        values:
+          - posmā
+          - posmos
+      - id: vocative
+        values:
+          - "posms, posm"
+          - posmi

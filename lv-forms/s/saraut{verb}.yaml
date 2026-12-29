@@ -1,0 +1,244 @@
+entry: saraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sarauju**"
+          - "**sarāvu**"
+          - saraušu
+      - id: second person singular
+        values:
+          - "**sarauj**"
+          - "**sarāvi**"
+          - sarausi
+      - id: third person singular
+        values:
+          - "**sarauj**"
+          - "**sarāva**"
+          - saraus
+      - id: first person plural
+        values:
+          - "**saraujam**"
+          - "**sarāvām**"
+          - sarausim
+      - id: second person plural
+        values:
+          - "**saraujat**"
+          - "**sarāvāt**"
+          - "sarausiet, sarausit"
+      - id: third person plural
+        values:
+          - "**sarauj**"
+          - "**sarāva**"
+          - saraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sarāvis**"
+          - "esmu **sarāvusi**"
+          - "biju **sarāvis**"
+          - "biju **sarāvusi**"
+          - "būšu **sarāvis**"
+          - "būšu **sarāvusi**"
+      - id: second person singular
+        values:
+          - "esi **sarāvis**"
+          - "esi **sarāvusi**"
+          - "biji **sarāvis**"
+          - "biji **sarāvusi**"
+          - "būsi **sarāvis**"
+          - "būsi **sarāvusi**"
+      - id: third person singular
+        values:
+          - "ir **sarāvis**"
+          - "ir **sarāvusi**"
+          - "bija **sarāvis**"
+          - "bija **sarāvusi**"
+          - "būs **sarāvis**"
+          - "būs **sarāvusi**"
+      - id: first person plural
+        values:
+          - "esam **sarāvuši**"
+          - "esam **sarāvušas**"
+          - "bijām **sarāvuši**"
+          - "bijām **sarāvušas**"
+          - "būsim **sarāvuši**"
+          - "būsim **sarāvušas**"
+      - id: second person plural
+        values:
+          - "esat **sarāvuši**"
+          - "esat **sarāvušas**"
+          - "bijāt **sarāvuši**"
+          - "bijāt **sarāvušas**"
+          - "būsiet **sarāvuši**, būsit **sarāvuši**"
+          - "būsiet **sarāvušas**, būsit **sarāvušas**"
+      - id: third person plural
+        values:
+          - "ir **sarāvuši**"
+          - "ir **sarāvušas**"
+          - "bija **sarāvuši**"
+          - "bija **sarāvušas**"
+          - "būs **sarāvuši**"
+          - "būs **sarāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sarauj**"
+      - id: first person plural
+        values:
+          - sarausim
+      - id: second person plural
+        values:
+          - "**saraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sarauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saraujot**"
+          - saraušot
+      - id: second person, singular and plural
+        values:
+          - "**saraujot**"
+          - saraušot
+      - id: third person, singular and plural
+        values:
+          - "**saraujot**"
+          - saraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sarāvis**"
+          - "esot **sarāvuši**"
+          - "esot **sarāvusi**"
+          - "esot **sarāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **sarāvis**"
+          - "būšot **sarāvuši**"
+          - "būšot **sarāvusi**"
+          - "būšot **sarāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sarautu
+          - sarautu
+          - sarautu
+          - sarautu
+      - id: past
+        values:
+          - "būtu **sarāvis**"
+          - "būtu **sarāvuši**"
+          - "būtu **sarāvusi**"
+          - "būtu **sarāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsarauj**"
+      - id: past
+        values:
+          - "bija **jāsarauj**"
+      - id: future
+        values:
+          - "būs **jāsarauj**"
+      - id: reported
+        values:
+          - "esot **jāsarauj**"
+      - id: conditional
+        values:
+          - "būtu **jāsarauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saraujošs**"
+          - "**saraujoši**"
+          - "**saraujoša**"
+          - "**saraujošas**"
+      - id: partly declinable
+        values:
+          - saraudams
+          - saraudami
+          - saraudama
+          - saraudamas
+      - id: indeclinable -ot
+        values:
+          - "**saraujot**"
+          - "**saraujot**"
+          - "**saraujot**"
+          - "**saraujot**"
+      - id: indeclinable -am
+        values:
+          - "**saraujam**"
+          - "**saraujam**"
+          - "**saraujam**"
+          - "**saraujam**"
+      - id: past active
+        values:
+          - "**sarāvis**"
+          - "**sarāvuši**"
+          - "**sarāvusi**"
+          - "**sarāvušas**"
+      - id: present passive
+        values:
+          - "**saraujams**"
+          - "**saraujami**"
+          - "**saraujama**"
+          - "**saraujamas**"
+      - id: past passive
+        values:
+          - sarauts
+          - sarauti
+          - sarauta
+          - sarautas

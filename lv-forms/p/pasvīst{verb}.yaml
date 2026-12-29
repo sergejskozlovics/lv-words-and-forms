@@ -1,0 +1,244 @@
+entry: pasvīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pasvīstu
+          - "**pasvīdu**"
+          - "**pasvīdīšu**"
+      - id: second person singular
+        values:
+          - pasvīsti
+          - "**pasvīdi**"
+          - "**pasvīdīsi**"
+      - id: third person singular
+        values:
+          - pasvīst
+          - "**pasvīda**"
+          - "**pasvīdīs**"
+      - id: first person plural
+        values:
+          - pasvīstam
+          - "**pasvīdām**"
+          - "**pasvīdīsim**"
+      - id: second person plural
+        values:
+          - pasvīstat
+          - "**pasvīdāt**"
+          - "**pasvīdīsiet**, **pasvīdīsit**"
+      - id: third person plural
+        values:
+          - pasvīst
+          - "**pasvīda**"
+          - "**pasvīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pasvīdis**"
+          - "esmu **pasvīdusi**"
+          - "biju **pasvīdis**"
+          - "biju **pasvīdusi**"
+          - "būšu **pasvīdis**"
+          - "būšu **pasvīdusi**"
+      - id: second person singular
+        values:
+          - "esi **pasvīdis**"
+          - "esi **pasvīdusi**"
+          - "biji **pasvīdis**"
+          - "biji **pasvīdusi**"
+          - "būsi **pasvīdis**"
+          - "būsi **pasvīdusi**"
+      - id: third person singular
+        values:
+          - "ir **pasvīdis**"
+          - "ir **pasvīdusi**"
+          - "bija **pasvīdis**"
+          - "bija **pasvīdusi**"
+          - "būs **pasvīdis**"
+          - "būs **pasvīdusi**"
+      - id: first person plural
+        values:
+          - "esam **pasvīduši**"
+          - "esam **pasvīdušas**"
+          - "bijām **pasvīduši**"
+          - "bijām **pasvīdušas**"
+          - "būsim **pasvīduši**"
+          - "būsim **pasvīdušas**"
+      - id: second person plural
+        values:
+          - "esat **pasvīduši**"
+          - "esat **pasvīdušas**"
+          - "bijāt **pasvīduši**"
+          - "bijāt **pasvīdušas**"
+          - "būsiet **pasvīduši**, būsit **pasvīduši**"
+          - "būsiet **pasvīdušas**, būsit **pasvīdušas**"
+      - id: third person plural
+        values:
+          - "ir **pasvīduši**"
+          - "ir **pasvīdušas**"
+          - "bija **pasvīduši**"
+          - "bija **pasvīdušas**"
+          - "būs **pasvīduši**"
+          - "būs **pasvīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pasvīsti
+      - id: first person plural
+        values:
+          - "**pasvīdīsim**, pasvīstam"
+      - id: second person plural
+        values:
+          - pasvīstiet
+      - id: third person, singular and plural
+        values:
+          - lai pasvīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pasvīstot
+          - "**pasvīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - pasvīstot
+          - "**pasvīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - pasvīstot
+          - "**pasvīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pasvīdis**"
+          - "esot **pasvīduši**"
+          - "esot **pasvīdusi**"
+          - "esot **pasvīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **pasvīdis**"
+          - "būšot **pasvīduši**"
+          - "būšot **pasvīdusi**"
+          - "būšot **pasvīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasvīstu
+          - pasvīstu
+          - pasvīstu
+          - pasvīstu
+      - id: past
+        values:
+          - "būtu **pasvīdis**"
+          - "būtu **pasvīduši**"
+          - "būtu **pasvīdusi**"
+          - "būtu **pasvīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpasvīst
+      - id: past
+        values:
+          - bija jāpasvīst
+      - id: future
+        values:
+          - būs jāpasvīst
+      - id: reported
+        values:
+          - esot jāpasvīst
+      - id: conditional
+        values:
+          - būtu jāpasvīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pasvīstošs
+          - pasvīstoši
+          - pasvīstoša
+          - pasvīstošas
+      - id: partly declinable
+        values:
+          - "**pasvīzdams**"
+          - "**pasvīzdami**"
+          - "**pasvīzdama**"
+          - "**pasvīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - pasvīstot
+          - pasvīstot
+          - pasvīstot
+          - pasvīstot
+      - id: indeclinable -am
+        values:
+          - pasvīstam
+          - pasvīstam
+          - pasvīstam
+          - pasvīstam
+      - id: past active
+        values:
+          - "**pasvīdis**"
+          - "**pasvīduši**"
+          - "**pasvīdusi**"
+          - "**pasvīdušas**"
+      - id: present passive
+        values:
+          - pasvīstams
+          - pasvīstami
+          - pasvīstama
+          - pasvīstamas
+      - id: past passive
+        values:
+          - pasvīsts
+          - pasvīsti
+          - pasvīsta
+          - pasvīstas

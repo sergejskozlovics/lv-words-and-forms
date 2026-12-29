@@ -1,0 +1,244 @@
+entry: izpist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izpišu**"
+          - izpisu
+          - izpisīšu
+      - id: second person singular
+        values:
+          - izpis
+          - izpisi
+          - izpisīsi
+      - id: third person singular
+        values:
+          - "**izpiš**"
+          - izpisa
+          - izpisīs
+      - id: first person plural
+        values:
+          - "**izpišam**"
+          - izpisām
+          - izpisīsim
+      - id: second person plural
+        values:
+          - "**izpišat**"
+          - izpisāt
+          - "izpisīsiet, izpisīsit"
+      - id: third person plural
+        values:
+          - "**izpiš**"
+          - izpisa
+          - izpisīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izpisis
+          - esmu izpisusi
+          - biju izpisis
+          - biju izpisusi
+          - būšu izpisis
+          - būšu izpisusi
+      - id: second person singular
+        values:
+          - esi izpisis
+          - esi izpisusi
+          - biji izpisis
+          - biji izpisusi
+          - būsi izpisis
+          - būsi izpisusi
+      - id: third person singular
+        values:
+          - ir izpisis
+          - ir izpisusi
+          - bija izpisis
+          - bija izpisusi
+          - būs izpisis
+          - būs izpisusi
+      - id: first person plural
+        values:
+          - esam izpisuši
+          - esam izpisušas
+          - bijām izpisuši
+          - bijām izpisušas
+          - būsim izpisuši
+          - būsim izpisušas
+      - id: second person plural
+        values:
+          - esat izpisuši
+          - esat izpisušas
+          - bijāt izpisuši
+          - bijāt izpisušas
+          - "būsiet izpisuši, būsit izpisuši"
+          - "būsiet izpisušas, būsit izpisušas"
+      - id: third person plural
+        values:
+          - ir izpisuši
+          - ir izpisušas
+          - bija izpisuši
+          - bija izpisušas
+          - būs izpisuši
+          - būs izpisušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izpis
+      - id: first person plural
+        values:
+          - "izpisīsim, **izpišam**"
+      - id: second person plural
+        values:
+          - izpisiet
+      - id: third person, singular and plural
+        values:
+          - "lai **izpiš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izpišot**"
+          - izpisīšot
+      - id: second person, singular and plural
+        values:
+          - "**izpišot**"
+          - izpisīšot
+      - id: third person, singular and plural
+        values:
+          - "**izpišot**"
+          - izpisīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izpisis
+          - esot izpisuši
+          - esot izpisusi
+          - esot izpisušas
+      - id: perfect future
+        values:
+          - būšot izpisis
+          - būšot izpisuši
+          - būšot izpisusi
+          - būšot izpisušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izpistu
+          - izpistu
+          - izpistu
+          - izpistu
+      - id: past
+        values:
+          - būtu izpisis
+          - būtu izpisuši
+          - būtu izpisusi
+          - būtu izpisušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizpiš**"
+      - id: past
+        values:
+          - "bija **jāizpiš**"
+      - id: future
+        values:
+          - "būs **jāizpiš**"
+      - id: reported
+        values:
+          - "esot **jāizpiš**"
+      - id: conditional
+        values:
+          - "būtu **jāizpiš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izpišošs**"
+          - "**izpišoši**"
+          - "**izpišoša**"
+          - "**izpišošas**"
+      - id: partly declinable
+        values:
+          - izpisdams
+          - izpisdami
+          - izpisdama
+          - izpisdamas
+      - id: indeclinable -ot
+        values:
+          - "**izpišot**"
+          - "**izpišot**"
+          - "**izpišot**"
+          - "**izpišot**"
+      - id: indeclinable -am
+        values:
+          - "**izpišam**"
+          - "**izpišam**"
+          - "**izpišam**"
+          - "**izpišam**"
+      - id: past active
+        values:
+          - izpisis
+          - izpisuši
+          - izpisusi
+          - izpisušas
+      - id: present passive
+        values:
+          - "**izpišams**"
+          - "**izpišami**"
+          - "**izpišama**"
+          - "**izpišamas**"
+      - id: past passive
+        values:
+          - izpists
+          - izpisti
+          - izpista
+          - izpistas

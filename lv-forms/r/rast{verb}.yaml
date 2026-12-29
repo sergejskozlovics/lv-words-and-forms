@@ -1,0 +1,244 @@
+entry: rast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**rodu**"
+          - "**radu**"
+          - "**radīšu**"
+      - id: second person singular
+        values:
+          - "**rodi**"
+          - "**radi**"
+          - "**radīsi**"
+      - id: third person singular
+        values:
+          - "**rod**"
+          - "**rada**"
+          - "**radīs**"
+      - id: first person plural
+        values:
+          - "**rodam**"
+          - "**radām**"
+          - "**radīsim**"
+      - id: second person plural
+        values:
+          - "**rodat**"
+          - "**radāt**"
+          - "**radīsiet**, **radīsit**"
+      - id: third person plural
+        values:
+          - "**rod**"
+          - "**rada**"
+          - "**radīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **radis**"
+          - "esmu **radusi**"
+          - "biju **radis**"
+          - "biju **radusi**"
+          - "būšu **radis**"
+          - "būšu **radusi**"
+      - id: second person singular
+        values:
+          - "esi **radis**"
+          - "esi **radusi**"
+          - "biji **radis**"
+          - "biji **radusi**"
+          - "būsi **radis**"
+          - "būsi **radusi**"
+      - id: third person singular
+        values:
+          - "ir **radis**"
+          - "ir **radusi**"
+          - "bija **radis**"
+          - "bija **radusi**"
+          - "būs **radis**"
+          - "būs **radusi**"
+      - id: first person plural
+        values:
+          - "esam **raduši**"
+          - "esam **radušas**"
+          - "bijām **raduši**"
+          - "bijām **radušas**"
+          - "būsim **raduši**"
+          - "būsim **radušas**"
+      - id: second person plural
+        values:
+          - "esat **raduši**"
+          - "esat **radušas**"
+          - "bijāt **raduši**"
+          - "bijāt **radušas**"
+          - "būsiet **raduši**, būsit **raduši**"
+          - "būsiet **radušas**, būsit **radušas**"
+      - id: third person plural
+        values:
+          - "ir **raduši**"
+          - "ir **radušas**"
+          - "bija **raduši**"
+          - "bija **radušas**"
+          - "būs **raduši**"
+          - "būs **radušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**rodi**"
+      - id: first person plural
+        values:
+          - "**radīsim**"
+      - id: second person plural
+        values:
+          - "**rodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **rod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**rodot**"
+          - "**radīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**rodot**"
+          - "**radīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**rodot**"
+          - "**radīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **radis**"
+          - "esot **raduši**"
+          - "esot **radusi**"
+          - "esot **radušas**"
+      - id: perfect future
+        values:
+          - "būšot **radis**"
+          - "būšot **raduši**"
+          - "būšot **radusi**"
+          - "būšot **radušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - rastu
+          - rastu
+          - rastu
+          - rastu
+      - id: past
+        values:
+          - "būtu **radis**"
+          - "būtu **raduši**"
+          - "būtu **radusi**"
+          - "būtu **radušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārod**"
+      - id: past
+        values:
+          - "bija **jārod**"
+      - id: future
+        values:
+          - "būs **jārod**"
+      - id: reported
+        values:
+          - "esot **jārod**"
+      - id: conditional
+        values:
+          - "būtu **jārod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**rodošs**"
+          - "**rodoši**"
+          - "**rodoša**"
+          - "**rodošas**"
+      - id: partly declinable
+        values:
+          - "**razdams**"
+          - "**razdami**"
+          - "**razdama**"
+          - "**razdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**rodot**"
+          - "**rodot**"
+          - "**rodot**"
+          - "**rodot**"
+      - id: indeclinable -am
+        values:
+          - "**rodam**"
+          - "**rodam**"
+          - "**rodam**"
+          - "**rodam**"
+      - id: past active
+        values:
+          - "**radis**"
+          - "**raduši**"
+          - "**radusi**"
+          - "**radušas**"
+      - id: present passive
+        values:
+          - "**rodams**"
+          - "**rodami**"
+          - "**rodama**"
+          - "**rodamas**"
+      - id: past passive
+        values:
+          - rasts
+          - rasti
+          - rasta
+          - rastas

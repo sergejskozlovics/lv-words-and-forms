@@ -1,0 +1,245 @@
+entry: iedegt
+part-of-speech: verb
+conjugation: 1
+variant: iedeg
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iedegu
+          - iedegu
+          - iedegšu
+      - id: second person singular
+        values:
+          - "**iededz**"
+          - iedegi
+          - iedegsi
+      - id: third person singular
+        values:
+          - iedeg
+          - iedega
+          - iedegs
+      - id: first person plural
+        values:
+          - iedegam
+          - iedegām
+          - iedegsim
+      - id: second person plural
+        values:
+          - iedegat
+          - iedegāt
+          - "iedegsiet, iedegsit"
+      - id: third person plural
+        values:
+          - iedeg
+          - iedega
+          - iedegs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iededzis**"
+          - esmu iedegusi
+          - "biju **iededzis**"
+          - biju iedegusi
+          - "būšu **iededzis**"
+          - būšu iedegusi
+      - id: second person singular
+        values:
+          - "esi **iededzis**"
+          - esi iedegusi
+          - "biji **iededzis**"
+          - biji iedegusi
+          - "būsi **iededzis**"
+          - būsi iedegusi
+      - id: third person singular
+        values:
+          - "ir **iededzis**"
+          - ir iedegusi
+          - "bija **iededzis**"
+          - bija iedegusi
+          - "būs **iededzis**"
+          - būs iedegusi
+      - id: first person plural
+        values:
+          - esam iedeguši
+          - esam iedegušas
+          - bijām iedeguši
+          - bijām iedegušas
+          - būsim iedeguši
+          - būsim iedegušas
+      - id: second person plural
+        values:
+          - esat iedeguši
+          - esat iedegušas
+          - bijāt iedeguši
+          - bijāt iedegušas
+          - "būsiet iedeguši, būsit iedeguši"
+          - "būsiet iedegušas, būsit iedegušas"
+      - id: third person plural
+        values:
+          - ir iedeguši
+          - ir iedegušas
+          - bija iedeguši
+          - bija iedegušas
+          - būs iedeguši
+          - būs iedegušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iededz**"
+      - id: first person plural
+        values:
+          - "iedegsim, iedegam"
+      - id: second person plural
+        values:
+          - "**iededziet**"
+      - id: third person, singular and plural
+        values:
+          - lai iedeg
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iedegot
+          - iedegšot
+      - id: second person, singular and plural
+        values:
+          - iedegot
+          - iedegšot
+      - id: third person, singular and plural
+        values:
+          - iedegot
+          - iedegšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iededzis**"
+          - esot iedeguši
+          - esot iedegusi
+          - esot iedegušas
+      - id: perfect future
+        values:
+          - "būšot **iededzis**"
+          - būšot iedeguši
+          - būšot iedegusi
+          - būšot iedegušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iedegtu
+          - iedegtu
+          - iedegtu
+          - iedegtu
+      - id: past
+        values:
+          - "būtu **iededzis**"
+          - būtu iedeguši
+          - būtu iedegusi
+          - būtu iedegušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiedeg
+      - id: past
+        values:
+          - bija jāiedeg
+      - id: future
+        values:
+          - būs jāiedeg
+      - id: reported
+        values:
+          - esot jāiedeg
+      - id: conditional
+        values:
+          - būtu jāiedeg
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iedegošs
+          - iedegoši
+          - iedegoša
+          - iedegošas
+      - id: partly declinable
+        values:
+          - iedegdams
+          - iedegdami
+          - iedegdama
+          - iedegdamas
+      - id: indeclinable -ot
+        values:
+          - iedegot
+          - iedegot
+          - iedegot
+          - iedegot
+      - id: indeclinable -am
+        values:
+          - iedegam
+          - iedegam
+          - iedegam
+          - iedegam
+      - id: past active
+        values:
+          - "**iededzis**"
+          - iedeguši
+          - iedegusi
+          - iedegušas
+      - id: present passive
+        values:
+          - iedegams
+          - iedegami
+          - iedegama
+          - iedegamas
+      - id: past passive
+        values:
+          - iedegts
+          - iedegti
+          - iedegta
+          - iedegtas

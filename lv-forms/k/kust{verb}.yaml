@@ -1,0 +1,244 @@
+entry: kust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kūstu**"
+          - kusu
+          - kusīšu
+      - id: second person singular
+        values:
+          - "**kūsti**"
+          - kusi
+          - kusīsi
+      - id: third person singular
+        values:
+          - "**kūst**"
+          - kusa
+          - kusīs
+      - id: first person plural
+        values:
+          - "**kūstam**"
+          - kusām
+          - kusīsim
+      - id: second person plural
+        values:
+          - "**kūstat**"
+          - kusāt
+          - "kusīsiet, kusīsit"
+      - id: third person plural
+        values:
+          - "**kūst**"
+          - kusa
+          - kusīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu kusis
+          - esmu kususi
+          - biju kusis
+          - biju kususi
+          - būšu kusis
+          - būšu kususi
+      - id: second person singular
+        values:
+          - esi kusis
+          - esi kususi
+          - biji kusis
+          - biji kususi
+          - būsi kusis
+          - būsi kususi
+      - id: third person singular
+        values:
+          - ir kusis
+          - ir kususi
+          - bija kusis
+          - bija kususi
+          - būs kusis
+          - būs kususi
+      - id: first person plural
+        values:
+          - esam kusuši
+          - esam kusušas
+          - bijām kusuši
+          - bijām kusušas
+          - būsim kusuši
+          - būsim kusušas
+      - id: second person plural
+        values:
+          - esat kusuši
+          - esat kusušas
+          - bijāt kusuši
+          - bijāt kusušas
+          - "būsiet kusuši, būsit kusuši"
+          - "būsiet kusušas, būsit kusušas"
+      - id: third person plural
+        values:
+          - ir kusuši
+          - ir kusušas
+          - bija kusuši
+          - bija kusušas
+          - būs kusuši
+          - būs kusušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**kūsti**"
+      - id: first person plural
+        values:
+          - kusīsim
+      - id: second person plural
+        values:
+          - "**kūstiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **kūst**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kūstot**"
+          - kusīšot
+      - id: second person, singular and plural
+        values:
+          - "**kūstot**"
+          - kusīšot
+      - id: third person, singular and plural
+        values:
+          - "**kūstot**"
+          - kusīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot kusis
+          - esot kusuši
+          - esot kususi
+          - esot kusušas
+      - id: perfect future
+        values:
+          - būšot kusis
+          - būšot kusuši
+          - būšot kususi
+          - būšot kusušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kustu
+          - kustu
+          - kustu
+          - kustu
+      - id: past
+        values:
+          - būtu kusis
+          - būtu kusuši
+          - būtu kususi
+          - būtu kusušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākūst**"
+      - id: past
+        values:
+          - "bija **jākūst**"
+      - id: future
+        values:
+          - "būs **jākūst**"
+      - id: reported
+        values:
+          - "esot **jākūst**"
+      - id: conditional
+        values:
+          - "būtu **jākūst**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kūstošs**"
+          - "**kūstoši**"
+          - "**kūstoša**"
+          - "**kūstošas**"
+      - id: partly declinable
+        values:
+          - kusdams
+          - kusdami
+          - kusdama
+          - kusdamas
+      - id: indeclinable -ot
+        values:
+          - "**kūstot**"
+          - "**kūstot**"
+          - "**kūstot**"
+          - "**kūstot**"
+      - id: indeclinable -am
+        values:
+          - "**kūstam**"
+          - "**kūstam**"
+          - "**kūstam**"
+          - "**kūstam**"
+      - id: past active
+        values:
+          - kusis
+          - kusuši
+          - kususi
+          - kusušas
+      - id: present passive
+        values:
+          - "**kūstams**"
+          - "**kūstami**"
+          - "**kūstama**"
+          - "**kūstamas**"
+      - id: past passive
+        values:
+          - kusts
+          - kusti
+          - kusta
+          - kustas

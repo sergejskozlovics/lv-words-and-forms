@@ -1,0 +1,244 @@
+entry: prast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**protu**"
+          - "**pratu**"
+          - "**pratīšu**"
+      - id: second person singular
+        values:
+          - "**proti**"
+          - "**prati**"
+          - "**pratīsi**"
+      - id: third person singular
+        values:
+          - "**prot**"
+          - "**prata**"
+          - "**pratīs**"
+      - id: first person plural
+        values:
+          - "**protam**"
+          - "**pratām**"
+          - "**pratīsim**"
+      - id: second person plural
+        values:
+          - "**protat**"
+          - "**pratāt**"
+          - "**pratīsiet**, **pratīsit**"
+      - id: third person plural
+        values:
+          - "**prot**"
+          - "**prata**"
+          - "**pratīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pratis**"
+          - "esmu **pratusi**"
+          - "biju **pratis**"
+          - "biju **pratusi**"
+          - "būšu **pratis**"
+          - "būšu **pratusi**"
+      - id: second person singular
+        values:
+          - "esi **pratis**"
+          - "esi **pratusi**"
+          - "biji **pratis**"
+          - "biji **pratusi**"
+          - "būsi **pratis**"
+          - "būsi **pratusi**"
+      - id: third person singular
+        values:
+          - "ir **pratis**"
+          - "ir **pratusi**"
+          - "bija **pratis**"
+          - "bija **pratusi**"
+          - "būs **pratis**"
+          - "būs **pratusi**"
+      - id: first person plural
+        values:
+          - "esam **pratuši**"
+          - "esam **pratušas**"
+          - "bijām **pratuši**"
+          - "bijām **pratušas**"
+          - "būsim **pratuši**"
+          - "būsim **pratušas**"
+      - id: second person plural
+        values:
+          - "esat **pratuši**"
+          - "esat **pratušas**"
+          - "bijāt **pratuši**"
+          - "bijāt **pratušas**"
+          - "būsiet **pratuši**, būsit **pratuši**"
+          - "būsiet **pratušas**, būsit **pratušas**"
+      - id: third person plural
+        values:
+          - "ir **pratuši**"
+          - "ir **pratušas**"
+          - "bija **pratuši**"
+          - "bija **pratušas**"
+          - "būs **pratuši**"
+          - "būs **pratušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**proti**"
+      - id: first person plural
+        values:
+          - "**pratīsim**"
+      - id: second person plural
+        values:
+          - "**protiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **prot**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**protot**"
+          - "**pratīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**protot**"
+          - "**pratīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**protot**"
+          - "**pratīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pratis**"
+          - "esot **pratuši**"
+          - "esot **pratusi**"
+          - "esot **pratušas**"
+      - id: perfect future
+        values:
+          - "būšot **pratis**"
+          - "būšot **pratuši**"
+          - "būšot **pratusi**"
+          - "būšot **pratušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - prastu
+          - prastu
+          - prastu
+          - prastu
+      - id: past
+        values:
+          - "būtu **pratis**"
+          - "būtu **pratuši**"
+          - "būtu **pratusi**"
+          - "būtu **pratušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāprot**"
+      - id: past
+        values:
+          - "bija **jāprot**"
+      - id: future
+        values:
+          - "būs **jāprot**"
+      - id: reported
+        values:
+          - "esot **jāprot**"
+      - id: conditional
+        values:
+          - "būtu **jāprot**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**protošs**"
+          - "**protoši**"
+          - "**protoša**"
+          - "**protošas**"
+      - id: partly declinable
+        values:
+          - "**prazdams**"
+          - "**prazdami**"
+          - "**prazdama**"
+          - "**prazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**protot**"
+          - "**protot**"
+          - "**protot**"
+          - "**protot**"
+      - id: indeclinable -am
+        values:
+          - "**protam**"
+          - "**protam**"
+          - "**protam**"
+          - "**protam**"
+      - id: past active
+        values:
+          - "**pratis**"
+          - "**pratuši**"
+          - "**pratusi**"
+          - "**pratušas**"
+      - id: present passive
+        values:
+          - "**protams**"
+          - "**protami**"
+          - "**protama**"
+          - "**protamas**"
+      - id: past passive
+        values:
+          - prasts
+          - prasti
+          - prasta
+          - prastas

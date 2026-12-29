@@ -1,0 +1,244 @@
+entry: apskrieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apskrienos**"
+          - "**apskrējos**"
+          - apskriešos
+      - id: second person singular
+        values:
+          - "**apskrienies**"
+          - "**apskrējies**"
+          - apskriesies
+      - id: third person singular
+        values:
+          - "**apskrienas**"
+          - "**apskrējās**"
+          - apskriesies
+      - id: first person plural
+        values:
+          - "**apskrienamies**"
+          - "**apskrējāmies**"
+          - apskriesimies
+      - id: second person plural
+        values:
+          - "**apskrienaties**"
+          - "**apskrējāties**"
+          - "apskriesieties, apskriesities"
+      - id: third person plural
+        values:
+          - "**apskrienas**"
+          - "**apskrējās**"
+          - apskriesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apskrējies**"
+          - "esmu **apskrējusies**"
+          - "biju **apskrējies**"
+          - "biju **apskrējusies**"
+          - "būšu **apskrējies**"
+          - "būšu **apskrējusies**"
+      - id: second person singular
+        values:
+          - "esi **apskrējies**"
+          - "esi **apskrējusies**"
+          - "biji **apskrējies**"
+          - "biji **apskrējusies**"
+          - "būsi **apskrējies**"
+          - "būsi **apskrējusies**"
+      - id: third person singular
+        values:
+          - "ir **apskrējies**"
+          - "ir **apskrējusies**"
+          - "bija **apskrējies**"
+          - "bija **apskrējusies**"
+          - "būs **apskrējies**"
+          - "būs **apskrējusies**"
+      - id: first person plural
+        values:
+          - "esam **apskrējušies**"
+          - "esam **apskrējušās**"
+          - "bijām **apskrējušies**"
+          - "bijām **apskrējušās**"
+          - "būsim **apskrējušies**"
+          - "būsim **apskrējušās**"
+      - id: second person plural
+        values:
+          - "esat **apskrējušies**"
+          - "esat **apskrējušās**"
+          - "bijāt **apskrējušies**"
+          - "bijāt **apskrējušās**"
+          - "būsiet **apskrējušies**, būsit **apskrējušies**"
+          - "būsiet **apskrējušās**, būsit **apskrējušās**"
+      - id: third person plural
+        values:
+          - "ir **apskrējušies**"
+          - "ir **apskrējušās**"
+          - "bija **apskrējušies**"
+          - "bija **apskrējušās**"
+          - "būs **apskrējušies**"
+          - "būs **apskrējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apskrienies**"
+      - id: first person plural
+        values:
+          - "apskriesimies, **apskrienamies**"
+      - id: second person plural
+        values:
+          - "**apskrienieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apskrienas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apskrienoties**"
+          - apskriešoties
+      - id: second person, singular and plural
+        values:
+          - "**apskrienoties**"
+          - apskriešoties
+      - id: third person, singular and plural
+        values:
+          - "**apskrienoties**"
+          - apskriešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apskrējies**"
+          - "esot **apskrējušies**"
+          - "esot **apskrējusies**"
+          - "esot **apskrējušās**"
+      - id: perfect future
+        values:
+          - "būšot **apskrējies**"
+          - "būšot **apskrējušies**"
+          - "būšot **apskrējusies**"
+          - "būšot **apskrējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apskrietos
+          - apskrietos
+          - apskrietos
+          - apskrietos
+      - id: past
+        values:
+          - "būtu **apskrējies**"
+          - "būtu **apskrējušies**"
+          - "būtu **apskrējusies**"
+          - "būtu **apskrējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapskrienas**"
+      - id: past
+        values:
+          - "bija **jāapskrienas**"
+      - id: future
+        values:
+          - "būs **jāapskrienas**"
+      - id: reported
+        values:
+          - "esot **jāapskrienas**"
+      - id: conditional
+        values:
+          - "būtu **jāapskrienas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apskrienošies**"
+          - "**apskrienošies**"
+          - "**apskrienošās**"
+          - "**apskrienošās**"
+      - id: partly declinable
+        values:
+          - apskriedamies
+          - apskriedamies
+          - apskriedamās
+          - apskriedamās
+      - id: indeclinable -ot
+        values:
+          - "**apskrienoties**"
+          - "**apskrienoties**"
+          - "**apskrienoties**"
+          - "**apskrienoties**"
+      - id: indeclinable -am
+        values:
+          - "**apskrienamies**"
+          - "**apskrienamies**"
+          - "**apskrienamies**"
+          - "**apskrienamies**"
+      - id: past active
+        values:
+          - "**apskrējies**"
+          - "**apskrējušies**"
+          - "**apskrējusies**"
+          - "**apskrējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

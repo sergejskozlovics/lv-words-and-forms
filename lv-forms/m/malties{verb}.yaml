@@ -1,0 +1,244 @@
+entry: malties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**maļos**"
+          - malos
+          - malšos
+      - id: second person singular
+        values:
+          - malies
+          - malies
+          - malsies
+      - id: third person singular
+        values:
+          - "**maļas**"
+          - malās
+          - malsies
+      - id: first person plural
+        values:
+          - "**maļamies**"
+          - malāmies
+          - malsimies
+      - id: second person plural
+        values:
+          - "**maļaties**"
+          - malāties
+          - "malsieties, malsities"
+      - id: third person plural
+        values:
+          - "**maļas**"
+          - malās
+          - malsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu malies
+          - esmu malusies
+          - biju malies
+          - biju malusies
+          - būšu malies
+          - būšu malusies
+      - id: second person singular
+        values:
+          - esi malies
+          - esi malusies
+          - biji malies
+          - biji malusies
+          - būsi malies
+          - būsi malusies
+      - id: third person singular
+        values:
+          - ir malies
+          - ir malusies
+          - bija malies
+          - bija malusies
+          - būs malies
+          - būs malusies
+      - id: first person plural
+        values:
+          - esam malušies
+          - esam malušās
+          - bijām malušies
+          - bijām malušās
+          - būsim malušies
+          - būsim malušās
+      - id: second person plural
+        values:
+          - esat malušies
+          - esat malušās
+          - bijāt malušies
+          - bijāt malušās
+          - "būsiet malušies, būsit malušies"
+          - "būsiet malušās, būsit malušās"
+      - id: third person plural
+        values:
+          - ir malušies
+          - ir malušās
+          - bija malušies
+          - bija malušās
+          - būs malušies
+          - būs malušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - malies
+      - id: first person plural
+        values:
+          - malsimies
+      - id: second person plural
+        values:
+          - malieties
+      - id: third person, singular and plural
+        values:
+          - "lai **maļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**maļoties**"
+          - malšoties
+      - id: second person, singular and plural
+        values:
+          - "**maļoties**"
+          - malšoties
+      - id: third person, singular and plural
+        values:
+          - "**maļoties**"
+          - malšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot malies
+          - esot malušies
+          - esot malusies
+          - esot malušās
+      - id: perfect future
+        values:
+          - būšot malies
+          - būšot malušies
+          - būšot malusies
+          - būšot malušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - maltos
+          - maltos
+          - maltos
+          - maltos
+      - id: past
+        values:
+          - būtu malies
+          - būtu malušies
+          - būtu malusies
+          - būtu malušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmaļas**"
+      - id: past
+        values:
+          - "bija **jāmaļas**"
+      - id: future
+        values:
+          - "būs **jāmaļas**"
+      - id: reported
+        values:
+          - "esot **jāmaļas**"
+      - id: conditional
+        values:
+          - "būtu **jāmaļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**maļošies**"
+          - "**maļošies**"
+          - "**maļošās**"
+          - "**maļošās**"
+      - id: partly declinable
+        values:
+          - maldamies
+          - maldamies
+          - maldamās
+          - maldamās
+      - id: indeclinable -ot
+        values:
+          - "**maļoties**"
+          - "**maļoties**"
+          - "**maļoties**"
+          - "**maļoties**"
+      - id: indeclinable -am
+        values:
+          - "**maļamies**"
+          - "**maļamies**"
+          - "**maļamies**"
+          - "**maļamies**"
+      - id: past active
+        values:
+          - malies
+          - malušies
+          - malusies
+          - malušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

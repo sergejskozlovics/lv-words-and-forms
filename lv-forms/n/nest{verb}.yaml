@@ -1,0 +1,244 @@
+entry: nest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nesu
+          - nesu
+          - nesīšu
+      - id: second person singular
+        values:
+          - nes
+          - nesi
+          - nesīsi
+      - id: third person singular
+        values:
+          - nes
+          - nesa
+          - nesīs
+      - id: first person plural
+        values:
+          - nesam
+          - nesām
+          - nesīsim
+      - id: second person plural
+        values:
+          - nesat
+          - nesāt
+          - "nesīsiet, nesīsit"
+      - id: third person plural
+        values:
+          - nes
+          - nesa
+          - nesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nesis
+          - esmu nesusi
+          - biju nesis
+          - biju nesusi
+          - būšu nesis
+          - būšu nesusi
+      - id: second person singular
+        values:
+          - esi nesis
+          - esi nesusi
+          - biji nesis
+          - biji nesusi
+          - būsi nesis
+          - būsi nesusi
+      - id: third person singular
+        values:
+          - ir nesis
+          - ir nesusi
+          - bija nesis
+          - bija nesusi
+          - būs nesis
+          - būs nesusi
+      - id: first person plural
+        values:
+          - esam nesuši
+          - esam nesušas
+          - bijām nesuši
+          - bijām nesušas
+          - būsim nesuši
+          - būsim nesušas
+      - id: second person plural
+        values:
+          - esat nesuši
+          - esat nesušas
+          - bijāt nesuši
+          - bijāt nesušas
+          - "būsiet nesuši, būsit nesuši"
+          - "būsiet nesušas, būsit nesušas"
+      - id: third person plural
+        values:
+          - ir nesuši
+          - ir nesušas
+          - bija nesuši
+          - bija nesušas
+          - būs nesuši
+          - būs nesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nes
+      - id: first person plural
+        values:
+          - nesīsim
+      - id: second person plural
+        values:
+          - nesiet
+      - id: third person, singular and plural
+        values:
+          - lai nes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nesot
+          - nesīšot
+      - id: second person, singular and plural
+        values:
+          - nesot
+          - nesīšot
+      - id: third person, singular and plural
+        values:
+          - nesot
+          - nesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nesis
+          - esot nesuši
+          - esot nesusi
+          - esot nesušas
+      - id: perfect future
+        values:
+          - būšot nesis
+          - būšot nesuši
+          - būšot nesusi
+          - būšot nesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nestu
+          - nestu
+          - nestu
+          - nestu
+      - id: past
+        values:
+          - būtu nesis
+          - būtu nesuši
+          - būtu nesusi
+          - būtu nesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānes
+      - id: past
+        values:
+          - bija jānes
+      - id: future
+        values:
+          - būs jānes
+      - id: reported
+        values:
+          - esot jānes
+      - id: conditional
+        values:
+          - būtu jānes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nesošs
+          - nesoši
+          - nesoša
+          - nesošas
+      - id: partly declinable
+        values:
+          - nesdams
+          - nesdami
+          - nesdama
+          - nesdamas
+      - id: indeclinable -ot
+        values:
+          - nesot
+          - nesot
+          - nesot
+          - nesot
+      - id: indeclinable -am
+        values:
+          - nesam
+          - nesam
+          - nesam
+          - nesam
+      - id: past active
+        values:
+          - nesis
+          - nesuši
+          - nesusi
+          - nesušas
+      - id: present passive
+        values:
+          - nesams
+          - nesami
+          - nesama
+          - nesamas
+      - id: past passive
+        values:
+          - nests
+          - nesti
+          - nesta
+          - nestas

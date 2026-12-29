@@ -1,0 +1,244 @@
+entry: izsteigties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izsteidzos**"
+          - "**izsteidzos**"
+          - izsteigšos
+      - id: second person singular
+        values:
+          - "**izsteidzies**"
+          - "**izsteidzies**"
+          - izsteigsies
+      - id: third person singular
+        values:
+          - "**izsteidzas**"
+          - "**izsteidzās**"
+          - izsteigsies
+      - id: first person plural
+        values:
+          - "**izsteidzamies**"
+          - "**izsteidzāmies**"
+          - izsteigsimies
+      - id: second person plural
+        values:
+          - "**izsteidzaties**"
+          - "**izsteidzāties**"
+          - "izsteigsieties, izsteigsities"
+      - id: third person plural
+        values:
+          - "**izsteidzas**"
+          - "**izsteidzās**"
+          - izsteigsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izsteidzies**"
+          - esmu izsteigusies
+          - "biju **izsteidzies**"
+          - biju izsteigusies
+          - "būšu **izsteidzies**"
+          - būšu izsteigusies
+      - id: second person singular
+        values:
+          - "esi **izsteidzies**"
+          - esi izsteigusies
+          - "biji **izsteidzies**"
+          - biji izsteigusies
+          - "būsi **izsteidzies**"
+          - būsi izsteigusies
+      - id: third person singular
+        values:
+          - "ir **izsteidzies**"
+          - ir izsteigusies
+          - "bija **izsteidzies**"
+          - bija izsteigusies
+          - "būs **izsteidzies**"
+          - būs izsteigusies
+      - id: first person plural
+        values:
+          - esam izsteigušies
+          - esam izsteigušās
+          - bijām izsteigušies
+          - bijām izsteigušās
+          - būsim izsteigušies
+          - būsim izsteigušās
+      - id: second person plural
+        values:
+          - esat izsteigušies
+          - esat izsteigušās
+          - bijāt izsteigušies
+          - bijāt izsteigušās
+          - "būsiet izsteigušies, būsit izsteigušies"
+          - "būsiet izsteigušās, būsit izsteigušās"
+      - id: third person plural
+        values:
+          - ir izsteigušies
+          - ir izsteigušās
+          - bija izsteigušies
+          - bija izsteigušās
+          - būs izsteigušies
+          - būs izsteigušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izsteidzies**"
+      - id: first person plural
+        values:
+          - "izsteigsimies, **izsteidzamies**"
+      - id: second person plural
+        values:
+          - "**izsteidzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izsteidzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izsteidzoties**"
+          - izsteigšoties
+      - id: second person, singular and plural
+        values:
+          - "**izsteidzoties**"
+          - izsteigšoties
+      - id: third person, singular and plural
+        values:
+          - "**izsteidzoties**"
+          - izsteigšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izsteidzies**"
+          - esot izsteigušies
+          - esot izsteigusies
+          - esot izsteigušās
+      - id: perfect future
+        values:
+          - "būšot **izsteidzies**"
+          - būšot izsteigušies
+          - būšot izsteigusies
+          - būšot izsteigušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izsteigtos
+          - izsteigtos
+          - izsteigtos
+          - izsteigtos
+      - id: past
+        values:
+          - "būtu **izsteidzies**"
+          - būtu izsteigušies
+          - būtu izsteigusies
+          - būtu izsteigušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizsteidzas**"
+      - id: past
+        values:
+          - "bija **jāizsteidzas**"
+      - id: future
+        values:
+          - "būs **jāizsteidzas**"
+      - id: reported
+        values:
+          - "esot **jāizsteidzas**"
+      - id: conditional
+        values:
+          - "būtu **jāizsteidzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izsteidzošies**"
+          - "**izsteidzošies**"
+          - "**izsteidzošās**"
+          - "**izsteidzošās**"
+      - id: partly declinable
+        values:
+          - izsteigdamies
+          - izsteigdamies
+          - izsteigdamās
+          - izsteigdamās
+      - id: indeclinable -ot
+        values:
+          - "**izsteidzoties**"
+          - "**izsteidzoties**"
+          - "**izsteidzoties**"
+          - "**izsteidzoties**"
+      - id: indeclinable -am
+        values:
+          - "**izsteidzamies**"
+          - "**izsteidzamies**"
+          - "**izsteidzamies**"
+          - "**izsteidzamies**"
+      - id: past active
+        values:
+          - "**izsteidzies**"
+          - izsteigušies
+          - izsteigusies
+          - izsteigušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

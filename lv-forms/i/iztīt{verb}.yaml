@@ -1,0 +1,244 @@
+entry: iztīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iztinu**"
+          - "**iztinu**"
+          - iztīšu
+      - id: second person singular
+        values:
+          - "**iztin**"
+          - "**iztini**"
+          - iztīsi
+      - id: third person singular
+        values:
+          - "**iztin**"
+          - "**iztina**"
+          - iztīs
+      - id: first person plural
+        values:
+          - "**iztinam**"
+          - "**iztinām**"
+          - iztīsim
+      - id: second person plural
+        values:
+          - "**iztinat**"
+          - "**iztināt**"
+          - "iztīsiet, iztīsit"
+      - id: third person plural
+        values:
+          - "**iztin**"
+          - "**iztina**"
+          - iztīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iztinis**"
+          - "esmu **iztinusi**"
+          - "biju **iztinis**"
+          - "biju **iztinusi**"
+          - "būšu **iztinis**"
+          - "būšu **iztinusi**"
+      - id: second person singular
+        values:
+          - "esi **iztinis**"
+          - "esi **iztinusi**"
+          - "biji **iztinis**"
+          - "biji **iztinusi**"
+          - "būsi **iztinis**"
+          - "būsi **iztinusi**"
+      - id: third person singular
+        values:
+          - "ir **iztinis**"
+          - "ir **iztinusi**"
+          - "bija **iztinis**"
+          - "bija **iztinusi**"
+          - "būs **iztinis**"
+          - "būs **iztinusi**"
+      - id: first person plural
+        values:
+          - "esam **iztinuši**"
+          - "esam **iztinušas**"
+          - "bijām **iztinuši**"
+          - "bijām **iztinušas**"
+          - "būsim **iztinuši**"
+          - "būsim **iztinušas**"
+      - id: second person plural
+        values:
+          - "esat **iztinuši**"
+          - "esat **iztinušas**"
+          - "bijāt **iztinuši**"
+          - "bijāt **iztinušas**"
+          - "būsiet **iztinuši**, būsit **iztinuši**"
+          - "būsiet **iztinušas**, būsit **iztinušas**"
+      - id: third person plural
+        values:
+          - "ir **iztinuši**"
+          - "ir **iztinušas**"
+          - "bija **iztinuši**"
+          - "bija **iztinušas**"
+          - "būs **iztinuši**"
+          - "būs **iztinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iztin**"
+      - id: first person plural
+        values:
+          - iztīsim
+      - id: second person plural
+        values:
+          - "**iztiniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iztin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iztinot**"
+          - iztīšot
+      - id: second person, singular and plural
+        values:
+          - "**iztinot**"
+          - iztīšot
+      - id: third person, singular and plural
+        values:
+          - "**iztinot**"
+          - iztīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iztinis**"
+          - "esot **iztinuši**"
+          - "esot **iztinusi**"
+          - "esot **iztinušas**"
+      - id: perfect future
+        values:
+          - "būšot **iztinis**"
+          - "būšot **iztinuši**"
+          - "būšot **iztinusi**"
+          - "būšot **iztinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iztītu
+          - iztītu
+          - iztītu
+          - iztītu
+      - id: past
+        values:
+          - "būtu **iztinis**"
+          - "būtu **iztinuši**"
+          - "būtu **iztinusi**"
+          - "būtu **iztinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiztin**"
+      - id: past
+        values:
+          - "bija **jāiztin**"
+      - id: future
+        values:
+          - "būs **jāiztin**"
+      - id: reported
+        values:
+          - "esot **jāiztin**"
+      - id: conditional
+        values:
+          - "būtu **jāiztin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iztinošs**"
+          - "**iztinoši**"
+          - "**iztinoša**"
+          - "**iztinošas**"
+      - id: partly declinable
+        values:
+          - iztīdams
+          - iztīdami
+          - iztīdama
+          - iztīdamas
+      - id: indeclinable -ot
+        values:
+          - "**iztinot**"
+          - "**iztinot**"
+          - "**iztinot**"
+          - "**iztinot**"
+      - id: indeclinable -am
+        values:
+          - "**iztinam**"
+          - "**iztinam**"
+          - "**iztinam**"
+          - "**iztinam**"
+      - id: past active
+        values:
+          - "**iztinis**"
+          - "**iztinuši**"
+          - "**iztinusi**"
+          - "**iztinušas**"
+      - id: present passive
+        values:
+          - "**iztinams**"
+          - "**iztinami**"
+          - "**iztinama**"
+          - "**iztinamas**"
+      - id: past passive
+        values:
+          - iztīts
+          - iztīti
+          - iztīta
+          - iztītas

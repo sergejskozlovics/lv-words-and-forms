@@ -1,0 +1,244 @@
+entry: pieliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieleju**"
+          - "**pielēju**"
+          - pieliešu
+      - id: second person singular
+        values:
+          - "**pielej**"
+          - "**pielēji**"
+          - pieliesi
+      - id: third person singular
+        values:
+          - "**pielej**"
+          - "**pielēja**"
+          - pielies
+      - id: first person plural
+        values:
+          - "**pielejam**"
+          - "**pielējām**"
+          - pieliesim
+      - id: second person plural
+        values:
+          - "**pielejat**"
+          - "**pielējāt**"
+          - "pieliesiet, pieliesit"
+      - id: third person plural
+        values:
+          - "**pielej**"
+          - "**pielēja**"
+          - pielies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pielējis**"
+          - "esmu **pielējusi**"
+          - "biju **pielējis**"
+          - "biju **pielējusi**"
+          - "būšu **pielējis**"
+          - "būšu **pielējusi**"
+      - id: second person singular
+        values:
+          - "esi **pielējis**"
+          - "esi **pielējusi**"
+          - "biji **pielējis**"
+          - "biji **pielējusi**"
+          - "būsi **pielējis**"
+          - "būsi **pielējusi**"
+      - id: third person singular
+        values:
+          - "ir **pielējis**"
+          - "ir **pielējusi**"
+          - "bija **pielējis**"
+          - "bija **pielējusi**"
+          - "būs **pielējis**"
+          - "būs **pielējusi**"
+      - id: first person plural
+        values:
+          - "esam **pielējuši**"
+          - "esam **pielējušas**"
+          - "bijām **pielējuši**"
+          - "bijām **pielējušas**"
+          - "būsim **pielējuši**"
+          - "būsim **pielējušas**"
+      - id: second person plural
+        values:
+          - "esat **pielējuši**"
+          - "esat **pielējušas**"
+          - "bijāt **pielējuši**"
+          - "bijāt **pielējušas**"
+          - "būsiet **pielējuši**, būsit **pielējuši**"
+          - "būsiet **pielējušas**, būsit **pielējušas**"
+      - id: third person plural
+        values:
+          - "ir **pielējuši**"
+          - "ir **pielējušas**"
+          - "bija **pielējuši**"
+          - "bija **pielējušas**"
+          - "būs **pielējuši**"
+          - "būs **pielējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pielej**"
+      - id: first person plural
+        values:
+          - "pieliesim, **pielejam**"
+      - id: second person plural
+        values:
+          - "**pielejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pielej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pielejot**"
+          - pieliešot
+      - id: second person, singular and plural
+        values:
+          - "**pielejot**"
+          - pieliešot
+      - id: third person, singular and plural
+        values:
+          - "**pielejot**"
+          - pieliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pielējis**"
+          - "esot **pielējuši**"
+          - "esot **pielējusi**"
+          - "esot **pielējušas**"
+      - id: perfect future
+        values:
+          - "būšot **pielējis**"
+          - "būšot **pielējuši**"
+          - "būšot **pielējusi**"
+          - "būšot **pielējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pielietu
+          - pielietu
+          - pielietu
+          - pielietu
+      - id: past
+        values:
+          - "būtu **pielējis**"
+          - "būtu **pielējuši**"
+          - "būtu **pielējusi**"
+          - "būtu **pielējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpielej**"
+      - id: past
+        values:
+          - "bija **jāpielej**"
+      - id: future
+        values:
+          - "būs **jāpielej**"
+      - id: reported
+        values:
+          - "esot **jāpielej**"
+      - id: conditional
+        values:
+          - "būtu **jāpielej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pielejošs**"
+          - "**pielejoši**"
+          - "**pielejoša**"
+          - "**pielejošas**"
+      - id: partly declinable
+        values:
+          - pieliedams
+          - pieliedami
+          - pieliedama
+          - pieliedamas
+      - id: indeclinable -ot
+        values:
+          - "**pielejot**"
+          - "**pielejot**"
+          - "**pielejot**"
+          - "**pielejot**"
+      - id: indeclinable -am
+        values:
+          - "**pielejam**"
+          - "**pielejam**"
+          - "**pielejam**"
+          - "**pielejam**"
+      - id: past active
+        values:
+          - "**pielējis**"
+          - "**pielējuši**"
+          - "**pielējusi**"
+          - "**pielējušas**"
+      - id: present passive
+        values:
+          - "**pielejams**"
+          - "**pielejami**"
+          - "**pielejama**"
+          - "**pielejamas**"
+      - id: past passive
+        values:
+          - pieliets
+          - pielieti
+          - pielieta
+          - pielietas

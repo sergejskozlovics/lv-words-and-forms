@@ -1,0 +1,244 @@
+entry: pasēdēt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pasēžu**, pasēdu"
+          - pasēdēju
+          - pasēdēšu
+      - id: second person singular
+        values:
+          - pasēdi
+          - pasēdēji
+          - pasēdēsi
+      - id: third person singular
+        values:
+          - "**pasēž**, pasēd"
+          - pasēdēja
+          - pasēdēs
+      - id: first person plural
+        values:
+          - "**pasēžam**, pasēdam"
+          - pasēdējām
+          - pasēdēsim
+      - id: second person plural
+        values:
+          - "**pasēžat**, pasēdat"
+          - pasēdējāt
+          - "pasēdēsiet, pasēdēsit"
+      - id: third person plural
+        values:
+          - "**pasēž**, pasēd"
+          - pasēdēja
+          - pasēdēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pasēdējis
+          - esmu pasēdējusi
+          - biju pasēdējis
+          - biju pasēdējusi
+          - būšu pasēdējis
+          - būšu pasēdējusi
+      - id: second person singular
+        values:
+          - esi pasēdējis
+          - esi pasēdējusi
+          - biji pasēdējis
+          - biji pasēdējusi
+          - būsi pasēdējis
+          - būsi pasēdējusi
+      - id: third person singular
+        values:
+          - ir pasēdējis
+          - ir pasēdējusi
+          - bija pasēdējis
+          - bija pasēdējusi
+          - būs pasēdējis
+          - būs pasēdējusi
+      - id: first person plural
+        values:
+          - esam pasēdējuši
+          - esam pasēdējušas
+          - bijām pasēdējuši
+          - bijām pasēdējušas
+          - būsim pasēdējuši
+          - būsim pasēdējušas
+      - id: second person plural
+        values:
+          - esat pasēdējuši
+          - esat pasēdējušas
+          - bijāt pasēdējuši
+          - bijāt pasēdējušas
+          - "būsiet pasēdējuši, būsit pasēdējuši"
+          - "būsiet pasēdējušas, būsit pasēdējušas"
+      - id: third person plural
+        values:
+          - ir pasēdējuši
+          - ir pasēdējušas
+          - bija pasēdējuši
+          - bija pasēdējušas
+          - būs pasēdējuši
+          - būs pasēdējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pasēdi
+      - id: first person plural
+        values:
+          - pasēdēsim
+      - id: second person plural
+        values:
+          - pasēdiet
+      - id: third person, singular and plural
+        values:
+          - "lai **pasēž**, lai pasēd"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pasēžot**, pasēdot"
+          - pasēdēšot
+      - id: second person, singular and plural
+        values:
+          - "**pasēžot**, pasēdot"
+          - pasēdēšot
+      - id: third person, singular and plural
+        values:
+          - "**pasēžot**, pasēdot"
+          - pasēdēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pasēdējis
+          - esot pasēdējuši
+          - esot pasēdējusi
+          - esot pasēdējušas
+      - id: perfect future
+        values:
+          - būšot pasēdējis
+          - būšot pasēdējuši
+          - būšot pasēdējusi
+          - būšot pasēdējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasēdētu
+          - pasēdētu
+          - pasēdētu
+          - pasēdētu
+      - id: past
+        values:
+          - būtu pasēdējis
+          - būtu pasēdējuši
+          - būtu pasēdējusi
+          - būtu pasēdējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpasēž**, jāpasēd"
+      - id: past
+        values:
+          - "bija **jāpasēž**, bija jāpasēd"
+      - id: future
+        values:
+          - "būs **jāpasēž**, būs jāpasēd"
+      - id: reported
+        values:
+          - "esot **jāpasēž**, esot jāpasēd"
+      - id: conditional
+        values:
+          - "būtu **jāpasēž**, būtu jāpasēd"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pasēžošs**, pasēdošs"
+          - "**pasēžoši**, pasēdoši"
+          - "**pasēžoša**, pasēdoša"
+          - "**pasēžošas**, pasēdošas"
+      - id: partly declinable
+        values:
+          - pasēdēdams
+          - pasēdēdami
+          - pasēdēdama
+          - pasēdēdamas
+      - id: indeclinable -ot
+        values:
+          - "**pasēžot**, pasēdot"
+          - "**pasēžot**, pasēdot"
+          - "**pasēžot**, pasēdot"
+          - "**pasēžot**, pasēdot"
+      - id: indeclinable -am
+        values:
+          - "**pasēžam**, pasēdam"
+          - "**pasēžam**, pasēdam"
+          - "**pasēžam**, pasēdam"
+          - "**pasēžam**, pasēdam"
+      - id: past active
+        values:
+          - pasēdējis
+          - pasēdējuši
+          - pasēdējusi
+          - pasēdējušas
+      - id: present passive
+        values:
+          - "**pasēžams**, pasēdams"
+          - "**pasēžami**, pasēdami"
+          - "**pasēžama**, pasēdama"
+          - "**pasēžamas**, pasēdamas"
+      - id: past passive
+        values:
+          - pasēdēts
+          - pasēdēti
+          - pasēdēta
+          - pasēdētas

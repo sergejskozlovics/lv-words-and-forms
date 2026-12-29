@@ -1,0 +1,244 @@
+entry: rausties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**raušos**"
+          - rausos
+          - rausīšos
+      - id: second person singular
+        values:
+          - rausies
+          - rausies
+          - rausīsies
+      - id: third person singular
+        values:
+          - "**raušas**"
+          - rausās
+          - rausīsies
+      - id: first person plural
+        values:
+          - "**raušamies**"
+          - rausāmies
+          - rausīsimies
+      - id: second person plural
+        values:
+          - "**raušaties**"
+          - rausāties
+          - "rausīsieties, rausīsities"
+      - id: third person plural
+        values:
+          - "**raušas**"
+          - rausās
+          - rausīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu rausies
+          - esmu raususies
+          - biju rausies
+          - biju raususies
+          - būšu rausies
+          - būšu raususies
+      - id: second person singular
+        values:
+          - esi rausies
+          - esi raususies
+          - biji rausies
+          - biji raususies
+          - būsi rausies
+          - būsi raususies
+      - id: third person singular
+        values:
+          - ir rausies
+          - ir raususies
+          - bija rausies
+          - bija raususies
+          - būs rausies
+          - būs raususies
+      - id: first person plural
+        values:
+          - esam rausušies
+          - esam rausušās
+          - bijām rausušies
+          - bijām rausušās
+          - būsim rausušies
+          - būsim rausušās
+      - id: second person plural
+        values:
+          - esat rausušies
+          - esat rausušās
+          - bijāt rausušies
+          - bijāt rausušās
+          - "būsiet rausušies, būsit rausušies"
+          - "būsiet rausušās, būsit rausušās"
+      - id: third person plural
+        values:
+          - ir rausušies
+          - ir rausušās
+          - bija rausušies
+          - bija rausušās
+          - būs rausušies
+          - būs rausušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - rausies
+      - id: first person plural
+        values:
+          - "rausīsimies, **raušamies**"
+      - id: second person plural
+        values:
+          - rausieties
+      - id: third person, singular and plural
+        values:
+          - "lai **raušas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**raušoties**"
+          - rausīšoties
+      - id: second person, singular and plural
+        values:
+          - "**raušoties**"
+          - rausīšoties
+      - id: third person, singular and plural
+        values:
+          - "**raušoties**"
+          - rausīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot rausies
+          - esot rausušies
+          - esot raususies
+          - esot rausušās
+      - id: perfect future
+        values:
+          - būšot rausies
+          - būšot rausušies
+          - būšot raususies
+          - būšot rausušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - raustos
+          - raustos
+          - raustos
+          - raustos
+      - id: past
+        values:
+          - būtu rausies
+          - būtu rausušies
+          - būtu raususies
+          - būtu rausušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāraušas**"
+      - id: past
+        values:
+          - "bija **jāraušas**"
+      - id: future
+        values:
+          - "būs **jāraušas**"
+      - id: reported
+        values:
+          - "esot **jāraušas**"
+      - id: conditional
+        values:
+          - "būtu **jāraušas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**raušošies**"
+          - "**raušošies**"
+          - "**raušošās**"
+          - "**raušošās**"
+      - id: partly declinable
+        values:
+          - "**rauzdamies**"
+          - "**rauzdamies**"
+          - "**rauzdamās**"
+          - "**rauzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**raušoties**"
+          - "**raušoties**"
+          - "**raušoties**"
+          - "**raušoties**"
+      - id: indeclinable -am
+        values:
+          - "**raušamies**"
+          - "**raušamies**"
+          - "**raušamies**"
+          - "**raušamies**"
+      - id: past active
+        values:
+          - rausies
+          - rausušies
+          - raususies
+          - rausušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

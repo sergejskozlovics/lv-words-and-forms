@@ -1,0 +1,244 @@
+entry: ost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ožu**"
+          - "**odu**"
+          - "**odīšu**"
+      - id: second person singular
+        values:
+          - "**od**"
+          - "**odi**"
+          - "**odīsi**"
+      - id: third person singular
+        values:
+          - "**ož**"
+          - "**oda**"
+          - "**odīs**"
+      - id: first person plural
+        values:
+          - "**ožam**"
+          - "**odām**"
+          - "**odīsim**"
+      - id: second person plural
+        values:
+          - "**ožat**"
+          - "**odāt**"
+          - "**odīsiet**, **odīsit**"
+      - id: third person plural
+        values:
+          - "**ož**"
+          - "**oda**"
+          - "**odīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **odis**"
+          - "esmu **odusi**"
+          - "biju **odis**"
+          - "biju **odusi**"
+          - "būšu **odis**"
+          - "būšu **odusi**"
+      - id: second person singular
+        values:
+          - "esi **odis**"
+          - "esi **odusi**"
+          - "biji **odis**"
+          - "biji **odusi**"
+          - "būsi **odis**"
+          - "būsi **odusi**"
+      - id: third person singular
+        values:
+          - "ir **odis**"
+          - "ir **odusi**"
+          - "bija **odis**"
+          - "bija **odusi**"
+          - "būs **odis**"
+          - "būs **odusi**"
+      - id: first person plural
+        values:
+          - "esam **oduši**"
+          - "esam **odušas**"
+          - "bijām **oduši**"
+          - "bijām **odušas**"
+          - "būsim **oduši**"
+          - "būsim **odušas**"
+      - id: second person plural
+        values:
+          - "esat **oduši**"
+          - "esat **odušas**"
+          - "bijāt **oduši**"
+          - "bijāt **odušas**"
+          - "būsiet **oduši**, būsit **oduši**"
+          - "būsiet **odušas**, būsit **odušas**"
+      - id: third person plural
+        values:
+          - "ir **oduši**"
+          - "ir **odušas**"
+          - "bija **oduši**"
+          - "bija **odušas**"
+          - "būs **oduši**"
+          - "būs **odušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**od**"
+      - id: first person plural
+        values:
+          - "**odīsim**"
+      - id: second person plural
+        values:
+          - "**odiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ožot**"
+          - "**odīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**ožot**"
+          - "**odīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**ožot**"
+          - "**odīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **odis**"
+          - "esot **oduši**"
+          - "esot **odusi**"
+          - "esot **odušas**"
+      - id: perfect future
+        values:
+          - "būšot **odis**"
+          - "būšot **oduši**"
+          - "būšot **odusi**"
+          - "būšot **odušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ostu
+          - ostu
+          - ostu
+          - ostu
+      - id: past
+        values:
+          - "būtu **odis**"
+          - "būtu **oduši**"
+          - "būtu **odusi**"
+          - "būtu **odušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāož**"
+      - id: past
+        values:
+          - "bija **jāož**"
+      - id: future
+        values:
+          - "būs **jāož**"
+      - id: reported
+        values:
+          - "esot **jāož**"
+      - id: conditional
+        values:
+          - "būtu **jāož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ožošs**"
+          - "**ožoši**"
+          - "**ožoša**"
+          - "**ožošas**"
+      - id: partly declinable
+        values:
+          - "**ozdams**"
+          - "**ozdami**"
+          - "**ozdama**"
+          - "**ozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**ožot**"
+          - "**ožot**"
+          - "**ožot**"
+          - "**ožot**"
+      - id: indeclinable -am
+        values:
+          - "**ožam**"
+          - "**ožam**"
+          - "**ožam**"
+          - "**ožam**"
+      - id: past active
+        values:
+          - "**odis**"
+          - "**oduši**"
+          - "**odusi**"
+          - "**odušas**"
+      - id: present passive
+        values:
+          - "**ožams**"
+          - "**ožami**"
+          - "**ožama**"
+          - "**ožamas**"
+      - id: past passive
+        values:
+          - osts
+          - osti
+          - osta
+          - ostas

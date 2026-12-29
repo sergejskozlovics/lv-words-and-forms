@@ -1,0 +1,244 @@
+entry: iespert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iesperu
+          - "**iespēru**"
+          - iesperšu
+      - id: second person singular
+        values:
+          - iesper
+          - "**iespēri**"
+          - iespersi
+      - id: third person singular
+        values:
+          - iesper
+          - "**iespēra**"
+          - iespers
+      - id: first person plural
+        values:
+          - iesperam
+          - "**iespērām**"
+          - iespersim
+      - id: second person plural
+        values:
+          - iesperat
+          - "**iespērāt**"
+          - "iespersiet, iespersit"
+      - id: third person plural
+        values:
+          - iesper
+          - "**iespēra**"
+          - iespers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iespēris**"
+          - "esmu **iespērusi**"
+          - "biju **iespēris**"
+          - "biju **iespērusi**"
+          - "būšu **iespēris**"
+          - "būšu **iespērusi**"
+      - id: second person singular
+        values:
+          - "esi **iespēris**"
+          - "esi **iespērusi**"
+          - "biji **iespēris**"
+          - "biji **iespērusi**"
+          - "būsi **iespēris**"
+          - "būsi **iespērusi**"
+      - id: third person singular
+        values:
+          - "ir **iespēris**"
+          - "ir **iespērusi**"
+          - "bija **iespēris**"
+          - "bija **iespērusi**"
+          - "būs **iespēris**"
+          - "būs **iespērusi**"
+      - id: first person plural
+        values:
+          - "esam **iespēruši**"
+          - "esam **iespērušas**"
+          - "bijām **iespēruši**"
+          - "bijām **iespērušas**"
+          - "būsim **iespēruši**"
+          - "būsim **iespērušas**"
+      - id: second person plural
+        values:
+          - "esat **iespēruši**"
+          - "esat **iespērušas**"
+          - "bijāt **iespēruši**"
+          - "bijāt **iespērušas**"
+          - "būsiet **iespēruši**, būsit **iespēruši**"
+          - "būsiet **iespērušas**, būsit **iespērušas**"
+      - id: third person plural
+        values:
+          - "ir **iespēruši**"
+          - "ir **iespērušas**"
+          - "bija **iespēruši**"
+          - "bija **iespērušas**"
+          - "būs **iespēruši**"
+          - "būs **iespērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iesper
+      - id: first person plural
+        values:
+          - iespersim
+      - id: second person plural
+        values:
+          - iesperiet
+      - id: third person, singular and plural
+        values:
+          - lai iesper
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iesperot
+          - iesperšot
+      - id: second person, singular and plural
+        values:
+          - iesperot
+          - iesperšot
+      - id: third person, singular and plural
+        values:
+          - iesperot
+          - iesperšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iespēris**"
+          - "esot **iespēruši**"
+          - "esot **iespērusi**"
+          - "esot **iespērušas**"
+      - id: perfect future
+        values:
+          - "būšot **iespēris**"
+          - "būšot **iespēruši**"
+          - "būšot **iespērusi**"
+          - "būšot **iespērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iespertu
+          - iespertu
+          - iespertu
+          - iespertu
+      - id: past
+        values:
+          - "būtu **iespēris**"
+          - "būtu **iespēruši**"
+          - "būtu **iespērusi**"
+          - "būtu **iespērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiesper
+      - id: past
+        values:
+          - bija jāiesper
+      - id: future
+        values:
+          - būs jāiesper
+      - id: reported
+        values:
+          - esot jāiesper
+      - id: conditional
+        values:
+          - būtu jāiesper
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iesperošs
+          - iesperoši
+          - iesperoša
+          - iesperošas
+      - id: partly declinable
+        values:
+          - iesperdams
+          - iesperdami
+          - iesperdama
+          - iesperdamas
+      - id: indeclinable -ot
+        values:
+          - iesperot
+          - iesperot
+          - iesperot
+          - iesperot
+      - id: indeclinable -am
+        values:
+          - iesperam
+          - iesperam
+          - iesperam
+          - iesperam
+      - id: past active
+        values:
+          - "**iespēris**"
+          - "**iespēruši**"
+          - "**iespērusi**"
+          - "**iespērušas**"
+      - id: present passive
+        values:
+          - iesperams
+          - iesperami
+          - iesperama
+          - iesperamas
+      - id: past passive
+        values:
+          - iesperts
+          - iesperti
+          - iesperta
+          - iespertas

@@ -1,0 +1,244 @@
+entry: paciesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paciešos**"
+          - "**pacietos**"
+          - "**pacietīšos**"
+      - id: second person singular
+        values:
+          - "**pacieties**"
+          - "**pacieties**"
+          - "**pacietīsies**"
+      - id: third person singular
+        values:
+          - "**paciešas**"
+          - "**pacietās**"
+          - "**pacietīsies**"
+      - id: first person plural
+        values:
+          - "**paciešamies**"
+          - "**pacietāmies**"
+          - "**pacietīsimies**"
+      - id: second person plural
+        values:
+          - "**paciešaties**"
+          - "**pacietāties**"
+          - "**pacietīsieties**, **pacietīsities**"
+      - id: third person plural
+        values:
+          - "**paciešas**"
+          - "**pacietās**"
+          - "**pacietīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pacieties**"
+          - "esmu **pacietusies**"
+          - "biju **pacieties**"
+          - "biju **pacietusies**"
+          - "būšu **pacieties**"
+          - "būšu **pacietusies**"
+      - id: second person singular
+        values:
+          - "esi **pacieties**"
+          - "esi **pacietusies**"
+          - "biji **pacieties**"
+          - "biji **pacietusies**"
+          - "būsi **pacieties**"
+          - "būsi **pacietusies**"
+      - id: third person singular
+        values:
+          - "ir **pacieties**"
+          - "ir **pacietusies**"
+          - "bija **pacieties**"
+          - "bija **pacietusies**"
+          - "būs **pacieties**"
+          - "būs **pacietusies**"
+      - id: first person plural
+        values:
+          - "esam **pacietušies**"
+          - "esam **pacietušās**"
+          - "bijām **pacietušies**"
+          - "bijām **pacietušās**"
+          - "būsim **pacietušies**"
+          - "būsim **pacietušās**"
+      - id: second person plural
+        values:
+          - "esat **pacietušies**"
+          - "esat **pacietušās**"
+          - "bijāt **pacietušies**"
+          - "bijāt **pacietušās**"
+          - "būsiet **pacietušies**, būsit **pacietušies**"
+          - "būsiet **pacietušās**, būsit **pacietušās**"
+      - id: third person plural
+        values:
+          - "ir **pacietušies**"
+          - "ir **pacietušās**"
+          - "bija **pacietušies**"
+          - "bija **pacietušās**"
+          - "būs **pacietušies**"
+          - "būs **pacietušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pacieties**"
+      - id: first person plural
+        values:
+          - "**pacietīsimies**, **paciešamies**"
+      - id: second person plural
+        values:
+          - "**pacietieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paciešas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paciešoties**"
+          - "**pacietīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**paciešoties**"
+          - "**pacietīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**paciešoties**"
+          - "**pacietīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pacieties**"
+          - "esot **pacietušies**"
+          - "esot **pacietusies**"
+          - "esot **pacietušās**"
+      - id: perfect future
+        values:
+          - "būšot **pacieties**"
+          - "būšot **pacietušies**"
+          - "būšot **pacietusies**"
+          - "būšot **pacietušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paciestos
+          - paciestos
+          - paciestos
+          - paciestos
+      - id: past
+        values:
+          - "būtu **pacieties**"
+          - "būtu **pacietušies**"
+          - "būtu **pacietusies**"
+          - "būtu **pacietušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaciešas**"
+      - id: past
+        values:
+          - "bija **jāpaciešas**"
+      - id: future
+        values:
+          - "būs **jāpaciešas**"
+      - id: reported
+        values:
+          - "esot **jāpaciešas**"
+      - id: conditional
+        values:
+          - "būtu **jāpaciešas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paciešošies**"
+          - "**paciešošies**"
+          - "**paciešošās**"
+          - "**paciešošās**"
+      - id: partly declinable
+        values:
+          - "**paciezdamies**"
+          - "**paciezdamies**"
+          - "**paciezdamās**"
+          - "**paciezdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**paciešoties**"
+          - "**paciešoties**"
+          - "**paciešoties**"
+          - "**paciešoties**"
+      - id: indeclinable -am
+        values:
+          - "**paciešamies**"
+          - "**paciešamies**"
+          - "**paciešamies**"
+          - "**paciešamies**"
+      - id: past active
+        values:
+          - "**pacieties**"
+          - "**pacietušies**"
+          - "**pacietusies**"
+          - "**pacietušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: klust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - klustu
+          - klusu
+          - klusīšu
+      - id: second person singular
+        values:
+          - klusti
+          - klusi
+          - klusīsi
+      - id: third person singular
+        values:
+          - klust
+          - klusa
+          - klusīs
+      - id: first person plural
+        values:
+          - klustam
+          - klusām
+          - klusīsim
+      - id: second person plural
+        values:
+          - klustat
+          - klusāt
+          - "klusīsiet, klusīsit"
+      - id: third person plural
+        values:
+          - klust
+          - klusa
+          - klusīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu klusis
+          - esmu klususi
+          - biju klusis
+          - biju klususi
+          - būšu klusis
+          - būšu klususi
+      - id: second person singular
+        values:
+          - esi klusis
+          - esi klususi
+          - biji klusis
+          - biji klususi
+          - būsi klusis
+          - būsi klususi
+      - id: third person singular
+        values:
+          - ir klusis
+          - ir klususi
+          - bija klusis
+          - bija klususi
+          - būs klusis
+          - būs klususi
+      - id: first person plural
+        values:
+          - esam klusuši
+          - esam klusušas
+          - bijām klusuši
+          - bijām klusušas
+          - būsim klusuši
+          - būsim klusušas
+      - id: second person plural
+        values:
+          - esat klusuši
+          - esat klusušas
+          - bijāt klusuši
+          - bijāt klusušas
+          - "būsiet klusuši, būsit klusuši"
+          - "būsiet klusušas, būsit klusušas"
+      - id: third person plural
+        values:
+          - ir klusuši
+          - ir klusušas
+          - bija klusuši
+          - bija klusušas
+          - būs klusuši
+          - būs klusušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - klusti
+      - id: first person plural
+        values:
+          - klusīsim
+      - id: second person plural
+        values:
+          - klustiet
+      - id: third person, singular and plural
+        values:
+          - lai klust
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - klustot
+          - klusīšot
+      - id: second person, singular and plural
+        values:
+          - klustot
+          - klusīšot
+      - id: third person, singular and plural
+        values:
+          - klustot
+          - klusīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot klusis
+          - esot klusuši
+          - esot klususi
+          - esot klusušas
+      - id: perfect future
+        values:
+          - būšot klusis
+          - būšot klusuši
+          - būšot klususi
+          - būšot klusušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - klustu
+          - klustu
+          - klustu
+          - klustu
+      - id: past
+        values:
+          - būtu klusis
+          - būtu klusuši
+          - būtu klususi
+          - būtu klusušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāklust
+      - id: past
+        values:
+          - bija jāklust
+      - id: future
+        values:
+          - būs jāklust
+      - id: reported
+        values:
+          - esot jāklust
+      - id: conditional
+        values:
+          - būtu jāklust
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - klustošs
+          - klustoši
+          - klustoša
+          - klustošas
+      - id: partly declinable
+        values:
+          - klusdams
+          - klusdami
+          - klusdama
+          - klusdamas
+      - id: indeclinable -ot
+        values:
+          - klustot
+          - klustot
+          - klustot
+          - klustot
+      - id: indeclinable -am
+        values:
+          - klustam
+          - klustam
+          - klustam
+          - klustam
+      - id: past active
+        values:
+          - klusis
+          - klusuši
+          - klususi
+          - klusušas
+      - id: present passive
+        values:
+          - klustams
+          - klustami
+          - klustama
+          - klustamas
+      - id: past passive
+        values:
+          - klusts
+          - klusti
+          - klusta
+          - klustas

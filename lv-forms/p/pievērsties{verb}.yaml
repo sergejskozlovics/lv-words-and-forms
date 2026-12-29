@@ -1,0 +1,244 @@
+entry: pievērsties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pievēršos**"
+          - pievērsos
+          - pievērsīšos
+      - id: second person singular
+        values:
+          - pievērsies
+          - pievērsies
+          - pievērsīsies
+      - id: third person singular
+        values:
+          - "**pievēršas**"
+          - pievērsās
+          - pievērsīsies
+      - id: first person plural
+        values:
+          - "**pievēršamies**"
+          - pievērsāmies
+          - pievērsīsimies
+      - id: second person plural
+        values:
+          - "**pievēršaties**"
+          - pievērsāties
+          - "pievērsīsieties, pievērsīsities"
+      - id: third person plural
+        values:
+          - "**pievēršas**"
+          - pievērsās
+          - pievērsīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pievērsies
+          - esmu pievērsusies
+          - biju pievērsies
+          - biju pievērsusies
+          - būšu pievērsies
+          - būšu pievērsusies
+      - id: second person singular
+        values:
+          - esi pievērsies
+          - esi pievērsusies
+          - biji pievērsies
+          - biji pievērsusies
+          - būsi pievērsies
+          - būsi pievērsusies
+      - id: third person singular
+        values:
+          - ir pievērsies
+          - ir pievērsusies
+          - bija pievērsies
+          - bija pievērsusies
+          - būs pievērsies
+          - būs pievērsusies
+      - id: first person plural
+        values:
+          - esam pievērsušies
+          - esam pievērsušās
+          - bijām pievērsušies
+          - bijām pievērsušās
+          - būsim pievērsušies
+          - būsim pievērsušās
+      - id: second person plural
+        values:
+          - esat pievērsušies
+          - esat pievērsušās
+          - bijāt pievērsušies
+          - bijāt pievērsušās
+          - "būsiet pievērsušies, būsit pievērsušies"
+          - "būsiet pievērsušās, būsit pievērsušās"
+      - id: third person plural
+        values:
+          - ir pievērsušies
+          - ir pievērsušās
+          - bija pievērsušies
+          - bija pievērsušās
+          - būs pievērsušies
+          - būs pievērsušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pievērsies
+      - id: first person plural
+        values:
+          - "pievērsīsimies, **pievēršamies**"
+      - id: second person plural
+        values:
+          - pievērsieties
+      - id: third person, singular and plural
+        values:
+          - "lai **pievēršas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pievēršoties**"
+          - pievērsīšoties
+      - id: second person, singular and plural
+        values:
+          - "**pievēršoties**"
+          - pievērsīšoties
+      - id: third person, singular and plural
+        values:
+          - "**pievēršoties**"
+          - pievērsīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pievērsies
+          - esot pievērsušies
+          - esot pievērsusies
+          - esot pievērsušās
+      - id: perfect future
+        values:
+          - būšot pievērsies
+          - būšot pievērsušies
+          - būšot pievērsusies
+          - būšot pievērsušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pievērstos
+          - pievērstos
+          - pievērstos
+          - pievērstos
+      - id: past
+        values:
+          - būtu pievērsies
+          - būtu pievērsušies
+          - būtu pievērsusies
+          - būtu pievērsušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpievēršas**"
+      - id: past
+        values:
+          - "bija **jāpievēršas**"
+      - id: future
+        values:
+          - "būs **jāpievēršas**"
+      - id: reported
+        values:
+          - "esot **jāpievēršas**"
+      - id: conditional
+        values:
+          - "būtu **jāpievēršas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pievēršošies**"
+          - "**pievēršošies**"
+          - "**pievēršošās**"
+          - "**pievēršošās**"
+      - id: partly declinable
+        values:
+          - "**pievērzdamies**"
+          - "**pievērzdamies**"
+          - "**pievērzdamās**"
+          - "**pievērzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**pievēršoties**"
+          - "**pievēršoties**"
+          - "**pievēršoties**"
+          - "**pievēršoties**"
+      - id: indeclinable -am
+        values:
+          - "**pievēršamies**"
+          - "**pievēršamies**"
+          - "**pievēršamies**"
+          - "**pievēršamies**"
+      - id: past active
+        values:
+          - pievērsies
+          - pievērsušies
+          - pievērsusies
+          - pievērsušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

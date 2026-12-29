@@ -1,0 +1,244 @@
+entry: piestumt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piestumju
+          - "**piestūmu**"
+          - piestumšu
+      - id: second person singular
+        values:
+          - piestum
+          - "**piestūmi**"
+          - piestumsi
+      - id: third person singular
+        values:
+          - piestumj
+          - "**piestūma**"
+          - piestums
+      - id: first person plural
+        values:
+          - piestumjam
+          - "**piestūmām**"
+          - piestumsim
+      - id: second person plural
+        values:
+          - piestumjat
+          - "**piestūmāt**"
+          - "piestumsiet, piestumsit"
+      - id: third person plural
+        values:
+          - piestumj
+          - "**piestūma**"
+          - piestums
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piestūmis**"
+          - "esmu **piestūmusi**"
+          - "biju **piestūmis**"
+          - "biju **piestūmusi**"
+          - "būšu **piestūmis**"
+          - "būšu **piestūmusi**"
+      - id: second person singular
+        values:
+          - "esi **piestūmis**"
+          - "esi **piestūmusi**"
+          - "biji **piestūmis**"
+          - "biji **piestūmusi**"
+          - "būsi **piestūmis**"
+          - "būsi **piestūmusi**"
+      - id: third person singular
+        values:
+          - "ir **piestūmis**"
+          - "ir **piestūmusi**"
+          - "bija **piestūmis**"
+          - "bija **piestūmusi**"
+          - "būs **piestūmis**"
+          - "būs **piestūmusi**"
+      - id: first person plural
+        values:
+          - "esam **piestūmuši**"
+          - "esam **piestūmušas**"
+          - "bijām **piestūmuši**"
+          - "bijām **piestūmušas**"
+          - "būsim **piestūmuši**"
+          - "būsim **piestūmušas**"
+      - id: second person plural
+        values:
+          - "esat **piestūmuši**"
+          - "esat **piestūmušas**"
+          - "bijāt **piestūmuši**"
+          - "bijāt **piestūmušas**"
+          - "būsiet **piestūmuši**, būsit **piestūmuši**"
+          - "būsiet **piestūmušas**, būsit **piestūmušas**"
+      - id: third person plural
+        values:
+          - "ir **piestūmuši**"
+          - "ir **piestūmušas**"
+          - "bija **piestūmuši**"
+          - "bija **piestūmušas**"
+          - "būs **piestūmuši**"
+          - "būs **piestūmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piestum
+      - id: first person plural
+        values:
+          - "piestumsim, piestumjam"
+      - id: second person plural
+        values:
+          - piestumiet
+      - id: third person, singular and plural
+        values:
+          - lai piestumj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piestumjot
+          - piestumšot
+      - id: second person, singular and plural
+        values:
+          - piestumjot
+          - piestumšot
+      - id: third person, singular and plural
+        values:
+          - piestumjot
+          - piestumšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piestūmis**"
+          - "esot **piestūmuši**"
+          - "esot **piestūmusi**"
+          - "esot **piestūmušas**"
+      - id: perfect future
+        values:
+          - "būšot **piestūmis**"
+          - "būšot **piestūmuši**"
+          - "būšot **piestūmusi**"
+          - "būšot **piestūmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piestumtu
+          - piestumtu
+          - piestumtu
+          - piestumtu
+      - id: past
+        values:
+          - "būtu **piestūmis**"
+          - "būtu **piestūmuši**"
+          - "būtu **piestūmusi**"
+          - "būtu **piestūmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiestumj
+      - id: past
+        values:
+          - bija jāpiestumj
+      - id: future
+        values:
+          - būs jāpiestumj
+      - id: reported
+        values:
+          - esot jāpiestumj
+      - id: conditional
+        values:
+          - būtu jāpiestumj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piestumjošs
+          - piestumjoši
+          - piestumjoša
+          - piestumjošas
+      - id: partly declinable
+        values:
+          - piestumdams
+          - piestumdami
+          - piestumdama
+          - piestumdamas
+      - id: indeclinable -ot
+        values:
+          - piestumjot
+          - piestumjot
+          - piestumjot
+          - piestumjot
+      - id: indeclinable -am
+        values:
+          - piestumjam
+          - piestumjam
+          - piestumjam
+          - piestumjam
+      - id: past active
+        values:
+          - "**piestūmis**"
+          - "**piestūmuši**"
+          - "**piestūmusi**"
+          - "**piestūmušas**"
+      - id: present passive
+        values:
+          - piestumjams
+          - piestumjami
+          - piestumjama
+          - piestumjamas
+      - id: past passive
+        values:
+          - piestumts
+          - piestumti
+          - piestumta
+          - piestumtas

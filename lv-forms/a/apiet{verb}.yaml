@@ -1,0 +1,244 @@
+entry: apiet
+part-of-speech: verb
+conjugation: irregular
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apeju**"
+          - "**apgāju**"
+          - "**apiešu**"
+      - id: second person singular
+        values:
+          - "**apej**"
+          - "**apgāji**"
+          - "**apiesi**"
+      - id: third person singular
+        values:
+          - "**apiet**"
+          - "**apgāja**"
+          - "**apies**"
+      - id: first person plural
+        values:
+          - "**apejam**"
+          - "**apgājām**"
+          - "**apiesim**"
+      - id: second person plural
+        values:
+          - "**apejat**"
+          - "**apgājāt**"
+          - "**apiesiet**, **apiesit**"
+      - id: third person plural
+        values:
+          - "**apiet**"
+          - "**apgāja**"
+          - "**apies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apgājis**"
+          - "esmu **apgājusi**"
+          - "biju **apgājis**"
+          - "biju **apgājusi**"
+          - "būšu **apgājis**"
+          - "būšu **apgājusi**"
+      - id: second person singular
+        values:
+          - "esi **apgājis**"
+          - "esi **apgājusi**"
+          - "biji **apgājis**"
+          - "biji **apgājusi**"
+          - "būsi **apgājis**"
+          - "būsi **apgājusi**"
+      - id: third person singular
+        values:
+          - "ir **apgājis**"
+          - "ir **apgājusi**"
+          - "bija **apgājis**"
+          - "bija **apgājusi**"
+          - "būs **apgājis**"
+          - "būs **apgājusi**"
+      - id: first person plural
+        values:
+          - "esam **apgājuši**"
+          - "esam **apgājušas**"
+          - "bijām **apgājuši**"
+          - "bijām **apgājušas**"
+          - "būsim **apgājuši**"
+          - "būsim **apgājušas**"
+      - id: second person plural
+        values:
+          - "esat **apgājuši**"
+          - "esat **apgājušas**"
+          - "bijāt **apgājuši**"
+          - "bijāt **apgājušas**"
+          - "būsiet **apgājuši**, būsit **apgājuši**"
+          - "būsiet **apgājušas**, būsit **apgājušas**"
+      - id: third person plural
+        values:
+          - "ir **apgājuši**"
+          - "ir **apgājušas**"
+          - "bija **apgājuši**"
+          - "bija **apgājušas**"
+          - "būs **apgājuši**"
+          - "būs **apgājušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apej**"
+      - id: first person plural
+        values:
+          - "**apiesim**"
+      - id: second person plural
+        values:
+          - "**apejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apiet**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apejot**"
+          - "**apiešot**"
+      - id: second person, singular and plural
+        values:
+          - "**apejot**"
+          - "**apiešot**"
+      - id: third person, singular and plural
+        values:
+          - "**apejot**"
+          - "**apiešot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apgājis**"
+          - "esot **apgājuši**"
+          - "esot **apgājusi**"
+          - "esot **apgājušas**"
+      - id: perfect future
+        values:
+          - "būšot **apgājis**"
+          - "būšot **apgājuši**"
+          - "būšot **apgājusi**"
+          - "būšot **apgājušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**apietu**"
+          - "**apietu**"
+          - "**apietu**"
+          - "**apietu**"
+      - id: past
+        values:
+          - "būtu **apgājis**"
+          - "būtu **apgājuši**"
+          - "būtu **apgājusi**"
+          - "būtu **apgājušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapiet**"
+      - id: past
+        values:
+          - "bija **jāapiet**"
+      - id: future
+        values:
+          - "būs **jāapiet**"
+      - id: reported
+        values:
+          - "esot **jāapiet**"
+      - id: conditional
+        values:
+          - "būtu **jāapiet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apejošs**"
+          - "**apejoši**"
+          - "**apejoša**"
+          - "**apejošas**"
+      - id: partly declinable
+        values:
+          - "**apiedams**"
+          - "**apiedami**"
+          - "**apiedama**"
+          - "**apiedamas**"
+      - id: indeclinable -ot
+        values:
+          - "**apejot**"
+          - "**apejot**"
+          - "**apejot**"
+          - "**apejot**"
+      - id: indeclinable -am
+        values:
+          - "**apejam**"
+          - "**apejam**"
+          - "**apejam**"
+          - "**apejam**"
+      - id: past active
+        values:
+          - "**apgājis**"
+          - "**apgājuši**"
+          - "**apgājusi**"
+          - "**apgājušas**"
+      - id: present passive
+        values:
+          - "**apejams**"
+          - "**apejami**"
+          - "**apejama**"
+          - "**apejamas**"
+      - id: past passive
+        values:
+          - "**apiets**"
+          - "**apieti**"
+          - "**apieta**"
+          - "**apietas**"

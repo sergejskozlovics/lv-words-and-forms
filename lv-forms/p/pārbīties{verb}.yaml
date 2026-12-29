@@ -1,0 +1,244 @@
+entry: pārbīties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pārbīstos
+          - "**pārbijos**"
+          - pārbīšos
+      - id: second person singular
+        values:
+          - pārbīsties
+          - "**pārbijies**"
+          - pārbīsies
+      - id: third person singular
+        values:
+          - pārbīstas
+          - "**pārbijās**"
+          - pārbīsies
+      - id: first person plural
+        values:
+          - pārbīstamies
+          - "**pārbijāmies**"
+          - pārbīsimies
+      - id: second person plural
+        values:
+          - pārbīstaties
+          - "**pārbijāties**"
+          - "pārbīsieties, pārbīsities"
+      - id: third person plural
+        values:
+          - pārbīstas
+          - "**pārbijās**"
+          - pārbīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārbijies**"
+          - "esmu **pārbijusies**"
+          - "biju **pārbijies**"
+          - "biju **pārbijusies**"
+          - "būšu **pārbijies**"
+          - "būšu **pārbijusies**"
+      - id: second person singular
+        values:
+          - "esi **pārbijies**"
+          - "esi **pārbijusies**"
+          - "biji **pārbijies**"
+          - "biji **pārbijusies**"
+          - "būsi **pārbijies**"
+          - "būsi **pārbijusies**"
+      - id: third person singular
+        values:
+          - "ir **pārbijies**"
+          - "ir **pārbijusies**"
+          - "bija **pārbijies**"
+          - "bija **pārbijusies**"
+          - "būs **pārbijies**"
+          - "būs **pārbijusies**"
+      - id: first person plural
+        values:
+          - "esam **pārbijušies**"
+          - "esam **pārbijušās**"
+          - "bijām **pārbijušies**"
+          - "bijām **pārbijušās**"
+          - "būsim **pārbijušies**"
+          - "būsim **pārbijušās**"
+      - id: second person plural
+        values:
+          - "esat **pārbijušies**"
+          - "esat **pārbijušās**"
+          - "bijāt **pārbijušies**"
+          - "bijāt **pārbijušās**"
+          - "būsiet **pārbijušies**, būsit **pārbijušies**"
+          - "būsiet **pārbijušās**, būsit **pārbijušās**"
+      - id: third person plural
+        values:
+          - "ir **pārbijušies**"
+          - "ir **pārbijušās**"
+          - "bija **pārbijušies**"
+          - "bija **pārbijušās**"
+          - "būs **pārbijušies**"
+          - "būs **pārbijušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pārbīsties
+      - id: first person plural
+        values:
+          - "pārbīsimies, pārbīstamies"
+      - id: second person plural
+        values:
+          - pārbīstieties
+      - id: third person, singular and plural
+        values:
+          - lai pārbīstas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pārbīstoties
+          - pārbīšoties
+      - id: second person, singular and plural
+        values:
+          - pārbīstoties
+          - pārbīšoties
+      - id: third person, singular and plural
+        values:
+          - pārbīstoties
+          - pārbīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārbijies**"
+          - "esot **pārbijušies**"
+          - "esot **pārbijusies**"
+          - "esot **pārbijušās**"
+      - id: perfect future
+        values:
+          - "būšot **pārbijies**"
+          - "būšot **pārbijušies**"
+          - "būšot **pārbijusies**"
+          - "būšot **pārbijušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārbītos
+          - pārbītos
+          - pārbītos
+          - pārbītos
+      - id: past
+        values:
+          - "būtu **pārbijies**"
+          - "būtu **pārbijušies**"
+          - "būtu **pārbijusies**"
+          - "būtu **pārbijušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpārbīstas
+      - id: past
+        values:
+          - bija jāpārbīstas
+      - id: future
+        values:
+          - būs jāpārbīstas
+      - id: reported
+        values:
+          - esot jāpārbīstas
+      - id: conditional
+        values:
+          - būtu jāpārbīstas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pārbīstošies
+          - pārbīstošies
+          - pārbīstošās
+          - pārbīstošās
+      - id: partly declinable
+        values:
+          - pārbīdamies
+          - pārbīdamies
+          - pārbīdamās
+          - pārbīdamās
+      - id: indeclinable -ot
+        values:
+          - pārbīstoties
+          - pārbīstoties
+          - pārbīstoties
+          - pārbīstoties
+      - id: indeclinable -am
+        values:
+          - pārbīstamies
+          - pārbīstamies
+          - pārbīstamies
+          - pārbīstamies
+      - id: past active
+        values:
+          - "**pārbijies**"
+          - "**pārbijušies**"
+          - "**pārbijusies**"
+          - "**pārbijušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: apvelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apveļu**"
+          - "**apvēlu**"
+          - apvelšu
+      - id: second person singular
+        values:
+          - apvel
+          - "**apvēli**"
+          - apvelsi
+      - id: third person singular
+        values:
+          - "**apveļ**"
+          - "**apvēla**"
+          - apvels
+      - id: first person plural
+        values:
+          - "**apveļam**"
+          - "**apvēlām**"
+          - apvelsim
+      - id: second person plural
+        values:
+          - "**apveļat**"
+          - "**apvēlāt**"
+          - "apvelsiet, apvelsit"
+      - id: third person plural
+        values:
+          - "**apveļ**"
+          - "**apvēla**"
+          - apvels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apvēlis**"
+          - "esmu **apvēlusi**"
+          - "biju **apvēlis**"
+          - "biju **apvēlusi**"
+          - "būšu **apvēlis**"
+          - "būšu **apvēlusi**"
+      - id: second person singular
+        values:
+          - "esi **apvēlis**"
+          - "esi **apvēlusi**"
+          - "biji **apvēlis**"
+          - "biji **apvēlusi**"
+          - "būsi **apvēlis**"
+          - "būsi **apvēlusi**"
+      - id: third person singular
+        values:
+          - "ir **apvēlis**"
+          - "ir **apvēlusi**"
+          - "bija **apvēlis**"
+          - "bija **apvēlusi**"
+          - "būs **apvēlis**"
+          - "būs **apvēlusi**"
+      - id: first person plural
+        values:
+          - "esam **apvēluši**"
+          - "esam **apvēlušas**"
+          - "bijām **apvēluši**"
+          - "bijām **apvēlušas**"
+          - "būsim **apvēluši**"
+          - "būsim **apvēlušas**"
+      - id: second person plural
+        values:
+          - "esat **apvēluši**"
+          - "esat **apvēlušas**"
+          - "bijāt **apvēluši**"
+          - "bijāt **apvēlušas**"
+          - "būsiet **apvēluši**, būsit **apvēluši**"
+          - "būsiet **apvēlušas**, būsit **apvēlušas**"
+      - id: third person plural
+        values:
+          - "ir **apvēluši**"
+          - "ir **apvēlušas**"
+          - "bija **apvēluši**"
+          - "bija **apvēlušas**"
+          - "būs **apvēluši**"
+          - "būs **apvēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apvel
+      - id: first person plural
+        values:
+          - "apvelsim, **apveļam**"
+      - id: second person plural
+        values:
+          - apveliet
+      - id: third person, singular and plural
+        values:
+          - "lai **apveļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apveļot**"
+          - apvelšot
+      - id: second person, singular and plural
+        values:
+          - "**apveļot**"
+          - apvelšot
+      - id: third person, singular and plural
+        values:
+          - "**apveļot**"
+          - apvelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apvēlis**"
+          - "esot **apvēluši**"
+          - "esot **apvēlusi**"
+          - "esot **apvēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **apvēlis**"
+          - "būšot **apvēluši**"
+          - "būšot **apvēlusi**"
+          - "būšot **apvēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apveltu
+          - apveltu
+          - apveltu
+          - apveltu
+      - id: past
+        values:
+          - "būtu **apvēlis**"
+          - "būtu **apvēluši**"
+          - "būtu **apvēlusi**"
+          - "būtu **apvēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapveļ**"
+      - id: past
+        values:
+          - "bija **jāapveļ**"
+      - id: future
+        values:
+          - "būs **jāapveļ**"
+      - id: reported
+        values:
+          - "esot **jāapveļ**"
+      - id: conditional
+        values:
+          - "būtu **jāapveļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apveļošs**"
+          - "**apveļoši**"
+          - "**apveļoša**"
+          - "**apveļošas**"
+      - id: partly declinable
+        values:
+          - apveldams
+          - apveldami
+          - apveldama
+          - apveldamas
+      - id: indeclinable -ot
+        values:
+          - "**apveļot**"
+          - "**apveļot**"
+          - "**apveļot**"
+          - "**apveļot**"
+      - id: indeclinable -am
+        values:
+          - "**apveļam**"
+          - "**apveļam**"
+          - "**apveļam**"
+          - "**apveļam**"
+      - id: past active
+        values:
+          - "**apvēlis**"
+          - "**apvēluši**"
+          - "**apvēlusi**"
+          - "**apvēlušas**"
+      - id: present passive
+        values:
+          - "**apveļams**"
+          - "**apveļami**"
+          - "**apveļama**"
+          - "**apveļamas**"
+      - id: past passive
+        values:
+          - apvelts
+          - apvelti
+          - apvelta
+          - apveltas

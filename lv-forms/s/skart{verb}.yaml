@@ -1,0 +1,244 @@
+entry: skart
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - skaru
+          - "**skāru**"
+          - skaršu
+      - id: second person singular
+        values:
+          - skar
+          - "**skāri**"
+          - skarsi
+      - id: third person singular
+        values:
+          - skar
+          - "**skāra**"
+          - skars
+      - id: first person plural
+        values:
+          - skaram
+          - "**skārām**"
+          - skarsim
+      - id: second person plural
+        values:
+          - skarat
+          - "**skārāt**"
+          - "skarsiet, skarsit"
+      - id: third person plural
+        values:
+          - skar
+          - "**skāra**"
+          - skars
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **skāris**"
+          - "esmu **skārusi**"
+          - "biju **skāris**"
+          - "biju **skārusi**"
+          - "būšu **skāris**"
+          - "būšu **skārusi**"
+      - id: second person singular
+        values:
+          - "esi **skāris**"
+          - "esi **skārusi**"
+          - "biji **skāris**"
+          - "biji **skārusi**"
+          - "būsi **skāris**"
+          - "būsi **skārusi**"
+      - id: third person singular
+        values:
+          - "ir **skāris**"
+          - "ir **skārusi**"
+          - "bija **skāris**"
+          - "bija **skārusi**"
+          - "būs **skāris**"
+          - "būs **skārusi**"
+      - id: first person plural
+        values:
+          - "esam **skāruši**"
+          - "esam **skārušas**"
+          - "bijām **skāruši**"
+          - "bijām **skārušas**"
+          - "būsim **skāruši**"
+          - "būsim **skārušas**"
+      - id: second person plural
+        values:
+          - "esat **skāruši**"
+          - "esat **skārušas**"
+          - "bijāt **skāruši**"
+          - "bijāt **skārušas**"
+          - "būsiet **skāruši**, būsit **skāruši**"
+          - "būsiet **skārušas**, būsit **skārušas**"
+      - id: third person plural
+        values:
+          - "ir **skāruši**"
+          - "ir **skārušas**"
+          - "bija **skāruši**"
+          - "bija **skārušas**"
+          - "būs **skāruši**"
+          - "būs **skārušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - skar
+      - id: first person plural
+        values:
+          - skarsim
+      - id: second person plural
+        values:
+          - skariet
+      - id: third person, singular and plural
+        values:
+          - lai skar
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - skarot
+          - skaršot
+      - id: second person, singular and plural
+        values:
+          - skarot
+          - skaršot
+      - id: third person, singular and plural
+        values:
+          - skarot
+          - skaršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **skāris**"
+          - "esot **skāruši**"
+          - "esot **skārusi**"
+          - "esot **skārušas**"
+      - id: perfect future
+        values:
+          - "būšot **skāris**"
+          - "būšot **skāruši**"
+          - "būšot **skārusi**"
+          - "būšot **skārušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - skartu
+          - skartu
+          - skartu
+          - skartu
+      - id: past
+        values:
+          - "būtu **skāris**"
+          - "būtu **skāruši**"
+          - "būtu **skārusi**"
+          - "būtu **skārušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāskar
+      - id: past
+        values:
+          - bija jāskar
+      - id: future
+        values:
+          - būs jāskar
+      - id: reported
+        values:
+          - esot jāskar
+      - id: conditional
+        values:
+          - būtu jāskar
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - skarošs
+          - skaroši
+          - skaroša
+          - skarošas
+      - id: partly declinable
+        values:
+          - skardams
+          - skardami
+          - skardama
+          - skardamas
+      - id: indeclinable -ot
+        values:
+          - skarot
+          - skarot
+          - skarot
+          - skarot
+      - id: indeclinable -am
+        values:
+          - skaram
+          - skaram
+          - skaram
+          - skaram
+      - id: past active
+        values:
+          - "**skāris**"
+          - "**skāruši**"
+          - "**skārusi**"
+          - "**skārušas**"
+      - id: present passive
+        values:
+          - skarams
+          - skarami
+          - skarama
+          - skaramas
+      - id: past passive
+        values:
+          - skarts
+          - skarti
+          - skarta
+          - skartas

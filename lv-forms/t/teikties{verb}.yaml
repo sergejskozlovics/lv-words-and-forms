@@ -1,0 +1,244 @@
+entry: teikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**teicos**"
+          - "**teicos**"
+          - teikšos
+      - id: second person singular
+        values:
+          - "**teicies**"
+          - "**teicies**"
+          - teiksies
+      - id: third person singular
+        values:
+          - "**teicas**"
+          - "**teicās**"
+          - teiksies
+      - id: first person plural
+        values:
+          - "**teicamies**"
+          - "**teicāmies**"
+          - teiksimies
+      - id: second person plural
+        values:
+          - "**teicaties**"
+          - "**teicāties**"
+          - "teiksieties, teiksities"
+      - id: third person plural
+        values:
+          - "**teicas**"
+          - "**teicās**"
+          - teiksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **teicies**"
+          - esmu teikusies
+          - "biju **teicies**"
+          - biju teikusies
+          - "būšu **teicies**"
+          - būšu teikusies
+      - id: second person singular
+        values:
+          - "esi **teicies**"
+          - esi teikusies
+          - "biji **teicies**"
+          - biji teikusies
+          - "būsi **teicies**"
+          - būsi teikusies
+      - id: third person singular
+        values:
+          - "ir **teicies**"
+          - ir teikusies
+          - "bija **teicies**"
+          - bija teikusies
+          - "būs **teicies**"
+          - būs teikusies
+      - id: first person plural
+        values:
+          - esam teikušies
+          - esam teikušās
+          - bijām teikušies
+          - bijām teikušās
+          - būsim teikušies
+          - būsim teikušās
+      - id: second person plural
+        values:
+          - esat teikušies
+          - esat teikušās
+          - bijāt teikušies
+          - bijāt teikušās
+          - "būsiet teikušies, būsit teikušies"
+          - "būsiet teikušās, būsit teikušās"
+      - id: third person plural
+        values:
+          - ir teikušies
+          - ir teikušās
+          - bija teikušies
+          - bija teikušās
+          - būs teikušies
+          - būs teikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**teicies**"
+      - id: first person plural
+        values:
+          - "teiksimies, **teicamies**"
+      - id: second person plural
+        values:
+          - "**teicieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **teicas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**teicoties**"
+          - teikšoties
+      - id: second person, singular and plural
+        values:
+          - "**teicoties**"
+          - teikšoties
+      - id: third person, singular and plural
+        values:
+          - "**teicoties**"
+          - teikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **teicies**"
+          - esot teikušies
+          - esot teikusies
+          - esot teikušās
+      - id: perfect future
+        values:
+          - "būšot **teicies**"
+          - būšot teikušies
+          - būšot teikusies
+          - būšot teikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - teiktos
+          - teiktos
+          - teiktos
+          - teiktos
+      - id: past
+        values:
+          - "būtu **teicies**"
+          - būtu teikušies
+          - būtu teikusies
+          - būtu teikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāteicas**"
+      - id: past
+        values:
+          - "bija **jāteicas**"
+      - id: future
+        values:
+          - "būs **jāteicas**"
+      - id: reported
+        values:
+          - "esot **jāteicas**"
+      - id: conditional
+        values:
+          - "būtu **jāteicas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**teicošies**"
+          - "**teicošies**"
+          - "**teicošās**"
+          - "**teicošās**"
+      - id: partly declinable
+        values:
+          - teikdamies
+          - teikdamies
+          - teikdamās
+          - teikdamās
+      - id: indeclinable -ot
+        values:
+          - "**teicoties**"
+          - "**teicoties**"
+          - "**teicoties**"
+          - "**teicoties**"
+      - id: indeclinable -am
+        values:
+          - "**teicamies**"
+          - "**teicamies**"
+          - "**teicamies**"
+          - "**teicamies**"
+      - id: past active
+        values:
+          - "**teicies**"
+          - teikušies
+          - teikusies
+          - teikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

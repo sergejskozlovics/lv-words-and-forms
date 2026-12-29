@@ -1,0 +1,244 @@
+entry: uztraukties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uztraucos**"
+          - "**uztraucos**"
+          - uztraukšos
+      - id: second person singular
+        values:
+          - "**uztraucies**"
+          - "**uztraucies**"
+          - uztrauksies
+      - id: third person singular
+        values:
+          - "**uztraucas**"
+          - "**uztraucās**"
+          - uztrauksies
+      - id: first person plural
+        values:
+          - "**uztraucamies**"
+          - "**uztraucāmies**"
+          - uztrauksimies
+      - id: second person plural
+        values:
+          - "**uztraucaties**"
+          - "**uztraucāties**"
+          - "uztrauksieties, uztrauksities"
+      - id: third person plural
+        values:
+          - "**uztraucas**"
+          - "**uztraucās**"
+          - uztrauksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uztraucies**"
+          - esmu uztraukusies
+          - "biju **uztraucies**"
+          - biju uztraukusies
+          - "būšu **uztraucies**"
+          - būšu uztraukusies
+      - id: second person singular
+        values:
+          - "esi **uztraucies**"
+          - esi uztraukusies
+          - "biji **uztraucies**"
+          - biji uztraukusies
+          - "būsi **uztraucies**"
+          - būsi uztraukusies
+      - id: third person singular
+        values:
+          - "ir **uztraucies**"
+          - ir uztraukusies
+          - "bija **uztraucies**"
+          - bija uztraukusies
+          - "būs **uztraucies**"
+          - būs uztraukusies
+      - id: first person plural
+        values:
+          - esam uztraukušies
+          - esam uztraukušās
+          - bijām uztraukušies
+          - bijām uztraukušās
+          - būsim uztraukušies
+          - būsim uztraukušās
+      - id: second person plural
+        values:
+          - esat uztraukušies
+          - esat uztraukušās
+          - bijāt uztraukušies
+          - bijāt uztraukušās
+          - "būsiet uztraukušies, būsit uztraukušies"
+          - "būsiet uztraukušās, būsit uztraukušās"
+      - id: third person plural
+        values:
+          - ir uztraukušies
+          - ir uztraukušās
+          - bija uztraukušies
+          - bija uztraukušās
+          - būs uztraukušies
+          - būs uztraukušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uztraucies**"
+      - id: first person plural
+        values:
+          - uztrauksimies
+      - id: second person plural
+        values:
+          - "**uztraucieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uztraucas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uztraucoties**"
+          - uztraukšoties
+      - id: second person, singular and plural
+        values:
+          - "**uztraucoties**"
+          - uztraukšoties
+      - id: third person, singular and plural
+        values:
+          - "**uztraucoties**"
+          - uztraukšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uztraucies**"
+          - esot uztraukušies
+          - esot uztraukusies
+          - esot uztraukušās
+      - id: perfect future
+        values:
+          - "būšot **uztraucies**"
+          - būšot uztraukušies
+          - būšot uztraukusies
+          - būšot uztraukušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uztrauktos
+          - uztrauktos
+          - uztrauktos
+          - uztrauktos
+      - id: past
+        values:
+          - "būtu **uztraucies**"
+          - būtu uztraukušies
+          - būtu uztraukusies
+          - būtu uztraukušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuztraucas**"
+      - id: past
+        values:
+          - "bija **jāuztraucas**"
+      - id: future
+        values:
+          - "būs **jāuztraucas**"
+      - id: reported
+        values:
+          - "esot **jāuztraucas**"
+      - id: conditional
+        values:
+          - "būtu **jāuztraucas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uztraucošies**"
+          - "**uztraucošies**"
+          - "**uztraucošās**"
+          - "**uztraucošās**"
+      - id: partly declinable
+        values:
+          - uztraukdamies
+          - uztraukdamies
+          - uztraukdamās
+          - uztraukdamās
+      - id: indeclinable -ot
+        values:
+          - "**uztraucoties**"
+          - "**uztraucoties**"
+          - "**uztraucoties**"
+          - "**uztraucoties**"
+      - id: indeclinable -am
+        values:
+          - "**uztraucamies**"
+          - "**uztraucamies**"
+          - "**uztraucamies**"
+          - "**uztraucamies**"
+      - id: past active
+        values:
+          - "**uztraucies**"
+          - uztraukušies
+          - uztraukusies
+          - uztraukušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

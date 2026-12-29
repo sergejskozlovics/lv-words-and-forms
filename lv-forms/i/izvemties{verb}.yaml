@@ -1,0 +1,244 @@
+entry: izvemties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izvemjos
+          - "**izvēmos**"
+          - izvemšos
+      - id: second person singular
+        values:
+          - izvemies
+          - "**izvēmies**"
+          - izvemsies
+      - id: third person singular
+        values:
+          - izvemjas
+          - "**izvēmās**"
+          - izvemsies
+      - id: first person plural
+        values:
+          - izvemjamies
+          - "**izvēmāmies**"
+          - izvemsimies
+      - id: second person plural
+        values:
+          - izvemjaties
+          - "**izvēmāties**"
+          - "izvemsieties, izvemsities"
+      - id: third person plural
+        values:
+          - izvemjas
+          - "**izvēmās**"
+          - izvemsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izvēmies**"
+          - "esmu **izvēmusies**"
+          - "biju **izvēmies**"
+          - "biju **izvēmusies**"
+          - "būšu **izvēmies**"
+          - "būšu **izvēmusies**"
+      - id: second person singular
+        values:
+          - "esi **izvēmies**"
+          - "esi **izvēmusies**"
+          - "biji **izvēmies**"
+          - "biji **izvēmusies**"
+          - "būsi **izvēmies**"
+          - "būsi **izvēmusies**"
+      - id: third person singular
+        values:
+          - "ir **izvēmies**"
+          - "ir **izvēmusies**"
+          - "bija **izvēmies**"
+          - "bija **izvēmusies**"
+          - "būs **izvēmies**"
+          - "būs **izvēmusies**"
+      - id: first person plural
+        values:
+          - "esam **izvēmušies**"
+          - "esam **izvēmušās**"
+          - "bijām **izvēmušies**"
+          - "bijām **izvēmušās**"
+          - "būsim **izvēmušies**"
+          - "būsim **izvēmušās**"
+      - id: second person plural
+        values:
+          - "esat **izvēmušies**"
+          - "esat **izvēmušās**"
+          - "bijāt **izvēmušies**"
+          - "bijāt **izvēmušās**"
+          - "būsiet **izvēmušies**, būsit **izvēmušies**"
+          - "būsiet **izvēmušās**, būsit **izvēmušās**"
+      - id: third person plural
+        values:
+          - "ir **izvēmušies**"
+          - "ir **izvēmušās**"
+          - "bija **izvēmušies**"
+          - "bija **izvēmušās**"
+          - "būs **izvēmušies**"
+          - "būs **izvēmušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izvemies
+      - id: first person plural
+        values:
+          - izvemsimies
+      - id: second person plural
+        values:
+          - izvemieties
+      - id: third person, singular and plural
+        values:
+          - lai izvemjas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izvemjoties
+          - izvemšoties
+      - id: second person, singular and plural
+        values:
+          - izvemjoties
+          - izvemšoties
+      - id: third person, singular and plural
+        values:
+          - izvemjoties
+          - izvemšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izvēmies**"
+          - "esot **izvēmušies**"
+          - "esot **izvēmusies**"
+          - "esot **izvēmušās**"
+      - id: perfect future
+        values:
+          - "būšot **izvēmies**"
+          - "būšot **izvēmušies**"
+          - "būšot **izvēmusies**"
+          - "būšot **izvēmušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izvemtos
+          - izvemtos
+          - izvemtos
+          - izvemtos
+      - id: past
+        values:
+          - "būtu **izvēmies**"
+          - "būtu **izvēmušies**"
+          - "būtu **izvēmusies**"
+          - "būtu **izvēmušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizvemjas
+      - id: past
+        values:
+          - bija jāizvemjas
+      - id: future
+        values:
+          - būs jāizvemjas
+      - id: reported
+        values:
+          - esot jāizvemjas
+      - id: conditional
+        values:
+          - būtu jāizvemjas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izvemjošies
+          - izvemjošies
+          - izvemjošās
+          - izvemjošās
+      - id: partly declinable
+        values:
+          - izvemdamies
+          - izvemdamies
+          - izvemdamās
+          - izvemdamās
+      - id: indeclinable -ot
+        values:
+          - izvemjoties
+          - izvemjoties
+          - izvemjoties
+          - izvemjoties
+      - id: indeclinable -am
+        values:
+          - izvemjamies
+          - izvemjamies
+          - izvemjamies
+          - izvemjamies
+      - id: past active
+        values:
+          - "**izvēmies**"
+          - "**izvēmušies**"
+          - "**izvēmusies**"
+          - "**izvēmušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

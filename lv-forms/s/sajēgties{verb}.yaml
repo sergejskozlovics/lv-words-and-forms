@@ -1,0 +1,244 @@
+entry: sajēgties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sajēdzos**"
+          - "**sajēdzos**"
+          - sajēgšos
+      - id: second person singular
+        values:
+          - "**sajēdzies**"
+          - "**sajēdzies**"
+          - sajēgsies
+      - id: third person singular
+        values:
+          - "**sajēdzas**"
+          - "**sajēdzās**"
+          - sajēgsies
+      - id: first person plural
+        values:
+          - "**sajēdzamies**"
+          - "**sajēdzāmies**"
+          - sajēgsimies
+      - id: second person plural
+        values:
+          - "**sajēdzaties**"
+          - "**sajēdzāties**"
+          - "sajēgsieties, sajēgsities"
+      - id: third person plural
+        values:
+          - "**sajēdzas**"
+          - "**sajēdzās**"
+          - sajēgsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sajēdzies**"
+          - esmu sajēgusies
+          - "biju **sajēdzies**"
+          - biju sajēgusies
+          - "būšu **sajēdzies**"
+          - būšu sajēgusies
+      - id: second person singular
+        values:
+          - "esi **sajēdzies**"
+          - esi sajēgusies
+          - "biji **sajēdzies**"
+          - biji sajēgusies
+          - "būsi **sajēdzies**"
+          - būsi sajēgusies
+      - id: third person singular
+        values:
+          - "ir **sajēdzies**"
+          - ir sajēgusies
+          - "bija **sajēdzies**"
+          - bija sajēgusies
+          - "būs **sajēdzies**"
+          - būs sajēgusies
+      - id: first person plural
+        values:
+          - esam sajēgušies
+          - esam sajēgušās
+          - bijām sajēgušies
+          - bijām sajēgušās
+          - būsim sajēgušies
+          - būsim sajēgušās
+      - id: second person plural
+        values:
+          - esat sajēgušies
+          - esat sajēgušās
+          - bijāt sajēgušies
+          - bijāt sajēgušās
+          - "būsiet sajēgušies, būsit sajēgušies"
+          - "būsiet sajēgušās, būsit sajēgušās"
+      - id: third person plural
+        values:
+          - ir sajēgušies
+          - ir sajēgušās
+          - bija sajēgušies
+          - bija sajēgušās
+          - būs sajēgušies
+          - būs sajēgušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sajēdzies**"
+      - id: first person plural
+        values:
+          - "sajēgsimies, **sajēdzamies**"
+      - id: second person plural
+        values:
+          - "**sajēdzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sajēdzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sajēdzoties**"
+          - sajēgšoties
+      - id: second person, singular and plural
+        values:
+          - "**sajēdzoties**"
+          - sajēgšoties
+      - id: third person, singular and plural
+        values:
+          - "**sajēdzoties**"
+          - sajēgšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sajēdzies**"
+          - esot sajēgušies
+          - esot sajēgusies
+          - esot sajēgušās
+      - id: perfect future
+        values:
+          - "būšot **sajēdzies**"
+          - būšot sajēgušies
+          - būšot sajēgusies
+          - būšot sajēgušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sajēgtos
+          - sajēgtos
+          - sajēgtos
+          - sajēgtos
+      - id: past
+        values:
+          - "būtu **sajēdzies**"
+          - būtu sajēgušies
+          - būtu sajēgusies
+          - būtu sajēgušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsajēdzas**"
+      - id: past
+        values:
+          - "bija **jāsajēdzas**"
+      - id: future
+        values:
+          - "būs **jāsajēdzas**"
+      - id: reported
+        values:
+          - "esot **jāsajēdzas**"
+      - id: conditional
+        values:
+          - "būtu **jāsajēdzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sajēdzošies**"
+          - "**sajēdzošies**"
+          - "**sajēdzošās**"
+          - "**sajēdzošās**"
+      - id: partly declinable
+        values:
+          - sajēgdamies
+          - sajēgdamies
+          - sajēgdamās
+          - sajēgdamās
+      - id: indeclinable -ot
+        values:
+          - "**sajēdzoties**"
+          - "**sajēdzoties**"
+          - "**sajēdzoties**"
+          - "**sajēdzoties**"
+      - id: indeclinable -am
+        values:
+          - "**sajēdzamies**"
+          - "**sajēdzamies**"
+          - "**sajēdzamies**"
+          - "**sajēdzamies**"
+      - id: past active
+        values:
+          - "**sajēdzies**"
+          - sajēgušies
+          - sajēgusies
+          - sajēgušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

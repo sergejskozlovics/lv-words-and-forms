@@ -1,0 +1,244 @@
+entry: pāraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pāraunu**, pārauju"
+          - "**pārāvu**"
+          - pāraušu
+      - id: second person singular
+        values:
+          - "**pāraun**, pārauj"
+          - "**pārāvi**"
+          - pārausi
+      - id: third person singular
+        values:
+          - "**pāraun**, pārauj"
+          - "**pārāva**"
+          - pāraus
+      - id: first person plural
+        values:
+          - "**pāraunam**, pāraujam"
+          - "**pārāvām**"
+          - pārausim
+      - id: second person plural
+        values:
+          - "**pāraunat**, pāraujat"
+          - "**pārāvāt**"
+          - "pārausiet, pārausit"
+      - id: third person plural
+        values:
+          - "**pāraun**, pārauj"
+          - "**pārāva**"
+          - pāraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārāvis**"
+          - "esmu **pārāvusi**"
+          - "biju **pārāvis**"
+          - "biju **pārāvusi**"
+          - "būšu **pārāvis**"
+          - "būšu **pārāvusi**"
+      - id: second person singular
+        values:
+          - "esi **pārāvis**"
+          - "esi **pārāvusi**"
+          - "biji **pārāvis**"
+          - "biji **pārāvusi**"
+          - "būsi **pārāvis**"
+          - "būsi **pārāvusi**"
+      - id: third person singular
+        values:
+          - "ir **pārāvis**"
+          - "ir **pārāvusi**"
+          - "bija **pārāvis**"
+          - "bija **pārāvusi**"
+          - "būs **pārāvis**"
+          - "būs **pārāvusi**"
+      - id: first person plural
+        values:
+          - "esam **pārāvuši**"
+          - "esam **pārāvušas**"
+          - "bijām **pārāvuši**"
+          - "bijām **pārāvušas**"
+          - "būsim **pārāvuši**"
+          - "būsim **pārāvušas**"
+      - id: second person plural
+        values:
+          - "esat **pārāvuši**"
+          - "esat **pārāvušas**"
+          - "bijāt **pārāvuši**"
+          - "bijāt **pārāvušas**"
+          - "būsiet **pārāvuši**, būsit **pārāvuši**"
+          - "būsiet **pārāvušas**, būsit **pārāvušas**"
+      - id: third person plural
+        values:
+          - "ir **pārāvuši**"
+          - "ir **pārāvušas**"
+          - "bija **pārāvuši**"
+          - "bija **pārāvušas**"
+          - "būs **pārāvuši**"
+          - "būs **pārāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pāraun**, pārauj"
+      - id: first person plural
+        values:
+          - pārausim
+      - id: second person plural
+        values:
+          - "**pārauniet**, pāraujiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **pāraun**, lai pārauj"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pāraunot**, pāraujot"
+          - pāraušot
+      - id: second person, singular and plural
+        values:
+          - "**pāraunot**, pāraujot"
+          - pāraušot
+      - id: third person, singular and plural
+        values:
+          - "**pāraunot**, pāraujot"
+          - pāraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārāvis**"
+          - "esot **pārāvuši**"
+          - "esot **pārāvusi**"
+          - "esot **pārāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **pārāvis**"
+          - "būšot **pārāvuši**"
+          - "būšot **pārāvusi**"
+          - "būšot **pārāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārautu
+          - pārautu
+          - pārautu
+          - pārautu
+      - id: past
+        values:
+          - "būtu **pārāvis**"
+          - "būtu **pārāvuši**"
+          - "būtu **pārāvusi**"
+          - "būtu **pārāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpāraun**, jāpārauj"
+      - id: past
+        values:
+          - "bija **jāpāraun**, bija jāpārauj"
+      - id: future
+        values:
+          - "būs **jāpāraun**, būs jāpārauj"
+      - id: reported
+        values:
+          - "esot **jāpāraun**, esot jāpārauj"
+      - id: conditional
+        values:
+          - "būtu **jāpāraun**, būtu jāpārauj"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pāraunošs**, pāraujošs"
+          - "**pāraunoši**, pāraujoši"
+          - "**pāraunoša**, pāraujoša"
+          - "**pāraunošas**, pāraujošas"
+      - id: partly declinable
+        values:
+          - pāraudams
+          - pāraudami
+          - pāraudama
+          - pāraudamas
+      - id: indeclinable -ot
+        values:
+          - "**pāraunot**, pāraujot"
+          - "**pāraunot**, pāraujot"
+          - "**pāraunot**, pāraujot"
+          - "**pāraunot**, pāraujot"
+      - id: indeclinable -am
+        values:
+          - "**pāraunam**, pāraujam"
+          - "**pāraunam**, pāraujam"
+          - "**pāraunam**, pāraujam"
+          - "**pāraunam**, pāraujam"
+      - id: past active
+        values:
+          - "**pārāvis**"
+          - "**pārāvuši**"
+          - "**pārāvusi**"
+          - "**pārāvušas**"
+      - id: present passive
+        values:
+          - "**pāraunams**, pāraujams"
+          - "**pāraunami**, pāraujami"
+          - "**pāraunama**, pāraujama"
+          - "**pāraunamas**, pāraujamas"
+      - id: past passive
+        values:
+          - pārauts
+          - pārauti
+          - pārauta
+          - pārautas

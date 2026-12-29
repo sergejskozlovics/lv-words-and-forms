@@ -1,0 +1,364 @@
+entry: susēt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - susu
+          - susēju
+          - susēšu
+      - id: second person singular
+        values:
+          - susi
+          - susēji
+          - susēsi
+      - id: third person singular
+        values:
+          - sus
+          - susēja
+          - susēs
+      - id: first person plural
+        values:
+          - susam
+          - susējām
+          - susēsim
+      - id: second person plural
+        values:
+          - susat
+          - susējāt
+          - "susēsiet, susēsit"
+      - id: third person plural
+        values:
+          - sus
+          - susēja
+          - susēs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - susēju
+          - susēju
+          - susēšu
+      - id: second person singular
+        values:
+          - susē
+          - susēji
+          - susēsi
+      - id: third person singular
+        values:
+          - susē
+          - susēja
+          - susēs
+      - id: first person plural
+        values:
+          - susējam
+          - susējām
+          - susēsim
+      - id: second person plural
+        values:
+          - susējat
+          - susējāt
+          - "susēsiet, susēsit"
+      - id: third person plural
+        values:
+          - susē
+          - susēja
+          - susēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu susējis
+          - esmu susējusi
+          - biju susējis
+          - biju susējusi
+          - būšu susējis
+          - būšu susējusi
+      - id: second person singular
+        values:
+          - esi susējis
+          - esi susējusi
+          - biji susējis
+          - biji susējusi
+          - būsi susējis
+          - būsi susējusi
+      - id: third person singular
+        values:
+          - ir susējis
+          - ir susējusi
+          - bija susējis
+          - bija susējusi
+          - būs susējis
+          - būs susējusi
+      - id: first person plural
+        values:
+          - esam susējuši
+          - esam susējušas
+          - bijām susējuši
+          - bijām susējušas
+          - būsim susējuši
+          - būsim susējušas
+      - id: second person plural
+        values:
+          - esat susējuši
+          - esat susējušas
+          - bijāt susējuši
+          - bijāt susējušas
+          - "būsiet susējuši, būsit susējuši"
+          - "būsiet susējušas, būsit susējušas"
+      - id: third person plural
+        values:
+          - ir susējuši
+          - ir susējušas
+          - bija susējuši
+          - bija susējušas
+          - būs susējuši
+          - būs susējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - susi
+          - susē
+      - id: first person plural
+        values:
+          - "susēsim, susam"
+          - "susēsim, susējam"
+      - id: second person plural
+        values:
+          - susiet
+          - susējiet
+      - id: third person, singular and plural
+        values:
+          - lai sus
+          - lai susē
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - susot
+          - susēšot
+      - id: second person, singular and plural
+        values:
+          - susot
+          - susēšot
+      - id: third person, singular and plural
+        values:
+          - susot
+          - susēšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - susējot
+          - susēšot
+      - id: second person, singular and plural
+        values:
+          - susējot
+          - susēšot
+      - id: third person, singular and plural
+        values:
+          - susējot
+          - susēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot susējis
+          - esot susējuši
+          - esot susējusi
+          - esot susējušas
+      - id: perfect future
+        values:
+          - būšot susējis
+          - būšot susējuši
+          - būšot susējusi
+          - būšot susējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - susētu
+          - susētu
+          - susētu
+          - susētu
+      - id: past
+        values:
+          - būtu susējis
+          - būtu susējuši
+          - būtu susējusi
+          - būtu susējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāsus
+          - jāsusē
+      - id: past
+        values:
+          - bija jāsus
+          - bija jāsusē
+      - id: future
+        values:
+          - būs jāsus
+          - būs jāsusē
+      - id: reported
+        values:
+          - esot jāsus
+          - esot jāsusē
+      - id: conditional
+        values:
+          - būtu jāsus
+          - būtu jāsusē
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - susošs
+          - susoši
+          - susoša
+          - susošas
+      - id: partly declinable
+        values:
+          - susēdams
+          - susēdami
+          - susēdama
+          - susēdamas
+      - id: indeclinable -ot
+        values:
+          - susot
+          - susot
+          - susot
+          - susot
+      - id: indeclinable -am
+        values:
+          - susam
+          - susam
+          - susam
+          - susam
+      - id: past active
+        values:
+          - susējis
+          - susējuši
+          - susējusi
+          - susējušas
+      - id: present passive
+        values:
+          - susams
+          - susami
+          - susama
+          - susamas
+      - id: past passive
+        values:
+          - susēts
+          - susēti
+          - susēta
+          - susētas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - susējošs
+          - susējoši
+          - susējoša
+          - susējošas
+      - id: partly declinable
+        values:
+          - susēdams
+          - susēdami
+          - susēdama
+          - susēdamas
+      - id: indeclinable -ot
+        values:
+          - susējot
+          - susējot
+          - susējot
+          - susējot
+      - id: indeclinable -am
+        values:
+          - susējam
+          - susējam
+          - susējam
+          - susējam
+      - id: past active
+        values:
+          - susējis
+          - susējuši
+          - susējusi
+          - susējušas
+      - id: present passive
+        values:
+          - susējams
+          - susējami
+          - susējama
+          - susējamas
+      - id: past passive
+        values:
+          - susēts
+          - susēti
+          - susēta
+          - susētas

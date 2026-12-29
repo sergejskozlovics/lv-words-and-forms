@@ -1,0 +1,244 @@
+entry: saspert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sasperu
+          - "**saspēru**"
+          - sasperšu
+      - id: second person singular
+        values:
+          - sasper
+          - "**saspēri**"
+          - saspersi
+      - id: third person singular
+        values:
+          - sasper
+          - "**saspēra**"
+          - saspers
+      - id: first person plural
+        values:
+          - sasperam
+          - "**saspērām**"
+          - saspersim
+      - id: second person plural
+        values:
+          - sasperat
+          - "**saspērāt**"
+          - "saspersiet, saspersit"
+      - id: third person plural
+        values:
+          - sasper
+          - "**saspēra**"
+          - saspers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saspēris**"
+          - "esmu **saspērusi**"
+          - "biju **saspēris**"
+          - "biju **saspērusi**"
+          - "būšu **saspēris**"
+          - "būšu **saspērusi**"
+      - id: second person singular
+        values:
+          - "esi **saspēris**"
+          - "esi **saspērusi**"
+          - "biji **saspēris**"
+          - "biji **saspērusi**"
+          - "būsi **saspēris**"
+          - "būsi **saspērusi**"
+      - id: third person singular
+        values:
+          - "ir **saspēris**"
+          - "ir **saspērusi**"
+          - "bija **saspēris**"
+          - "bija **saspērusi**"
+          - "būs **saspēris**"
+          - "būs **saspērusi**"
+      - id: first person plural
+        values:
+          - "esam **saspēruši**"
+          - "esam **saspērušas**"
+          - "bijām **saspēruši**"
+          - "bijām **saspērušas**"
+          - "būsim **saspēruši**"
+          - "būsim **saspērušas**"
+      - id: second person plural
+        values:
+          - "esat **saspēruši**"
+          - "esat **saspērušas**"
+          - "bijāt **saspēruši**"
+          - "bijāt **saspērušas**"
+          - "būsiet **saspēruši**, būsit **saspēruši**"
+          - "būsiet **saspērušas**, būsit **saspērušas**"
+      - id: third person plural
+        values:
+          - "ir **saspēruši**"
+          - "ir **saspērušas**"
+          - "bija **saspēruši**"
+          - "bija **saspērušas**"
+          - "būs **saspēruši**"
+          - "būs **saspērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sasper
+      - id: first person plural
+        values:
+          - saspersim
+      - id: second person plural
+        values:
+          - sasperiet
+      - id: third person, singular and plural
+        values:
+          - lai sasper
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sasperot
+          - sasperšot
+      - id: second person, singular and plural
+        values:
+          - sasperot
+          - sasperšot
+      - id: third person, singular and plural
+        values:
+          - sasperot
+          - sasperšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saspēris**"
+          - "esot **saspēruši**"
+          - "esot **saspērusi**"
+          - "esot **saspērušas**"
+      - id: perfect future
+        values:
+          - "būšot **saspēris**"
+          - "būšot **saspēruši**"
+          - "būšot **saspērusi**"
+          - "būšot **saspērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saspertu
+          - saspertu
+          - saspertu
+          - saspertu
+      - id: past
+        values:
+          - "būtu **saspēris**"
+          - "būtu **saspēruši**"
+          - "būtu **saspērusi**"
+          - "būtu **saspērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsasper
+      - id: past
+        values:
+          - bija jāsasper
+      - id: future
+        values:
+          - būs jāsasper
+      - id: reported
+        values:
+          - esot jāsasper
+      - id: conditional
+        values:
+          - būtu jāsasper
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sasperošs
+          - sasperoši
+          - sasperoša
+          - sasperošas
+      - id: partly declinable
+        values:
+          - sasperdams
+          - sasperdami
+          - sasperdama
+          - sasperdamas
+      - id: indeclinable -ot
+        values:
+          - sasperot
+          - sasperot
+          - sasperot
+          - sasperot
+      - id: indeclinable -am
+        values:
+          - sasperam
+          - sasperam
+          - sasperam
+          - sasperam
+      - id: past active
+        values:
+          - "**saspēris**"
+          - "**saspēruši**"
+          - "**saspērusi**"
+          - "**saspērušas**"
+      - id: present passive
+        values:
+          - sasperams
+          - sasperami
+          - sasperama
+          - sasperamas
+      - id: past passive
+        values:
+          - sasperts
+          - sasperti
+          - sasperta
+          - saspertas

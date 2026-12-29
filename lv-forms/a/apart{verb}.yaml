@@ -1,0 +1,244 @@
+entry: apart
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - aparu
+          - aparu
+          - aparšu
+      - id: second person singular
+        values:
+          - apar
+          - apari
+          - aparsi
+      - id: third person singular
+        values:
+          - apar
+          - apara
+          - apars
+      - id: first person plural
+        values:
+          - aparam
+          - aparām
+          - aparsim
+      - id: second person plural
+        values:
+          - aparat
+          - aparāt
+          - "aparsiet, aparsit"
+      - id: third person plural
+        values:
+          - apar
+          - apara
+          - apars
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu aparis
+          - esmu aparusi
+          - biju aparis
+          - biju aparusi
+          - būšu aparis
+          - būšu aparusi
+      - id: second person singular
+        values:
+          - esi aparis
+          - esi aparusi
+          - biji aparis
+          - biji aparusi
+          - būsi aparis
+          - būsi aparusi
+      - id: third person singular
+        values:
+          - ir aparis
+          - ir aparusi
+          - bija aparis
+          - bija aparusi
+          - būs aparis
+          - būs aparusi
+      - id: first person plural
+        values:
+          - esam aparuši
+          - esam aparušas
+          - bijām aparuši
+          - bijām aparušas
+          - būsim aparuši
+          - būsim aparušas
+      - id: second person plural
+        values:
+          - esat aparuši
+          - esat aparušas
+          - bijāt aparuši
+          - bijāt aparušas
+          - "būsiet aparuši, būsit aparuši"
+          - "būsiet aparušas, būsit aparušas"
+      - id: third person plural
+        values:
+          - ir aparuši
+          - ir aparušas
+          - bija aparuši
+          - bija aparušas
+          - būs aparuši
+          - būs aparušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apar
+      - id: first person plural
+        values:
+          - aparsim
+      - id: second person plural
+        values:
+          - apariet
+      - id: third person, singular and plural
+        values:
+          - lai apar
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - aparot
+          - aparšot
+      - id: second person, singular and plural
+        values:
+          - aparot
+          - aparšot
+      - id: third person, singular and plural
+        values:
+          - aparot
+          - aparšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot aparis
+          - esot aparuši
+          - esot aparusi
+          - esot aparušas
+      - id: perfect future
+        values:
+          - būšot aparis
+          - būšot aparuši
+          - būšot aparusi
+          - būšot aparušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apartu
+          - apartu
+          - apartu
+          - apartu
+      - id: past
+        values:
+          - būtu aparis
+          - būtu aparuši
+          - būtu aparusi
+          - būtu aparušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāapar
+      - id: past
+        values:
+          - bija jāapar
+      - id: future
+        values:
+          - būs jāapar
+      - id: reported
+        values:
+          - esot jāapar
+      - id: conditional
+        values:
+          - būtu jāapar
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - aparošs
+          - aparoši
+          - aparoša
+          - aparošas
+      - id: partly declinable
+        values:
+          - apardams
+          - apardami
+          - apardama
+          - apardamas
+      - id: indeclinable -ot
+        values:
+          - aparot
+          - aparot
+          - aparot
+          - aparot
+      - id: indeclinable -am
+        values:
+          - aparam
+          - aparam
+          - aparam
+          - aparam
+      - id: past active
+        values:
+          - aparis
+          - aparuši
+          - aparusi
+          - aparušas
+      - id: present passive
+        values:
+          - aparams
+          - aparami
+          - aparama
+          - aparamas
+      - id: past passive
+        values:
+          - aparts
+          - aparti
+          - aparta
+          - apartas

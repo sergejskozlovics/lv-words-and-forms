@@ -1,0 +1,244 @@
+entry: saspraust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saspraužu**"
+          - "**saspraudu**"
+          - "**saspraudīšu**"
+      - id: second person singular
+        values:
+          - "**saspraud**"
+          - "**saspraudi**"
+          - "**saspraudīsi**"
+      - id: third person singular
+        values:
+          - "**sasprauž**"
+          - "**sasprauda**"
+          - "**saspraudīs**"
+      - id: first person plural
+        values:
+          - "**saspraužam**"
+          - "**saspraudām**"
+          - "**saspraudīsim**"
+      - id: second person plural
+        values:
+          - "**saspraužat**"
+          - "**saspraudāt**"
+          - "**saspraudīsiet**, **saspraudīsit**"
+      - id: third person plural
+        values:
+          - "**sasprauž**"
+          - "**sasprauda**"
+          - "**saspraudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saspraudis**"
+          - "esmu **saspraudusi**"
+          - "biju **saspraudis**"
+          - "biju **saspraudusi**"
+          - "būšu **saspraudis**"
+          - "būšu **saspraudusi**"
+      - id: second person singular
+        values:
+          - "esi **saspraudis**"
+          - "esi **saspraudusi**"
+          - "biji **saspraudis**"
+          - "biji **saspraudusi**"
+          - "būsi **saspraudis**"
+          - "būsi **saspraudusi**"
+      - id: third person singular
+        values:
+          - "ir **saspraudis**"
+          - "ir **saspraudusi**"
+          - "bija **saspraudis**"
+          - "bija **saspraudusi**"
+          - "būs **saspraudis**"
+          - "būs **saspraudusi**"
+      - id: first person plural
+        values:
+          - "esam **sasprauduši**"
+          - "esam **saspraudušas**"
+          - "bijām **sasprauduši**"
+          - "bijām **saspraudušas**"
+          - "būsim **sasprauduši**"
+          - "būsim **saspraudušas**"
+      - id: second person plural
+        values:
+          - "esat **sasprauduši**"
+          - "esat **saspraudušas**"
+          - "bijāt **sasprauduši**"
+          - "bijāt **saspraudušas**"
+          - "būsiet **sasprauduši**, būsit **sasprauduši**"
+          - "būsiet **saspraudušas**, būsit **saspraudušas**"
+      - id: third person plural
+        values:
+          - "ir **sasprauduši**"
+          - "ir **saspraudušas**"
+          - "bija **sasprauduši**"
+          - "bija **saspraudušas**"
+          - "būs **sasprauduši**"
+          - "būs **saspraudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saspraud**"
+      - id: first person plural
+        values:
+          - "**saspraudīsim**"
+      - id: second person plural
+        values:
+          - "**saspraudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sasprauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saspraužot**"
+          - "**saspraudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**saspraužot**"
+          - "**saspraudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**saspraužot**"
+          - "**saspraudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saspraudis**"
+          - "esot **sasprauduši**"
+          - "esot **saspraudusi**"
+          - "esot **saspraudušas**"
+      - id: perfect future
+        values:
+          - "būšot **saspraudis**"
+          - "būšot **sasprauduši**"
+          - "būšot **saspraudusi**"
+          - "būšot **saspraudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saspraustu
+          - saspraustu
+          - saspraustu
+          - saspraustu
+      - id: past
+        values:
+          - "būtu **saspraudis**"
+          - "būtu **sasprauduši**"
+          - "būtu **saspraudusi**"
+          - "būtu **saspraudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsasprauž**"
+      - id: past
+        values:
+          - "bija **jāsasprauž**"
+      - id: future
+        values:
+          - "būs **jāsasprauž**"
+      - id: reported
+        values:
+          - "esot **jāsasprauž**"
+      - id: conditional
+        values:
+          - "būtu **jāsasprauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saspraužošs**"
+          - "**saspraužoši**"
+          - "**saspraužoša**"
+          - "**saspraužošas**"
+      - id: partly declinable
+        values:
+          - "**sasprauzdams**"
+          - "**sasprauzdami**"
+          - "**sasprauzdama**"
+          - "**sasprauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**saspraužot**"
+          - "**saspraužot**"
+          - "**saspraužot**"
+          - "**saspraužot**"
+      - id: indeclinable -am
+        values:
+          - "**saspraužam**"
+          - "**saspraužam**"
+          - "**saspraužam**"
+          - "**saspraužam**"
+      - id: past active
+        values:
+          - "**saspraudis**"
+          - "**sasprauduši**"
+          - "**saspraudusi**"
+          - "**saspraudušas**"
+      - id: present passive
+        values:
+          - "**saspraužams**"
+          - "**saspraužami**"
+          - "**saspraužama**"
+          - "**saspraužamas**"
+      - id: past passive
+        values:
+          - sasprausts
+          - sasprausti
+          - sasprausta
+          - saspraustas

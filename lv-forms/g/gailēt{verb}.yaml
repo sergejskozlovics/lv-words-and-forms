@@ -1,0 +1,364 @@
+entry: gailēt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gailu
+          - gailēju
+          - gailēšu
+      - id: second person singular
+        values:
+          - gaili
+          - gailēji
+          - gailēsi
+      - id: third person singular
+        values:
+          - gail
+          - gailēja
+          - gailēs
+      - id: first person plural
+        values:
+          - gailam
+          - gailējām
+          - gailēsim
+      - id: second person plural
+        values:
+          - gailat
+          - gailējāt
+          - "gailēsiet, gailēsit"
+      - id: third person plural
+        values:
+          - gail
+          - gailēja
+          - gailēs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gailēju
+          - gailēju
+          - gailēšu
+      - id: second person singular
+        values:
+          - gailē
+          - gailēji
+          - gailēsi
+      - id: third person singular
+        values:
+          - gailē
+          - gailēja
+          - gailēs
+      - id: first person plural
+        values:
+          - gailējam
+          - gailējām
+          - gailēsim
+      - id: second person plural
+        values:
+          - gailējat
+          - gailējāt
+          - "gailēsiet, gailēsit"
+      - id: third person plural
+        values:
+          - gailē
+          - gailēja
+          - gailēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu gailējis
+          - esmu gailējusi
+          - biju gailējis
+          - biju gailējusi
+          - būšu gailējis
+          - būšu gailējusi
+      - id: second person singular
+        values:
+          - esi gailējis
+          - esi gailējusi
+          - biji gailējis
+          - biji gailējusi
+          - būsi gailējis
+          - būsi gailējusi
+      - id: third person singular
+        values:
+          - ir gailējis
+          - ir gailējusi
+          - bija gailējis
+          - bija gailējusi
+          - būs gailējis
+          - būs gailējusi
+      - id: first person plural
+        values:
+          - esam gailējuši
+          - esam gailējušas
+          - bijām gailējuši
+          - bijām gailējušas
+          - būsim gailējuši
+          - būsim gailējušas
+      - id: second person plural
+        values:
+          - esat gailējuši
+          - esat gailējušas
+          - bijāt gailējuši
+          - bijāt gailējušas
+          - "būsiet gailējuši, būsit gailējuši"
+          - "būsiet gailējušas, būsit gailējušas"
+      - id: third person plural
+        values:
+          - ir gailējuši
+          - ir gailējušas
+          - bija gailējuši
+          - bija gailējušas
+          - būs gailējuši
+          - būs gailējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - gaili
+          - gailē
+      - id: first person plural
+        values:
+          - gailēsim
+          - gailēsim
+      - id: second person plural
+        values:
+          - gailiet
+          - gailējiet
+      - id: third person, singular and plural
+        values:
+          - lai gail
+          - lai gailē
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - gailot
+          - gailēšot
+      - id: second person, singular and plural
+        values:
+          - gailot
+          - gailēšot
+      - id: third person, singular and plural
+        values:
+          - gailot
+          - gailēšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - gailējot
+          - gailēšot
+      - id: second person, singular and plural
+        values:
+          - gailējot
+          - gailēšot
+      - id: third person, singular and plural
+        values:
+          - gailējot
+          - gailēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot gailējis
+          - esot gailējuši
+          - esot gailējusi
+          - esot gailējušas
+      - id: perfect future
+        values:
+          - būšot gailējis
+          - būšot gailējuši
+          - būšot gailējusi
+          - būšot gailējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gailētu
+          - gailētu
+          - gailētu
+          - gailētu
+      - id: past
+        values:
+          - būtu gailējis
+          - būtu gailējuši
+          - būtu gailējusi
+          - būtu gailējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāgail
+          - jāgailē
+      - id: past
+        values:
+          - bija jāgail
+          - bija jāgailē
+      - id: future
+        values:
+          - būs jāgail
+          - būs jāgailē
+      - id: reported
+        values:
+          - esot jāgail
+          - esot jāgailē
+      - id: conditional
+        values:
+          - būtu jāgail
+          - būtu jāgailē
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gailošs
+          - gailoši
+          - gailoša
+          - gailošas
+      - id: partly declinable
+        values:
+          - gailēdams
+          - gailēdami
+          - gailēdama
+          - gailēdamas
+      - id: indeclinable -ot
+        values:
+          - gailot
+          - gailot
+          - gailot
+          - gailot
+      - id: indeclinable -am
+        values:
+          - gailam
+          - gailam
+          - gailam
+          - gailam
+      - id: past active
+        values:
+          - gailējis
+          - gailējuši
+          - gailējusi
+          - gailējušas
+      - id: present passive
+        values:
+          - gailams
+          - gailami
+          - gailama
+          - gailamas
+      - id: past passive
+        values:
+          - gailēts
+          - gailēti
+          - gailēta
+          - gailētas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gailējošs
+          - gailējoši
+          - gailējoša
+          - gailējošas
+      - id: partly declinable
+        values:
+          - gailēdams
+          - gailēdami
+          - gailēdama
+          - gailēdamas
+      - id: indeclinable -ot
+        values:
+          - gailējot
+          - gailējot
+          - gailējot
+          - gailējot
+      - id: indeclinable -am
+        values:
+          - gailējam
+          - gailējam
+          - gailējam
+          - gailējam
+      - id: past active
+        values:
+          - gailējis
+          - gailējuši
+          - gailējusi
+          - gailējušas
+      - id: present passive
+        values:
+          - gailējams
+          - gailējami
+          - gailējama
+          - gailējamas
+      - id: past passive
+        values:
+          - gailēts
+          - gailēti
+          - gailēta
+          - gailētas

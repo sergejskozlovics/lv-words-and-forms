@@ -1,0 +1,244 @@
+entry: zobot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - zoboju
+          - zoboju
+          - zobošu
+      - id: second person singular
+        values:
+          - zobo
+          - zoboji
+          - zobosi
+      - id: third person singular
+        values:
+          - zobo
+          - zoboja
+          - zobos
+      - id: first person plural
+        values:
+          - zobojam
+          - zobojām
+          - zobosim
+      - id: second person plural
+        values:
+          - zobojat
+          - zobojāt
+          - "zobosiet, zobosit"
+      - id: third person plural
+        values:
+          - zobo
+          - zoboja
+          - zobos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu zobojis
+          - esmu zobojusi
+          - biju zobojis
+          - biju zobojusi
+          - būšu zobojis
+          - būšu zobojusi
+      - id: second person singular
+        values:
+          - esi zobojis
+          - esi zobojusi
+          - biji zobojis
+          - biji zobojusi
+          - būsi zobojis
+          - būsi zobojusi
+      - id: third person singular
+        values:
+          - ir zobojis
+          - ir zobojusi
+          - bija zobojis
+          - bija zobojusi
+          - būs zobojis
+          - būs zobojusi
+      - id: first person plural
+        values:
+          - esam zobojuši
+          - esam zobojušas
+          - bijām zobojuši
+          - bijām zobojušas
+          - būsim zobojuši
+          - būsim zobojušas
+      - id: second person plural
+        values:
+          - esat zobojuši
+          - esat zobojušas
+          - bijāt zobojuši
+          - bijāt zobojušas
+          - "būsiet zobojuši, būsit zobojuši"
+          - "būsiet zobojušas, būsit zobojušas"
+      - id: third person plural
+        values:
+          - ir zobojuši
+          - ir zobojušas
+          - bija zobojuši
+          - bija zobojušas
+          - būs zobojuši
+          - būs zobojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - zobo
+      - id: first person plural
+        values:
+          - "zobosim, zobojam"
+      - id: second person plural
+        values:
+          - zobojiet
+      - id: third person, singular and plural
+        values:
+          - lai zobo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - zobojot
+          - zobošot
+      - id: second person, singular and plural
+        values:
+          - zobojot
+          - zobošot
+      - id: third person, singular and plural
+        values:
+          - zobojot
+          - zobošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot zobojis
+          - esot zobojuši
+          - esot zobojusi
+          - esot zobojušas
+      - id: perfect future
+        values:
+          - būšot zobojis
+          - būšot zobojuši
+          - būšot zobojusi
+          - būšot zobojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - zobotu
+          - zobotu
+          - zobotu
+          - zobotu
+      - id: past
+        values:
+          - būtu zobojis
+          - būtu zobojuši
+          - būtu zobojusi
+          - būtu zobojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāzobo
+      - id: past
+        values:
+          - bija jāzobo
+      - id: future
+        values:
+          - būs jāzobo
+      - id: reported
+        values:
+          - esot jāzobo
+      - id: conditional
+        values:
+          - būtu jāzobo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - zobojošs
+          - zobojoši
+          - zobojoša
+          - zobojošas
+      - id: partly declinable
+        values:
+          - zobodams
+          - zobodami
+          - zobodama
+          - zobodamas
+      - id: indeclinable -ot
+        values:
+          - zobojot
+          - zobojot
+          - zobojot
+          - zobojot
+      - id: indeclinable -am
+        values:
+          - zobojam
+          - zobojam
+          - zobojam
+          - zobojam
+      - id: past active
+        values:
+          - zobojis
+          - zobojuši
+          - zobojusi
+          - zobojušas
+      - id: present passive
+        values:
+          - zobojams
+          - zobojami
+          - zobojama
+          - zobojamas
+      - id: past passive
+        values:
+          - zobots
+          - zoboti
+          - zobota
+          - zobotas

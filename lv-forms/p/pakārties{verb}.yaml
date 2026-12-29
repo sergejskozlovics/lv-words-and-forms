@@ -1,0 +1,244 @@
+entry: pakārties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pakaros**"
+          - pakāros
+          - pakāršos
+      - id: second person singular
+        values:
+          - "**pakaries**"
+          - pakāries
+          - pakārsies
+      - id: third person singular
+        values:
+          - "**pakaras**"
+          - pakārās
+          - pakārsies
+      - id: first person plural
+        values:
+          - "**pakaramies**"
+          - pakārāmies
+          - pakārsimies
+      - id: second person plural
+        values:
+          - "**pakaraties**"
+          - pakārāties
+          - "pakārsieties, pakārsities"
+      - id: third person plural
+        values:
+          - "**pakaras**"
+          - pakārās
+          - pakārsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pakāries
+          - esmu pakārusies
+          - biju pakāries
+          - biju pakārusies
+          - būšu pakāries
+          - būšu pakārusies
+      - id: second person singular
+        values:
+          - esi pakāries
+          - esi pakārusies
+          - biji pakāries
+          - biji pakārusies
+          - būsi pakāries
+          - būsi pakārusies
+      - id: third person singular
+        values:
+          - ir pakāries
+          - ir pakārusies
+          - bija pakāries
+          - bija pakārusies
+          - būs pakāries
+          - būs pakārusies
+      - id: first person plural
+        values:
+          - esam pakārušies
+          - esam pakārušās
+          - bijām pakārušies
+          - bijām pakārušās
+          - būsim pakārušies
+          - būsim pakārušās
+      - id: second person plural
+        values:
+          - esat pakārušies
+          - esat pakārušās
+          - bijāt pakārušies
+          - bijāt pakārušās
+          - "būsiet pakārušies, būsit pakārušies"
+          - "būsiet pakārušās, būsit pakārušās"
+      - id: third person plural
+        values:
+          - ir pakārušies
+          - ir pakārušās
+          - bija pakārušies
+          - bija pakārušās
+          - būs pakārušies
+          - būs pakārušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pakaries**"
+      - id: first person plural
+        values:
+          - pakārsimies
+      - id: second person plural
+        values:
+          - "**pakarieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pakaras**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pakaroties**"
+          - pakāršoties
+      - id: second person, singular and plural
+        values:
+          - "**pakaroties**"
+          - pakāršoties
+      - id: third person, singular and plural
+        values:
+          - "**pakaroties**"
+          - pakāršoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pakāries
+          - esot pakārušies
+          - esot pakārusies
+          - esot pakārušās
+      - id: perfect future
+        values:
+          - būšot pakāries
+          - būšot pakārušies
+          - būšot pakārusies
+          - būšot pakārušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pakārtos
+          - pakārtos
+          - pakārtos
+          - pakārtos
+      - id: past
+        values:
+          - būtu pakāries
+          - būtu pakārušies
+          - būtu pakārusies
+          - būtu pakārušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpakaras**"
+      - id: past
+        values:
+          - "bija **jāpakaras**"
+      - id: future
+        values:
+          - "būs **jāpakaras**"
+      - id: reported
+        values:
+          - "esot **jāpakaras**"
+      - id: conditional
+        values:
+          - "būtu **jāpakaras**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pakarošies**"
+          - "**pakarošies**"
+          - "**pakarošās**"
+          - "**pakarošās**"
+      - id: partly declinable
+        values:
+          - pakārdamies
+          - pakārdamies
+          - pakārdamās
+          - pakārdamās
+      - id: indeclinable -ot
+        values:
+          - "**pakaroties**"
+          - "**pakaroties**"
+          - "**pakaroties**"
+          - "**pakaroties**"
+      - id: indeclinable -am
+        values:
+          - "**pakaramies**"
+          - "**pakaramies**"
+          - "**pakaramies**"
+          - "**pakaramies**"
+      - id: past active
+        values:
+          - pakāries
+          - pakārušies
+          - pakārusies
+          - pakārušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

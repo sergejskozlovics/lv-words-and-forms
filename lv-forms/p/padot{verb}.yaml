@@ -1,0 +1,244 @@
+entry: padot
+part-of-speech: verb
+conjugation: irregular
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**padodu**"
+          - "**padevu**"
+          - "**padošu**"
+      - id: second person singular
+        values:
+          - "**padod**"
+          - "**padevi**"
+          - "**padosi**"
+      - id: third person singular
+        values:
+          - "**padod**"
+          - "**padeva**"
+          - "**pados**"
+      - id: first person plural
+        values:
+          - "**padodam**"
+          - "**padevām**"
+          - "**padosim**"
+      - id: second person plural
+        values:
+          - "**padodat**"
+          - "**padevāt**"
+          - "**padosiet**, **padosit**"
+      - id: third person plural
+        values:
+          - "**padod**"
+          - "**padeva**"
+          - "**pados**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **padevis**"
+          - "esmu **padevusi**"
+          - "biju **padevis**"
+          - "biju **padevusi**"
+          - "būšu **padevis**"
+          - "būšu **padevusi**"
+      - id: second person singular
+        values:
+          - "esi **padevis**"
+          - "esi **padevusi**"
+          - "biji **padevis**"
+          - "biji **padevusi**"
+          - "būsi **padevis**"
+          - "būsi **padevusi**"
+      - id: third person singular
+        values:
+          - "ir **padevis**"
+          - "ir **padevusi**"
+          - "bija **padevis**"
+          - "bija **padevusi**"
+          - "būs **padevis**"
+          - "būs **padevusi**"
+      - id: first person plural
+        values:
+          - "esam **padevuši**"
+          - "esam **padevušas**"
+          - "bijām **padevuši**"
+          - "bijām **padevušas**"
+          - "būsim **padevuši**"
+          - "būsim **padevušas**"
+      - id: second person plural
+        values:
+          - "esat **padevuši**"
+          - "esat **padevušas**"
+          - "bijāt **padevuši**"
+          - "bijāt **padevušas**"
+          - "būsiet **padevuši**, būsit **padevuši**"
+          - "būsiet **padevušas**, būsit **padevušas**"
+      - id: third person plural
+        values:
+          - "ir **padevuši**"
+          - "ir **padevušas**"
+          - "bija **padevuši**"
+          - "bija **padevušas**"
+          - "būs **padevuši**"
+          - "būs **padevušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**padod**"
+      - id: first person plural
+        values:
+          - "**padosim**"
+      - id: second person plural
+        values:
+          - "**padodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **padod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**padodot**"
+          - "**padošot**"
+      - id: second person, singular and plural
+        values:
+          - "**padodot**"
+          - "**padošot**"
+      - id: third person, singular and plural
+        values:
+          - "**padodot**"
+          - "**padošot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **padevis**"
+          - "esot **padevuši**"
+          - "esot **padevusi**"
+          - "esot **padevušas**"
+      - id: perfect future
+        values:
+          - "būšot **padevis**"
+          - "būšot **padevuši**"
+          - "būšot **padevusi**"
+          - "būšot **padevušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**padotu**"
+          - "**padotu**"
+          - "**padotu**"
+          - "**padotu**"
+      - id: past
+        values:
+          - "būtu **padevis**"
+          - "būtu **padevuši**"
+          - "būtu **padevusi**"
+          - "būtu **padevušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpadod**"
+      - id: past
+        values:
+          - "bija **jāpadod**"
+      - id: future
+        values:
+          - "būs **jāpadod**"
+      - id: reported
+        values:
+          - "esot **jāpadod**"
+      - id: conditional
+        values:
+          - "būtu **jāpadod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**padodošs**"
+          - "**padodoši**"
+          - "**padodoša**"
+          - "**padodošas**"
+      - id: partly declinable
+        values:
+          - "**padodams**"
+          - "**padodami**"
+          - "**padodama**"
+          - "**padodamas**"
+      - id: indeclinable -ot
+        values:
+          - "**padodot**"
+          - "**padodot**"
+          - "**padodot**"
+          - "**padodot**"
+      - id: indeclinable -am
+        values:
+          - "**padodam**"
+          - "**padodam**"
+          - "**padodam**"
+          - "**padodam**"
+      - id: past active
+        values:
+          - "**padevis**"
+          - "**padevuši**"
+          - "**padevusi**"
+          - "**padevušas**"
+      - id: present passive
+        values:
+          - "**padodams**"
+          - "**padodami**"
+          - "**padodama**"
+          - "**padodamas**"
+      - id: past passive
+        values:
+          - "**padots**"
+          - "**padoti**"
+          - "**padota**"
+          - "**padotas**"

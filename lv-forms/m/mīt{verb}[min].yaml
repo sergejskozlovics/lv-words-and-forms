@@ -1,0 +1,245 @@
+entry: mīt
+part-of-speech: verb
+conjugation: 1
+variant: min
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**minu**"
+          - "**minu**"
+          - mīšu
+      - id: second person singular
+        values:
+          - "**min**"
+          - "**mini**"
+          - mīsi
+      - id: third person singular
+        values:
+          - "**min**"
+          - "**mina**"
+          - mīs
+      - id: first person plural
+        values:
+          - "**minam**"
+          - "**minām**"
+          - mīsim
+      - id: second person plural
+        values:
+          - "**minat**"
+          - "**mināt**"
+          - "mīsiet, mīsit"
+      - id: third person plural
+        values:
+          - "**min**"
+          - "**mina**"
+          - mīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **minis**"
+          - "esmu **minusi**"
+          - "biju **minis**"
+          - "biju **minusi**"
+          - "būšu **minis**"
+          - "būšu **minusi**"
+      - id: second person singular
+        values:
+          - "esi **minis**"
+          - "esi **minusi**"
+          - "biji **minis**"
+          - "biji **minusi**"
+          - "būsi **minis**"
+          - "būsi **minusi**"
+      - id: third person singular
+        values:
+          - "ir **minis**"
+          - "ir **minusi**"
+          - "bija **minis**"
+          - "bija **minusi**"
+          - "būs **minis**"
+          - "būs **minusi**"
+      - id: first person plural
+        values:
+          - "esam **minuši**"
+          - "esam **minušas**"
+          - "bijām **minuši**"
+          - "bijām **minušas**"
+          - "būsim **minuši**"
+          - "būsim **minušas**"
+      - id: second person plural
+        values:
+          - "esat **minuši**"
+          - "esat **minušas**"
+          - "bijāt **minuši**"
+          - "bijāt **minušas**"
+          - "būsiet **minuši**, būsit **minuši**"
+          - "būsiet **minušas**, būsit **minušas**"
+      - id: third person plural
+        values:
+          - "ir **minuši**"
+          - "ir **minušas**"
+          - "bija **minuši**"
+          - "bija **minušas**"
+          - "būs **minuši**"
+          - "būs **minušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**min**"
+      - id: first person plural
+        values:
+          - "mīsim, **minam**"
+      - id: second person plural
+        values:
+          - "**miniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **min**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**minot**"
+          - mīšot
+      - id: second person, singular and plural
+        values:
+          - "**minot**"
+          - mīšot
+      - id: third person, singular and plural
+        values:
+          - "**minot**"
+          - mīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **minis**"
+          - "esot **minuši**"
+          - "esot **minusi**"
+          - "esot **minušas**"
+      - id: perfect future
+        values:
+          - "būšot **minis**"
+          - "būšot **minuši**"
+          - "būšot **minusi**"
+          - "būšot **minušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mītu
+          - mītu
+          - mītu
+          - mītu
+      - id: past
+        values:
+          - "būtu **minis**"
+          - "būtu **minuši**"
+          - "būtu **minusi**"
+          - "būtu **minušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmin**"
+      - id: past
+        values:
+          - "bija **jāmin**"
+      - id: future
+        values:
+          - "būs **jāmin**"
+      - id: reported
+        values:
+          - "esot **jāmin**"
+      - id: conditional
+        values:
+          - "būtu **jāmin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**minošs**"
+          - "**minoši**"
+          - "**minoša**"
+          - "**minošas**"
+      - id: partly declinable
+        values:
+          - mīdams
+          - mīdami
+          - mīdama
+          - mīdamas
+      - id: indeclinable -ot
+        values:
+          - "**minot**"
+          - "**minot**"
+          - "**minot**"
+          - "**minot**"
+      - id: indeclinable -am
+        values:
+          - "**minam**"
+          - "**minam**"
+          - "**minam**"
+          - "**minam**"
+      - id: past active
+        values:
+          - "**minis**"
+          - "**minuši**"
+          - "**minusi**"
+          - "**minušas**"
+      - id: present passive
+        values:
+          - "**minams**"
+          - "**minami**"
+          - "**minama**"
+          - "**minamas**"
+      - id: past passive
+        values:
+          - mīts
+          - mīti
+          - mīta
+          - mītas

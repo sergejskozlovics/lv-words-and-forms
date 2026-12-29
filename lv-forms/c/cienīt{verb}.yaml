@@ -1,0 +1,364 @@
+entry: cienīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - cienu
+          - cienīju
+          - cienīšu
+      - id: second person singular
+        values:
+          - cieni
+          - cienīji
+          - cienīsi
+      - id: third person singular
+        values:
+          - ciena
+          - cienīja
+          - cienīs
+      - id: first person plural
+        values:
+          - cienām
+          - cienījām
+          - cienīsim
+      - id: second person plural
+        values:
+          - cienāt
+          - cienījāt
+          - "cienīsiet, cienīsit"
+      - id: third person plural
+        values:
+          - ciena
+          - cienīja
+          - cienīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - cienīju
+          - cienīju
+          - cienīšu
+      - id: second person singular
+        values:
+          - cienī
+          - cienīji
+          - cienīsi
+      - id: third person singular
+        values:
+          - cienī
+          - cienīja
+          - cienīs
+      - id: first person plural
+        values:
+          - cienījam
+          - cienījām
+          - cienīsim
+      - id: second person plural
+        values:
+          - cienījat
+          - cienījāt
+          - "cienīsiet, cienīsit"
+      - id: third person plural
+        values:
+          - cienī
+          - cienīja
+          - cienīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu cienījis
+          - esmu cienījusi
+          - biju cienījis
+          - biju cienījusi
+          - būšu cienījis
+          - būšu cienījusi
+      - id: second person singular
+        values:
+          - esi cienījis
+          - esi cienījusi
+          - biji cienījis
+          - biji cienījusi
+          - būsi cienījis
+          - būsi cienījusi
+      - id: third person singular
+        values:
+          - ir cienījis
+          - ir cienījusi
+          - bija cienījis
+          - bija cienījusi
+          - būs cienījis
+          - būs cienījusi
+      - id: first person plural
+        values:
+          - esam cienījuši
+          - esam cienījušas
+          - bijām cienījuši
+          - bijām cienījušas
+          - būsim cienījuši
+          - būsim cienījušas
+      - id: second person plural
+        values:
+          - esat cienījuši
+          - esat cienījušas
+          - bijāt cienījuši
+          - bijāt cienījušas
+          - "būsiet cienījuši, būsit cienījuši"
+          - "būsiet cienījušas, būsit cienījušas"
+      - id: third person plural
+        values:
+          - ir cienījuši
+          - ir cienījušas
+          - bija cienījuši
+          - bija cienījušas
+          - būs cienījuši
+          - būs cienījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - cieni
+          - cienī
+      - id: first person plural
+        values:
+          - cienīsim
+          - cienīsim
+      - id: second person plural
+        values:
+          - cieniet
+          - cienījiet
+      - id: third person, singular and plural
+        values:
+          - lai ciena
+          - lai cienī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - cienot
+          - cienīšot
+      - id: second person, singular and plural
+        values:
+          - cienot
+          - cienīšot
+      - id: third person, singular and plural
+        values:
+          - cienot
+          - cienīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - cienījot
+          - cienīšot
+      - id: second person, singular and plural
+        values:
+          - cienījot
+          - cienīšot
+      - id: third person, singular and plural
+        values:
+          - cienījot
+          - cienīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot cienījis
+          - esot cienījuši
+          - esot cienījusi
+          - esot cienījušas
+      - id: perfect future
+        values:
+          - būšot cienījis
+          - būšot cienījuši
+          - būšot cienījusi
+          - būšot cienījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - cienītu
+          - cienītu
+          - cienītu
+          - cienītu
+      - id: past
+        values:
+          - būtu cienījis
+          - būtu cienījuši
+          - būtu cienījusi
+          - būtu cienījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāciena
+          - jācienī
+      - id: past
+        values:
+          - bija jāciena
+          - bija jācienī
+      - id: future
+        values:
+          - būs jāciena
+          - būs jācienī
+      - id: reported
+        values:
+          - esot jāciena
+          - esot jācienī
+      - id: conditional
+        values:
+          - būtu jāciena
+          - būtu jācienī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - cienošs
+          - cienoši
+          - cienoša
+          - cienošas
+      - id: partly declinable
+        values:
+          - cienīdams
+          - cienīdami
+          - cienīdama
+          - cienīdamas
+      - id: indeclinable -ot
+        values:
+          - cienot
+          - cienot
+          - cienot
+          - cienot
+      - id: indeclinable -am
+        values:
+          - cienām
+          - cienām
+          - cienām
+          - cienām
+      - id: past active
+        values:
+          - cienījis
+          - cienījuši
+          - cienījusi
+          - cienījušas
+      - id: present passive
+        values:
+          - cienāms
+          - cienāmi
+          - cienāma
+          - cienāmas
+      - id: past passive
+        values:
+          - cienīts
+          - cienīti
+          - cienīta
+          - cienītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - cienījošs
+          - cienījoši
+          - cienījoša
+          - cienījošas
+      - id: partly declinable
+        values:
+          - cienīdams
+          - cienīdami
+          - cienīdama
+          - cienīdamas
+      - id: indeclinable -ot
+        values:
+          - cienījot
+          - cienījot
+          - cienījot
+          - cienījot
+      - id: indeclinable -am
+        values:
+          - cienījam
+          - cienījam
+          - cienījam
+          - cienījam
+      - id: past active
+        values:
+          - cienījis
+          - cienījuši
+          - cienījusi
+          - cienījušas
+      - id: present passive
+        values:
+          - cienījams
+          - cienījami
+          - cienījama
+          - cienījamas
+      - id: past passive
+        values:
+          - cienīts
+          - cienīti
+          - cienīta
+          - cienītas

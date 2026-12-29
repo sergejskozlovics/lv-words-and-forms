@@ -1,0 +1,244 @@
+entry: lenkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**lencu**"
+          - "**lencu**"
+          - lenkšu
+      - id: second person singular
+        values:
+          - "**lenc**"
+          - "**lenci**"
+          - lenksi
+      - id: third person singular
+        values:
+          - "**lenc**"
+          - "**lenca**"
+          - lenks
+      - id: first person plural
+        values:
+          - "**lencam**"
+          - "**lencām**"
+          - lenksim
+      - id: second person plural
+        values:
+          - "**lencat**"
+          - "**lencāt**"
+          - "lenksiet, lenksit"
+      - id: third person plural
+        values:
+          - "**lenc**"
+          - "**lenca**"
+          - lenks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **lencis**"
+          - esmu lenkusi
+          - "biju **lencis**"
+          - biju lenkusi
+          - "būšu **lencis**"
+          - būšu lenkusi
+      - id: second person singular
+        values:
+          - "esi **lencis**"
+          - esi lenkusi
+          - "biji **lencis**"
+          - biji lenkusi
+          - "būsi **lencis**"
+          - būsi lenkusi
+      - id: third person singular
+        values:
+          - "ir **lencis**"
+          - ir lenkusi
+          - "bija **lencis**"
+          - bija lenkusi
+          - "būs **lencis**"
+          - būs lenkusi
+      - id: first person plural
+        values:
+          - esam lenkuši
+          - esam lenkušas
+          - bijām lenkuši
+          - bijām lenkušas
+          - būsim lenkuši
+          - būsim lenkušas
+      - id: second person plural
+        values:
+          - esat lenkuši
+          - esat lenkušas
+          - bijāt lenkuši
+          - bijāt lenkušas
+          - "būsiet lenkuši, būsit lenkuši"
+          - "būsiet lenkušas, būsit lenkušas"
+      - id: third person plural
+        values:
+          - ir lenkuši
+          - ir lenkušas
+          - bija lenkuši
+          - bija lenkušas
+          - būs lenkuši
+          - būs lenkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**lenc**"
+      - id: first person plural
+        values:
+          - lenksim
+      - id: second person plural
+        values:
+          - "**lenciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **lenc**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**lencot**"
+          - lenkšot
+      - id: second person, singular and plural
+        values:
+          - "**lencot**"
+          - lenkšot
+      - id: third person, singular and plural
+        values:
+          - "**lencot**"
+          - lenkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **lencis**"
+          - esot lenkuši
+          - esot lenkusi
+          - esot lenkušas
+      - id: perfect future
+        values:
+          - "būšot **lencis**"
+          - būšot lenkuši
+          - būšot lenkusi
+          - būšot lenkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lenktu
+          - lenktu
+          - lenktu
+          - lenktu
+      - id: past
+        values:
+          - "būtu **lencis**"
+          - būtu lenkuši
+          - būtu lenkusi
+          - būtu lenkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālenc**"
+      - id: past
+        values:
+          - "bija **jālenc**"
+      - id: future
+        values:
+          - "būs **jālenc**"
+      - id: reported
+        values:
+          - "esot **jālenc**"
+      - id: conditional
+        values:
+          - "būtu **jālenc**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**lencošs**"
+          - "**lencoši**"
+          - "**lencoša**"
+          - "**lencošas**"
+      - id: partly declinable
+        values:
+          - lenkdams
+          - lenkdami
+          - lenkdama
+          - lenkdamas
+      - id: indeclinable -ot
+        values:
+          - "**lencot**"
+          - "**lencot**"
+          - "**lencot**"
+          - "**lencot**"
+      - id: indeclinable -am
+        values:
+          - "**lencam**"
+          - "**lencam**"
+          - "**lencam**"
+          - "**lencam**"
+      - id: past active
+        values:
+          - "**lencis**"
+          - lenkuši
+          - lenkusi
+          - lenkušas
+      - id: present passive
+        values:
+          - "**lencams**"
+          - "**lencami**"
+          - "**lencama**"
+          - "**lencamas**"
+      - id: past passive
+        values:
+          - lenkts
+          - lenkti
+          - lenkta
+          - lenktas

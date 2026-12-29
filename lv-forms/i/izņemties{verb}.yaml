@@ -1,0 +1,244 @@
+entry: izņemties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izņemos
+          - "**izņēmos**"
+          - izņemšos
+      - id: second person singular
+        values:
+          - izņemies
+          - "**izņēmies**"
+          - izņemsies
+      - id: third person singular
+        values:
+          - izņemas
+          - "**izņēmās**"
+          - izņemsies
+      - id: first person plural
+        values:
+          - izņemamies
+          - "**izņēmāmies**"
+          - izņemsimies
+      - id: second person plural
+        values:
+          - izņematies
+          - "**izņēmāties**"
+          - "izņemsieties, izņemsities"
+      - id: third person plural
+        values:
+          - izņemas
+          - "**izņēmās**"
+          - izņemsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izņēmies**"
+          - "esmu **izņēmusies**"
+          - "biju **izņēmies**"
+          - "biju **izņēmusies**"
+          - "būšu **izņēmies**"
+          - "būšu **izņēmusies**"
+      - id: second person singular
+        values:
+          - "esi **izņēmies**"
+          - "esi **izņēmusies**"
+          - "biji **izņēmies**"
+          - "biji **izņēmusies**"
+          - "būsi **izņēmies**"
+          - "būsi **izņēmusies**"
+      - id: third person singular
+        values:
+          - "ir **izņēmies**"
+          - "ir **izņēmusies**"
+          - "bija **izņēmies**"
+          - "bija **izņēmusies**"
+          - "būs **izņēmies**"
+          - "būs **izņēmusies**"
+      - id: first person plural
+        values:
+          - "esam **izņēmušies**"
+          - "esam **izņēmušās**"
+          - "bijām **izņēmušies**"
+          - "bijām **izņēmušās**"
+          - "būsim **izņēmušies**"
+          - "būsim **izņēmušās**"
+      - id: second person plural
+        values:
+          - "esat **izņēmušies**"
+          - "esat **izņēmušās**"
+          - "bijāt **izņēmušies**"
+          - "bijāt **izņēmušās**"
+          - "būsiet **izņēmušies**, būsit **izņēmušies**"
+          - "būsiet **izņēmušās**, būsit **izņēmušās**"
+      - id: third person plural
+        values:
+          - "ir **izņēmušies**"
+          - "ir **izņēmušās**"
+          - "bija **izņēmušies**"
+          - "bija **izņēmušās**"
+          - "būs **izņēmušies**"
+          - "būs **izņēmušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izņemies
+      - id: first person plural
+        values:
+          - "izņemsimies, izņemamies"
+      - id: second person plural
+        values:
+          - izņemieties
+      - id: third person, singular and plural
+        values:
+          - lai izņemas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izņemoties
+          - izņemšoties
+      - id: second person, singular and plural
+        values:
+          - izņemoties
+          - izņemšoties
+      - id: third person, singular and plural
+        values:
+          - izņemoties
+          - izņemšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izņēmies**"
+          - "esot **izņēmušies**"
+          - "esot **izņēmusies**"
+          - "esot **izņēmušās**"
+      - id: perfect future
+        values:
+          - "būšot **izņēmies**"
+          - "būšot **izņēmušies**"
+          - "būšot **izņēmusies**"
+          - "būšot **izņēmušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izņemtos
+          - izņemtos
+          - izņemtos
+          - izņemtos
+      - id: past
+        values:
+          - "būtu **izņēmies**"
+          - "būtu **izņēmušies**"
+          - "būtu **izņēmusies**"
+          - "būtu **izņēmušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizņemas
+      - id: past
+        values:
+          - bija jāizņemas
+      - id: future
+        values:
+          - būs jāizņemas
+      - id: reported
+        values:
+          - esot jāizņemas
+      - id: conditional
+        values:
+          - būtu jāizņemas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izņemošies
+          - izņemošies
+          - izņemošās
+          - izņemošās
+      - id: partly declinable
+        values:
+          - izņemdamies
+          - izņemdamies
+          - izņemdamās
+          - izņemdamās
+      - id: indeclinable -ot
+        values:
+          - izņemoties
+          - izņemoties
+          - izņemoties
+          - izņemoties
+      - id: indeclinable -am
+        values:
+          - izņemamies
+          - izņemamies
+          - izņemamies
+          - izņemamies
+      - id: past active
+        values:
+          - "**izņēmies**"
+          - "**izņēmušies**"
+          - "**izņēmusies**"
+          - "**izņēmušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

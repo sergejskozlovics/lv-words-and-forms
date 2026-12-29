@@ -1,0 +1,245 @@
+entry: samīt
+part-of-speech: verb
+conjugation: 1
+variant: samin
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saminu**"
+          - "**saminu**"
+          - samīšu
+      - id: second person singular
+        values:
+          - "**samin**"
+          - "**samini**"
+          - samīsi
+      - id: third person singular
+        values:
+          - "**samin**"
+          - "**samina**"
+          - samīs
+      - id: first person plural
+        values:
+          - "**saminam**"
+          - "**saminām**"
+          - samīsim
+      - id: second person plural
+        values:
+          - "**saminat**"
+          - "**samināt**"
+          - "samīsiet, samīsit"
+      - id: third person plural
+        values:
+          - "**samin**"
+          - "**samina**"
+          - samīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saminis**"
+          - "esmu **saminusi**"
+          - "biju **saminis**"
+          - "biju **saminusi**"
+          - "būšu **saminis**"
+          - "būšu **saminusi**"
+      - id: second person singular
+        values:
+          - "esi **saminis**"
+          - "esi **saminusi**"
+          - "biji **saminis**"
+          - "biji **saminusi**"
+          - "būsi **saminis**"
+          - "būsi **saminusi**"
+      - id: third person singular
+        values:
+          - "ir **saminis**"
+          - "ir **saminusi**"
+          - "bija **saminis**"
+          - "bija **saminusi**"
+          - "būs **saminis**"
+          - "būs **saminusi**"
+      - id: first person plural
+        values:
+          - "esam **saminuši**"
+          - "esam **saminušas**"
+          - "bijām **saminuši**"
+          - "bijām **saminušas**"
+          - "būsim **saminuši**"
+          - "būsim **saminušas**"
+      - id: second person plural
+        values:
+          - "esat **saminuši**"
+          - "esat **saminušas**"
+          - "bijāt **saminuši**"
+          - "bijāt **saminušas**"
+          - "būsiet **saminuši**, būsit **saminuši**"
+          - "būsiet **saminušas**, būsit **saminušas**"
+      - id: third person plural
+        values:
+          - "ir **saminuši**"
+          - "ir **saminušas**"
+          - "bija **saminuši**"
+          - "bija **saminušas**"
+          - "būs **saminuši**"
+          - "būs **saminušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**samin**"
+      - id: first person plural
+        values:
+          - "samīsim, **saminam**"
+      - id: second person plural
+        values:
+          - "**saminiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **samin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saminot**"
+          - samīšot
+      - id: second person, singular and plural
+        values:
+          - "**saminot**"
+          - samīšot
+      - id: third person, singular and plural
+        values:
+          - "**saminot**"
+          - samīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saminis**"
+          - "esot **saminuši**"
+          - "esot **saminusi**"
+          - "esot **saminušas**"
+      - id: perfect future
+        values:
+          - "būšot **saminis**"
+          - "būšot **saminuši**"
+          - "būšot **saminusi**"
+          - "būšot **saminušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - samītu
+          - samītu
+          - samītu
+          - samītu
+      - id: past
+        values:
+          - "būtu **saminis**"
+          - "būtu **saminuši**"
+          - "būtu **saminusi**"
+          - "būtu **saminušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsamin**"
+      - id: past
+        values:
+          - "bija **jāsamin**"
+      - id: future
+        values:
+          - "būs **jāsamin**"
+      - id: reported
+        values:
+          - "esot **jāsamin**"
+      - id: conditional
+        values:
+          - "būtu **jāsamin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saminošs**"
+          - "**saminoši**"
+          - "**saminoša**"
+          - "**saminošas**"
+      - id: partly declinable
+        values:
+          - samīdams
+          - samīdami
+          - samīdama
+          - samīdamas
+      - id: indeclinable -ot
+        values:
+          - "**saminot**"
+          - "**saminot**"
+          - "**saminot**"
+          - "**saminot**"
+      - id: indeclinable -am
+        values:
+          - "**saminam**"
+          - "**saminam**"
+          - "**saminam**"
+          - "**saminam**"
+      - id: past active
+        values:
+          - "**saminis**"
+          - "**saminuši**"
+          - "**saminusi**"
+          - "**saminušas**"
+      - id: present passive
+        values:
+          - "**saminams**"
+          - "**saminami**"
+          - "**saminama**"
+          - "**saminamas**"
+      - id: past passive
+        values:
+          - samīts
+          - samīti
+          - samīta
+          - samītas

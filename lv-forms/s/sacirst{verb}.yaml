@@ -1,0 +1,244 @@
+entry: sacirst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sacērtu**"
+          - "**sacirtu**"
+          - "**sacirtīšu**"
+      - id: second person singular
+        values:
+          - "**sacērt**"
+          - "**sacirti**"
+          - "**sacirtīsi**"
+      - id: third person singular
+        values:
+          - "**sacērt**"
+          - "**sacirta**"
+          - "**sacirtīs**"
+      - id: first person plural
+        values:
+          - "**sacērtam**"
+          - "**sacirtām**"
+          - "**sacirtīsim**"
+      - id: second person plural
+        values:
+          - "**sacērtat**"
+          - "**sacirtāt**"
+          - "**sacirtīsiet**, **sacirtīsit**"
+      - id: third person plural
+        values:
+          - "**sacērt**"
+          - "**sacirta**"
+          - "**sacirtīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sacirtis**"
+          - "esmu **sacirtusi**"
+          - "biju **sacirtis**"
+          - "biju **sacirtusi**"
+          - "būšu **sacirtis**"
+          - "būšu **sacirtusi**"
+      - id: second person singular
+        values:
+          - "esi **sacirtis**"
+          - "esi **sacirtusi**"
+          - "biji **sacirtis**"
+          - "biji **sacirtusi**"
+          - "būsi **sacirtis**"
+          - "būsi **sacirtusi**"
+      - id: third person singular
+        values:
+          - "ir **sacirtis**"
+          - "ir **sacirtusi**"
+          - "bija **sacirtis**"
+          - "bija **sacirtusi**"
+          - "būs **sacirtis**"
+          - "būs **sacirtusi**"
+      - id: first person plural
+        values:
+          - "esam **sacirtuši**"
+          - "esam **sacirtušas**"
+          - "bijām **sacirtuši**"
+          - "bijām **sacirtušas**"
+          - "būsim **sacirtuši**"
+          - "būsim **sacirtušas**"
+      - id: second person plural
+        values:
+          - "esat **sacirtuši**"
+          - "esat **sacirtušas**"
+          - "bijāt **sacirtuši**"
+          - "bijāt **sacirtušas**"
+          - "būsiet **sacirtuši**, būsit **sacirtuši**"
+          - "būsiet **sacirtušas**, būsit **sacirtušas**"
+      - id: third person plural
+        values:
+          - "ir **sacirtuši**"
+          - "ir **sacirtušas**"
+          - "bija **sacirtuši**"
+          - "bija **sacirtušas**"
+          - "būs **sacirtuši**"
+          - "būs **sacirtušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sacērt**"
+      - id: first person plural
+        values:
+          - "**sacirtīsim**"
+      - id: second person plural
+        values:
+          - "**sacērtiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sacērt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sacērtot**"
+          - "**sacirtīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sacērtot**"
+          - "**sacirtīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sacērtot**"
+          - "**sacirtīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sacirtis**"
+          - "esot **sacirtuši**"
+          - "esot **sacirtusi**"
+          - "esot **sacirtušas**"
+      - id: perfect future
+        values:
+          - "būšot **sacirtis**"
+          - "būšot **sacirtuši**"
+          - "būšot **sacirtusi**"
+          - "būšot **sacirtušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sacirstu
+          - sacirstu
+          - sacirstu
+          - sacirstu
+      - id: past
+        values:
+          - "būtu **sacirtis**"
+          - "būtu **sacirtuši**"
+          - "būtu **sacirtusi**"
+          - "būtu **sacirtušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsacērt**"
+      - id: past
+        values:
+          - "bija **jāsacērt**"
+      - id: future
+        values:
+          - "būs **jāsacērt**"
+      - id: reported
+        values:
+          - "esot **jāsacērt**"
+      - id: conditional
+        values:
+          - "būtu **jāsacērt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sacērtošs**"
+          - "**sacērtoši**"
+          - "**sacērtoša**"
+          - "**sacērtošas**"
+      - id: partly declinable
+        values:
+          - "**sacirzdams**"
+          - "**sacirzdami**"
+          - "**sacirzdama**"
+          - "**sacirzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sacērtot**"
+          - "**sacērtot**"
+          - "**sacērtot**"
+          - "**sacērtot**"
+      - id: indeclinable -am
+        values:
+          - "**sacērtam**"
+          - "**sacērtam**"
+          - "**sacērtam**"
+          - "**sacērtam**"
+      - id: past active
+        values:
+          - "**sacirtis**"
+          - "**sacirtuši**"
+          - "**sacirtusi**"
+          - "**sacirtušas**"
+      - id: present passive
+        values:
+          - "**sacērtams**"
+          - "**sacērtami**"
+          - "**sacērtama**"
+          - "**sacērtamas**"
+      - id: past passive
+        values:
+          - sacirsts
+          - sacirsti
+          - sacirsta
+          - sacirstas

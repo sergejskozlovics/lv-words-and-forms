@@ -1,0 +1,244 @@
+entry: mangot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mangoju
+          - mangoju
+          - mangošu
+      - id: second person singular
+        values:
+          - mango
+          - mangoji
+          - mangosi
+      - id: third person singular
+        values:
+          - mango
+          - mangoja
+          - mangos
+      - id: first person plural
+        values:
+          - mangojam
+          - mangojām
+          - mangosim
+      - id: second person plural
+        values:
+          - mangojat
+          - mangojāt
+          - "mangosiet, mangosit"
+      - id: third person plural
+        values:
+          - mango
+          - mangoja
+          - mangos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu mangojis
+          - esmu mangojusi
+          - biju mangojis
+          - biju mangojusi
+          - būšu mangojis
+          - būšu mangojusi
+      - id: second person singular
+        values:
+          - esi mangojis
+          - esi mangojusi
+          - biji mangojis
+          - biji mangojusi
+          - būsi mangojis
+          - būsi mangojusi
+      - id: third person singular
+        values:
+          - ir mangojis
+          - ir mangojusi
+          - bija mangojis
+          - bija mangojusi
+          - būs mangojis
+          - būs mangojusi
+      - id: first person plural
+        values:
+          - esam mangojuši
+          - esam mangojušas
+          - bijām mangojuši
+          - bijām mangojušas
+          - būsim mangojuši
+          - būsim mangojušas
+      - id: second person plural
+        values:
+          - esat mangojuši
+          - esat mangojušas
+          - bijāt mangojuši
+          - bijāt mangojušas
+          - "būsiet mangojuši, būsit mangojuši"
+          - "būsiet mangojušas, būsit mangojušas"
+      - id: third person plural
+        values:
+          - ir mangojuši
+          - ir mangojušas
+          - bija mangojuši
+          - bija mangojušas
+          - būs mangojuši
+          - būs mangojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mango
+      - id: first person plural
+        values:
+          - mangosim
+      - id: second person plural
+        values:
+          - mangojiet
+      - id: third person, singular and plural
+        values:
+          - lai mango
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - mangojot
+          - mangošot
+      - id: second person, singular and plural
+        values:
+          - mangojot
+          - mangošot
+      - id: third person, singular and plural
+        values:
+          - mangojot
+          - mangošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot mangojis
+          - esot mangojuši
+          - esot mangojusi
+          - esot mangojušas
+      - id: perfect future
+        values:
+          - būšot mangojis
+          - būšot mangojuši
+          - būšot mangojusi
+          - būšot mangojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mangotu
+          - mangotu
+          - mangotu
+          - mangotu
+      - id: past
+        values:
+          - būtu mangojis
+          - būtu mangojuši
+          - būtu mangojusi
+          - būtu mangojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmango
+      - id: past
+        values:
+          - bija jāmango
+      - id: future
+        values:
+          - būs jāmango
+      - id: reported
+        values:
+          - esot jāmango
+      - id: conditional
+        values:
+          - būtu jāmango
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mangojošs
+          - mangojoši
+          - mangojoša
+          - mangojošas
+      - id: partly declinable
+        values:
+          - mangodams
+          - mangodami
+          - mangodama
+          - mangodamas
+      - id: indeclinable -ot
+        values:
+          - mangojot
+          - mangojot
+          - mangojot
+          - mangojot
+      - id: indeclinable -am
+        values:
+          - mangojam
+          - mangojam
+          - mangojam
+          - mangojam
+      - id: past active
+        values:
+          - mangojis
+          - mangojuši
+          - mangojusi
+          - mangojušas
+      - id: present passive
+        values:
+          - mangojams
+          - mangojami
+          - mangojama
+          - mangojamas
+      - id: past passive
+        values:
+          - mangots
+          - mangoti
+          - mangota
+          - mangotas

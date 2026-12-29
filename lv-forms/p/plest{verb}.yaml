@@ -1,0 +1,244 @@
+entry: plest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**plešu**"
+          - "**pletu**, **plētu**"
+          - "**pletīšu**"
+      - id: second person singular
+        values:
+          - "**plet**"
+          - "**pleti**, **plēti**"
+          - "**pletīsi**"
+      - id: third person singular
+        values:
+          - "**pleš**"
+          - "**pleta**, **plēta**"
+          - "**pletīs**"
+      - id: first person plural
+        values:
+          - "**plešam**"
+          - "**pletām**, **plētām**"
+          - "**pletīsim**"
+      - id: second person plural
+        values:
+          - "**plešat**"
+          - "**pletāt**, **plētāt**"
+          - "**pletīsiet**, **pletīsit**"
+      - id: third person plural
+        values:
+          - "**pleš**"
+          - "**pleta**, **plēta**"
+          - "**pletīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pletis**, esmu **plētis**"
+          - "esmu **pletusi**, esmu **plētusi**"
+          - "biju **pletis**, biju **plētis**"
+          - "biju **pletusi**, biju **plētusi**"
+          - "būšu **pletis**, būšu **plētis**"
+          - "būšu **pletusi**, būšu **plētusi**"
+      - id: second person singular
+        values:
+          - "esi **pletis**, esi **plētis**"
+          - "esi **pletusi**, esi **plētusi**"
+          - "biji **pletis**, biji **plētis**"
+          - "biji **pletusi**, biji **plētusi**"
+          - "būsi **pletis**, būsi **plētis**"
+          - "būsi **pletusi**, būsi **plētusi**"
+      - id: third person singular
+        values:
+          - "ir **pletis**, ir **plētis**"
+          - "ir **pletusi**, ir **plētusi**"
+          - "bija **pletis**, bija **plētis**"
+          - "bija **pletusi**, bija **plētusi**"
+          - "būs **pletis**, būs **plētis**"
+          - "būs **pletusi**, būs **plētusi**"
+      - id: first person plural
+        values:
+          - "esam **pletuši**, esam **plētuši**"
+          - "esam **pletušas**, esam **plētušas**"
+          - "bijām **pletuši**, bijām **plētuši**"
+          - "bijām **pletušas**, bijām **plētušas**"
+          - "būsim **pletuši**, būsim **plētuši**"
+          - "būsim **pletušas**, būsim **plētušas**"
+      - id: second person plural
+        values:
+          - "esat **pletuši**, esat **plētuši**"
+          - "esat **pletušas**, esat **plētušas**"
+          - "bijāt **pletuši**, bijāt **plētuši**"
+          - "bijāt **pletušas**, bijāt **plētušas**"
+          - "būsiet **pletuši**, būsiet **plētuši**, būsit **pletuši**, būsit **plētuši**"
+          - "būsiet **pletušas**, būsiet **plētušas**, būsit **pletušas**, būsit **plētušas**"
+      - id: third person plural
+        values:
+          - "ir **pletuši**, ir **plētuši**"
+          - "ir **pletušas**, ir **plētušas**"
+          - "bija **pletuši**, bija **plētuši**"
+          - "bija **pletušas**, bija **plētušas**"
+          - "būs **pletuši**, būs **plētuši**"
+          - "būs **pletušas**, būs **plētušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**plet**"
+      - id: first person plural
+        values:
+          - "**pletīsim**, **plešam**"
+      - id: second person plural
+        values:
+          - "**pletiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pleš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**plešot**"
+          - "**pletīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**plešot**"
+          - "**pletīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**plešot**"
+          - "**pletīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pletis**, esot **plētis**"
+          - "esot **pletuši**, esot **plētuši**"
+          - "esot **pletusi**, esot **plētusi**"
+          - "esot **pletušas**, esot **plētušas**"
+      - id: perfect future
+        values:
+          - "būšot **pletis**, būšot **plētis**"
+          - "būšot **pletuši**, būšot **plētuši**"
+          - "būšot **pletusi**, būšot **plētusi**"
+          - "būšot **pletušas**, būšot **plētušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - plestu
+          - plestu
+          - plestu
+          - plestu
+      - id: past
+        values:
+          - "būtu **pletis**, būtu **plētis**"
+          - "būtu **pletuši**, būtu **plētuši**"
+          - "būtu **pletusi**, būtu **plētusi**"
+          - "būtu **pletušas**, būtu **plētušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpleš**"
+      - id: past
+        values:
+          - "bija **jāpleš**"
+      - id: future
+        values:
+          - "būs **jāpleš**"
+      - id: reported
+        values:
+          - "esot **jāpleš**"
+      - id: conditional
+        values:
+          - "būtu **jāpleš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**plešošs**"
+          - "**plešoši**"
+          - "**plešoša**"
+          - "**plešošas**"
+      - id: partly declinable
+        values:
+          - "**plezdams**"
+          - "**plezdami**"
+          - "**plezdama**"
+          - "**plezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**plešot**"
+          - "**plešot**"
+          - "**plešot**"
+          - "**plešot**"
+      - id: indeclinable -am
+        values:
+          - "**plešam**"
+          - "**plešam**"
+          - "**plešam**"
+          - "**plešam**"
+      - id: past active
+        values:
+          - "**pletis**, **plētis**"
+          - "**pletuši**, **plētuši**"
+          - "**pletusi**, **plētusi**"
+          - "**pletušas**, **plētušas**"
+      - id: present passive
+        values:
+          - "**plešams**"
+          - "**plešami**"
+          - "**plešama**"
+          - "**plešamas**"
+      - id: past passive
+        values:
+          - plests
+          - plesti
+          - plesta
+          - plestas

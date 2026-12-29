@@ -1,0 +1,244 @@
+entry: pagrimt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pagrimstu
+          - pagrimu
+          - pagrimšu
+      - id: second person singular
+        values:
+          - pagrimsti
+          - pagrimi
+          - pagrimsi
+      - id: third person singular
+        values:
+          - pagrimst
+          - pagrima
+          - pagrims
+      - id: first person plural
+        values:
+          - pagrimstam
+          - pagrimām
+          - pagrimsim
+      - id: second person plural
+        values:
+          - pagrimstat
+          - pagrimāt
+          - "pagrimsiet, pagrimsit"
+      - id: third person plural
+        values:
+          - pagrimst
+          - pagrima
+          - pagrims
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pagrimis
+          - esmu pagrimusi
+          - biju pagrimis
+          - biju pagrimusi
+          - būšu pagrimis
+          - būšu pagrimusi
+      - id: second person singular
+        values:
+          - esi pagrimis
+          - esi pagrimusi
+          - biji pagrimis
+          - biji pagrimusi
+          - būsi pagrimis
+          - būsi pagrimusi
+      - id: third person singular
+        values:
+          - ir pagrimis
+          - ir pagrimusi
+          - bija pagrimis
+          - bija pagrimusi
+          - būs pagrimis
+          - būs pagrimusi
+      - id: first person plural
+        values:
+          - esam pagrimuši
+          - esam pagrimušas
+          - bijām pagrimuši
+          - bijām pagrimušas
+          - būsim pagrimuši
+          - būsim pagrimušas
+      - id: second person plural
+        values:
+          - esat pagrimuši
+          - esat pagrimušas
+          - bijāt pagrimuši
+          - bijāt pagrimušas
+          - "būsiet pagrimuši, būsit pagrimuši"
+          - "būsiet pagrimušas, būsit pagrimušas"
+      - id: third person plural
+        values:
+          - ir pagrimuši
+          - ir pagrimušas
+          - bija pagrimuši
+          - bija pagrimušas
+          - būs pagrimuši
+          - būs pagrimušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pagrimsti
+      - id: first person plural
+        values:
+          - pagrimsim
+      - id: second person plural
+        values:
+          - pagrimstiet
+      - id: third person, singular and plural
+        values:
+          - lai pagrimst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pagrimstot
+          - pagrimšot
+      - id: second person, singular and plural
+        values:
+          - pagrimstot
+          - pagrimšot
+      - id: third person, singular and plural
+        values:
+          - pagrimstot
+          - pagrimšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pagrimis
+          - esot pagrimuši
+          - esot pagrimusi
+          - esot pagrimušas
+      - id: perfect future
+        values:
+          - būšot pagrimis
+          - būšot pagrimuši
+          - būšot pagrimusi
+          - būšot pagrimušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pagrimtu
+          - pagrimtu
+          - pagrimtu
+          - pagrimtu
+      - id: past
+        values:
+          - būtu pagrimis
+          - būtu pagrimuši
+          - būtu pagrimusi
+          - būtu pagrimušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpagrimst
+      - id: past
+        values:
+          - bija jāpagrimst
+      - id: future
+        values:
+          - būs jāpagrimst
+      - id: reported
+        values:
+          - esot jāpagrimst
+      - id: conditional
+        values:
+          - būtu jāpagrimst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pagrimstošs
+          - pagrimstoši
+          - pagrimstoša
+          - pagrimstošas
+      - id: partly declinable
+        values:
+          - pagrimdams
+          - pagrimdami
+          - pagrimdama
+          - pagrimdamas
+      - id: indeclinable -ot
+        values:
+          - pagrimstot
+          - pagrimstot
+          - pagrimstot
+          - pagrimstot
+      - id: indeclinable -am
+        values:
+          - pagrimstam
+          - pagrimstam
+          - pagrimstam
+          - pagrimstam
+      - id: past active
+        values:
+          - pagrimis
+          - pagrimuši
+          - pagrimusi
+          - pagrimušas
+      - id: present passive
+        values:
+          - pagrimstams
+          - pagrimstami
+          - pagrimstama
+          - pagrimstamas
+      - id: past passive
+        values:
+          - pagrimts
+          - pagrimti
+          - pagrimta
+          - pagrimtas

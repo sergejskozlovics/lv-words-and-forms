@@ -1,0 +1,244 @@
+entry: plakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ploku**"
+          - plaku
+          - plakšu
+      - id: second person singular
+        values:
+          - "**ploc**"
+          - plaki
+          - plaksi
+      - id: third person singular
+        values:
+          - "**plok**"
+          - plaka
+          - plaks
+      - id: first person plural
+        values:
+          - "**plokam**"
+          - plakām
+          - plaksim
+      - id: second person plural
+        values:
+          - "**plokat**"
+          - plakāt
+          - "plaksiet, plaksit"
+      - id: third person plural
+        values:
+          - "**plok**"
+          - plaka
+          - plaks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **placis**"
+          - esmu plakusi
+          - "biju **placis**"
+          - biju plakusi
+          - "būšu **placis**"
+          - būšu plakusi
+      - id: second person singular
+        values:
+          - "esi **placis**"
+          - esi plakusi
+          - "biji **placis**"
+          - biji plakusi
+          - "būsi **placis**"
+          - būsi plakusi
+      - id: third person singular
+        values:
+          - "ir **placis**"
+          - ir plakusi
+          - "bija **placis**"
+          - bija plakusi
+          - "būs **placis**"
+          - būs plakusi
+      - id: first person plural
+        values:
+          - esam plakuši
+          - esam plakušas
+          - bijām plakuši
+          - bijām plakušas
+          - būsim plakuši
+          - būsim plakušas
+      - id: second person plural
+        values:
+          - esat plakuši
+          - esat plakušas
+          - bijāt plakuši
+          - bijāt plakušas
+          - "būsiet plakuši, būsit plakuši"
+          - "būsiet plakušas, būsit plakušas"
+      - id: third person plural
+        values:
+          - ir plakuši
+          - ir plakušas
+          - bija plakuši
+          - bija plakušas
+          - būs plakuši
+          - būs plakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ploc**"
+      - id: first person plural
+        values:
+          - "plaksim, **plokam**"
+      - id: second person plural
+        values:
+          - "**plociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **plok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**plokot**"
+          - plakšot
+      - id: second person, singular and plural
+        values:
+          - "**plokot**"
+          - plakšot
+      - id: third person, singular and plural
+        values:
+          - "**plokot**"
+          - plakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **placis**"
+          - esot plakuši
+          - esot plakusi
+          - esot plakušas
+      - id: perfect future
+        values:
+          - "būšot **placis**"
+          - būšot plakuši
+          - būšot plakusi
+          - būšot plakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - plaktu
+          - plaktu
+          - plaktu
+          - plaktu
+      - id: past
+        values:
+          - "būtu **placis**"
+          - būtu plakuši
+          - būtu plakusi
+          - būtu plakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāplok**"
+      - id: past
+        values:
+          - "bija **jāplok**"
+      - id: future
+        values:
+          - "būs **jāplok**"
+      - id: reported
+        values:
+          - "esot **jāplok**"
+      - id: conditional
+        values:
+          - "būtu **jāplok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**plokošs**"
+          - "**plokoši**"
+          - "**plokoša**"
+          - "**plokošas**"
+      - id: partly declinable
+        values:
+          - plakdams
+          - plakdami
+          - plakdama
+          - plakdamas
+      - id: indeclinable -ot
+        values:
+          - "**plokot**"
+          - "**plokot**"
+          - "**plokot**"
+          - "**plokot**"
+      - id: indeclinable -am
+        values:
+          - "**plokam**"
+          - "**plokam**"
+          - "**plokam**"
+          - "**plokam**"
+      - id: past active
+        values:
+          - "**placis**"
+          - plakuši
+          - plakusi
+          - plakušas
+      - id: present passive
+        values:
+          - "**plokams**"
+          - "**plokami**"
+          - "**plokama**"
+          - "**plokamas**"
+      - id: past passive
+        values:
+          - plakts
+          - plakti
+          - plakta
+          - plaktas

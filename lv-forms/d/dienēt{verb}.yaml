@@ -1,0 +1,364 @@
+entry: dienēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - dienēju
+          - dienēju
+          - dienēšu
+      - id: second person singular
+        values:
+          - dienē
+          - dienēji
+          - dienēsi
+      - id: third person singular
+        values:
+          - dienē
+          - dienēja
+          - dienēs
+      - id: first person plural
+        values:
+          - dienējam
+          - dienējām
+          - dienēsim
+      - id: second person plural
+        values:
+          - dienējat
+          - dienējāt
+          - "dienēsiet, dienēsit"
+      - id: third person plural
+        values:
+          - dienē
+          - dienēja
+          - dienēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - dienu
+          - dienēju
+          - dienēšu
+      - id: second person singular
+        values:
+          - dieni
+          - dienēji
+          - dienēsi
+      - id: third person singular
+        values:
+          - dien
+          - dienēja
+          - dienēs
+      - id: first person plural
+        values:
+          - dienam
+          - dienējām
+          - dienēsim
+      - id: second person plural
+        values:
+          - dienat
+          - dienējāt
+          - "dienēsiet, dienēsit"
+      - id: third person plural
+        values:
+          - dien
+          - dienēja
+          - dienēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu dienējis
+          - esmu dienējusi
+          - biju dienējis
+          - biju dienējusi
+          - būšu dienējis
+          - būšu dienējusi
+      - id: second person singular
+        values:
+          - esi dienējis
+          - esi dienējusi
+          - biji dienējis
+          - biji dienējusi
+          - būsi dienējis
+          - būsi dienējusi
+      - id: third person singular
+        values:
+          - ir dienējis
+          - ir dienējusi
+          - bija dienējis
+          - bija dienējusi
+          - būs dienējis
+          - būs dienējusi
+      - id: first person plural
+        values:
+          - esam dienējuši
+          - esam dienējušas
+          - bijām dienējuši
+          - bijām dienējušas
+          - būsim dienējuši
+          - būsim dienējušas
+      - id: second person plural
+        values:
+          - esat dienējuši
+          - esat dienējušas
+          - bijāt dienējuši
+          - bijāt dienējušas
+          - "būsiet dienējuši, būsit dienējuši"
+          - "būsiet dienējušas, būsit dienējušas"
+      - id: third person plural
+        values:
+          - ir dienējuši
+          - ir dienējušas
+          - bija dienējuši
+          - bija dienējušas
+          - būs dienējuši
+          - būs dienējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - dienē
+          - dieni
+      - id: first person plural
+        values:
+          - dienēsim
+          - dienēsim
+      - id: second person plural
+        values:
+          - dienējiet
+          - dieniet
+      - id: third person, singular and plural
+        values:
+          - lai dienē
+          - lai dien
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - dienējot
+          - dienēšot
+      - id: second person, singular and plural
+        values:
+          - dienējot
+          - dienēšot
+      - id: third person, singular and plural
+        values:
+          - dienējot
+          - dienēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - dienot
+          - dienēšot
+      - id: second person, singular and plural
+        values:
+          - dienot
+          - dienēšot
+      - id: third person, singular and plural
+        values:
+          - dienot
+          - dienēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot dienējis
+          - esot dienējuši
+          - esot dienējusi
+          - esot dienējušas
+      - id: perfect future
+        values:
+          - būšot dienējis
+          - būšot dienējuši
+          - būšot dienējusi
+          - būšot dienējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dienētu
+          - dienētu
+          - dienētu
+          - dienētu
+      - id: past
+        values:
+          - būtu dienējis
+          - būtu dienējuši
+          - būtu dienējusi
+          - būtu dienējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jādienē
+          - jādien
+      - id: past
+        values:
+          - bija jādienē
+          - bija jādien
+      - id: future
+        values:
+          - būs jādienē
+          - būs jādien
+      - id: reported
+        values:
+          - esot jādienē
+          - esot jādien
+      - id: conditional
+        values:
+          - būtu jādienē
+          - būtu jādien
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dienējošs
+          - dienējoši
+          - dienējoša
+          - dienējošas
+      - id: partly declinable
+        values:
+          - dienēdams
+          - dienēdami
+          - dienēdama
+          - dienēdamas
+      - id: indeclinable -ot
+        values:
+          - dienējot
+          - dienējot
+          - dienējot
+          - dienējot
+      - id: indeclinable -am
+        values:
+          - dienējam
+          - dienējam
+          - dienējam
+          - dienējam
+      - id: past active
+        values:
+          - dienējis
+          - dienējuši
+          - dienējusi
+          - dienējušas
+      - id: present passive
+        values:
+          - dienējams
+          - dienējami
+          - dienējama
+          - dienējamas
+      - id: past passive
+        values:
+          - dienēts
+          - dienēti
+          - dienēta
+          - dienētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dienošs
+          - dienoši
+          - dienoša
+          - dienošas
+      - id: partly declinable
+        values:
+          - dienēdams
+          - dienēdami
+          - dienēdama
+          - dienēdamas
+      - id: indeclinable -ot
+        values:
+          - dienot
+          - dienot
+          - dienot
+          - dienot
+      - id: indeclinable -am
+        values:
+          - dienam
+          - dienam
+          - dienam
+          - dienam
+      - id: past active
+        values:
+          - dienējis
+          - dienējuši
+          - dienējusi
+          - dienējušas
+      - id: present passive
+        values:
+          - dienams
+          - dienami
+          - dienama
+          - dienamas
+      - id: past passive
+        values:
+          - dienēts
+          - dienēti
+          - dienēta
+          - dienētas

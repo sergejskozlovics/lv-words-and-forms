@@ -1,0 +1,244 @@
+entry: steigt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**steidzu**"
+          - "**steidzu**"
+          - steigšu
+      - id: second person singular
+        values:
+          - "**steidz**"
+          - "**steidzi**"
+          - steigsi
+      - id: third person singular
+        values:
+          - "**steidz**"
+          - "**steidza**"
+          - steigs
+      - id: first person plural
+        values:
+          - "**steidzam**"
+          - "**steidzām**"
+          - steigsim
+      - id: second person plural
+        values:
+          - "**steidzat**"
+          - "**steidzāt**"
+          - "steigsiet, steigsit"
+      - id: third person plural
+        values:
+          - "**steidz**"
+          - "**steidza**"
+          - steigs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **steidzis**"
+          - esmu steigusi
+          - "biju **steidzis**"
+          - biju steigusi
+          - "būšu **steidzis**"
+          - būšu steigusi
+      - id: second person singular
+        values:
+          - "esi **steidzis**"
+          - esi steigusi
+          - "biji **steidzis**"
+          - biji steigusi
+          - "būsi **steidzis**"
+          - būsi steigusi
+      - id: third person singular
+        values:
+          - "ir **steidzis**"
+          - ir steigusi
+          - "bija **steidzis**"
+          - bija steigusi
+          - "būs **steidzis**"
+          - būs steigusi
+      - id: first person plural
+        values:
+          - esam steiguši
+          - esam steigušas
+          - bijām steiguši
+          - bijām steigušas
+          - būsim steiguši
+          - būsim steigušas
+      - id: second person plural
+        values:
+          - esat steiguši
+          - esat steigušas
+          - bijāt steiguši
+          - bijāt steigušas
+          - "būsiet steiguši, būsit steiguši"
+          - "būsiet steigušas, būsit steigušas"
+      - id: third person plural
+        values:
+          - ir steiguši
+          - ir steigušas
+          - bija steiguši
+          - bija steigušas
+          - būs steiguši
+          - būs steigušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**steidz**"
+      - id: first person plural
+        values:
+          - steigsim
+      - id: second person plural
+        values:
+          - "**steidziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **steidz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**steidzot**"
+          - steigšot
+      - id: second person, singular and plural
+        values:
+          - "**steidzot**"
+          - steigšot
+      - id: third person, singular and plural
+        values:
+          - "**steidzot**"
+          - steigšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **steidzis**"
+          - esot steiguši
+          - esot steigusi
+          - esot steigušas
+      - id: perfect future
+        values:
+          - "būšot **steidzis**"
+          - būšot steiguši
+          - būšot steigusi
+          - būšot steigušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - steigtu
+          - steigtu
+          - steigtu
+          - steigtu
+      - id: past
+        values:
+          - "būtu **steidzis**"
+          - būtu steiguši
+          - būtu steigusi
+          - būtu steigušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsteidz**"
+      - id: past
+        values:
+          - "bija **jāsteidz**"
+      - id: future
+        values:
+          - "būs **jāsteidz**"
+      - id: reported
+        values:
+          - "esot **jāsteidz**"
+      - id: conditional
+        values:
+          - "būtu **jāsteidz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**steidzošs**"
+          - "**steidzoši**"
+          - "**steidzoša**"
+          - "**steidzošas**"
+      - id: partly declinable
+        values:
+          - steigdams
+          - steigdami
+          - steigdama
+          - steigdamas
+      - id: indeclinable -ot
+        values:
+          - "**steidzot**"
+          - "**steidzot**"
+          - "**steidzot**"
+          - "**steidzot**"
+      - id: indeclinable -am
+        values:
+          - "**steidzam**"
+          - "**steidzam**"
+          - "**steidzam**"
+          - "**steidzam**"
+      - id: past active
+        values:
+          - "**steidzis**"
+          - steiguši
+          - steigusi
+          - steigušas
+      - id: present passive
+        values:
+          - "**steidzams**"
+          - "**steidzami**"
+          - "**steidzama**"
+          - "**steidzamas**"
+      - id: past passive
+        values:
+          - steigts
+          - steigti
+          - steigta
+          - steigtas

@@ -1,0 +1,244 @@
+entry: apvemties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - apvemjos
+          - "**apvēmos**"
+          - apvemšos
+      - id: second person singular
+        values:
+          - apvemies
+          - "**apvēmies**"
+          - apvemsies
+      - id: third person singular
+        values:
+          - apvemjas
+          - "**apvēmās**"
+          - apvemsies
+      - id: first person plural
+        values:
+          - apvemjamies
+          - "**apvēmāmies**"
+          - apvemsimies
+      - id: second person plural
+        values:
+          - apvemjaties
+          - "**apvēmāties**"
+          - "apvemsieties, apvemsities"
+      - id: third person plural
+        values:
+          - apvemjas
+          - "**apvēmās**"
+          - apvemsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apvēmies**"
+          - "esmu **apvēmusies**"
+          - "biju **apvēmies**"
+          - "biju **apvēmusies**"
+          - "būšu **apvēmies**"
+          - "būšu **apvēmusies**"
+      - id: second person singular
+        values:
+          - "esi **apvēmies**"
+          - "esi **apvēmusies**"
+          - "biji **apvēmies**"
+          - "biji **apvēmusies**"
+          - "būsi **apvēmies**"
+          - "būsi **apvēmusies**"
+      - id: third person singular
+        values:
+          - "ir **apvēmies**"
+          - "ir **apvēmusies**"
+          - "bija **apvēmies**"
+          - "bija **apvēmusies**"
+          - "būs **apvēmies**"
+          - "būs **apvēmusies**"
+      - id: first person plural
+        values:
+          - "esam **apvēmušies**"
+          - "esam **apvēmušās**"
+          - "bijām **apvēmušies**"
+          - "bijām **apvēmušās**"
+          - "būsim **apvēmušies**"
+          - "būsim **apvēmušās**"
+      - id: second person plural
+        values:
+          - "esat **apvēmušies**"
+          - "esat **apvēmušās**"
+          - "bijāt **apvēmušies**"
+          - "bijāt **apvēmušās**"
+          - "būsiet **apvēmušies**, būsit **apvēmušies**"
+          - "būsiet **apvēmušās**, būsit **apvēmušās**"
+      - id: third person plural
+        values:
+          - "ir **apvēmušies**"
+          - "ir **apvēmušās**"
+          - "bija **apvēmušies**"
+          - "bija **apvēmušās**"
+          - "būs **apvēmušies**"
+          - "būs **apvēmušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apvemies
+      - id: first person plural
+        values:
+          - apvemsimies
+      - id: second person plural
+        values:
+          - apvemieties
+      - id: third person, singular and plural
+        values:
+          - lai apvemjas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - apvemjoties
+          - apvemšoties
+      - id: second person, singular and plural
+        values:
+          - apvemjoties
+          - apvemšoties
+      - id: third person, singular and plural
+        values:
+          - apvemjoties
+          - apvemšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apvēmies**"
+          - "esot **apvēmušies**"
+          - "esot **apvēmusies**"
+          - "esot **apvēmušās**"
+      - id: perfect future
+        values:
+          - "būšot **apvēmies**"
+          - "būšot **apvēmušies**"
+          - "būšot **apvēmusies**"
+          - "būšot **apvēmušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apvemtos
+          - apvemtos
+          - apvemtos
+          - apvemtos
+      - id: past
+        values:
+          - "būtu **apvēmies**"
+          - "būtu **apvēmušies**"
+          - "būtu **apvēmusies**"
+          - "būtu **apvēmušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāapvemjas
+      - id: past
+        values:
+          - bija jāapvemjas
+      - id: future
+        values:
+          - būs jāapvemjas
+      - id: reported
+        values:
+          - esot jāapvemjas
+      - id: conditional
+        values:
+          - būtu jāapvemjas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - apvemjošies
+          - apvemjošies
+          - apvemjošās
+          - apvemjošās
+      - id: partly declinable
+        values:
+          - apvemdamies
+          - apvemdamies
+          - apvemdamās
+          - apvemdamās
+      - id: indeclinable -ot
+        values:
+          - apvemjoties
+          - apvemjoties
+          - apvemjoties
+          - apvemjoties
+      - id: indeclinable -am
+        values:
+          - apvemjamies
+          - apvemjamies
+          - apvemjamies
+          - apvemjamies
+      - id: past active
+        values:
+          - "**apvēmies**"
+          - "**apvēmušies**"
+          - "**apvēmusies**"
+          - "**apvēmušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

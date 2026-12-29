@@ -1,0 +1,364 @@
+entry: pētīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pētu
+          - pētīju
+          - pētīšu
+      - id: second person singular
+        values:
+          - pēti
+          - pētīji
+          - pētīsi
+      - id: third person singular
+        values:
+          - pēta
+          - pētīja
+          - pētīs
+      - id: first person plural
+        values:
+          - pētām
+          - pētījām
+          - pētīsim
+      - id: second person plural
+        values:
+          - pētāt
+          - pētījāt
+          - "pētīsiet, pētīsit"
+      - id: third person plural
+        values:
+          - pēta
+          - pētīja
+          - pētīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pētīju
+          - pētīju
+          - pētīšu
+      - id: second person singular
+        values:
+          - pētī
+          - pētīji
+          - pētīsi
+      - id: third person singular
+        values:
+          - pētī
+          - pētīja
+          - pētīs
+      - id: first person plural
+        values:
+          - pētījam
+          - pētījām
+          - pētīsim
+      - id: second person plural
+        values:
+          - pētījat
+          - pētījāt
+          - "pētīsiet, pētīsit"
+      - id: third person plural
+        values:
+          - pētī
+          - pētīja
+          - pētīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pētījis
+          - esmu pētījusi
+          - biju pētījis
+          - biju pētījusi
+          - būšu pētījis
+          - būšu pētījusi
+      - id: second person singular
+        values:
+          - esi pētījis
+          - esi pētījusi
+          - biji pētījis
+          - biji pētījusi
+          - būsi pētījis
+          - būsi pētījusi
+      - id: third person singular
+        values:
+          - ir pētījis
+          - ir pētījusi
+          - bija pētījis
+          - bija pētījusi
+          - būs pētījis
+          - būs pētījusi
+      - id: first person plural
+        values:
+          - esam pētījuši
+          - esam pētījušas
+          - bijām pētījuši
+          - bijām pētījušas
+          - būsim pētījuši
+          - būsim pētījušas
+      - id: second person plural
+        values:
+          - esat pētījuši
+          - esat pētījušas
+          - bijāt pētījuši
+          - bijāt pētījušas
+          - "būsiet pētījuši, būsit pētījuši"
+          - "būsiet pētījušas, būsit pētījušas"
+      - id: third person plural
+        values:
+          - ir pētījuši
+          - ir pētījušas
+          - bija pētījuši
+          - bija pētījušas
+          - būs pētījuši
+          - būs pētījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - pēti
+          - pētī
+      - id: first person plural
+        values:
+          - pētīsim
+          - pētīsim
+      - id: second person plural
+        values:
+          - pētiet
+          - pētījiet
+      - id: third person, singular and plural
+        values:
+          - lai pēta
+          - lai pētī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pētot
+          - pētīšot
+      - id: second person, singular and plural
+        values:
+          - pētot
+          - pētīšot
+      - id: third person, singular and plural
+        values:
+          - pētot
+          - pētīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pētījot
+          - pētīšot
+      - id: second person, singular and plural
+        values:
+          - pētījot
+          - pētīšot
+      - id: third person, singular and plural
+        values:
+          - pētījot
+          - pētīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pētījis
+          - esot pētījuši
+          - esot pētījusi
+          - esot pētījušas
+      - id: perfect future
+        values:
+          - būšot pētījis
+          - būšot pētījuši
+          - būšot pētījusi
+          - būšot pētījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pētītu
+          - pētītu
+          - pētītu
+          - pētītu
+      - id: past
+        values:
+          - būtu pētījis
+          - būtu pētījuši
+          - būtu pētījusi
+          - būtu pētījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāpēta
+          - jāpētī
+      - id: past
+        values:
+          - bija jāpēta
+          - bija jāpētī
+      - id: future
+        values:
+          - būs jāpēta
+          - būs jāpētī
+      - id: reported
+        values:
+          - esot jāpēta
+          - esot jāpētī
+      - id: conditional
+        values:
+          - būtu jāpēta
+          - būtu jāpētī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pētošs
+          - pētoši
+          - pētoša
+          - pētošas
+      - id: partly declinable
+        values:
+          - pētīdams
+          - pētīdami
+          - pētīdama
+          - pētīdamas
+      - id: indeclinable -ot
+        values:
+          - pētot
+          - pētot
+          - pētot
+          - pētot
+      - id: indeclinable -am
+        values:
+          - pētām
+          - pētām
+          - pētām
+          - pētām
+      - id: past active
+        values:
+          - pētījis
+          - pētījuši
+          - pētījusi
+          - pētījušas
+      - id: present passive
+        values:
+          - pētāms
+          - pētāmi
+          - pētāma
+          - pētāmas
+      - id: past passive
+        values:
+          - pētīts
+          - pētīti
+          - pētīta
+          - pētītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pētījošs
+          - pētījoši
+          - pētījoša
+          - pētījošas
+      - id: partly declinable
+        values:
+          - pētīdams
+          - pētīdami
+          - pētīdama
+          - pētīdamas
+      - id: indeclinable -ot
+        values:
+          - pētījot
+          - pētījot
+          - pētījot
+          - pētījot
+      - id: indeclinable -am
+        values:
+          - pētījam
+          - pētījam
+          - pētījam
+          - pētījam
+      - id: past active
+        values:
+          - pētījis
+          - pētījuši
+          - pētījusi
+          - pētījušas
+      - id: present passive
+        values:
+          - pētījams
+          - pētījami
+          - pētījama
+          - pētījamas
+      - id: past passive
+        values:
+          - pētīts
+          - pētīti
+          - pētīta
+          - pētītas

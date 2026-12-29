@@ -1,0 +1,244 @@
+entry: notikt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**notieku**"
+          - notiku
+          - notikšu
+      - id: second person singular
+        values:
+          - "**notiec**"
+          - notiki
+          - notiksi
+      - id: third person singular
+        values:
+          - "**notiek**"
+          - notika
+          - notiks
+      - id: first person plural
+        values:
+          - "**notiekam**"
+          - notikām
+          - notiksim
+      - id: second person plural
+        values:
+          - "**notiekat**"
+          - notikāt
+          - "notiksiet, notiksit"
+      - id: third person plural
+        values:
+          - "**notiek**"
+          - notika
+          - notiks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noticis**"
+          - esmu notikusi
+          - "biju **noticis**"
+          - biju notikusi
+          - "būšu **noticis**"
+          - būšu notikusi
+      - id: second person singular
+        values:
+          - "esi **noticis**"
+          - esi notikusi
+          - "biji **noticis**"
+          - biji notikusi
+          - "būsi **noticis**"
+          - būsi notikusi
+      - id: third person singular
+        values:
+          - "ir **noticis**"
+          - ir notikusi
+          - "bija **noticis**"
+          - bija notikusi
+          - "būs **noticis**"
+          - būs notikusi
+      - id: first person plural
+        values:
+          - esam notikuši
+          - esam notikušas
+          - bijām notikuši
+          - bijām notikušas
+          - būsim notikuši
+          - būsim notikušas
+      - id: second person plural
+        values:
+          - esat notikuši
+          - esat notikušas
+          - bijāt notikuši
+          - bijāt notikušas
+          - "būsiet notikuši, būsit notikuši"
+          - "būsiet notikušas, būsit notikušas"
+      - id: third person plural
+        values:
+          - ir notikuši
+          - ir notikušas
+          - bija notikuši
+          - bija notikušas
+          - būs notikuši
+          - būs notikušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**notiec**"
+      - id: first person plural
+        values:
+          - notiksim
+      - id: second person plural
+        values:
+          - "**notieciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **notiek**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**notiekot**"
+          - notikšot
+      - id: second person, singular and plural
+        values:
+          - "**notiekot**"
+          - notikšot
+      - id: third person, singular and plural
+        values:
+          - "**notiekot**"
+          - notikšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noticis**"
+          - esot notikuši
+          - esot notikusi
+          - esot notikušas
+      - id: perfect future
+        values:
+          - "būšot **noticis**"
+          - būšot notikuši
+          - būšot notikusi
+          - būšot notikušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - notiktu
+          - notiktu
+          - notiktu
+          - notiktu
+      - id: past
+        values:
+          - "būtu **noticis**"
+          - būtu notikuši
+          - būtu notikusi
+          - būtu notikušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānotiek**"
+      - id: past
+        values:
+          - "bija **jānotiek**"
+      - id: future
+        values:
+          - "būs **jānotiek**"
+      - id: reported
+        values:
+          - "esot **jānotiek**"
+      - id: conditional
+        values:
+          - "būtu **jānotiek**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**notiekošs**"
+          - "**notiekoši**"
+          - "**notiekoša**"
+          - "**notiekošas**"
+      - id: partly declinable
+        values:
+          - notikdams
+          - notikdami
+          - notikdama
+          - notikdamas
+      - id: indeclinable -ot
+        values:
+          - "**notiekot**"
+          - "**notiekot**"
+          - "**notiekot**"
+          - "**notiekot**"
+      - id: indeclinable -am
+        values:
+          - "**notiekam**"
+          - "**notiekam**"
+          - "**notiekam**"
+          - "**notiekam**"
+      - id: past active
+        values:
+          - "**noticis**"
+          - notikuši
+          - notikusi
+          - notikušas
+      - id: present passive
+        values:
+          - "**notiekams**"
+          - "**notiekami**"
+          - "**notiekama**"
+          - "**notiekamas**"
+      - id: past passive
+        values:
+          - notikts
+          - notikti
+          - notikta
+          - notiktas

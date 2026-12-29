@@ -1,0 +1,244 @@
+entry: uzvirst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzverdu**"
+          - "**uzvirdu**"
+          - "**uzvirdīšu**"
+      - id: second person singular
+        values:
+          - "**uzverd**"
+          - "**uzvirdi**"
+          - "**uzvirdīsi**"
+      - id: third person singular
+        values:
+          - "**uzverd**"
+          - "**uzvirda**"
+          - "**uzvirdīs**"
+      - id: first person plural
+        values:
+          - "**uzverdam**"
+          - "**uzvirdām**"
+          - "**uzvirdīsim**"
+      - id: second person plural
+        values:
+          - "**uzverdat**"
+          - "**uzvirdāt**"
+          - "**uzvirdīsiet**, **uzvirdīsit**"
+      - id: third person plural
+        values:
+          - "**uzverd**"
+          - "**uzvirda**"
+          - "**uzvirdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzvirdis**"
+          - "esmu **uzvirdusi**"
+          - "biju **uzvirdis**"
+          - "biju **uzvirdusi**"
+          - "būšu **uzvirdis**"
+          - "būšu **uzvirdusi**"
+      - id: second person singular
+        values:
+          - "esi **uzvirdis**"
+          - "esi **uzvirdusi**"
+          - "biji **uzvirdis**"
+          - "biji **uzvirdusi**"
+          - "būsi **uzvirdis**"
+          - "būsi **uzvirdusi**"
+      - id: third person singular
+        values:
+          - "ir **uzvirdis**"
+          - "ir **uzvirdusi**"
+          - "bija **uzvirdis**"
+          - "bija **uzvirdusi**"
+          - "būs **uzvirdis**"
+          - "būs **uzvirdusi**"
+      - id: first person plural
+        values:
+          - "esam **uzvirduši**"
+          - "esam **uzvirdušas**"
+          - "bijām **uzvirduši**"
+          - "bijām **uzvirdušas**"
+          - "būsim **uzvirduši**"
+          - "būsim **uzvirdušas**"
+      - id: second person plural
+        values:
+          - "esat **uzvirduši**"
+          - "esat **uzvirdušas**"
+          - "bijāt **uzvirduši**"
+          - "bijāt **uzvirdušas**"
+          - "būsiet **uzvirduši**, būsit **uzvirduši**"
+          - "būsiet **uzvirdušas**, būsit **uzvirdušas**"
+      - id: third person plural
+        values:
+          - "ir **uzvirduši**"
+          - "ir **uzvirdušas**"
+          - "bija **uzvirduši**"
+          - "bija **uzvirdušas**"
+          - "būs **uzvirduši**"
+          - "būs **uzvirdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzverd**"
+      - id: first person plural
+        values:
+          - "**uzvirdīsim**, **uzverdam**"
+      - id: second person plural
+        values:
+          - "**uzverdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzverd**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzverdot**"
+          - "**uzvirdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**uzverdot**"
+          - "**uzvirdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**uzverdot**"
+          - "**uzvirdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzvirdis**"
+          - "esot **uzvirduši**"
+          - "esot **uzvirdusi**"
+          - "esot **uzvirdušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzvirdis**"
+          - "būšot **uzvirduši**"
+          - "būšot **uzvirdusi**"
+          - "būšot **uzvirdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzvirstu
+          - uzvirstu
+          - uzvirstu
+          - uzvirstu
+      - id: past
+        values:
+          - "būtu **uzvirdis**"
+          - "būtu **uzvirduši**"
+          - "būtu **uzvirdusi**"
+          - "būtu **uzvirdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzverd**"
+      - id: past
+        values:
+          - "bija **jāuzverd**"
+      - id: future
+        values:
+          - "būs **jāuzverd**"
+      - id: reported
+        values:
+          - "esot **jāuzverd**"
+      - id: conditional
+        values:
+          - "būtu **jāuzverd**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzverdošs**"
+          - "**uzverdoši**"
+          - "**uzverdoša**"
+          - "**uzverdošas**"
+      - id: partly declinable
+        values:
+          - "**uzvirzdams**"
+          - "**uzvirzdami**"
+          - "**uzvirzdama**"
+          - "**uzvirzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**uzverdot**"
+          - "**uzverdot**"
+          - "**uzverdot**"
+          - "**uzverdot**"
+      - id: indeclinable -am
+        values:
+          - "**uzverdam**"
+          - "**uzverdam**"
+          - "**uzverdam**"
+          - "**uzverdam**"
+      - id: past active
+        values:
+          - "**uzvirdis**"
+          - "**uzvirduši**"
+          - "**uzvirdusi**"
+          - "**uzvirdušas**"
+      - id: present passive
+        values:
+          - "**uzverdams**"
+          - "**uzverdami**"
+          - "**uzverdama**"
+          - "**uzverdamas**"
+      - id: past passive
+        values:
+          - uzvirsts
+          - uzvirsti
+          - uzvirsta
+          - uzvirstas

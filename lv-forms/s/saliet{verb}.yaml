@@ -1,0 +1,244 @@
+entry: saliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saleju**"
+          - "**salēju**"
+          - saliešu
+      - id: second person singular
+        values:
+          - "**salej**"
+          - "**salēji**"
+          - saliesi
+      - id: third person singular
+        values:
+          - "**salej**"
+          - "**salēja**"
+          - salies
+      - id: first person plural
+        values:
+          - "**salejam**"
+          - "**salējām**"
+          - saliesim
+      - id: second person plural
+        values:
+          - "**salejat**"
+          - "**salējāt**"
+          - "saliesiet, saliesit"
+      - id: third person plural
+        values:
+          - "**salej**"
+          - "**salēja**"
+          - salies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **salējis**"
+          - "esmu **salējusi**"
+          - "biju **salējis**"
+          - "biju **salējusi**"
+          - "būšu **salējis**"
+          - "būšu **salējusi**"
+      - id: second person singular
+        values:
+          - "esi **salējis**"
+          - "esi **salējusi**"
+          - "biji **salējis**"
+          - "biji **salējusi**"
+          - "būsi **salējis**"
+          - "būsi **salējusi**"
+      - id: third person singular
+        values:
+          - "ir **salējis**"
+          - "ir **salējusi**"
+          - "bija **salējis**"
+          - "bija **salējusi**"
+          - "būs **salējis**"
+          - "būs **salējusi**"
+      - id: first person plural
+        values:
+          - "esam **salējuši**"
+          - "esam **salējušas**"
+          - "bijām **salējuši**"
+          - "bijām **salējušas**"
+          - "būsim **salējuši**"
+          - "būsim **salējušas**"
+      - id: second person plural
+        values:
+          - "esat **salējuši**"
+          - "esat **salējušas**"
+          - "bijāt **salējuši**"
+          - "bijāt **salējušas**"
+          - "būsiet **salējuši**, būsit **salējuši**"
+          - "būsiet **salējušas**, būsit **salējušas**"
+      - id: third person plural
+        values:
+          - "ir **salējuši**"
+          - "ir **salējušas**"
+          - "bija **salējuši**"
+          - "bija **salējušas**"
+          - "būs **salējuši**"
+          - "būs **salējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**salej**"
+      - id: first person plural
+        values:
+          - saliesim
+      - id: second person plural
+        values:
+          - "**salejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **salej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**salejot**"
+          - saliešot
+      - id: second person, singular and plural
+        values:
+          - "**salejot**"
+          - saliešot
+      - id: third person, singular and plural
+        values:
+          - "**salejot**"
+          - saliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **salējis**"
+          - "esot **salējuši**"
+          - "esot **salējusi**"
+          - "esot **salējušas**"
+      - id: perfect future
+        values:
+          - "būšot **salējis**"
+          - "būšot **salējuši**"
+          - "būšot **salējusi**"
+          - "būšot **salējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - salietu
+          - salietu
+          - salietu
+          - salietu
+      - id: past
+        values:
+          - "būtu **salējis**"
+          - "būtu **salējuši**"
+          - "būtu **salējusi**"
+          - "būtu **salējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsalej**"
+      - id: past
+        values:
+          - "bija **jāsalej**"
+      - id: future
+        values:
+          - "būs **jāsalej**"
+      - id: reported
+        values:
+          - "esot **jāsalej**"
+      - id: conditional
+        values:
+          - "būtu **jāsalej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**salejošs**"
+          - "**salejoši**"
+          - "**salejoša**"
+          - "**salejošas**"
+      - id: partly declinable
+        values:
+          - saliedams
+          - saliedami
+          - saliedama
+          - saliedamas
+      - id: indeclinable -ot
+        values:
+          - "**salejot**"
+          - "**salejot**"
+          - "**salejot**"
+          - "**salejot**"
+      - id: indeclinable -am
+        values:
+          - "**salejam**"
+          - "**salejam**"
+          - "**salejam**"
+          - "**salejam**"
+      - id: past active
+        values:
+          - "**salējis**"
+          - "**salējuši**"
+          - "**salējusi**"
+          - "**salējušas**"
+      - id: present passive
+        values:
+          - "**salejams**"
+          - "**salejami**"
+          - "**salejama**"
+          - "**salejamas**"
+      - id: past passive
+        values:
+          - saliets
+          - salieti
+          - salieta
+          - salietas

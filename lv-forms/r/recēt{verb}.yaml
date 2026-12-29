@@ -1,0 +1,364 @@
+entry: recēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - recēju
+          - recēju
+          - recēšu
+      - id: second person singular
+        values:
+          - recē
+          - recēji
+          - recēsi
+      - id: third person singular
+        values:
+          - recē
+          - recēja
+          - recēs
+      - id: first person plural
+        values:
+          - recējam
+          - recējām
+          - recēsim
+      - id: second person plural
+        values:
+          - recējat
+          - recējāt
+          - "recēsiet, recēsit"
+      - id: third person plural
+        values:
+          - recē
+          - recēja
+          - recēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - recu
+          - recēju
+          - recēšu
+      - id: second person singular
+        values:
+          - reci
+          - recēji
+          - recēsi
+      - id: third person singular
+        values:
+          - rec
+          - recēja
+          - recēs
+      - id: first person plural
+        values:
+          - recam
+          - recējām
+          - recēsim
+      - id: second person plural
+        values:
+          - recat
+          - recējāt
+          - "recēsiet, recēsit"
+      - id: third person plural
+        values:
+          - rec
+          - recēja
+          - recēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu recējis
+          - esmu recējusi
+          - biju recējis
+          - biju recējusi
+          - būšu recējis
+          - būšu recējusi
+      - id: second person singular
+        values:
+          - esi recējis
+          - esi recējusi
+          - biji recējis
+          - biji recējusi
+          - būsi recējis
+          - būsi recējusi
+      - id: third person singular
+        values:
+          - ir recējis
+          - ir recējusi
+          - bija recējis
+          - bija recējusi
+          - būs recējis
+          - būs recējusi
+      - id: first person plural
+        values:
+          - esam recējuši
+          - esam recējušas
+          - bijām recējuši
+          - bijām recējušas
+          - būsim recējuši
+          - būsim recējušas
+      - id: second person plural
+        values:
+          - esat recējuši
+          - esat recējušas
+          - bijāt recējuši
+          - bijāt recējušas
+          - "būsiet recējuši, būsit recējuši"
+          - "būsiet recējušas, būsit recējušas"
+      - id: third person plural
+        values:
+          - ir recējuši
+          - ir recējušas
+          - bija recējuši
+          - bija recējušas
+          - būs recējuši
+          - būs recējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - recē
+          - reci
+      - id: first person plural
+        values:
+          - recēsim
+          - recēsim
+      - id: second person plural
+        values:
+          - recējiet
+          - reciet
+      - id: third person, singular and plural
+        values:
+          - lai recē
+          - lai rec
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - recējot
+          - recēšot
+      - id: second person, singular and plural
+        values:
+          - recējot
+          - recēšot
+      - id: third person, singular and plural
+        values:
+          - recējot
+          - recēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - recot
+          - recēšot
+      - id: second person, singular and plural
+        values:
+          - recot
+          - recēšot
+      - id: third person, singular and plural
+        values:
+          - recot
+          - recēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot recējis
+          - esot recējuši
+          - esot recējusi
+          - esot recējušas
+      - id: perfect future
+        values:
+          - būšot recējis
+          - būšot recējuši
+          - būšot recējusi
+          - būšot recējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - recētu
+          - recētu
+          - recētu
+          - recētu
+      - id: past
+        values:
+          - būtu recējis
+          - būtu recējuši
+          - būtu recējusi
+          - būtu recējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jārecē
+          - jārec
+      - id: past
+        values:
+          - bija jārecē
+          - bija jārec
+      - id: future
+        values:
+          - būs jārecē
+          - būs jārec
+      - id: reported
+        values:
+          - esot jārecē
+          - esot jārec
+      - id: conditional
+        values:
+          - būtu jārecē
+          - būtu jārec
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - recējošs
+          - recējoši
+          - recējoša
+          - recējošas
+      - id: partly declinable
+        values:
+          - recēdams
+          - recēdami
+          - recēdama
+          - recēdamas
+      - id: indeclinable -ot
+        values:
+          - recējot
+          - recējot
+          - recējot
+          - recējot
+      - id: indeclinable -am
+        values:
+          - recējam
+          - recējam
+          - recējam
+          - recējam
+      - id: past active
+        values:
+          - recējis
+          - recējuši
+          - recējusi
+          - recējušas
+      - id: present passive
+        values:
+          - recējams
+          - recējami
+          - recējama
+          - recējamas
+      - id: past passive
+        values:
+          - recēts
+          - recēti
+          - recēta
+          - recētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - recošs
+          - recoši
+          - recoša
+          - recošas
+      - id: partly declinable
+        values:
+          - recēdams
+          - recēdami
+          - recēdama
+          - recēdamas
+      - id: indeclinable -ot
+        values:
+          - recot
+          - recot
+          - recot
+          - recot
+      - id: indeclinable -am
+        values:
+          - recam
+          - recam
+          - recam
+          - recam
+      - id: past active
+        values:
+          - recējis
+          - recējuši
+          - recējusi
+          - recējušas
+      - id: present passive
+        values:
+          - recams
+          - recami
+          - recama
+          - recamas
+      - id: past passive
+        values:
+          - recēts
+          - recēti
+          - recēta
+          - recētas

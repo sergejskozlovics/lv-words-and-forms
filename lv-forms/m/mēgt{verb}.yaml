@@ -1,0 +1,244 @@
+entry: mēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**mēdzu**"
+          - "**mēdzu**"
+          - mēgšu
+      - id: second person singular
+        values:
+          - "**mēdz**"
+          - "**mēdzi**"
+          - mēgsi
+      - id: third person singular
+        values:
+          - "**mēdz**"
+          - "**mēdza**"
+          - mēgs
+      - id: first person plural
+        values:
+          - "**mēdzam**"
+          - "**mēdzām**"
+          - mēgsim
+      - id: second person plural
+        values:
+          - "**mēdzat**"
+          - "**mēdzāt**"
+          - "mēgsiet, mēgsit"
+      - id: third person plural
+        values:
+          - "**mēdz**"
+          - "**mēdza**"
+          - mēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **mēdzis**"
+          - esmu mēgusi
+          - "biju **mēdzis**"
+          - biju mēgusi
+          - "būšu **mēdzis**"
+          - būšu mēgusi
+      - id: second person singular
+        values:
+          - "esi **mēdzis**"
+          - esi mēgusi
+          - "biji **mēdzis**"
+          - biji mēgusi
+          - "būsi **mēdzis**"
+          - būsi mēgusi
+      - id: third person singular
+        values:
+          - "ir **mēdzis**"
+          - ir mēgusi
+          - "bija **mēdzis**"
+          - bija mēgusi
+          - "būs **mēdzis**"
+          - būs mēgusi
+      - id: first person plural
+        values:
+          - esam mēguši
+          - esam mēgušas
+          - bijām mēguši
+          - bijām mēgušas
+          - būsim mēguši
+          - būsim mēgušas
+      - id: second person plural
+        values:
+          - esat mēguši
+          - esat mēgušas
+          - bijāt mēguši
+          - bijāt mēgušas
+          - "būsiet mēguši, būsit mēguši"
+          - "būsiet mēgušas, būsit mēgušas"
+      - id: third person plural
+        values:
+          - ir mēguši
+          - ir mēgušas
+          - bija mēguši
+          - bija mēgušas
+          - būs mēguši
+          - būs mēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**mēdz**"
+      - id: first person plural
+        values:
+          - mēgsim
+      - id: second person plural
+        values:
+          - "**mēdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **mēdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**mēdzot**"
+          - mēgšot
+      - id: second person, singular and plural
+        values:
+          - "**mēdzot**"
+          - mēgšot
+      - id: third person, singular and plural
+        values:
+          - "**mēdzot**"
+          - mēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **mēdzis**"
+          - esot mēguši
+          - esot mēgusi
+          - esot mēgušas
+      - id: perfect future
+        values:
+          - "būšot **mēdzis**"
+          - būšot mēguši
+          - būšot mēgusi
+          - būšot mēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mēgtu
+          - mēgtu
+          - mēgtu
+          - mēgtu
+      - id: past
+        values:
+          - "būtu **mēdzis**"
+          - būtu mēguši
+          - būtu mēgusi
+          - būtu mēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmēdz**"
+      - id: past
+        values:
+          - "bija **jāmēdz**"
+      - id: future
+        values:
+          - "būs **jāmēdz**"
+      - id: reported
+        values:
+          - "esot **jāmēdz**"
+      - id: conditional
+        values:
+          - "būtu **jāmēdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**mēdzošs**"
+          - "**mēdzoši**"
+          - "**mēdzoša**"
+          - "**mēdzošas**"
+      - id: partly declinable
+        values:
+          - mēgdams
+          - mēgdami
+          - mēgdama
+          - mēgdamas
+      - id: indeclinable -ot
+        values:
+          - "**mēdzot**"
+          - "**mēdzot**"
+          - "**mēdzot**"
+          - "**mēdzot**"
+      - id: indeclinable -am
+        values:
+          - "**mēdzam**"
+          - "**mēdzam**"
+          - "**mēdzam**"
+          - "**mēdzam**"
+      - id: past active
+        values:
+          - "**mēdzis**"
+          - mēguši
+          - mēgusi
+          - mēgušas
+      - id: present passive
+        values:
+          - "**mēdzams**"
+          - "**mēdzami**"
+          - "**mēdzama**"
+          - "**mēdzamas**"
+      - id: past passive
+        values:
+          - mēgts
+          - mēgti
+          - mēgta
+          - mēgtas

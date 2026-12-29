@@ -1,0 +1,244 @@
+entry: atkost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atkožu**"
+          - "**atkodu**"
+          - "**atkodīšu**"
+      - id: second person singular
+        values:
+          - "**atkod**"
+          - "**atkodi**"
+          - "**atkodīsi**"
+      - id: third person singular
+        values:
+          - "**atkož**"
+          - "**atkoda**"
+          - "**atkodīs**"
+      - id: first person plural
+        values:
+          - "**atkožam**"
+          - "**atkodām**"
+          - "**atkodīsim**"
+      - id: second person plural
+        values:
+          - "**atkožat**"
+          - "**atkodāt**"
+          - "**atkodīsiet**, **atkodīsit**"
+      - id: third person plural
+        values:
+          - "**atkož**"
+          - "**atkoda**"
+          - "**atkodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atkodis**"
+          - "esmu **atkodusi**"
+          - "biju **atkodis**"
+          - "biju **atkodusi**"
+          - "būšu **atkodis**"
+          - "būšu **atkodusi**"
+      - id: second person singular
+        values:
+          - "esi **atkodis**"
+          - "esi **atkodusi**"
+          - "biji **atkodis**"
+          - "biji **atkodusi**"
+          - "būsi **atkodis**"
+          - "būsi **atkodusi**"
+      - id: third person singular
+        values:
+          - "ir **atkodis**"
+          - "ir **atkodusi**"
+          - "bija **atkodis**"
+          - "bija **atkodusi**"
+          - "būs **atkodis**"
+          - "būs **atkodusi**"
+      - id: first person plural
+        values:
+          - "esam **atkoduši**"
+          - "esam **atkodušas**"
+          - "bijām **atkoduši**"
+          - "bijām **atkodušas**"
+          - "būsim **atkoduši**"
+          - "būsim **atkodušas**"
+      - id: second person plural
+        values:
+          - "esat **atkoduši**"
+          - "esat **atkodušas**"
+          - "bijāt **atkoduši**"
+          - "bijāt **atkodušas**"
+          - "būsiet **atkoduši**, būsit **atkoduši**"
+          - "būsiet **atkodušas**, būsit **atkodušas**"
+      - id: third person plural
+        values:
+          - "ir **atkoduši**"
+          - "ir **atkodušas**"
+          - "bija **atkoduši**"
+          - "bija **atkodušas**"
+          - "būs **atkoduši**"
+          - "būs **atkodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atkod**"
+      - id: first person plural
+        values:
+          - "**atkodīsim**"
+      - id: second person plural
+        values:
+          - "**atkodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atkož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atkožot**"
+          - "**atkodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**atkožot**"
+          - "**atkodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**atkožot**"
+          - "**atkodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atkodis**"
+          - "esot **atkoduši**"
+          - "esot **atkodusi**"
+          - "esot **atkodušas**"
+      - id: perfect future
+        values:
+          - "būšot **atkodis**"
+          - "būšot **atkoduši**"
+          - "būšot **atkodusi**"
+          - "būšot **atkodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atkostu
+          - atkostu
+          - atkostu
+          - atkostu
+      - id: past
+        values:
+          - "būtu **atkodis**"
+          - "būtu **atkoduši**"
+          - "būtu **atkodusi**"
+          - "būtu **atkodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatkož**"
+      - id: past
+        values:
+          - "bija **jāatkož**"
+      - id: future
+        values:
+          - "būs **jāatkož**"
+      - id: reported
+        values:
+          - "esot **jāatkož**"
+      - id: conditional
+        values:
+          - "būtu **jāatkož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atkožošs**"
+          - "**atkožoši**"
+          - "**atkožoša**"
+          - "**atkožošas**"
+      - id: partly declinable
+        values:
+          - "**atkozdams**"
+          - "**atkozdami**"
+          - "**atkozdama**"
+          - "**atkozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**atkožot**"
+          - "**atkožot**"
+          - "**atkožot**"
+          - "**atkožot**"
+      - id: indeclinable -am
+        values:
+          - "**atkožam**"
+          - "**atkožam**"
+          - "**atkožam**"
+          - "**atkožam**"
+      - id: past active
+        values:
+          - "**atkodis**"
+          - "**atkoduši**"
+          - "**atkodusi**"
+          - "**atkodušas**"
+      - id: present passive
+        values:
+          - "**atkožams**"
+          - "**atkožami**"
+          - "**atkožama**"
+          - "**atkožamas**"
+      - id: past passive
+        values:
+          - atkosts
+          - atkosti
+          - atkosta
+          - atkostas

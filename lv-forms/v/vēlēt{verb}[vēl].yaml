@@ -1,0 +1,245 @@
+entry: vēlēt
+part-of-speech: verb
+conjugation: 3
+variant: vēl
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vēlu
+          - vēlēju
+          - vēlēšu
+      - id: second person singular
+        values:
+          - vēli
+          - vēlēji
+          - vēlēsi
+      - id: third person singular
+        values:
+          - vēl
+          - vēlēja
+          - vēlēs
+      - id: first person plural
+        values:
+          - vēlam
+          - vēlējām
+          - vēlēsim
+      - id: second person plural
+        values:
+          - vēlat
+          - vēlējāt
+          - "vēlēsiet, vēlēsit"
+      - id: third person plural
+        values:
+          - vēl
+          - vēlēja
+          - vēlēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu vēlējis
+          - esmu vēlējusi
+          - biju vēlējis
+          - biju vēlējusi
+          - būšu vēlējis
+          - būšu vēlējusi
+      - id: second person singular
+        values:
+          - esi vēlējis
+          - esi vēlējusi
+          - biji vēlējis
+          - biji vēlējusi
+          - būsi vēlējis
+          - būsi vēlējusi
+      - id: third person singular
+        values:
+          - ir vēlējis
+          - ir vēlējusi
+          - bija vēlējis
+          - bija vēlējusi
+          - būs vēlējis
+          - būs vēlējusi
+      - id: first person plural
+        values:
+          - esam vēlējuši
+          - esam vēlējušas
+          - bijām vēlējuši
+          - bijām vēlējušas
+          - būsim vēlējuši
+          - būsim vēlējušas
+      - id: second person plural
+        values:
+          - esat vēlējuši
+          - esat vēlējušas
+          - bijāt vēlējuši
+          - bijāt vēlējušas
+          - "būsiet vēlējuši, būsit vēlējuši"
+          - "būsiet vēlējušas, būsit vēlējušas"
+      - id: third person plural
+        values:
+          - ir vēlējuši
+          - ir vēlējušas
+          - bija vēlējuši
+          - bija vēlējušas
+          - būs vēlējuši
+          - būs vēlējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vēli
+      - id: first person plural
+        values:
+          - "vēlēsim, vēlam"
+      - id: second person plural
+        values:
+          - vēliet
+      - id: third person, singular and plural
+        values:
+          - lai vēl
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vēlot
+          - vēlēšot
+      - id: second person, singular and plural
+        values:
+          - vēlot
+          - vēlēšot
+      - id: third person, singular and plural
+        values:
+          - vēlot
+          - vēlēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot vēlējis
+          - esot vēlējuši
+          - esot vēlējusi
+          - esot vēlējušas
+      - id: perfect future
+        values:
+          - būšot vēlējis
+          - būšot vēlējuši
+          - būšot vēlējusi
+          - būšot vēlējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vēlētu
+          - vēlētu
+          - vēlētu
+          - vēlētu
+      - id: past
+        values:
+          - būtu vēlējis
+          - būtu vēlējuši
+          - būtu vēlējusi
+          - būtu vēlējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāvēl
+      - id: past
+        values:
+          - bija jāvēl
+      - id: future
+        values:
+          - būs jāvēl
+      - id: reported
+        values:
+          - esot jāvēl
+      - id: conditional
+        values:
+          - būtu jāvēl
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vēlošs
+          - vēloši
+          - vēloša
+          - vēlošas
+      - id: partly declinable
+        values:
+          - vēlēdams
+          - vēlēdami
+          - vēlēdama
+          - vēlēdamas
+      - id: indeclinable -ot
+        values:
+          - vēlot
+          - vēlot
+          - vēlot
+          - vēlot
+      - id: indeclinable -am
+        values:
+          - vēlam
+          - vēlam
+          - vēlam
+          - vēlam
+      - id: past active
+        values:
+          - vēlējis
+          - vēlējuši
+          - vēlējusi
+          - vēlējušas
+      - id: present passive
+        values:
+          - vēlams
+          - vēlami
+          - vēlama
+          - vēlamas
+      - id: past passive
+        values:
+          - vēlēts
+          - vēlēti
+          - vēlēta
+          - vēlētas

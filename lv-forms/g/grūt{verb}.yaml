@@ -1,0 +1,244 @@
+entry: grūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - grūstu
+          - "**gruvu**"
+          - grūšu
+      - id: second person singular
+        values:
+          - grūsti
+          - "**gruvi**"
+          - grūsi
+      - id: third person singular
+        values:
+          - grūst
+          - "**gruva**"
+          - grūs
+      - id: first person plural
+        values:
+          - grūstam
+          - "**gruvām**"
+          - grūsim
+      - id: second person plural
+        values:
+          - grūstat
+          - "**gruvāt**"
+          - "grūsiet, grūsit"
+      - id: third person plural
+        values:
+          - grūst
+          - "**gruva**"
+          - grūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **gruvis**"
+          - "esmu **gruvusi**"
+          - "biju **gruvis**"
+          - "biju **gruvusi**"
+          - "būšu **gruvis**"
+          - "būšu **gruvusi**"
+      - id: second person singular
+        values:
+          - "esi **gruvis**"
+          - "esi **gruvusi**"
+          - "biji **gruvis**"
+          - "biji **gruvusi**"
+          - "būsi **gruvis**"
+          - "būsi **gruvusi**"
+      - id: third person singular
+        values:
+          - "ir **gruvis**"
+          - "ir **gruvusi**"
+          - "bija **gruvis**"
+          - "bija **gruvusi**"
+          - "būs **gruvis**"
+          - "būs **gruvusi**"
+      - id: first person plural
+        values:
+          - "esam **gruvuši**"
+          - "esam **gruvušas**"
+          - "bijām **gruvuši**"
+          - "bijām **gruvušas**"
+          - "būsim **gruvuši**"
+          - "būsim **gruvušas**"
+      - id: second person plural
+        values:
+          - "esat **gruvuši**"
+          - "esat **gruvušas**"
+          - "bijāt **gruvuši**"
+          - "bijāt **gruvušas**"
+          - "būsiet **gruvuši**, būsit **gruvuši**"
+          - "būsiet **gruvušas**, būsit **gruvušas**"
+      - id: third person plural
+        values:
+          - "ir **gruvuši**"
+          - "ir **gruvušas**"
+          - "bija **gruvuši**"
+          - "bija **gruvušas**"
+          - "būs **gruvuši**"
+          - "būs **gruvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - grūsti
+      - id: first person plural
+        values:
+          - grūsim
+      - id: second person plural
+        values:
+          - grūstiet
+      - id: third person, singular and plural
+        values:
+          - lai grūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - grūstot
+          - grūšot
+      - id: second person, singular and plural
+        values:
+          - grūstot
+          - grūšot
+      - id: third person, singular and plural
+        values:
+          - grūstot
+          - grūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **gruvis**"
+          - "esot **gruvuši**"
+          - "esot **gruvusi**"
+          - "esot **gruvušas**"
+      - id: perfect future
+        values:
+          - "būšot **gruvis**"
+          - "būšot **gruvuši**"
+          - "būšot **gruvusi**"
+          - "būšot **gruvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - grūtu
+          - grūtu
+          - grūtu
+          - grūtu
+      - id: past
+        values:
+          - "būtu **gruvis**"
+          - "būtu **gruvuši**"
+          - "būtu **gruvusi**"
+          - "būtu **gruvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāgrūst
+      - id: past
+        values:
+          - bija jāgrūst
+      - id: future
+        values:
+          - būs jāgrūst
+      - id: reported
+        values:
+          - esot jāgrūst
+      - id: conditional
+        values:
+          - būtu jāgrūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - grūstošs
+          - grūstoši
+          - grūstoša
+          - grūstošas
+      - id: partly declinable
+        values:
+          - grūdams
+          - grūdami
+          - grūdama
+          - grūdamas
+      - id: indeclinable -ot
+        values:
+          - grūstot
+          - grūstot
+          - grūstot
+          - grūstot
+      - id: indeclinable -am
+        values:
+          - grūstam
+          - grūstam
+          - grūstam
+          - grūstam
+      - id: past active
+        values:
+          - "**gruvis**"
+          - "**gruvuši**"
+          - "**gruvusi**"
+          - "**gruvušas**"
+      - id: present passive
+        values:
+          - grūstams
+          - grūstami
+          - grūstama
+          - grūstamas
+      - id: past passive
+        values:
+          - grūts
+          - grūti
+          - grūta
+          - grūtas

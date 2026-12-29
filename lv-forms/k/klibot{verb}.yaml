@@ -1,0 +1,244 @@
+entry: klibot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kliboju
+          - kliboju
+          - klibošu
+      - id: second person singular
+        values:
+          - klibo
+          - kliboji
+          - klibosi
+      - id: third person singular
+        values:
+          - klibo
+          - kliboja
+          - klibos
+      - id: first person plural
+        values:
+          - klibojam
+          - klibojām
+          - klibosim
+      - id: second person plural
+        values:
+          - klibojat
+          - klibojāt
+          - "klibosiet, klibosit"
+      - id: third person plural
+        values:
+          - klibo
+          - kliboja
+          - klibos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu klibojis
+          - esmu klibojusi
+          - biju klibojis
+          - biju klibojusi
+          - būšu klibojis
+          - būšu klibojusi
+      - id: second person singular
+        values:
+          - esi klibojis
+          - esi klibojusi
+          - biji klibojis
+          - biji klibojusi
+          - būsi klibojis
+          - būsi klibojusi
+      - id: third person singular
+        values:
+          - ir klibojis
+          - ir klibojusi
+          - bija klibojis
+          - bija klibojusi
+          - būs klibojis
+          - būs klibojusi
+      - id: first person plural
+        values:
+          - esam klibojuši
+          - esam klibojušas
+          - bijām klibojuši
+          - bijām klibojušas
+          - būsim klibojuši
+          - būsim klibojušas
+      - id: second person plural
+        values:
+          - esat klibojuši
+          - esat klibojušas
+          - bijāt klibojuši
+          - bijāt klibojušas
+          - "būsiet klibojuši, būsit klibojuši"
+          - "būsiet klibojušas, būsit klibojušas"
+      - id: third person plural
+        values:
+          - ir klibojuši
+          - ir klibojušas
+          - bija klibojuši
+          - bija klibojušas
+          - būs klibojuši
+          - būs klibojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - klibo
+      - id: first person plural
+        values:
+          - klibosim
+      - id: second person plural
+        values:
+          - klibojiet
+      - id: third person, singular and plural
+        values:
+          - lai klibo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - klibojot
+          - klibošot
+      - id: second person, singular and plural
+        values:
+          - klibojot
+          - klibošot
+      - id: third person, singular and plural
+        values:
+          - klibojot
+          - klibošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot klibojis
+          - esot klibojuši
+          - esot klibojusi
+          - esot klibojušas
+      - id: perfect future
+        values:
+          - būšot klibojis
+          - būšot klibojuši
+          - būšot klibojusi
+          - būšot klibojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - klibotu
+          - klibotu
+          - klibotu
+          - klibotu
+      - id: past
+        values:
+          - būtu klibojis
+          - būtu klibojuši
+          - būtu klibojusi
+          - būtu klibojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāklibo
+      - id: past
+        values:
+          - bija jāklibo
+      - id: future
+        values:
+          - būs jāklibo
+      - id: reported
+        values:
+          - esot jāklibo
+      - id: conditional
+        values:
+          - būtu jāklibo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - klibojošs
+          - klibojoši
+          - klibojoša
+          - klibojošas
+      - id: partly declinable
+        values:
+          - klibodams
+          - klibodami
+          - klibodama
+          - klibodamas
+      - id: indeclinable -ot
+        values:
+          - klibojot
+          - klibojot
+          - klibojot
+          - klibojot
+      - id: indeclinable -am
+        values:
+          - klibojam
+          - klibojam
+          - klibojam
+          - klibojam
+      - id: past active
+        values:
+          - klibojis
+          - klibojuši
+          - klibojusi
+          - klibojušas
+      - id: present passive
+        values:
+          - klibojams
+          - klibojami
+          - klibojama
+          - klibojamas
+      - id: past passive
+        values:
+          - klibots
+          - kliboti
+          - klibota
+          - klibotas

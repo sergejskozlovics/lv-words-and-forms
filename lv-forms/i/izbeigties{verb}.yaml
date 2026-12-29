@@ -1,0 +1,244 @@
+entry: izbeigties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izbeidzos**"
+          - "**izbeidzos**"
+          - izbeigšos
+      - id: second person singular
+        values:
+          - "**izbeidzies**"
+          - "**izbeidzies**"
+          - izbeigsies
+      - id: third person singular
+        values:
+          - "**izbeidzas**"
+          - "**izbeidzās**"
+          - izbeigsies
+      - id: first person plural
+        values:
+          - "**izbeidzamies**"
+          - "**izbeidzāmies**"
+          - izbeigsimies
+      - id: second person plural
+        values:
+          - "**izbeidzaties**"
+          - "**izbeidzāties**"
+          - "izbeigsieties, izbeigsities"
+      - id: third person plural
+        values:
+          - "**izbeidzas**"
+          - "**izbeidzās**"
+          - izbeigsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izbeidzies**"
+          - esmu izbeigusies
+          - "biju **izbeidzies**"
+          - biju izbeigusies
+          - "būšu **izbeidzies**"
+          - būšu izbeigusies
+      - id: second person singular
+        values:
+          - "esi **izbeidzies**"
+          - esi izbeigusies
+          - "biji **izbeidzies**"
+          - biji izbeigusies
+          - "būsi **izbeidzies**"
+          - būsi izbeigusies
+      - id: third person singular
+        values:
+          - "ir **izbeidzies**"
+          - ir izbeigusies
+          - "bija **izbeidzies**"
+          - bija izbeigusies
+          - "būs **izbeidzies**"
+          - būs izbeigusies
+      - id: first person plural
+        values:
+          - esam izbeigušies
+          - esam izbeigušās
+          - bijām izbeigušies
+          - bijām izbeigušās
+          - būsim izbeigušies
+          - būsim izbeigušās
+      - id: second person plural
+        values:
+          - esat izbeigušies
+          - esat izbeigušās
+          - bijāt izbeigušies
+          - bijāt izbeigušās
+          - "būsiet izbeigušies, būsit izbeigušies"
+          - "būsiet izbeigušās, būsit izbeigušās"
+      - id: third person plural
+        values:
+          - ir izbeigušies
+          - ir izbeigušās
+          - bija izbeigušies
+          - bija izbeigušās
+          - būs izbeigušies
+          - būs izbeigušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izbeidzies**"
+      - id: first person plural
+        values:
+          - izbeigsimies
+      - id: second person plural
+        values:
+          - "**izbeidzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izbeidzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izbeidzoties**"
+          - izbeigšoties
+      - id: second person, singular and plural
+        values:
+          - "**izbeidzoties**"
+          - izbeigšoties
+      - id: third person, singular and plural
+        values:
+          - "**izbeidzoties**"
+          - izbeigšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izbeidzies**"
+          - esot izbeigušies
+          - esot izbeigusies
+          - esot izbeigušās
+      - id: perfect future
+        values:
+          - "būšot **izbeidzies**"
+          - būšot izbeigušies
+          - būšot izbeigusies
+          - būšot izbeigušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izbeigtos
+          - izbeigtos
+          - izbeigtos
+          - izbeigtos
+      - id: past
+        values:
+          - "būtu **izbeidzies**"
+          - būtu izbeigušies
+          - būtu izbeigusies
+          - būtu izbeigušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizbeidzas**"
+      - id: past
+        values:
+          - "bija **jāizbeidzas**"
+      - id: future
+        values:
+          - "būs **jāizbeidzas**"
+      - id: reported
+        values:
+          - "esot **jāizbeidzas**"
+      - id: conditional
+        values:
+          - "būtu **jāizbeidzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izbeidzošies**"
+          - "**izbeidzošies**"
+          - "**izbeidzošās**"
+          - "**izbeidzošās**"
+      - id: partly declinable
+        values:
+          - izbeigdamies
+          - izbeigdamies
+          - izbeigdamās
+          - izbeigdamās
+      - id: indeclinable -ot
+        values:
+          - "**izbeidzoties**"
+          - "**izbeidzoties**"
+          - "**izbeidzoties**"
+          - "**izbeidzoties**"
+      - id: indeclinable -am
+        values:
+          - "**izbeidzamies**"
+          - "**izbeidzamies**"
+          - "**izbeidzamies**"
+          - "**izbeidzamies**"
+      - id: past active
+        values:
+          - "**izbeidzies**"
+          - izbeigušies
+          - izbeigusies
+          - izbeigušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

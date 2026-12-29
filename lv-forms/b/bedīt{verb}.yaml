@@ -1,0 +1,364 @@
+entry: bedīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bedu
+          - bedīju
+          - bedīšu
+      - id: second person singular
+        values:
+          - bedi
+          - bedīji
+          - bedīsi
+      - id: third person singular
+        values:
+          - beda
+          - bedīja
+          - bedīs
+      - id: first person plural
+        values:
+          - bedām
+          - bedījām
+          - bedīsim
+      - id: second person plural
+        values:
+          - bedāt
+          - bedījāt
+          - "bedīsiet, bedīsit"
+      - id: third person plural
+        values:
+          - beda
+          - bedīja
+          - bedīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bedīju
+          - bedīju
+          - bedīšu
+      - id: second person singular
+        values:
+          - bedī
+          - bedīji
+          - bedīsi
+      - id: third person singular
+        values:
+          - bedī
+          - bedīja
+          - bedīs
+      - id: first person plural
+        values:
+          - bedījam
+          - bedījām
+          - bedīsim
+      - id: second person plural
+        values:
+          - bedījat
+          - bedījāt
+          - "bedīsiet, bedīsit"
+      - id: third person plural
+        values:
+          - bedī
+          - bedīja
+          - bedīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu bedījis
+          - esmu bedījusi
+          - biju bedījis
+          - biju bedījusi
+          - būšu bedījis
+          - būšu bedījusi
+      - id: second person singular
+        values:
+          - esi bedījis
+          - esi bedījusi
+          - biji bedījis
+          - biji bedījusi
+          - būsi bedījis
+          - būsi bedījusi
+      - id: third person singular
+        values:
+          - ir bedījis
+          - ir bedījusi
+          - bija bedījis
+          - bija bedījusi
+          - būs bedījis
+          - būs bedījusi
+      - id: first person plural
+        values:
+          - esam bedījuši
+          - esam bedījušas
+          - bijām bedījuši
+          - bijām bedījušas
+          - būsim bedījuši
+          - būsim bedījušas
+      - id: second person plural
+        values:
+          - esat bedījuši
+          - esat bedījušas
+          - bijāt bedījuši
+          - bijāt bedījušas
+          - "būsiet bedījuši, būsit bedījuši"
+          - "būsiet bedījušas, būsit bedījušas"
+      - id: third person plural
+        values:
+          - ir bedījuši
+          - ir bedījušas
+          - bija bedījuši
+          - bija bedījušas
+          - būs bedījuši
+          - būs bedījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - bedi
+          - bedī
+      - id: first person plural
+        values:
+          - "bedīsim, bedām"
+          - "bedīsim, bedījam"
+      - id: second person plural
+        values:
+          - bediet
+          - bedījiet
+      - id: third person, singular and plural
+        values:
+          - lai beda
+          - lai bedī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - bedot
+          - bedīšot
+      - id: second person, singular and plural
+        values:
+          - bedot
+          - bedīšot
+      - id: third person, singular and plural
+        values:
+          - bedot
+          - bedīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - bedījot
+          - bedīšot
+      - id: second person, singular and plural
+        values:
+          - bedījot
+          - bedīšot
+      - id: third person, singular and plural
+        values:
+          - bedījot
+          - bedīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot bedījis
+          - esot bedījuši
+          - esot bedījusi
+          - esot bedījušas
+      - id: perfect future
+        values:
+          - būšot bedījis
+          - būšot bedījuši
+          - būšot bedījusi
+          - būšot bedījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bedītu
+          - bedītu
+          - bedītu
+          - bedītu
+      - id: past
+        values:
+          - būtu bedījis
+          - būtu bedījuši
+          - būtu bedījusi
+          - būtu bedījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jābeda
+          - jābedī
+      - id: past
+        values:
+          - bija jābeda
+          - bija jābedī
+      - id: future
+        values:
+          - būs jābeda
+          - būs jābedī
+      - id: reported
+        values:
+          - esot jābeda
+          - esot jābedī
+      - id: conditional
+        values:
+          - būtu jābeda
+          - būtu jābedī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bedošs
+          - bedoši
+          - bedoša
+          - bedošas
+      - id: partly declinable
+        values:
+          - bedīdams
+          - bedīdami
+          - bedīdama
+          - bedīdamas
+      - id: indeclinable -ot
+        values:
+          - bedot
+          - bedot
+          - bedot
+          - bedot
+      - id: indeclinable -am
+        values:
+          - bedām
+          - bedām
+          - bedām
+          - bedām
+      - id: past active
+        values:
+          - bedījis
+          - bedījuši
+          - bedījusi
+          - bedījušas
+      - id: present passive
+        values:
+          - bedāms
+          - bedāmi
+          - bedāma
+          - bedāmas
+      - id: past passive
+        values:
+          - bedīts
+          - bedīti
+          - bedīta
+          - bedītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bedījošs
+          - bedījoši
+          - bedījoša
+          - bedījošas
+      - id: partly declinable
+        values:
+          - bedīdams
+          - bedīdami
+          - bedīdama
+          - bedīdamas
+      - id: indeclinable -ot
+        values:
+          - bedījot
+          - bedījot
+          - bedījot
+          - bedījot
+      - id: indeclinable -am
+        values:
+          - bedījam
+          - bedījam
+          - bedījam
+          - bedījam
+      - id: past active
+        values:
+          - bedījis
+          - bedījuši
+          - bedījusi
+          - bedījušas
+      - id: present passive
+        values:
+          - bedījams
+          - bedījami
+          - bedījama
+          - bedījamas
+      - id: past passive
+        values:
+          - bedīts
+          - bedīti
+          - bedīta
+          - bedītas

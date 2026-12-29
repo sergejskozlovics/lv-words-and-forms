@@ -1,0 +1,244 @@
+entry: griezties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**griežos**"
+          - griezos
+          - griezīšos
+      - id: second person singular
+        values:
+          - griezies
+          - griezies
+          - griezīsies
+      - id: third person singular
+        values:
+          - "**griežas**"
+          - griezās
+          - griezīsies
+      - id: first person plural
+        values:
+          - "**griežamies**"
+          - griezāmies
+          - griezīsimies
+      - id: second person plural
+        values:
+          - "**griežaties**"
+          - griezāties
+          - "griezīsieties, griezīsities"
+      - id: third person plural
+        values:
+          - "**griežas**"
+          - griezās
+          - griezīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu griezies
+          - esmu griezusies
+          - biju griezies
+          - biju griezusies
+          - būšu griezies
+          - būšu griezusies
+      - id: second person singular
+        values:
+          - esi griezies
+          - esi griezusies
+          - biji griezies
+          - biji griezusies
+          - būsi griezies
+          - būsi griezusies
+      - id: third person singular
+        values:
+          - ir griezies
+          - ir griezusies
+          - bija griezies
+          - bija griezusies
+          - būs griezies
+          - būs griezusies
+      - id: first person plural
+        values:
+          - esam griezušies
+          - esam griezušās
+          - bijām griezušies
+          - bijām griezušās
+          - būsim griezušies
+          - būsim griezušās
+      - id: second person plural
+        values:
+          - esat griezušies
+          - esat griezušās
+          - bijāt griezušies
+          - bijāt griezušās
+          - "būsiet griezušies, būsit griezušies"
+          - "būsiet griezušās, būsit griezušās"
+      - id: third person plural
+        values:
+          - ir griezušies
+          - ir griezušās
+          - bija griezušies
+          - bija griezušās
+          - būs griezušies
+          - būs griezušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - griezies
+      - id: first person plural
+        values:
+          - "griezīsimies, **griežamies**"
+      - id: second person plural
+        values:
+          - griezieties
+      - id: third person, singular and plural
+        values:
+          - "lai **griežas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**griežoties**"
+          - griezīšoties
+      - id: second person, singular and plural
+        values:
+          - "**griežoties**"
+          - griezīšoties
+      - id: third person, singular and plural
+        values:
+          - "**griežoties**"
+          - griezīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot griezies
+          - esot griezušies
+          - esot griezusies
+          - esot griezušās
+      - id: perfect future
+        values:
+          - būšot griezies
+          - būšot griezušies
+          - būšot griezusies
+          - būšot griezušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - grieztos
+          - grieztos
+          - grieztos
+          - grieztos
+      - id: past
+        values:
+          - būtu griezies
+          - būtu griezušies
+          - būtu griezusies
+          - būtu griezušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāgriežas**"
+      - id: past
+        values:
+          - "bija **jāgriežas**"
+      - id: future
+        values:
+          - "būs **jāgriežas**"
+      - id: reported
+        values:
+          - "esot **jāgriežas**"
+      - id: conditional
+        values:
+          - "būtu **jāgriežas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**griežošies**"
+          - "**griežošies**"
+          - "**griežošās**"
+          - "**griežošās**"
+      - id: partly declinable
+        values:
+          - griezdamies
+          - griezdamies
+          - griezdamās
+          - griezdamās
+      - id: indeclinable -ot
+        values:
+          - "**griežoties**"
+          - "**griežoties**"
+          - "**griežoties**"
+          - "**griežoties**"
+      - id: indeclinable -am
+        values:
+          - "**griežamies**"
+          - "**griežamies**"
+          - "**griežamies**"
+          - "**griežamies**"
+      - id: past active
+        values:
+          - griezies
+          - griezušies
+          - griezusies
+          - griezušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: iestumt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iestumju
+          - "**iestūmu**"
+          - iestumšu
+      - id: second person singular
+        values:
+          - iestum
+          - "**iestūmi**"
+          - iestumsi
+      - id: third person singular
+        values:
+          - iestumj
+          - "**iestūma**"
+          - iestums
+      - id: first person plural
+        values:
+          - iestumjam
+          - "**iestūmām**"
+          - iestumsim
+      - id: second person plural
+        values:
+          - iestumjat
+          - "**iestūmāt**"
+          - "iestumsiet, iestumsit"
+      - id: third person plural
+        values:
+          - iestumj
+          - "**iestūma**"
+          - iestums
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iestūmis**"
+          - "esmu **iestūmusi**"
+          - "biju **iestūmis**"
+          - "biju **iestūmusi**"
+          - "būšu **iestūmis**"
+          - "būšu **iestūmusi**"
+      - id: second person singular
+        values:
+          - "esi **iestūmis**"
+          - "esi **iestūmusi**"
+          - "biji **iestūmis**"
+          - "biji **iestūmusi**"
+          - "būsi **iestūmis**"
+          - "būsi **iestūmusi**"
+      - id: third person singular
+        values:
+          - "ir **iestūmis**"
+          - "ir **iestūmusi**"
+          - "bija **iestūmis**"
+          - "bija **iestūmusi**"
+          - "būs **iestūmis**"
+          - "būs **iestūmusi**"
+      - id: first person plural
+        values:
+          - "esam **iestūmuši**"
+          - "esam **iestūmušas**"
+          - "bijām **iestūmuši**"
+          - "bijām **iestūmušas**"
+          - "būsim **iestūmuši**"
+          - "būsim **iestūmušas**"
+      - id: second person plural
+        values:
+          - "esat **iestūmuši**"
+          - "esat **iestūmušas**"
+          - "bijāt **iestūmuši**"
+          - "bijāt **iestūmušas**"
+          - "būsiet **iestūmuši**, būsit **iestūmuši**"
+          - "būsiet **iestūmušas**, būsit **iestūmušas**"
+      - id: third person plural
+        values:
+          - "ir **iestūmuši**"
+          - "ir **iestūmušas**"
+          - "bija **iestūmuši**"
+          - "bija **iestūmušas**"
+          - "būs **iestūmuši**"
+          - "būs **iestūmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iestum
+      - id: first person plural
+        values:
+          - iestumsim
+      - id: second person plural
+        values:
+          - iestumiet
+      - id: third person, singular and plural
+        values:
+          - lai iestumj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iestumjot
+          - iestumšot
+      - id: second person, singular and plural
+        values:
+          - iestumjot
+          - iestumšot
+      - id: third person, singular and plural
+        values:
+          - iestumjot
+          - iestumšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iestūmis**"
+          - "esot **iestūmuši**"
+          - "esot **iestūmusi**"
+          - "esot **iestūmušas**"
+      - id: perfect future
+        values:
+          - "būšot **iestūmis**"
+          - "būšot **iestūmuši**"
+          - "būšot **iestūmusi**"
+          - "būšot **iestūmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iestumtu
+          - iestumtu
+          - iestumtu
+          - iestumtu
+      - id: past
+        values:
+          - "būtu **iestūmis**"
+          - "būtu **iestūmuši**"
+          - "būtu **iestūmusi**"
+          - "būtu **iestūmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiestumj
+      - id: past
+        values:
+          - bija jāiestumj
+      - id: future
+        values:
+          - būs jāiestumj
+      - id: reported
+        values:
+          - esot jāiestumj
+      - id: conditional
+        values:
+          - būtu jāiestumj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iestumjošs
+          - iestumjoši
+          - iestumjoša
+          - iestumjošas
+      - id: partly declinable
+        values:
+          - iestumdams
+          - iestumdami
+          - iestumdama
+          - iestumdamas
+      - id: indeclinable -ot
+        values:
+          - iestumjot
+          - iestumjot
+          - iestumjot
+          - iestumjot
+      - id: indeclinable -am
+        values:
+          - iestumjam
+          - iestumjam
+          - iestumjam
+          - iestumjam
+      - id: past active
+        values:
+          - "**iestūmis**"
+          - "**iestūmuši**"
+          - "**iestūmusi**"
+          - "**iestūmušas**"
+      - id: present passive
+        values:
+          - iestumjams
+          - iestumjami
+          - iestumjama
+          - iestumjamas
+      - id: past passive
+        values:
+          - iestumts
+          - iestumti
+          - iestumta
+          - iestumtas

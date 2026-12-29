@@ -1,0 +1,244 @@
+entry: rimt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - rimstu
+          - rimu
+          - rimšu
+      - id: second person singular
+        values:
+          - rimsti
+          - rimi
+          - rimsi
+      - id: third person singular
+        values:
+          - rimst
+          - rima
+          - rims
+      - id: first person plural
+        values:
+          - rimstam
+          - rimām
+          - rimsim
+      - id: second person plural
+        values:
+          - rimstat
+          - rimāt
+          - "rimsiet, rimsit"
+      - id: third person plural
+        values:
+          - rimst
+          - rima
+          - rims
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu rimis
+          - esmu rimusi
+          - biju rimis
+          - biju rimusi
+          - būšu rimis
+          - būšu rimusi
+      - id: second person singular
+        values:
+          - esi rimis
+          - esi rimusi
+          - biji rimis
+          - biji rimusi
+          - būsi rimis
+          - būsi rimusi
+      - id: third person singular
+        values:
+          - ir rimis
+          - ir rimusi
+          - bija rimis
+          - bija rimusi
+          - būs rimis
+          - būs rimusi
+      - id: first person plural
+        values:
+          - esam rimuši
+          - esam rimušas
+          - bijām rimuši
+          - bijām rimušas
+          - būsim rimuši
+          - būsim rimušas
+      - id: second person plural
+        values:
+          - esat rimuši
+          - esat rimušas
+          - bijāt rimuši
+          - bijāt rimušas
+          - "būsiet rimuši, būsit rimuši"
+          - "būsiet rimušas, būsit rimušas"
+      - id: third person plural
+        values:
+          - ir rimuši
+          - ir rimušas
+          - bija rimuši
+          - bija rimušas
+          - būs rimuši
+          - būs rimušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - rimsti
+      - id: first person plural
+        values:
+          - rimsim
+      - id: second person plural
+        values:
+          - rimstiet
+      - id: third person, singular and plural
+        values:
+          - lai rimst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - rimstot
+          - rimšot
+      - id: second person, singular and plural
+        values:
+          - rimstot
+          - rimšot
+      - id: third person, singular and plural
+        values:
+          - rimstot
+          - rimšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot rimis
+          - esot rimuši
+          - esot rimusi
+          - esot rimušas
+      - id: perfect future
+        values:
+          - būšot rimis
+          - būšot rimuši
+          - būšot rimusi
+          - būšot rimušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - rimtu
+          - rimtu
+          - rimtu
+          - rimtu
+      - id: past
+        values:
+          - būtu rimis
+          - būtu rimuši
+          - būtu rimusi
+          - būtu rimušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jārimst
+      - id: past
+        values:
+          - bija jārimst
+      - id: future
+        values:
+          - būs jārimst
+      - id: reported
+        values:
+          - esot jārimst
+      - id: conditional
+        values:
+          - būtu jārimst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - rimstošs
+          - rimstoši
+          - rimstoša
+          - rimstošas
+      - id: partly declinable
+        values:
+          - rimdams
+          - rimdami
+          - rimdama
+          - rimdamas
+      - id: indeclinable -ot
+        values:
+          - rimstot
+          - rimstot
+          - rimstot
+          - rimstot
+      - id: indeclinable -am
+        values:
+          - rimstam
+          - rimstam
+          - rimstam
+          - rimstam
+      - id: past active
+        values:
+          - rimis
+          - rimuši
+          - rimusi
+          - rimušas
+      - id: present passive
+        values:
+          - rimstams
+          - rimstami
+          - rimstama
+          - rimstamas
+      - id: past passive
+        values:
+          - rimts
+          - rimti
+          - rimta
+          - rimtas

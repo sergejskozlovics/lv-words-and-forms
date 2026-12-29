@@ -1,0 +1,244 @@
+entry: gurt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gurstu
+          - guru
+          - guršu
+      - id: second person singular
+        values:
+          - gursti
+          - guri
+          - gursi
+      - id: third person singular
+        values:
+          - gurst
+          - gura
+          - gurs
+      - id: first person plural
+        values:
+          - gurstam
+          - gurām
+          - gursim
+      - id: second person plural
+        values:
+          - gurstat
+          - gurāt
+          - "gursiet, gursit"
+      - id: third person plural
+        values:
+          - gurst
+          - gura
+          - gurs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu guris
+          - esmu gurusi
+          - biju guris
+          - biju gurusi
+          - būšu guris
+          - būšu gurusi
+      - id: second person singular
+        values:
+          - esi guris
+          - esi gurusi
+          - biji guris
+          - biji gurusi
+          - būsi guris
+          - būsi gurusi
+      - id: third person singular
+        values:
+          - ir guris
+          - ir gurusi
+          - bija guris
+          - bija gurusi
+          - būs guris
+          - būs gurusi
+      - id: first person plural
+        values:
+          - esam guruši
+          - esam gurušas
+          - bijām guruši
+          - bijām gurušas
+          - būsim guruši
+          - būsim gurušas
+      - id: second person plural
+        values:
+          - esat guruši
+          - esat gurušas
+          - bijāt guruši
+          - bijāt gurušas
+          - "būsiet guruši, būsit guruši"
+          - "būsiet gurušas, būsit gurušas"
+      - id: third person plural
+        values:
+          - ir guruši
+          - ir gurušas
+          - bija guruši
+          - bija gurušas
+          - būs guruši
+          - būs gurušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - gursti
+      - id: first person plural
+        values:
+          - "gursim, gurstam"
+      - id: second person plural
+        values:
+          - gurstiet
+      - id: third person, singular and plural
+        values:
+          - lai gurst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - gurstot
+          - guršot
+      - id: second person, singular and plural
+        values:
+          - gurstot
+          - guršot
+      - id: third person, singular and plural
+        values:
+          - gurstot
+          - guršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot guris
+          - esot guruši
+          - esot gurusi
+          - esot gurušas
+      - id: perfect future
+        values:
+          - būšot guris
+          - būšot guruši
+          - būšot gurusi
+          - būšot gurušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gurtu
+          - gurtu
+          - gurtu
+          - gurtu
+      - id: past
+        values:
+          - būtu guris
+          - būtu guruši
+          - būtu gurusi
+          - būtu gurušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāgurst
+      - id: past
+        values:
+          - bija jāgurst
+      - id: future
+        values:
+          - būs jāgurst
+      - id: reported
+        values:
+          - esot jāgurst
+      - id: conditional
+        values:
+          - būtu jāgurst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gurstošs
+          - gurstoši
+          - gurstoša
+          - gurstošas
+      - id: partly declinable
+        values:
+          - gurdams
+          - gurdami
+          - gurdama
+          - gurdamas
+      - id: indeclinable -ot
+        values:
+          - gurstot
+          - gurstot
+          - gurstot
+          - gurstot
+      - id: indeclinable -am
+        values:
+          - gurstam
+          - gurstam
+          - gurstam
+          - gurstam
+      - id: past active
+        values:
+          - guris
+          - guruši
+          - gurusi
+          - gurušas
+      - id: present passive
+        values:
+          - gurstams
+          - gurstami
+          - gurstama
+          - gurstamas
+      - id: past passive
+        values:
+          - gurts
+          - gurti
+          - gurta
+          - gurtas

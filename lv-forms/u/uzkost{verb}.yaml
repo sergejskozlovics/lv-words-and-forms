@@ -1,0 +1,244 @@
+entry: uzkost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzkožu**"
+          - "**uzkodu**"
+          - "**uzkodīšu**"
+      - id: second person singular
+        values:
+          - "**uzkod**"
+          - "**uzkodi**"
+          - "**uzkodīsi**"
+      - id: third person singular
+        values:
+          - "**uzkož**"
+          - "**uzkoda**"
+          - "**uzkodīs**"
+      - id: first person plural
+        values:
+          - "**uzkožam**"
+          - "**uzkodām**"
+          - "**uzkodīsim**"
+      - id: second person plural
+        values:
+          - "**uzkožat**"
+          - "**uzkodāt**"
+          - "**uzkodīsiet**, **uzkodīsit**"
+      - id: third person plural
+        values:
+          - "**uzkož**"
+          - "**uzkoda**"
+          - "**uzkodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzkodis**"
+          - "esmu **uzkodusi**"
+          - "biju **uzkodis**"
+          - "biju **uzkodusi**"
+          - "būšu **uzkodis**"
+          - "būšu **uzkodusi**"
+      - id: second person singular
+        values:
+          - "esi **uzkodis**"
+          - "esi **uzkodusi**"
+          - "biji **uzkodis**"
+          - "biji **uzkodusi**"
+          - "būsi **uzkodis**"
+          - "būsi **uzkodusi**"
+      - id: third person singular
+        values:
+          - "ir **uzkodis**"
+          - "ir **uzkodusi**"
+          - "bija **uzkodis**"
+          - "bija **uzkodusi**"
+          - "būs **uzkodis**"
+          - "būs **uzkodusi**"
+      - id: first person plural
+        values:
+          - "esam **uzkoduši**"
+          - "esam **uzkodušas**"
+          - "bijām **uzkoduši**"
+          - "bijām **uzkodušas**"
+          - "būsim **uzkoduši**"
+          - "būsim **uzkodušas**"
+      - id: second person plural
+        values:
+          - "esat **uzkoduši**"
+          - "esat **uzkodušas**"
+          - "bijāt **uzkoduši**"
+          - "bijāt **uzkodušas**"
+          - "būsiet **uzkoduši**, būsit **uzkoduši**"
+          - "būsiet **uzkodušas**, būsit **uzkodušas**"
+      - id: third person plural
+        values:
+          - "ir **uzkoduši**"
+          - "ir **uzkodušas**"
+          - "bija **uzkoduši**"
+          - "bija **uzkodušas**"
+          - "būs **uzkoduši**"
+          - "būs **uzkodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzkod**"
+      - id: first person plural
+        values:
+          - "**uzkodīsim**"
+      - id: second person plural
+        values:
+          - "**uzkodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzkož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzkožot**"
+          - "**uzkodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**uzkožot**"
+          - "**uzkodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**uzkožot**"
+          - "**uzkodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzkodis**"
+          - "esot **uzkoduši**"
+          - "esot **uzkodusi**"
+          - "esot **uzkodušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzkodis**"
+          - "būšot **uzkoduši**"
+          - "būšot **uzkodusi**"
+          - "būšot **uzkodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzkostu
+          - uzkostu
+          - uzkostu
+          - uzkostu
+      - id: past
+        values:
+          - "būtu **uzkodis**"
+          - "būtu **uzkoduši**"
+          - "būtu **uzkodusi**"
+          - "būtu **uzkodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzkož**"
+      - id: past
+        values:
+          - "bija **jāuzkož**"
+      - id: future
+        values:
+          - "būs **jāuzkož**"
+      - id: reported
+        values:
+          - "esot **jāuzkož**"
+      - id: conditional
+        values:
+          - "būtu **jāuzkož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzkožošs**"
+          - "**uzkožoši**"
+          - "**uzkožoša**"
+          - "**uzkožošas**"
+      - id: partly declinable
+        values:
+          - "**uzkozdams**"
+          - "**uzkozdami**"
+          - "**uzkozdama**"
+          - "**uzkozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**uzkožot**"
+          - "**uzkožot**"
+          - "**uzkožot**"
+          - "**uzkožot**"
+      - id: indeclinable -am
+        values:
+          - "**uzkožam**"
+          - "**uzkožam**"
+          - "**uzkožam**"
+          - "**uzkožam**"
+      - id: past active
+        values:
+          - "**uzkodis**"
+          - "**uzkoduši**"
+          - "**uzkodusi**"
+          - "**uzkodušas**"
+      - id: present passive
+        values:
+          - "**uzkožams**"
+          - "**uzkožami**"
+          - "**uzkožama**"
+          - "**uzkožamas**"
+      - id: past passive
+        values:
+          - uzkosts
+          - uzkosti
+          - uzkosta
+          - uzkostas

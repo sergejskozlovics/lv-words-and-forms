@@ -1,0 +1,244 @@
+entry: palaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**palaižu**"
+          - "**palaidu**"
+          - "**palaidīšu**"
+      - id: second person singular
+        values:
+          - "**palaid**"
+          - "**palaidi**"
+          - "**palaidīsi**"
+      - id: third person singular
+        values:
+          - "**palaiž**"
+          - "**palaida**"
+          - "**palaidīs**"
+      - id: first person plural
+        values:
+          - "**palaižam**"
+          - "**palaidām**"
+          - "**palaidīsim**"
+      - id: second person plural
+        values:
+          - "**palaižat**"
+          - "**palaidāt**"
+          - "**palaidīsiet**, **palaidīsit**"
+      - id: third person plural
+        values:
+          - "**palaiž**"
+          - "**palaida**"
+          - "**palaidīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **palaidis**"
+          - "esmu **palaidusi**"
+          - "biju **palaidis**"
+          - "biju **palaidusi**"
+          - "būšu **palaidis**"
+          - "būšu **palaidusi**"
+      - id: second person singular
+        values:
+          - "esi **palaidis**"
+          - "esi **palaidusi**"
+          - "biji **palaidis**"
+          - "biji **palaidusi**"
+          - "būsi **palaidis**"
+          - "būsi **palaidusi**"
+      - id: third person singular
+        values:
+          - "ir **palaidis**"
+          - "ir **palaidusi**"
+          - "bija **palaidis**"
+          - "bija **palaidusi**"
+          - "būs **palaidis**"
+          - "būs **palaidusi**"
+      - id: first person plural
+        values:
+          - "esam **palaiduši**"
+          - "esam **palaidušas**"
+          - "bijām **palaiduši**"
+          - "bijām **palaidušas**"
+          - "būsim **palaiduši**"
+          - "būsim **palaidušas**"
+      - id: second person plural
+        values:
+          - "esat **palaiduši**"
+          - "esat **palaidušas**"
+          - "bijāt **palaiduši**"
+          - "bijāt **palaidušas**"
+          - "būsiet **palaiduši**, būsit **palaiduši**"
+          - "būsiet **palaidušas**, būsit **palaidušas**"
+      - id: third person plural
+        values:
+          - "ir **palaiduši**"
+          - "ir **palaidušas**"
+          - "bija **palaiduši**"
+          - "bija **palaidušas**"
+          - "būs **palaiduši**"
+          - "būs **palaidušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**palaid**"
+      - id: first person plural
+        values:
+          - "**palaidīsim**"
+      - id: second person plural
+        values:
+          - "**palaidiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **palaiž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**palaižot**"
+          - "**palaidīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**palaižot**"
+          - "**palaidīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**palaižot**"
+          - "**palaidīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **palaidis**"
+          - "esot **palaiduši**"
+          - "esot **palaidusi**"
+          - "esot **palaidušas**"
+      - id: perfect future
+        values:
+          - "būšot **palaidis**"
+          - "būšot **palaiduši**"
+          - "būšot **palaidusi**"
+          - "būšot **palaidušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - palaistu
+          - palaistu
+          - palaistu
+          - palaistu
+      - id: past
+        values:
+          - "būtu **palaidis**"
+          - "būtu **palaiduši**"
+          - "būtu **palaidusi**"
+          - "būtu **palaidušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpalaiž**"
+      - id: past
+        values:
+          - "bija **jāpalaiž**"
+      - id: future
+        values:
+          - "būs **jāpalaiž**"
+      - id: reported
+        values:
+          - "esot **jāpalaiž**"
+      - id: conditional
+        values:
+          - "būtu **jāpalaiž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**palaižošs**"
+          - "**palaižoši**"
+          - "**palaižoša**"
+          - "**palaižošas**"
+      - id: partly declinable
+        values:
+          - "**palaizdams**"
+          - "**palaizdami**"
+          - "**palaizdama**"
+          - "**palaizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**palaižot**"
+          - "**palaižot**"
+          - "**palaižot**"
+          - "**palaižot**"
+      - id: indeclinable -am
+        values:
+          - "**palaižam**"
+          - "**palaižam**"
+          - "**palaižam**"
+          - "**palaižam**"
+      - id: past active
+        values:
+          - "**palaidis**"
+          - "**palaiduši**"
+          - "**palaidusi**"
+          - "**palaidušas**"
+      - id: present passive
+        values:
+          - "**palaižams**"
+          - "**palaižami**"
+          - "**palaižama**"
+          - "**palaižamas**"
+      - id: past passive
+        values:
+          - palaists
+          - palaisti
+          - palaista
+          - palaistas

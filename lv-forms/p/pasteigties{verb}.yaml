@@ -1,0 +1,244 @@
+entry: pasteigties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pasteidzos**"
+          - "**pasteidzos**"
+          - pasteigšos
+      - id: second person singular
+        values:
+          - "**pasteidzies**"
+          - "**pasteidzies**"
+          - pasteigsies
+      - id: third person singular
+        values:
+          - "**pasteidzas**"
+          - "**pasteidzās**"
+          - pasteigsies
+      - id: first person plural
+        values:
+          - "**pasteidzamies**"
+          - "**pasteidzāmies**"
+          - pasteigsimies
+      - id: second person plural
+        values:
+          - "**pasteidzaties**"
+          - "**pasteidzāties**"
+          - "pasteigsieties, pasteigsities"
+      - id: third person plural
+        values:
+          - "**pasteidzas**"
+          - "**pasteidzās**"
+          - pasteigsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pasteidzies**"
+          - esmu pasteigusies
+          - "biju **pasteidzies**"
+          - biju pasteigusies
+          - "būšu **pasteidzies**"
+          - būšu pasteigusies
+      - id: second person singular
+        values:
+          - "esi **pasteidzies**"
+          - esi pasteigusies
+          - "biji **pasteidzies**"
+          - biji pasteigusies
+          - "būsi **pasteidzies**"
+          - būsi pasteigusies
+      - id: third person singular
+        values:
+          - "ir **pasteidzies**"
+          - ir pasteigusies
+          - "bija **pasteidzies**"
+          - bija pasteigusies
+          - "būs **pasteidzies**"
+          - būs pasteigusies
+      - id: first person plural
+        values:
+          - esam pasteigušies
+          - esam pasteigušās
+          - bijām pasteigušies
+          - bijām pasteigušās
+          - būsim pasteigušies
+          - būsim pasteigušās
+      - id: second person plural
+        values:
+          - esat pasteigušies
+          - esat pasteigušās
+          - bijāt pasteigušies
+          - bijāt pasteigušās
+          - "būsiet pasteigušies, būsit pasteigušies"
+          - "būsiet pasteigušās, būsit pasteigušās"
+      - id: third person plural
+        values:
+          - ir pasteigušies
+          - ir pasteigušās
+          - bija pasteigušies
+          - bija pasteigušās
+          - būs pasteigušies
+          - būs pasteigušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pasteidzies**"
+      - id: first person plural
+        values:
+          - pasteigsimies
+      - id: second person plural
+        values:
+          - "**pasteidzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pasteidzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pasteidzoties**"
+          - pasteigšoties
+      - id: second person, singular and plural
+        values:
+          - "**pasteidzoties**"
+          - pasteigšoties
+      - id: third person, singular and plural
+        values:
+          - "**pasteidzoties**"
+          - pasteigšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pasteidzies**"
+          - esot pasteigušies
+          - esot pasteigusies
+          - esot pasteigušās
+      - id: perfect future
+        values:
+          - "būšot **pasteidzies**"
+          - būšot pasteigušies
+          - būšot pasteigusies
+          - būšot pasteigušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasteigtos
+          - pasteigtos
+          - pasteigtos
+          - pasteigtos
+      - id: past
+        values:
+          - "būtu **pasteidzies**"
+          - būtu pasteigušies
+          - būtu pasteigusies
+          - būtu pasteigušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpasteidzas**"
+      - id: past
+        values:
+          - "bija **jāpasteidzas**"
+      - id: future
+        values:
+          - "būs **jāpasteidzas**"
+      - id: reported
+        values:
+          - "esot **jāpasteidzas**"
+      - id: conditional
+        values:
+          - "būtu **jāpasteidzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pasteidzošies**"
+          - "**pasteidzošies**"
+          - "**pasteidzošās**"
+          - "**pasteidzošās**"
+      - id: partly declinable
+        values:
+          - pasteigdamies
+          - pasteigdamies
+          - pasteigdamās
+          - pasteigdamās
+      - id: indeclinable -ot
+        values:
+          - "**pasteidzoties**"
+          - "**pasteidzoties**"
+          - "**pasteidzoties**"
+          - "**pasteidzoties**"
+      - id: indeclinable -am
+        values:
+          - "**pasteidzamies**"
+          - "**pasteidzamies**"
+          - "**pasteidzamies**"
+          - "**pasteidzamies**"
+      - id: past active
+        values:
+          - "**pasteidzies**"
+          - pasteigušies
+          - pasteigusies
+          - pasteigušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

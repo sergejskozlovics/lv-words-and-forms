@@ -1,0 +1,244 @@
+entry: sajust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sajūtu**"
+          - "**sajutu**"
+          - "**sajutīšu**"
+      - id: second person singular
+        values:
+          - "**sajūti**"
+          - "**sajuti**"
+          - "**sajutīsi**"
+      - id: third person singular
+        values:
+          - "**sajūt**"
+          - "**sajuta**"
+          - "**sajutīs**"
+      - id: first person plural
+        values:
+          - "**sajūtam**"
+          - "**sajutām**"
+          - "**sajutīsim**"
+      - id: second person plural
+        values:
+          - "**sajūtat**"
+          - "**sajutāt**"
+          - "**sajutīsiet**, **sajutīsit**"
+      - id: third person plural
+        values:
+          - "**sajūt**"
+          - "**sajuta**"
+          - "**sajutīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sajutis**"
+          - "esmu **sajutusi**"
+          - "biju **sajutis**"
+          - "biju **sajutusi**"
+          - "būšu **sajutis**"
+          - "būšu **sajutusi**"
+      - id: second person singular
+        values:
+          - "esi **sajutis**"
+          - "esi **sajutusi**"
+          - "biji **sajutis**"
+          - "biji **sajutusi**"
+          - "būsi **sajutis**"
+          - "būsi **sajutusi**"
+      - id: third person singular
+        values:
+          - "ir **sajutis**"
+          - "ir **sajutusi**"
+          - "bija **sajutis**"
+          - "bija **sajutusi**"
+          - "būs **sajutis**"
+          - "būs **sajutusi**"
+      - id: first person plural
+        values:
+          - "esam **sajutuši**"
+          - "esam **sajutušas**"
+          - "bijām **sajutuši**"
+          - "bijām **sajutušas**"
+          - "būsim **sajutuši**"
+          - "būsim **sajutušas**"
+      - id: second person plural
+        values:
+          - "esat **sajutuši**"
+          - "esat **sajutušas**"
+          - "bijāt **sajutuši**"
+          - "bijāt **sajutušas**"
+          - "būsiet **sajutuši**, būsit **sajutuši**"
+          - "būsiet **sajutušas**, būsit **sajutušas**"
+      - id: third person plural
+        values:
+          - "ir **sajutuši**"
+          - "ir **sajutušas**"
+          - "bija **sajutuši**"
+          - "bija **sajutušas**"
+          - "būs **sajutuši**"
+          - "būs **sajutušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sajūti**"
+      - id: first person plural
+        values:
+          - "**sajutīsim**"
+      - id: second person plural
+        values:
+          - "**sajūtiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sajūt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sajūtot**"
+          - "**sajutīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sajūtot**"
+          - "**sajutīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sajūtot**"
+          - "**sajutīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sajutis**"
+          - "esot **sajutuši**"
+          - "esot **sajutusi**"
+          - "esot **sajutušas**"
+      - id: perfect future
+        values:
+          - "būšot **sajutis**"
+          - "būšot **sajutuši**"
+          - "būšot **sajutusi**"
+          - "būšot **sajutušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sajustu
+          - sajustu
+          - sajustu
+          - sajustu
+      - id: past
+        values:
+          - "būtu **sajutis**"
+          - "būtu **sajutuši**"
+          - "būtu **sajutusi**"
+          - "būtu **sajutušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsajūt**"
+      - id: past
+        values:
+          - "bija **jāsajūt**"
+      - id: future
+        values:
+          - "būs **jāsajūt**"
+      - id: reported
+        values:
+          - "esot **jāsajūt**"
+      - id: conditional
+        values:
+          - "būtu **jāsajūt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sajūtošs**"
+          - "**sajūtoši**"
+          - "**sajūtoša**"
+          - "**sajūtošas**"
+      - id: partly declinable
+        values:
+          - "**sajuzdams**"
+          - "**sajuzdami**"
+          - "**sajuzdama**"
+          - "**sajuzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sajūtot**"
+          - "**sajūtot**"
+          - "**sajūtot**"
+          - "**sajūtot**"
+      - id: indeclinable -am
+        values:
+          - "**sajūtam**"
+          - "**sajūtam**"
+          - "**sajūtam**"
+          - "**sajūtam**"
+      - id: past active
+        values:
+          - "**sajutis**"
+          - "**sajutuši**"
+          - "**sajutusi**"
+          - "**sajutušas**"
+      - id: present passive
+        values:
+          - "**sajūtams**"
+          - "**sajūtami**"
+          - "**sajūtama**"
+          - "**sajūtamas**"
+      - id: past passive
+        values:
+          - sajusts
+          - sajusti
+          - sajusta
+          - sajustas

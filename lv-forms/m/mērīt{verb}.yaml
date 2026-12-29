@@ -1,0 +1,364 @@
+entry: mērīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mēru
+          - mērīju
+          - mērīšu
+      - id: second person singular
+        values:
+          - mēri
+          - mērīji
+          - mērīsi
+      - id: third person singular
+        values:
+          - mēra
+          - mērīja
+          - mērīs
+      - id: first person plural
+        values:
+          - mērām
+          - mērījām
+          - mērīsim
+      - id: second person plural
+        values:
+          - mērāt
+          - mērījāt
+          - "mērīsiet, mērīsit"
+      - id: third person plural
+        values:
+          - mēra
+          - mērīja
+          - mērīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mērīju
+          - mērīju
+          - mērīšu
+      - id: second person singular
+        values:
+          - mērī
+          - mērīji
+          - mērīsi
+      - id: third person singular
+        values:
+          - mērī
+          - mērīja
+          - mērīs
+      - id: first person plural
+        values:
+          - mērījam
+          - mērījām
+          - mērīsim
+      - id: second person plural
+        values:
+          - mērījat
+          - mērījāt
+          - "mērīsiet, mērīsit"
+      - id: third person plural
+        values:
+          - mērī
+          - mērīja
+          - mērīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu mērījis
+          - esmu mērījusi
+          - biju mērījis
+          - biju mērījusi
+          - būšu mērījis
+          - būšu mērījusi
+      - id: second person singular
+        values:
+          - esi mērījis
+          - esi mērījusi
+          - biji mērījis
+          - biji mērījusi
+          - būsi mērījis
+          - būsi mērījusi
+      - id: third person singular
+        values:
+          - ir mērījis
+          - ir mērījusi
+          - bija mērījis
+          - bija mērījusi
+          - būs mērījis
+          - būs mērījusi
+      - id: first person plural
+        values:
+          - esam mērījuši
+          - esam mērījušas
+          - bijām mērījuši
+          - bijām mērījušas
+          - būsim mērījuši
+          - būsim mērījušas
+      - id: second person plural
+        values:
+          - esat mērījuši
+          - esat mērījušas
+          - bijāt mērījuši
+          - bijāt mērījušas
+          - "būsiet mērījuši, būsit mērījuši"
+          - "būsiet mērījušas, būsit mērījušas"
+      - id: third person plural
+        values:
+          - ir mērījuši
+          - ir mērījušas
+          - bija mērījuši
+          - bija mērījušas
+          - būs mērījuši
+          - būs mērījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - mēri
+          - mērī
+      - id: first person plural
+        values:
+          - mērīsim
+          - mērīsim
+      - id: second person plural
+        values:
+          - mēriet
+          - mērījiet
+      - id: third person, singular and plural
+        values:
+          - lai mēra
+          - lai mērī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - mērot
+          - mērīšot
+      - id: second person, singular and plural
+        values:
+          - mērot
+          - mērīšot
+      - id: third person, singular and plural
+        values:
+          - mērot
+          - mērīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - mērījot
+          - mērīšot
+      - id: second person, singular and plural
+        values:
+          - mērījot
+          - mērīšot
+      - id: third person, singular and plural
+        values:
+          - mērījot
+          - mērīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot mērījis
+          - esot mērījuši
+          - esot mērījusi
+          - esot mērījušas
+      - id: perfect future
+        values:
+          - būšot mērījis
+          - būšot mērījuši
+          - būšot mērījusi
+          - būšot mērījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mērītu
+          - mērītu
+          - mērītu
+          - mērītu
+      - id: past
+        values:
+          - būtu mērījis
+          - būtu mērījuši
+          - būtu mērījusi
+          - būtu mērījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāmēra
+          - jāmērī
+      - id: past
+        values:
+          - bija jāmēra
+          - bija jāmērī
+      - id: future
+        values:
+          - būs jāmēra
+          - būs jāmērī
+      - id: reported
+        values:
+          - esot jāmēra
+          - esot jāmērī
+      - id: conditional
+        values:
+          - būtu jāmēra
+          - būtu jāmērī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mērošs
+          - mēroši
+          - mēroša
+          - mērošas
+      - id: partly declinable
+        values:
+          - mērīdams
+          - mērīdami
+          - mērīdama
+          - mērīdamas
+      - id: indeclinable -ot
+        values:
+          - mērot
+          - mērot
+          - mērot
+          - mērot
+      - id: indeclinable -am
+        values:
+          - mērām
+          - mērām
+          - mērām
+          - mērām
+      - id: past active
+        values:
+          - mērījis
+          - mērījuši
+          - mērījusi
+          - mērījušas
+      - id: present passive
+        values:
+          - mērāms
+          - mērāmi
+          - mērāma
+          - mērāmas
+      - id: past passive
+        values:
+          - mērīts
+          - mērīti
+          - mērīta
+          - mērītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mērījošs
+          - mērījoši
+          - mērījoša
+          - mērījošas
+      - id: partly declinable
+        values:
+          - mērīdams
+          - mērīdami
+          - mērīdama
+          - mērīdamas
+      - id: indeclinable -ot
+        values:
+          - mērījot
+          - mērījot
+          - mērījot
+          - mērījot
+      - id: indeclinable -am
+        values:
+          - mērījam
+          - mērījam
+          - mērījam
+          - mērījam
+      - id: past active
+        values:
+          - mērījis
+          - mērījuši
+          - mērījusi
+          - mērījušas
+      - id: present passive
+        values:
+          - mērījams
+          - mērījami
+          - mērījama
+          - mērījamas
+      - id: past passive
+        values:
+          - mērīts
+          - mērīti
+          - mērīta
+          - mērītas

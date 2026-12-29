@@ -1,0 +1,244 @@
+entry: izlaisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izlaižos**"
+          - "**izlaidos**"
+          - "**izlaidīšos**"
+      - id: second person singular
+        values:
+          - "**izlaidies**"
+          - "**izlaidies**"
+          - "**izlaidīsies**"
+      - id: third person singular
+        values:
+          - "**izlaižas**"
+          - "**izlaidās**"
+          - "**izlaidīsies**"
+      - id: first person plural
+        values:
+          - "**izlaižamies**"
+          - "**izlaidāmies**"
+          - "**izlaidīsimies**"
+      - id: second person plural
+        values:
+          - "**izlaižaties**"
+          - "**izlaidāties**"
+          - "**izlaidīsieties**, **izlaidīsities**"
+      - id: third person plural
+        values:
+          - "**izlaižas**"
+          - "**izlaidās**"
+          - "**izlaidīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izlaidies**"
+          - "esmu **izlaidusies**"
+          - "biju **izlaidies**"
+          - "biju **izlaidusies**"
+          - "būšu **izlaidies**"
+          - "būšu **izlaidusies**"
+      - id: second person singular
+        values:
+          - "esi **izlaidies**"
+          - "esi **izlaidusies**"
+          - "biji **izlaidies**"
+          - "biji **izlaidusies**"
+          - "būsi **izlaidies**"
+          - "būsi **izlaidusies**"
+      - id: third person singular
+        values:
+          - "ir **izlaidies**"
+          - "ir **izlaidusies**"
+          - "bija **izlaidies**"
+          - "bija **izlaidusies**"
+          - "būs **izlaidies**"
+          - "būs **izlaidusies**"
+      - id: first person plural
+        values:
+          - "esam **izlaidušies**"
+          - "esam **izlaidušās**"
+          - "bijām **izlaidušies**"
+          - "bijām **izlaidušās**"
+          - "būsim **izlaidušies**"
+          - "būsim **izlaidušās**"
+      - id: second person plural
+        values:
+          - "esat **izlaidušies**"
+          - "esat **izlaidušās**"
+          - "bijāt **izlaidušies**"
+          - "bijāt **izlaidušās**"
+          - "būsiet **izlaidušies**, būsit **izlaidušies**"
+          - "būsiet **izlaidušās**, būsit **izlaidušās**"
+      - id: third person plural
+        values:
+          - "ir **izlaidušies**"
+          - "ir **izlaidušās**"
+          - "bija **izlaidušies**"
+          - "bija **izlaidušās**"
+          - "būs **izlaidušies**"
+          - "būs **izlaidušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izlaidies**"
+      - id: first person plural
+        values:
+          - "**izlaidīsimies**, **izlaižamies**"
+      - id: second person plural
+        values:
+          - "**izlaidieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izlaižas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izlaižoties**"
+          - "**izlaidīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**izlaižoties**"
+          - "**izlaidīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**izlaižoties**"
+          - "**izlaidīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izlaidies**"
+          - "esot **izlaidušies**"
+          - "esot **izlaidusies**"
+          - "esot **izlaidušās**"
+      - id: perfect future
+        values:
+          - "būšot **izlaidies**"
+          - "būšot **izlaidušies**"
+          - "būšot **izlaidusies**"
+          - "būšot **izlaidušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izlaistos
+          - izlaistos
+          - izlaistos
+          - izlaistos
+      - id: past
+        values:
+          - "būtu **izlaidies**"
+          - "būtu **izlaidušies**"
+          - "būtu **izlaidusies**"
+          - "būtu **izlaidušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizlaižas**"
+      - id: past
+        values:
+          - "bija **jāizlaižas**"
+      - id: future
+        values:
+          - "būs **jāizlaižas**"
+      - id: reported
+        values:
+          - "esot **jāizlaižas**"
+      - id: conditional
+        values:
+          - "būtu **jāizlaižas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izlaižošies**"
+          - "**izlaižošies**"
+          - "**izlaižošās**"
+          - "**izlaižošās**"
+      - id: partly declinable
+        values:
+          - "**izlaizdamies**"
+          - "**izlaizdamies**"
+          - "**izlaizdamās**"
+          - "**izlaizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**izlaižoties**"
+          - "**izlaižoties**"
+          - "**izlaižoties**"
+          - "**izlaižoties**"
+      - id: indeclinable -am
+        values:
+          - "**izlaižamies**"
+          - "**izlaižamies**"
+          - "**izlaižamies**"
+          - "**izlaižamies**"
+      - id: past active
+        values:
+          - "**izlaidies**"
+          - "**izlaidušies**"
+          - "**izlaidusies**"
+          - "**izlaidušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: berzties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**beržos**"
+          - berzos
+          - berzīšos
+      - id: second person singular
+        values:
+          - berzies
+          - berzies
+          - berzīsies
+      - id: third person singular
+        values:
+          - "**beržas**"
+          - berzās
+          - berzīsies
+      - id: first person plural
+        values:
+          - "**beržamies**"
+          - berzāmies
+          - berzīsimies
+      - id: second person plural
+        values:
+          - "**beržaties**"
+          - berzāties
+          - "berzīsieties, berzīsities"
+      - id: third person plural
+        values:
+          - "**beržas**"
+          - berzās
+          - berzīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu berzies
+          - esmu berzusies
+          - biju berzies
+          - biju berzusies
+          - būšu berzies
+          - būšu berzusies
+      - id: second person singular
+        values:
+          - esi berzies
+          - esi berzusies
+          - biji berzies
+          - biji berzusies
+          - būsi berzies
+          - būsi berzusies
+      - id: third person singular
+        values:
+          - ir berzies
+          - ir berzusies
+          - bija berzies
+          - bija berzusies
+          - būs berzies
+          - būs berzusies
+      - id: first person plural
+        values:
+          - esam berzušies
+          - esam berzušās
+          - bijām berzušies
+          - bijām berzušās
+          - būsim berzušies
+          - būsim berzušās
+      - id: second person plural
+        values:
+          - esat berzušies
+          - esat berzušās
+          - bijāt berzušies
+          - bijāt berzušās
+          - "būsiet berzušies, būsit berzušies"
+          - "būsiet berzušās, būsit berzušās"
+      - id: third person plural
+        values:
+          - ir berzušies
+          - ir berzušās
+          - bija berzušies
+          - bija berzušās
+          - būs berzušies
+          - būs berzušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - berzies
+      - id: first person plural
+        values:
+          - "berzīsimies, **beržamies**"
+      - id: second person plural
+        values:
+          - berzieties
+      - id: third person, singular and plural
+        values:
+          - "lai **beržas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**beržoties**"
+          - berzīšoties
+      - id: second person, singular and plural
+        values:
+          - "**beržoties**"
+          - berzīšoties
+      - id: third person, singular and plural
+        values:
+          - "**beržoties**"
+          - berzīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot berzies
+          - esot berzušies
+          - esot berzusies
+          - esot berzušās
+      - id: perfect future
+        values:
+          - būšot berzies
+          - būšot berzušies
+          - būšot berzusies
+          - būšot berzušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - berztos
+          - berztos
+          - berztos
+          - berztos
+      - id: past
+        values:
+          - būtu berzies
+          - būtu berzušies
+          - būtu berzusies
+          - būtu berzušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāberžas**"
+      - id: past
+        values:
+          - "bija **jāberžas**"
+      - id: future
+        values:
+          - "būs **jāberžas**"
+      - id: reported
+        values:
+          - "esot **jāberžas**"
+      - id: conditional
+        values:
+          - "būtu **jāberžas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**beržošies**"
+          - "**beržošies**"
+          - "**beržošās**"
+          - "**beržošās**"
+      - id: partly declinable
+        values:
+          - berzdamies
+          - berzdamies
+          - berzdamās
+          - berzdamās
+      - id: indeclinable -ot
+        values:
+          - "**beržoties**"
+          - "**beržoties**"
+          - "**beržoties**"
+          - "**beržoties**"
+      - id: indeclinable -am
+        values:
+          - "**beržamies**"
+          - "**beržamies**"
+          - "**beržamies**"
+          - "**beržamies**"
+      - id: past active
+        values:
+          - berzies
+          - berzušies
+          - berzusies
+          - berzušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

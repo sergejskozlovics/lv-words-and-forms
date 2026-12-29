@@ -1,0 +1,244 @@
+entry: pacelties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paceļos**"
+          - "**pacēlos**"
+          - pacelšos
+      - id: second person singular
+        values:
+          - pacelies
+          - "**pacēlies**"
+          - pacelsies
+      - id: third person singular
+        values:
+          - "**paceļas**"
+          - "**pacēlās**"
+          - pacelsies
+      - id: first person plural
+        values:
+          - "**paceļamies**"
+          - "**pacēlāmies**"
+          - pacelsimies
+      - id: second person plural
+        values:
+          - "**paceļaties**"
+          - "**pacēlāties**"
+          - "pacelsieties, pacelsities"
+      - id: third person plural
+        values:
+          - "**paceļas**"
+          - "**pacēlās**"
+          - pacelsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pacēlies**"
+          - "esmu **pacēlusies**"
+          - "biju **pacēlies**"
+          - "biju **pacēlusies**"
+          - "būšu **pacēlies**"
+          - "būšu **pacēlusies**"
+      - id: second person singular
+        values:
+          - "esi **pacēlies**"
+          - "esi **pacēlusies**"
+          - "biji **pacēlies**"
+          - "biji **pacēlusies**"
+          - "būsi **pacēlies**"
+          - "būsi **pacēlusies**"
+      - id: third person singular
+        values:
+          - "ir **pacēlies**"
+          - "ir **pacēlusies**"
+          - "bija **pacēlies**"
+          - "bija **pacēlusies**"
+          - "būs **pacēlies**"
+          - "būs **pacēlusies**"
+      - id: first person plural
+        values:
+          - "esam **pacēlušies**"
+          - "esam **pacēlušās**"
+          - "bijām **pacēlušies**"
+          - "bijām **pacēlušās**"
+          - "būsim **pacēlušies**"
+          - "būsim **pacēlušās**"
+      - id: second person plural
+        values:
+          - "esat **pacēlušies**"
+          - "esat **pacēlušās**"
+          - "bijāt **pacēlušies**"
+          - "bijāt **pacēlušās**"
+          - "būsiet **pacēlušies**, būsit **pacēlušies**"
+          - "būsiet **pacēlušās**, būsit **pacēlušās**"
+      - id: third person plural
+        values:
+          - "ir **pacēlušies**"
+          - "ir **pacēlušās**"
+          - "bija **pacēlušies**"
+          - "bija **pacēlušās**"
+          - "būs **pacēlušies**"
+          - "būs **pacēlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pacelies
+      - id: first person plural
+        values:
+          - pacelsimies
+      - id: second person plural
+        values:
+          - pacelieties
+      - id: third person, singular and plural
+        values:
+          - "lai **paceļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paceļoties**"
+          - pacelšoties
+      - id: second person, singular and plural
+        values:
+          - "**paceļoties**"
+          - pacelšoties
+      - id: third person, singular and plural
+        values:
+          - "**paceļoties**"
+          - pacelšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pacēlies**"
+          - "esot **pacēlušies**"
+          - "esot **pacēlusies**"
+          - "esot **pacēlušās**"
+      - id: perfect future
+        values:
+          - "būšot **pacēlies**"
+          - "būšot **pacēlušies**"
+          - "būšot **pacēlusies**"
+          - "būšot **pacēlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paceltos
+          - paceltos
+          - paceltos
+          - paceltos
+      - id: past
+        values:
+          - "būtu **pacēlies**"
+          - "būtu **pacēlušies**"
+          - "būtu **pacēlusies**"
+          - "būtu **pacēlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaceļas**"
+      - id: past
+        values:
+          - "bija **jāpaceļas**"
+      - id: future
+        values:
+          - "būs **jāpaceļas**"
+      - id: reported
+        values:
+          - "esot **jāpaceļas**"
+      - id: conditional
+        values:
+          - "būtu **jāpaceļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paceļošies**"
+          - "**paceļošies**"
+          - "**paceļošās**"
+          - "**paceļošās**"
+      - id: partly declinable
+        values:
+          - paceldamies
+          - paceldamies
+          - paceldamās
+          - paceldamās
+      - id: indeclinable -ot
+        values:
+          - "**paceļoties**"
+          - "**paceļoties**"
+          - "**paceļoties**"
+          - "**paceļoties**"
+      - id: indeclinable -am
+        values:
+          - "**paceļamies**"
+          - "**paceļamies**"
+          - "**paceļamies**"
+          - "**paceļamies**"
+      - id: past active
+        values:
+          - "**pacēlies**"
+          - "**pacēlušies**"
+          - "**pacēlusies**"
+          - "**pacēlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

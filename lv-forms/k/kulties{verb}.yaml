@@ -1,0 +1,244 @@
+entry: kulties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kuļos**"
+          - "**kūlos**"
+          - kulšos
+      - id: second person singular
+        values:
+          - kulies
+          - "**kūlies**"
+          - kulsies
+      - id: third person singular
+        values:
+          - "**kuļas**"
+          - "**kūlās**"
+          - kulsies
+      - id: first person plural
+        values:
+          - "**kuļamies**"
+          - "**kūlāmies**"
+          - kulsimies
+      - id: second person plural
+        values:
+          - "**kuļaties**"
+          - "**kūlāties**"
+          - "kulsieties, kulsities"
+      - id: third person plural
+        values:
+          - "**kuļas**"
+          - "**kūlās**"
+          - kulsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **kūlies**"
+          - "esmu **kūlusies**"
+          - "biju **kūlies**"
+          - "biju **kūlusies**"
+          - "būšu **kūlies**"
+          - "būšu **kūlusies**"
+      - id: second person singular
+        values:
+          - "esi **kūlies**"
+          - "esi **kūlusies**"
+          - "biji **kūlies**"
+          - "biji **kūlusies**"
+          - "būsi **kūlies**"
+          - "būsi **kūlusies**"
+      - id: third person singular
+        values:
+          - "ir **kūlies**"
+          - "ir **kūlusies**"
+          - "bija **kūlies**"
+          - "bija **kūlusies**"
+          - "būs **kūlies**"
+          - "būs **kūlusies**"
+      - id: first person plural
+        values:
+          - "esam **kūlušies**"
+          - "esam **kūlušās**"
+          - "bijām **kūlušies**"
+          - "bijām **kūlušās**"
+          - "būsim **kūlušies**"
+          - "būsim **kūlušās**"
+      - id: second person plural
+        values:
+          - "esat **kūlušies**"
+          - "esat **kūlušās**"
+          - "bijāt **kūlušies**"
+          - "bijāt **kūlušās**"
+          - "būsiet **kūlušies**, būsit **kūlušies**"
+          - "būsiet **kūlušās**, būsit **kūlušās**"
+      - id: third person plural
+        values:
+          - "ir **kūlušies**"
+          - "ir **kūlušās**"
+          - "bija **kūlušies**"
+          - "bija **kūlušās**"
+          - "būs **kūlušies**"
+          - "būs **kūlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kulies
+      - id: first person plural
+        values:
+          - "kulsimies, **kuļamies**"
+      - id: second person plural
+        values:
+          - kulieties
+      - id: third person, singular and plural
+        values:
+          - "lai **kuļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kuļoties**"
+          - kulšoties
+      - id: second person, singular and plural
+        values:
+          - "**kuļoties**"
+          - kulšoties
+      - id: third person, singular and plural
+        values:
+          - "**kuļoties**"
+          - kulšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **kūlies**"
+          - "esot **kūlušies**"
+          - "esot **kūlusies**"
+          - "esot **kūlušās**"
+      - id: perfect future
+        values:
+          - "būšot **kūlies**"
+          - "būšot **kūlušies**"
+          - "būšot **kūlusies**"
+          - "būšot **kūlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kultos
+          - kultos
+          - kultos
+          - kultos
+      - id: past
+        values:
+          - "būtu **kūlies**"
+          - "būtu **kūlušies**"
+          - "būtu **kūlusies**"
+          - "būtu **kūlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākuļas**"
+      - id: past
+        values:
+          - "bija **jākuļas**"
+      - id: future
+        values:
+          - "būs **jākuļas**"
+      - id: reported
+        values:
+          - "esot **jākuļas**"
+      - id: conditional
+        values:
+          - "būtu **jākuļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kuļošies**"
+          - "**kuļošies**"
+          - "**kuļošās**"
+          - "**kuļošās**"
+      - id: partly declinable
+        values:
+          - kuldamies
+          - kuldamies
+          - kuldamās
+          - kuldamās
+      - id: indeclinable -ot
+        values:
+          - "**kuļoties**"
+          - "**kuļoties**"
+          - "**kuļoties**"
+          - "**kuļoties**"
+      - id: indeclinable -am
+        values:
+          - "**kuļamies**"
+          - "**kuļamies**"
+          - "**kuļamies**"
+          - "**kuļamies**"
+      - id: past active
+        values:
+          - "**kūlies**"
+          - "**kūlušies**"
+          - "**kūlusies**"
+          - "**kūlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: iekost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iekožu**"
+          - "**iekodu**"
+          - "**iekodīšu**"
+      - id: second person singular
+        values:
+          - "**iekod**"
+          - "**iekodi**"
+          - "**iekodīsi**"
+      - id: third person singular
+        values:
+          - "**iekož**"
+          - "**iekoda**"
+          - "**iekodīs**"
+      - id: first person plural
+        values:
+          - "**iekožam**"
+          - "**iekodām**"
+          - "**iekodīsim**"
+      - id: second person plural
+        values:
+          - "**iekožat**"
+          - "**iekodāt**"
+          - "**iekodīsiet**, **iekodīsit**"
+      - id: third person plural
+        values:
+          - "**iekož**"
+          - "**iekoda**"
+          - "**iekodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iekodis**"
+          - "esmu **iekodusi**"
+          - "biju **iekodis**"
+          - "biju **iekodusi**"
+          - "būšu **iekodis**"
+          - "būšu **iekodusi**"
+      - id: second person singular
+        values:
+          - "esi **iekodis**"
+          - "esi **iekodusi**"
+          - "biji **iekodis**"
+          - "biji **iekodusi**"
+          - "būsi **iekodis**"
+          - "būsi **iekodusi**"
+      - id: third person singular
+        values:
+          - "ir **iekodis**"
+          - "ir **iekodusi**"
+          - "bija **iekodis**"
+          - "bija **iekodusi**"
+          - "būs **iekodis**"
+          - "būs **iekodusi**"
+      - id: first person plural
+        values:
+          - "esam **iekoduši**"
+          - "esam **iekodušas**"
+          - "bijām **iekoduši**"
+          - "bijām **iekodušas**"
+          - "būsim **iekoduši**"
+          - "būsim **iekodušas**"
+      - id: second person plural
+        values:
+          - "esat **iekoduši**"
+          - "esat **iekodušas**"
+          - "bijāt **iekoduši**"
+          - "bijāt **iekodušas**"
+          - "būsiet **iekoduši**, būsit **iekoduši**"
+          - "būsiet **iekodušas**, būsit **iekodušas**"
+      - id: third person plural
+        values:
+          - "ir **iekoduši**"
+          - "ir **iekodušas**"
+          - "bija **iekoduši**"
+          - "bija **iekodušas**"
+          - "būs **iekoduši**"
+          - "būs **iekodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iekod**"
+      - id: first person plural
+        values:
+          - "**iekodīsim**"
+      - id: second person plural
+        values:
+          - "**iekodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iekož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iekožot**"
+          - "**iekodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**iekožot**"
+          - "**iekodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**iekožot**"
+          - "**iekodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iekodis**"
+          - "esot **iekoduši**"
+          - "esot **iekodusi**"
+          - "esot **iekodušas**"
+      - id: perfect future
+        values:
+          - "būšot **iekodis**"
+          - "būšot **iekoduši**"
+          - "būšot **iekodusi**"
+          - "būšot **iekodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iekostu
+          - iekostu
+          - iekostu
+          - iekostu
+      - id: past
+        values:
+          - "būtu **iekodis**"
+          - "būtu **iekoduši**"
+          - "būtu **iekodusi**"
+          - "būtu **iekodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiekož**"
+      - id: past
+        values:
+          - "bija **jāiekož**"
+      - id: future
+        values:
+          - "būs **jāiekož**"
+      - id: reported
+        values:
+          - "esot **jāiekož**"
+      - id: conditional
+        values:
+          - "būtu **jāiekož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iekožošs**"
+          - "**iekožoši**"
+          - "**iekožoša**"
+          - "**iekožošas**"
+      - id: partly declinable
+        values:
+          - "**iekozdams**"
+          - "**iekozdami**"
+          - "**iekozdama**"
+          - "**iekozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**iekožot**"
+          - "**iekožot**"
+          - "**iekožot**"
+          - "**iekožot**"
+      - id: indeclinable -am
+        values:
+          - "**iekožam**"
+          - "**iekožam**"
+          - "**iekožam**"
+          - "**iekožam**"
+      - id: past active
+        values:
+          - "**iekodis**"
+          - "**iekoduši**"
+          - "**iekodusi**"
+          - "**iekodušas**"
+      - id: present passive
+        values:
+          - "**iekožams**"
+          - "**iekožami**"
+          - "**iekožama**"
+          - "**iekožamas**"
+      - id: past passive
+        values:
+          - iekosts
+          - iekosti
+          - iekosta
+          - iekostas

@@ -1,0 +1,244 @@
+entry: apsisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apsitos**"
+          - "**apsitos**"
+          - "**apsitīšos**"
+      - id: second person singular
+        values:
+          - "**apsities**"
+          - "**apsities**"
+          - "**apsitīsies**"
+      - id: third person singular
+        values:
+          - "**apsitas**"
+          - "**apsitās**"
+          - "**apsitīsies**"
+      - id: first person plural
+        values:
+          - "**apsitamies**"
+          - "**apsitāmies**"
+          - "**apsitīsimies**"
+      - id: second person plural
+        values:
+          - "**apsitaties**"
+          - "**apsitāties**"
+          - "**apsitīsieties**, **apsitīsities**"
+      - id: third person plural
+        values:
+          - "**apsitas**"
+          - "**apsitās**"
+          - "**apsitīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apsities**"
+          - "esmu **apsitusies**"
+          - "biju **apsities**"
+          - "biju **apsitusies**"
+          - "būšu **apsities**"
+          - "būšu **apsitusies**"
+      - id: second person singular
+        values:
+          - "esi **apsities**"
+          - "esi **apsitusies**"
+          - "biji **apsities**"
+          - "biji **apsitusies**"
+          - "būsi **apsities**"
+          - "būsi **apsitusies**"
+      - id: third person singular
+        values:
+          - "ir **apsities**"
+          - "ir **apsitusies**"
+          - "bija **apsities**"
+          - "bija **apsitusies**"
+          - "būs **apsities**"
+          - "būs **apsitusies**"
+      - id: first person plural
+        values:
+          - "esam **apsitušies**"
+          - "esam **apsitušās**"
+          - "bijām **apsitušies**"
+          - "bijām **apsitušās**"
+          - "būsim **apsitušies**"
+          - "būsim **apsitušās**"
+      - id: second person plural
+        values:
+          - "esat **apsitušies**"
+          - "esat **apsitušās**"
+          - "bijāt **apsitušies**"
+          - "bijāt **apsitušās**"
+          - "būsiet **apsitušies**, būsit **apsitušies**"
+          - "būsiet **apsitušās**, būsit **apsitušās**"
+      - id: third person plural
+        values:
+          - "ir **apsitušies**"
+          - "ir **apsitušās**"
+          - "bija **apsitušies**"
+          - "bija **apsitušās**"
+          - "būs **apsitušies**"
+          - "būs **apsitušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apsities**"
+      - id: first person plural
+        values:
+          - "**apsitīsimies**, **apsitamies**"
+      - id: second person plural
+        values:
+          - "**apsitieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apsitas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apsitoties**"
+          - "**apsitīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**apsitoties**"
+          - "**apsitīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**apsitoties**"
+          - "**apsitīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apsities**"
+          - "esot **apsitušies**"
+          - "esot **apsitusies**"
+          - "esot **apsitušās**"
+      - id: perfect future
+        values:
+          - "būšot **apsities**"
+          - "būšot **apsitušies**"
+          - "būšot **apsitusies**"
+          - "būšot **apsitušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apsistos
+          - apsistos
+          - apsistos
+          - apsistos
+      - id: past
+        values:
+          - "būtu **apsities**"
+          - "būtu **apsitušies**"
+          - "būtu **apsitusies**"
+          - "būtu **apsitušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapsitas**"
+      - id: past
+        values:
+          - "bija **jāapsitas**"
+      - id: future
+        values:
+          - "būs **jāapsitas**"
+      - id: reported
+        values:
+          - "esot **jāapsitas**"
+      - id: conditional
+        values:
+          - "būtu **jāapsitas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apsitošies**"
+          - "**apsitošies**"
+          - "**apsitošās**"
+          - "**apsitošās**"
+      - id: partly declinable
+        values:
+          - "**apsizdamies**"
+          - "**apsizdamies**"
+          - "**apsizdamās**"
+          - "**apsizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**apsitoties**"
+          - "**apsitoties**"
+          - "**apsitoties**"
+          - "**apsitoties**"
+      - id: indeclinable -am
+        values:
+          - "**apsitamies**"
+          - "**apsitamies**"
+          - "**apsitamies**"
+          - "**apsitamies**"
+      - id: past active
+        values:
+          - "**apsities**"
+          - "**apsitušies**"
+          - "**apsitusies**"
+          - "**apsitušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

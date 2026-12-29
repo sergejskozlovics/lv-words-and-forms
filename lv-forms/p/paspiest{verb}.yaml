@@ -1,0 +1,244 @@
+entry: paspiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paspiežu**"
+          - "**paspiedu**"
+          - "**paspiedīšu**"
+      - id: second person singular
+        values:
+          - "**paspied**"
+          - "**paspiedi**"
+          - "**paspiedīsi**"
+      - id: third person singular
+        values:
+          - "**paspiež**"
+          - "**paspieda**"
+          - "**paspiedīs**"
+      - id: first person plural
+        values:
+          - "**paspiežam**"
+          - "**paspiedām**"
+          - "**paspiedīsim**"
+      - id: second person plural
+        values:
+          - "**paspiežat**"
+          - "**paspiedāt**"
+          - "**paspiedīsiet**, **paspiedīsit**"
+      - id: third person plural
+        values:
+          - "**paspiež**"
+          - "**paspieda**"
+          - "**paspiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paspiedis**"
+          - "esmu **paspiedusi**"
+          - "biju **paspiedis**"
+          - "biju **paspiedusi**"
+          - "būšu **paspiedis**"
+          - "būšu **paspiedusi**"
+      - id: second person singular
+        values:
+          - "esi **paspiedis**"
+          - "esi **paspiedusi**"
+          - "biji **paspiedis**"
+          - "biji **paspiedusi**"
+          - "būsi **paspiedis**"
+          - "būsi **paspiedusi**"
+      - id: third person singular
+        values:
+          - "ir **paspiedis**"
+          - "ir **paspiedusi**"
+          - "bija **paspiedis**"
+          - "bija **paspiedusi**"
+          - "būs **paspiedis**"
+          - "būs **paspiedusi**"
+      - id: first person plural
+        values:
+          - "esam **paspieduši**"
+          - "esam **paspiedušas**"
+          - "bijām **paspieduši**"
+          - "bijām **paspiedušas**"
+          - "būsim **paspieduši**"
+          - "būsim **paspiedušas**"
+      - id: second person plural
+        values:
+          - "esat **paspieduši**"
+          - "esat **paspiedušas**"
+          - "bijāt **paspieduši**"
+          - "bijāt **paspiedušas**"
+          - "būsiet **paspieduši**, būsit **paspieduši**"
+          - "būsiet **paspiedušas**, būsit **paspiedušas**"
+      - id: third person plural
+        values:
+          - "ir **paspieduši**"
+          - "ir **paspiedušas**"
+          - "bija **paspieduši**"
+          - "bija **paspiedušas**"
+          - "būs **paspieduši**"
+          - "būs **paspiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paspied**"
+      - id: first person plural
+        values:
+          - "**paspiedīsim**"
+      - id: second person plural
+        values:
+          - "**paspiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paspiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paspiežot**"
+          - "**paspiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**paspiežot**"
+          - "**paspiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**paspiežot**"
+          - "**paspiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paspiedis**"
+          - "esot **paspieduši**"
+          - "esot **paspiedusi**"
+          - "esot **paspiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **paspiedis**"
+          - "būšot **paspieduši**"
+          - "būšot **paspiedusi**"
+          - "būšot **paspiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paspiestu
+          - paspiestu
+          - paspiestu
+          - paspiestu
+      - id: past
+        values:
+          - "būtu **paspiedis**"
+          - "būtu **paspieduši**"
+          - "būtu **paspiedusi**"
+          - "būtu **paspiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaspiež**"
+      - id: past
+        values:
+          - "bija **jāpaspiež**"
+      - id: future
+        values:
+          - "būs **jāpaspiež**"
+      - id: reported
+        values:
+          - "esot **jāpaspiež**"
+      - id: conditional
+        values:
+          - "būtu **jāpaspiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paspiežošs**"
+          - "**paspiežoši**"
+          - "**paspiežoša**"
+          - "**paspiežošas**"
+      - id: partly declinable
+        values:
+          - "**paspiezdams**"
+          - "**paspiezdami**"
+          - "**paspiezdama**"
+          - "**paspiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**paspiežot**"
+          - "**paspiežot**"
+          - "**paspiežot**"
+          - "**paspiežot**"
+      - id: indeclinable -am
+        values:
+          - "**paspiežam**"
+          - "**paspiežam**"
+          - "**paspiežam**"
+          - "**paspiežam**"
+      - id: past active
+        values:
+          - "**paspiedis**"
+          - "**paspieduši**"
+          - "**paspiedusi**"
+          - "**paspiedušas**"
+      - id: present passive
+        values:
+          - "**paspiežams**"
+          - "**paspiežami**"
+          - "**paspiežama**"
+          - "**paspiežamas**"
+      - id: past passive
+        values:
+          - paspiests
+          - paspiesti
+          - paspiesta
+          - paspiestas

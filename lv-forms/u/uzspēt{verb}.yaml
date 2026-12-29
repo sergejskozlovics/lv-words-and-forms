@@ -1,0 +1,244 @@
+entry: uzspēt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzspēju**"
+          - "**uzspēju**"
+          - uzspēšu
+      - id: second person singular
+        values:
+          - "**uzspēj**"
+          - "**uzspēji**"
+          - uzspēsi
+      - id: third person singular
+        values:
+          - "**uzspēj**"
+          - "**uzspēja**"
+          - uzspēs
+      - id: first person plural
+        values:
+          - "**uzspējam**"
+          - "**uzspējām**"
+          - uzspēsim
+      - id: second person plural
+        values:
+          - "**uzspējat**"
+          - "**uzspējāt**"
+          - "uzspēsiet, uzspēsit"
+      - id: third person plural
+        values:
+          - "**uzspēj**"
+          - "**uzspēja**"
+          - uzspēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzspējis**"
+          - "esmu **uzspējusi**"
+          - "biju **uzspējis**"
+          - "biju **uzspējusi**"
+          - "būšu **uzspējis**"
+          - "būšu **uzspējusi**"
+      - id: second person singular
+        values:
+          - "esi **uzspējis**"
+          - "esi **uzspējusi**"
+          - "biji **uzspējis**"
+          - "biji **uzspējusi**"
+          - "būsi **uzspējis**"
+          - "būsi **uzspējusi**"
+      - id: third person singular
+        values:
+          - "ir **uzspējis**"
+          - "ir **uzspējusi**"
+          - "bija **uzspējis**"
+          - "bija **uzspējusi**"
+          - "būs **uzspējis**"
+          - "būs **uzspējusi**"
+      - id: first person plural
+        values:
+          - "esam **uzspējuši**"
+          - "esam **uzspējušas**"
+          - "bijām **uzspējuši**"
+          - "bijām **uzspējušas**"
+          - "būsim **uzspējuši**"
+          - "būsim **uzspējušas**"
+      - id: second person plural
+        values:
+          - "esat **uzspējuši**"
+          - "esat **uzspējušas**"
+          - "bijāt **uzspējuši**"
+          - "bijāt **uzspējušas**"
+          - "būsiet **uzspējuši**, būsit **uzspējuši**"
+          - "būsiet **uzspējušas**, būsit **uzspējušas**"
+      - id: third person plural
+        values:
+          - "ir **uzspējuši**"
+          - "ir **uzspējušas**"
+          - "bija **uzspējuši**"
+          - "bija **uzspējušas**"
+          - "būs **uzspējuši**"
+          - "būs **uzspējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzspēj**"
+      - id: first person plural
+        values:
+          - "uzspēsim, **uzspējam**"
+      - id: second person plural
+        values:
+          - "**uzspējiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzspēj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzspējot**"
+          - uzspēšot
+      - id: second person, singular and plural
+        values:
+          - "**uzspējot**"
+          - uzspēšot
+      - id: third person, singular and plural
+        values:
+          - "**uzspējot**"
+          - uzspēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzspējis**"
+          - "esot **uzspējuši**"
+          - "esot **uzspējusi**"
+          - "esot **uzspējušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzspējis**"
+          - "būšot **uzspējuši**"
+          - "būšot **uzspējusi**"
+          - "būšot **uzspējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzspētu
+          - uzspētu
+          - uzspētu
+          - uzspētu
+      - id: past
+        values:
+          - "būtu **uzspējis**"
+          - "būtu **uzspējuši**"
+          - "būtu **uzspējusi**"
+          - "būtu **uzspējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzspēj**"
+      - id: past
+        values:
+          - "bija **jāuzspēj**"
+      - id: future
+        values:
+          - "būs **jāuzspēj**"
+      - id: reported
+        values:
+          - "esot **jāuzspēj**"
+      - id: conditional
+        values:
+          - "būtu **jāuzspēj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzspējošs**"
+          - "**uzspējoši**"
+          - "**uzspējoša**"
+          - "**uzspējošas**"
+      - id: partly declinable
+        values:
+          - uzspēdams
+          - uzspēdami
+          - uzspēdama
+          - uzspēdamas
+      - id: indeclinable -ot
+        values:
+          - "**uzspējot**"
+          - "**uzspējot**"
+          - "**uzspējot**"
+          - "**uzspējot**"
+      - id: indeclinable -am
+        values:
+          - "**uzspējam**"
+          - "**uzspējam**"
+          - "**uzspējam**"
+          - "**uzspējam**"
+      - id: past active
+        values:
+          - "**uzspējis**"
+          - "**uzspējuši**"
+          - "**uzspējusi**"
+          - "**uzspējušas**"
+      - id: present passive
+        values:
+          - "**uzspējams**"
+          - "**uzspējami**"
+          - "**uzspējama**"
+          - "**uzspējamas**"
+      - id: past passive
+        values:
+          - uzspēts
+          - uzspēti
+          - uzspēta
+          - uzspētas

@@ -1,0 +1,244 @@
+entry: mocīt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "mocu, moku"
+          - mocīju
+          - mocīšu
+      - id: second person singular
+        values:
+          - "moci, moki"
+          - mocīji
+          - mocīsi
+      - id: third person singular
+        values:
+          - "moca, moka"
+          - mocīja
+          - mocīs
+      - id: first person plural
+        values:
+          - "mocām, mokām"
+          - mocījām
+          - mocīsim
+      - id: second person plural
+        values:
+          - "mocāt, mokāt"
+          - mocījāt
+          - "mocīsiet, mocīsit"
+      - id: third person plural
+        values:
+          - "moca, moka"
+          - mocīja
+          - mocīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu mocījis
+          - esmu mocījusi
+          - biju mocījis
+          - biju mocījusi
+          - būšu mocījis
+          - būšu mocījusi
+      - id: second person singular
+        values:
+          - esi mocījis
+          - esi mocījusi
+          - biji mocījis
+          - biji mocījusi
+          - būsi mocījis
+          - būsi mocījusi
+      - id: third person singular
+        values:
+          - ir mocījis
+          - ir mocījusi
+          - bija mocījis
+          - bija mocījusi
+          - būs mocījis
+          - būs mocījusi
+      - id: first person plural
+        values:
+          - esam mocījuši
+          - esam mocījušas
+          - bijām mocījuši
+          - bijām mocījušas
+          - būsim mocījuši
+          - būsim mocījušas
+      - id: second person plural
+        values:
+          - esat mocījuši
+          - esat mocījušas
+          - bijāt mocījuši
+          - bijāt mocījušas
+          - "būsiet mocījuši, būsit mocījuši"
+          - "būsiet mocījušas, būsit mocījušas"
+      - id: third person plural
+        values:
+          - ir mocījuši
+          - ir mocījušas
+          - bija mocījuši
+          - bija mocījušas
+          - būs mocījuši
+          - būs mocījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "moci, moki"
+      - id: first person plural
+        values:
+          - mocīsim
+      - id: second person plural
+        values:
+          - "mociet, mokiet"
+      - id: third person, singular and plural
+        values:
+          - "lai moca, lai moka"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "mocot, mokot"
+          - mocīšot
+      - id: second person, singular and plural
+        values:
+          - "mocot, mokot"
+          - mocīšot
+      - id: third person, singular and plural
+        values:
+          - "mocot, mokot"
+          - mocīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot mocījis
+          - esot mocījuši
+          - esot mocījusi
+          - esot mocījušas
+      - id: perfect future
+        values:
+          - būšot mocījis
+          - būšot mocījuši
+          - būšot mocījusi
+          - būšot mocījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mocītu
+          - mocītu
+          - mocītu
+          - mocītu
+      - id: past
+        values:
+          - būtu mocījis
+          - būtu mocījuši
+          - būtu mocījusi
+          - būtu mocījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "jāmoca, jāmoka"
+      - id: past
+        values:
+          - "bija jāmoca, bija jāmoka"
+      - id: future
+        values:
+          - "būs jāmoca, būs jāmoka"
+      - id: reported
+        values:
+          - "esot jāmoca, esot jāmoka"
+      - id: conditional
+        values:
+          - "būtu jāmoca, būtu jāmoka"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "mocošs, mokošs"
+          - "mocoši, mokoši"
+          - "mocoša, mokoša"
+          - "mocošas, mokošas"
+      - id: partly declinable
+        values:
+          - mocīdams
+          - mocīdami
+          - mocīdama
+          - mocīdamas
+      - id: indeclinable -ot
+        values:
+          - "mocot, mokot"
+          - "mocot, mokot"
+          - "mocot, mokot"
+          - "mocot, mokot"
+      - id: indeclinable -am
+        values:
+          - "mocām, mokām"
+          - "mocām, mokām"
+          - "mocām, mokām"
+          - "mocām, mokām"
+      - id: past active
+        values:
+          - mocījis
+          - mocījuši
+          - mocījusi
+          - mocījušas
+      - id: present passive
+        values:
+          - "mocāms, mokāms"
+          - "mocāmi, mokāmi"
+          - "mocāma, mokāma"
+          - "mocāmas, mokāmas"
+      - id: past passive
+        values:
+          - mocīts
+          - mocīti
+          - mocīta
+          - mocītas

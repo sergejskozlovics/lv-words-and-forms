@@ -1,0 +1,244 @@
+entry: piemigt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piemiegu**"
+          - piemigu
+          - piemigšu
+      - id: second person singular
+        values:
+          - "**piemiedz**"
+          - piemigi
+          - piemigsi
+      - id: third person singular
+        values:
+          - "**piemieg**"
+          - piemiga
+          - piemigs
+      - id: first person plural
+        values:
+          - "**piemiegam**"
+          - piemigām
+          - piemigsim
+      - id: second person plural
+        values:
+          - "**piemiegat**"
+          - piemigāt
+          - "piemigsiet, piemigsit"
+      - id: third person plural
+        values:
+          - "**piemieg**"
+          - piemiga
+          - piemigs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piemidzis**"
+          - esmu piemigusi
+          - "biju **piemidzis**"
+          - biju piemigusi
+          - "būšu **piemidzis**"
+          - būšu piemigusi
+      - id: second person singular
+        values:
+          - "esi **piemidzis**"
+          - esi piemigusi
+          - "biji **piemidzis**"
+          - biji piemigusi
+          - "būsi **piemidzis**"
+          - būsi piemigusi
+      - id: third person singular
+        values:
+          - "ir **piemidzis**"
+          - ir piemigusi
+          - "bija **piemidzis**"
+          - bija piemigusi
+          - "būs **piemidzis**"
+          - būs piemigusi
+      - id: first person plural
+        values:
+          - esam piemiguši
+          - esam piemigušas
+          - bijām piemiguši
+          - bijām piemigušas
+          - būsim piemiguši
+          - būsim piemigušas
+      - id: second person plural
+        values:
+          - esat piemiguši
+          - esat piemigušas
+          - bijāt piemiguši
+          - bijāt piemigušas
+          - "būsiet piemiguši, būsit piemiguši"
+          - "būsiet piemigušas, būsit piemigušas"
+      - id: third person plural
+        values:
+          - ir piemiguši
+          - ir piemigušas
+          - bija piemiguši
+          - bija piemigušas
+          - būs piemiguši
+          - būs piemigušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piemiedz**"
+      - id: first person plural
+        values:
+          - "piemigsim, **piemiegam**"
+      - id: second person plural
+        values:
+          - "**piemiedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piemieg**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piemiegot**"
+          - piemigšot
+      - id: second person, singular and plural
+        values:
+          - "**piemiegot**"
+          - piemigšot
+      - id: third person, singular and plural
+        values:
+          - "**piemiegot**"
+          - piemigšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piemidzis**"
+          - esot piemiguši
+          - esot piemigusi
+          - esot piemigušas
+      - id: perfect future
+        values:
+          - "būšot **piemidzis**"
+          - būšot piemiguši
+          - būšot piemigusi
+          - būšot piemigušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piemigtu
+          - piemigtu
+          - piemigtu
+          - piemigtu
+      - id: past
+        values:
+          - "būtu **piemidzis**"
+          - būtu piemiguši
+          - būtu piemigusi
+          - būtu piemigušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiemieg**"
+      - id: past
+        values:
+          - "bija **jāpiemieg**"
+      - id: future
+        values:
+          - "būs **jāpiemieg**"
+      - id: reported
+        values:
+          - "esot **jāpiemieg**"
+      - id: conditional
+        values:
+          - "būtu **jāpiemieg**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piemiegošs**"
+          - "**piemiegoši**"
+          - "**piemiegoša**"
+          - "**piemiegošas**"
+      - id: partly declinable
+        values:
+          - piemigdams
+          - piemigdami
+          - piemigdama
+          - piemigdamas
+      - id: indeclinable -ot
+        values:
+          - "**piemiegot**"
+          - "**piemiegot**"
+          - "**piemiegot**"
+          - "**piemiegot**"
+      - id: indeclinable -am
+        values:
+          - "**piemiegam**"
+          - "**piemiegam**"
+          - "**piemiegam**"
+          - "**piemiegam**"
+      - id: past active
+        values:
+          - "**piemidzis**"
+          - piemiguši
+          - piemigusi
+          - piemigušas
+      - id: present passive
+        values:
+          - "**piemiegams**"
+          - "**piemiegami**"
+          - "**piemiegama**"
+          - "**piemiegamas**"
+      - id: past passive
+        values:
+          - piemigts
+          - piemigti
+          - piemigta
+          - piemigtas

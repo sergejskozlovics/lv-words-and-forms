@@ -1,0 +1,244 @@
+entry: atslēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atslēdzu**"
+          - "**atslēdzu**"
+          - atslēgšu
+      - id: second person singular
+        values:
+          - "**atslēdz**"
+          - "**atslēdzi**"
+          - atslēgsi
+      - id: third person singular
+        values:
+          - "**atslēdz**"
+          - "**atslēdza**"
+          - atslēgs
+      - id: first person plural
+        values:
+          - "**atslēdzam**"
+          - "**atslēdzām**"
+          - atslēgsim
+      - id: second person plural
+        values:
+          - "**atslēdzat**"
+          - "**atslēdzāt**"
+          - "atslēgsiet, atslēgsit"
+      - id: third person plural
+        values:
+          - "**atslēdz**"
+          - "**atslēdza**"
+          - atslēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atslēdzis**"
+          - esmu atslēgusi
+          - "biju **atslēdzis**"
+          - biju atslēgusi
+          - "būšu **atslēdzis**"
+          - būšu atslēgusi
+      - id: second person singular
+        values:
+          - "esi **atslēdzis**"
+          - esi atslēgusi
+          - "biji **atslēdzis**"
+          - biji atslēgusi
+          - "būsi **atslēdzis**"
+          - būsi atslēgusi
+      - id: third person singular
+        values:
+          - "ir **atslēdzis**"
+          - ir atslēgusi
+          - "bija **atslēdzis**"
+          - bija atslēgusi
+          - "būs **atslēdzis**"
+          - būs atslēgusi
+      - id: first person plural
+        values:
+          - esam atslēguši
+          - esam atslēgušas
+          - bijām atslēguši
+          - bijām atslēgušas
+          - būsim atslēguši
+          - būsim atslēgušas
+      - id: second person plural
+        values:
+          - esat atslēguši
+          - esat atslēgušas
+          - bijāt atslēguši
+          - bijāt atslēgušas
+          - "būsiet atslēguši, būsit atslēguši"
+          - "būsiet atslēgušas, būsit atslēgušas"
+      - id: third person plural
+        values:
+          - ir atslēguši
+          - ir atslēgušas
+          - bija atslēguši
+          - bija atslēgušas
+          - būs atslēguši
+          - būs atslēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atslēdz**"
+      - id: first person plural
+        values:
+          - atslēgsim
+      - id: second person plural
+        values:
+          - "**atslēdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atslēdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atslēdzot**"
+          - atslēgšot
+      - id: second person, singular and plural
+        values:
+          - "**atslēdzot**"
+          - atslēgšot
+      - id: third person, singular and plural
+        values:
+          - "**atslēdzot**"
+          - atslēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atslēdzis**"
+          - esot atslēguši
+          - esot atslēgusi
+          - esot atslēgušas
+      - id: perfect future
+        values:
+          - "būšot **atslēdzis**"
+          - būšot atslēguši
+          - būšot atslēgusi
+          - būšot atslēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atslēgtu
+          - atslēgtu
+          - atslēgtu
+          - atslēgtu
+      - id: past
+        values:
+          - "būtu **atslēdzis**"
+          - būtu atslēguši
+          - būtu atslēgusi
+          - būtu atslēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatslēdz**"
+      - id: past
+        values:
+          - "bija **jāatslēdz**"
+      - id: future
+        values:
+          - "būs **jāatslēdz**"
+      - id: reported
+        values:
+          - "esot **jāatslēdz**"
+      - id: conditional
+        values:
+          - "būtu **jāatslēdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atslēdzošs**"
+          - "**atslēdzoši**"
+          - "**atslēdzoša**"
+          - "**atslēdzošas**"
+      - id: partly declinable
+        values:
+          - atslēgdams
+          - atslēgdami
+          - atslēgdama
+          - atslēgdamas
+      - id: indeclinable -ot
+        values:
+          - "**atslēdzot**"
+          - "**atslēdzot**"
+          - "**atslēdzot**"
+          - "**atslēdzot**"
+      - id: indeclinable -am
+        values:
+          - "**atslēdzam**"
+          - "**atslēdzam**"
+          - "**atslēdzam**"
+          - "**atslēdzam**"
+      - id: past active
+        values:
+          - "**atslēdzis**"
+          - atslēguši
+          - atslēgusi
+          - atslēgušas
+      - id: present passive
+        values:
+          - "**atslēdzams**"
+          - "**atslēdzami**"
+          - "**atslēdzama**"
+          - "**atslēdzamas**"
+      - id: past passive
+        values:
+          - atslēgts
+          - atslēgti
+          - atslēgta
+          - atslēgtas

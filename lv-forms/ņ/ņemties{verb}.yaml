@@ -1,0 +1,244 @@
+entry: ņemties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ņemos
+          - "**ņēmos**"
+          - ņemšos
+      - id: second person singular
+        values:
+          - ņemies
+          - "**ņēmies**"
+          - ņemsies
+      - id: third person singular
+        values:
+          - ņemas
+          - "**ņēmās**"
+          - ņemsies
+      - id: first person plural
+        values:
+          - ņemamies
+          - "**ņēmāmies**"
+          - ņemsimies
+      - id: second person plural
+        values:
+          - ņematies
+          - "**ņēmāties**"
+          - "ņemsieties, ņemsities"
+      - id: third person plural
+        values:
+          - ņemas
+          - "**ņēmās**"
+          - ņemsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ņēmies**"
+          - "esmu **ņēmusies**"
+          - "biju **ņēmies**"
+          - "biju **ņēmusies**"
+          - "būšu **ņēmies**"
+          - "būšu **ņēmusies**"
+      - id: second person singular
+        values:
+          - "esi **ņēmies**"
+          - "esi **ņēmusies**"
+          - "biji **ņēmies**"
+          - "biji **ņēmusies**"
+          - "būsi **ņēmies**"
+          - "būsi **ņēmusies**"
+      - id: third person singular
+        values:
+          - "ir **ņēmies**"
+          - "ir **ņēmusies**"
+          - "bija **ņēmies**"
+          - "bija **ņēmusies**"
+          - "būs **ņēmies**"
+          - "būs **ņēmusies**"
+      - id: first person plural
+        values:
+          - "esam **ņēmušies**"
+          - "esam **ņēmušās**"
+          - "bijām **ņēmušies**"
+          - "bijām **ņēmušās**"
+          - "būsim **ņēmušies**"
+          - "būsim **ņēmušās**"
+      - id: second person plural
+        values:
+          - "esat **ņēmušies**"
+          - "esat **ņēmušās**"
+          - "bijāt **ņēmušies**"
+          - "bijāt **ņēmušās**"
+          - "būsiet **ņēmušies**, būsit **ņēmušies**"
+          - "būsiet **ņēmušās**, būsit **ņēmušās**"
+      - id: third person plural
+        values:
+          - "ir **ņēmušies**"
+          - "ir **ņēmušās**"
+          - "bija **ņēmušies**"
+          - "bija **ņēmušās**"
+          - "būs **ņēmušies**"
+          - "būs **ņēmušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ņemies
+      - id: first person plural
+        values:
+          - ņemsimies
+      - id: second person plural
+        values:
+          - ņemieties
+      - id: third person, singular and plural
+        values:
+          - lai ņemas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ņemoties
+          - ņemšoties
+      - id: second person, singular and plural
+        values:
+          - ņemoties
+          - ņemšoties
+      - id: third person, singular and plural
+        values:
+          - ņemoties
+          - ņemšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ņēmies**"
+          - "esot **ņēmušies**"
+          - "esot **ņēmusies**"
+          - "esot **ņēmušās**"
+      - id: perfect future
+        values:
+          - "būšot **ņēmies**"
+          - "būšot **ņēmušies**"
+          - "būšot **ņēmusies**"
+          - "būšot **ņēmušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ņemtos
+          - ņemtos
+          - ņemtos
+          - ņemtos
+      - id: past
+        values:
+          - "būtu **ņēmies**"
+          - "būtu **ņēmušies**"
+          - "būtu **ņēmusies**"
+          - "būtu **ņēmušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāņemas
+      - id: past
+        values:
+          - bija jāņemas
+      - id: future
+        values:
+          - būs jāņemas
+      - id: reported
+        values:
+          - esot jāņemas
+      - id: conditional
+        values:
+          - būtu jāņemas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ņemošies
+          - ņemošies
+          - ņemošās
+          - ņemošās
+      - id: partly declinable
+        values:
+          - ņemdamies
+          - ņemdamies
+          - ņemdamās
+          - ņemdamās
+      - id: indeclinable -ot
+        values:
+          - ņemoties
+          - ņemoties
+          - ņemoties
+          - ņemoties
+      - id: indeclinable -am
+        values:
+          - ņemamies
+          - ņemamies
+          - ņemamies
+          - ņemamies
+      - id: past active
+        values:
+          - "**ņēmies**"
+          - "**ņēmušies**"
+          - "**ņēmusies**"
+          - "**ņēmušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

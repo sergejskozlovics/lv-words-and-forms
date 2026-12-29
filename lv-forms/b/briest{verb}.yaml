@@ -1,0 +1,244 @@
+entry: briest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - briestu
+          - "**briedu**"
+          - "**briedīšu**"
+      - id: second person singular
+        values:
+          - briesti
+          - "**briedi**"
+          - "**briedīsi**"
+      - id: third person singular
+        values:
+          - briest
+          - "**brieda**"
+          - "**briedīs**"
+      - id: first person plural
+        values:
+          - briestam
+          - "**briedām**"
+          - "**briedīsim**"
+      - id: second person plural
+        values:
+          - briestat
+          - "**briedāt**"
+          - "**briedīsiet**, **briedīsit**"
+      - id: third person plural
+        values:
+          - briest
+          - "**brieda**"
+          - "**briedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **briedis**"
+          - "esmu **briedusi**"
+          - "biju **briedis**"
+          - "biju **briedusi**"
+          - "būšu **briedis**"
+          - "būšu **briedusi**"
+      - id: second person singular
+        values:
+          - "esi **briedis**"
+          - "esi **briedusi**"
+          - "biji **briedis**"
+          - "biji **briedusi**"
+          - "būsi **briedis**"
+          - "būsi **briedusi**"
+      - id: third person singular
+        values:
+          - "ir **briedis**"
+          - "ir **briedusi**"
+          - "bija **briedis**"
+          - "bija **briedusi**"
+          - "būs **briedis**"
+          - "būs **briedusi**"
+      - id: first person plural
+        values:
+          - "esam **brieduši**"
+          - "esam **briedušas**"
+          - "bijām **brieduši**"
+          - "bijām **briedušas**"
+          - "būsim **brieduši**"
+          - "būsim **briedušas**"
+      - id: second person plural
+        values:
+          - "esat **brieduši**"
+          - "esat **briedušas**"
+          - "bijāt **brieduši**"
+          - "bijāt **briedušas**"
+          - "būsiet **brieduši**, būsit **brieduši**"
+          - "būsiet **briedušas**, būsit **briedušas**"
+      - id: third person plural
+        values:
+          - "ir **brieduši**"
+          - "ir **briedušas**"
+          - "bija **brieduši**"
+          - "bija **briedušas**"
+          - "būs **brieduši**"
+          - "būs **briedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - briesti
+      - id: first person plural
+        values:
+          - "**briedīsim**, briestam"
+      - id: second person plural
+        values:
+          - briestiet
+      - id: third person, singular and plural
+        values:
+          - lai briest
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - briestot
+          - "**briedīšot**"
+      - id: second person, singular and plural
+        values:
+          - briestot
+          - "**briedīšot**"
+      - id: third person, singular and plural
+        values:
+          - briestot
+          - "**briedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **briedis**"
+          - "esot **brieduši**"
+          - "esot **briedusi**"
+          - "esot **briedušas**"
+      - id: perfect future
+        values:
+          - "būšot **briedis**"
+          - "būšot **brieduši**"
+          - "būšot **briedusi**"
+          - "būšot **briedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - briestu
+          - briestu
+          - briestu
+          - briestu
+      - id: past
+        values:
+          - "būtu **briedis**"
+          - "būtu **brieduši**"
+          - "būtu **briedusi**"
+          - "būtu **briedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jābriest
+      - id: past
+        values:
+          - bija jābriest
+      - id: future
+        values:
+          - būs jābriest
+      - id: reported
+        values:
+          - esot jābriest
+      - id: conditional
+        values:
+          - būtu jābriest
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - briestošs
+          - briestoši
+          - briestoša
+          - briestošas
+      - id: partly declinable
+        values:
+          - "**briezdams**"
+          - "**briezdami**"
+          - "**briezdama**"
+          - "**briezdamas**"
+      - id: indeclinable -ot
+        values:
+          - briestot
+          - briestot
+          - briestot
+          - briestot
+      - id: indeclinable -am
+        values:
+          - briestam
+          - briestam
+          - briestam
+          - briestam
+      - id: past active
+        values:
+          - "**briedis**"
+          - "**brieduši**"
+          - "**briedusi**"
+          - "**briedušas**"
+      - id: present passive
+        values:
+          - briestams
+          - briestami
+          - briestama
+          - briestamas
+      - id: past passive
+        values:
+          - briests
+          - briesti
+          - briesta
+          - briestas

@@ -1,0 +1,244 @@
+entry: uzrakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzroku**"
+          - uzraku
+          - uzrakšu
+      - id: second person singular
+        values:
+          - "**uzroc**"
+          - uzraki
+          - uzraksi
+      - id: third person singular
+        values:
+          - "**uzrok**"
+          - uzraka
+          - uzraks
+      - id: first person plural
+        values:
+          - "**uzrokam**"
+          - uzrakām
+          - uzraksim
+      - id: second person plural
+        values:
+          - "**uzrokat**"
+          - uzrakāt
+          - "uzraksiet, uzraksit"
+      - id: third person plural
+        values:
+          - "**uzrok**"
+          - uzraka
+          - uzraks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzracis**"
+          - esmu uzrakusi
+          - "biju **uzracis**"
+          - biju uzrakusi
+          - "būšu **uzracis**"
+          - būšu uzrakusi
+      - id: second person singular
+        values:
+          - "esi **uzracis**"
+          - esi uzrakusi
+          - "biji **uzracis**"
+          - biji uzrakusi
+          - "būsi **uzracis**"
+          - būsi uzrakusi
+      - id: third person singular
+        values:
+          - "ir **uzracis**"
+          - ir uzrakusi
+          - "bija **uzracis**"
+          - bija uzrakusi
+          - "būs **uzracis**"
+          - būs uzrakusi
+      - id: first person plural
+        values:
+          - esam uzrakuši
+          - esam uzrakušas
+          - bijām uzrakuši
+          - bijām uzrakušas
+          - būsim uzrakuši
+          - būsim uzrakušas
+      - id: second person plural
+        values:
+          - esat uzrakuši
+          - esat uzrakušas
+          - bijāt uzrakuši
+          - bijāt uzrakušas
+          - "būsiet uzrakuši, būsit uzrakuši"
+          - "būsiet uzrakušas, būsit uzrakušas"
+      - id: third person plural
+        values:
+          - ir uzrakuši
+          - ir uzrakušas
+          - bija uzrakuši
+          - bija uzrakušas
+          - būs uzrakuši
+          - būs uzrakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzroc**"
+      - id: first person plural
+        values:
+          - uzraksim
+      - id: second person plural
+        values:
+          - "**uzrociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzrok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzrokot**"
+          - uzrakšot
+      - id: second person, singular and plural
+        values:
+          - "**uzrokot**"
+          - uzrakšot
+      - id: third person, singular and plural
+        values:
+          - "**uzrokot**"
+          - uzrakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzracis**"
+          - esot uzrakuši
+          - esot uzrakusi
+          - esot uzrakušas
+      - id: perfect future
+        values:
+          - "būšot **uzracis**"
+          - būšot uzrakuši
+          - būšot uzrakusi
+          - būšot uzrakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzraktu
+          - uzraktu
+          - uzraktu
+          - uzraktu
+      - id: past
+        values:
+          - "būtu **uzracis**"
+          - būtu uzrakuši
+          - būtu uzrakusi
+          - būtu uzrakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzrok**"
+      - id: past
+        values:
+          - "bija **jāuzrok**"
+      - id: future
+        values:
+          - "būs **jāuzrok**"
+      - id: reported
+        values:
+          - "esot **jāuzrok**"
+      - id: conditional
+        values:
+          - "būtu **jāuzrok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzrokošs**"
+          - "**uzrokoši**"
+          - "**uzrokoša**"
+          - "**uzrokošas**"
+      - id: partly declinable
+        values:
+          - uzrakdams
+          - uzrakdami
+          - uzrakdama
+          - uzrakdamas
+      - id: indeclinable -ot
+        values:
+          - "**uzrokot**"
+          - "**uzrokot**"
+          - "**uzrokot**"
+          - "**uzrokot**"
+      - id: indeclinable -am
+        values:
+          - "**uzrokam**"
+          - "**uzrokam**"
+          - "**uzrokam**"
+          - "**uzrokam**"
+      - id: past active
+        values:
+          - "**uzracis**"
+          - uzrakuši
+          - uzrakusi
+          - uzrakušas
+      - id: present passive
+        values:
+          - "**uzrokams**"
+          - "**uzrokami**"
+          - "**uzrokama**"
+          - "**uzrokamas**"
+      - id: past passive
+        values:
+          - uzrakts
+          - uzrakti
+          - uzrakta
+          - uzraktas

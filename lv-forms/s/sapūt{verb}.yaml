@@ -1,0 +1,244 @@
+entry: sapūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sapūstu
+          - "**sapuvu**"
+          - sapūšu
+      - id: second person singular
+        values:
+          - sapūsti
+          - "**sapuvi**"
+          - sapūsi
+      - id: third person singular
+        values:
+          - sapūst
+          - "**sapuva**"
+          - sapūs
+      - id: first person plural
+        values:
+          - sapūstam
+          - "**sapuvām**"
+          - sapūsim
+      - id: second person plural
+        values:
+          - sapūstat
+          - "**sapuvāt**"
+          - "sapūsiet, sapūsit"
+      - id: third person plural
+        values:
+          - sapūst
+          - "**sapuva**"
+          - sapūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sapuvis**"
+          - "esmu **sapuvusi**"
+          - "biju **sapuvis**"
+          - "biju **sapuvusi**"
+          - "būšu **sapuvis**"
+          - "būšu **sapuvusi**"
+      - id: second person singular
+        values:
+          - "esi **sapuvis**"
+          - "esi **sapuvusi**"
+          - "biji **sapuvis**"
+          - "biji **sapuvusi**"
+          - "būsi **sapuvis**"
+          - "būsi **sapuvusi**"
+      - id: third person singular
+        values:
+          - "ir **sapuvis**"
+          - "ir **sapuvusi**"
+          - "bija **sapuvis**"
+          - "bija **sapuvusi**"
+          - "būs **sapuvis**"
+          - "būs **sapuvusi**"
+      - id: first person plural
+        values:
+          - "esam **sapuvuši**"
+          - "esam **sapuvušas**"
+          - "bijām **sapuvuši**"
+          - "bijām **sapuvušas**"
+          - "būsim **sapuvuši**"
+          - "būsim **sapuvušas**"
+      - id: second person plural
+        values:
+          - "esat **sapuvuši**"
+          - "esat **sapuvušas**"
+          - "bijāt **sapuvuši**"
+          - "bijāt **sapuvušas**"
+          - "būsiet **sapuvuši**, būsit **sapuvuši**"
+          - "būsiet **sapuvušas**, būsit **sapuvušas**"
+      - id: third person plural
+        values:
+          - "ir **sapuvuši**"
+          - "ir **sapuvušas**"
+          - "bija **sapuvuši**"
+          - "bija **sapuvušas**"
+          - "būs **sapuvuši**"
+          - "būs **sapuvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sapūsti
+      - id: first person plural
+        values:
+          - sapūsim
+      - id: second person plural
+        values:
+          - sapūstiet
+      - id: third person, singular and plural
+        values:
+          - lai sapūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sapūstot
+          - sapūšot
+      - id: second person, singular and plural
+        values:
+          - sapūstot
+          - sapūšot
+      - id: third person, singular and plural
+        values:
+          - sapūstot
+          - sapūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sapuvis**"
+          - "esot **sapuvuši**"
+          - "esot **sapuvusi**"
+          - "esot **sapuvušas**"
+      - id: perfect future
+        values:
+          - "būšot **sapuvis**"
+          - "būšot **sapuvuši**"
+          - "būšot **sapuvusi**"
+          - "būšot **sapuvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sapūtu
+          - sapūtu
+          - sapūtu
+          - sapūtu
+      - id: past
+        values:
+          - "būtu **sapuvis**"
+          - "būtu **sapuvuši**"
+          - "būtu **sapuvusi**"
+          - "būtu **sapuvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsapūst
+      - id: past
+        values:
+          - bija jāsapūst
+      - id: future
+        values:
+          - būs jāsapūst
+      - id: reported
+        values:
+          - esot jāsapūst
+      - id: conditional
+        values:
+          - būtu jāsapūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sapūstošs
+          - sapūstoši
+          - sapūstoša
+          - sapūstošas
+      - id: partly declinable
+        values:
+          - sapūdams
+          - sapūdami
+          - sapūdama
+          - sapūdamas
+      - id: indeclinable -ot
+        values:
+          - sapūstot
+          - sapūstot
+          - sapūstot
+          - sapūstot
+      - id: indeclinable -am
+        values:
+          - sapūstam
+          - sapūstam
+          - sapūstam
+          - sapūstam
+      - id: past active
+        values:
+          - "**sapuvis**"
+          - "**sapuvuši**"
+          - "**sapuvusi**"
+          - "**sapuvušas**"
+      - id: present passive
+        values:
+          - sapūstams
+          - sapūstami
+          - sapūstama
+          - sapūstamas
+      - id: past passive
+        values:
+          - sapūts
+          - sapūti
+          - sapūta
+          - sapūtas

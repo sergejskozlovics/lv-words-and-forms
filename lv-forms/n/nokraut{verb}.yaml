@@ -1,0 +1,244 @@
+entry: nokraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nokrauju**"
+          - "**nokrāvu**"
+          - nokraušu
+      - id: second person singular
+        values:
+          - "**nokrauj**"
+          - "**nokrāvi**"
+          - nokrausi
+      - id: third person singular
+        values:
+          - "**nokrauj**"
+          - "**nokrāva**"
+          - nokraus
+      - id: first person plural
+        values:
+          - "**nokraujam**"
+          - "**nokrāvām**"
+          - nokrausim
+      - id: second person plural
+        values:
+          - "**nokraujat**"
+          - "**nokrāvāt**"
+          - "nokrausiet, nokrausit"
+      - id: third person plural
+        values:
+          - "**nokrauj**"
+          - "**nokrāva**"
+          - nokraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nokrāvis**"
+          - "esmu **nokrāvusi**"
+          - "biju **nokrāvis**"
+          - "biju **nokrāvusi**"
+          - "būšu **nokrāvis**"
+          - "būšu **nokrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **nokrāvis**"
+          - "esi **nokrāvusi**"
+          - "biji **nokrāvis**"
+          - "biji **nokrāvusi**"
+          - "būsi **nokrāvis**"
+          - "būsi **nokrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **nokrāvis**"
+          - "ir **nokrāvusi**"
+          - "bija **nokrāvis**"
+          - "bija **nokrāvusi**"
+          - "būs **nokrāvis**"
+          - "būs **nokrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **nokrāvuši**"
+          - "esam **nokrāvušas**"
+          - "bijām **nokrāvuši**"
+          - "bijām **nokrāvušas**"
+          - "būsim **nokrāvuši**"
+          - "būsim **nokrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **nokrāvuši**"
+          - "esat **nokrāvušas**"
+          - "bijāt **nokrāvuši**"
+          - "bijāt **nokrāvušas**"
+          - "būsiet **nokrāvuši**, būsit **nokrāvuši**"
+          - "būsiet **nokrāvušas**, būsit **nokrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **nokrāvuši**"
+          - "ir **nokrāvušas**"
+          - "bija **nokrāvuši**"
+          - "bija **nokrāvušas**"
+          - "būs **nokrāvuši**"
+          - "būs **nokrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nokrauj**"
+      - id: first person plural
+        values:
+          - "nokrausim, **nokraujam**"
+      - id: second person plural
+        values:
+          - "**nokraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nokrauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nokraujot**"
+          - nokraušot
+      - id: second person, singular and plural
+        values:
+          - "**nokraujot**"
+          - nokraušot
+      - id: third person, singular and plural
+        values:
+          - "**nokraujot**"
+          - nokraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nokrāvis**"
+          - "esot **nokrāvuši**"
+          - "esot **nokrāvusi**"
+          - "esot **nokrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **nokrāvis**"
+          - "būšot **nokrāvuši**"
+          - "būšot **nokrāvusi**"
+          - "būšot **nokrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokrautu
+          - nokrautu
+          - nokrautu
+          - nokrautu
+      - id: past
+        values:
+          - "būtu **nokrāvis**"
+          - "būtu **nokrāvuši**"
+          - "būtu **nokrāvusi**"
+          - "būtu **nokrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānokrauj**"
+      - id: past
+        values:
+          - "bija **jānokrauj**"
+      - id: future
+        values:
+          - "būs **jānokrauj**"
+      - id: reported
+        values:
+          - "esot **jānokrauj**"
+      - id: conditional
+        values:
+          - "būtu **jānokrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nokraujošs**"
+          - "**nokraujoši**"
+          - "**nokraujoša**"
+          - "**nokraujošas**"
+      - id: partly declinable
+        values:
+          - nokraudams
+          - nokraudami
+          - nokraudama
+          - nokraudamas
+      - id: indeclinable -ot
+        values:
+          - "**nokraujot**"
+          - "**nokraujot**"
+          - "**nokraujot**"
+          - "**nokraujot**"
+      - id: indeclinable -am
+        values:
+          - "**nokraujam**"
+          - "**nokraujam**"
+          - "**nokraujam**"
+          - "**nokraujam**"
+      - id: past active
+        values:
+          - "**nokrāvis**"
+          - "**nokrāvuši**"
+          - "**nokrāvusi**"
+          - "**nokrāvušas**"
+      - id: present passive
+        values:
+          - "**nokraujams**"
+          - "**nokraujami**"
+          - "**nokraujama**"
+          - "**nokraujamas**"
+      - id: past passive
+        values:
+          - nokrauts
+          - nokrauti
+          - nokrauta
+          - nokrautas

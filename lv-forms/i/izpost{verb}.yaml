@@ -1,0 +1,244 @@
+entry: izpost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izpošu**"
+          - izposu
+          - izposīšu
+      - id: second person singular
+        values:
+          - izpos
+          - izposi
+          - izposīsi
+      - id: third person singular
+        values:
+          - "**izpoš**"
+          - izposa
+          - izposīs
+      - id: first person plural
+        values:
+          - "**izpošam**"
+          - izposām
+          - izposīsim
+      - id: second person plural
+        values:
+          - "**izpošat**"
+          - izposāt
+          - "izposīsiet, izposīsit"
+      - id: third person plural
+        values:
+          - "**izpoš**"
+          - izposa
+          - izposīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izposis
+          - esmu izposusi
+          - biju izposis
+          - biju izposusi
+          - būšu izposis
+          - būšu izposusi
+      - id: second person singular
+        values:
+          - esi izposis
+          - esi izposusi
+          - biji izposis
+          - biji izposusi
+          - būsi izposis
+          - būsi izposusi
+      - id: third person singular
+        values:
+          - ir izposis
+          - ir izposusi
+          - bija izposis
+          - bija izposusi
+          - būs izposis
+          - būs izposusi
+      - id: first person plural
+        values:
+          - esam izposuši
+          - esam izposušas
+          - bijām izposuši
+          - bijām izposušas
+          - būsim izposuši
+          - būsim izposušas
+      - id: second person plural
+        values:
+          - esat izposuši
+          - esat izposušas
+          - bijāt izposuši
+          - bijāt izposušas
+          - "būsiet izposuši, būsit izposuši"
+          - "būsiet izposušas, būsit izposušas"
+      - id: third person plural
+        values:
+          - ir izposuši
+          - ir izposušas
+          - bija izposuši
+          - bija izposušas
+          - būs izposuši
+          - būs izposušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izpos
+      - id: first person plural
+        values:
+          - "izposīsim, **izpošam**"
+      - id: second person plural
+        values:
+          - izposiet
+      - id: third person, singular and plural
+        values:
+          - "lai **izpoš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izpošot**"
+          - izposīšot
+      - id: second person, singular and plural
+        values:
+          - "**izpošot**"
+          - izposīšot
+      - id: third person, singular and plural
+        values:
+          - "**izpošot**"
+          - izposīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izposis
+          - esot izposuši
+          - esot izposusi
+          - esot izposušas
+      - id: perfect future
+        values:
+          - būšot izposis
+          - būšot izposuši
+          - būšot izposusi
+          - būšot izposušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izpostu
+          - izpostu
+          - izpostu
+          - izpostu
+      - id: past
+        values:
+          - būtu izposis
+          - būtu izposuši
+          - būtu izposusi
+          - būtu izposušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizpoš**"
+      - id: past
+        values:
+          - "bija **jāizpoš**"
+      - id: future
+        values:
+          - "būs **jāizpoš**"
+      - id: reported
+        values:
+          - "esot **jāizpoš**"
+      - id: conditional
+        values:
+          - "būtu **jāizpoš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izpošošs**"
+          - "**izpošoši**"
+          - "**izpošoša**"
+          - "**izpošošas**"
+      - id: partly declinable
+        values:
+          - "**izpozdams**"
+          - "**izpozdami**"
+          - "**izpozdama**"
+          - "**izpozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izpošot**"
+          - "**izpošot**"
+          - "**izpošot**"
+          - "**izpošot**"
+      - id: indeclinable -am
+        values:
+          - "**izpošam**"
+          - "**izpošam**"
+          - "**izpošam**"
+          - "**izpošam**"
+      - id: past active
+        values:
+          - izposis
+          - izposuši
+          - izposusi
+          - izposušas
+      - id: present passive
+        values:
+          - "**izpošams**"
+          - "**izpošami**"
+          - "**izpošama**"
+          - "**izpošamas**"
+      - id: past passive
+        values:
+          - izposts
+          - izposti
+          - izposta
+          - izpostas

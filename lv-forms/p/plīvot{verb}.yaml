@@ -1,0 +1,364 @@
+entry: plīvot
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - plīvoju
+          - plīvoju
+          - plīvošu
+      - id: second person singular
+        values:
+          - plīvo
+          - plīvoji
+          - plīvosi
+      - id: third person singular
+        values:
+          - plīvo
+          - plīvoja
+          - plīvos
+      - id: first person plural
+        values:
+          - plīvojam
+          - plīvojām
+          - plīvosim
+      - id: second person plural
+        values:
+          - plīvojat
+          - plīvojāt
+          - "plīvosiet, plīvosit"
+      - id: third person plural
+        values:
+          - plīvo
+          - plīvoja
+          - plīvos
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - plīvu
+          - plīvoju
+          - plīvošu
+      - id: second person singular
+        values:
+          - plīvi
+          - plīvoji
+          - plīvosi
+      - id: third person singular
+        values:
+          - plīv
+          - plīvoja
+          - plīvos
+      - id: first person plural
+        values:
+          - plīvom
+          - plīvojām
+          - plīvosim
+      - id: second person plural
+        values:
+          - plīvot
+          - plīvojāt
+          - "plīvosiet, plīvosit"
+      - id: third person plural
+        values:
+          - plīv
+          - plīvoja
+          - plīvos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu plīvojis
+          - esmu plīvojusi
+          - biju plīvojis
+          - biju plīvojusi
+          - būšu plīvojis
+          - būšu plīvojusi
+      - id: second person singular
+        values:
+          - esi plīvojis
+          - esi plīvojusi
+          - biji plīvojis
+          - biji plīvojusi
+          - būsi plīvojis
+          - būsi plīvojusi
+      - id: third person singular
+        values:
+          - ir plīvojis
+          - ir plīvojusi
+          - bija plīvojis
+          - bija plīvojusi
+          - būs plīvojis
+          - būs plīvojusi
+      - id: first person plural
+        values:
+          - esam plīvojuši
+          - esam plīvojušas
+          - bijām plīvojuši
+          - bijām plīvojušas
+          - būsim plīvojuši
+          - būsim plīvojušas
+      - id: second person plural
+        values:
+          - esat plīvojuši
+          - esat plīvojušas
+          - bijāt plīvojuši
+          - bijāt plīvojušas
+          - "būsiet plīvojuši, būsit plīvojuši"
+          - "būsiet plīvojušas, būsit plīvojušas"
+      - id: third person plural
+        values:
+          - ir plīvojuši
+          - ir plīvojušas
+          - bija plīvojuši
+          - bija plīvojušas
+          - būs plīvojuši
+          - būs plīvojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - plīvo
+          - plīvi
+      - id: first person plural
+        values:
+          - plīvosim
+          - plīvosim
+      - id: second person plural
+        values:
+          - plīvojiet
+          - plīviet
+      - id: third person, singular and plural
+        values:
+          - lai plīvo
+          - lai plīv
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - plīvojot
+          - plīvošot
+      - id: second person, singular and plural
+        values:
+          - plīvojot
+          - plīvošot
+      - id: third person, singular and plural
+        values:
+          - plīvojot
+          - plīvošot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - plīvot
+          - plīvošot
+      - id: second person, singular and plural
+        values:
+          - plīvot
+          - plīvošot
+      - id: third person, singular and plural
+        values:
+          - plīvot
+          - plīvošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot plīvojis
+          - esot plīvojuši
+          - esot plīvojusi
+          - esot plīvojušas
+      - id: perfect future
+        values:
+          - būšot plīvojis
+          - būšot plīvojuši
+          - būšot plīvojusi
+          - būšot plīvojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - plīvotu
+          - plīvotu
+          - plīvotu
+          - plīvotu
+      - id: past
+        values:
+          - būtu plīvojis
+          - būtu plīvojuši
+          - būtu plīvojusi
+          - būtu plīvojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāplīvo
+          - jāplīv
+      - id: past
+        values:
+          - bija jāplīvo
+          - bija jāplīv
+      - id: future
+        values:
+          - būs jāplīvo
+          - būs jāplīv
+      - id: reported
+        values:
+          - esot jāplīvo
+          - esot jāplīv
+      - id: conditional
+        values:
+          - būtu jāplīvo
+          - būtu jāplīv
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - plīvojošs
+          - plīvojoši
+          - plīvojoša
+          - plīvojošas
+      - id: partly declinable
+        values:
+          - plīvodams
+          - plīvodami
+          - plīvodama
+          - plīvodamas
+      - id: indeclinable -ot
+        values:
+          - plīvojot
+          - plīvojot
+          - plīvojot
+          - plīvojot
+      - id: indeclinable -am
+        values:
+          - plīvojam
+          - plīvojam
+          - plīvojam
+          - plīvojam
+      - id: past active
+        values:
+          - plīvojis
+          - plīvojuši
+          - plīvojusi
+          - plīvojušas
+      - id: present passive
+        values:
+          - plīvojams
+          - plīvojami
+          - plīvojama
+          - plīvojamas
+      - id: past passive
+        values:
+          - plīvots
+          - plīvoti
+          - plīvota
+          - plīvotas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - plīvošs
+          - plīvoši
+          - plīvoša
+          - plīvošas
+      - id: partly declinable
+        values:
+          - plīvodams
+          - plīvodami
+          - plīvodama
+          - plīvodamas
+      - id: indeclinable -ot
+        values:
+          - plīvot
+          - plīvot
+          - plīvot
+          - plīvot
+      - id: indeclinable -am
+        values:
+          - plīvām
+          - plīvām
+          - plīvām
+          - plīvām
+      - id: past active
+        values:
+          - plīvojis
+          - plīvojuši
+          - plīvojusi
+          - plīvojušas
+      - id: present passive
+        values:
+          - plīvoms
+          - plīvomi
+          - plīvoma
+          - plīvomas
+      - id: past passive
+        values:
+          - plīvots
+          - plīvoti
+          - plīvota
+          - plīvotas

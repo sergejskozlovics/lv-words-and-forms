@@ -1,0 +1,244 @@
+entry: galvot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - galvoju
+          - galvoju
+          - galvošu
+      - id: second person singular
+        values:
+          - galvo
+          - galvoji
+          - galvosi
+      - id: third person singular
+        values:
+          - galvo
+          - galvoja
+          - galvos
+      - id: first person plural
+        values:
+          - galvojam
+          - galvojām
+          - galvosim
+      - id: second person plural
+        values:
+          - galvojat
+          - galvojāt
+          - "galvosiet, galvosit"
+      - id: third person plural
+        values:
+          - galvo
+          - galvoja
+          - galvos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu galvojis
+          - esmu galvojusi
+          - biju galvojis
+          - biju galvojusi
+          - būšu galvojis
+          - būšu galvojusi
+      - id: second person singular
+        values:
+          - esi galvojis
+          - esi galvojusi
+          - biji galvojis
+          - biji galvojusi
+          - būsi galvojis
+          - būsi galvojusi
+      - id: third person singular
+        values:
+          - ir galvojis
+          - ir galvojusi
+          - bija galvojis
+          - bija galvojusi
+          - būs galvojis
+          - būs galvojusi
+      - id: first person plural
+        values:
+          - esam galvojuši
+          - esam galvojušas
+          - bijām galvojuši
+          - bijām galvojušas
+          - būsim galvojuši
+          - būsim galvojušas
+      - id: second person plural
+        values:
+          - esat galvojuši
+          - esat galvojušas
+          - bijāt galvojuši
+          - bijāt galvojušas
+          - "būsiet galvojuši, būsit galvojuši"
+          - "būsiet galvojušas, būsit galvojušas"
+      - id: third person plural
+        values:
+          - ir galvojuši
+          - ir galvojušas
+          - bija galvojuši
+          - bija galvojušas
+          - būs galvojuši
+          - būs galvojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - galvo
+      - id: first person plural
+        values:
+          - galvosim
+      - id: second person plural
+        values:
+          - galvojiet
+      - id: third person, singular and plural
+        values:
+          - lai galvo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - galvojot
+          - galvošot
+      - id: second person, singular and plural
+        values:
+          - galvojot
+          - galvošot
+      - id: third person, singular and plural
+        values:
+          - galvojot
+          - galvošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot galvojis
+          - esot galvojuši
+          - esot galvojusi
+          - esot galvojušas
+      - id: perfect future
+        values:
+          - būšot galvojis
+          - būšot galvojuši
+          - būšot galvojusi
+          - būšot galvojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - galvotu
+          - galvotu
+          - galvotu
+          - galvotu
+      - id: past
+        values:
+          - būtu galvojis
+          - būtu galvojuši
+          - būtu galvojusi
+          - būtu galvojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāgalvo
+      - id: past
+        values:
+          - bija jāgalvo
+      - id: future
+        values:
+          - būs jāgalvo
+      - id: reported
+        values:
+          - esot jāgalvo
+      - id: conditional
+        values:
+          - būtu jāgalvo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - galvojošs
+          - galvojoši
+          - galvojoša
+          - galvojošas
+      - id: partly declinable
+        values:
+          - galvodams
+          - galvodami
+          - galvodama
+          - galvodamas
+      - id: indeclinable -ot
+        values:
+          - galvojot
+          - galvojot
+          - galvojot
+          - galvojot
+      - id: indeclinable -am
+        values:
+          - galvojam
+          - galvojam
+          - galvojam
+          - galvojam
+      - id: past active
+        values:
+          - galvojis
+          - galvojuši
+          - galvojusi
+          - galvojušas
+      - id: present passive
+        values:
+          - galvojams
+          - galvojami
+          - galvojama
+          - galvojamas
+      - id: past passive
+        values:
+          - galvots
+          - galvoti
+          - galvota
+          - galvotas

@@ -1,0 +1,244 @@
+entry: izrasties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izrodos**"
+          - "**izrados**"
+          - "**izradīšos**"
+      - id: second person singular
+        values:
+          - "**izrodies**"
+          - "**izradies**"
+          - "**izradīsies**"
+      - id: third person singular
+        values:
+          - "**izrodas**"
+          - "**izradās**"
+          - "**izradīsies**"
+      - id: first person plural
+        values:
+          - "**izrodamies**"
+          - "**izradāmies**"
+          - "**izradīsimies**"
+      - id: second person plural
+        values:
+          - "**izrodaties**"
+          - "**izradāties**"
+          - "**izradīsieties**, **izradīsities**"
+      - id: third person plural
+        values:
+          - "**izrodas**"
+          - "**izradās**"
+          - "**izradīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izradies**"
+          - "esmu **izradusies**"
+          - "biju **izradies**"
+          - "biju **izradusies**"
+          - "būšu **izradies**"
+          - "būšu **izradusies**"
+      - id: second person singular
+        values:
+          - "esi **izradies**"
+          - "esi **izradusies**"
+          - "biji **izradies**"
+          - "biji **izradusies**"
+          - "būsi **izradies**"
+          - "būsi **izradusies**"
+      - id: third person singular
+        values:
+          - "ir **izradies**"
+          - "ir **izradusies**"
+          - "bija **izradies**"
+          - "bija **izradusies**"
+          - "būs **izradies**"
+          - "būs **izradusies**"
+      - id: first person plural
+        values:
+          - "esam **izradušies**"
+          - "esam **izradušās**"
+          - "bijām **izradušies**"
+          - "bijām **izradušās**"
+          - "būsim **izradušies**"
+          - "būsim **izradušās**"
+      - id: second person plural
+        values:
+          - "esat **izradušies**"
+          - "esat **izradušās**"
+          - "bijāt **izradušies**"
+          - "bijāt **izradušās**"
+          - "būsiet **izradušies**, būsit **izradušies**"
+          - "būsiet **izradušās**, būsit **izradušās**"
+      - id: third person plural
+        values:
+          - "ir **izradušies**"
+          - "ir **izradušās**"
+          - "bija **izradušies**"
+          - "bija **izradušās**"
+          - "būs **izradušies**"
+          - "būs **izradušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izrodies**"
+      - id: first person plural
+        values:
+          - "**izradīsimies**, **izrodamies**"
+      - id: second person plural
+        values:
+          - "**izrodieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izrodas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izrodoties**"
+          - "**izradīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**izrodoties**"
+          - "**izradīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**izrodoties**"
+          - "**izradīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izradies**"
+          - "esot **izradušies**"
+          - "esot **izradusies**"
+          - "esot **izradušās**"
+      - id: perfect future
+        values:
+          - "būšot **izradies**"
+          - "būšot **izradušies**"
+          - "būšot **izradusies**"
+          - "būšot **izradušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izrastos
+          - izrastos
+          - izrastos
+          - izrastos
+      - id: past
+        values:
+          - "būtu **izradies**"
+          - "būtu **izradušies**"
+          - "būtu **izradusies**"
+          - "būtu **izradušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizrodas**"
+      - id: past
+        values:
+          - "bija **jāizrodas**"
+      - id: future
+        values:
+          - "būs **jāizrodas**"
+      - id: reported
+        values:
+          - "esot **jāizrodas**"
+      - id: conditional
+        values:
+          - "būtu **jāizrodas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izrodošies**"
+          - "**izrodošies**"
+          - "**izrodošās**"
+          - "**izrodošās**"
+      - id: partly declinable
+        values:
+          - "**izrazdamies**"
+          - "**izrazdamies**"
+          - "**izrazdamās**"
+          - "**izrazdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**izrodoties**"
+          - "**izrodoties**"
+          - "**izrodoties**"
+          - "**izrodoties**"
+      - id: indeclinable -am
+        values:
+          - "**izrodamies**"
+          - "**izrodamies**"
+          - "**izrodamies**"
+          - "**izrodamies**"
+      - id: past active
+        values:
+          - "**izradies**"
+          - "**izradušies**"
+          - "**izradusies**"
+          - "**izradušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

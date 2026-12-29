@@ -1,0 +1,244 @@
+entry: nozust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nozūdu**"
+          - "**nozudu**"
+          - "**nozudīšu**"
+      - id: second person singular
+        values:
+          - "**nozūdi**"
+          - "**nozudi**"
+          - "**nozudīsi**"
+      - id: third person singular
+        values:
+          - "**nozūd**"
+          - "**nozuda**"
+          - "**nozudīs**"
+      - id: first person plural
+        values:
+          - "**nozūdam**"
+          - "**nozudām**"
+          - "**nozudīsim**"
+      - id: second person plural
+        values:
+          - "**nozūdat**"
+          - "**nozudāt**"
+          - "**nozudīsiet**, **nozudīsit**"
+      - id: third person plural
+        values:
+          - "**nozūd**"
+          - "**nozuda**"
+          - "**nozudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nozudis**"
+          - "esmu **nozudusi**"
+          - "biju **nozudis**"
+          - "biju **nozudusi**"
+          - "būšu **nozudis**"
+          - "būšu **nozudusi**"
+      - id: second person singular
+        values:
+          - "esi **nozudis**"
+          - "esi **nozudusi**"
+          - "biji **nozudis**"
+          - "biji **nozudusi**"
+          - "būsi **nozudis**"
+          - "būsi **nozudusi**"
+      - id: third person singular
+        values:
+          - "ir **nozudis**"
+          - "ir **nozudusi**"
+          - "bija **nozudis**"
+          - "bija **nozudusi**"
+          - "būs **nozudis**"
+          - "būs **nozudusi**"
+      - id: first person plural
+        values:
+          - "esam **nozuduši**"
+          - "esam **nozudušas**"
+          - "bijām **nozuduši**"
+          - "bijām **nozudušas**"
+          - "būsim **nozuduši**"
+          - "būsim **nozudušas**"
+      - id: second person plural
+        values:
+          - "esat **nozuduši**"
+          - "esat **nozudušas**"
+          - "bijāt **nozuduši**"
+          - "bijāt **nozudušas**"
+          - "būsiet **nozuduši**, būsit **nozuduši**"
+          - "būsiet **nozudušas**, būsit **nozudušas**"
+      - id: third person plural
+        values:
+          - "ir **nozuduši**"
+          - "ir **nozudušas**"
+          - "bija **nozuduši**"
+          - "bija **nozudušas**"
+          - "būs **nozuduši**"
+          - "būs **nozudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nozūdi**"
+      - id: first person plural
+        values:
+          - "**nozudīsim**, **nozūdam**"
+      - id: second person plural
+        values:
+          - "**nozūdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nozūd**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nozūdot**"
+          - "**nozudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**nozūdot**"
+          - "**nozudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**nozūdot**"
+          - "**nozudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nozudis**"
+          - "esot **nozuduši**"
+          - "esot **nozudusi**"
+          - "esot **nozudušas**"
+      - id: perfect future
+        values:
+          - "būšot **nozudis**"
+          - "būšot **nozuduši**"
+          - "būšot **nozudusi**"
+          - "būšot **nozudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nozustu
+          - nozustu
+          - nozustu
+          - nozustu
+      - id: past
+        values:
+          - "būtu **nozudis**"
+          - "būtu **nozuduši**"
+          - "būtu **nozudusi**"
+          - "būtu **nozudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānozūd**"
+      - id: past
+        values:
+          - "bija **jānozūd**"
+      - id: future
+        values:
+          - "būs **jānozūd**"
+      - id: reported
+        values:
+          - "esot **jānozūd**"
+      - id: conditional
+        values:
+          - "būtu **jānozūd**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nozūdošs**"
+          - "**nozūdoši**"
+          - "**nozūdoša**"
+          - "**nozūdošas**"
+      - id: partly declinable
+        values:
+          - "**nozuzdams**"
+          - "**nozuzdami**"
+          - "**nozuzdama**"
+          - "**nozuzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**nozūdot**"
+          - "**nozūdot**"
+          - "**nozūdot**"
+          - "**nozūdot**"
+      - id: indeclinable -am
+        values:
+          - "**nozūdam**"
+          - "**nozūdam**"
+          - "**nozūdam**"
+          - "**nozūdam**"
+      - id: past active
+        values:
+          - "**nozudis**"
+          - "**nozuduši**"
+          - "**nozudusi**"
+          - "**nozudušas**"
+      - id: present passive
+        values:
+          - "**nozūdams**"
+          - "**nozūdami**"
+          - "**nozūdama**"
+          - "**nozūdamas**"
+      - id: past passive
+        values:
+          - nozusts
+          - nozusti
+          - nozusta
+          - nozustas

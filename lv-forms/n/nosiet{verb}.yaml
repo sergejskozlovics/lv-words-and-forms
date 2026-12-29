@@ -1,0 +1,244 @@
+entry: nosiet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nosienu**"
+          - "**nosēju**"
+          - nosiešu
+      - id: second person singular
+        values:
+          - "**nosien**"
+          - "**nosēji**"
+          - nosiesi
+      - id: third person singular
+        values:
+          - "**nosien**"
+          - "**nosēja**"
+          - nosies
+      - id: first person plural
+        values:
+          - "**nosienam**"
+          - "**nosējām**"
+          - nosiesim
+      - id: second person plural
+        values:
+          - "**nosienat**"
+          - "**nosējāt**"
+          - "nosiesiet, nosiesit"
+      - id: third person plural
+        values:
+          - "**nosien**"
+          - "**nosēja**"
+          - nosies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nosējis**"
+          - "esmu **nosējusi**"
+          - "biju **nosējis**"
+          - "biju **nosējusi**"
+          - "būšu **nosējis**"
+          - "būšu **nosējusi**"
+      - id: second person singular
+        values:
+          - "esi **nosējis**"
+          - "esi **nosējusi**"
+          - "biji **nosējis**"
+          - "biji **nosējusi**"
+          - "būsi **nosējis**"
+          - "būsi **nosējusi**"
+      - id: third person singular
+        values:
+          - "ir **nosējis**"
+          - "ir **nosējusi**"
+          - "bija **nosējis**"
+          - "bija **nosējusi**"
+          - "būs **nosējis**"
+          - "būs **nosējusi**"
+      - id: first person plural
+        values:
+          - "esam **nosējuši**"
+          - "esam **nosējušas**"
+          - "bijām **nosējuši**"
+          - "bijām **nosējušas**"
+          - "būsim **nosējuši**"
+          - "būsim **nosējušas**"
+      - id: second person plural
+        values:
+          - "esat **nosējuši**"
+          - "esat **nosējušas**"
+          - "bijāt **nosējuši**"
+          - "bijāt **nosējušas**"
+          - "būsiet **nosējuši**, būsit **nosējuši**"
+          - "būsiet **nosējušas**, būsit **nosējušas**"
+      - id: third person plural
+        values:
+          - "ir **nosējuši**"
+          - "ir **nosējušas**"
+          - "bija **nosējuši**"
+          - "bija **nosējušas**"
+          - "būs **nosējuši**"
+          - "būs **nosējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nosien**"
+      - id: first person plural
+        values:
+          - "nosiesim, **nosienam**"
+      - id: second person plural
+        values:
+          - "**nosieniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nosien**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nosienot**"
+          - nosiešot
+      - id: second person, singular and plural
+        values:
+          - "**nosienot**"
+          - nosiešot
+      - id: third person, singular and plural
+        values:
+          - "**nosienot**"
+          - nosiešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nosējis**"
+          - "esot **nosējuši**"
+          - "esot **nosējusi**"
+          - "esot **nosējušas**"
+      - id: perfect future
+        values:
+          - "būšot **nosējis**"
+          - "būšot **nosējuši**"
+          - "būšot **nosējusi**"
+          - "būšot **nosējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nosietu
+          - nosietu
+          - nosietu
+          - nosietu
+      - id: past
+        values:
+          - "būtu **nosējis**"
+          - "būtu **nosējuši**"
+          - "būtu **nosējusi**"
+          - "būtu **nosējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānosien**"
+      - id: past
+        values:
+          - "bija **jānosien**"
+      - id: future
+        values:
+          - "būs **jānosien**"
+      - id: reported
+        values:
+          - "esot **jānosien**"
+      - id: conditional
+        values:
+          - "būtu **jānosien**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nosienošs**"
+          - "**nosienoši**"
+          - "**nosienoša**"
+          - "**nosienošas**"
+      - id: partly declinable
+        values:
+          - nosiedams
+          - nosiedami
+          - nosiedama
+          - nosiedamas
+      - id: indeclinable -ot
+        values:
+          - "**nosienot**"
+          - "**nosienot**"
+          - "**nosienot**"
+          - "**nosienot**"
+      - id: indeclinable -am
+        values:
+          - "**nosienam**"
+          - "**nosienam**"
+          - "**nosienam**"
+          - "**nosienam**"
+      - id: past active
+        values:
+          - "**nosējis**"
+          - "**nosējuši**"
+          - "**nosējusi**"
+          - "**nosējušas**"
+      - id: present passive
+        values:
+          - "**nosienams**"
+          - "**nosienami**"
+          - "**nosienama**"
+          - "**nosienamas**"
+      - id: past passive
+        values:
+          - nosiets
+          - nosieti
+          - nosieta
+          - nosietas

@@ -1,0 +1,244 @@
+entry: piesvīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piesvīstu
+          - "**piesvīdu**"
+          - "**piesvīdīšu**"
+      - id: second person singular
+        values:
+          - piesvīsti
+          - "**piesvīdi**"
+          - "**piesvīdīsi**"
+      - id: third person singular
+        values:
+          - piesvīst
+          - "**piesvīda**"
+          - "**piesvīdīs**"
+      - id: first person plural
+        values:
+          - piesvīstam
+          - "**piesvīdām**"
+          - "**piesvīdīsim**"
+      - id: second person plural
+        values:
+          - piesvīstat
+          - "**piesvīdāt**"
+          - "**piesvīdīsiet**, **piesvīdīsit**"
+      - id: third person plural
+        values:
+          - piesvīst
+          - "**piesvīda**"
+          - "**piesvīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piesvīdis**"
+          - "esmu **piesvīdusi**"
+          - "biju **piesvīdis**"
+          - "biju **piesvīdusi**"
+          - "būšu **piesvīdis**"
+          - "būšu **piesvīdusi**"
+      - id: second person singular
+        values:
+          - "esi **piesvīdis**"
+          - "esi **piesvīdusi**"
+          - "biji **piesvīdis**"
+          - "biji **piesvīdusi**"
+          - "būsi **piesvīdis**"
+          - "būsi **piesvīdusi**"
+      - id: third person singular
+        values:
+          - "ir **piesvīdis**"
+          - "ir **piesvīdusi**"
+          - "bija **piesvīdis**"
+          - "bija **piesvīdusi**"
+          - "būs **piesvīdis**"
+          - "būs **piesvīdusi**"
+      - id: first person plural
+        values:
+          - "esam **piesvīduši**"
+          - "esam **piesvīdušas**"
+          - "bijām **piesvīduši**"
+          - "bijām **piesvīdušas**"
+          - "būsim **piesvīduši**"
+          - "būsim **piesvīdušas**"
+      - id: second person plural
+        values:
+          - "esat **piesvīduši**"
+          - "esat **piesvīdušas**"
+          - "bijāt **piesvīduši**"
+          - "bijāt **piesvīdušas**"
+          - "būsiet **piesvīduši**, būsit **piesvīduši**"
+          - "būsiet **piesvīdušas**, būsit **piesvīdušas**"
+      - id: third person plural
+        values:
+          - "ir **piesvīduši**"
+          - "ir **piesvīdušas**"
+          - "bija **piesvīduši**"
+          - "bija **piesvīdušas**"
+          - "būs **piesvīduši**"
+          - "būs **piesvīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piesvīsti
+      - id: first person plural
+        values:
+          - "**piesvīdīsim**"
+      - id: second person plural
+        values:
+          - piesvīstiet
+      - id: third person, singular and plural
+        values:
+          - lai piesvīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piesvīstot
+          - "**piesvīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - piesvīstot
+          - "**piesvīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - piesvīstot
+          - "**piesvīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piesvīdis**"
+          - "esot **piesvīduši**"
+          - "esot **piesvīdusi**"
+          - "esot **piesvīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **piesvīdis**"
+          - "būšot **piesvīduši**"
+          - "būšot **piesvīdusi**"
+          - "būšot **piesvīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piesvīstu
+          - piesvīstu
+          - piesvīstu
+          - piesvīstu
+      - id: past
+        values:
+          - "būtu **piesvīdis**"
+          - "būtu **piesvīduši**"
+          - "būtu **piesvīdusi**"
+          - "būtu **piesvīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiesvīst
+      - id: past
+        values:
+          - bija jāpiesvīst
+      - id: future
+        values:
+          - būs jāpiesvīst
+      - id: reported
+        values:
+          - esot jāpiesvīst
+      - id: conditional
+        values:
+          - būtu jāpiesvīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piesvīstošs
+          - piesvīstoši
+          - piesvīstoša
+          - piesvīstošas
+      - id: partly declinable
+        values:
+          - "**piesvīzdams**"
+          - "**piesvīzdami**"
+          - "**piesvīzdama**"
+          - "**piesvīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - piesvīstot
+          - piesvīstot
+          - piesvīstot
+          - piesvīstot
+      - id: indeclinable -am
+        values:
+          - piesvīstam
+          - piesvīstam
+          - piesvīstam
+          - piesvīstam
+      - id: past active
+        values:
+          - "**piesvīdis**"
+          - "**piesvīduši**"
+          - "**piesvīdusi**"
+          - "**piesvīdušas**"
+      - id: present passive
+        values:
+          - piesvīstams
+          - piesvīstami
+          - piesvīstama
+          - piesvīstamas
+      - id: past passive
+        values:
+          - piesvīsts
+          - piesvīsti
+          - piesvīsta
+          - piesvīstas

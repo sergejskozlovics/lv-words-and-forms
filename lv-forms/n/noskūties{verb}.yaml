@@ -1,0 +1,244 @@
+entry: noskūties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noskujos**"
+          - "**noskuvos**"
+          - noskūšos
+      - id: second person singular
+        values:
+          - "**noskujies**"
+          - "**noskuvies**"
+          - noskūsies
+      - id: third person singular
+        values:
+          - "**noskujas**"
+          - "**noskuvās**"
+          - noskūsies
+      - id: first person plural
+        values:
+          - "**noskujamies**"
+          - "**noskuvāmies**"
+          - noskūsimies
+      - id: second person plural
+        values:
+          - "**noskujaties**"
+          - "**noskuvāties**"
+          - "noskūsieties, noskūsities"
+      - id: third person plural
+        values:
+          - "**noskujas**"
+          - "**noskuvās**"
+          - noskūsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noskuvies**"
+          - "esmu **noskuvusies**"
+          - "biju **noskuvies**"
+          - "biju **noskuvusies**"
+          - "būšu **noskuvies**"
+          - "būšu **noskuvusies**"
+      - id: second person singular
+        values:
+          - "esi **noskuvies**"
+          - "esi **noskuvusies**"
+          - "biji **noskuvies**"
+          - "biji **noskuvusies**"
+          - "būsi **noskuvies**"
+          - "būsi **noskuvusies**"
+      - id: third person singular
+        values:
+          - "ir **noskuvies**"
+          - "ir **noskuvusies**"
+          - "bija **noskuvies**"
+          - "bija **noskuvusies**"
+          - "būs **noskuvies**"
+          - "būs **noskuvusies**"
+      - id: first person plural
+        values:
+          - "esam **noskuvušies**"
+          - "esam **noskuvušās**"
+          - "bijām **noskuvušies**"
+          - "bijām **noskuvušās**"
+          - "būsim **noskuvušies**"
+          - "būsim **noskuvušās**"
+      - id: second person plural
+        values:
+          - "esat **noskuvušies**"
+          - "esat **noskuvušās**"
+          - "bijāt **noskuvušies**"
+          - "bijāt **noskuvušās**"
+          - "būsiet **noskuvušies**, būsit **noskuvušies**"
+          - "būsiet **noskuvušās**, būsit **noskuvušās**"
+      - id: third person plural
+        values:
+          - "ir **noskuvušies**"
+          - "ir **noskuvušās**"
+          - "bija **noskuvušies**"
+          - "bija **noskuvušās**"
+          - "būs **noskuvušies**"
+          - "būs **noskuvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noskujies**"
+      - id: first person plural
+        values:
+          - "noskūsimies, **noskujamies**"
+      - id: second person plural
+        values:
+          - "**noskujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **noskujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noskujoties**"
+          - noskūšoties
+      - id: second person, singular and plural
+        values:
+          - "**noskujoties**"
+          - noskūšoties
+      - id: third person, singular and plural
+        values:
+          - "**noskujoties**"
+          - noskūšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noskuvies**"
+          - "esot **noskuvušies**"
+          - "esot **noskuvusies**"
+          - "esot **noskuvušās**"
+      - id: perfect future
+        values:
+          - "būšot **noskuvies**"
+          - "būšot **noskuvušies**"
+          - "būšot **noskuvusies**"
+          - "būšot **noskuvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noskūtos
+          - noskūtos
+          - noskūtos
+          - noskūtos
+      - id: past
+        values:
+          - "būtu **noskuvies**"
+          - "būtu **noskuvušies**"
+          - "būtu **noskuvusies**"
+          - "būtu **noskuvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoskujas**"
+      - id: past
+        values:
+          - "bija **jānoskujas**"
+      - id: future
+        values:
+          - "būs **jānoskujas**"
+      - id: reported
+        values:
+          - "esot **jānoskujas**"
+      - id: conditional
+        values:
+          - "būtu **jānoskujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noskujošies**"
+          - "**noskujošies**"
+          - "**noskujošās**"
+          - "**noskujošās**"
+      - id: partly declinable
+        values:
+          - noskūdamies
+          - noskūdamies
+          - noskūdamās
+          - noskūdamās
+      - id: indeclinable -ot
+        values:
+          - "**noskujoties**"
+          - "**noskujoties**"
+          - "**noskujoties**"
+          - "**noskujoties**"
+      - id: indeclinable -am
+        values:
+          - "**noskujamies**"
+          - "**noskujamies**"
+          - "**noskujamies**"
+          - "**noskujamies**"
+      - id: past active
+        values:
+          - "**noskuvies**"
+          - "**noskuvušies**"
+          - "**noskuvusies**"
+          - "**noskuvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

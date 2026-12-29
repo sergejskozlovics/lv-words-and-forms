@@ -1,0 +1,245 @@
+entry: aust
+part-of-speech: verb
+conjugation: 1
+variant: aust
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - austu
+          - ausu
+          - ausīšu
+      - id: second person singular
+        values:
+          - austi
+          - ausi
+          - ausīsi
+      - id: third person singular
+        values:
+          - aust
+          - ausa
+          - ausīs
+      - id: first person plural
+        values:
+          - austam
+          - ausām
+          - ausīsim
+      - id: second person plural
+        values:
+          - austat
+          - ausāt
+          - "ausīsiet, ausīsit"
+      - id: third person plural
+        values:
+          - aust
+          - ausa
+          - ausīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu ausis
+          - esmu aususi
+          - biju ausis
+          - biju aususi
+          - būšu ausis
+          - būšu aususi
+      - id: second person singular
+        values:
+          - esi ausis
+          - esi aususi
+          - biji ausis
+          - biji aususi
+          - būsi ausis
+          - būsi aususi
+      - id: third person singular
+        values:
+          - ir ausis
+          - ir aususi
+          - bija ausis
+          - bija aususi
+          - būs ausis
+          - būs aususi
+      - id: first person plural
+        values:
+          - esam ausuši
+          - esam ausušas
+          - bijām ausuši
+          - bijām ausušas
+          - būsim ausuši
+          - būsim ausušas
+      - id: second person plural
+        values:
+          - esat ausuši
+          - esat ausušas
+          - bijāt ausuši
+          - bijāt ausušas
+          - "būsiet ausuši, būsit ausuši"
+          - "būsiet ausušas, būsit ausušas"
+      - id: third person plural
+        values:
+          - ir ausuši
+          - ir ausušas
+          - bija ausuši
+          - bija ausušas
+          - būs ausuši
+          - būs ausušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - austi
+      - id: first person plural
+        values:
+          - "ausīsim, austam"
+      - id: second person plural
+        values:
+          - austiet
+      - id: third person, singular and plural
+        values:
+          - lai aust
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - austot
+          - ausīšot
+      - id: second person, singular and plural
+        values:
+          - austot
+          - ausīšot
+      - id: third person, singular and plural
+        values:
+          - austot
+          - ausīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot ausis
+          - esot ausuši
+          - esot aususi
+          - esot ausušas
+      - id: perfect future
+        values:
+          - būšot ausis
+          - būšot ausuši
+          - būšot aususi
+          - būšot ausušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - austu
+          - austu
+          - austu
+          - austu
+      - id: past
+        values:
+          - būtu ausis
+          - būtu ausuši
+          - būtu aususi
+          - būtu ausušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāaust
+      - id: past
+        values:
+          - bija jāaust
+      - id: future
+        values:
+          - būs jāaust
+      - id: reported
+        values:
+          - esot jāaust
+      - id: conditional
+        values:
+          - būtu jāaust
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - austošs
+          - austoši
+          - austoša
+          - austošas
+      - id: partly declinable
+        values:
+          - ausdams
+          - ausdami
+          - ausdama
+          - ausdamas
+      - id: indeclinable -ot
+        values:
+          - austot
+          - austot
+          - austot
+          - austot
+      - id: indeclinable -am
+        values:
+          - austam
+          - austam
+          - austam
+          - austam
+      - id: past active
+        values:
+          - ausis
+          - ausuši
+          - aususi
+          - ausušas
+      - id: present passive
+        values:
+          - austams
+          - austami
+          - austama
+          - austamas
+      - id: past passive
+        values:
+          - austs
+          - austi
+          - austa
+          - austas

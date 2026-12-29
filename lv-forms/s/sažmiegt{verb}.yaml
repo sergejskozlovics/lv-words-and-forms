@@ -1,0 +1,244 @@
+entry: sažmiegt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sažmiedzu**"
+          - "**sažmiedzu**"
+          - sažmiegšu
+      - id: second person singular
+        values:
+          - "**sažmiedz**"
+          - "**sažmiedzi**"
+          - sažmiegsi
+      - id: third person singular
+        values:
+          - "**sažmiedz**"
+          - "**sažmiedza**"
+          - sažmiegs
+      - id: first person plural
+        values:
+          - "**sažmiedzam**"
+          - "**sažmiedzām**"
+          - sažmiegsim
+      - id: second person plural
+        values:
+          - "**sažmiedzat**"
+          - "**sažmiedzāt**"
+          - "sažmiegsiet, sažmiegsit"
+      - id: third person plural
+        values:
+          - "**sažmiedz**"
+          - "**sažmiedza**"
+          - sažmiegs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sažmiedzis**"
+          - esmu sažmiegusi
+          - "biju **sažmiedzis**"
+          - biju sažmiegusi
+          - "būšu **sažmiedzis**"
+          - būšu sažmiegusi
+      - id: second person singular
+        values:
+          - "esi **sažmiedzis**"
+          - esi sažmiegusi
+          - "biji **sažmiedzis**"
+          - biji sažmiegusi
+          - "būsi **sažmiedzis**"
+          - būsi sažmiegusi
+      - id: third person singular
+        values:
+          - "ir **sažmiedzis**"
+          - ir sažmiegusi
+          - "bija **sažmiedzis**"
+          - bija sažmiegusi
+          - "būs **sažmiedzis**"
+          - būs sažmiegusi
+      - id: first person plural
+        values:
+          - esam sažmieguši
+          - esam sažmiegušas
+          - bijām sažmieguši
+          - bijām sažmiegušas
+          - būsim sažmieguši
+          - būsim sažmiegušas
+      - id: second person plural
+        values:
+          - esat sažmieguši
+          - esat sažmiegušas
+          - bijāt sažmieguši
+          - bijāt sažmiegušas
+          - "būsiet sažmieguši, būsit sažmieguši"
+          - "būsiet sažmiegušas, būsit sažmiegušas"
+      - id: third person plural
+        values:
+          - ir sažmieguši
+          - ir sažmiegušas
+          - bija sažmieguši
+          - bija sažmiegušas
+          - būs sažmieguši
+          - būs sažmiegušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sažmiedz**"
+      - id: first person plural
+        values:
+          - "sažmiegsim, **sažmiedzam**"
+      - id: second person plural
+        values:
+          - "**sažmiedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sažmiedz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sažmiedzot**"
+          - sažmiegšot
+      - id: second person, singular and plural
+        values:
+          - "**sažmiedzot**"
+          - sažmiegšot
+      - id: third person, singular and plural
+        values:
+          - "**sažmiedzot**"
+          - sažmiegšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sažmiedzis**"
+          - esot sažmieguši
+          - esot sažmiegusi
+          - esot sažmiegušas
+      - id: perfect future
+        values:
+          - "būšot **sažmiedzis**"
+          - būšot sažmieguši
+          - būšot sažmiegusi
+          - būšot sažmiegušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sažmiegtu
+          - sažmiegtu
+          - sažmiegtu
+          - sažmiegtu
+      - id: past
+        values:
+          - "būtu **sažmiedzis**"
+          - būtu sažmieguši
+          - būtu sažmiegusi
+          - būtu sažmiegušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsažmiedz**"
+      - id: past
+        values:
+          - "bija **jāsažmiedz**"
+      - id: future
+        values:
+          - "būs **jāsažmiedz**"
+      - id: reported
+        values:
+          - "esot **jāsažmiedz**"
+      - id: conditional
+        values:
+          - "būtu **jāsažmiedz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sažmiedzošs**"
+          - "**sažmiedzoši**"
+          - "**sažmiedzoša**"
+          - "**sažmiedzošas**"
+      - id: partly declinable
+        values:
+          - sažmiegdams
+          - sažmiegdami
+          - sažmiegdama
+          - sažmiegdamas
+      - id: indeclinable -ot
+        values:
+          - "**sažmiedzot**"
+          - "**sažmiedzot**"
+          - "**sažmiedzot**"
+          - "**sažmiedzot**"
+      - id: indeclinable -am
+        values:
+          - "**sažmiedzam**"
+          - "**sažmiedzam**"
+          - "**sažmiedzam**"
+          - "**sažmiedzam**"
+      - id: past active
+        values:
+          - "**sažmiedzis**"
+          - sažmieguši
+          - sažmiegusi
+          - sažmiegušas
+      - id: present passive
+        values:
+          - "**sažmiedzams**"
+          - "**sažmiedzami**"
+          - "**sažmiedzama**"
+          - "**sažmiedzamas**"
+      - id: past passive
+        values:
+          - sažmiegts
+          - sažmiegti
+          - sažmiegta
+          - sažmiegtas

@@ -1,0 +1,244 @@
+entry: ieaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ieaunu**, ieauju"
+          - "**ieāvu**"
+          - ieaušu
+      - id: second person singular
+        values:
+          - "**ieaun**, ieauj"
+          - "**ieāvi**"
+          - ieausi
+      - id: third person singular
+        values:
+          - "**ieaun**, ieauj"
+          - "**ieāva**"
+          - ieaus
+      - id: first person plural
+        values:
+          - "**ieaunam**, ieaujam"
+          - "**ieāvām**"
+          - ieausim
+      - id: second person plural
+        values:
+          - "**ieaunat**, ieaujat"
+          - "**ieāvāt**"
+          - "ieausiet, ieausit"
+      - id: third person plural
+        values:
+          - "**ieaun**, ieauj"
+          - "**ieāva**"
+          - ieaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieāvis**"
+          - "esmu **ieāvusi**"
+          - "biju **ieāvis**"
+          - "biju **ieāvusi**"
+          - "būšu **ieāvis**"
+          - "būšu **ieāvusi**"
+      - id: second person singular
+        values:
+          - "esi **ieāvis**"
+          - "esi **ieāvusi**"
+          - "biji **ieāvis**"
+          - "biji **ieāvusi**"
+          - "būsi **ieāvis**"
+          - "būsi **ieāvusi**"
+      - id: third person singular
+        values:
+          - "ir **ieāvis**"
+          - "ir **ieāvusi**"
+          - "bija **ieāvis**"
+          - "bija **ieāvusi**"
+          - "būs **ieāvis**"
+          - "būs **ieāvusi**"
+      - id: first person plural
+        values:
+          - "esam **ieāvuši**"
+          - "esam **ieāvušas**"
+          - "bijām **ieāvuši**"
+          - "bijām **ieāvušas**"
+          - "būsim **ieāvuši**"
+          - "būsim **ieāvušas**"
+      - id: second person plural
+        values:
+          - "esat **ieāvuši**"
+          - "esat **ieāvušas**"
+          - "bijāt **ieāvuši**"
+          - "bijāt **ieāvušas**"
+          - "būsiet **ieāvuši**, būsit **ieāvuši**"
+          - "būsiet **ieāvušas**, būsit **ieāvušas**"
+      - id: third person plural
+        values:
+          - "ir **ieāvuši**"
+          - "ir **ieāvušas**"
+          - "bija **ieāvuši**"
+          - "bija **ieāvušas**"
+          - "būs **ieāvuši**"
+          - "būs **ieāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ieaun**, ieauj"
+      - id: first person plural
+        values:
+          - "ieausim, **ieaunam**, ieaujam"
+      - id: second person plural
+        values:
+          - "**ieauniet**, ieaujiet"
+      - id: third person, singular and plural
+        values:
+          - "lai **ieaun**, lai ieauj"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ieaunot**, ieaujot"
+          - ieaušot
+      - id: second person, singular and plural
+        values:
+          - "**ieaunot**, ieaujot"
+          - ieaušot
+      - id: third person, singular and plural
+        values:
+          - "**ieaunot**, ieaujot"
+          - ieaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieāvis**"
+          - "esot **ieāvuši**"
+          - "esot **ieāvusi**"
+          - "esot **ieāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **ieāvis**"
+          - "būšot **ieāvuši**"
+          - "būšot **ieāvusi**"
+          - "būšot **ieāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieautu
+          - ieautu
+          - ieautu
+          - ieautu
+      - id: past
+        values:
+          - "būtu **ieāvis**"
+          - "būtu **ieāvuši**"
+          - "būtu **ieāvusi**"
+          - "būtu **ieāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāieaun**, jāieauj"
+      - id: past
+        values:
+          - "bija **jāieaun**, bija jāieauj"
+      - id: future
+        values:
+          - "būs **jāieaun**, būs jāieauj"
+      - id: reported
+        values:
+          - "esot **jāieaun**, esot jāieauj"
+      - id: conditional
+        values:
+          - "būtu **jāieaun**, būtu jāieauj"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ieaunošs**, ieaujošs"
+          - "**ieaunoši**, ieaujoši"
+          - "**ieaunoša**, ieaujoša"
+          - "**ieaunošas**, ieaujošas"
+      - id: partly declinable
+        values:
+          - ieaudams
+          - ieaudami
+          - ieaudama
+          - ieaudamas
+      - id: indeclinable -ot
+        values:
+          - "**ieaunot**, ieaujot"
+          - "**ieaunot**, ieaujot"
+          - "**ieaunot**, ieaujot"
+          - "**ieaunot**, ieaujot"
+      - id: indeclinable -am
+        values:
+          - "**ieaunam**, ieaujam"
+          - "**ieaunam**, ieaujam"
+          - "**ieaunam**, ieaujam"
+          - "**ieaunam**, ieaujam"
+      - id: past active
+        values:
+          - "**ieāvis**"
+          - "**ieāvuši**"
+          - "**ieāvusi**"
+          - "**ieāvušas**"
+      - id: present passive
+        values:
+          - "**ieaunams**, ieaujams"
+          - "**ieaunami**, ieaujami"
+          - "**ieaunama**, ieaujama"
+          - "**ieaunamas**, ieaujamas"
+      - id: past passive
+        values:
+          - ieauts
+          - ieauti
+          - ieauta
+          - ieautas

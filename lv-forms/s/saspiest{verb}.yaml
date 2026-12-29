@@ -1,0 +1,244 @@
+entry: saspiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saspiežu**"
+          - "**saspiedu**"
+          - "**saspiedīšu**"
+      - id: second person singular
+        values:
+          - "**saspied**"
+          - "**saspiedi**"
+          - "**saspiedīsi**"
+      - id: third person singular
+        values:
+          - "**saspiež**"
+          - "**saspieda**"
+          - "**saspiedīs**"
+      - id: first person plural
+        values:
+          - "**saspiežam**"
+          - "**saspiedām**"
+          - "**saspiedīsim**"
+      - id: second person plural
+        values:
+          - "**saspiežat**"
+          - "**saspiedāt**"
+          - "**saspiedīsiet**, **saspiedīsit**"
+      - id: third person plural
+        values:
+          - "**saspiež**"
+          - "**saspieda**"
+          - "**saspiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saspiedis**"
+          - "esmu **saspiedusi**"
+          - "biju **saspiedis**"
+          - "biju **saspiedusi**"
+          - "būšu **saspiedis**"
+          - "būšu **saspiedusi**"
+      - id: second person singular
+        values:
+          - "esi **saspiedis**"
+          - "esi **saspiedusi**"
+          - "biji **saspiedis**"
+          - "biji **saspiedusi**"
+          - "būsi **saspiedis**"
+          - "būsi **saspiedusi**"
+      - id: third person singular
+        values:
+          - "ir **saspiedis**"
+          - "ir **saspiedusi**"
+          - "bija **saspiedis**"
+          - "bija **saspiedusi**"
+          - "būs **saspiedis**"
+          - "būs **saspiedusi**"
+      - id: first person plural
+        values:
+          - "esam **saspieduši**"
+          - "esam **saspiedušas**"
+          - "bijām **saspieduši**"
+          - "bijām **saspiedušas**"
+          - "būsim **saspieduši**"
+          - "būsim **saspiedušas**"
+      - id: second person plural
+        values:
+          - "esat **saspieduši**"
+          - "esat **saspiedušas**"
+          - "bijāt **saspieduši**"
+          - "bijāt **saspiedušas**"
+          - "būsiet **saspieduši**, būsit **saspieduši**"
+          - "būsiet **saspiedušas**, būsit **saspiedušas**"
+      - id: third person plural
+        values:
+          - "ir **saspieduši**"
+          - "ir **saspiedušas**"
+          - "bija **saspieduši**"
+          - "bija **saspiedušas**"
+          - "būs **saspieduši**"
+          - "būs **saspiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saspied**"
+      - id: first person plural
+        values:
+          - "**saspiedīsim**"
+      - id: second person plural
+        values:
+          - "**saspiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **saspiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saspiežot**"
+          - "**saspiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**saspiežot**"
+          - "**saspiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**saspiežot**"
+          - "**saspiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saspiedis**"
+          - "esot **saspieduši**"
+          - "esot **saspiedusi**"
+          - "esot **saspiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **saspiedis**"
+          - "būšot **saspieduši**"
+          - "būšot **saspiedusi**"
+          - "būšot **saspiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saspiestu
+          - saspiestu
+          - saspiestu
+          - saspiestu
+      - id: past
+        values:
+          - "būtu **saspiedis**"
+          - "būtu **saspieduši**"
+          - "būtu **saspiedusi**"
+          - "būtu **saspiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaspiež**"
+      - id: past
+        values:
+          - "bija **jāsaspiež**"
+      - id: future
+        values:
+          - "būs **jāsaspiež**"
+      - id: reported
+        values:
+          - "esot **jāsaspiež**"
+      - id: conditional
+        values:
+          - "būtu **jāsaspiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saspiežošs**"
+          - "**saspiežoši**"
+          - "**saspiežoša**"
+          - "**saspiežošas**"
+      - id: partly declinable
+        values:
+          - "**saspiezdams**"
+          - "**saspiezdami**"
+          - "**saspiezdama**"
+          - "**saspiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**saspiežot**"
+          - "**saspiežot**"
+          - "**saspiežot**"
+          - "**saspiežot**"
+      - id: indeclinable -am
+        values:
+          - "**saspiežam**"
+          - "**saspiežam**"
+          - "**saspiežam**"
+          - "**saspiežam**"
+      - id: past active
+        values:
+          - "**saspiedis**"
+          - "**saspieduši**"
+          - "**saspiedusi**"
+          - "**saspiedušas**"
+      - id: present passive
+        values:
+          - "**saspiežams**"
+          - "**saspiežami**"
+          - "**saspiežama**"
+          - "**saspiežamas**"
+      - id: past passive
+        values:
+          - saspiests
+          - saspiesti
+          - saspiesta
+          - saspiestas

@@ -1,0 +1,244 @@
+entry: savelties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saveļos**"
+          - "**savēlos**"
+          - savelšos
+      - id: second person singular
+        values:
+          - savelies
+          - "**savēlies**"
+          - savelsies
+      - id: third person singular
+        values:
+          - "**saveļas**"
+          - "**savēlās**"
+          - savelsies
+      - id: first person plural
+        values:
+          - "**saveļamies**"
+          - "**savēlāmies**"
+          - savelsimies
+      - id: second person plural
+        values:
+          - "**saveļaties**"
+          - "**savēlāties**"
+          - "savelsieties, savelsities"
+      - id: third person plural
+        values:
+          - "**saveļas**"
+          - "**savēlās**"
+          - savelsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **savēlies**"
+          - "esmu **savēlusies**"
+          - "biju **savēlies**"
+          - "biju **savēlusies**"
+          - "būšu **savēlies**"
+          - "būšu **savēlusies**"
+      - id: second person singular
+        values:
+          - "esi **savēlies**"
+          - "esi **savēlusies**"
+          - "biji **savēlies**"
+          - "biji **savēlusies**"
+          - "būsi **savēlies**"
+          - "būsi **savēlusies**"
+      - id: third person singular
+        values:
+          - "ir **savēlies**"
+          - "ir **savēlusies**"
+          - "bija **savēlies**"
+          - "bija **savēlusies**"
+          - "būs **savēlies**"
+          - "būs **savēlusies**"
+      - id: first person plural
+        values:
+          - "esam **savēlušies**"
+          - "esam **savēlušās**"
+          - "bijām **savēlušies**"
+          - "bijām **savēlušās**"
+          - "būsim **savēlušies**"
+          - "būsim **savēlušās**"
+      - id: second person plural
+        values:
+          - "esat **savēlušies**"
+          - "esat **savēlušās**"
+          - "bijāt **savēlušies**"
+          - "bijāt **savēlušās**"
+          - "būsiet **savēlušies**, būsit **savēlušies**"
+          - "būsiet **savēlušās**, būsit **savēlušās**"
+      - id: third person plural
+        values:
+          - "ir **savēlušies**"
+          - "ir **savēlušās**"
+          - "bija **savēlušies**"
+          - "bija **savēlušās**"
+          - "būs **savēlušies**"
+          - "būs **savēlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - savelies
+      - id: first person plural
+        values:
+          - savelsimies
+      - id: second person plural
+        values:
+          - savelieties
+      - id: third person, singular and plural
+        values:
+          - "lai **saveļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saveļoties**"
+          - savelšoties
+      - id: second person, singular and plural
+        values:
+          - "**saveļoties**"
+          - savelšoties
+      - id: third person, singular and plural
+        values:
+          - "**saveļoties**"
+          - savelšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **savēlies**"
+          - "esot **savēlušies**"
+          - "esot **savēlusies**"
+          - "esot **savēlušās**"
+      - id: perfect future
+        values:
+          - "būšot **savēlies**"
+          - "būšot **savēlušies**"
+          - "būšot **savēlusies**"
+          - "būšot **savēlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saveltos
+          - saveltos
+          - saveltos
+          - saveltos
+      - id: past
+        values:
+          - "būtu **savēlies**"
+          - "būtu **savēlušies**"
+          - "būtu **savēlusies**"
+          - "būtu **savēlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaveļas**"
+      - id: past
+        values:
+          - "bija **jāsaveļas**"
+      - id: future
+        values:
+          - "būs **jāsaveļas**"
+      - id: reported
+        values:
+          - "esot **jāsaveļas**"
+      - id: conditional
+        values:
+          - "būtu **jāsaveļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saveļošies**"
+          - "**saveļošies**"
+          - "**saveļošās**"
+          - "**saveļošās**"
+      - id: partly declinable
+        values:
+          - saveldamies
+          - saveldamies
+          - saveldamās
+          - saveldamās
+      - id: indeclinable -ot
+        values:
+          - "**saveļoties**"
+          - "**saveļoties**"
+          - "**saveļoties**"
+          - "**saveļoties**"
+      - id: indeclinable -am
+        values:
+          - "**saveļamies**"
+          - "**saveļamies**"
+          - "**saveļamies**"
+          - "**saveļamies**"
+      - id: past active
+        values:
+          - "**savēlies**"
+          - "**savēlušies**"
+          - "**savēlusies**"
+          - "**savēlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

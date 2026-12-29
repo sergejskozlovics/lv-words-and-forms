@@ -1,0 +1,364 @@
+entry: izbalēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izbalēju
+          - izbalēju
+          - izbalēšu
+      - id: second person singular
+        values:
+          - izbalē
+          - izbalēji
+          - izbalēsi
+      - id: third person singular
+        values:
+          - izbalē
+          - izbalēja
+          - izbalēs
+      - id: first person plural
+        values:
+          - izbalējam
+          - izbalējām
+          - izbalēsim
+      - id: second person plural
+        values:
+          - izbalējat
+          - izbalējāt
+          - "izbalēsiet, izbalēsit"
+      - id: third person plural
+        values:
+          - izbalē
+          - izbalēja
+          - izbalēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izbalu
+          - izbalēju
+          - izbalēšu
+      - id: second person singular
+        values:
+          - izbali
+          - izbalēji
+          - izbalēsi
+      - id: third person singular
+        values:
+          - izbal
+          - izbalēja
+          - izbalēs
+      - id: first person plural
+        values:
+          - izbalam
+          - izbalējām
+          - izbalēsim
+      - id: second person plural
+        values:
+          - izbalat
+          - izbalējāt
+          - "izbalēsiet, izbalēsit"
+      - id: third person plural
+        values:
+          - izbal
+          - izbalēja
+          - izbalēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izbalējis
+          - esmu izbalējusi
+          - biju izbalējis
+          - biju izbalējusi
+          - būšu izbalējis
+          - būšu izbalējusi
+      - id: second person singular
+        values:
+          - esi izbalējis
+          - esi izbalējusi
+          - biji izbalējis
+          - biji izbalējusi
+          - būsi izbalējis
+          - būsi izbalējusi
+      - id: third person singular
+        values:
+          - ir izbalējis
+          - ir izbalējusi
+          - bija izbalējis
+          - bija izbalējusi
+          - būs izbalējis
+          - būs izbalējusi
+      - id: first person plural
+        values:
+          - esam izbalējuši
+          - esam izbalējušas
+          - bijām izbalējuši
+          - bijām izbalējušas
+          - būsim izbalējuši
+          - būsim izbalējušas
+      - id: second person plural
+        values:
+          - esat izbalējuši
+          - esat izbalējušas
+          - bijāt izbalējuši
+          - bijāt izbalējušas
+          - "būsiet izbalējuši, būsit izbalējuši"
+          - "būsiet izbalējušas, būsit izbalējušas"
+      - id: third person plural
+        values:
+          - ir izbalējuši
+          - ir izbalējušas
+          - bija izbalējuši
+          - bija izbalējušas
+          - būs izbalējuši
+          - būs izbalējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - izbalē
+          - izbali
+      - id: first person plural
+        values:
+          - izbalēsim
+          - izbalēsim
+      - id: second person plural
+        values:
+          - izbalējiet
+          - izbaliet
+      - id: third person, singular and plural
+        values:
+          - lai izbalē
+          - lai izbal
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izbalējot
+          - izbalēšot
+      - id: second person, singular and plural
+        values:
+          - izbalējot
+          - izbalēšot
+      - id: third person, singular and plural
+        values:
+          - izbalējot
+          - izbalēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izbalot
+          - izbalēšot
+      - id: second person, singular and plural
+        values:
+          - izbalot
+          - izbalēšot
+      - id: third person, singular and plural
+        values:
+          - izbalot
+          - izbalēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izbalējis
+          - esot izbalējuši
+          - esot izbalējusi
+          - esot izbalējušas
+      - id: perfect future
+        values:
+          - būšot izbalējis
+          - būšot izbalējuši
+          - būšot izbalējusi
+          - būšot izbalējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izbalētu
+          - izbalētu
+          - izbalētu
+          - izbalētu
+      - id: past
+        values:
+          - būtu izbalējis
+          - būtu izbalējuši
+          - būtu izbalējusi
+          - būtu izbalējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāizbalē
+          - jāizbal
+      - id: past
+        values:
+          - bija jāizbalē
+          - bija jāizbal
+      - id: future
+        values:
+          - būs jāizbalē
+          - būs jāizbal
+      - id: reported
+        values:
+          - esot jāizbalē
+          - esot jāizbal
+      - id: conditional
+        values:
+          - būtu jāizbalē
+          - būtu jāizbal
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izbalējošs
+          - izbalējoši
+          - izbalējoša
+          - izbalējošas
+      - id: partly declinable
+        values:
+          - izbalēdams
+          - izbalēdami
+          - izbalēdama
+          - izbalēdamas
+      - id: indeclinable -ot
+        values:
+          - izbalējot
+          - izbalējot
+          - izbalējot
+          - izbalējot
+      - id: indeclinable -am
+        values:
+          - izbalējam
+          - izbalējam
+          - izbalējam
+          - izbalējam
+      - id: past active
+        values:
+          - izbalējis
+          - izbalējuši
+          - izbalējusi
+          - izbalējušas
+      - id: present passive
+        values:
+          - izbalējams
+          - izbalējami
+          - izbalējama
+          - izbalējamas
+      - id: past passive
+        values:
+          - izbalēts
+          - izbalēti
+          - izbalēta
+          - izbalētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izbalošs
+          - izbaloši
+          - izbaloša
+          - izbalošas
+      - id: partly declinable
+        values:
+          - izbalēdams
+          - izbalēdami
+          - izbalēdama
+          - izbalēdamas
+      - id: indeclinable -ot
+        values:
+          - izbalot
+          - izbalot
+          - izbalot
+          - izbalot
+      - id: indeclinable -am
+        values:
+          - izbalam
+          - izbalam
+          - izbalam
+          - izbalam
+      - id: past active
+        values:
+          - izbalējis
+          - izbalējuši
+          - izbalējusi
+          - izbalējušas
+      - id: present passive
+        values:
+          - izbalams
+          - izbalami
+          - izbalama
+          - izbalamas
+      - id: past passive
+        values:
+          - izbalēts
+          - izbalēti
+          - izbalēta
+          - izbalētas

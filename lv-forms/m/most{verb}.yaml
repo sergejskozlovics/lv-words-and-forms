@@ -1,0 +1,244 @@
+entry: most
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mostu
+          - "**modu**"
+          - "**modīšu**"
+      - id: second person singular
+        values:
+          - mosti
+          - "**modi**"
+          - "**modīsi**"
+      - id: third person singular
+        values:
+          - most
+          - "**moda**"
+          - "**modīs**"
+      - id: first person plural
+        values:
+          - mostam
+          - "**modām**"
+          - "**modīsim**"
+      - id: second person plural
+        values:
+          - mostat
+          - "**modāt**"
+          - "**modīsiet**, **modīsit**"
+      - id: third person plural
+        values:
+          - most
+          - "**moda**"
+          - "**modīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **modis**"
+          - "esmu **modusi**"
+          - "biju **modis**"
+          - "biju **modusi**"
+          - "būšu **modis**"
+          - "būšu **modusi**"
+      - id: second person singular
+        values:
+          - "esi **modis**"
+          - "esi **modusi**"
+          - "biji **modis**"
+          - "biji **modusi**"
+          - "būsi **modis**"
+          - "būsi **modusi**"
+      - id: third person singular
+        values:
+          - "ir **modis**"
+          - "ir **modusi**"
+          - "bija **modis**"
+          - "bija **modusi**"
+          - "būs **modis**"
+          - "būs **modusi**"
+      - id: first person plural
+        values:
+          - "esam **moduši**"
+          - "esam **modušas**"
+          - "bijām **moduši**"
+          - "bijām **modušas**"
+          - "būsim **moduši**"
+          - "būsim **modušas**"
+      - id: second person plural
+        values:
+          - "esat **moduši**"
+          - "esat **modušas**"
+          - "bijāt **moduši**"
+          - "bijāt **modušas**"
+          - "būsiet **moduši**, būsit **moduši**"
+          - "būsiet **modušas**, būsit **modušas**"
+      - id: third person plural
+        values:
+          - "ir **moduši**"
+          - "ir **modušas**"
+          - "bija **moduši**"
+          - "bija **modušas**"
+          - "būs **moduši**"
+          - "būs **modušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mosti
+      - id: first person plural
+        values:
+          - "**modīsim**, mostam"
+      - id: second person plural
+        values:
+          - mostiet
+      - id: third person, singular and plural
+        values:
+          - lai most
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - mostot
+          - "**modīšot**"
+      - id: second person, singular and plural
+        values:
+          - mostot
+          - "**modīšot**"
+      - id: third person, singular and plural
+        values:
+          - mostot
+          - "**modīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **modis**"
+          - "esot **moduši**"
+          - "esot **modusi**"
+          - "esot **modušas**"
+      - id: perfect future
+        values:
+          - "būšot **modis**"
+          - "būšot **moduši**"
+          - "būšot **modusi**"
+          - "būšot **modušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mostu
+          - mostu
+          - mostu
+          - mostu
+      - id: past
+        values:
+          - "būtu **modis**"
+          - "būtu **moduši**"
+          - "būtu **modusi**"
+          - "būtu **modušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmost
+      - id: past
+        values:
+          - bija jāmost
+      - id: future
+        values:
+          - būs jāmost
+      - id: reported
+        values:
+          - esot jāmost
+      - id: conditional
+        values:
+          - būtu jāmost
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mostošs
+          - mostoši
+          - mostoša
+          - mostošas
+      - id: partly declinable
+        values:
+          - "**mozdams**"
+          - "**mozdami**"
+          - "**mozdama**"
+          - "**mozdamas**"
+      - id: indeclinable -ot
+        values:
+          - mostot
+          - mostot
+          - mostot
+          - mostot
+      - id: indeclinable -am
+        values:
+          - mostam
+          - mostam
+          - mostam
+          - mostam
+      - id: past active
+        values:
+          - "**modis**"
+          - "**moduši**"
+          - "**modusi**"
+          - "**modušas**"
+      - id: present passive
+        values:
+          - mostams
+          - mostami
+          - mostama
+          - mostamas
+      - id: past passive
+        values:
+          - mosts
+          - mosti
+          - mosta
+          - mostas

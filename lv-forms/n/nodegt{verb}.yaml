@@ -1,0 +1,244 @@
+entry: nodegt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nodegu
+          - nodegu
+          - nodegšu
+      - id: second person singular
+        values:
+          - "**nodedz**"
+          - nodegi
+          - nodegsi
+      - id: third person singular
+        values:
+          - nodeg
+          - nodega
+          - nodegs
+      - id: first person plural
+        values:
+          - nodegam
+          - nodegām
+          - nodegsim
+      - id: second person plural
+        values:
+          - nodegat
+          - nodegāt
+          - "nodegsiet, nodegsit"
+      - id: third person plural
+        values:
+          - nodeg
+          - nodega
+          - nodegs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nodedzis**"
+          - esmu nodegusi
+          - "biju **nodedzis**"
+          - biju nodegusi
+          - "būšu **nodedzis**"
+          - būšu nodegusi
+      - id: second person singular
+        values:
+          - "esi **nodedzis**"
+          - esi nodegusi
+          - "biji **nodedzis**"
+          - biji nodegusi
+          - "būsi **nodedzis**"
+          - būsi nodegusi
+      - id: third person singular
+        values:
+          - "ir **nodedzis**"
+          - ir nodegusi
+          - "bija **nodedzis**"
+          - bija nodegusi
+          - "būs **nodedzis**"
+          - būs nodegusi
+      - id: first person plural
+        values:
+          - esam nodeguši
+          - esam nodegušas
+          - bijām nodeguši
+          - bijām nodegušas
+          - būsim nodeguši
+          - būsim nodegušas
+      - id: second person plural
+        values:
+          - esat nodeguši
+          - esat nodegušas
+          - bijāt nodeguši
+          - bijāt nodegušas
+          - "būsiet nodeguši, būsit nodeguši"
+          - "būsiet nodegušas, būsit nodegušas"
+      - id: third person plural
+        values:
+          - ir nodeguši
+          - ir nodegušas
+          - bija nodeguši
+          - bija nodegušas
+          - būs nodeguši
+          - būs nodegušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nodedz**"
+      - id: first person plural
+        values:
+          - "nodegsim, nodegam"
+      - id: second person plural
+        values:
+          - "**nodedziet**"
+      - id: third person, singular and plural
+        values:
+          - lai nodeg
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nodegot
+          - nodegšot
+      - id: second person, singular and plural
+        values:
+          - nodegot
+          - nodegšot
+      - id: third person, singular and plural
+        values:
+          - nodegot
+          - nodegšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nodedzis**"
+          - esot nodeguši
+          - esot nodegusi
+          - esot nodegušas
+      - id: perfect future
+        values:
+          - "būšot **nodedzis**"
+          - būšot nodeguši
+          - būšot nodegusi
+          - būšot nodegušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nodegtu
+          - nodegtu
+          - nodegtu
+          - nodegtu
+      - id: past
+        values:
+          - "būtu **nodedzis**"
+          - būtu nodeguši
+          - būtu nodegusi
+          - būtu nodegušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānodeg
+      - id: past
+        values:
+          - bija jānodeg
+      - id: future
+        values:
+          - būs jānodeg
+      - id: reported
+        values:
+          - esot jānodeg
+      - id: conditional
+        values:
+          - būtu jānodeg
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nodegošs
+          - nodegoši
+          - nodegoša
+          - nodegošas
+      - id: partly declinable
+        values:
+          - nodegdams
+          - nodegdami
+          - nodegdama
+          - nodegdamas
+      - id: indeclinable -ot
+        values:
+          - nodegot
+          - nodegot
+          - nodegot
+          - nodegot
+      - id: indeclinable -am
+        values:
+          - nodegam
+          - nodegam
+          - nodegam
+          - nodegam
+      - id: past active
+        values:
+          - "**nodedzis**"
+          - nodeguši
+          - nodegusi
+          - nodegušas
+      - id: present passive
+        values:
+          - nodegams
+          - nodegami
+          - nodegama
+          - nodegamas
+      - id: past passive
+        values:
+          - nodegts
+          - nodegti
+          - nodegta
+          - nodegtas

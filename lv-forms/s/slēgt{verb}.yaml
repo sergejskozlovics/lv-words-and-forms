@@ -1,0 +1,244 @@
+entry: slēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**slēdzu**"
+          - "**slēdzu**"
+          - slēgšu
+      - id: second person singular
+        values:
+          - "**slēdz**"
+          - "**slēdzi**"
+          - slēgsi
+      - id: third person singular
+        values:
+          - "**slēdz**"
+          - "**slēdza**"
+          - slēgs
+      - id: first person plural
+        values:
+          - "**slēdzam**"
+          - "**slēdzām**"
+          - slēgsim
+      - id: second person plural
+        values:
+          - "**slēdzat**"
+          - "**slēdzāt**"
+          - "slēgsiet, slēgsit"
+      - id: third person plural
+        values:
+          - "**slēdz**"
+          - "**slēdza**"
+          - slēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **slēdzis**"
+          - esmu slēgusi
+          - "biju **slēdzis**"
+          - biju slēgusi
+          - "būšu **slēdzis**"
+          - būšu slēgusi
+      - id: second person singular
+        values:
+          - "esi **slēdzis**"
+          - esi slēgusi
+          - "biji **slēdzis**"
+          - biji slēgusi
+          - "būsi **slēdzis**"
+          - būsi slēgusi
+      - id: third person singular
+        values:
+          - "ir **slēdzis**"
+          - ir slēgusi
+          - "bija **slēdzis**"
+          - bija slēgusi
+          - "būs **slēdzis**"
+          - būs slēgusi
+      - id: first person plural
+        values:
+          - esam slēguši
+          - esam slēgušas
+          - bijām slēguši
+          - bijām slēgušas
+          - būsim slēguši
+          - būsim slēgušas
+      - id: second person plural
+        values:
+          - esat slēguši
+          - esat slēgušas
+          - bijāt slēguši
+          - bijāt slēgušas
+          - "būsiet slēguši, būsit slēguši"
+          - "būsiet slēgušas, būsit slēgušas"
+      - id: third person plural
+        values:
+          - ir slēguši
+          - ir slēgušas
+          - bija slēguši
+          - bija slēgušas
+          - būs slēguši
+          - būs slēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**slēdz**"
+      - id: first person plural
+        values:
+          - slēgsim
+      - id: second person plural
+        values:
+          - "**slēdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **slēdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**slēdzot**"
+          - slēgšot
+      - id: second person, singular and plural
+        values:
+          - "**slēdzot**"
+          - slēgšot
+      - id: third person, singular and plural
+        values:
+          - "**slēdzot**"
+          - slēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **slēdzis**"
+          - esot slēguši
+          - esot slēgusi
+          - esot slēgušas
+      - id: perfect future
+        values:
+          - "būšot **slēdzis**"
+          - būšot slēguši
+          - būšot slēgusi
+          - būšot slēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - slēgtu
+          - slēgtu
+          - slēgtu
+          - slēgtu
+      - id: past
+        values:
+          - "būtu **slēdzis**"
+          - būtu slēguši
+          - būtu slēgusi
+          - būtu slēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāslēdz**"
+      - id: past
+        values:
+          - "bija **jāslēdz**"
+      - id: future
+        values:
+          - "būs **jāslēdz**"
+      - id: reported
+        values:
+          - "esot **jāslēdz**"
+      - id: conditional
+        values:
+          - "būtu **jāslēdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**slēdzošs**"
+          - "**slēdzoši**"
+          - "**slēdzoša**"
+          - "**slēdzošas**"
+      - id: partly declinable
+        values:
+          - slēgdams
+          - slēgdami
+          - slēgdama
+          - slēgdamas
+      - id: indeclinable -ot
+        values:
+          - "**slēdzot**"
+          - "**slēdzot**"
+          - "**slēdzot**"
+          - "**slēdzot**"
+      - id: indeclinable -am
+        values:
+          - "**slēdzam**"
+          - "**slēdzam**"
+          - "**slēdzam**"
+          - "**slēdzam**"
+      - id: past active
+        values:
+          - "**slēdzis**"
+          - slēguši
+          - slēgusi
+          - slēgušas
+      - id: present passive
+        values:
+          - "**slēdzams**"
+          - "**slēdzami**"
+          - "**slēdzama**"
+          - "**slēdzamas**"
+      - id: past passive
+        values:
+          - slēgts
+          - slēgti
+          - slēgta
+          - slēgtas

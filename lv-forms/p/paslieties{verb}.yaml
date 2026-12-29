@@ -1,0 +1,244 @@
+entry: paslieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paslejos**, paslienos"
+          - "**paslējos**"
+          - pasliešos
+      - id: second person singular
+        values:
+          - "**paslejies**, paslienies"
+          - "**paslējies**"
+          - pasliesies
+      - id: third person singular
+        values:
+          - "**paslejas**, paslienas"
+          - "**paslējās**"
+          - pasliesies
+      - id: first person plural
+        values:
+          - "**paslejamies**, paslienamies"
+          - "**paslējāmies**"
+          - pasliesimies
+      - id: second person plural
+        values:
+          - "**paslejaties**, paslienaties"
+          - "**paslējāties**"
+          - "pasliesieties, pasliesities"
+      - id: third person plural
+        values:
+          - "**paslejas**, paslienas"
+          - "**paslējās**"
+          - pasliesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paslējies**"
+          - "esmu **paslējusies**"
+          - "biju **paslējies**"
+          - "biju **paslējusies**"
+          - "būšu **paslējies**"
+          - "būšu **paslējusies**"
+      - id: second person singular
+        values:
+          - "esi **paslējies**"
+          - "esi **paslējusies**"
+          - "biji **paslējies**"
+          - "biji **paslējusies**"
+          - "būsi **paslējies**"
+          - "būsi **paslējusies**"
+      - id: third person singular
+        values:
+          - "ir **paslējies**"
+          - "ir **paslējusies**"
+          - "bija **paslējies**"
+          - "bija **paslējusies**"
+          - "būs **paslējies**"
+          - "būs **paslējusies**"
+      - id: first person plural
+        values:
+          - "esam **paslējušies**"
+          - "esam **paslējušās**"
+          - "bijām **paslējušies**"
+          - "bijām **paslējušās**"
+          - "būsim **paslējušies**"
+          - "būsim **paslējušās**"
+      - id: second person plural
+        values:
+          - "esat **paslējušies**"
+          - "esat **paslējušās**"
+          - "bijāt **paslējušies**"
+          - "bijāt **paslējušās**"
+          - "būsiet **paslējušies**, būsit **paslējušies**"
+          - "būsiet **paslējušās**, būsit **paslējušās**"
+      - id: third person plural
+        values:
+          - "ir **paslējušies**"
+          - "ir **paslējušās**"
+          - "bija **paslējušies**"
+          - "bija **paslējušās**"
+          - "būs **paslējušies**"
+          - "būs **paslējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paslejies**, paslienies"
+      - id: first person plural
+        values:
+          - "pasliesimies, **paslejamies**, paslienamies"
+      - id: second person plural
+        values:
+          - "**paslejieties**, paslienieties"
+      - id: third person, singular and plural
+        values:
+          - "lai **paslejas**, lai paslienas"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paslejoties**, paslienoties"
+          - pasliešoties
+      - id: second person, singular and plural
+        values:
+          - "**paslejoties**, paslienoties"
+          - pasliešoties
+      - id: third person, singular and plural
+        values:
+          - "**paslejoties**, paslienoties"
+          - pasliešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paslējies**"
+          - "esot **paslējušies**"
+          - "esot **paslējusies**"
+          - "esot **paslējušās**"
+      - id: perfect future
+        values:
+          - "būšot **paslējies**"
+          - "būšot **paslējušies**"
+          - "būšot **paslējusies**"
+          - "būšot **paslējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paslietos
+          - paslietos
+          - paslietos
+          - paslietos
+      - id: past
+        values:
+          - "būtu **paslējies**"
+          - "būtu **paslējušies**"
+          - "būtu **paslējusies**"
+          - "būtu **paslējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaslejas**, jāpaslienas"
+      - id: past
+        values:
+          - "bija **jāpaslejas**, bija jāpaslienas"
+      - id: future
+        values:
+          - "būs **jāpaslejas**, būs jāpaslienas"
+      - id: reported
+        values:
+          - "esot **jāpaslejas**, esot jāpaslienas"
+      - id: conditional
+        values:
+          - "būtu **jāpaslejas**, būtu jāpaslienas"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paslejošies**"
+          - "**paslejošies**"
+          - "**paslejošās**"
+          - "**paslejošās**"
+      - id: partly declinable
+        values:
+          - pasliedamies
+          - pasliedamies
+          - pasliedamās
+          - pasliedamās
+      - id: indeclinable -ot
+        values:
+          - "**paslejoties**, paslienoties"
+          - "**paslejoties**, paslienoties"
+          - "**paslejoties**, paslienoties"
+          - "**paslejoties**, paslienoties"
+      - id: indeclinable -am
+        values:
+          - "**paslejamies**, paslienamies"
+          - "**paslejamies**, paslienamies"
+          - "**paslejamies**, paslienamies"
+          - "**paslejamies**, paslienamies"
+      - id: past active
+        values:
+          - "**paslējies**"
+          - "**paslējušies**"
+          - "**paslējusies**"
+          - "**paslējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

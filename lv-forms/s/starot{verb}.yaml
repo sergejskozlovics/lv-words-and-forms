@@ -1,0 +1,244 @@
+entry: starot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - staroju
+          - staroju
+          - starošu
+      - id: second person singular
+        values:
+          - staro
+          - staroji
+          - starosi
+      - id: third person singular
+        values:
+          - staro
+          - staroja
+          - staros
+      - id: first person plural
+        values:
+          - starojam
+          - starojām
+          - starosim
+      - id: second person plural
+        values:
+          - starojat
+          - starojāt
+          - "starosiet, starosit"
+      - id: third person plural
+        values:
+          - staro
+          - staroja
+          - staros
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu starojis
+          - esmu starojusi
+          - biju starojis
+          - biju starojusi
+          - būšu starojis
+          - būšu starojusi
+      - id: second person singular
+        values:
+          - esi starojis
+          - esi starojusi
+          - biji starojis
+          - biji starojusi
+          - būsi starojis
+          - būsi starojusi
+      - id: third person singular
+        values:
+          - ir starojis
+          - ir starojusi
+          - bija starojis
+          - bija starojusi
+          - būs starojis
+          - būs starojusi
+      - id: first person plural
+        values:
+          - esam starojuši
+          - esam starojušas
+          - bijām starojuši
+          - bijām starojušas
+          - būsim starojuši
+          - būsim starojušas
+      - id: second person plural
+        values:
+          - esat starojuši
+          - esat starojušas
+          - bijāt starojuši
+          - bijāt starojušas
+          - "būsiet starojuši, būsit starojuši"
+          - "būsiet starojušas, būsit starojušas"
+      - id: third person plural
+        values:
+          - ir starojuši
+          - ir starojušas
+          - bija starojuši
+          - bija starojušas
+          - būs starojuši
+          - būs starojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - staro
+      - id: first person plural
+        values:
+          - starosim
+      - id: second person plural
+        values:
+          - starojiet
+      - id: third person, singular and plural
+        values:
+          - lai staro
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - starojot
+          - starošot
+      - id: second person, singular and plural
+        values:
+          - starojot
+          - starošot
+      - id: third person, singular and plural
+        values:
+          - starojot
+          - starošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot starojis
+          - esot starojuši
+          - esot starojusi
+          - esot starojušas
+      - id: perfect future
+        values:
+          - būšot starojis
+          - būšot starojuši
+          - būšot starojusi
+          - būšot starojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - starotu
+          - starotu
+          - starotu
+          - starotu
+      - id: past
+        values:
+          - būtu starojis
+          - būtu starojuši
+          - būtu starojusi
+          - būtu starojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāstaro
+      - id: past
+        values:
+          - bija jāstaro
+      - id: future
+        values:
+          - būs jāstaro
+      - id: reported
+        values:
+          - esot jāstaro
+      - id: conditional
+        values:
+          - būtu jāstaro
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - starojošs
+          - starojoši
+          - starojoša
+          - starojošas
+      - id: partly declinable
+        values:
+          - starodams
+          - starodami
+          - starodama
+          - starodamas
+      - id: indeclinable -ot
+        values:
+          - starojot
+          - starojot
+          - starojot
+          - starojot
+      - id: indeclinable -am
+        values:
+          - starojam
+          - starojam
+          - starojam
+          - starojam
+      - id: past active
+        values:
+          - starojis
+          - starojuši
+          - starojusi
+          - starojušas
+      - id: present passive
+        values:
+          - starojams
+          - starojami
+          - starojama
+          - starojamas
+      - id: past passive
+        values:
+          - starots
+          - staroti
+          - starota
+          - starotas

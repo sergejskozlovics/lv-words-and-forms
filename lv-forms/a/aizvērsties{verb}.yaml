@@ -1,0 +1,244 @@
+entry: aizvērsties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizvēršos**"
+          - aizvērsos
+          - aizvērsīšos
+      - id: second person singular
+        values:
+          - aizvērsies
+          - aizvērsies
+          - aizvērsīsies
+      - id: third person singular
+        values:
+          - "**aizvēršas**"
+          - aizvērsās
+          - aizvērsīsies
+      - id: first person plural
+        values:
+          - "**aizvēršamies**"
+          - aizvērsāmies
+          - aizvērsīsimies
+      - id: second person plural
+        values:
+          - "**aizvēršaties**"
+          - aizvērsāties
+          - "aizvērsīsieties, aizvērsīsities"
+      - id: third person plural
+        values:
+          - "**aizvēršas**"
+          - aizvērsās
+          - aizvērsīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu aizvērsies
+          - esmu aizvērsusies
+          - biju aizvērsies
+          - biju aizvērsusies
+          - būšu aizvērsies
+          - būšu aizvērsusies
+      - id: second person singular
+        values:
+          - esi aizvērsies
+          - esi aizvērsusies
+          - biji aizvērsies
+          - biji aizvērsusies
+          - būsi aizvērsies
+          - būsi aizvērsusies
+      - id: third person singular
+        values:
+          - ir aizvērsies
+          - ir aizvērsusies
+          - bija aizvērsies
+          - bija aizvērsusies
+          - būs aizvērsies
+          - būs aizvērsusies
+      - id: first person plural
+        values:
+          - esam aizvērsušies
+          - esam aizvērsušās
+          - bijām aizvērsušies
+          - bijām aizvērsušās
+          - būsim aizvērsušies
+          - būsim aizvērsušās
+      - id: second person plural
+        values:
+          - esat aizvērsušies
+          - esat aizvērsušās
+          - bijāt aizvērsušies
+          - bijāt aizvērsušās
+          - "būsiet aizvērsušies, būsit aizvērsušies"
+          - "būsiet aizvērsušās, būsit aizvērsušās"
+      - id: third person plural
+        values:
+          - ir aizvērsušies
+          - ir aizvērsušās
+          - bija aizvērsušies
+          - bija aizvērsušās
+          - būs aizvērsušies
+          - būs aizvērsušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - aizvērsies
+      - id: first person plural
+        values:
+          - "aizvērsīsimies, **aizvēršamies**"
+      - id: second person plural
+        values:
+          - aizvērsieties
+      - id: third person, singular and plural
+        values:
+          - "lai **aizvēršas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizvēršoties**"
+          - aizvērsīšoties
+      - id: second person, singular and plural
+        values:
+          - "**aizvēršoties**"
+          - aizvērsīšoties
+      - id: third person, singular and plural
+        values:
+          - "**aizvēršoties**"
+          - aizvērsīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot aizvērsies
+          - esot aizvērsušies
+          - esot aizvērsusies
+          - esot aizvērsušās
+      - id: perfect future
+        values:
+          - būšot aizvērsies
+          - būšot aizvērsušies
+          - būšot aizvērsusies
+          - būšot aizvērsušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizvērstos
+          - aizvērstos
+          - aizvērstos
+          - aizvērstos
+      - id: past
+        values:
+          - būtu aizvērsies
+          - būtu aizvērsušies
+          - būtu aizvērsusies
+          - būtu aizvērsušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizvēršas**"
+      - id: past
+        values:
+          - "bija **jāaizvēršas**"
+      - id: future
+        values:
+          - "būs **jāaizvēršas**"
+      - id: reported
+        values:
+          - "esot **jāaizvēršas**"
+      - id: conditional
+        values:
+          - "būtu **jāaizvēršas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizvēršošies**"
+          - "**aizvēršošies**"
+          - "**aizvēršošās**"
+          - "**aizvēršošās**"
+      - id: partly declinable
+        values:
+          - "**aizvērzdamies**"
+          - "**aizvērzdamies**"
+          - "**aizvērzdamās**"
+          - "**aizvērzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**aizvēršoties**"
+          - "**aizvēršoties**"
+          - "**aizvēršoties**"
+          - "**aizvēršoties**"
+      - id: indeclinable -am
+        values:
+          - "**aizvēršamies**"
+          - "**aizvēršamies**"
+          - "**aizvēršamies**"
+          - "**aizvēršamies**"
+      - id: past active
+        values:
+          - aizvērsies
+          - aizvērsušies
+          - aizvērsusies
+          - aizvērsušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: vīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vīstu
+          - "**vītu**"
+          - "**vītīšu**"
+      - id: second person singular
+        values:
+          - vīsti
+          - "**vīti**"
+          - "**vītīsi**"
+      - id: third person singular
+        values:
+          - vīst
+          - "**vīta**"
+          - "**vītīs**"
+      - id: first person plural
+        values:
+          - vīstam
+          - "**vītām**"
+          - "**vītīsim**"
+      - id: second person plural
+        values:
+          - vīstat
+          - "**vītāt**"
+          - "**vītīsiet**, **vītīsit**"
+      - id: third person plural
+        values:
+          - vīst
+          - "**vīta**"
+          - "**vītīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vītis**"
+          - "esmu **vītusi**"
+          - "biju **vītis**"
+          - "biju **vītusi**"
+          - "būšu **vītis**"
+          - "būšu **vītusi**"
+      - id: second person singular
+        values:
+          - "esi **vītis**"
+          - "esi **vītusi**"
+          - "biji **vītis**"
+          - "biji **vītusi**"
+          - "būsi **vītis**"
+          - "būsi **vītusi**"
+      - id: third person singular
+        values:
+          - "ir **vītis**"
+          - "ir **vītusi**"
+          - "bija **vītis**"
+          - "bija **vītusi**"
+          - "būs **vītis**"
+          - "būs **vītusi**"
+      - id: first person plural
+        values:
+          - "esam **vītuši**"
+          - "esam **vītušas**"
+          - "bijām **vītuši**"
+          - "bijām **vītušas**"
+          - "būsim **vītuši**"
+          - "būsim **vītušas**"
+      - id: second person plural
+        values:
+          - "esat **vītuši**"
+          - "esat **vītušas**"
+          - "bijāt **vītuši**"
+          - "bijāt **vītušas**"
+          - "būsiet **vītuši**, būsit **vītuši**"
+          - "būsiet **vītušas**, būsit **vītušas**"
+      - id: third person plural
+        values:
+          - "ir **vītuši**"
+          - "ir **vītušas**"
+          - "bija **vītuši**"
+          - "bija **vītušas**"
+          - "būs **vītuši**"
+          - "būs **vītušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vīsti
+      - id: first person plural
+        values:
+          - "**vītīsim**"
+      - id: second person plural
+        values:
+          - vīstiet
+      - id: third person, singular and plural
+        values:
+          - lai vīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vīstot
+          - "**vītīšot**"
+      - id: second person, singular and plural
+        values:
+          - vīstot
+          - "**vītīšot**"
+      - id: third person, singular and plural
+        values:
+          - vīstot
+          - "**vītīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vītis**"
+          - "esot **vītuši**"
+          - "esot **vītusi**"
+          - "esot **vītušas**"
+      - id: perfect future
+        values:
+          - "būšot **vītis**"
+          - "būšot **vītuši**"
+          - "būšot **vītusi**"
+          - "būšot **vītušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vīstu
+          - vīstu
+          - vīstu
+          - vīstu
+      - id: past
+        values:
+          - "būtu **vītis**"
+          - "būtu **vītuši**"
+          - "būtu **vītusi**"
+          - "būtu **vītušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāvīst
+      - id: past
+        values:
+          - bija jāvīst
+      - id: future
+        values:
+          - būs jāvīst
+      - id: reported
+        values:
+          - esot jāvīst
+      - id: conditional
+        values:
+          - būtu jāvīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vīstošs
+          - vīstoši
+          - vīstoša
+          - vīstošas
+      - id: partly declinable
+        values:
+          - "**vīzdams**"
+          - "**vīzdami**"
+          - "**vīzdama**"
+          - "**vīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - vīstot
+          - vīstot
+          - vīstot
+          - vīstot
+      - id: indeclinable -am
+        values:
+          - vīstam
+          - vīstam
+          - vīstam
+          - vīstam
+      - id: past active
+        values:
+          - "**vītis**"
+          - "**vītuši**"
+          - "**vītusi**"
+          - "**vītušas**"
+      - id: present passive
+        values:
+          - vīstams
+          - vīstami
+          - vīstama
+          - vīstamas
+      - id: past passive
+        values:
+          - vīsts
+          - vīsti
+          - vīsta
+          - vīstas

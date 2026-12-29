@@ -1,0 +1,244 @@
+entry: diet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**deju**"
+          - "**deju**"
+          - diešu
+      - id: second person singular
+        values:
+          - "**dej**"
+          - "**deji**"
+          - diesi
+      - id: third person singular
+        values:
+          - "**dej**"
+          - "**deja**"
+          - dies
+      - id: first person plural
+        values:
+          - "**dejam**"
+          - "**dejām**"
+          - diesim
+      - id: second person plural
+        values:
+          - "**dejat**"
+          - "**dejāt**"
+          - "diesiet, diesit"
+      - id: third person plural
+        values:
+          - "**dej**"
+          - "**deja**"
+          - dies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **dejis**"
+          - "esmu **dejusi**"
+          - "biju **dejis**"
+          - "biju **dejusi**"
+          - "būšu **dejis**"
+          - "būšu **dejusi**"
+      - id: second person singular
+        values:
+          - "esi **dejis**"
+          - "esi **dejusi**"
+          - "biji **dejis**"
+          - "biji **dejusi**"
+          - "būsi **dejis**"
+          - "būsi **dejusi**"
+      - id: third person singular
+        values:
+          - "ir **dejis**"
+          - "ir **dejusi**"
+          - "bija **dejis**"
+          - "bija **dejusi**"
+          - "būs **dejis**"
+          - "būs **dejusi**"
+      - id: first person plural
+        values:
+          - "esam **dejuši**"
+          - "esam **dejušas**"
+          - "bijām **dejuši**"
+          - "bijām **dejušas**"
+          - "būsim **dejuši**"
+          - "būsim **dejušas**"
+      - id: second person plural
+        values:
+          - "esat **dejuši**"
+          - "esat **dejušas**"
+          - "bijāt **dejuši**"
+          - "bijāt **dejušas**"
+          - "būsiet **dejuši**, būsit **dejuši**"
+          - "būsiet **dejušas**, būsit **dejušas**"
+      - id: third person plural
+        values:
+          - "ir **dejuši**"
+          - "ir **dejušas**"
+          - "bija **dejuši**"
+          - "bija **dejušas**"
+          - "būs **dejuši**"
+          - "būs **dejušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**dej**"
+      - id: first person plural
+        values:
+          - diesim
+      - id: second person plural
+        values:
+          - "**dejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **dej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**dejot**"
+          - diešot
+      - id: second person, singular and plural
+        values:
+          - "**dejot**"
+          - diešot
+      - id: third person, singular and plural
+        values:
+          - "**dejot**"
+          - diešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **dejis**"
+          - "esot **dejuši**"
+          - "esot **dejusi**"
+          - "esot **dejušas**"
+      - id: perfect future
+        values:
+          - "būšot **dejis**"
+          - "būšot **dejuši**"
+          - "būšot **dejusi**"
+          - "būšot **dejušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dietu
+          - dietu
+          - dietu
+          - dietu
+      - id: past
+        values:
+          - "būtu **dejis**"
+          - "būtu **dejuši**"
+          - "būtu **dejusi**"
+          - "būtu **dejušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jādej**"
+      - id: past
+        values:
+          - "bija **jādej**"
+      - id: future
+        values:
+          - "būs **jādej**"
+      - id: reported
+        values:
+          - "esot **jādej**"
+      - id: conditional
+        values:
+          - "būtu **jādej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**dejošs**"
+          - "**dejoši**"
+          - "**dejoša**"
+          - "**dejošas**"
+      - id: partly declinable
+        values:
+          - diedams
+          - diedami
+          - diedama
+          - diedamas
+      - id: indeclinable -ot
+        values:
+          - "**dejot**"
+          - "**dejot**"
+          - "**dejot**"
+          - "**dejot**"
+      - id: indeclinable -am
+        values:
+          - "**dejam**"
+          - "**dejam**"
+          - "**dejam**"
+          - "**dejam**"
+      - id: past active
+        values:
+          - "**dejis**"
+          - "**dejuši**"
+          - "**dejusi**"
+          - "**dejušas**"
+      - id: present passive
+        values:
+          - "**dejams**"
+          - "**dejami**"
+          - "**dejama**"
+          - "**dejamas**"
+      - id: past passive
+        values:
+          - diets
+          - dieti
+          - dieta
+          - dietas

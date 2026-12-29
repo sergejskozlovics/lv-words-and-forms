@@ -1,0 +1,244 @@
+entry: sarieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sarejos**"
+          - "**sarējos**"
+          - sariešos
+      - id: second person singular
+        values:
+          - "**sarejies**"
+          - "**sarējies**"
+          - sariesies
+      - id: third person singular
+        values:
+          - "**sarejas**"
+          - "**sarējās**"
+          - sariesies
+      - id: first person plural
+        values:
+          - "**sarejamies**"
+          - "**sarējāmies**"
+          - sariesimies
+      - id: second person plural
+        values:
+          - "**sarejaties**"
+          - "**sarējāties**"
+          - "sariesieties, sariesities"
+      - id: third person plural
+        values:
+          - "**sarejas**"
+          - "**sarējās**"
+          - sariesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sarējies**"
+          - "esmu **sarējusies**"
+          - "biju **sarējies**"
+          - "biju **sarējusies**"
+          - "būšu **sarējies**"
+          - "būšu **sarējusies**"
+      - id: second person singular
+        values:
+          - "esi **sarējies**"
+          - "esi **sarējusies**"
+          - "biji **sarējies**"
+          - "biji **sarējusies**"
+          - "būsi **sarējies**"
+          - "būsi **sarējusies**"
+      - id: third person singular
+        values:
+          - "ir **sarējies**"
+          - "ir **sarējusies**"
+          - "bija **sarējies**"
+          - "bija **sarējusies**"
+          - "būs **sarējies**"
+          - "būs **sarējusies**"
+      - id: first person plural
+        values:
+          - "esam **sarējušies**"
+          - "esam **sarējušās**"
+          - "bijām **sarējušies**"
+          - "bijām **sarējušās**"
+          - "būsim **sarējušies**"
+          - "būsim **sarējušās**"
+      - id: second person plural
+        values:
+          - "esat **sarējušies**"
+          - "esat **sarējušās**"
+          - "bijāt **sarējušies**"
+          - "bijāt **sarējušās**"
+          - "būsiet **sarējušies**, būsit **sarējušies**"
+          - "būsiet **sarējušās**, būsit **sarējušās**"
+      - id: third person plural
+        values:
+          - "ir **sarējušies**"
+          - "ir **sarējušās**"
+          - "bija **sarējušies**"
+          - "bija **sarējušās**"
+          - "būs **sarējušies**"
+          - "būs **sarējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sarejies**"
+      - id: first person plural
+        values:
+          - sariesimies
+      - id: second person plural
+        values:
+          - "**sarejieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sarejas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sarejoties**"
+          - sariešoties
+      - id: second person, singular and plural
+        values:
+          - "**sarejoties**"
+          - sariešoties
+      - id: third person, singular and plural
+        values:
+          - "**sarejoties**"
+          - sariešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sarējies**"
+          - "esot **sarējušies**"
+          - "esot **sarējusies**"
+          - "esot **sarējušās**"
+      - id: perfect future
+        values:
+          - "būšot **sarējies**"
+          - "būšot **sarējušies**"
+          - "būšot **sarējusies**"
+          - "būšot **sarējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sarietos
+          - sarietos
+          - sarietos
+          - sarietos
+      - id: past
+        values:
+          - "būtu **sarējies**"
+          - "būtu **sarējušies**"
+          - "būtu **sarējusies**"
+          - "būtu **sarējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsarejas**"
+      - id: past
+        values:
+          - "bija **jāsarejas**"
+      - id: future
+        values:
+          - "būs **jāsarejas**"
+      - id: reported
+        values:
+          - "esot **jāsarejas**"
+      - id: conditional
+        values:
+          - "būtu **jāsarejas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sarejošies**"
+          - "**sarejošies**"
+          - "**sarejošās**"
+          - "**sarejošās**"
+      - id: partly declinable
+        values:
+          - sariedamies
+          - sariedamies
+          - sariedamās
+          - sariedamās
+      - id: indeclinable -ot
+        values:
+          - "**sarejoties**"
+          - "**sarejoties**"
+          - "**sarejoties**"
+          - "**sarejoties**"
+      - id: indeclinable -am
+        values:
+          - "**sarejamies**"
+          - "**sarejamies**"
+          - "**sarejamies**"
+          - "**sarejamies**"
+      - id: past active
+        values:
+          - "**sarējies**"
+          - "**sarējušies**"
+          - "**sarējusies**"
+          - "**sarējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

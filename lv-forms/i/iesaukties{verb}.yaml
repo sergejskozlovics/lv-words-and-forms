@@ -1,0 +1,244 @@
+entry: iesaukties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iesaucos**"
+          - "**iesaucos**"
+          - iesaukšos
+      - id: second person singular
+        values:
+          - "**iesaucies**"
+          - "**iesaucies**"
+          - iesauksies
+      - id: third person singular
+        values:
+          - "**iesaucas**"
+          - "**iesaucās**"
+          - iesauksies
+      - id: first person plural
+        values:
+          - "**iesaucamies**"
+          - "**iesaucāmies**"
+          - iesauksimies
+      - id: second person plural
+        values:
+          - "**iesaucaties**"
+          - "**iesaucāties**"
+          - "iesauksieties, iesauksities"
+      - id: third person plural
+        values:
+          - "**iesaucas**"
+          - "**iesaucās**"
+          - iesauksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iesaucies**"
+          - esmu iesaukusies
+          - "biju **iesaucies**"
+          - biju iesaukusies
+          - "būšu **iesaucies**"
+          - būšu iesaukusies
+      - id: second person singular
+        values:
+          - "esi **iesaucies**"
+          - esi iesaukusies
+          - "biji **iesaucies**"
+          - biji iesaukusies
+          - "būsi **iesaucies**"
+          - būsi iesaukusies
+      - id: third person singular
+        values:
+          - "ir **iesaucies**"
+          - ir iesaukusies
+          - "bija **iesaucies**"
+          - bija iesaukusies
+          - "būs **iesaucies**"
+          - būs iesaukusies
+      - id: first person plural
+        values:
+          - esam iesaukušies
+          - esam iesaukušās
+          - bijām iesaukušies
+          - bijām iesaukušās
+          - būsim iesaukušies
+          - būsim iesaukušās
+      - id: second person plural
+        values:
+          - esat iesaukušies
+          - esat iesaukušās
+          - bijāt iesaukušies
+          - bijāt iesaukušās
+          - "būsiet iesaukušies, būsit iesaukušies"
+          - "būsiet iesaukušās, būsit iesaukušās"
+      - id: third person plural
+        values:
+          - ir iesaukušies
+          - ir iesaukušās
+          - bija iesaukušies
+          - bija iesaukušās
+          - būs iesaukušies
+          - būs iesaukušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iesaucies**"
+      - id: first person plural
+        values:
+          - iesauksimies
+      - id: second person plural
+        values:
+          - "**iesaucieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iesaucas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iesaucoties**"
+          - iesaukšoties
+      - id: second person, singular and plural
+        values:
+          - "**iesaucoties**"
+          - iesaukšoties
+      - id: third person, singular and plural
+        values:
+          - "**iesaucoties**"
+          - iesaukšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iesaucies**"
+          - esot iesaukušies
+          - esot iesaukusies
+          - esot iesaukušās
+      - id: perfect future
+        values:
+          - "būšot **iesaucies**"
+          - būšot iesaukušies
+          - būšot iesaukusies
+          - būšot iesaukušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iesauktos
+          - iesauktos
+          - iesauktos
+          - iesauktos
+      - id: past
+        values:
+          - "būtu **iesaucies**"
+          - būtu iesaukušies
+          - būtu iesaukusies
+          - būtu iesaukušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiesaucas**"
+      - id: past
+        values:
+          - "bija **jāiesaucas**"
+      - id: future
+        values:
+          - "būs **jāiesaucas**"
+      - id: reported
+        values:
+          - "esot **jāiesaucas**"
+      - id: conditional
+        values:
+          - "būtu **jāiesaucas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iesaucošies**"
+          - "**iesaucošies**"
+          - "**iesaucošās**"
+          - "**iesaucošās**"
+      - id: partly declinable
+        values:
+          - iesaukdamies
+          - iesaukdamies
+          - iesaukdamās
+          - iesaukdamās
+      - id: indeclinable -ot
+        values:
+          - "**iesaucoties**"
+          - "**iesaucoties**"
+          - "**iesaucoties**"
+          - "**iesaucoties**"
+      - id: indeclinable -am
+        values:
+          - "**iesaucamies**"
+          - "**iesaucamies**"
+          - "**iesaucamies**"
+          - "**iesaucamies**"
+      - id: past active
+        values:
+          - "**iesaucies**"
+          - iesaukušies
+          - iesaukusies
+          - iesaukušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,39 @@
+entry: tests
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - tests
+          - testi
+      - id: genitive
+        values:
+          - testa
+          - testu
+      - id: dative
+        values:
+          - testam
+          - testiem
+      - id: accusative
+        values:
+          - testu
+          - testus
+      - id: instrumental
+        values:
+          - ar testu
+          - ar testiem
+      - id: locative
+        values:
+          - testā
+          - testos
+      - id: vocative
+        values:
+          - "tests, test"
+          - testi

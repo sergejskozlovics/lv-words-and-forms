@@ -1,0 +1,244 @@
+entry: rist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - risu
+          - risu
+          - risīšu
+      - id: second person singular
+        values:
+          - ris
+          - risi
+          - risīsi
+      - id: third person singular
+        values:
+          - ris
+          - risa
+          - risīs
+      - id: first person plural
+        values:
+          - risam
+          - risām
+          - risīsim
+      - id: second person plural
+        values:
+          - risat
+          - risāt
+          - "risīsiet, risīsit"
+      - id: third person plural
+        values:
+          - ris
+          - risa
+          - risīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu risis
+          - esmu risusi
+          - biju risis
+          - biju risusi
+          - būšu risis
+          - būšu risusi
+      - id: second person singular
+        values:
+          - esi risis
+          - esi risusi
+          - biji risis
+          - biji risusi
+          - būsi risis
+          - būsi risusi
+      - id: third person singular
+        values:
+          - ir risis
+          - ir risusi
+          - bija risis
+          - bija risusi
+          - būs risis
+          - būs risusi
+      - id: first person plural
+        values:
+          - esam risuši
+          - esam risušas
+          - bijām risuši
+          - bijām risušas
+          - būsim risuši
+          - būsim risušas
+      - id: second person plural
+        values:
+          - esat risuši
+          - esat risušas
+          - bijāt risuši
+          - bijāt risušas
+          - "būsiet risuši, būsit risuši"
+          - "būsiet risušas, būsit risušas"
+      - id: third person plural
+        values:
+          - ir risuši
+          - ir risušas
+          - bija risuši
+          - bija risušas
+          - būs risuši
+          - būs risušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ris
+      - id: first person plural
+        values:
+          - "risīsim, risam"
+      - id: second person plural
+        values:
+          - risiet
+      - id: third person, singular and plural
+        values:
+          - lai ris
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - risot
+          - risīšot
+      - id: second person, singular and plural
+        values:
+          - risot
+          - risīšot
+      - id: third person, singular and plural
+        values:
+          - risot
+          - risīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot risis
+          - esot risuši
+          - esot risusi
+          - esot risušas
+      - id: perfect future
+        values:
+          - būšot risis
+          - būšot risuši
+          - būšot risusi
+          - būšot risušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ristu
+          - ristu
+          - ristu
+          - ristu
+      - id: past
+        values:
+          - būtu risis
+          - būtu risuši
+          - būtu risusi
+          - būtu risušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāris
+      - id: past
+        values:
+          - bija jāris
+      - id: future
+        values:
+          - būs jāris
+      - id: reported
+        values:
+          - esot jāris
+      - id: conditional
+        values:
+          - būtu jāris
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - risošs
+          - risoši
+          - risoša
+          - risošas
+      - id: partly declinable
+        values:
+          - risdams
+          - risdami
+          - risdama
+          - risdamas
+      - id: indeclinable -ot
+        values:
+          - risot
+          - risot
+          - risot
+          - risot
+      - id: indeclinable -am
+        values:
+          - risam
+          - risam
+          - risam
+          - risam
+      - id: past active
+        values:
+          - risis
+          - risuši
+          - risusi
+          - risušas
+      - id: present passive
+        values:
+          - risams
+          - risami
+          - risama
+          - risamas
+      - id: past passive
+        values:
+          - rists
+          - risti
+          - rista
+          - ristas

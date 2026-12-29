@@ -1,0 +1,245 @@
+entry: viest
+part-of-speech: verb
+conjugation: 1
+variant: viež
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**viežu**"
+          - "**viedu**"
+          - "**viedīšu**"
+      - id: second person singular
+        values:
+          - "**vied**"
+          - "**viedi**"
+          - "**viedīsi**"
+      - id: third person singular
+        values:
+          - "**viež**"
+          - "**vieda**"
+          - "**viedīs**"
+      - id: first person plural
+        values:
+          - "**viežam**"
+          - "**viedām**"
+          - "**viedīsim**"
+      - id: second person plural
+        values:
+          - "**viežat**"
+          - "**viedāt**"
+          - "**viedīsiet**, **viedīsit**"
+      - id: third person plural
+        values:
+          - "**viež**"
+          - "**vieda**"
+          - "**viedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **viedis**"
+          - "esmu **viedusi**"
+          - "biju **viedis**"
+          - "biju **viedusi**"
+          - "būšu **viedis**"
+          - "būšu **viedusi**"
+      - id: second person singular
+        values:
+          - "esi **viedis**"
+          - "esi **viedusi**"
+          - "biji **viedis**"
+          - "biji **viedusi**"
+          - "būsi **viedis**"
+          - "būsi **viedusi**"
+      - id: third person singular
+        values:
+          - "ir **viedis**"
+          - "ir **viedusi**"
+          - "bija **viedis**"
+          - "bija **viedusi**"
+          - "būs **viedis**"
+          - "būs **viedusi**"
+      - id: first person plural
+        values:
+          - "esam **vieduši**"
+          - "esam **viedušas**"
+          - "bijām **vieduši**"
+          - "bijām **viedušas**"
+          - "būsim **vieduši**"
+          - "būsim **viedušas**"
+      - id: second person plural
+        values:
+          - "esat **vieduši**"
+          - "esat **viedušas**"
+          - "bijāt **vieduši**"
+          - "bijāt **viedušas**"
+          - "būsiet **vieduši**, būsit **vieduši**"
+          - "būsiet **viedušas**, būsit **viedušas**"
+      - id: third person plural
+        values:
+          - "ir **vieduši**"
+          - "ir **viedušas**"
+          - "bija **vieduši**"
+          - "bija **viedušas**"
+          - "būs **vieduši**"
+          - "būs **viedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**vied**"
+      - id: first person plural
+        values:
+          - "**viedīsim**, **viežam**"
+      - id: second person plural
+        values:
+          - "**viediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **viež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**viežot**"
+          - "**viedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**viežot**"
+          - "**viedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**viežot**"
+          - "**viedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **viedis**"
+          - "esot **vieduši**"
+          - "esot **viedusi**"
+          - "esot **viedušas**"
+      - id: perfect future
+        values:
+          - "būšot **viedis**"
+          - "būšot **vieduši**"
+          - "būšot **viedusi**"
+          - "būšot **viedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - viestu
+          - viestu
+          - viestu
+          - viestu
+      - id: past
+        values:
+          - "būtu **viedis**"
+          - "būtu **vieduši**"
+          - "būtu **viedusi**"
+          - "būtu **viedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāviež**"
+      - id: past
+        values:
+          - "bija **jāviež**"
+      - id: future
+        values:
+          - "būs **jāviež**"
+      - id: reported
+        values:
+          - "esot **jāviež**"
+      - id: conditional
+        values:
+          - "būtu **jāviež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**viežošs**"
+          - "**viežoši**"
+          - "**viežoša**"
+          - "**viežošas**"
+      - id: partly declinable
+        values:
+          - "**viezdams**"
+          - "**viezdami**"
+          - "**viezdama**"
+          - "**viezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**viežot**"
+          - "**viežot**"
+          - "**viežot**"
+          - "**viežot**"
+      - id: indeclinable -am
+        values:
+          - "**viežam**"
+          - "**viežam**"
+          - "**viežam**"
+          - "**viežam**"
+      - id: past active
+        values:
+          - "**viedis**"
+          - "**vieduši**"
+          - "**viedusi**"
+          - "**viedušas**"
+      - id: present passive
+        values:
+          - "**viežams**"
+          - "**viežami**"
+          - "**viežama**"
+          - "**viežamas**"
+      - id: past passive
+        values:
+          - viests
+          - viesti
+          - viesta
+          - viestas

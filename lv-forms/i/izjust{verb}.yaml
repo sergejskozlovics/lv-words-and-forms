@@ -1,0 +1,244 @@
+entry: izjust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izjūtu**"
+          - "**izjutu**"
+          - "**izjutīšu**"
+      - id: second person singular
+        values:
+          - "**izjūti**"
+          - "**izjuti**"
+          - "**izjutīsi**"
+      - id: third person singular
+        values:
+          - "**izjūt**"
+          - "**izjuta**"
+          - "**izjutīs**"
+      - id: first person plural
+        values:
+          - "**izjūtam**"
+          - "**izjutām**"
+          - "**izjutīsim**"
+      - id: second person plural
+        values:
+          - "**izjūtat**"
+          - "**izjutāt**"
+          - "**izjutīsiet**, **izjutīsit**"
+      - id: third person plural
+        values:
+          - "**izjūt**"
+          - "**izjuta**"
+          - "**izjutīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izjutis**"
+          - "esmu **izjutusi**"
+          - "biju **izjutis**"
+          - "biju **izjutusi**"
+          - "būšu **izjutis**"
+          - "būšu **izjutusi**"
+      - id: second person singular
+        values:
+          - "esi **izjutis**"
+          - "esi **izjutusi**"
+          - "biji **izjutis**"
+          - "biji **izjutusi**"
+          - "būsi **izjutis**"
+          - "būsi **izjutusi**"
+      - id: third person singular
+        values:
+          - "ir **izjutis**"
+          - "ir **izjutusi**"
+          - "bija **izjutis**"
+          - "bija **izjutusi**"
+          - "būs **izjutis**"
+          - "būs **izjutusi**"
+      - id: first person plural
+        values:
+          - "esam **izjutuši**"
+          - "esam **izjutušas**"
+          - "bijām **izjutuši**"
+          - "bijām **izjutušas**"
+          - "būsim **izjutuši**"
+          - "būsim **izjutušas**"
+      - id: second person plural
+        values:
+          - "esat **izjutuši**"
+          - "esat **izjutušas**"
+          - "bijāt **izjutuši**"
+          - "bijāt **izjutušas**"
+          - "būsiet **izjutuši**, būsit **izjutuši**"
+          - "būsiet **izjutušas**, būsit **izjutušas**"
+      - id: third person plural
+        values:
+          - "ir **izjutuši**"
+          - "ir **izjutušas**"
+          - "bija **izjutuši**"
+          - "bija **izjutušas**"
+          - "būs **izjutuši**"
+          - "būs **izjutušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izjūti**"
+      - id: first person plural
+        values:
+          - "**izjutīsim**"
+      - id: second person plural
+        values:
+          - "**izjūtiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izjūt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izjūtot**"
+          - "**izjutīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izjūtot**"
+          - "**izjutīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izjūtot**"
+          - "**izjutīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izjutis**"
+          - "esot **izjutuši**"
+          - "esot **izjutusi**"
+          - "esot **izjutušas**"
+      - id: perfect future
+        values:
+          - "būšot **izjutis**"
+          - "būšot **izjutuši**"
+          - "būšot **izjutusi**"
+          - "būšot **izjutušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izjustu
+          - izjustu
+          - izjustu
+          - izjustu
+      - id: past
+        values:
+          - "būtu **izjutis**"
+          - "būtu **izjutuši**"
+          - "būtu **izjutusi**"
+          - "būtu **izjutušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizjūt**"
+      - id: past
+        values:
+          - "bija **jāizjūt**"
+      - id: future
+        values:
+          - "būs **jāizjūt**"
+      - id: reported
+        values:
+          - "esot **jāizjūt**"
+      - id: conditional
+        values:
+          - "būtu **jāizjūt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izjūtošs**"
+          - "**izjūtoši**"
+          - "**izjūtoša**"
+          - "**izjūtošas**"
+      - id: partly declinable
+        values:
+          - "**izjuzdams**"
+          - "**izjuzdami**"
+          - "**izjuzdama**"
+          - "**izjuzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izjūtot**"
+          - "**izjūtot**"
+          - "**izjūtot**"
+          - "**izjūtot**"
+      - id: indeclinable -am
+        values:
+          - "**izjūtam**"
+          - "**izjūtam**"
+          - "**izjūtam**"
+          - "**izjūtam**"
+      - id: past active
+        values:
+          - "**izjutis**"
+          - "**izjutuši**"
+          - "**izjutusi**"
+          - "**izjutušas**"
+      - id: present passive
+        values:
+          - "**izjūtams**"
+          - "**izjūtami**"
+          - "**izjūtama**"
+          - "**izjūtamas**"
+      - id: past passive
+        values:
+          - izjusts
+          - izjusti
+          - izjusta
+          - izjustas

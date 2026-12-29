@@ -1,0 +1,244 @@
+entry: iesteigties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iesteidzos**"
+          - "**iesteidzos**"
+          - iesteigšos
+      - id: second person singular
+        values:
+          - "**iesteidzies**"
+          - "**iesteidzies**"
+          - iesteigsies
+      - id: third person singular
+        values:
+          - "**iesteidzas**"
+          - "**iesteidzās**"
+          - iesteigsies
+      - id: first person plural
+        values:
+          - "**iesteidzamies**"
+          - "**iesteidzāmies**"
+          - iesteigsimies
+      - id: second person plural
+        values:
+          - "**iesteidzaties**"
+          - "**iesteidzāties**"
+          - "iesteigsieties, iesteigsities"
+      - id: third person plural
+        values:
+          - "**iesteidzas**"
+          - "**iesteidzās**"
+          - iesteigsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iesteidzies**"
+          - esmu iesteigusies
+          - "biju **iesteidzies**"
+          - biju iesteigusies
+          - "būšu **iesteidzies**"
+          - būšu iesteigusies
+      - id: second person singular
+        values:
+          - "esi **iesteidzies**"
+          - esi iesteigusies
+          - "biji **iesteidzies**"
+          - biji iesteigusies
+          - "būsi **iesteidzies**"
+          - būsi iesteigusies
+      - id: third person singular
+        values:
+          - "ir **iesteidzies**"
+          - ir iesteigusies
+          - "bija **iesteidzies**"
+          - bija iesteigusies
+          - "būs **iesteidzies**"
+          - būs iesteigusies
+      - id: first person plural
+        values:
+          - esam iesteigušies
+          - esam iesteigušās
+          - bijām iesteigušies
+          - bijām iesteigušās
+          - būsim iesteigušies
+          - būsim iesteigušās
+      - id: second person plural
+        values:
+          - esat iesteigušies
+          - esat iesteigušās
+          - bijāt iesteigušies
+          - bijāt iesteigušās
+          - "būsiet iesteigušies, būsit iesteigušies"
+          - "būsiet iesteigušās, būsit iesteigušās"
+      - id: third person plural
+        values:
+          - ir iesteigušies
+          - ir iesteigušās
+          - bija iesteigušies
+          - bija iesteigušās
+          - būs iesteigušies
+          - būs iesteigušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iesteidzies**"
+      - id: first person plural
+        values:
+          - "iesteigsimies, **iesteidzamies**"
+      - id: second person plural
+        values:
+          - "**iesteidzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iesteidzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iesteidzoties**"
+          - iesteigšoties
+      - id: second person, singular and plural
+        values:
+          - "**iesteidzoties**"
+          - iesteigšoties
+      - id: third person, singular and plural
+        values:
+          - "**iesteidzoties**"
+          - iesteigšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iesteidzies**"
+          - esot iesteigušies
+          - esot iesteigusies
+          - esot iesteigušās
+      - id: perfect future
+        values:
+          - "būšot **iesteidzies**"
+          - būšot iesteigušies
+          - būšot iesteigusies
+          - būšot iesteigušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iesteigtos
+          - iesteigtos
+          - iesteigtos
+          - iesteigtos
+      - id: past
+        values:
+          - "būtu **iesteidzies**"
+          - būtu iesteigušies
+          - būtu iesteigusies
+          - būtu iesteigušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiesteidzas**"
+      - id: past
+        values:
+          - "bija **jāiesteidzas**"
+      - id: future
+        values:
+          - "būs **jāiesteidzas**"
+      - id: reported
+        values:
+          - "esot **jāiesteidzas**"
+      - id: conditional
+        values:
+          - "būtu **jāiesteidzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iesteidzošies**"
+          - "**iesteidzošies**"
+          - "**iesteidzošās**"
+          - "**iesteidzošās**"
+      - id: partly declinable
+        values:
+          - iesteigdamies
+          - iesteigdamies
+          - iesteigdamās
+          - iesteigdamās
+      - id: indeclinable -ot
+        values:
+          - "**iesteidzoties**"
+          - "**iesteidzoties**"
+          - "**iesteidzoties**"
+          - "**iesteidzoties**"
+      - id: indeclinable -am
+        values:
+          - "**iesteidzamies**"
+          - "**iesteidzamies**"
+          - "**iesteidzamies**"
+          - "**iesteidzamies**"
+      - id: past active
+        values:
+          - "**iesteidzies**"
+          - iesteigušies
+          - iesteigusies
+          - iesteigušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

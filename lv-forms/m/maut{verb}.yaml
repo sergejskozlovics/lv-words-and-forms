@@ -1,0 +1,244 @@
+entry: maut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**mauju**, maunu"
+          - "**māvu**"
+          - maušu
+      - id: second person singular
+        values:
+          - "**mauj**, maun"
+          - "**māvi**"
+          - mausi
+      - id: third person singular
+        values:
+          - "**mauj**, maun"
+          - "**māva**"
+          - maus
+      - id: first person plural
+        values:
+          - "**maujam**, maunam"
+          - "**māvām**"
+          - mausim
+      - id: second person plural
+        values:
+          - "**maujat**, maunat"
+          - "**māvāt**"
+          - "mausiet, mausit"
+      - id: third person plural
+        values:
+          - "**mauj**, maun"
+          - "**māva**"
+          - maus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **māvis**"
+          - "esmu **māvusi**"
+          - "biju **māvis**"
+          - "biju **māvusi**"
+          - "būšu **māvis**"
+          - "būšu **māvusi**"
+      - id: second person singular
+        values:
+          - "esi **māvis**"
+          - "esi **māvusi**"
+          - "biji **māvis**"
+          - "biji **māvusi**"
+          - "būsi **māvis**"
+          - "būsi **māvusi**"
+      - id: third person singular
+        values:
+          - "ir **māvis**"
+          - "ir **māvusi**"
+          - "bija **māvis**"
+          - "bija **māvusi**"
+          - "būs **māvis**"
+          - "būs **māvusi**"
+      - id: first person plural
+        values:
+          - "esam **māvuši**"
+          - "esam **māvušas**"
+          - "bijām **māvuši**"
+          - "bijām **māvušas**"
+          - "būsim **māvuši**"
+          - "būsim **māvušas**"
+      - id: second person plural
+        values:
+          - "esat **māvuši**"
+          - "esat **māvušas**"
+          - "bijāt **māvuši**"
+          - "bijāt **māvušas**"
+          - "būsiet **māvuši**, būsit **māvuši**"
+          - "būsiet **māvušas**, būsit **māvušas**"
+      - id: third person plural
+        values:
+          - "ir **māvuši**"
+          - "ir **māvušas**"
+          - "bija **māvuši**"
+          - "bija **māvušas**"
+          - "būs **māvuši**"
+          - "būs **māvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**mauj**, maun"
+      - id: first person plural
+        values:
+          - mausim
+      - id: second person plural
+        values:
+          - "**maujiet**, mauniet"
+      - id: third person, singular and plural
+        values:
+          - "lai **mauj**, lai maun"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**maujot**, maunot"
+          - maušot
+      - id: second person, singular and plural
+        values:
+          - "**maujot**, maunot"
+          - maušot
+      - id: third person, singular and plural
+        values:
+          - "**maujot**, maunot"
+          - maušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **māvis**"
+          - "esot **māvuši**"
+          - "esot **māvusi**"
+          - "esot **māvušas**"
+      - id: perfect future
+        values:
+          - "būšot **māvis**"
+          - "būšot **māvuši**"
+          - "būšot **māvusi**"
+          - "būšot **māvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mautu
+          - mautu
+          - mautu
+          - mautu
+      - id: past
+        values:
+          - "būtu **māvis**"
+          - "būtu **māvuši**"
+          - "būtu **māvusi**"
+          - "būtu **māvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmauj**, jāmaun"
+      - id: past
+        values:
+          - "bija **jāmauj**, bija jāmaun"
+      - id: future
+        values:
+          - "būs **jāmauj**, būs jāmaun"
+      - id: reported
+        values:
+          - "esot **jāmauj**, esot jāmaun"
+      - id: conditional
+        values:
+          - "būtu **jāmauj**, būtu jāmaun"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**maujošs**, maunošs"
+          - "**maujoši**, maunoši"
+          - "**maujoša**, maunoša"
+          - "**maujošas**, maunošas"
+      - id: partly declinable
+        values:
+          - maudams
+          - maudami
+          - maudama
+          - maudamas
+      - id: indeclinable -ot
+        values:
+          - "**maujot**, maunot"
+          - "**maujot**, maunot"
+          - "**maujot**, maunot"
+          - "**maujot**, maunot"
+      - id: indeclinable -am
+        values:
+          - "**maujam**, maunam"
+          - "**maujam**, maunam"
+          - "**maujam**, maunam"
+          - "**maujam**, maunam"
+      - id: past active
+        values:
+          - "**māvis**"
+          - "**māvuši**"
+          - "**māvusi**"
+          - "**māvušas**"
+      - id: present passive
+        values:
+          - "**maujams**, maunams"
+          - "**maujami**, maunami"
+          - "**maujama**, maunama"
+          - "**maujamas**, maunamas"
+      - id: past passive
+        values:
+          - mauts
+          - mauti
+          - mauta
+          - mautas

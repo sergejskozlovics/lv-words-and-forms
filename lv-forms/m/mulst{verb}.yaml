@@ -1,0 +1,244 @@
+entry: mulst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mulstu
+          - mulsu
+          - mulsīšu
+      - id: second person singular
+        values:
+          - mulsti
+          - mulsi
+          - mulsīsi
+      - id: third person singular
+        values:
+          - mulst
+          - mulsa
+          - mulsīs
+      - id: first person plural
+        values:
+          - mulstam
+          - mulsām
+          - mulsīsim
+      - id: second person plural
+        values:
+          - mulstat
+          - mulsāt
+          - "mulsīsiet, mulsīsit"
+      - id: third person plural
+        values:
+          - mulst
+          - mulsa
+          - mulsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu mulsis
+          - esmu mulsusi
+          - biju mulsis
+          - biju mulsusi
+          - būšu mulsis
+          - būšu mulsusi
+      - id: second person singular
+        values:
+          - esi mulsis
+          - esi mulsusi
+          - biji mulsis
+          - biji mulsusi
+          - būsi mulsis
+          - būsi mulsusi
+      - id: third person singular
+        values:
+          - ir mulsis
+          - ir mulsusi
+          - bija mulsis
+          - bija mulsusi
+          - būs mulsis
+          - būs mulsusi
+      - id: first person plural
+        values:
+          - esam mulsuši
+          - esam mulsušas
+          - bijām mulsuši
+          - bijām mulsušas
+          - būsim mulsuši
+          - būsim mulsušas
+      - id: second person plural
+        values:
+          - esat mulsuši
+          - esat mulsušas
+          - bijāt mulsuši
+          - bijāt mulsušas
+          - "būsiet mulsuši, būsit mulsuši"
+          - "būsiet mulsušas, būsit mulsušas"
+      - id: third person plural
+        values:
+          - ir mulsuši
+          - ir mulsušas
+          - bija mulsuši
+          - bija mulsušas
+          - būs mulsuši
+          - būs mulsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mulsti
+      - id: first person plural
+        values:
+          - mulsīsim
+      - id: second person plural
+        values:
+          - mulstiet
+      - id: third person, singular and plural
+        values:
+          - lai mulst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - mulstot
+          - mulsīšot
+      - id: second person, singular and plural
+        values:
+          - mulstot
+          - mulsīšot
+      - id: third person, singular and plural
+        values:
+          - mulstot
+          - mulsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot mulsis
+          - esot mulsuši
+          - esot mulsusi
+          - esot mulsušas
+      - id: perfect future
+        values:
+          - būšot mulsis
+          - būšot mulsuši
+          - būšot mulsusi
+          - būšot mulsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mulstu
+          - mulstu
+          - mulstu
+          - mulstu
+      - id: past
+        values:
+          - būtu mulsis
+          - būtu mulsuši
+          - būtu mulsusi
+          - būtu mulsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmulst
+      - id: past
+        values:
+          - bija jāmulst
+      - id: future
+        values:
+          - būs jāmulst
+      - id: reported
+        values:
+          - esot jāmulst
+      - id: conditional
+        values:
+          - būtu jāmulst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mulstošs
+          - mulstoši
+          - mulstoša
+          - mulstošas
+      - id: partly declinable
+        values:
+          - mulsdams
+          - mulsdami
+          - mulsdama
+          - mulsdamas
+      - id: indeclinable -ot
+        values:
+          - mulstot
+          - mulstot
+          - mulstot
+          - mulstot
+      - id: indeclinable -am
+        values:
+          - mulstam
+          - mulstam
+          - mulstam
+          - mulstam
+      - id: past active
+        values:
+          - mulsis
+          - mulsuši
+          - mulsusi
+          - mulsušas
+      - id: present passive
+        values:
+          - mulstams
+          - mulstami
+          - mulstama
+          - mulstamas
+      - id: past passive
+        values:
+          - mulsts
+          - mulsti
+          - mulsta
+          - mulstas

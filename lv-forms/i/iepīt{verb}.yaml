@@ -1,0 +1,244 @@
+entry: iepīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iepinu**"
+          - "**iepinu**"
+          - iepīšu
+      - id: second person singular
+        values:
+          - "**iepin**"
+          - "**iepini**"
+          - iepīsi
+      - id: third person singular
+        values:
+          - "**iepin**"
+          - "**iepina**"
+          - iepīs
+      - id: first person plural
+        values:
+          - "**iepinam**"
+          - "**iepinām**"
+          - iepīsim
+      - id: second person plural
+        values:
+          - "**iepinat**"
+          - "**iepināt**"
+          - "iepīsiet, iepīsit"
+      - id: third person plural
+        values:
+          - "**iepin**"
+          - "**iepina**"
+          - iepīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iepinis**"
+          - "esmu **iepinusi**"
+          - "biju **iepinis**"
+          - "biju **iepinusi**"
+          - "būšu **iepinis**"
+          - "būšu **iepinusi**"
+      - id: second person singular
+        values:
+          - "esi **iepinis**"
+          - "esi **iepinusi**"
+          - "biji **iepinis**"
+          - "biji **iepinusi**"
+          - "būsi **iepinis**"
+          - "būsi **iepinusi**"
+      - id: third person singular
+        values:
+          - "ir **iepinis**"
+          - "ir **iepinusi**"
+          - "bija **iepinis**"
+          - "bija **iepinusi**"
+          - "būs **iepinis**"
+          - "būs **iepinusi**"
+      - id: first person plural
+        values:
+          - "esam **iepinuši**"
+          - "esam **iepinušas**"
+          - "bijām **iepinuši**"
+          - "bijām **iepinušas**"
+          - "būsim **iepinuši**"
+          - "būsim **iepinušas**"
+      - id: second person plural
+        values:
+          - "esat **iepinuši**"
+          - "esat **iepinušas**"
+          - "bijāt **iepinuši**"
+          - "bijāt **iepinušas**"
+          - "būsiet **iepinuši**, būsit **iepinuši**"
+          - "būsiet **iepinušas**, būsit **iepinušas**"
+      - id: third person plural
+        values:
+          - "ir **iepinuši**"
+          - "ir **iepinušas**"
+          - "bija **iepinuši**"
+          - "bija **iepinušas**"
+          - "būs **iepinuši**"
+          - "būs **iepinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iepin**"
+      - id: first person plural
+        values:
+          - iepīsim
+      - id: second person plural
+        values:
+          - "**iepiniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iepin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iepinot**"
+          - iepīšot
+      - id: second person, singular and plural
+        values:
+          - "**iepinot**"
+          - iepīšot
+      - id: third person, singular and plural
+        values:
+          - "**iepinot**"
+          - iepīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iepinis**"
+          - "esot **iepinuši**"
+          - "esot **iepinusi**"
+          - "esot **iepinušas**"
+      - id: perfect future
+        values:
+          - "būšot **iepinis**"
+          - "būšot **iepinuši**"
+          - "būšot **iepinusi**"
+          - "būšot **iepinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iepītu
+          - iepītu
+          - iepītu
+          - iepītu
+      - id: past
+        values:
+          - "būtu **iepinis**"
+          - "būtu **iepinuši**"
+          - "būtu **iepinusi**"
+          - "būtu **iepinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiepin**"
+      - id: past
+        values:
+          - "bija **jāiepin**"
+      - id: future
+        values:
+          - "būs **jāiepin**"
+      - id: reported
+        values:
+          - "esot **jāiepin**"
+      - id: conditional
+        values:
+          - "būtu **jāiepin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iepinošs**"
+          - "**iepinoši**"
+          - "**iepinoša**"
+          - "**iepinošas**"
+      - id: partly declinable
+        values:
+          - iepīdams
+          - iepīdami
+          - iepīdama
+          - iepīdamas
+      - id: indeclinable -ot
+        values:
+          - "**iepinot**"
+          - "**iepinot**"
+          - "**iepinot**"
+          - "**iepinot**"
+      - id: indeclinable -am
+        values:
+          - "**iepinam**"
+          - "**iepinam**"
+          - "**iepinam**"
+          - "**iepinam**"
+      - id: past active
+        values:
+          - "**iepinis**"
+          - "**iepinuši**"
+          - "**iepinusi**"
+          - "**iepinušas**"
+      - id: present passive
+        values:
+          - "**iepinams**"
+          - "**iepinami**"
+          - "**iepinama**"
+          - "**iepinamas**"
+      - id: past passive
+        values:
+          - iepīts
+          - iepīti
+          - iepīta
+          - iepītas

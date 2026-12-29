@@ -1,0 +1,244 @@
+entry: pampt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pampstu
+          - pampu
+          - pampšu
+      - id: second person singular
+        values:
+          - pampsti
+          - pampi
+          - pampsi
+      - id: third person singular
+        values:
+          - pampst
+          - pampa
+          - pamps
+      - id: first person plural
+        values:
+          - pampstam
+          - pampām
+          - pampsim
+      - id: second person plural
+        values:
+          - pampstat
+          - pampāt
+          - "pampsiet, pampsit"
+      - id: third person plural
+        values:
+          - pampst
+          - pampa
+          - pamps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pampis
+          - esmu pampusi
+          - biju pampis
+          - biju pampusi
+          - būšu pampis
+          - būšu pampusi
+      - id: second person singular
+        values:
+          - esi pampis
+          - esi pampusi
+          - biji pampis
+          - biji pampusi
+          - būsi pampis
+          - būsi pampusi
+      - id: third person singular
+        values:
+          - ir pampis
+          - ir pampusi
+          - bija pampis
+          - bija pampusi
+          - būs pampis
+          - būs pampusi
+      - id: first person plural
+        values:
+          - esam pampuši
+          - esam pampušas
+          - bijām pampuši
+          - bijām pampušas
+          - būsim pampuši
+          - būsim pampušas
+      - id: second person plural
+        values:
+          - esat pampuši
+          - esat pampušas
+          - bijāt pampuši
+          - bijāt pampušas
+          - "būsiet pampuši, būsit pampuši"
+          - "būsiet pampušas, būsit pampušas"
+      - id: third person plural
+        values:
+          - ir pampuši
+          - ir pampušas
+          - bija pampuši
+          - bija pampušas
+          - būs pampuši
+          - būs pampušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pampsti
+      - id: first person plural
+        values:
+          - pampsim
+      - id: second person plural
+        values:
+          - pampstiet
+      - id: third person, singular and plural
+        values:
+          - lai pampst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pampstot
+          - pampšot
+      - id: second person, singular and plural
+        values:
+          - pampstot
+          - pampšot
+      - id: third person, singular and plural
+        values:
+          - pampstot
+          - pampšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pampis
+          - esot pampuši
+          - esot pampusi
+          - esot pampušas
+      - id: perfect future
+        values:
+          - būšot pampis
+          - būšot pampuši
+          - būšot pampusi
+          - būšot pampušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pamptu
+          - pamptu
+          - pamptu
+          - pamptu
+      - id: past
+        values:
+          - būtu pampis
+          - būtu pampuši
+          - būtu pampusi
+          - būtu pampušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpampst
+      - id: past
+        values:
+          - bija jāpampst
+      - id: future
+        values:
+          - būs jāpampst
+      - id: reported
+        values:
+          - esot jāpampst
+      - id: conditional
+        values:
+          - būtu jāpampst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pampstošs
+          - pampstoši
+          - pampstoša
+          - pampstošas
+      - id: partly declinable
+        values:
+          - pampdams
+          - pampdami
+          - pampdama
+          - pampdamas
+      - id: indeclinable -ot
+        values:
+          - pampstot
+          - pampstot
+          - pampstot
+          - pampstot
+      - id: indeclinable -am
+        values:
+          - pampstam
+          - pampstam
+          - pampstam
+          - pampstam
+      - id: past active
+        values:
+          - pampis
+          - pampuši
+          - pampusi
+          - pampušas
+      - id: present passive
+        values:
+          - pampstams
+          - pampstami
+          - pampstama
+          - pampstamas
+      - id: past passive
+        values:
+          - pampts
+          - pampti
+          - pampta
+          - pamptas

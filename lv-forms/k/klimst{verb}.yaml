@@ -1,0 +1,244 @@
+entry: klimst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - klimstu
+          - "**klimtu**"
+          - "**klimtīšu**"
+      - id: second person singular
+        values:
+          - klimsti
+          - "**klimti**"
+          - "**klimtīsi**"
+      - id: third person singular
+        values:
+          - klimst
+          - "**klimta**"
+          - "**klimtīs**"
+      - id: first person plural
+        values:
+          - klimstam
+          - "**klimtām**"
+          - "**klimtīsim**"
+      - id: second person plural
+        values:
+          - klimstat
+          - "**klimtāt**"
+          - "**klimtīsiet**, **klimtīsit**"
+      - id: third person plural
+        values:
+          - klimst
+          - "**klimta**"
+          - "**klimtīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **klimtis**"
+          - "esmu **klimtusi**"
+          - "biju **klimtis**"
+          - "biju **klimtusi**"
+          - "būšu **klimtis**"
+          - "būšu **klimtusi**"
+      - id: second person singular
+        values:
+          - "esi **klimtis**"
+          - "esi **klimtusi**"
+          - "biji **klimtis**"
+          - "biji **klimtusi**"
+          - "būsi **klimtis**"
+          - "būsi **klimtusi**"
+      - id: third person singular
+        values:
+          - "ir **klimtis**"
+          - "ir **klimtusi**"
+          - "bija **klimtis**"
+          - "bija **klimtusi**"
+          - "būs **klimtis**"
+          - "būs **klimtusi**"
+      - id: first person plural
+        values:
+          - "esam **klimtuši**"
+          - "esam **klimtušas**"
+          - "bijām **klimtuši**"
+          - "bijām **klimtušas**"
+          - "būsim **klimtuši**"
+          - "būsim **klimtušas**"
+      - id: second person plural
+        values:
+          - "esat **klimtuši**"
+          - "esat **klimtušas**"
+          - "bijāt **klimtuši**"
+          - "bijāt **klimtušas**"
+          - "būsiet **klimtuši**, būsit **klimtuši**"
+          - "būsiet **klimtušas**, būsit **klimtušas**"
+      - id: third person plural
+        values:
+          - "ir **klimtuši**"
+          - "ir **klimtušas**"
+          - "bija **klimtuši**"
+          - "bija **klimtušas**"
+          - "būs **klimtuši**"
+          - "būs **klimtušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - klimsti
+      - id: first person plural
+        values:
+          - "**klimtīsim**, klimstam"
+      - id: second person plural
+        values:
+          - klimstiet
+      - id: third person, singular and plural
+        values:
+          - lai klimst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - klimstot
+          - "**klimtīšot**"
+      - id: second person, singular and plural
+        values:
+          - klimstot
+          - "**klimtīšot**"
+      - id: third person, singular and plural
+        values:
+          - klimstot
+          - "**klimtīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **klimtis**"
+          - "esot **klimtuši**"
+          - "esot **klimtusi**"
+          - "esot **klimtušas**"
+      - id: perfect future
+        values:
+          - "būšot **klimtis**"
+          - "būšot **klimtuši**"
+          - "būšot **klimtusi**"
+          - "būšot **klimtušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - klimstu
+          - klimstu
+          - klimstu
+          - klimstu
+      - id: past
+        values:
+          - "būtu **klimtis**"
+          - "būtu **klimtuši**"
+          - "būtu **klimtusi**"
+          - "būtu **klimtušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāklimst
+      - id: past
+        values:
+          - bija jāklimst
+      - id: future
+        values:
+          - būs jāklimst
+      - id: reported
+        values:
+          - esot jāklimst
+      - id: conditional
+        values:
+          - būtu jāklimst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - klimstošs
+          - klimstoši
+          - klimstoša
+          - klimstošas
+      - id: partly declinable
+        values:
+          - "**klimzdams**"
+          - "**klimzdami**"
+          - "**klimzdama**"
+          - "**klimzdamas**"
+      - id: indeclinable -ot
+        values:
+          - klimstot
+          - klimstot
+          - klimstot
+          - klimstot
+      - id: indeclinable -am
+        values:
+          - klimstam
+          - klimstam
+          - klimstam
+          - klimstam
+      - id: past active
+        values:
+          - "**klimtis**"
+          - "**klimtuši**"
+          - "**klimtusi**"
+          - "**klimtušas**"
+      - id: present passive
+        values:
+          - klimstams
+          - klimstami
+          - klimstama
+          - klimstamas
+      - id: past passive
+        values:
+          - klimsts
+          - klimsti
+          - klimsta
+          - klimstas

@@ -1,0 +1,244 @@
+entry: triekt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**triecu**"
+          - "**triecu**"
+          - triekšu
+      - id: second person singular
+        values:
+          - "**triec**"
+          - "**trieci**"
+          - trieksi
+      - id: third person singular
+        values:
+          - "**triec**"
+          - "**trieca**"
+          - trieks
+      - id: first person plural
+        values:
+          - "**triecam**"
+          - "**triecām**"
+          - trieksim
+      - id: second person plural
+        values:
+          - "**triecat**"
+          - "**triecāt**"
+          - "trieksiet, trieksit"
+      - id: third person plural
+        values:
+          - "**triec**"
+          - "**trieca**"
+          - trieks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **triecis**"
+          - esmu triekusi
+          - "biju **triecis**"
+          - biju triekusi
+          - "būšu **triecis**"
+          - būšu triekusi
+      - id: second person singular
+        values:
+          - "esi **triecis**"
+          - esi triekusi
+          - "biji **triecis**"
+          - biji triekusi
+          - "būsi **triecis**"
+          - būsi triekusi
+      - id: third person singular
+        values:
+          - "ir **triecis**"
+          - ir triekusi
+          - "bija **triecis**"
+          - bija triekusi
+          - "būs **triecis**"
+          - būs triekusi
+      - id: first person plural
+        values:
+          - esam triekuši
+          - esam triekušas
+          - bijām triekuši
+          - bijām triekušas
+          - būsim triekuši
+          - būsim triekušas
+      - id: second person plural
+        values:
+          - esat triekuši
+          - esat triekušas
+          - bijāt triekuši
+          - bijāt triekušas
+          - "būsiet triekuši, būsit triekuši"
+          - "būsiet triekušas, būsit triekušas"
+      - id: third person plural
+        values:
+          - ir triekuši
+          - ir triekušas
+          - bija triekuši
+          - bija triekušas
+          - būs triekuši
+          - būs triekušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**triec**"
+      - id: first person plural
+        values:
+          - trieksim
+      - id: second person plural
+        values:
+          - "**trieciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **triec**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**triecot**"
+          - triekšot
+      - id: second person, singular and plural
+        values:
+          - "**triecot**"
+          - triekšot
+      - id: third person, singular and plural
+        values:
+          - "**triecot**"
+          - triekšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **triecis**"
+          - esot triekuši
+          - esot triekusi
+          - esot triekušas
+      - id: perfect future
+        values:
+          - "būšot **triecis**"
+          - būšot triekuši
+          - būšot triekusi
+          - būšot triekušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - triektu
+          - triektu
+          - triektu
+          - triektu
+      - id: past
+        values:
+          - "būtu **triecis**"
+          - būtu triekuši
+          - būtu triekusi
+          - būtu triekušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jātriec**"
+      - id: past
+        values:
+          - "bija **jātriec**"
+      - id: future
+        values:
+          - "būs **jātriec**"
+      - id: reported
+        values:
+          - "esot **jātriec**"
+      - id: conditional
+        values:
+          - "būtu **jātriec**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**triecošs**"
+          - "**triecoši**"
+          - "**triecoša**"
+          - "**triecošas**"
+      - id: partly declinable
+        values:
+          - triekdams
+          - triekdami
+          - triekdama
+          - triekdamas
+      - id: indeclinable -ot
+        values:
+          - "**triecot**"
+          - "**triecot**"
+          - "**triecot**"
+          - "**triecot**"
+      - id: indeclinable -am
+        values:
+          - "**triecam**"
+          - "**triecam**"
+          - "**triecam**"
+          - "**triecam**"
+      - id: past active
+        values:
+          - "**triecis**"
+          - triekuši
+          - triekusi
+          - triekušas
+      - id: present passive
+        values:
+          - "**triecams**"
+          - "**triecami**"
+          - "**triecama**"
+          - "**triecamas**"
+      - id: past passive
+        values:
+          - triekts
+          - triekti
+          - triekta
+          - triektas

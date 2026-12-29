@@ -1,0 +1,244 @@
+entry: atšaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atšauju**"
+          - "**atšāvu**"
+          - atšaušu
+      - id: second person singular
+        values:
+          - "**atšauj**"
+          - "**atšāvi**"
+          - atšausi
+      - id: third person singular
+        values:
+          - "**atšauj**"
+          - "**atšāva**"
+          - atšaus
+      - id: first person plural
+        values:
+          - "**atšaujam**"
+          - "**atšāvām**"
+          - atšausim
+      - id: second person plural
+        values:
+          - "**atšaujat**"
+          - "**atšāvāt**"
+          - "atšausiet, atšausit"
+      - id: third person plural
+        values:
+          - "**atšauj**"
+          - "**atšāva**"
+          - atšaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atšāvis**"
+          - "esmu **atšāvusi**"
+          - "biju **atšāvis**"
+          - "biju **atšāvusi**"
+          - "būšu **atšāvis**"
+          - "būšu **atšāvusi**"
+      - id: second person singular
+        values:
+          - "esi **atšāvis**"
+          - "esi **atšāvusi**"
+          - "biji **atšāvis**"
+          - "biji **atšāvusi**"
+          - "būsi **atšāvis**"
+          - "būsi **atšāvusi**"
+      - id: third person singular
+        values:
+          - "ir **atšāvis**"
+          - "ir **atšāvusi**"
+          - "bija **atšāvis**"
+          - "bija **atšāvusi**"
+          - "būs **atšāvis**"
+          - "būs **atšāvusi**"
+      - id: first person plural
+        values:
+          - "esam **atšāvuši**"
+          - "esam **atšāvušas**"
+          - "bijām **atšāvuši**"
+          - "bijām **atšāvušas**"
+          - "būsim **atšāvuši**"
+          - "būsim **atšāvušas**"
+      - id: second person plural
+        values:
+          - "esat **atšāvuši**"
+          - "esat **atšāvušas**"
+          - "bijāt **atšāvuši**"
+          - "bijāt **atšāvušas**"
+          - "būsiet **atšāvuši**, būsit **atšāvuši**"
+          - "būsiet **atšāvušas**, būsit **atšāvušas**"
+      - id: third person plural
+        values:
+          - "ir **atšāvuši**"
+          - "ir **atšāvušas**"
+          - "bija **atšāvuši**"
+          - "bija **atšāvušas**"
+          - "būs **atšāvuši**"
+          - "būs **atšāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atšauj**"
+      - id: first person plural
+        values:
+          - "atšausim, **atšaujam**"
+      - id: second person plural
+        values:
+          - "**atšaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atšauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atšaujot**"
+          - atšaušot
+      - id: second person, singular and plural
+        values:
+          - "**atšaujot**"
+          - atšaušot
+      - id: third person, singular and plural
+        values:
+          - "**atšaujot**"
+          - atšaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atšāvis**"
+          - "esot **atšāvuši**"
+          - "esot **atšāvusi**"
+          - "esot **atšāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **atšāvis**"
+          - "būšot **atšāvuši**"
+          - "būšot **atšāvusi**"
+          - "būšot **atšāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atšautu
+          - atšautu
+          - atšautu
+          - atšautu
+      - id: past
+        values:
+          - "būtu **atšāvis**"
+          - "būtu **atšāvuši**"
+          - "būtu **atšāvusi**"
+          - "būtu **atšāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatšauj**"
+      - id: past
+        values:
+          - "bija **jāatšauj**"
+      - id: future
+        values:
+          - "būs **jāatšauj**"
+      - id: reported
+        values:
+          - "esot **jāatšauj**"
+      - id: conditional
+        values:
+          - "būtu **jāatšauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atšaujošs**"
+          - "**atšaujoši**"
+          - "**atšaujoša**"
+          - "**atšaujošas**"
+      - id: partly declinable
+        values:
+          - atšaudams
+          - atšaudami
+          - atšaudama
+          - atšaudamas
+      - id: indeclinable -ot
+        values:
+          - "**atšaujot**"
+          - "**atšaujot**"
+          - "**atšaujot**"
+          - "**atšaujot**"
+      - id: indeclinable -am
+        values:
+          - "**atšaujam**"
+          - "**atšaujam**"
+          - "**atšaujam**"
+          - "**atšaujam**"
+      - id: past active
+        values:
+          - "**atšāvis**"
+          - "**atšāvuši**"
+          - "**atšāvusi**"
+          - "**atšāvušas**"
+      - id: present passive
+        values:
+          - "**atšaujams**"
+          - "**atšaujami**"
+          - "**atšaujama**"
+          - "**atšaujamas**"
+      - id: past passive
+        values:
+          - atšauts
+          - atšauti
+          - atšauta
+          - atšautas

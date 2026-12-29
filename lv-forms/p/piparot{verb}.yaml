@@ -1,0 +1,244 @@
+entry: piparot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piparoju
+          - piparoju
+          - piparošu
+      - id: second person singular
+        values:
+          - piparo
+          - piparoji
+          - piparosi
+      - id: third person singular
+        values:
+          - piparo
+          - piparoja
+          - piparos
+      - id: first person plural
+        values:
+          - piparojam
+          - piparojām
+          - piparosim
+      - id: second person plural
+        values:
+          - piparojat
+          - piparojāt
+          - "piparosiet, piparosit"
+      - id: third person plural
+        values:
+          - piparo
+          - piparoja
+          - piparos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu piparojis
+          - esmu piparojusi
+          - biju piparojis
+          - biju piparojusi
+          - būšu piparojis
+          - būšu piparojusi
+      - id: second person singular
+        values:
+          - esi piparojis
+          - esi piparojusi
+          - biji piparojis
+          - biji piparojusi
+          - būsi piparojis
+          - būsi piparojusi
+      - id: third person singular
+        values:
+          - ir piparojis
+          - ir piparojusi
+          - bija piparojis
+          - bija piparojusi
+          - būs piparojis
+          - būs piparojusi
+      - id: first person plural
+        values:
+          - esam piparojuši
+          - esam piparojušas
+          - bijām piparojuši
+          - bijām piparojušas
+          - būsim piparojuši
+          - būsim piparojušas
+      - id: second person plural
+        values:
+          - esat piparojuši
+          - esat piparojušas
+          - bijāt piparojuši
+          - bijāt piparojušas
+          - "būsiet piparojuši, būsit piparojuši"
+          - "būsiet piparojušas, būsit piparojušas"
+      - id: third person plural
+        values:
+          - ir piparojuši
+          - ir piparojušas
+          - bija piparojuši
+          - bija piparojušas
+          - būs piparojuši
+          - būs piparojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piparo
+      - id: first person plural
+        values:
+          - piparosim
+      - id: second person plural
+        values:
+          - piparojiet
+      - id: third person, singular and plural
+        values:
+          - lai piparo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piparojot
+          - piparošot
+      - id: second person, singular and plural
+        values:
+          - piparojot
+          - piparošot
+      - id: third person, singular and plural
+        values:
+          - piparojot
+          - piparošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot piparojis
+          - esot piparojuši
+          - esot piparojusi
+          - esot piparojušas
+      - id: perfect future
+        values:
+          - būšot piparojis
+          - būšot piparojuši
+          - būšot piparojusi
+          - būšot piparojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piparotu
+          - piparotu
+          - piparotu
+          - piparotu
+      - id: past
+        values:
+          - būtu piparojis
+          - būtu piparojuši
+          - būtu piparojusi
+          - būtu piparojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiparo
+      - id: past
+        values:
+          - bija jāpiparo
+      - id: future
+        values:
+          - būs jāpiparo
+      - id: reported
+        values:
+          - esot jāpiparo
+      - id: conditional
+        values:
+          - būtu jāpiparo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piparojošs
+          - piparojoši
+          - piparojoša
+          - piparojošas
+      - id: partly declinable
+        values:
+          - piparodams
+          - piparodami
+          - piparodama
+          - piparodamas
+      - id: indeclinable -ot
+        values:
+          - piparojot
+          - piparojot
+          - piparojot
+          - piparojot
+      - id: indeclinable -am
+        values:
+          - piparojam
+          - piparojam
+          - piparojam
+          - piparojam
+      - id: past active
+        values:
+          - piparojis
+          - piparojuši
+          - piparojusi
+          - piparojušas
+      - id: present passive
+        values:
+          - piparojams
+          - piparojami
+          - piparojama
+          - piparojamas
+      - id: past passive
+        values:
+          - piparots
+          - piparoti
+          - piparota
+          - piparotas

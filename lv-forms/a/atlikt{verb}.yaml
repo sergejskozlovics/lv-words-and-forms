@@ -1,0 +1,244 @@
+entry: atlikt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atlieku**"
+          - atliku
+          - atlikšu
+      - id: second person singular
+        values:
+          - "**atliec**"
+          - atliki
+          - atliksi
+      - id: third person singular
+        values:
+          - "**atliek**"
+          - atlika
+          - atliks
+      - id: first person plural
+        values:
+          - "**atliekam**"
+          - atlikām
+          - atliksim
+      - id: second person plural
+        values:
+          - "**atliekat**"
+          - atlikāt
+          - "atliksiet, atliksit"
+      - id: third person plural
+        values:
+          - "**atliek**"
+          - atlika
+          - atliks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atlicis**"
+          - esmu atlikusi
+          - "biju **atlicis**"
+          - biju atlikusi
+          - "būšu **atlicis**"
+          - būšu atlikusi
+      - id: second person singular
+        values:
+          - "esi **atlicis**"
+          - esi atlikusi
+          - "biji **atlicis**"
+          - biji atlikusi
+          - "būsi **atlicis**"
+          - būsi atlikusi
+      - id: third person singular
+        values:
+          - "ir **atlicis**"
+          - ir atlikusi
+          - "bija **atlicis**"
+          - bija atlikusi
+          - "būs **atlicis**"
+          - būs atlikusi
+      - id: first person plural
+        values:
+          - esam atlikuši
+          - esam atlikušas
+          - bijām atlikuši
+          - bijām atlikušas
+          - būsim atlikuši
+          - būsim atlikušas
+      - id: second person plural
+        values:
+          - esat atlikuši
+          - esat atlikušas
+          - bijāt atlikuši
+          - bijāt atlikušas
+          - "būsiet atlikuši, būsit atlikuši"
+          - "būsiet atlikušas, būsit atlikušas"
+      - id: third person plural
+        values:
+          - ir atlikuši
+          - ir atlikušas
+          - bija atlikuši
+          - bija atlikušas
+          - būs atlikuši
+          - būs atlikušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atliec**"
+      - id: first person plural
+        values:
+          - atliksim
+      - id: second person plural
+        values:
+          - "**atlieciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atliek**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atliekot**"
+          - atlikšot
+      - id: second person, singular and plural
+        values:
+          - "**atliekot**"
+          - atlikšot
+      - id: third person, singular and plural
+        values:
+          - "**atliekot**"
+          - atlikšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atlicis**"
+          - esot atlikuši
+          - esot atlikusi
+          - esot atlikušas
+      - id: perfect future
+        values:
+          - "būšot **atlicis**"
+          - būšot atlikuši
+          - būšot atlikusi
+          - būšot atlikušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atliktu
+          - atliktu
+          - atliktu
+          - atliktu
+      - id: past
+        values:
+          - "būtu **atlicis**"
+          - būtu atlikuši
+          - būtu atlikusi
+          - būtu atlikušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatliek**"
+      - id: past
+        values:
+          - "bija **jāatliek**"
+      - id: future
+        values:
+          - "būs **jāatliek**"
+      - id: reported
+        values:
+          - "esot **jāatliek**"
+      - id: conditional
+        values:
+          - "būtu **jāatliek**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atliekošs**"
+          - "**atliekoši**"
+          - "**atliekoša**"
+          - "**atliekošas**"
+      - id: partly declinable
+        values:
+          - atlikdams
+          - atlikdami
+          - atlikdama
+          - atlikdamas
+      - id: indeclinable -ot
+        values:
+          - "**atliekot**"
+          - "**atliekot**"
+          - "**atliekot**"
+          - "**atliekot**"
+      - id: indeclinable -am
+        values:
+          - "**atliekam**"
+          - "**atliekam**"
+          - "**atliekam**"
+          - "**atliekam**"
+      - id: past active
+        values:
+          - "**atlicis**"
+          - atlikuši
+          - atlikusi
+          - atlikušas
+      - id: present passive
+        values:
+          - "**atliekams**"
+          - "**atliekami**"
+          - "**atliekama**"
+          - "**atliekamas**"
+      - id: past passive
+        values:
+          - atlikts
+          - atlikti
+          - atlikta
+          - atliktas

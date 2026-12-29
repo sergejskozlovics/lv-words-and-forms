@@ -1,0 +1,244 @@
+entry: pārsniegt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pārsniedzu**"
+          - "**pārsniedzu**"
+          - pārsniegšu
+      - id: second person singular
+        values:
+          - "**pārsniedz**"
+          - "**pārsniedzi**"
+          - pārsniegsi
+      - id: third person singular
+        values:
+          - "**pārsniedz**"
+          - "**pārsniedza**"
+          - pārsniegs
+      - id: first person plural
+        values:
+          - "**pārsniedzam**"
+          - "**pārsniedzām**"
+          - pārsniegsim
+      - id: second person plural
+        values:
+          - "**pārsniedzat**"
+          - "**pārsniedzāt**"
+          - "pārsniegsiet, pārsniegsit"
+      - id: third person plural
+        values:
+          - "**pārsniedz**"
+          - "**pārsniedza**"
+          - pārsniegs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārsniedzis**"
+          - esmu pārsniegusi
+          - "biju **pārsniedzis**"
+          - biju pārsniegusi
+          - "būšu **pārsniedzis**"
+          - būšu pārsniegusi
+      - id: second person singular
+        values:
+          - "esi **pārsniedzis**"
+          - esi pārsniegusi
+          - "biji **pārsniedzis**"
+          - biji pārsniegusi
+          - "būsi **pārsniedzis**"
+          - būsi pārsniegusi
+      - id: third person singular
+        values:
+          - "ir **pārsniedzis**"
+          - ir pārsniegusi
+          - "bija **pārsniedzis**"
+          - bija pārsniegusi
+          - "būs **pārsniedzis**"
+          - būs pārsniegusi
+      - id: first person plural
+        values:
+          - esam pārsnieguši
+          - esam pārsniegušas
+          - bijām pārsnieguši
+          - bijām pārsniegušas
+          - būsim pārsnieguši
+          - būsim pārsniegušas
+      - id: second person plural
+        values:
+          - esat pārsnieguši
+          - esat pārsniegušas
+          - bijāt pārsnieguši
+          - bijāt pārsniegušas
+          - "būsiet pārsnieguši, būsit pārsnieguši"
+          - "būsiet pārsniegušas, būsit pārsniegušas"
+      - id: third person plural
+        values:
+          - ir pārsnieguši
+          - ir pārsniegušas
+          - bija pārsnieguši
+          - bija pārsniegušas
+          - būs pārsnieguši
+          - būs pārsniegušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pārsniedz**"
+      - id: first person plural
+        values:
+          - pārsniegsim
+      - id: second person plural
+        values:
+          - "**pārsniedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pārsniedz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pārsniedzot**"
+          - pārsniegšot
+      - id: second person, singular and plural
+        values:
+          - "**pārsniedzot**"
+          - pārsniegšot
+      - id: third person, singular and plural
+        values:
+          - "**pārsniedzot**"
+          - pārsniegšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārsniedzis**"
+          - esot pārsnieguši
+          - esot pārsniegusi
+          - esot pārsniegušas
+      - id: perfect future
+        values:
+          - "būšot **pārsniedzis**"
+          - būšot pārsnieguši
+          - būšot pārsniegusi
+          - būšot pārsniegušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārsniegtu
+          - pārsniegtu
+          - pārsniegtu
+          - pārsniegtu
+      - id: past
+        values:
+          - "būtu **pārsniedzis**"
+          - būtu pārsnieguši
+          - būtu pārsniegusi
+          - būtu pārsniegušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpārsniedz**"
+      - id: past
+        values:
+          - "bija **jāpārsniedz**"
+      - id: future
+        values:
+          - "būs **jāpārsniedz**"
+      - id: reported
+        values:
+          - "esot **jāpārsniedz**"
+      - id: conditional
+        values:
+          - "būtu **jāpārsniedz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pārsniedzošs**"
+          - "**pārsniedzoši**"
+          - "**pārsniedzoša**"
+          - "**pārsniedzošas**"
+      - id: partly declinable
+        values:
+          - pārsniegdams
+          - pārsniegdami
+          - pārsniegdama
+          - pārsniegdamas
+      - id: indeclinable -ot
+        values:
+          - "**pārsniedzot**"
+          - "**pārsniedzot**"
+          - "**pārsniedzot**"
+          - "**pārsniedzot**"
+      - id: indeclinable -am
+        values:
+          - "**pārsniedzam**"
+          - "**pārsniedzam**"
+          - "**pārsniedzam**"
+          - "**pārsniedzam**"
+      - id: past active
+        values:
+          - "**pārsniedzis**"
+          - pārsnieguši
+          - pārsniegusi
+          - pārsniegušas
+      - id: present passive
+        values:
+          - "**pārsniedzams**"
+          - "**pārsniedzami**"
+          - "**pārsniedzama**"
+          - "**pārsniedzamas**"
+      - id: past passive
+        values:
+          - pārsniegts
+          - pārsniegti
+          - pārsniegta
+          - pārsniegtas

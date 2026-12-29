@@ -1,0 +1,244 @@
+entry: palikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paliekos**"
+          - palikos
+          - palikšos
+      - id: second person singular
+        values:
+          - "**paliecies**"
+          - palikies
+          - paliksies
+      - id: third person singular
+        values:
+          - "**paliekas**"
+          - palikās
+          - paliksies
+      - id: first person plural
+        values:
+          - "**paliekamies**"
+          - palikāmies
+          - paliksimies
+      - id: second person plural
+        values:
+          - "**paliekaties**"
+          - palikāties
+          - "paliksieties, paliksities"
+      - id: third person plural
+        values:
+          - "**paliekas**"
+          - palikās
+          - paliksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **palicies**"
+          - esmu palikusies
+          - "biju **palicies**"
+          - biju palikusies
+          - "būšu **palicies**"
+          - būšu palikusies
+      - id: second person singular
+        values:
+          - "esi **palicies**"
+          - esi palikusies
+          - "biji **palicies**"
+          - biji palikusies
+          - "būsi **palicies**"
+          - būsi palikusies
+      - id: third person singular
+        values:
+          - "ir **palicies**"
+          - ir palikusies
+          - "bija **palicies**"
+          - bija palikusies
+          - "būs **palicies**"
+          - būs palikusies
+      - id: first person plural
+        values:
+          - esam palikušies
+          - esam palikušās
+          - bijām palikušies
+          - bijām palikušās
+          - būsim palikušies
+          - būsim palikušās
+      - id: second person plural
+        values:
+          - esat palikušies
+          - esat palikušās
+          - bijāt palikušies
+          - bijāt palikušās
+          - "būsiet palikušies, būsit palikušies"
+          - "būsiet palikušās, būsit palikušās"
+      - id: third person plural
+        values:
+          - ir palikušies
+          - ir palikušās
+          - bija palikušies
+          - bija palikušās
+          - būs palikušies
+          - būs palikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paliecies**"
+      - id: first person plural
+        values:
+          - paliksimies
+      - id: second person plural
+        values:
+          - "**paliecieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paliekas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paliekoties**"
+          - palikšoties
+      - id: second person, singular and plural
+        values:
+          - "**paliekoties**"
+          - palikšoties
+      - id: third person, singular and plural
+        values:
+          - "**paliekoties**"
+          - palikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **palicies**"
+          - esot palikušies
+          - esot palikusies
+          - esot palikušās
+      - id: perfect future
+        values:
+          - "būšot **palicies**"
+          - būšot palikušies
+          - būšot palikusies
+          - būšot palikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paliktos
+          - paliktos
+          - paliktos
+          - paliktos
+      - id: past
+        values:
+          - "būtu **palicies**"
+          - būtu palikušies
+          - būtu palikusies
+          - būtu palikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaliekas**"
+      - id: past
+        values:
+          - "bija **jāpaliekas**"
+      - id: future
+        values:
+          - "būs **jāpaliekas**"
+      - id: reported
+        values:
+          - "esot **jāpaliekas**"
+      - id: conditional
+        values:
+          - "būtu **jāpaliekas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paliekošies**"
+          - "**paliekošies**"
+          - "**paliekošās**"
+          - "**paliekošās**"
+      - id: partly declinable
+        values:
+          - palikdamies
+          - palikdamies
+          - palikdamās
+          - palikdamās
+      - id: indeclinable -ot
+        values:
+          - "**paliekoties**"
+          - "**paliekoties**"
+          - "**paliekoties**"
+          - "**paliekoties**"
+      - id: indeclinable -am
+        values:
+          - "**paliekamies**"
+          - "**paliekamies**"
+          - "**paliekamies**"
+          - "**paliekamies**"
+      - id: past active
+        values:
+          - "**palicies**"
+          - palikušies
+          - palikusies
+          - palikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

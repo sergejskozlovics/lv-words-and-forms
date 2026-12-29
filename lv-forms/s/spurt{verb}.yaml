@@ -1,0 +1,244 @@
+entry: spurt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - spurstu
+          - "spuru, **spūru**"
+          - spuršu
+      - id: second person singular
+        values:
+          - spursti
+          - "spuri, **spūri**"
+          - spursi
+      - id: third person singular
+        values:
+          - spurst
+          - "spura, **spūra**"
+          - spurs
+      - id: first person plural
+        values:
+          - spurstam
+          - "spurām, **spūrām**"
+          - spursim
+      - id: second person plural
+        values:
+          - spurstat
+          - "spurāt, **spūrāt**"
+          - "spursiet, spursit"
+      - id: third person plural
+        values:
+          - spurst
+          - "spura, **spūra**"
+          - spurs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu spuris, esmu **spūris**"
+          - "esmu spurusi, esmu **spūrusi**"
+          - "biju spuris, biju **spūris**"
+          - "biju spurusi, biju **spūrusi**"
+          - "būšu spuris, būšu **spūris**"
+          - "būšu spurusi, būšu **spūrusi**"
+      - id: second person singular
+        values:
+          - "esi spuris, esi **spūris**"
+          - "esi spurusi, esi **spūrusi**"
+          - "biji spuris, biji **spūris**"
+          - "biji spurusi, biji **spūrusi**"
+          - "būsi spuris, būsi **spūris**"
+          - "būsi spurusi, būsi **spūrusi**"
+      - id: third person singular
+        values:
+          - "ir spuris, ir **spūris**"
+          - "ir spurusi, ir **spūrusi**"
+          - "bija spuris, bija **spūris**"
+          - "bija spurusi, bija **spūrusi**"
+          - "būs spuris, būs **spūris**"
+          - "būs spurusi, būs **spūrusi**"
+      - id: first person plural
+        values:
+          - "esam spuruši, esam **spūruši**"
+          - "esam spurušas, esam **spūrušas**"
+          - "bijām spuruši, bijām **spūruši**"
+          - "bijām spurušas, bijām **spūrušas**"
+          - "būsim spuruši, būsim **spūruši**"
+          - "būsim spurušas, būsim **spūrušas**"
+      - id: second person plural
+        values:
+          - "esat spuruši, esat **spūruši**"
+          - "esat spurušas, esat **spūrušas**"
+          - "bijāt spuruši, bijāt **spūruši**"
+          - "bijāt spurušas, bijāt **spūrušas**"
+          - "būsiet spuruši, būsiet **spūruši**, būsit spuruši, būsit **spūruši**"
+          - "būsiet spurušas, būsiet **spūrušas**, būsit spurušas, būsit **spūrušas**"
+      - id: third person plural
+        values:
+          - "ir spuruši, ir **spūruši**"
+          - "ir spurušas, ir **spūrušas**"
+          - "bija spuruši, bija **spūruši**"
+          - "bija spurušas, bija **spūrušas**"
+          - "būs spuruši, būs **spūruši**"
+          - "būs spurušas, būs **spūrušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - spursti
+      - id: first person plural
+        values:
+          - "spursim, spurstam"
+      - id: second person plural
+        values:
+          - spurstiet
+      - id: third person, singular and plural
+        values:
+          - lai spurst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - spurstot
+          - spuršot
+      - id: second person, singular and plural
+        values:
+          - spurstot
+          - spuršot
+      - id: third person, singular and plural
+        values:
+          - spurstot
+          - spuršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot spuris, esot **spūris**"
+          - "esot spuruši, esot **spūruši**"
+          - "esot spurusi, esot **spūrusi**"
+          - "esot spurušas, esot **spūrušas**"
+      - id: perfect future
+        values:
+          - "būšot spuris, būšot **spūris**"
+          - "būšot spuruši, būšot **spūruši**"
+          - "būšot spurusi, būšot **spūrusi**"
+          - "būšot spurušas, būšot **spūrušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spurtu
+          - spurtu
+          - spurtu
+          - spurtu
+      - id: past
+        values:
+          - "būtu spuris, būtu **spūris**"
+          - "būtu spuruši, būtu **spūruši**"
+          - "būtu spurusi, būtu **spūrusi**"
+          - "būtu spurušas, būtu **spūrušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāspurst
+      - id: past
+        values:
+          - bija jāspurst
+      - id: future
+        values:
+          - būs jāspurst
+      - id: reported
+        values:
+          - esot jāspurst
+      - id: conditional
+        values:
+          - būtu jāspurst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - spurstošs
+          - spurstoši
+          - spurstoša
+          - spurstošas
+      - id: partly declinable
+        values:
+          - spurdams
+          - spurdami
+          - spurdama
+          - spurdamas
+      - id: indeclinable -ot
+        values:
+          - spurstot
+          - spurstot
+          - spurstot
+          - spurstot
+      - id: indeclinable -am
+        values:
+          - spurstam
+          - spurstam
+          - spurstam
+          - spurstam
+      - id: past active
+        values:
+          - "spuris, **spūris**"
+          - "spuruši, **spūruši**"
+          - "spurusi, **spūrusi**"
+          - "spurušas, **spūrušas**"
+      - id: present passive
+        values:
+          - spurstams
+          - spurstami
+          - spurstama
+          - spurstamas
+      - id: past passive
+        values:
+          - spurts
+          - spurti
+          - spurta
+          - spurtas

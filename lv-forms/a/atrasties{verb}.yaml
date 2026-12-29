@@ -1,0 +1,244 @@
+entry: atrasties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atrodos**"
+          - "**atrados**"
+          - "**atradīšos**"
+      - id: second person singular
+        values:
+          - "**atrodies**"
+          - "**atradies**"
+          - "**atradīsies**"
+      - id: third person singular
+        values:
+          - "**atrodas**"
+          - "**atradās**"
+          - "**atradīsies**"
+      - id: first person plural
+        values:
+          - "**atrodamies**"
+          - "**atradāmies**"
+          - "**atradīsimies**"
+      - id: second person plural
+        values:
+          - "**atrodaties**"
+          - "**atradāties**"
+          - "**atradīsieties**, **atradīsities**"
+      - id: third person plural
+        values:
+          - "**atrodas**"
+          - "**atradās**"
+          - "**atradīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atradies**"
+          - "esmu **atradusies**"
+          - "biju **atradies**"
+          - "biju **atradusies**"
+          - "būšu **atradies**"
+          - "būšu **atradusies**"
+      - id: second person singular
+        values:
+          - "esi **atradies**"
+          - "esi **atradusies**"
+          - "biji **atradies**"
+          - "biji **atradusies**"
+          - "būsi **atradies**"
+          - "būsi **atradusies**"
+      - id: third person singular
+        values:
+          - "ir **atradies**"
+          - "ir **atradusies**"
+          - "bija **atradies**"
+          - "bija **atradusies**"
+          - "būs **atradies**"
+          - "būs **atradusies**"
+      - id: first person plural
+        values:
+          - "esam **atradušies**"
+          - "esam **atradušās**"
+          - "bijām **atradušies**"
+          - "bijām **atradušās**"
+          - "būsim **atradušies**"
+          - "būsim **atradušās**"
+      - id: second person plural
+        values:
+          - "esat **atradušies**"
+          - "esat **atradušās**"
+          - "bijāt **atradušies**"
+          - "bijāt **atradušās**"
+          - "būsiet **atradušies**, būsit **atradušies**"
+          - "būsiet **atradušās**, būsit **atradušās**"
+      - id: third person plural
+        values:
+          - "ir **atradušies**"
+          - "ir **atradušās**"
+          - "bija **atradušies**"
+          - "bija **atradušās**"
+          - "būs **atradušies**"
+          - "būs **atradušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atrodies**"
+      - id: first person plural
+        values:
+          - "**atradīsimies**, **atrodamies**"
+      - id: second person plural
+        values:
+          - "**atrodieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atrodas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atrodoties**"
+          - "**atradīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**atrodoties**"
+          - "**atradīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**atrodoties**"
+          - "**atradīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atradies**"
+          - "esot **atradušies**"
+          - "esot **atradusies**"
+          - "esot **atradušās**"
+      - id: perfect future
+        values:
+          - "būšot **atradies**"
+          - "būšot **atradušies**"
+          - "būšot **atradusies**"
+          - "būšot **atradušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atrastos
+          - atrastos
+          - atrastos
+          - atrastos
+      - id: past
+        values:
+          - "būtu **atradies**"
+          - "būtu **atradušies**"
+          - "būtu **atradusies**"
+          - "būtu **atradušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatrodas**"
+      - id: past
+        values:
+          - "bija **jāatrodas**"
+      - id: future
+        values:
+          - "būs **jāatrodas**"
+      - id: reported
+        values:
+          - "esot **jāatrodas**"
+      - id: conditional
+        values:
+          - "būtu **jāatrodas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atrodošies**"
+          - "**atrodošies**"
+          - "**atrodošās**"
+          - "**atrodošās**"
+      - id: partly declinable
+        values:
+          - "**atrazdamies**"
+          - "**atrazdamies**"
+          - "**atrazdamās**"
+          - "**atrazdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**atrodoties**"
+          - "**atrodoties**"
+          - "**atrodoties**"
+          - "**atrodoties**"
+      - id: indeclinable -am
+        values:
+          - "**atrodamies**"
+          - "**atrodamies**"
+          - "**atrodamies**"
+          - "**atrodamies**"
+      - id: past active
+        values:
+          - "**atradies**"
+          - "**atradušies**"
+          - "**atradusies**"
+          - "**atradušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

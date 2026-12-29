@@ -1,0 +1,244 @@
+entry: slīgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - slīgstu
+          - slīgu
+          - slīgšu
+      - id: second person singular
+        values:
+          - slīgsti
+          - slīgi
+          - slīgsi
+      - id: third person singular
+        values:
+          - slīgst
+          - slīga
+          - slīgs
+      - id: first person plural
+        values:
+          - slīgstam
+          - slīgām
+          - slīgsim
+      - id: second person plural
+        values:
+          - slīgstat
+          - slīgāt
+          - "slīgsiet, slīgsit"
+      - id: third person plural
+        values:
+          - slīgst
+          - slīga
+          - slīgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **slīdzis**"
+          - esmu slīgusi
+          - "biju **slīdzis**"
+          - biju slīgusi
+          - "būšu **slīdzis**"
+          - būšu slīgusi
+      - id: second person singular
+        values:
+          - "esi **slīdzis**"
+          - esi slīgusi
+          - "biji **slīdzis**"
+          - biji slīgusi
+          - "būsi **slīdzis**"
+          - būsi slīgusi
+      - id: third person singular
+        values:
+          - "ir **slīdzis**"
+          - ir slīgusi
+          - "bija **slīdzis**"
+          - bija slīgusi
+          - "būs **slīdzis**"
+          - būs slīgusi
+      - id: first person plural
+        values:
+          - esam slīguši
+          - esam slīgušas
+          - bijām slīguši
+          - bijām slīgušas
+          - būsim slīguši
+          - būsim slīgušas
+      - id: second person plural
+        values:
+          - esat slīguši
+          - esat slīgušas
+          - bijāt slīguši
+          - bijāt slīgušas
+          - "būsiet slīguši, būsit slīguši"
+          - "būsiet slīgušas, būsit slīgušas"
+      - id: third person plural
+        values:
+          - ir slīguši
+          - ir slīgušas
+          - bija slīguši
+          - bija slīgušas
+          - būs slīguši
+          - būs slīgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - slīgsti
+      - id: first person plural
+        values:
+          - slīgsim
+      - id: second person plural
+        values:
+          - slīgstiet
+      - id: third person, singular and plural
+        values:
+          - lai slīgst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - slīgstot
+          - slīgšot
+      - id: second person, singular and plural
+        values:
+          - slīgstot
+          - slīgšot
+      - id: third person, singular and plural
+        values:
+          - slīgstot
+          - slīgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **slīdzis**"
+          - esot slīguši
+          - esot slīgusi
+          - esot slīgušas
+      - id: perfect future
+        values:
+          - "būšot **slīdzis**"
+          - būšot slīguši
+          - būšot slīgusi
+          - būšot slīgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - slīgtu
+          - slīgtu
+          - slīgtu
+          - slīgtu
+      - id: past
+        values:
+          - "būtu **slīdzis**"
+          - būtu slīguši
+          - būtu slīgusi
+          - būtu slīgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāslīgst
+      - id: past
+        values:
+          - bija jāslīgst
+      - id: future
+        values:
+          - būs jāslīgst
+      - id: reported
+        values:
+          - esot jāslīgst
+      - id: conditional
+        values:
+          - būtu jāslīgst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - slīgstošs
+          - slīgstoši
+          - slīgstoša
+          - slīgstošas
+      - id: partly declinable
+        values:
+          - slīgdams
+          - slīgdami
+          - slīgdama
+          - slīgdamas
+      - id: indeclinable -ot
+        values:
+          - slīgstot
+          - slīgstot
+          - slīgstot
+          - slīgstot
+      - id: indeclinable -am
+        values:
+          - slīgstam
+          - slīgstam
+          - slīgstam
+          - slīgstam
+      - id: past active
+        values:
+          - "**slīdzis**"
+          - slīguši
+          - slīgusi
+          - slīgušas
+      - id: present passive
+        values:
+          - slīgstams
+          - slīgstami
+          - slīgstama
+          - slīgstamas
+      - id: past passive
+        values:
+          - slīgts
+          - slīgti
+          - slīgta
+          - slīgtas

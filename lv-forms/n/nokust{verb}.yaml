@@ -1,0 +1,244 @@
+entry: nokust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nokūstu**"
+          - nokusu
+          - nokusīšu
+      - id: second person singular
+        values:
+          - "**nokūsti**"
+          - nokusi
+          - nokusīsi
+      - id: third person singular
+        values:
+          - "**nokūst**"
+          - nokusa
+          - nokusīs
+      - id: first person plural
+        values:
+          - "**nokūstam**"
+          - nokusām
+          - nokusīsim
+      - id: second person plural
+        values:
+          - "**nokūstat**"
+          - nokusāt
+          - "nokusīsiet, nokusīsit"
+      - id: third person plural
+        values:
+          - "**nokūst**"
+          - nokusa
+          - nokusīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nokusis
+          - esmu nokususi
+          - biju nokusis
+          - biju nokususi
+          - būšu nokusis
+          - būšu nokususi
+      - id: second person singular
+        values:
+          - esi nokusis
+          - esi nokususi
+          - biji nokusis
+          - biji nokususi
+          - būsi nokusis
+          - būsi nokususi
+      - id: third person singular
+        values:
+          - ir nokusis
+          - ir nokususi
+          - bija nokusis
+          - bija nokususi
+          - būs nokusis
+          - būs nokususi
+      - id: first person plural
+        values:
+          - esam nokusuši
+          - esam nokusušas
+          - bijām nokusuši
+          - bijām nokusušas
+          - būsim nokusuši
+          - būsim nokusušas
+      - id: second person plural
+        values:
+          - esat nokusuši
+          - esat nokusušas
+          - bijāt nokusuši
+          - bijāt nokusušas
+          - "būsiet nokusuši, būsit nokusuši"
+          - "būsiet nokusušas, būsit nokusušas"
+      - id: third person plural
+        values:
+          - ir nokusuši
+          - ir nokusušas
+          - bija nokusuši
+          - bija nokusušas
+          - būs nokusuši
+          - būs nokusušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nokūsti**"
+      - id: first person plural
+        values:
+          - "nokusīsim, **nokūstam**"
+      - id: second person plural
+        values:
+          - "**nokūstiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nokūst**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nokūstot**"
+          - nokusīšot
+      - id: second person, singular and plural
+        values:
+          - "**nokūstot**"
+          - nokusīšot
+      - id: third person, singular and plural
+        values:
+          - "**nokūstot**"
+          - nokusīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nokusis
+          - esot nokusuši
+          - esot nokususi
+          - esot nokusušas
+      - id: perfect future
+        values:
+          - būšot nokusis
+          - būšot nokusuši
+          - būšot nokususi
+          - būšot nokusušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokustu
+          - nokustu
+          - nokustu
+          - nokustu
+      - id: past
+        values:
+          - būtu nokusis
+          - būtu nokusuši
+          - būtu nokususi
+          - būtu nokusušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānokūst**"
+      - id: past
+        values:
+          - "bija **jānokūst**"
+      - id: future
+        values:
+          - "būs **jānokūst**"
+      - id: reported
+        values:
+          - "esot **jānokūst**"
+      - id: conditional
+        values:
+          - "būtu **jānokūst**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nokūstošs**"
+          - "**nokūstoši**"
+          - "**nokūstoša**"
+          - "**nokūstošas**"
+      - id: partly declinable
+        values:
+          - nokusdams
+          - nokusdami
+          - nokusdama
+          - nokusdamas
+      - id: indeclinable -ot
+        values:
+          - "**nokūstot**"
+          - "**nokūstot**"
+          - "**nokūstot**"
+          - "**nokūstot**"
+      - id: indeclinable -am
+        values:
+          - "**nokūstam**"
+          - "**nokūstam**"
+          - "**nokūstam**"
+          - "**nokūstam**"
+      - id: past active
+        values:
+          - nokusis
+          - nokusuši
+          - nokususi
+          - nokusušas
+      - id: present passive
+        values:
+          - "**nokūstams**"
+          - "**nokūstami**"
+          - "**nokūstama**"
+          - "**nokūstamas**"
+      - id: past passive
+        values:
+          - nokusts
+          - nokusti
+          - nokusta
+          - nokustas

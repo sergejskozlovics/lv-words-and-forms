@@ -1,0 +1,244 @@
+entry: kārst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kāršu**"
+          - kārsu
+          - kārsīšu
+      - id: second person singular
+        values:
+          - kārs
+          - kārsi
+          - kārsīsi
+      - id: third person singular
+        values:
+          - "**kārš**"
+          - kārsa
+          - kārsīs
+      - id: first person plural
+        values:
+          - "**kāršam**"
+          - kārsām
+          - kārsīsim
+      - id: second person plural
+        values:
+          - "**kāršat**"
+          - kārsāt
+          - "kārsīsiet, kārsīsit"
+      - id: third person plural
+        values:
+          - "**kārš**"
+          - kārsa
+          - kārsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu kārsis
+          - esmu kārsusi
+          - biju kārsis
+          - biju kārsusi
+          - būšu kārsis
+          - būšu kārsusi
+      - id: second person singular
+        values:
+          - esi kārsis
+          - esi kārsusi
+          - biji kārsis
+          - biji kārsusi
+          - būsi kārsis
+          - būsi kārsusi
+      - id: third person singular
+        values:
+          - ir kārsis
+          - ir kārsusi
+          - bija kārsis
+          - bija kārsusi
+          - būs kārsis
+          - būs kārsusi
+      - id: first person plural
+        values:
+          - esam kārsuši
+          - esam kārsušas
+          - bijām kārsuši
+          - bijām kārsušas
+          - būsim kārsuši
+          - būsim kārsušas
+      - id: second person plural
+        values:
+          - esat kārsuši
+          - esat kārsušas
+          - bijāt kārsuši
+          - bijāt kārsušas
+          - "būsiet kārsuši, būsit kārsuši"
+          - "būsiet kārsušas, būsit kārsušas"
+      - id: third person plural
+        values:
+          - ir kārsuši
+          - ir kārsušas
+          - bija kārsuši
+          - bija kārsušas
+          - būs kārsuši
+          - būs kārsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kārs
+      - id: first person plural
+        values:
+          - kārsīsim
+      - id: second person plural
+        values:
+          - kārsiet
+      - id: third person, singular and plural
+        values:
+          - "lai **kārš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kāršot**"
+          - kārsīšot
+      - id: second person, singular and plural
+        values:
+          - "**kāršot**"
+          - kārsīšot
+      - id: third person, singular and plural
+        values:
+          - "**kāršot**"
+          - kārsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot kārsis
+          - esot kārsuši
+          - esot kārsusi
+          - esot kārsušas
+      - id: perfect future
+        values:
+          - būšot kārsis
+          - būšot kārsuši
+          - būšot kārsusi
+          - būšot kārsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kārstu
+          - kārstu
+          - kārstu
+          - kārstu
+      - id: past
+        values:
+          - būtu kārsis
+          - būtu kārsuši
+          - būtu kārsusi
+          - būtu kārsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākārš**"
+      - id: past
+        values:
+          - "bija **jākārš**"
+      - id: future
+        values:
+          - "būs **jākārš**"
+      - id: reported
+        values:
+          - "esot **jākārš**"
+      - id: conditional
+        values:
+          - "būtu **jākārš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kāršošs**"
+          - "**kāršoši**"
+          - "**kāršoša**"
+          - "**kāršošas**"
+      - id: partly declinable
+        values:
+          - kārsdams
+          - kārsdami
+          - kārsdama
+          - kārsdamas
+      - id: indeclinable -ot
+        values:
+          - "**kāršot**"
+          - "**kāršot**"
+          - "**kāršot**"
+          - "**kāršot**"
+      - id: indeclinable -am
+        values:
+          - "**kāršam**"
+          - "**kāršam**"
+          - "**kāršam**"
+          - "**kāršam**"
+      - id: past active
+        values:
+          - kārsis
+          - kārsuši
+          - kārsusi
+          - kārsušas
+      - id: present passive
+        values:
+          - "**kāršams**"
+          - "**kāršami**"
+          - "**kāršama**"
+          - "**kāršamas**"
+      - id: past passive
+        values:
+          - kārsts
+          - kārsti
+          - kārsta
+          - kārstas

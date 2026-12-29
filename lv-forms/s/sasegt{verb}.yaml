@@ -1,0 +1,244 @@
+entry: sasegt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sasedzu**"
+          - "**sasedzu**"
+          - sasegšu
+      - id: second person singular
+        values:
+          - "**sasedz**"
+          - "**sasedzi**"
+          - sasegsi
+      - id: third person singular
+        values:
+          - "**sasedz**"
+          - "**sasedza**"
+          - sasegs
+      - id: first person plural
+        values:
+          - "**sasedzam**"
+          - "**sasedzām**"
+          - sasegsim
+      - id: second person plural
+        values:
+          - "**sasedzat**"
+          - "**sasedzāt**"
+          - "sasegsiet, sasegsit"
+      - id: third person plural
+        values:
+          - "**sasedz**"
+          - "**sasedza**"
+          - sasegs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sasedzis**"
+          - esmu sasegusi
+          - "biju **sasedzis**"
+          - biju sasegusi
+          - "būšu **sasedzis**"
+          - būšu sasegusi
+      - id: second person singular
+        values:
+          - "esi **sasedzis**"
+          - esi sasegusi
+          - "biji **sasedzis**"
+          - biji sasegusi
+          - "būsi **sasedzis**"
+          - būsi sasegusi
+      - id: third person singular
+        values:
+          - "ir **sasedzis**"
+          - ir sasegusi
+          - "bija **sasedzis**"
+          - bija sasegusi
+          - "būs **sasedzis**"
+          - būs sasegusi
+      - id: first person plural
+        values:
+          - esam saseguši
+          - esam sasegušas
+          - bijām saseguši
+          - bijām sasegušas
+          - būsim saseguši
+          - būsim sasegušas
+      - id: second person plural
+        values:
+          - esat saseguši
+          - esat sasegušas
+          - bijāt saseguši
+          - bijāt sasegušas
+          - "būsiet saseguši, būsit saseguši"
+          - "būsiet sasegušas, būsit sasegušas"
+      - id: third person plural
+        values:
+          - ir saseguši
+          - ir sasegušas
+          - bija saseguši
+          - bija sasegušas
+          - būs saseguši
+          - būs sasegušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sasedz**"
+      - id: first person plural
+        values:
+          - sasegsim
+      - id: second person plural
+        values:
+          - "**sasedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sasedz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sasedzot**"
+          - sasegšot
+      - id: second person, singular and plural
+        values:
+          - "**sasedzot**"
+          - sasegšot
+      - id: third person, singular and plural
+        values:
+          - "**sasedzot**"
+          - sasegšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sasedzis**"
+          - esot saseguši
+          - esot sasegusi
+          - esot sasegušas
+      - id: perfect future
+        values:
+          - "būšot **sasedzis**"
+          - būšot saseguši
+          - būšot sasegusi
+          - būšot sasegušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sasegtu
+          - sasegtu
+          - sasegtu
+          - sasegtu
+      - id: past
+        values:
+          - "būtu **sasedzis**"
+          - būtu saseguši
+          - būtu sasegusi
+          - būtu sasegušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsasedz**"
+      - id: past
+        values:
+          - "bija **jāsasedz**"
+      - id: future
+        values:
+          - "būs **jāsasedz**"
+      - id: reported
+        values:
+          - "esot **jāsasedz**"
+      - id: conditional
+        values:
+          - "būtu **jāsasedz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sasedzošs**"
+          - "**sasedzoši**"
+          - "**sasedzoša**"
+          - "**sasedzošas**"
+      - id: partly declinable
+        values:
+          - sasegdams
+          - sasegdami
+          - sasegdama
+          - sasegdamas
+      - id: indeclinable -ot
+        values:
+          - "**sasedzot**"
+          - "**sasedzot**"
+          - "**sasedzot**"
+          - "**sasedzot**"
+      - id: indeclinable -am
+        values:
+          - "**sasedzam**"
+          - "**sasedzam**"
+          - "**sasedzam**"
+          - "**sasedzam**"
+      - id: past active
+        values:
+          - "**sasedzis**"
+          - saseguši
+          - sasegusi
+          - sasegušas
+      - id: present passive
+        values:
+          - "**sasedzams**"
+          - "**sasedzami**"
+          - "**sasedzama**"
+          - "**sasedzamas**"
+      - id: past passive
+        values:
+          - sasegts
+          - sasegti
+          - sasegta
+          - sasegtas

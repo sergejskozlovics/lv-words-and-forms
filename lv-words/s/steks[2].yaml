@@ -1,0 +1,49 @@
+entry: steks
+sense: 2
+gloss: "a stack (data structure)"
+part_of_speech: noun
+gender: masculine
+declension: 1
+tags:
+  - "ai"
+usage: "IT"
+description:
+  lv: "datu struktūra, no kuras pirmo izņem pēdējo ieliktais elements"
+  en: "a data structure from which the last item added is removed first"
+  ru: "структура данных, из которой первым извлекается последний добавленный элемент"
+en:
+  - "stack"
+ru:
+  - "стек"
+lt:
+  - "dėklas"
+  - "stekas"
+et:
+  - "pinu"
+  - "stack"
+uk:
+  - "стек"
+be:
+  - "стэк"
+de:
+  - "Stapel"
+  - "Stack"
+  - "Kellerspeicher"
+fr:
+  - "pile"
+  - "stack"
+pl:
+  - "stos"
+sv:
+  - "stack"
+  - "stapel"
+examples:
+  - lv: "Rekursīvā funkcija pārpildīja steku."
+    en: "The recursive function overflowed the stack."
+    ru: "Рекурсивная функция переполнила стек."
+collocations:
+  - {lv: "steka pārpilde", en: "stack overflow", ru: "переполнение стека"}
+  - {lv: "ievietot stekā", en: "to push onto the stack", ru: "поместить в стек"}
+see_also:
+  - "steks[1]"
+inflections: "steks{noun}.yaml"

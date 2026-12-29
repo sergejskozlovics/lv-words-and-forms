@@ -1,0 +1,244 @@
+entry: pašaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pašauju**"
+          - "**pašāvu**"
+          - pašaušu
+      - id: second person singular
+        values:
+          - "**pašauj**"
+          - "**pašāvi**"
+          - pašausi
+      - id: third person singular
+        values:
+          - "**pašauj**"
+          - "**pašāva**"
+          - pašaus
+      - id: first person plural
+        values:
+          - "**pašaujam**"
+          - "**pašāvām**"
+          - pašausim
+      - id: second person plural
+        values:
+          - "**pašaujat**"
+          - "**pašāvāt**"
+          - "pašausiet, pašausit"
+      - id: third person plural
+        values:
+          - "**pašauj**"
+          - "**pašāva**"
+          - pašaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pašāvis**"
+          - "esmu **pašāvusi**"
+          - "biju **pašāvis**"
+          - "biju **pašāvusi**"
+          - "būšu **pašāvis**"
+          - "būšu **pašāvusi**"
+      - id: second person singular
+        values:
+          - "esi **pašāvis**"
+          - "esi **pašāvusi**"
+          - "biji **pašāvis**"
+          - "biji **pašāvusi**"
+          - "būsi **pašāvis**"
+          - "būsi **pašāvusi**"
+      - id: third person singular
+        values:
+          - "ir **pašāvis**"
+          - "ir **pašāvusi**"
+          - "bija **pašāvis**"
+          - "bija **pašāvusi**"
+          - "būs **pašāvis**"
+          - "būs **pašāvusi**"
+      - id: first person plural
+        values:
+          - "esam **pašāvuši**"
+          - "esam **pašāvušas**"
+          - "bijām **pašāvuši**"
+          - "bijām **pašāvušas**"
+          - "būsim **pašāvuši**"
+          - "būsim **pašāvušas**"
+      - id: second person plural
+        values:
+          - "esat **pašāvuši**"
+          - "esat **pašāvušas**"
+          - "bijāt **pašāvuši**"
+          - "bijāt **pašāvušas**"
+          - "būsiet **pašāvuši**, būsit **pašāvuši**"
+          - "būsiet **pašāvušas**, būsit **pašāvušas**"
+      - id: third person plural
+        values:
+          - "ir **pašāvuši**"
+          - "ir **pašāvušas**"
+          - "bija **pašāvuši**"
+          - "bija **pašāvušas**"
+          - "būs **pašāvuši**"
+          - "būs **pašāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pašauj**"
+      - id: first person plural
+        values:
+          - pašausim
+      - id: second person plural
+        values:
+          - "**pašaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pašauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pašaujot**"
+          - pašaušot
+      - id: second person, singular and plural
+        values:
+          - "**pašaujot**"
+          - pašaušot
+      - id: third person, singular and plural
+        values:
+          - "**pašaujot**"
+          - pašaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pašāvis**"
+          - "esot **pašāvuši**"
+          - "esot **pašāvusi**"
+          - "esot **pašāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **pašāvis**"
+          - "būšot **pašāvuši**"
+          - "būšot **pašāvusi**"
+          - "būšot **pašāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pašautu
+          - pašautu
+          - pašautu
+          - pašautu
+      - id: past
+        values:
+          - "būtu **pašāvis**"
+          - "būtu **pašāvuši**"
+          - "būtu **pašāvusi**"
+          - "būtu **pašāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpašauj**"
+      - id: past
+        values:
+          - "bija **jāpašauj**"
+      - id: future
+        values:
+          - "būs **jāpašauj**"
+      - id: reported
+        values:
+          - "esot **jāpašauj**"
+      - id: conditional
+        values:
+          - "būtu **jāpašauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pašaujošs**"
+          - "**pašaujoši**"
+          - "**pašaujoša**"
+          - "**pašaujošas**"
+      - id: partly declinable
+        values:
+          - pašaudams
+          - pašaudami
+          - pašaudama
+          - pašaudamas
+      - id: indeclinable -ot
+        values:
+          - "**pašaujot**"
+          - "**pašaujot**"
+          - "**pašaujot**"
+          - "**pašaujot**"
+      - id: indeclinable -am
+        values:
+          - "**pašaujam**"
+          - "**pašaujam**"
+          - "**pašaujam**"
+          - "**pašaujam**"
+      - id: past active
+        values:
+          - "**pašāvis**"
+          - "**pašāvuši**"
+          - "**pašāvusi**"
+          - "**pašāvušas**"
+      - id: present passive
+        values:
+          - "**pašaujams**"
+          - "**pašaujami**"
+          - "**pašaujama**"
+          - "**pašaujamas**"
+      - id: past passive
+        values:
+          - pašauts
+          - pašauti
+          - pašauta
+          - pašautas

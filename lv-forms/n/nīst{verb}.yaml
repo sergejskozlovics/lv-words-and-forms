@@ -1,0 +1,244 @@
+entry: nīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nīstu
+          - "**nīdu**"
+          - "**nīdīšu**"
+      - id: second person singular
+        values:
+          - nīsti
+          - "**nīdi**"
+          - "**nīdīsi**"
+      - id: third person singular
+        values:
+          - nīst
+          - "**nīda**"
+          - "**nīdīs**"
+      - id: first person plural
+        values:
+          - nīstam
+          - "**nīdām**"
+          - "**nīdīsim**"
+      - id: second person plural
+        values:
+          - nīstat
+          - "**nīdāt**"
+          - "**nīdīsiet**, **nīdīsit**"
+      - id: third person plural
+        values:
+          - nīst
+          - "**nīda**"
+          - "**nīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nīdis**"
+          - "esmu **nīdusi**"
+          - "biju **nīdis**"
+          - "biju **nīdusi**"
+          - "būšu **nīdis**"
+          - "būšu **nīdusi**"
+      - id: second person singular
+        values:
+          - "esi **nīdis**"
+          - "esi **nīdusi**"
+          - "biji **nīdis**"
+          - "biji **nīdusi**"
+          - "būsi **nīdis**"
+          - "būsi **nīdusi**"
+      - id: third person singular
+        values:
+          - "ir **nīdis**"
+          - "ir **nīdusi**"
+          - "bija **nīdis**"
+          - "bija **nīdusi**"
+          - "būs **nīdis**"
+          - "būs **nīdusi**"
+      - id: first person plural
+        values:
+          - "esam **nīduši**"
+          - "esam **nīdušas**"
+          - "bijām **nīduši**"
+          - "bijām **nīdušas**"
+          - "būsim **nīduši**"
+          - "būsim **nīdušas**"
+      - id: second person plural
+        values:
+          - "esat **nīduši**"
+          - "esat **nīdušas**"
+          - "bijāt **nīduši**"
+          - "bijāt **nīdušas**"
+          - "būsiet **nīduši**, būsit **nīduši**"
+          - "būsiet **nīdušas**, būsit **nīdušas**"
+      - id: third person plural
+        values:
+          - "ir **nīduši**"
+          - "ir **nīdušas**"
+          - "bija **nīduši**"
+          - "bija **nīdušas**"
+          - "būs **nīduši**"
+          - "būs **nīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nīsti
+      - id: first person plural
+        values:
+          - "**nīdīsim**"
+      - id: second person plural
+        values:
+          - nīstiet
+      - id: third person, singular and plural
+        values:
+          - lai nīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nīstot
+          - "**nīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - nīstot
+          - "**nīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - nīstot
+          - "**nīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nīdis**"
+          - "esot **nīduši**"
+          - "esot **nīdusi**"
+          - "esot **nīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **nīdis**"
+          - "būšot **nīduši**"
+          - "būšot **nīdusi**"
+          - "būšot **nīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nīstu
+          - nīstu
+          - nīstu
+          - nīstu
+      - id: past
+        values:
+          - "būtu **nīdis**"
+          - "būtu **nīduši**"
+          - "būtu **nīdusi**"
+          - "būtu **nīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānīst
+      - id: past
+        values:
+          - bija jānīst
+      - id: future
+        values:
+          - būs jānīst
+      - id: reported
+        values:
+          - esot jānīst
+      - id: conditional
+        values:
+          - būtu jānīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nīstošs
+          - nīstoši
+          - nīstoša
+          - nīstošas
+      - id: partly declinable
+        values:
+          - "**nīzdams**"
+          - "**nīzdami**"
+          - "**nīzdama**"
+          - "**nīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - nīstot
+          - nīstot
+          - nīstot
+          - nīstot
+      - id: indeclinable -am
+        values:
+          - nīstam
+          - nīstam
+          - nīstam
+          - nīstam
+      - id: past active
+        values:
+          - "**nīdis**"
+          - "**nīduši**"
+          - "**nīdusi**"
+          - "**nīdušas**"
+      - id: present passive
+        values:
+          - nīstams
+          - nīstami
+          - nīstama
+          - nīstamas
+      - id: past passive
+        values:
+          - nīsts
+          - nīsti
+          - nīsta
+          - nīstas

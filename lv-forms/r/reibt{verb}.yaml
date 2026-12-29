@@ -1,0 +1,244 @@
+entry: reibt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - reibstu
+          - reibu
+          - reibšu
+      - id: second person singular
+        values:
+          - reibsti
+          - reibi
+          - reibsi
+      - id: third person singular
+        values:
+          - reibst
+          - reiba
+          - reibs
+      - id: first person plural
+        values:
+          - reibstam
+          - reibām
+          - reibsim
+      - id: second person plural
+        values:
+          - reibstat
+          - reibāt
+          - "reibsiet, reibsit"
+      - id: third person plural
+        values:
+          - reibst
+          - reiba
+          - reibs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu reibis
+          - esmu reibusi
+          - biju reibis
+          - biju reibusi
+          - būšu reibis
+          - būšu reibusi
+      - id: second person singular
+        values:
+          - esi reibis
+          - esi reibusi
+          - biji reibis
+          - biji reibusi
+          - būsi reibis
+          - būsi reibusi
+      - id: third person singular
+        values:
+          - ir reibis
+          - ir reibusi
+          - bija reibis
+          - bija reibusi
+          - būs reibis
+          - būs reibusi
+      - id: first person plural
+        values:
+          - esam reibuši
+          - esam reibušas
+          - bijām reibuši
+          - bijām reibušas
+          - būsim reibuši
+          - būsim reibušas
+      - id: second person plural
+        values:
+          - esat reibuši
+          - esat reibušas
+          - bijāt reibuši
+          - bijāt reibušas
+          - "būsiet reibuši, būsit reibuši"
+          - "būsiet reibušas, būsit reibušas"
+      - id: third person plural
+        values:
+          - ir reibuši
+          - ir reibušas
+          - bija reibuši
+          - bija reibušas
+          - būs reibuši
+          - būs reibušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - reibsti
+      - id: first person plural
+        values:
+          - reibsim
+      - id: second person plural
+        values:
+          - reibstiet
+      - id: third person, singular and plural
+        values:
+          - lai reibst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - reibstot
+          - reibšot
+      - id: second person, singular and plural
+        values:
+          - reibstot
+          - reibšot
+      - id: third person, singular and plural
+        values:
+          - reibstot
+          - reibšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot reibis
+          - esot reibuši
+          - esot reibusi
+          - esot reibušas
+      - id: perfect future
+        values:
+          - būšot reibis
+          - būšot reibuši
+          - būšot reibusi
+          - būšot reibušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - reibtu
+          - reibtu
+          - reibtu
+          - reibtu
+      - id: past
+        values:
+          - būtu reibis
+          - būtu reibuši
+          - būtu reibusi
+          - būtu reibušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāreibst
+      - id: past
+        values:
+          - bija jāreibst
+      - id: future
+        values:
+          - būs jāreibst
+      - id: reported
+        values:
+          - esot jāreibst
+      - id: conditional
+        values:
+          - būtu jāreibst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - reibstošs
+          - reibstoši
+          - reibstoša
+          - reibstošas
+      - id: partly declinable
+        values:
+          - reibdams
+          - reibdami
+          - reibdama
+          - reibdamas
+      - id: indeclinable -ot
+        values:
+          - reibstot
+          - reibstot
+          - reibstot
+          - reibstot
+      - id: indeclinable -am
+        values:
+          - reibstam
+          - reibstam
+          - reibstam
+          - reibstam
+      - id: past active
+        values:
+          - reibis
+          - reibuši
+          - reibusi
+          - reibušas
+      - id: present passive
+        values:
+          - reibstams
+          - reibstami
+          - reibstama
+          - reibstamas
+      - id: past passive
+        values:
+          - reibts
+          - reibti
+          - reibta
+          - reibtas

@@ -1,0 +1,244 @@
+entry: sakauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sakaujos**"
+          - "**sakāvos**"
+          - sakaušos
+      - id: second person singular
+        values:
+          - "**sakaujies**"
+          - "**sakāvies**"
+          - sakausies
+      - id: third person singular
+        values:
+          - "**sakaujas**"
+          - "**sakāvās**"
+          - sakausies
+      - id: first person plural
+        values:
+          - "**sakaujamies**"
+          - "**sakāvāmies**"
+          - sakausimies
+      - id: second person plural
+        values:
+          - "**sakaujaties**"
+          - "**sakāvāties**"
+          - "sakausieties, sakausities"
+      - id: third person plural
+        values:
+          - "**sakaujas**"
+          - "**sakāvās**"
+          - sakausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sakāvies**"
+          - "esmu **sakāvusies**"
+          - "biju **sakāvies**"
+          - "biju **sakāvusies**"
+          - "būšu **sakāvies**"
+          - "būšu **sakāvusies**"
+      - id: second person singular
+        values:
+          - "esi **sakāvies**"
+          - "esi **sakāvusies**"
+          - "biji **sakāvies**"
+          - "biji **sakāvusies**"
+          - "būsi **sakāvies**"
+          - "būsi **sakāvusies**"
+      - id: third person singular
+        values:
+          - "ir **sakāvies**"
+          - "ir **sakāvusies**"
+          - "bija **sakāvies**"
+          - "bija **sakāvusies**"
+          - "būs **sakāvies**"
+          - "būs **sakāvusies**"
+      - id: first person plural
+        values:
+          - "esam **sakāvušies**"
+          - "esam **sakāvušās**"
+          - "bijām **sakāvušies**"
+          - "bijām **sakāvušās**"
+          - "būsim **sakāvušies**"
+          - "būsim **sakāvušās**"
+      - id: second person plural
+        values:
+          - "esat **sakāvušies**"
+          - "esat **sakāvušās**"
+          - "bijāt **sakāvušies**"
+          - "bijāt **sakāvušās**"
+          - "būsiet **sakāvušies**, būsit **sakāvušies**"
+          - "būsiet **sakāvušās**, būsit **sakāvušās**"
+      - id: third person plural
+        values:
+          - "ir **sakāvušies**"
+          - "ir **sakāvušās**"
+          - "bija **sakāvušies**"
+          - "bija **sakāvušās**"
+          - "būs **sakāvušies**"
+          - "būs **sakāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sakaujies**"
+      - id: first person plural
+        values:
+          - sakausimies
+      - id: second person plural
+        values:
+          - "**sakaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sakaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sakaujoties**"
+          - sakaušoties
+      - id: second person, singular and plural
+        values:
+          - "**sakaujoties**"
+          - sakaušoties
+      - id: third person, singular and plural
+        values:
+          - "**sakaujoties**"
+          - sakaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sakāvies**"
+          - "esot **sakāvušies**"
+          - "esot **sakāvusies**"
+          - "esot **sakāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **sakāvies**"
+          - "būšot **sakāvušies**"
+          - "būšot **sakāvusies**"
+          - "būšot **sakāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sakautos
+          - sakautos
+          - sakautos
+          - sakautos
+      - id: past
+        values:
+          - "būtu **sakāvies**"
+          - "būtu **sakāvušies**"
+          - "būtu **sakāvusies**"
+          - "būtu **sakāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsakaujas**"
+      - id: past
+        values:
+          - "bija **jāsakaujas**"
+      - id: future
+        values:
+          - "būs **jāsakaujas**"
+      - id: reported
+        values:
+          - "esot **jāsakaujas**"
+      - id: conditional
+        values:
+          - "būtu **jāsakaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sakaujošies**"
+          - "**sakaujošies**"
+          - "**sakaujošās**"
+          - "**sakaujošās**"
+      - id: partly declinable
+        values:
+          - sakaudamies
+          - sakaudamies
+          - sakaudamās
+          - sakaudamās
+      - id: indeclinable -ot
+        values:
+          - "**sakaujoties**"
+          - "**sakaujoties**"
+          - "**sakaujoties**"
+          - "**sakaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**sakaujamies**"
+          - "**sakaujamies**"
+          - "**sakaujamies**"
+          - "**sakaujamies**"
+      - id: past active
+        values:
+          - "**sakāvies**"
+          - "**sakāvušies**"
+          - "**sakāvusies**"
+          - "**sakāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

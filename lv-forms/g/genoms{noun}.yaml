@@ -1,0 +1,39 @@
+entry: genoms
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - genoms
+          - genomi
+      - id: genitive
+        values:
+          - genoma
+          - genomu
+      - id: dative
+        values:
+          - genomam
+          - genomiem
+      - id: accusative
+        values:
+          - genomu
+          - genomus
+      - id: instrumental
+        values:
+          - ar genomu
+          - ar genomiem
+      - id: locative
+        values:
+          - genomā
+          - genomos
+      - id: vocative
+        values:
+          - "genoms, genom"
+          - genomi

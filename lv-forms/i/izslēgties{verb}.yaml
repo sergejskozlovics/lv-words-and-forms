@@ -1,0 +1,244 @@
+entry: izslēgties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izslēdzos**"
+          - "**izslēdzos**"
+          - izslēgšos
+      - id: second person singular
+        values:
+          - "**izslēdzies**"
+          - "**izslēdzies**"
+          - izslēgsies
+      - id: third person singular
+        values:
+          - "**izslēdzas**"
+          - "**izslēdzās**"
+          - izslēgsies
+      - id: first person plural
+        values:
+          - "**izslēdzamies**"
+          - "**izslēdzāmies**"
+          - izslēgsimies
+      - id: second person plural
+        values:
+          - "**izslēdzaties**"
+          - "**izslēdzāties**"
+          - "izslēgsieties, izslēgsities"
+      - id: third person plural
+        values:
+          - "**izslēdzas**"
+          - "**izslēdzās**"
+          - izslēgsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izslēdzies**"
+          - esmu izslēgusies
+          - "biju **izslēdzies**"
+          - biju izslēgusies
+          - "būšu **izslēdzies**"
+          - būšu izslēgusies
+      - id: second person singular
+        values:
+          - "esi **izslēdzies**"
+          - esi izslēgusies
+          - "biji **izslēdzies**"
+          - biji izslēgusies
+          - "būsi **izslēdzies**"
+          - būsi izslēgusies
+      - id: third person singular
+        values:
+          - "ir **izslēdzies**"
+          - ir izslēgusies
+          - "bija **izslēdzies**"
+          - bija izslēgusies
+          - "būs **izslēdzies**"
+          - būs izslēgusies
+      - id: first person plural
+        values:
+          - esam izslēgušies
+          - esam izslēgušās
+          - bijām izslēgušies
+          - bijām izslēgušās
+          - būsim izslēgušies
+          - būsim izslēgušās
+      - id: second person plural
+        values:
+          - esat izslēgušies
+          - esat izslēgušās
+          - bijāt izslēgušies
+          - bijāt izslēgušās
+          - "būsiet izslēgušies, būsit izslēgušies"
+          - "būsiet izslēgušās, būsit izslēgušās"
+      - id: third person plural
+        values:
+          - ir izslēgušies
+          - ir izslēgušās
+          - bija izslēgušies
+          - bija izslēgušās
+          - būs izslēgušies
+          - būs izslēgušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izslēdzies**"
+      - id: first person plural
+        values:
+          - izslēgsimies
+      - id: second person plural
+        values:
+          - "**izslēdzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izslēdzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izslēdzoties**"
+          - izslēgšoties
+      - id: second person, singular and plural
+        values:
+          - "**izslēdzoties**"
+          - izslēgšoties
+      - id: third person, singular and plural
+        values:
+          - "**izslēdzoties**"
+          - izslēgšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izslēdzies**"
+          - esot izslēgušies
+          - esot izslēgusies
+          - esot izslēgušās
+      - id: perfect future
+        values:
+          - "būšot **izslēdzies**"
+          - būšot izslēgušies
+          - būšot izslēgusies
+          - būšot izslēgušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izslēgtos
+          - izslēgtos
+          - izslēgtos
+          - izslēgtos
+      - id: past
+        values:
+          - "būtu **izslēdzies**"
+          - būtu izslēgušies
+          - būtu izslēgusies
+          - būtu izslēgušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizslēdzas**"
+      - id: past
+        values:
+          - "bija **jāizslēdzas**"
+      - id: future
+        values:
+          - "būs **jāizslēdzas**"
+      - id: reported
+        values:
+          - "esot **jāizslēdzas**"
+      - id: conditional
+        values:
+          - "būtu **jāizslēdzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izslēdzošies**"
+          - "**izslēdzošies**"
+          - "**izslēdzošās**"
+          - "**izslēdzošās**"
+      - id: partly declinable
+        values:
+          - izslēgdamies
+          - izslēgdamies
+          - izslēgdamās
+          - izslēgdamās
+      - id: indeclinable -ot
+        values:
+          - "**izslēdzoties**"
+          - "**izslēdzoties**"
+          - "**izslēdzoties**"
+          - "**izslēdzoties**"
+      - id: indeclinable -am
+        values:
+          - "**izslēdzamies**"
+          - "**izslēdzamies**"
+          - "**izslēdzamies**"
+          - "**izslēdzamies**"
+      - id: past active
+        values:
+          - "**izslēdzies**"
+          - izslēgušies
+          - izslēgusies
+          - izslēgušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

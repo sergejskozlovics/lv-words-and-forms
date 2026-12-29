@@ -1,0 +1,244 @@
+entry: sirgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sirgstu
+          - sirgu
+          - sirgšu
+      - id: second person singular
+        values:
+          - sirgsti
+          - sirgi
+          - sirgsi
+      - id: third person singular
+        values:
+          - sirgst
+          - sirga
+          - sirgs
+      - id: first person plural
+        values:
+          - sirgstam
+          - sirgām
+          - sirgsim
+      - id: second person plural
+        values:
+          - sirgstat
+          - sirgāt
+          - "sirgsiet, sirgsit"
+      - id: third person plural
+        values:
+          - sirgst
+          - sirga
+          - sirgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sirdzis**"
+          - esmu sirgusi
+          - "biju **sirdzis**"
+          - biju sirgusi
+          - "būšu **sirdzis**"
+          - būšu sirgusi
+      - id: second person singular
+        values:
+          - "esi **sirdzis**"
+          - esi sirgusi
+          - "biji **sirdzis**"
+          - biji sirgusi
+          - "būsi **sirdzis**"
+          - būsi sirgusi
+      - id: third person singular
+        values:
+          - "ir **sirdzis**"
+          - ir sirgusi
+          - "bija **sirdzis**"
+          - bija sirgusi
+          - "būs **sirdzis**"
+          - būs sirgusi
+      - id: first person plural
+        values:
+          - esam sirguši
+          - esam sirgušas
+          - bijām sirguši
+          - bijām sirgušas
+          - būsim sirguši
+          - būsim sirgušas
+      - id: second person plural
+        values:
+          - esat sirguši
+          - esat sirgušas
+          - bijāt sirguši
+          - bijāt sirgušas
+          - "būsiet sirguši, būsit sirguši"
+          - "būsiet sirgušas, būsit sirgušas"
+      - id: third person plural
+        values:
+          - ir sirguši
+          - ir sirgušas
+          - bija sirguši
+          - bija sirgušas
+          - būs sirguši
+          - būs sirgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sirgsti
+      - id: first person plural
+        values:
+          - sirgsim
+      - id: second person plural
+        values:
+          - sirgstiet
+      - id: third person, singular and plural
+        values:
+          - lai sirgst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sirgstot
+          - sirgšot
+      - id: second person, singular and plural
+        values:
+          - sirgstot
+          - sirgšot
+      - id: third person, singular and plural
+        values:
+          - sirgstot
+          - sirgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sirdzis**"
+          - esot sirguši
+          - esot sirgusi
+          - esot sirgušas
+      - id: perfect future
+        values:
+          - "būšot **sirdzis**"
+          - būšot sirguši
+          - būšot sirgusi
+          - būšot sirgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sirgtu
+          - sirgtu
+          - sirgtu
+          - sirgtu
+      - id: past
+        values:
+          - "būtu **sirdzis**"
+          - būtu sirguši
+          - būtu sirgusi
+          - būtu sirgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsirgst
+      - id: past
+        values:
+          - bija jāsirgst
+      - id: future
+        values:
+          - būs jāsirgst
+      - id: reported
+        values:
+          - esot jāsirgst
+      - id: conditional
+        values:
+          - būtu jāsirgst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sirgstošs
+          - sirgstoši
+          - sirgstoša
+          - sirgstošas
+      - id: partly declinable
+        values:
+          - sirgdams
+          - sirgdami
+          - sirgdama
+          - sirgdamas
+      - id: indeclinable -ot
+        values:
+          - sirgstot
+          - sirgstot
+          - sirgstot
+          - sirgstot
+      - id: indeclinable -am
+        values:
+          - sirgstam
+          - sirgstam
+          - sirgstam
+          - sirgstam
+      - id: past active
+        values:
+          - "**sirdzis**"
+          - sirguši
+          - sirgusi
+          - sirgušas
+      - id: present passive
+        values:
+          - sirgstams
+          - sirgstami
+          - sirgstama
+          - sirgstamas
+      - id: past passive
+        values:
+          - sirgts
+          - sirgti
+          - sirgta
+          - sirgtas

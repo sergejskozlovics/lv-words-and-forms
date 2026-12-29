@@ -1,0 +1,244 @@
+entry: paklīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - paklīstu
+          - "**paklīdu**"
+          - "**paklīdīšu**"
+      - id: second person singular
+        values:
+          - paklīsti
+          - "**paklīdi**"
+          - "**paklīdīsi**"
+      - id: third person singular
+        values:
+          - paklīst
+          - "**paklīda**"
+          - "**paklīdīs**"
+      - id: first person plural
+        values:
+          - paklīstam
+          - "**paklīdām**"
+          - "**paklīdīsim**"
+      - id: second person plural
+        values:
+          - paklīstat
+          - "**paklīdāt**"
+          - "**paklīdīsiet**, **paklīdīsit**"
+      - id: third person plural
+        values:
+          - paklīst
+          - "**paklīda**"
+          - "**paklīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paklīdis**"
+          - "esmu **paklīdusi**"
+          - "biju **paklīdis**"
+          - "biju **paklīdusi**"
+          - "būšu **paklīdis**"
+          - "būšu **paklīdusi**"
+      - id: second person singular
+        values:
+          - "esi **paklīdis**"
+          - "esi **paklīdusi**"
+          - "biji **paklīdis**"
+          - "biji **paklīdusi**"
+          - "būsi **paklīdis**"
+          - "būsi **paklīdusi**"
+      - id: third person singular
+        values:
+          - "ir **paklīdis**"
+          - "ir **paklīdusi**"
+          - "bija **paklīdis**"
+          - "bija **paklīdusi**"
+          - "būs **paklīdis**"
+          - "būs **paklīdusi**"
+      - id: first person plural
+        values:
+          - "esam **paklīduši**"
+          - "esam **paklīdušas**"
+          - "bijām **paklīduši**"
+          - "bijām **paklīdušas**"
+          - "būsim **paklīduši**"
+          - "būsim **paklīdušas**"
+      - id: second person plural
+        values:
+          - "esat **paklīduši**"
+          - "esat **paklīdušas**"
+          - "bijāt **paklīduši**"
+          - "bijāt **paklīdušas**"
+          - "būsiet **paklīduši**, būsit **paklīduši**"
+          - "būsiet **paklīdušas**, būsit **paklīdušas**"
+      - id: third person plural
+        values:
+          - "ir **paklīduši**"
+          - "ir **paklīdušas**"
+          - "bija **paklīduši**"
+          - "bija **paklīdušas**"
+          - "būs **paklīduši**"
+          - "būs **paklīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - paklīsti
+      - id: first person plural
+        values:
+          - "**paklīdīsim**"
+      - id: second person plural
+        values:
+          - paklīstiet
+      - id: third person, singular and plural
+        values:
+          - lai paklīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - paklīstot
+          - "**paklīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - paklīstot
+          - "**paklīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - paklīstot
+          - "**paklīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paklīdis**"
+          - "esot **paklīduši**"
+          - "esot **paklīdusi**"
+          - "esot **paklīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **paklīdis**"
+          - "būšot **paklīduši**"
+          - "būšot **paklīdusi**"
+          - "būšot **paklīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paklīstu
+          - paklīstu
+          - paklīstu
+          - paklīstu
+      - id: past
+        values:
+          - "būtu **paklīdis**"
+          - "būtu **paklīduši**"
+          - "būtu **paklīdusi**"
+          - "būtu **paklīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpaklīst
+      - id: past
+        values:
+          - bija jāpaklīst
+      - id: future
+        values:
+          - būs jāpaklīst
+      - id: reported
+        values:
+          - esot jāpaklīst
+      - id: conditional
+        values:
+          - būtu jāpaklīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - paklīstošs
+          - paklīstoši
+          - paklīstoša
+          - paklīstošas
+      - id: partly declinable
+        values:
+          - "**paklīzdams**"
+          - "**paklīzdami**"
+          - "**paklīzdama**"
+          - "**paklīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - paklīstot
+          - paklīstot
+          - paklīstot
+          - paklīstot
+      - id: indeclinable -am
+        values:
+          - paklīstam
+          - paklīstam
+          - paklīstam
+          - paklīstam
+      - id: past active
+        values:
+          - "**paklīdis**"
+          - "**paklīduši**"
+          - "**paklīdusi**"
+          - "**paklīdušas**"
+      - id: present passive
+        values:
+          - paklīstams
+          - paklīstami
+          - paklīstama
+          - paklīstamas
+      - id: past passive
+        values:
+          - paklīsts
+          - paklīsti
+          - paklīsta
+          - paklīstas

@@ -1,0 +1,244 @@
+entry: jādīt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**jādu**"
+          - "**jādīju**"
+          - "**jādīšu**"
+      - id: second person singular
+        values:
+          - "**jādi**"
+          - "**jādīji**"
+          - "**jādīsi**"
+      - id: third person singular
+        values:
+          - "**jāda**"
+          - "**jādīja**"
+          - "**jādīs**"
+      - id: first person plural
+        values:
+          - "**jādām**"
+          - "**jādījām**"
+          - "**jādīsim**"
+      - id: second person plural
+        values:
+          - "**jādāt**"
+          - "**jādījāt**"
+          - "**jādīsiet**, **jādīsit**"
+      - id: third person plural
+        values:
+          - "**jāda**"
+          - "**jādīja**"
+          - "**jādīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **jādījis**"
+          - "esmu **jādījusi**"
+          - "biju **jādījis**"
+          - "biju **jādījusi**"
+          - "būšu **jādījis**"
+          - "būšu **jādījusi**"
+      - id: second person singular
+        values:
+          - "esi **jādījis**"
+          - "esi **jādījusi**"
+          - "biji **jādījis**"
+          - "biji **jādījusi**"
+          - "būsi **jādījis**"
+          - "būsi **jādījusi**"
+      - id: third person singular
+        values:
+          - "ir **jādījis**"
+          - "ir **jādījusi**"
+          - "bija **jādījis**"
+          - "bija **jādījusi**"
+          - "būs **jādījis**"
+          - "būs **jādījusi**"
+      - id: first person plural
+        values:
+          - "esam **jādījuši**"
+          - "esam **jādījušas**"
+          - "bijām **jādījuši**"
+          - "bijām **jādījušas**"
+          - "būsim **jādījuši**"
+          - "būsim **jādījušas**"
+      - id: second person plural
+        values:
+          - "esat **jādījuši**"
+          - "esat **jādījušas**"
+          - "bijāt **jādījuši**"
+          - "bijāt **jādījušas**"
+          - "būsiet **jādījuši**, būsit **jādījuši**"
+          - "būsiet **jādījušas**, būsit **jādījušas**"
+      - id: third person plural
+        values:
+          - "ir **jādījuši**"
+          - "ir **jādījušas**"
+          - "bija **jādījuši**"
+          - "bija **jādījušas**"
+          - "būs **jādījuši**"
+          - "būs **jādījušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**jādi**"
+      - id: first person plural
+        values:
+          - "**jādīsim**, **jādām**"
+      - id: second person plural
+        values:
+          - "**jādiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **jāda**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**jādot**"
+          - "**jādīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**jādot**"
+          - "**jādīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**jādot**"
+          - "**jādīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **jādījis**"
+          - "esot **jādījuši**"
+          - "esot **jādījusi**"
+          - "esot **jādījušas**"
+      - id: perfect future
+        values:
+          - "būšot **jādījis**"
+          - "būšot **jādījuši**"
+          - "būšot **jādījusi**"
+          - "būšot **jādījušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**jādītu**"
+          - "**jādītu**"
+          - "**jādītu**"
+          - "**jādītu**"
+      - id: past
+        values:
+          - "būtu **jādījis**"
+          - "būtu **jādījuši**"
+          - "būtu **jādījusi**"
+          - "būtu **jādījušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jājāda
+      - id: past
+        values:
+          - bija jājāda
+      - id: future
+        values:
+          - būs jājāda
+      - id: reported
+        values:
+          - esot jājāda
+      - id: conditional
+        values:
+          - būtu jājāda
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**jādošs**"
+          - "**jādoši**"
+          - "**jādoša**"
+          - "**jādošas**"
+      - id: partly declinable
+        values:
+          - "**jādīdams**"
+          - "**jādīdami**"
+          - "**jādīdama**"
+          - "**jādīdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**jādot**"
+          - "**jādot**"
+          - "**jādot**"
+          - "**jādot**"
+      - id: indeclinable -am
+        values:
+          - "**jādām**"
+          - "**jādām**"
+          - "**jādām**"
+          - "**jādām**"
+      - id: past active
+        values:
+          - "**jādījis**"
+          - "**jādījuši**"
+          - "**jādījusi**"
+          - "**jādījušas**"
+      - id: present passive
+        values:
+          - "**jādāms**"
+          - "**jādāmi**"
+          - "**jādāma**"
+          - "**jādāmas**"
+      - id: past passive
+        values:
+          - "**jādīts**"
+          - "**jādīti**"
+          - "**jādīta**"
+          - "**jādītas**"

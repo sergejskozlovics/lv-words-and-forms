@@ -1,0 +1,245 @@
+entry: padzīt
+part-of-speech: verb
+conjugation: 1
+variant: padzen
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**padzenu**"
+          - "**padzinu**"
+          - padzīšu
+      - id: second person singular
+        values:
+          - "**padzen**"
+          - "**padzini**"
+          - padzīsi
+      - id: third person singular
+        values:
+          - "**padzen**"
+          - "**padzina**"
+          - padzīs
+      - id: first person plural
+        values:
+          - "**padzenam**"
+          - "**padzinām**"
+          - padzīsim
+      - id: second person plural
+        values:
+          - "**padzenat**"
+          - "**padzināt**"
+          - "padzīsiet, padzīsit"
+      - id: third person plural
+        values:
+          - "**padzen**"
+          - "**padzina**"
+          - padzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **padzinis**"
+          - "esmu **padzinusi**"
+          - "biju **padzinis**"
+          - "biju **padzinusi**"
+          - "būšu **padzinis**"
+          - "būšu **padzinusi**"
+      - id: second person singular
+        values:
+          - "esi **padzinis**"
+          - "esi **padzinusi**"
+          - "biji **padzinis**"
+          - "biji **padzinusi**"
+          - "būsi **padzinis**"
+          - "būsi **padzinusi**"
+      - id: third person singular
+        values:
+          - "ir **padzinis**"
+          - "ir **padzinusi**"
+          - "bija **padzinis**"
+          - "bija **padzinusi**"
+          - "būs **padzinis**"
+          - "būs **padzinusi**"
+      - id: first person plural
+        values:
+          - "esam **padzinuši**"
+          - "esam **padzinušas**"
+          - "bijām **padzinuši**"
+          - "bijām **padzinušas**"
+          - "būsim **padzinuši**"
+          - "būsim **padzinušas**"
+      - id: second person plural
+        values:
+          - "esat **padzinuši**"
+          - "esat **padzinušas**"
+          - "bijāt **padzinuši**"
+          - "bijāt **padzinušas**"
+          - "būsiet **padzinuši**, būsit **padzinuši**"
+          - "būsiet **padzinušas**, būsit **padzinušas**"
+      - id: third person plural
+        values:
+          - "ir **padzinuši**"
+          - "ir **padzinušas**"
+          - "bija **padzinuši**"
+          - "bija **padzinušas**"
+          - "būs **padzinuši**"
+          - "būs **padzinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**padzen**"
+      - id: first person plural
+        values:
+          - "padzīsim, **padzenam**"
+      - id: second person plural
+        values:
+          - "**padzeniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **padzen**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**padzenot**"
+          - padzīšot
+      - id: second person, singular and plural
+        values:
+          - "**padzenot**"
+          - padzīšot
+      - id: third person, singular and plural
+        values:
+          - "**padzenot**"
+          - padzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **padzinis**"
+          - "esot **padzinuši**"
+          - "esot **padzinusi**"
+          - "esot **padzinušas**"
+      - id: perfect future
+        values:
+          - "būšot **padzinis**"
+          - "būšot **padzinuši**"
+          - "būšot **padzinusi**"
+          - "būšot **padzinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - padzītu
+          - padzītu
+          - padzītu
+          - padzītu
+      - id: past
+        values:
+          - "būtu **padzinis**"
+          - "būtu **padzinuši**"
+          - "būtu **padzinusi**"
+          - "būtu **padzinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpadzen**"
+      - id: past
+        values:
+          - "bija **jāpadzen**"
+      - id: future
+        values:
+          - "būs **jāpadzen**"
+      - id: reported
+        values:
+          - "esot **jāpadzen**"
+      - id: conditional
+        values:
+          - "būtu **jāpadzen**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**padzenošs**"
+          - "**padzenoši**"
+          - "**padzenoša**"
+          - "**padzenošas**"
+      - id: partly declinable
+        values:
+          - padzīdams
+          - padzīdami
+          - padzīdama
+          - padzīdamas
+      - id: indeclinable -ot
+        values:
+          - "**padzenot**"
+          - "**padzenot**"
+          - "**padzenot**"
+          - "**padzenot**"
+      - id: indeclinable -am
+        values:
+          - "**padzenam**"
+          - "**padzenam**"
+          - "**padzenam**"
+          - "**padzenam**"
+      - id: past active
+        values:
+          - "**padzinis**"
+          - "**padzinuši**"
+          - "**padzinusi**"
+          - "**padzinušas**"
+      - id: present passive
+        values:
+          - "**padzenams**"
+          - "**padzenami**"
+          - "**padzenama**"
+          - "**padzenamas**"
+      - id: past passive
+        values:
+          - padzīts
+          - padzīti
+          - padzīta
+          - padzītas

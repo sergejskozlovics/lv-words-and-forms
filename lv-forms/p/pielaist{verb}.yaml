@@ -1,0 +1,244 @@
+entry: pielaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pielaižu**"
+          - "**pielaidu**"
+          - "**pielaidīšu**"
+      - id: second person singular
+        values:
+          - "**pielaid**"
+          - "**pielaidi**"
+          - "**pielaidīsi**"
+      - id: third person singular
+        values:
+          - "**pielaiž**"
+          - "**pielaida**"
+          - "**pielaidīs**"
+      - id: first person plural
+        values:
+          - "**pielaižam**"
+          - "**pielaidām**"
+          - "**pielaidīsim**"
+      - id: second person plural
+        values:
+          - "**pielaižat**"
+          - "**pielaidāt**"
+          - "**pielaidīsiet**, **pielaidīsit**"
+      - id: third person plural
+        values:
+          - "**pielaiž**"
+          - "**pielaida**"
+          - "**pielaidīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pielaidis**"
+          - "esmu **pielaidusi**"
+          - "biju **pielaidis**"
+          - "biju **pielaidusi**"
+          - "būšu **pielaidis**"
+          - "būšu **pielaidusi**"
+      - id: second person singular
+        values:
+          - "esi **pielaidis**"
+          - "esi **pielaidusi**"
+          - "biji **pielaidis**"
+          - "biji **pielaidusi**"
+          - "būsi **pielaidis**"
+          - "būsi **pielaidusi**"
+      - id: third person singular
+        values:
+          - "ir **pielaidis**"
+          - "ir **pielaidusi**"
+          - "bija **pielaidis**"
+          - "bija **pielaidusi**"
+          - "būs **pielaidis**"
+          - "būs **pielaidusi**"
+      - id: first person plural
+        values:
+          - "esam **pielaiduši**"
+          - "esam **pielaidušas**"
+          - "bijām **pielaiduši**"
+          - "bijām **pielaidušas**"
+          - "būsim **pielaiduši**"
+          - "būsim **pielaidušas**"
+      - id: second person plural
+        values:
+          - "esat **pielaiduši**"
+          - "esat **pielaidušas**"
+          - "bijāt **pielaiduši**"
+          - "bijāt **pielaidušas**"
+          - "būsiet **pielaiduši**, būsit **pielaiduši**"
+          - "būsiet **pielaidušas**, būsit **pielaidušas**"
+      - id: third person plural
+        values:
+          - "ir **pielaiduši**"
+          - "ir **pielaidušas**"
+          - "bija **pielaiduši**"
+          - "bija **pielaidušas**"
+          - "būs **pielaiduši**"
+          - "būs **pielaidušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pielaid**"
+      - id: first person plural
+        values:
+          - "**pielaidīsim**"
+      - id: second person plural
+        values:
+          - "**pielaidiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pielaiž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pielaižot**"
+          - "**pielaidīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pielaižot**"
+          - "**pielaidīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pielaižot**"
+          - "**pielaidīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pielaidis**"
+          - "esot **pielaiduši**"
+          - "esot **pielaidusi**"
+          - "esot **pielaidušas**"
+      - id: perfect future
+        values:
+          - "būšot **pielaidis**"
+          - "būšot **pielaiduši**"
+          - "būšot **pielaidusi**"
+          - "būšot **pielaidušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pielaistu
+          - pielaistu
+          - pielaistu
+          - pielaistu
+      - id: past
+        values:
+          - "būtu **pielaidis**"
+          - "būtu **pielaiduši**"
+          - "būtu **pielaidusi**"
+          - "būtu **pielaidušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpielaiž**"
+      - id: past
+        values:
+          - "bija **jāpielaiž**"
+      - id: future
+        values:
+          - "būs **jāpielaiž**"
+      - id: reported
+        values:
+          - "esot **jāpielaiž**"
+      - id: conditional
+        values:
+          - "būtu **jāpielaiž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pielaižošs**"
+          - "**pielaižoši**"
+          - "**pielaižoša**"
+          - "**pielaižošas**"
+      - id: partly declinable
+        values:
+          - "**pielaizdams**"
+          - "**pielaizdami**"
+          - "**pielaizdama**"
+          - "**pielaizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pielaižot**"
+          - "**pielaižot**"
+          - "**pielaižot**"
+          - "**pielaižot**"
+      - id: indeclinable -am
+        values:
+          - "**pielaižam**"
+          - "**pielaižam**"
+          - "**pielaižam**"
+          - "**pielaižam**"
+      - id: past active
+        values:
+          - "**pielaidis**"
+          - "**pielaiduši**"
+          - "**pielaidusi**"
+          - "**pielaidušas**"
+      - id: present passive
+        values:
+          - "**pielaižams**"
+          - "**pielaižami**"
+          - "**pielaižama**"
+          - "**pielaižamas**"
+      - id: past passive
+        values:
+          - pielaists
+          - pielaisti
+          - pielaista
+          - pielaistas

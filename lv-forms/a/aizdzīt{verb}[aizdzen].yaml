@@ -1,0 +1,245 @@
+entry: aizdzīt
+part-of-speech: verb
+conjugation: 1
+variant: aizdzen
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizdzenu**"
+          - "**aizdzinu**"
+          - aizdzīšu
+      - id: second person singular
+        values:
+          - "**aizdzen**"
+          - "**aizdzini**"
+          - aizdzīsi
+      - id: third person singular
+        values:
+          - "**aizdzen**"
+          - "**aizdzina**"
+          - aizdzīs
+      - id: first person plural
+        values:
+          - "**aizdzenam**"
+          - "**aizdzinām**"
+          - aizdzīsim
+      - id: second person plural
+        values:
+          - "**aizdzenat**"
+          - "**aizdzināt**"
+          - "aizdzīsiet, aizdzīsit"
+      - id: third person plural
+        values:
+          - "**aizdzen**"
+          - "**aizdzina**"
+          - aizdzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizdzinis**"
+          - "esmu **aizdzinusi**"
+          - "biju **aizdzinis**"
+          - "biju **aizdzinusi**"
+          - "būšu **aizdzinis**"
+          - "būšu **aizdzinusi**"
+      - id: second person singular
+        values:
+          - "esi **aizdzinis**"
+          - "esi **aizdzinusi**"
+          - "biji **aizdzinis**"
+          - "biji **aizdzinusi**"
+          - "būsi **aizdzinis**"
+          - "būsi **aizdzinusi**"
+      - id: third person singular
+        values:
+          - "ir **aizdzinis**"
+          - "ir **aizdzinusi**"
+          - "bija **aizdzinis**"
+          - "bija **aizdzinusi**"
+          - "būs **aizdzinis**"
+          - "būs **aizdzinusi**"
+      - id: first person plural
+        values:
+          - "esam **aizdzinuši**"
+          - "esam **aizdzinušas**"
+          - "bijām **aizdzinuši**"
+          - "bijām **aizdzinušas**"
+          - "būsim **aizdzinuši**"
+          - "būsim **aizdzinušas**"
+      - id: second person plural
+        values:
+          - "esat **aizdzinuši**"
+          - "esat **aizdzinušas**"
+          - "bijāt **aizdzinuši**"
+          - "bijāt **aizdzinušas**"
+          - "būsiet **aizdzinuši**, būsit **aizdzinuši**"
+          - "būsiet **aizdzinušas**, būsit **aizdzinušas**"
+      - id: third person plural
+        values:
+          - "ir **aizdzinuši**"
+          - "ir **aizdzinušas**"
+          - "bija **aizdzinuši**"
+          - "bija **aizdzinušas**"
+          - "būs **aizdzinuši**"
+          - "būs **aizdzinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizdzen**"
+      - id: first person plural
+        values:
+          - "aizdzīsim, **aizdzenam**"
+      - id: second person plural
+        values:
+          - "**aizdzeniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizdzen**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizdzenot**"
+          - aizdzīšot
+      - id: second person, singular and plural
+        values:
+          - "**aizdzenot**"
+          - aizdzīšot
+      - id: third person, singular and plural
+        values:
+          - "**aizdzenot**"
+          - aizdzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizdzinis**"
+          - "esot **aizdzinuši**"
+          - "esot **aizdzinusi**"
+          - "esot **aizdzinušas**"
+      - id: perfect future
+        values:
+          - "būšot **aizdzinis**"
+          - "būšot **aizdzinuši**"
+          - "būšot **aizdzinusi**"
+          - "būšot **aizdzinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizdzītu
+          - aizdzītu
+          - aizdzītu
+          - aizdzītu
+      - id: past
+        values:
+          - "būtu **aizdzinis**"
+          - "būtu **aizdzinuši**"
+          - "būtu **aizdzinusi**"
+          - "būtu **aizdzinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizdzen**"
+      - id: past
+        values:
+          - "bija **jāaizdzen**"
+      - id: future
+        values:
+          - "būs **jāaizdzen**"
+      - id: reported
+        values:
+          - "esot **jāaizdzen**"
+      - id: conditional
+        values:
+          - "būtu **jāaizdzen**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizdzenošs**"
+          - "**aizdzenoši**"
+          - "**aizdzenoša**"
+          - "**aizdzenošas**"
+      - id: partly declinable
+        values:
+          - aizdzīdams
+          - aizdzīdami
+          - aizdzīdama
+          - aizdzīdamas
+      - id: indeclinable -ot
+        values:
+          - "**aizdzenot**"
+          - "**aizdzenot**"
+          - "**aizdzenot**"
+          - "**aizdzenot**"
+      - id: indeclinable -am
+        values:
+          - "**aizdzenam**"
+          - "**aizdzenam**"
+          - "**aizdzenam**"
+          - "**aizdzenam**"
+      - id: past active
+        values:
+          - "**aizdzinis**"
+          - "**aizdzinuši**"
+          - "**aizdzinusi**"
+          - "**aizdzinušas**"
+      - id: present passive
+        values:
+          - "**aizdzenams**"
+          - "**aizdzenami**"
+          - "**aizdzenama**"
+          - "**aizdzenamas**"
+      - id: past passive
+        values:
+          - aizdzīts
+          - aizdzīti
+          - aizdzīta
+          - aizdzītas

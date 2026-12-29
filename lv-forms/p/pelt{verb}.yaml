@@ -1,0 +1,244 @@
+entry: pelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**peļu**"
+          - "**pēlu**"
+          - pelšu
+      - id: second person singular
+        values:
+          - pel
+          - "**pēli**"
+          - pelsi
+      - id: third person singular
+        values:
+          - "**peļ**"
+          - "**pēla**"
+          - pels
+      - id: first person plural
+        values:
+          - "**peļam**"
+          - "**pēlām**"
+          - pelsim
+      - id: second person plural
+        values:
+          - "**peļat**"
+          - "**pēlāt**"
+          - "pelsiet, pelsit"
+      - id: third person plural
+        values:
+          - "**peļ**"
+          - "**pēla**"
+          - pels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pēlis**"
+          - "esmu **pēlusi**"
+          - "biju **pēlis**"
+          - "biju **pēlusi**"
+          - "būšu **pēlis**"
+          - "būšu **pēlusi**"
+      - id: second person singular
+        values:
+          - "esi **pēlis**"
+          - "esi **pēlusi**"
+          - "biji **pēlis**"
+          - "biji **pēlusi**"
+          - "būsi **pēlis**"
+          - "būsi **pēlusi**"
+      - id: third person singular
+        values:
+          - "ir **pēlis**"
+          - "ir **pēlusi**"
+          - "bija **pēlis**"
+          - "bija **pēlusi**"
+          - "būs **pēlis**"
+          - "būs **pēlusi**"
+      - id: first person plural
+        values:
+          - "esam **pēluši**"
+          - "esam **pēlušas**"
+          - "bijām **pēluši**"
+          - "bijām **pēlušas**"
+          - "būsim **pēluši**"
+          - "būsim **pēlušas**"
+      - id: second person plural
+        values:
+          - "esat **pēluši**"
+          - "esat **pēlušas**"
+          - "bijāt **pēluši**"
+          - "bijāt **pēlušas**"
+          - "būsiet **pēluši**, būsit **pēluši**"
+          - "būsiet **pēlušas**, būsit **pēlušas**"
+      - id: third person plural
+        values:
+          - "ir **pēluši**"
+          - "ir **pēlušas**"
+          - "bija **pēluši**"
+          - "bija **pēlušas**"
+          - "būs **pēluši**"
+          - "būs **pēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pel
+      - id: first person plural
+        values:
+          - pelsim
+      - id: second person plural
+        values:
+          - peliet
+      - id: third person, singular and plural
+        values:
+          - "lai **peļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**peļot**"
+          - pelšot
+      - id: second person, singular and plural
+        values:
+          - "**peļot**"
+          - pelšot
+      - id: third person, singular and plural
+        values:
+          - "**peļot**"
+          - pelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pēlis**"
+          - "esot **pēluši**"
+          - "esot **pēlusi**"
+          - "esot **pēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **pēlis**"
+          - "būšot **pēluši**"
+          - "būšot **pēlusi**"
+          - "būšot **pēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - peltu
+          - peltu
+          - peltu
+          - peltu
+      - id: past
+        values:
+          - "būtu **pēlis**"
+          - "būtu **pēluši**"
+          - "būtu **pēlusi**"
+          - "būtu **pēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpeļ**"
+      - id: past
+        values:
+          - "bija **jāpeļ**"
+      - id: future
+        values:
+          - "būs **jāpeļ**"
+      - id: reported
+        values:
+          - "esot **jāpeļ**"
+      - id: conditional
+        values:
+          - "būtu **jāpeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**peļošs**"
+          - "**peļoši**"
+          - "**peļoša**"
+          - "**peļošas**"
+      - id: partly declinable
+        values:
+          - peldams
+          - peldami
+          - peldama
+          - peldamas
+      - id: indeclinable -ot
+        values:
+          - "**peļot**"
+          - "**peļot**"
+          - "**peļot**"
+          - "**peļot**"
+      - id: indeclinable -am
+        values:
+          - "**peļam**"
+          - "**peļam**"
+          - "**peļam**"
+          - "**peļam**"
+      - id: past active
+        values:
+          - "**pēlis**"
+          - "**pēluši**"
+          - "**pēlusi**"
+          - "**pēlušas**"
+      - id: present passive
+        values:
+          - "**peļams**"
+          - "**peļami**"
+          - "**peļama**"
+          - "**peļamas**"
+      - id: past passive
+        values:
+          - pelts
+          - pelti
+          - pelta
+          - peltas

@@ -1,0 +1,244 @@
+entry: izcepties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izcepos
+          - izcepos
+          - izcepšos
+      - id: second person singular
+        values:
+          - izcepies
+          - izcepies
+          - izcepsies
+      - id: third person singular
+        values:
+          - izcepas
+          - izcepās
+          - izcepsies
+      - id: first person plural
+        values:
+          - izcepamies
+          - izcepāmies
+          - izcepsimies
+      - id: second person plural
+        values:
+          - izcepaties
+          - izcepāties
+          - "izcepsieties, izcepsities"
+      - id: third person plural
+        values:
+          - izcepas
+          - izcepās
+          - izcepsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izcepies
+          - esmu izcepusies
+          - biju izcepies
+          - biju izcepusies
+          - būšu izcepies
+          - būšu izcepusies
+      - id: second person singular
+        values:
+          - esi izcepies
+          - esi izcepusies
+          - biji izcepies
+          - biji izcepusies
+          - būsi izcepies
+          - būsi izcepusies
+      - id: third person singular
+        values:
+          - ir izcepies
+          - ir izcepusies
+          - bija izcepies
+          - bija izcepusies
+          - būs izcepies
+          - būs izcepusies
+      - id: first person plural
+        values:
+          - esam izcepušies
+          - esam izcepušās
+          - bijām izcepušies
+          - bijām izcepušās
+          - būsim izcepušies
+          - būsim izcepušās
+      - id: second person plural
+        values:
+          - esat izcepušies
+          - esat izcepušās
+          - bijāt izcepušies
+          - bijāt izcepušās
+          - "būsiet izcepušies, būsit izcepušies"
+          - "būsiet izcepušās, būsit izcepušās"
+      - id: third person plural
+        values:
+          - ir izcepušies
+          - ir izcepušās
+          - bija izcepušies
+          - bija izcepušās
+          - būs izcepušies
+          - būs izcepušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izcepies
+      - id: first person plural
+        values:
+          - izcepsimies
+      - id: second person plural
+        values:
+          - izcepieties
+      - id: third person, singular and plural
+        values:
+          - lai izcepas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izcepoties
+          - izcepšoties
+      - id: second person, singular and plural
+        values:
+          - izcepoties
+          - izcepšoties
+      - id: third person, singular and plural
+        values:
+          - izcepoties
+          - izcepšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izcepies
+          - esot izcepušies
+          - esot izcepusies
+          - esot izcepušās
+      - id: perfect future
+        values:
+          - būšot izcepies
+          - būšot izcepušies
+          - būšot izcepusies
+          - būšot izcepušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izceptos
+          - izceptos
+          - izceptos
+          - izceptos
+      - id: past
+        values:
+          - būtu izcepies
+          - būtu izcepušies
+          - būtu izcepusies
+          - būtu izcepušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizcepas
+      - id: past
+        values:
+          - bija jāizcepas
+      - id: future
+        values:
+          - būs jāizcepas
+      - id: reported
+        values:
+          - esot jāizcepas
+      - id: conditional
+        values:
+          - būtu jāizcepas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izcepošies
+          - izcepošies
+          - izcepošās
+          - izcepošās
+      - id: partly declinable
+        values:
+          - izcepdamies
+          - izcepdamies
+          - izcepdamās
+          - izcepdamās
+      - id: indeclinable -ot
+        values:
+          - izcepoties
+          - izcepoties
+          - izcepoties
+          - izcepoties
+      - id: indeclinable -am
+        values:
+          - izcepamies
+          - izcepamies
+          - izcepamies
+          - izcepamies
+      - id: past active
+        values:
+          - izcepies
+          - izcepušies
+          - izcepusies
+          - izcepušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

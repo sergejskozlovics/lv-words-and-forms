@@ -1,0 +1,244 @@
+entry: izdzīties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izdzenos**"
+          - "**izdzinos**"
+          - izdzīšos
+      - id: second person singular
+        values:
+          - "**izdzenies**"
+          - "**izdzinies**"
+          - izdzīsies
+      - id: third person singular
+        values:
+          - "**izdzenas**"
+          - "**izdzinās**"
+          - izdzīsies
+      - id: first person plural
+        values:
+          - "**izdzenamies**"
+          - "**izdzināmies**"
+          - izdzīsimies
+      - id: second person plural
+        values:
+          - "**izdzenaties**"
+          - "**izdzināties**"
+          - "izdzīsieties, izdzīsities"
+      - id: third person plural
+        values:
+          - "**izdzenas**"
+          - "**izdzinās**"
+          - izdzīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izdzinies**"
+          - "esmu **izdzinusies**"
+          - "biju **izdzinies**"
+          - "biju **izdzinusies**"
+          - "būšu **izdzinies**"
+          - "būšu **izdzinusies**"
+      - id: second person singular
+        values:
+          - "esi **izdzinies**"
+          - "esi **izdzinusies**"
+          - "biji **izdzinies**"
+          - "biji **izdzinusies**"
+          - "būsi **izdzinies**"
+          - "būsi **izdzinusies**"
+      - id: third person singular
+        values:
+          - "ir **izdzinies**"
+          - "ir **izdzinusies**"
+          - "bija **izdzinies**"
+          - "bija **izdzinusies**"
+          - "būs **izdzinies**"
+          - "būs **izdzinusies**"
+      - id: first person plural
+        values:
+          - "esam **izdzinušies**"
+          - "esam **izdzinušās**"
+          - "bijām **izdzinušies**"
+          - "bijām **izdzinušās**"
+          - "būsim **izdzinušies**"
+          - "būsim **izdzinušās**"
+      - id: second person plural
+        values:
+          - "esat **izdzinušies**"
+          - "esat **izdzinušās**"
+          - "bijāt **izdzinušies**"
+          - "bijāt **izdzinušās**"
+          - "būsiet **izdzinušies**, būsit **izdzinušies**"
+          - "būsiet **izdzinušās**, būsit **izdzinušās**"
+      - id: third person plural
+        values:
+          - "ir **izdzinušies**"
+          - "ir **izdzinušās**"
+          - "bija **izdzinušies**"
+          - "bija **izdzinušās**"
+          - "būs **izdzinušies**"
+          - "būs **izdzinušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izdzenies**"
+      - id: first person plural
+        values:
+          - "izdzīsimies, **izdzenamies**"
+      - id: second person plural
+        values:
+          - "**izdzenieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izdzenas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izdzenoties**"
+          - izdzīšoties
+      - id: second person, singular and plural
+        values:
+          - "**izdzenoties**"
+          - izdzīšoties
+      - id: third person, singular and plural
+        values:
+          - "**izdzenoties**"
+          - izdzīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izdzinies**"
+          - "esot **izdzinušies**"
+          - "esot **izdzinusies**"
+          - "esot **izdzinušās**"
+      - id: perfect future
+        values:
+          - "būšot **izdzinies**"
+          - "būšot **izdzinušies**"
+          - "būšot **izdzinusies**"
+          - "būšot **izdzinušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izdzītos
+          - izdzītos
+          - izdzītos
+          - izdzītos
+      - id: past
+        values:
+          - "būtu **izdzinies**"
+          - "būtu **izdzinušies**"
+          - "būtu **izdzinusies**"
+          - "būtu **izdzinušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizdzenas**"
+      - id: past
+        values:
+          - "bija **jāizdzenas**"
+      - id: future
+        values:
+          - "būs **jāizdzenas**"
+      - id: reported
+        values:
+          - "esot **jāizdzenas**"
+      - id: conditional
+        values:
+          - "būtu **jāizdzenas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izdzenošies**"
+          - "**izdzenošies**"
+          - "**izdzenošās**"
+          - "**izdzenošās**"
+      - id: partly declinable
+        values:
+          - izdzīdamies
+          - izdzīdamies
+          - izdzīdamās
+          - izdzīdamās
+      - id: indeclinable -ot
+        values:
+          - "**izdzenoties**"
+          - "**izdzenoties**"
+          - "**izdzenoties**"
+          - "**izdzenoties**"
+      - id: indeclinable -am
+        values:
+          - "**izdzenamies**"
+          - "**izdzenamies**"
+          - "**izdzenamies**"
+          - "**izdzenamies**"
+      - id: past active
+        values:
+          - "**izdzinies**"
+          - "**izdzinušies**"
+          - "**izdzinusies**"
+          - "**izdzinušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

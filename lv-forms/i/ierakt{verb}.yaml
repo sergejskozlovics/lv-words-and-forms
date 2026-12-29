@@ -1,0 +1,244 @@
+entry: ierakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ieroku**"
+          - ieraku
+          - ierakšu
+      - id: second person singular
+        values:
+          - "**ieroc**"
+          - ieraki
+          - ieraksi
+      - id: third person singular
+        values:
+          - "**ierok**"
+          - ieraka
+          - ieraks
+      - id: first person plural
+        values:
+          - "**ierokam**"
+          - ierakām
+          - ieraksim
+      - id: second person plural
+        values:
+          - "**ierokat**"
+          - ierakāt
+          - "ieraksiet, ieraksit"
+      - id: third person plural
+        values:
+          - "**ierok**"
+          - ieraka
+          - ieraks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieracis**"
+          - esmu ierakusi
+          - "biju **ieracis**"
+          - biju ierakusi
+          - "būšu **ieracis**"
+          - būšu ierakusi
+      - id: second person singular
+        values:
+          - "esi **ieracis**"
+          - esi ierakusi
+          - "biji **ieracis**"
+          - biji ierakusi
+          - "būsi **ieracis**"
+          - būsi ierakusi
+      - id: third person singular
+        values:
+          - "ir **ieracis**"
+          - ir ierakusi
+          - "bija **ieracis**"
+          - bija ierakusi
+          - "būs **ieracis**"
+          - būs ierakusi
+      - id: first person plural
+        values:
+          - esam ierakuši
+          - esam ierakušas
+          - bijām ierakuši
+          - bijām ierakušas
+          - būsim ierakuši
+          - būsim ierakušas
+      - id: second person plural
+        values:
+          - esat ierakuši
+          - esat ierakušas
+          - bijāt ierakuši
+          - bijāt ierakušas
+          - "būsiet ierakuši, būsit ierakuši"
+          - "būsiet ierakušas, būsit ierakušas"
+      - id: third person plural
+        values:
+          - ir ierakuši
+          - ir ierakušas
+          - bija ierakuši
+          - bija ierakušas
+          - būs ierakuši
+          - būs ierakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ieroc**"
+      - id: first person plural
+        values:
+          - ieraksim
+      - id: second person plural
+        values:
+          - "**ierociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ierok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ierokot**"
+          - ierakšot
+      - id: second person, singular and plural
+        values:
+          - "**ierokot**"
+          - ierakšot
+      - id: third person, singular and plural
+        values:
+          - "**ierokot**"
+          - ierakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieracis**"
+          - esot ierakuši
+          - esot ierakusi
+          - esot ierakušas
+      - id: perfect future
+        values:
+          - "būšot **ieracis**"
+          - būšot ierakuši
+          - būšot ierakusi
+          - būšot ierakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieraktu
+          - ieraktu
+          - ieraktu
+          - ieraktu
+      - id: past
+        values:
+          - "būtu **ieracis**"
+          - būtu ierakuši
+          - būtu ierakusi
+          - būtu ierakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāierok**"
+      - id: past
+        values:
+          - "bija **jāierok**"
+      - id: future
+        values:
+          - "būs **jāierok**"
+      - id: reported
+        values:
+          - "esot **jāierok**"
+      - id: conditional
+        values:
+          - "būtu **jāierok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ierokošs**"
+          - "**ierokoši**"
+          - "**ierokoša**"
+          - "**ierokošas**"
+      - id: partly declinable
+        values:
+          - ierakdams
+          - ierakdami
+          - ierakdama
+          - ierakdamas
+      - id: indeclinable -ot
+        values:
+          - "**ierokot**"
+          - "**ierokot**"
+          - "**ierokot**"
+          - "**ierokot**"
+      - id: indeclinable -am
+        values:
+          - "**ierokam**"
+          - "**ierokam**"
+          - "**ierokam**"
+          - "**ierokam**"
+      - id: past active
+        values:
+          - "**ieracis**"
+          - ierakuši
+          - ierakusi
+          - ierakušas
+      - id: present passive
+        values:
+          - "**ierokams**"
+          - "**ierokami**"
+          - "**ierokama**"
+          - "**ierokamas**"
+      - id: past passive
+        values:
+          - ierakts
+          - ierakti
+          - ierakta
+          - ieraktas

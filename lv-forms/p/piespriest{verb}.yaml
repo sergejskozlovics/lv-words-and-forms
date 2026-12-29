@@ -1,0 +1,244 @@
+entry: piespriest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piespriežu**"
+          - "**piespriedu**"
+          - "**piespriedīšu**"
+      - id: second person singular
+        values:
+          - "**piespried**"
+          - "**piespriedi**"
+          - "**piespriedīsi**"
+      - id: third person singular
+        values:
+          - "**piespriež**"
+          - "**piesprieda**"
+          - "**piespriedīs**"
+      - id: first person plural
+        values:
+          - "**piespriežam**"
+          - "**piespriedām**"
+          - "**piespriedīsim**"
+      - id: second person plural
+        values:
+          - "**piespriežat**"
+          - "**piespriedāt**"
+          - "**piespriedīsiet**, **piespriedīsit**"
+      - id: third person plural
+        values:
+          - "**piespriež**"
+          - "**piesprieda**"
+          - "**piespriedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piespriedis**"
+          - "esmu **piespriedusi**"
+          - "biju **piespriedis**"
+          - "biju **piespriedusi**"
+          - "būšu **piespriedis**"
+          - "būšu **piespriedusi**"
+      - id: second person singular
+        values:
+          - "esi **piespriedis**"
+          - "esi **piespriedusi**"
+          - "biji **piespriedis**"
+          - "biji **piespriedusi**"
+          - "būsi **piespriedis**"
+          - "būsi **piespriedusi**"
+      - id: third person singular
+        values:
+          - "ir **piespriedis**"
+          - "ir **piespriedusi**"
+          - "bija **piespriedis**"
+          - "bija **piespriedusi**"
+          - "būs **piespriedis**"
+          - "būs **piespriedusi**"
+      - id: first person plural
+        values:
+          - "esam **piesprieduši**"
+          - "esam **piespriedušas**"
+          - "bijām **piesprieduši**"
+          - "bijām **piespriedušas**"
+          - "būsim **piesprieduši**"
+          - "būsim **piespriedušas**"
+      - id: second person plural
+        values:
+          - "esat **piesprieduši**"
+          - "esat **piespriedušas**"
+          - "bijāt **piesprieduši**"
+          - "bijāt **piespriedušas**"
+          - "būsiet **piesprieduši**, būsit **piesprieduši**"
+          - "būsiet **piespriedušas**, būsit **piespriedušas**"
+      - id: third person plural
+        values:
+          - "ir **piesprieduši**"
+          - "ir **piespriedušas**"
+          - "bija **piesprieduši**"
+          - "bija **piespriedušas**"
+          - "būs **piesprieduši**"
+          - "būs **piespriedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piespried**"
+      - id: first person plural
+        values:
+          - "**piespriedīsim**"
+      - id: second person plural
+        values:
+          - "**piespriediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piespriež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piespriežot**"
+          - "**piespriedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**piespriežot**"
+          - "**piespriedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**piespriežot**"
+          - "**piespriedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piespriedis**"
+          - "esot **piesprieduši**"
+          - "esot **piespriedusi**"
+          - "esot **piespriedušas**"
+      - id: perfect future
+        values:
+          - "būšot **piespriedis**"
+          - "būšot **piesprieduši**"
+          - "būšot **piespriedusi**"
+          - "būšot **piespriedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piespriestu
+          - piespriestu
+          - piespriestu
+          - piespriestu
+      - id: past
+        values:
+          - "būtu **piespriedis**"
+          - "būtu **piesprieduši**"
+          - "būtu **piespriedusi**"
+          - "būtu **piespriedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiespriež**"
+      - id: past
+        values:
+          - "bija **jāpiespriež**"
+      - id: future
+        values:
+          - "būs **jāpiespriež**"
+      - id: reported
+        values:
+          - "esot **jāpiespriež**"
+      - id: conditional
+        values:
+          - "būtu **jāpiespriež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piespriežošs**"
+          - "**piespriežoši**"
+          - "**piespriežoša**"
+          - "**piespriežošas**"
+      - id: partly declinable
+        values:
+          - "**piespriezdams**"
+          - "**piespriezdami**"
+          - "**piespriezdama**"
+          - "**piespriezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**piespriežot**"
+          - "**piespriežot**"
+          - "**piespriežot**"
+          - "**piespriežot**"
+      - id: indeclinable -am
+        values:
+          - "**piespriežam**"
+          - "**piespriežam**"
+          - "**piespriežam**"
+          - "**piespriežam**"
+      - id: past active
+        values:
+          - "**piespriedis**"
+          - "**piesprieduši**"
+          - "**piespriedusi**"
+          - "**piespriedušas**"
+      - id: present passive
+        values:
+          - "**piespriežams**"
+          - "**piespriežami**"
+          - "**piespriežama**"
+          - "**piespriežamas**"
+      - id: past passive
+        values:
+          - piespriests
+          - piespriesti
+          - piespriesta
+          - piespriestas

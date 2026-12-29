@@ -1,0 +1,244 @@
+entry: atmaigt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atmaigstu
+          - atmaigu
+          - atmaigšu
+      - id: second person singular
+        values:
+          - atmaigsti
+          - atmaigi
+          - atmaigsi
+      - id: third person singular
+        values:
+          - atmaigst
+          - atmaiga
+          - atmaigs
+      - id: first person plural
+        values:
+          - atmaigstam
+          - atmaigām
+          - atmaigsim
+      - id: second person plural
+        values:
+          - atmaigstat
+          - atmaigāt
+          - "atmaigsiet, atmaigsit"
+      - id: third person plural
+        values:
+          - atmaigst
+          - atmaiga
+          - atmaigs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atmaidzis**"
+          - esmu atmaigusi
+          - "biju **atmaidzis**"
+          - biju atmaigusi
+          - "būšu **atmaidzis**"
+          - būšu atmaigusi
+      - id: second person singular
+        values:
+          - "esi **atmaidzis**"
+          - esi atmaigusi
+          - "biji **atmaidzis**"
+          - biji atmaigusi
+          - "būsi **atmaidzis**"
+          - būsi atmaigusi
+      - id: third person singular
+        values:
+          - "ir **atmaidzis**"
+          - ir atmaigusi
+          - "bija **atmaidzis**"
+          - bija atmaigusi
+          - "būs **atmaidzis**"
+          - būs atmaigusi
+      - id: first person plural
+        values:
+          - esam atmaiguši
+          - esam atmaigušas
+          - bijām atmaiguši
+          - bijām atmaigušas
+          - būsim atmaiguši
+          - būsim atmaigušas
+      - id: second person plural
+        values:
+          - esat atmaiguši
+          - esat atmaigušas
+          - bijāt atmaiguši
+          - bijāt atmaigušas
+          - "būsiet atmaiguši, būsit atmaiguši"
+          - "būsiet atmaigušas, būsit atmaigušas"
+      - id: third person plural
+        values:
+          - ir atmaiguši
+          - ir atmaigušas
+          - bija atmaiguši
+          - bija atmaigušas
+          - būs atmaiguši
+          - būs atmaigušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atmaigsti
+      - id: first person plural
+        values:
+          - atmaigsim
+      - id: second person plural
+        values:
+          - atmaigstiet
+      - id: third person, singular and plural
+        values:
+          - lai atmaigst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atmaigstot
+          - atmaigšot
+      - id: second person, singular and plural
+        values:
+          - atmaigstot
+          - atmaigšot
+      - id: third person, singular and plural
+        values:
+          - atmaigstot
+          - atmaigšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atmaidzis**"
+          - esot atmaiguši
+          - esot atmaigusi
+          - esot atmaigušas
+      - id: perfect future
+        values:
+          - "būšot **atmaidzis**"
+          - būšot atmaiguši
+          - būšot atmaigusi
+          - būšot atmaigušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atmaigtu
+          - atmaigtu
+          - atmaigtu
+          - atmaigtu
+      - id: past
+        values:
+          - "būtu **atmaidzis**"
+          - būtu atmaiguši
+          - būtu atmaigusi
+          - būtu atmaigušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatmaigst
+      - id: past
+        values:
+          - bija jāatmaigst
+      - id: future
+        values:
+          - būs jāatmaigst
+      - id: reported
+        values:
+          - esot jāatmaigst
+      - id: conditional
+        values:
+          - būtu jāatmaigst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atmaigstošs
+          - atmaigstoši
+          - atmaigstoša
+          - atmaigstošas
+      - id: partly declinable
+        values:
+          - atmaigdams
+          - atmaigdami
+          - atmaigdama
+          - atmaigdamas
+      - id: indeclinable -ot
+        values:
+          - atmaigstot
+          - atmaigstot
+          - atmaigstot
+          - atmaigstot
+      - id: indeclinable -am
+        values:
+          - atmaigstam
+          - atmaigstam
+          - atmaigstam
+          - atmaigstam
+      - id: past active
+        values:
+          - "**atmaidzis**"
+          - atmaiguši
+          - atmaigusi
+          - atmaigušas
+      - id: present passive
+        values:
+          - atmaigstams
+          - atmaigstami
+          - atmaigstama
+          - atmaigstamas
+      - id: past passive
+        values:
+          - atmaigts
+          - atmaigti
+          - atmaigta
+          - atmaigtas

@@ -1,0 +1,244 @@
+entry: nokost
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nokožu**"
+          - "**nokodu**"
+          - "**nokodīšu**"
+      - id: second person singular
+        values:
+          - "**nokod**"
+          - "**nokodi**"
+          - "**nokodīsi**"
+      - id: third person singular
+        values:
+          - "**nokož**"
+          - "**nokoda**"
+          - "**nokodīs**"
+      - id: first person plural
+        values:
+          - "**nokožam**"
+          - "**nokodām**"
+          - "**nokodīsim**"
+      - id: second person plural
+        values:
+          - "**nokožat**"
+          - "**nokodāt**"
+          - "**nokodīsiet**, **nokodīsit**"
+      - id: third person plural
+        values:
+          - "**nokož**"
+          - "**nokoda**"
+          - "**nokodīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nokodis**"
+          - "esmu **nokodusi**"
+          - "biju **nokodis**"
+          - "biju **nokodusi**"
+          - "būšu **nokodis**"
+          - "būšu **nokodusi**"
+      - id: second person singular
+        values:
+          - "esi **nokodis**"
+          - "esi **nokodusi**"
+          - "biji **nokodis**"
+          - "biji **nokodusi**"
+          - "būsi **nokodis**"
+          - "būsi **nokodusi**"
+      - id: third person singular
+        values:
+          - "ir **nokodis**"
+          - "ir **nokodusi**"
+          - "bija **nokodis**"
+          - "bija **nokodusi**"
+          - "būs **nokodis**"
+          - "būs **nokodusi**"
+      - id: first person plural
+        values:
+          - "esam **nokoduši**"
+          - "esam **nokodušas**"
+          - "bijām **nokoduši**"
+          - "bijām **nokodušas**"
+          - "būsim **nokoduši**"
+          - "būsim **nokodušas**"
+      - id: second person plural
+        values:
+          - "esat **nokoduši**"
+          - "esat **nokodušas**"
+          - "bijāt **nokoduši**"
+          - "bijāt **nokodušas**"
+          - "būsiet **nokoduši**, būsit **nokoduši**"
+          - "būsiet **nokodušas**, būsit **nokodušas**"
+      - id: third person plural
+        values:
+          - "ir **nokoduši**"
+          - "ir **nokodušas**"
+          - "bija **nokoduši**"
+          - "bija **nokodušas**"
+          - "būs **nokoduši**"
+          - "būs **nokodušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nokod**"
+      - id: first person plural
+        values:
+          - "**nokodīsim**, **nokožam**"
+      - id: second person plural
+        values:
+          - "**nokodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nokož**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nokožot**"
+          - "**nokodīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**nokožot**"
+          - "**nokodīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**nokožot**"
+          - "**nokodīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nokodis**"
+          - "esot **nokoduši**"
+          - "esot **nokodusi**"
+          - "esot **nokodušas**"
+      - id: perfect future
+        values:
+          - "būšot **nokodis**"
+          - "būšot **nokoduši**"
+          - "būšot **nokodusi**"
+          - "būšot **nokodušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokostu
+          - nokostu
+          - nokostu
+          - nokostu
+      - id: past
+        values:
+          - "būtu **nokodis**"
+          - "būtu **nokoduši**"
+          - "būtu **nokodusi**"
+          - "būtu **nokodušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānokož**"
+      - id: past
+        values:
+          - "bija **jānokož**"
+      - id: future
+        values:
+          - "būs **jānokož**"
+      - id: reported
+        values:
+          - "esot **jānokož**"
+      - id: conditional
+        values:
+          - "būtu **jānokož**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nokožošs**"
+          - "**nokožoši**"
+          - "**nokožoša**"
+          - "**nokožošas**"
+      - id: partly declinable
+        values:
+          - "**nokozdams**"
+          - "**nokozdami**"
+          - "**nokozdama**"
+          - "**nokozdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**nokožot**"
+          - "**nokožot**"
+          - "**nokožot**"
+          - "**nokožot**"
+      - id: indeclinable -am
+        values:
+          - "**nokožam**"
+          - "**nokožam**"
+          - "**nokožam**"
+          - "**nokožam**"
+      - id: past active
+        values:
+          - "**nokodis**"
+          - "**nokoduši**"
+          - "**nokodusi**"
+          - "**nokodušas**"
+      - id: present passive
+        values:
+          - "**nokožams**"
+          - "**nokožami**"
+          - "**nokožama**"
+          - "**nokožamas**"
+      - id: past passive
+        values:
+          - nokosts
+          - nokosti
+          - nokosta
+          - nokostas

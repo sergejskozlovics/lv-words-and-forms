@@ -1,0 +1,244 @@
+entry: apnest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - apnesu
+          - apnesu
+          - apnesīšu
+      - id: second person singular
+        values:
+          - apnes
+          - apnesi
+          - apnesīsi
+      - id: third person singular
+        values:
+          - apnes
+          - apnesa
+          - apnesīs
+      - id: first person plural
+        values:
+          - apnesam
+          - apnesām
+          - apnesīsim
+      - id: second person plural
+        values:
+          - apnesat
+          - apnesāt
+          - "apnesīsiet, apnesīsit"
+      - id: third person plural
+        values:
+          - apnes
+          - apnesa
+          - apnesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu apnesis
+          - esmu apnesusi
+          - biju apnesis
+          - biju apnesusi
+          - būšu apnesis
+          - būšu apnesusi
+      - id: second person singular
+        values:
+          - esi apnesis
+          - esi apnesusi
+          - biji apnesis
+          - biji apnesusi
+          - būsi apnesis
+          - būsi apnesusi
+      - id: third person singular
+        values:
+          - ir apnesis
+          - ir apnesusi
+          - bija apnesis
+          - bija apnesusi
+          - būs apnesis
+          - būs apnesusi
+      - id: first person plural
+        values:
+          - esam apnesuši
+          - esam apnesušas
+          - bijām apnesuši
+          - bijām apnesušas
+          - būsim apnesuši
+          - būsim apnesušas
+      - id: second person plural
+        values:
+          - esat apnesuši
+          - esat apnesušas
+          - bijāt apnesuši
+          - bijāt apnesušas
+          - "būsiet apnesuši, būsit apnesuši"
+          - "būsiet apnesušas, būsit apnesušas"
+      - id: third person plural
+        values:
+          - ir apnesuši
+          - ir apnesušas
+          - bija apnesuši
+          - bija apnesušas
+          - būs apnesuši
+          - būs apnesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apnes
+      - id: first person plural
+        values:
+          - "apnesīsim, apnesam"
+      - id: second person plural
+        values:
+          - apnesiet
+      - id: third person, singular and plural
+        values:
+          - lai apnes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - apnesot
+          - apnesīšot
+      - id: second person, singular and plural
+        values:
+          - apnesot
+          - apnesīšot
+      - id: third person, singular and plural
+        values:
+          - apnesot
+          - apnesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot apnesis
+          - esot apnesuši
+          - esot apnesusi
+          - esot apnesušas
+      - id: perfect future
+        values:
+          - būšot apnesis
+          - būšot apnesuši
+          - būšot apnesusi
+          - būšot apnesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apnestu
+          - apnestu
+          - apnestu
+          - apnestu
+      - id: past
+        values:
+          - būtu apnesis
+          - būtu apnesuši
+          - būtu apnesusi
+          - būtu apnesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāapnes
+      - id: past
+        values:
+          - bija jāapnes
+      - id: future
+        values:
+          - būs jāapnes
+      - id: reported
+        values:
+          - esot jāapnes
+      - id: conditional
+        values:
+          - būtu jāapnes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - apnesošs
+          - apnesoši
+          - apnesoša
+          - apnesošas
+      - id: partly declinable
+        values:
+          - apnesdams
+          - apnesdami
+          - apnesdama
+          - apnesdamas
+      - id: indeclinable -ot
+        values:
+          - apnesot
+          - apnesot
+          - apnesot
+          - apnesot
+      - id: indeclinable -am
+        values:
+          - apnesam
+          - apnesam
+          - apnesam
+          - apnesam
+      - id: past active
+        values:
+          - apnesis
+          - apnesuši
+          - apnesusi
+          - apnesušas
+      - id: present passive
+        values:
+          - apnesams
+          - apnesami
+          - apnesama
+          - apnesamas
+      - id: past passive
+        values:
+          - apnests
+          - apnesti
+          - apnesta
+          - apnestas

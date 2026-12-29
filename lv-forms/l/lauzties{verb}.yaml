@@ -1,0 +1,244 @@
+entry: lauzties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**laužos**"
+          - lauzos
+          - lauzīšos
+      - id: second person singular
+        values:
+          - lauzies
+          - lauzies
+          - lauzīsies
+      - id: third person singular
+        values:
+          - "**laužas**"
+          - lauzās
+          - lauzīsies
+      - id: first person plural
+        values:
+          - "**laužamies**"
+          - lauzāmies
+          - lauzīsimies
+      - id: second person plural
+        values:
+          - "**laužaties**"
+          - lauzāties
+          - "lauzīsieties, lauzīsities"
+      - id: third person plural
+        values:
+          - "**laužas**"
+          - lauzās
+          - lauzīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu lauzies
+          - esmu lauzusies
+          - biju lauzies
+          - biju lauzusies
+          - būšu lauzies
+          - būšu lauzusies
+      - id: second person singular
+        values:
+          - esi lauzies
+          - esi lauzusies
+          - biji lauzies
+          - biji lauzusies
+          - būsi lauzies
+          - būsi lauzusies
+      - id: third person singular
+        values:
+          - ir lauzies
+          - ir lauzusies
+          - bija lauzies
+          - bija lauzusies
+          - būs lauzies
+          - būs lauzusies
+      - id: first person plural
+        values:
+          - esam lauzušies
+          - esam lauzušās
+          - bijām lauzušies
+          - bijām lauzušās
+          - būsim lauzušies
+          - būsim lauzušās
+      - id: second person plural
+        values:
+          - esat lauzušies
+          - esat lauzušās
+          - bijāt lauzušies
+          - bijāt lauzušās
+          - "būsiet lauzušies, būsit lauzušies"
+          - "būsiet lauzušās, būsit lauzušās"
+      - id: third person plural
+        values:
+          - ir lauzušies
+          - ir lauzušās
+          - bija lauzušies
+          - bija lauzušās
+          - būs lauzušies
+          - būs lauzušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - lauzies
+      - id: first person plural
+        values:
+          - "lauzīsimies, **laužamies**"
+      - id: second person plural
+        values:
+          - lauzieties
+      - id: third person, singular and plural
+        values:
+          - "lai **laužas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**laužoties**"
+          - lauzīšoties
+      - id: second person, singular and plural
+        values:
+          - "**laužoties**"
+          - lauzīšoties
+      - id: third person, singular and plural
+        values:
+          - "**laužoties**"
+          - lauzīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot lauzies
+          - esot lauzušies
+          - esot lauzusies
+          - esot lauzušās
+      - id: perfect future
+        values:
+          - būšot lauzies
+          - būšot lauzušies
+          - būšot lauzusies
+          - būšot lauzušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lauztos
+          - lauztos
+          - lauztos
+          - lauztos
+      - id: past
+        values:
+          - būtu lauzies
+          - būtu lauzušies
+          - būtu lauzusies
+          - būtu lauzušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālaužas**"
+      - id: past
+        values:
+          - "bija **jālaužas**"
+      - id: future
+        values:
+          - "būs **jālaužas**"
+      - id: reported
+        values:
+          - "esot **jālaužas**"
+      - id: conditional
+        values:
+          - "būtu **jālaužas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**laužošies**"
+          - "**laužošies**"
+          - "**laužošās**"
+          - "**laužošās**"
+      - id: partly declinable
+        values:
+          - lauzdamies
+          - lauzdamies
+          - lauzdamās
+          - lauzdamās
+      - id: indeclinable -ot
+        values:
+          - "**laužoties**"
+          - "**laužoties**"
+          - "**laužoties**"
+          - "**laužoties**"
+      - id: indeclinable -am
+        values:
+          - "**laužamies**"
+          - "**laužamies**"
+          - "**laužamies**"
+          - "**laužamies**"
+      - id: past active
+        values:
+          - lauzies
+          - lauzušies
+          - lauzusies
+          - lauzušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

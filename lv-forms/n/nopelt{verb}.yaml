@@ -1,0 +1,244 @@
+entry: nopelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nopeļu**"
+          - "**nopēlu**"
+          - nopelšu
+      - id: second person singular
+        values:
+          - nopel
+          - "**nopēli**"
+          - nopelsi
+      - id: third person singular
+        values:
+          - "**nopeļ**"
+          - "**nopēla**"
+          - nopels
+      - id: first person plural
+        values:
+          - "**nopeļam**"
+          - "**nopēlām**"
+          - nopelsim
+      - id: second person plural
+        values:
+          - "**nopeļat**"
+          - "**nopēlāt**"
+          - "nopelsiet, nopelsit"
+      - id: third person plural
+        values:
+          - "**nopeļ**"
+          - "**nopēla**"
+          - nopels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nopēlis**"
+          - "esmu **nopēlusi**"
+          - "biju **nopēlis**"
+          - "biju **nopēlusi**"
+          - "būšu **nopēlis**"
+          - "būšu **nopēlusi**"
+      - id: second person singular
+        values:
+          - "esi **nopēlis**"
+          - "esi **nopēlusi**"
+          - "biji **nopēlis**"
+          - "biji **nopēlusi**"
+          - "būsi **nopēlis**"
+          - "būsi **nopēlusi**"
+      - id: third person singular
+        values:
+          - "ir **nopēlis**"
+          - "ir **nopēlusi**"
+          - "bija **nopēlis**"
+          - "bija **nopēlusi**"
+          - "būs **nopēlis**"
+          - "būs **nopēlusi**"
+      - id: first person plural
+        values:
+          - "esam **nopēluši**"
+          - "esam **nopēlušas**"
+          - "bijām **nopēluši**"
+          - "bijām **nopēlušas**"
+          - "būsim **nopēluši**"
+          - "būsim **nopēlušas**"
+      - id: second person plural
+        values:
+          - "esat **nopēluši**"
+          - "esat **nopēlušas**"
+          - "bijāt **nopēluši**"
+          - "bijāt **nopēlušas**"
+          - "būsiet **nopēluši**, būsit **nopēluši**"
+          - "būsiet **nopēlušas**, būsit **nopēlušas**"
+      - id: third person plural
+        values:
+          - "ir **nopēluši**"
+          - "ir **nopēlušas**"
+          - "bija **nopēluši**"
+          - "bija **nopēlušas**"
+          - "būs **nopēluši**"
+          - "būs **nopēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nopel
+      - id: first person plural
+        values:
+          - "nopelsim, **nopeļam**"
+      - id: second person plural
+        values:
+          - nopeliet
+      - id: third person, singular and plural
+        values:
+          - "lai **nopeļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nopeļot**"
+          - nopelšot
+      - id: second person, singular and plural
+        values:
+          - "**nopeļot**"
+          - nopelšot
+      - id: third person, singular and plural
+        values:
+          - "**nopeļot**"
+          - nopelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nopēlis**"
+          - "esot **nopēluši**"
+          - "esot **nopēlusi**"
+          - "esot **nopēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **nopēlis**"
+          - "būšot **nopēluši**"
+          - "būšot **nopēlusi**"
+          - "būšot **nopēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nopeltu
+          - nopeltu
+          - nopeltu
+          - nopeltu
+      - id: past
+        values:
+          - "būtu **nopēlis**"
+          - "būtu **nopēluši**"
+          - "būtu **nopēlusi**"
+          - "būtu **nopēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānopeļ**"
+      - id: past
+        values:
+          - "bija **jānopeļ**"
+      - id: future
+        values:
+          - "būs **jānopeļ**"
+      - id: reported
+        values:
+          - "esot **jānopeļ**"
+      - id: conditional
+        values:
+          - "būtu **jānopeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nopeļošs**"
+          - "**nopeļoši**"
+          - "**nopeļoša**"
+          - "**nopeļošas**"
+      - id: partly declinable
+        values:
+          - nopeldams
+          - nopeldami
+          - nopeldama
+          - nopeldamas
+      - id: indeclinable -ot
+        values:
+          - "**nopeļot**"
+          - "**nopeļot**"
+          - "**nopeļot**"
+          - "**nopeļot**"
+      - id: indeclinable -am
+        values:
+          - "**nopeļam**"
+          - "**nopeļam**"
+          - "**nopeļam**"
+          - "**nopeļam**"
+      - id: past active
+        values:
+          - "**nopēlis**"
+          - "**nopēluši**"
+          - "**nopēlusi**"
+          - "**nopēlušas**"
+      - id: present passive
+        values:
+          - "**nopeļams**"
+          - "**nopeļami**"
+          - "**nopeļama**"
+          - "**nopeļamas**"
+      - id: past passive
+        values:
+          - nopelts
+          - nopelti
+          - nopelta
+          - nopeltas

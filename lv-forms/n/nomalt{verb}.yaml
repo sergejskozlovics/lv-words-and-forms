@@ -1,0 +1,244 @@
+entry: nomalt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nomaļu**"
+          - nomalu
+          - nomalšu
+      - id: second person singular
+        values:
+          - nomal
+          - nomali
+          - nomalsi
+      - id: third person singular
+        values:
+          - "**nomaļ**"
+          - nomala
+          - nomals
+      - id: first person plural
+        values:
+          - "**nomaļam**"
+          - nomalām
+          - nomalsim
+      - id: second person plural
+        values:
+          - "**nomaļat**"
+          - nomalāt
+          - "nomalsiet, nomalsit"
+      - id: third person plural
+        values:
+          - "**nomaļ**"
+          - nomala
+          - nomals
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nomalis
+          - esmu nomalusi
+          - biju nomalis
+          - biju nomalusi
+          - būšu nomalis
+          - būšu nomalusi
+      - id: second person singular
+        values:
+          - esi nomalis
+          - esi nomalusi
+          - biji nomalis
+          - biji nomalusi
+          - būsi nomalis
+          - būsi nomalusi
+      - id: third person singular
+        values:
+          - ir nomalis
+          - ir nomalusi
+          - bija nomalis
+          - bija nomalusi
+          - būs nomalis
+          - būs nomalusi
+      - id: first person plural
+        values:
+          - esam nomaluši
+          - esam nomalušas
+          - bijām nomaluši
+          - bijām nomalušas
+          - būsim nomaluši
+          - būsim nomalušas
+      - id: second person plural
+        values:
+          - esat nomaluši
+          - esat nomalušas
+          - bijāt nomaluši
+          - bijāt nomalušas
+          - "būsiet nomaluši, būsit nomaluši"
+          - "būsiet nomalušas, būsit nomalušas"
+      - id: third person plural
+        values:
+          - ir nomaluši
+          - ir nomalušas
+          - bija nomaluši
+          - bija nomalušas
+          - būs nomaluši
+          - būs nomalušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nomal
+      - id: first person plural
+        values:
+          - nomalsim
+      - id: second person plural
+        values:
+          - nomaliet
+      - id: third person, singular and plural
+        values:
+          - "lai **nomaļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nomaļot**"
+          - nomalšot
+      - id: second person, singular and plural
+        values:
+          - "**nomaļot**"
+          - nomalšot
+      - id: third person, singular and plural
+        values:
+          - "**nomaļot**"
+          - nomalšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nomalis
+          - esot nomaluši
+          - esot nomalusi
+          - esot nomalušas
+      - id: perfect future
+        values:
+          - būšot nomalis
+          - būšot nomaluši
+          - būšot nomalusi
+          - būšot nomalušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nomaltu
+          - nomaltu
+          - nomaltu
+          - nomaltu
+      - id: past
+        values:
+          - būtu nomalis
+          - būtu nomaluši
+          - būtu nomalusi
+          - būtu nomalušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānomaļ**"
+      - id: past
+        values:
+          - "bija **jānomaļ**"
+      - id: future
+        values:
+          - "būs **jānomaļ**"
+      - id: reported
+        values:
+          - "esot **jānomaļ**"
+      - id: conditional
+        values:
+          - "būtu **jānomaļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nomaļošs**"
+          - "**nomaļoši**"
+          - "**nomaļoša**"
+          - "**nomaļošas**"
+      - id: partly declinable
+        values:
+          - nomaldams
+          - nomaldami
+          - nomaldama
+          - nomaldamas
+      - id: indeclinable -ot
+        values:
+          - "**nomaļot**"
+          - "**nomaļot**"
+          - "**nomaļot**"
+          - "**nomaļot**"
+      - id: indeclinable -am
+        values:
+          - "**nomaļam**"
+          - "**nomaļam**"
+          - "**nomaļam**"
+          - "**nomaļam**"
+      - id: past active
+        values:
+          - nomalis
+          - nomaluši
+          - nomalusi
+          - nomalušas
+      - id: present passive
+        values:
+          - "**nomaļams**"
+          - "**nomaļami**"
+          - "**nomaļama**"
+          - "**nomaļamas**"
+      - id: past passive
+        values:
+          - nomalts
+          - nomalti
+          - nomalta
+          - nomaltas

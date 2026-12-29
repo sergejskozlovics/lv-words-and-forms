@@ -1,0 +1,244 @@
+entry: gaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gaistu
+          - gaisu
+          - gaisīšu
+      - id: second person singular
+        values:
+          - gaisti
+          - gaisi
+          - gaisīsi
+      - id: third person singular
+        values:
+          - gaist
+          - gaisa
+          - gaisīs
+      - id: first person plural
+        values:
+          - gaistam
+          - gaisām
+          - gaisīsim
+      - id: second person plural
+        values:
+          - gaistat
+          - gaisāt
+          - "gaisīsiet, gaisīsit"
+      - id: third person plural
+        values:
+          - gaist
+          - gaisa
+          - gaisīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu gaisis
+          - esmu gaisusi
+          - biju gaisis
+          - biju gaisusi
+          - būšu gaisis
+          - būšu gaisusi
+      - id: second person singular
+        values:
+          - esi gaisis
+          - esi gaisusi
+          - biji gaisis
+          - biji gaisusi
+          - būsi gaisis
+          - būsi gaisusi
+      - id: third person singular
+        values:
+          - ir gaisis
+          - ir gaisusi
+          - bija gaisis
+          - bija gaisusi
+          - būs gaisis
+          - būs gaisusi
+      - id: first person plural
+        values:
+          - esam gaisuši
+          - esam gaisušas
+          - bijām gaisuši
+          - bijām gaisušas
+          - būsim gaisuši
+          - būsim gaisušas
+      - id: second person plural
+        values:
+          - esat gaisuši
+          - esat gaisušas
+          - bijāt gaisuši
+          - bijāt gaisušas
+          - "būsiet gaisuši, būsit gaisuši"
+          - "būsiet gaisušas, būsit gaisušas"
+      - id: third person plural
+        values:
+          - ir gaisuši
+          - ir gaisušas
+          - bija gaisuši
+          - bija gaisušas
+          - būs gaisuši
+          - būs gaisušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - gaisti
+      - id: first person plural
+        values:
+          - gaisīsim
+      - id: second person plural
+        values:
+          - gaistiet
+      - id: third person, singular and plural
+        values:
+          - lai gaist
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - gaistot
+          - gaisīšot
+      - id: second person, singular and plural
+        values:
+          - gaistot
+          - gaisīšot
+      - id: third person, singular and plural
+        values:
+          - gaistot
+          - gaisīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot gaisis
+          - esot gaisuši
+          - esot gaisusi
+          - esot gaisušas
+      - id: perfect future
+        values:
+          - būšot gaisis
+          - būšot gaisuši
+          - būšot gaisusi
+          - būšot gaisušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gaistu
+          - gaistu
+          - gaistu
+          - gaistu
+      - id: past
+        values:
+          - būtu gaisis
+          - būtu gaisuši
+          - būtu gaisusi
+          - būtu gaisušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāgaist
+      - id: past
+        values:
+          - bija jāgaist
+      - id: future
+        values:
+          - būs jāgaist
+      - id: reported
+        values:
+          - esot jāgaist
+      - id: conditional
+        values:
+          - būtu jāgaist
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gaistošs
+          - gaistoši
+          - gaistoša
+          - gaistošas
+      - id: partly declinable
+        values:
+          - gaisdams
+          - gaisdami
+          - gaisdama
+          - gaisdamas
+      - id: indeclinable -ot
+        values:
+          - gaistot
+          - gaistot
+          - gaistot
+          - gaistot
+      - id: indeclinable -am
+        values:
+          - gaistam
+          - gaistam
+          - gaistam
+          - gaistam
+      - id: past active
+        values:
+          - gaisis
+          - gaisuši
+          - gaisusi
+          - gaisušas
+      - id: present passive
+        values:
+          - gaistams
+          - gaistami
+          - gaistama
+          - gaistamas
+      - id: past passive
+        values:
+          - gaists
+          - gaisti
+          - gaista
+          - gaistas

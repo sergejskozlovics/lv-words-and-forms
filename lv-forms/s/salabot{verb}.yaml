@@ -1,0 +1,244 @@
+entry: salabot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - salaboju
+          - salaboju
+          - salabošu
+      - id: second person singular
+        values:
+          - salabo
+          - salaboji
+          - salabosi
+      - id: third person singular
+        values:
+          - salabo
+          - salaboja
+          - salabos
+      - id: first person plural
+        values:
+          - salabojam
+          - salabojām
+          - salabosim
+      - id: second person plural
+        values:
+          - salabojat
+          - salabojāt
+          - "salabosiet, salabosit"
+      - id: third person plural
+        values:
+          - salabo
+          - salaboja
+          - salabos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu salabojis
+          - esmu salabojusi
+          - biju salabojis
+          - biju salabojusi
+          - būšu salabojis
+          - būšu salabojusi
+      - id: second person singular
+        values:
+          - esi salabojis
+          - esi salabojusi
+          - biji salabojis
+          - biji salabojusi
+          - būsi salabojis
+          - būsi salabojusi
+      - id: third person singular
+        values:
+          - ir salabojis
+          - ir salabojusi
+          - bija salabojis
+          - bija salabojusi
+          - būs salabojis
+          - būs salabojusi
+      - id: first person plural
+        values:
+          - esam salabojuši
+          - esam salabojušas
+          - bijām salabojuši
+          - bijām salabojušas
+          - būsim salabojuši
+          - būsim salabojušas
+      - id: second person plural
+        values:
+          - esat salabojuši
+          - esat salabojušas
+          - bijāt salabojuši
+          - bijāt salabojušas
+          - "būsiet salabojuši, būsit salabojuši"
+          - "būsiet salabojušas, būsit salabojušas"
+      - id: third person plural
+        values:
+          - ir salabojuši
+          - ir salabojušas
+          - bija salabojuši
+          - bija salabojušas
+          - būs salabojuši
+          - būs salabojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - salabo
+      - id: first person plural
+        values:
+          - salabosim
+      - id: second person plural
+        values:
+          - salabojiet
+      - id: third person, singular and plural
+        values:
+          - lai salabo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - salabojot
+          - salabošot
+      - id: second person, singular and plural
+        values:
+          - salabojot
+          - salabošot
+      - id: third person, singular and plural
+        values:
+          - salabojot
+          - salabošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot salabojis
+          - esot salabojuši
+          - esot salabojusi
+          - esot salabojušas
+      - id: perfect future
+        values:
+          - būšot salabojis
+          - būšot salabojuši
+          - būšot salabojusi
+          - būšot salabojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - salabotu
+          - salabotu
+          - salabotu
+          - salabotu
+      - id: past
+        values:
+          - būtu salabojis
+          - būtu salabojuši
+          - būtu salabojusi
+          - būtu salabojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsalabo
+      - id: past
+        values:
+          - bija jāsalabo
+      - id: future
+        values:
+          - būs jāsalabo
+      - id: reported
+        values:
+          - esot jāsalabo
+      - id: conditional
+        values:
+          - būtu jāsalabo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - salabojošs
+          - salabojoši
+          - salabojoša
+          - salabojošas
+      - id: partly declinable
+        values:
+          - salabodams
+          - salabodami
+          - salabodama
+          - salabodamas
+      - id: indeclinable -ot
+        values:
+          - salabojot
+          - salabojot
+          - salabojot
+          - salabojot
+      - id: indeclinable -am
+        values:
+          - salabojam
+          - salabojam
+          - salabojam
+          - salabojam
+      - id: past active
+        values:
+          - salabojis
+          - salabojuši
+          - salabojusi
+          - salabojušas
+      - id: present passive
+        values:
+          - salabojams
+          - salabojami
+          - salabojama
+          - salabojamas
+      - id: past passive
+        values:
+          - salabots
+          - salaboti
+          - salabota
+          - salabotas

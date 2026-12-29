@@ -1,0 +1,364 @@
+entry: ievēlēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ievēlēju
+          - ievēlēju
+          - ievēlēšu
+      - id: second person singular
+        values:
+          - ievēlē
+          - ievēlēji
+          - ievēlēsi
+      - id: third person singular
+        values:
+          - ievēlē
+          - ievēlēja
+          - ievēlēs
+      - id: first person plural
+        values:
+          - ievēlējam
+          - ievēlējām
+          - ievēlēsim
+      - id: second person plural
+        values:
+          - ievēlējat
+          - ievēlējāt
+          - "ievēlēsiet, ievēlēsit"
+      - id: third person plural
+        values:
+          - ievēlē
+          - ievēlēja
+          - ievēlēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ievēlu
+          - ievēlēju
+          - ievēlēšu
+      - id: second person singular
+        values:
+          - ievēli
+          - ievēlēji
+          - ievēlēsi
+      - id: third person singular
+        values:
+          - ievēl
+          - ievēlēja
+          - ievēlēs
+      - id: first person plural
+        values:
+          - ievēlam
+          - ievēlējām
+          - ievēlēsim
+      - id: second person plural
+        values:
+          - ievēlat
+          - ievēlējāt
+          - "ievēlēsiet, ievēlēsit"
+      - id: third person plural
+        values:
+          - ievēl
+          - ievēlēja
+          - ievēlēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu ievēlējis
+          - esmu ievēlējusi
+          - biju ievēlējis
+          - biju ievēlējusi
+          - būšu ievēlējis
+          - būšu ievēlējusi
+      - id: second person singular
+        values:
+          - esi ievēlējis
+          - esi ievēlējusi
+          - biji ievēlējis
+          - biji ievēlējusi
+          - būsi ievēlējis
+          - būsi ievēlējusi
+      - id: third person singular
+        values:
+          - ir ievēlējis
+          - ir ievēlējusi
+          - bija ievēlējis
+          - bija ievēlējusi
+          - būs ievēlējis
+          - būs ievēlējusi
+      - id: first person plural
+        values:
+          - esam ievēlējuši
+          - esam ievēlējušas
+          - bijām ievēlējuši
+          - bijām ievēlējušas
+          - būsim ievēlējuši
+          - būsim ievēlējušas
+      - id: second person plural
+        values:
+          - esat ievēlējuši
+          - esat ievēlējušas
+          - bijāt ievēlējuši
+          - bijāt ievēlējušas
+          - "būsiet ievēlējuši, būsit ievēlējuši"
+          - "būsiet ievēlējušas, būsit ievēlējušas"
+      - id: third person plural
+        values:
+          - ir ievēlējuši
+          - ir ievēlējušas
+          - bija ievēlējuši
+          - bija ievēlējušas
+          - būs ievēlējuši
+          - būs ievēlējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - ievēlē
+          - ievēli
+      - id: first person plural
+        values:
+          - ievēlēsim
+          - ievēlēsim
+      - id: second person plural
+        values:
+          - ievēlējiet
+          - ievēliet
+      - id: third person, singular and plural
+        values:
+          - lai ievēlē
+          - lai ievēl
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ievēlējot
+          - ievēlēšot
+      - id: second person, singular and plural
+        values:
+          - ievēlējot
+          - ievēlēšot
+      - id: third person, singular and plural
+        values:
+          - ievēlējot
+          - ievēlēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ievēlot
+          - ievēlēšot
+      - id: second person, singular and plural
+        values:
+          - ievēlot
+          - ievēlēšot
+      - id: third person, singular and plural
+        values:
+          - ievēlot
+          - ievēlēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot ievēlējis
+          - esot ievēlējuši
+          - esot ievēlējusi
+          - esot ievēlējušas
+      - id: perfect future
+        values:
+          - būšot ievēlējis
+          - būšot ievēlējuši
+          - būšot ievēlējusi
+          - būšot ievēlējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ievēlētu
+          - ievēlētu
+          - ievēlētu
+          - ievēlētu
+      - id: past
+        values:
+          - būtu ievēlējis
+          - būtu ievēlējuši
+          - būtu ievēlējusi
+          - būtu ievēlējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāievēlē
+          - jāievēl
+      - id: past
+        values:
+          - bija jāievēlē
+          - bija jāievēl
+      - id: future
+        values:
+          - būs jāievēlē
+          - būs jāievēl
+      - id: reported
+        values:
+          - esot jāievēlē
+          - esot jāievēl
+      - id: conditional
+        values:
+          - būtu jāievēlē
+          - būtu jāievēl
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ievēlējošs
+          - ievēlējoši
+          - ievēlējoša
+          - ievēlējošas
+      - id: partly declinable
+        values:
+          - ievēlēdams
+          - ievēlēdami
+          - ievēlēdama
+          - ievēlēdamas
+      - id: indeclinable -ot
+        values:
+          - ievēlējot
+          - ievēlējot
+          - ievēlējot
+          - ievēlējot
+      - id: indeclinable -am
+        values:
+          - ievēlējam
+          - ievēlējam
+          - ievēlējam
+          - ievēlējam
+      - id: past active
+        values:
+          - ievēlējis
+          - ievēlējuši
+          - ievēlējusi
+          - ievēlējušas
+      - id: present passive
+        values:
+          - ievēlējams
+          - ievēlējami
+          - ievēlējama
+          - ievēlējamas
+      - id: past passive
+        values:
+          - ievēlēts
+          - ievēlēti
+          - ievēlēta
+          - ievēlētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ievēlošs
+          - ievēloši
+          - ievēloša
+          - ievēlošas
+      - id: partly declinable
+        values:
+          - ievēlēdams
+          - ievēlēdami
+          - ievēlēdama
+          - ievēlēdamas
+      - id: indeclinable -ot
+        values:
+          - ievēlot
+          - ievēlot
+          - ievēlot
+          - ievēlot
+      - id: indeclinable -am
+        values:
+          - ievēlam
+          - ievēlam
+          - ievēlam
+          - ievēlam
+      - id: past active
+        values:
+          - ievēlējis
+          - ievēlējuši
+          - ievēlējusi
+          - ievēlējušas
+      - id: present passive
+        values:
+          - ievēlams
+          - ievēlami
+          - ievēlama
+          - ievēlamas
+      - id: past passive
+        values:
+          - ievēlēts
+          - ievēlēti
+          - ievēlēta
+          - ievēlētas

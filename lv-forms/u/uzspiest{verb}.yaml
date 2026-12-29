@@ -1,0 +1,244 @@
+entry: uzspiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzspiežu**"
+          - "**uzspiedu**"
+          - "**uzspiedīšu**"
+      - id: second person singular
+        values:
+          - "**uzspied**"
+          - "**uzspiedi**"
+          - "**uzspiedīsi**"
+      - id: third person singular
+        values:
+          - "**uzspiež**"
+          - "**uzspieda**"
+          - "**uzspiedīs**"
+      - id: first person plural
+        values:
+          - "**uzspiežam**"
+          - "**uzspiedām**"
+          - "**uzspiedīsim**"
+      - id: second person plural
+        values:
+          - "**uzspiežat**"
+          - "**uzspiedāt**"
+          - "**uzspiedīsiet**, **uzspiedīsit**"
+      - id: third person plural
+        values:
+          - "**uzspiež**"
+          - "**uzspieda**"
+          - "**uzspiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzspiedis**"
+          - "esmu **uzspiedusi**"
+          - "biju **uzspiedis**"
+          - "biju **uzspiedusi**"
+          - "būšu **uzspiedis**"
+          - "būšu **uzspiedusi**"
+      - id: second person singular
+        values:
+          - "esi **uzspiedis**"
+          - "esi **uzspiedusi**"
+          - "biji **uzspiedis**"
+          - "biji **uzspiedusi**"
+          - "būsi **uzspiedis**"
+          - "būsi **uzspiedusi**"
+      - id: third person singular
+        values:
+          - "ir **uzspiedis**"
+          - "ir **uzspiedusi**"
+          - "bija **uzspiedis**"
+          - "bija **uzspiedusi**"
+          - "būs **uzspiedis**"
+          - "būs **uzspiedusi**"
+      - id: first person plural
+        values:
+          - "esam **uzspieduši**"
+          - "esam **uzspiedušas**"
+          - "bijām **uzspieduši**"
+          - "bijām **uzspiedušas**"
+          - "būsim **uzspieduši**"
+          - "būsim **uzspiedušas**"
+      - id: second person plural
+        values:
+          - "esat **uzspieduši**"
+          - "esat **uzspiedušas**"
+          - "bijāt **uzspieduši**"
+          - "bijāt **uzspiedušas**"
+          - "būsiet **uzspieduši**, būsit **uzspieduši**"
+          - "būsiet **uzspiedušas**, būsit **uzspiedušas**"
+      - id: third person plural
+        values:
+          - "ir **uzspieduši**"
+          - "ir **uzspiedušas**"
+          - "bija **uzspieduši**"
+          - "bija **uzspiedušas**"
+          - "būs **uzspieduši**"
+          - "būs **uzspiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzspied**"
+      - id: first person plural
+        values:
+          - "**uzspiedīsim**"
+      - id: second person plural
+        values:
+          - "**uzspiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzspiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzspiežot**"
+          - "**uzspiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**uzspiežot**"
+          - "**uzspiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**uzspiežot**"
+          - "**uzspiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzspiedis**"
+          - "esot **uzspieduši**"
+          - "esot **uzspiedusi**"
+          - "esot **uzspiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzspiedis**"
+          - "būšot **uzspieduši**"
+          - "būšot **uzspiedusi**"
+          - "būšot **uzspiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzspiestu
+          - uzspiestu
+          - uzspiestu
+          - uzspiestu
+      - id: past
+        values:
+          - "būtu **uzspiedis**"
+          - "būtu **uzspieduši**"
+          - "būtu **uzspiedusi**"
+          - "būtu **uzspiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzspiež**"
+      - id: past
+        values:
+          - "bija **jāuzspiež**"
+      - id: future
+        values:
+          - "būs **jāuzspiež**"
+      - id: reported
+        values:
+          - "esot **jāuzspiež**"
+      - id: conditional
+        values:
+          - "būtu **jāuzspiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzspiežošs**"
+          - "**uzspiežoši**"
+          - "**uzspiežoša**"
+          - "**uzspiežošas**"
+      - id: partly declinable
+        values:
+          - "**uzspiezdams**"
+          - "**uzspiezdami**"
+          - "**uzspiezdama**"
+          - "**uzspiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**uzspiežot**"
+          - "**uzspiežot**"
+          - "**uzspiežot**"
+          - "**uzspiežot**"
+      - id: indeclinable -am
+        values:
+          - "**uzspiežam**"
+          - "**uzspiežam**"
+          - "**uzspiežam**"
+          - "**uzspiežam**"
+      - id: past active
+        values:
+          - "**uzspiedis**"
+          - "**uzspieduši**"
+          - "**uzspiedusi**"
+          - "**uzspiedušas**"
+      - id: present passive
+        values:
+          - "**uzspiežams**"
+          - "**uzspiežami**"
+          - "**uzspiežama**"
+          - "**uzspiežamas**"
+      - id: past passive
+        values:
+          - uzspiests
+          - uzspiesti
+          - uzspiesta
+          - uzspiestas

@@ -1,0 +1,244 @@
+entry: segties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sedzos**"
+          - "**sedzos**"
+          - segšos
+      - id: second person singular
+        values:
+          - "**sedzies**"
+          - "**sedzies**"
+          - segsies
+      - id: third person singular
+        values:
+          - "**sedzas**"
+          - "**sedzās**"
+          - segsies
+      - id: first person plural
+        values:
+          - "**sedzamies**"
+          - "**sedzāmies**"
+          - segsimies
+      - id: second person plural
+        values:
+          - "**sedzaties**"
+          - "**sedzāties**"
+          - "segsieties, segsities"
+      - id: third person plural
+        values:
+          - "**sedzas**"
+          - "**sedzās**"
+          - segsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sedzies**"
+          - esmu segusies
+          - "biju **sedzies**"
+          - biju segusies
+          - "būšu **sedzies**"
+          - būšu segusies
+      - id: second person singular
+        values:
+          - "esi **sedzies**"
+          - esi segusies
+          - "biji **sedzies**"
+          - biji segusies
+          - "būsi **sedzies**"
+          - būsi segusies
+      - id: third person singular
+        values:
+          - "ir **sedzies**"
+          - ir segusies
+          - "bija **sedzies**"
+          - bija segusies
+          - "būs **sedzies**"
+          - būs segusies
+      - id: first person plural
+        values:
+          - esam segušies
+          - esam segušās
+          - bijām segušies
+          - bijām segušās
+          - būsim segušies
+          - būsim segušās
+      - id: second person plural
+        values:
+          - esat segušies
+          - esat segušās
+          - bijāt segušies
+          - bijāt segušās
+          - "būsiet segušies, būsit segušies"
+          - "būsiet segušās, būsit segušās"
+      - id: third person plural
+        values:
+          - ir segušies
+          - ir segušās
+          - bija segušies
+          - bija segušās
+          - būs segušies
+          - būs segušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sedzies**"
+      - id: first person plural
+        values:
+          - segsimies
+      - id: second person plural
+        values:
+          - "**sedzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sedzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sedzoties**"
+          - segšoties
+      - id: second person, singular and plural
+        values:
+          - "**sedzoties**"
+          - segšoties
+      - id: third person, singular and plural
+        values:
+          - "**sedzoties**"
+          - segšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sedzies**"
+          - esot segušies
+          - esot segusies
+          - esot segušās
+      - id: perfect future
+        values:
+          - "būšot **sedzies**"
+          - būšot segušies
+          - būšot segusies
+          - būšot segušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - segtos
+          - segtos
+          - segtos
+          - segtos
+      - id: past
+        values:
+          - "būtu **sedzies**"
+          - būtu segušies
+          - būtu segusies
+          - būtu segušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsedzas**"
+      - id: past
+        values:
+          - "bija **jāsedzas**"
+      - id: future
+        values:
+          - "būs **jāsedzas**"
+      - id: reported
+        values:
+          - "esot **jāsedzas**"
+      - id: conditional
+        values:
+          - "būtu **jāsedzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sedzošies**"
+          - "**sedzošies**"
+          - "**sedzošās**"
+          - "**sedzošās**"
+      - id: partly declinable
+        values:
+          - segdamies
+          - segdamies
+          - segdamās
+          - segdamās
+      - id: indeclinable -ot
+        values:
+          - "**sedzoties**"
+          - "**sedzoties**"
+          - "**sedzoties**"
+          - "**sedzoties**"
+      - id: indeclinable -am
+        values:
+          - "**sedzamies**"
+          - "**sedzamies**"
+          - "**sedzamies**"
+          - "**sedzamies**"
+      - id: past active
+        values:
+          - "**sedzies**"
+          - segušies
+          - segusies
+          - segušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: saplēsties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saplēšos**"
+          - saplēsos
+          - saplēsīšos
+      - id: second person singular
+        values:
+          - saplēsies
+          - saplēsies
+          - saplēsīsies
+      - id: third person singular
+        values:
+          - "**saplēšas**"
+          - saplēsās
+          - saplēsīsies
+      - id: first person plural
+        values:
+          - "**saplēšamies**"
+          - saplēsāmies
+          - saplēsīsimies
+      - id: second person plural
+        values:
+          - "**saplēšaties**"
+          - saplēsāties
+          - "saplēsīsieties, saplēsīsities"
+      - id: third person plural
+        values:
+          - "**saplēšas**"
+          - saplēsās
+          - saplēsīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu saplēsies
+          - esmu saplēsusies
+          - biju saplēsies
+          - biju saplēsusies
+          - būšu saplēsies
+          - būšu saplēsusies
+      - id: second person singular
+        values:
+          - esi saplēsies
+          - esi saplēsusies
+          - biji saplēsies
+          - biji saplēsusies
+          - būsi saplēsies
+          - būsi saplēsusies
+      - id: third person singular
+        values:
+          - ir saplēsies
+          - ir saplēsusies
+          - bija saplēsies
+          - bija saplēsusies
+          - būs saplēsies
+          - būs saplēsusies
+      - id: first person plural
+        values:
+          - esam saplēsušies
+          - esam saplēsušās
+          - bijām saplēsušies
+          - bijām saplēsušās
+          - būsim saplēsušies
+          - būsim saplēsušās
+      - id: second person plural
+        values:
+          - esat saplēsušies
+          - esat saplēsušās
+          - bijāt saplēsušies
+          - bijāt saplēsušās
+          - "būsiet saplēsušies, būsit saplēsušies"
+          - "būsiet saplēsušās, būsit saplēsušās"
+      - id: third person plural
+        values:
+          - ir saplēsušies
+          - ir saplēsušās
+          - bija saplēsušies
+          - bija saplēsušās
+          - būs saplēsušies
+          - būs saplēsušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - saplēsies
+      - id: first person plural
+        values:
+          - "saplēsīsimies, **saplēšamies**"
+      - id: second person plural
+        values:
+          - saplēsieties
+      - id: third person, singular and plural
+        values:
+          - "lai **saplēšas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saplēšoties**"
+          - saplēsīšoties
+      - id: second person, singular and plural
+        values:
+          - "**saplēšoties**"
+          - saplēsīšoties
+      - id: third person, singular and plural
+        values:
+          - "**saplēšoties**"
+          - saplēsīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot saplēsies
+          - esot saplēsušies
+          - esot saplēsusies
+          - esot saplēsušās
+      - id: perfect future
+        values:
+          - būšot saplēsies
+          - būšot saplēsušies
+          - būšot saplēsusies
+          - būšot saplēsušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saplēstos
+          - saplēstos
+          - saplēstos
+          - saplēstos
+      - id: past
+        values:
+          - būtu saplēsies
+          - būtu saplēsušies
+          - būtu saplēsusies
+          - būtu saplēsušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaplēšas**"
+      - id: past
+        values:
+          - "bija **jāsaplēšas**"
+      - id: future
+        values:
+          - "būs **jāsaplēšas**"
+      - id: reported
+        values:
+          - "esot **jāsaplēšas**"
+      - id: conditional
+        values:
+          - "būtu **jāsaplēšas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saplēšošies**"
+          - "**saplēšošies**"
+          - "**saplēšošās**"
+          - "**saplēšošās**"
+      - id: partly declinable
+        values:
+          - "**saplēzdamies**"
+          - "**saplēzdamies**"
+          - "**saplēzdamās**"
+          - "**saplēzdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**saplēšoties**"
+          - "**saplēšoties**"
+          - "**saplēšoties**"
+          - "**saplēšoties**"
+      - id: indeclinable -am
+        values:
+          - "**saplēšamies**"
+          - "**saplēšamies**"
+          - "**saplēšamies**"
+          - "**saplēšamies**"
+      - id: past active
+        values:
+          - saplēsies
+          - saplēsušies
+          - saplēsusies
+          - saplēsušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

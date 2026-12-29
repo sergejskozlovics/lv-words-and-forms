@@ -1,0 +1,244 @@
+entry: bumbot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bumboju
+          - bumboju
+          - bumbošu
+      - id: second person singular
+        values:
+          - bumbo
+          - bumboji
+          - bumbosi
+      - id: third person singular
+        values:
+          - bumbo
+          - bumboja
+          - bumbos
+      - id: first person plural
+        values:
+          - bumbojam
+          - bumbojām
+          - bumbosim
+      - id: second person plural
+        values:
+          - bumbojat
+          - bumbojāt
+          - "bumbosiet, bumbosit"
+      - id: third person plural
+        values:
+          - bumbo
+          - bumboja
+          - bumbos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu bumbojis
+          - esmu bumbojusi
+          - biju bumbojis
+          - biju bumbojusi
+          - būšu bumbojis
+          - būšu bumbojusi
+      - id: second person singular
+        values:
+          - esi bumbojis
+          - esi bumbojusi
+          - biji bumbojis
+          - biji bumbojusi
+          - būsi bumbojis
+          - būsi bumbojusi
+      - id: third person singular
+        values:
+          - ir bumbojis
+          - ir bumbojusi
+          - bija bumbojis
+          - bija bumbojusi
+          - būs bumbojis
+          - būs bumbojusi
+      - id: first person plural
+        values:
+          - esam bumbojuši
+          - esam bumbojušas
+          - bijām bumbojuši
+          - bijām bumbojušas
+          - būsim bumbojuši
+          - būsim bumbojušas
+      - id: second person plural
+        values:
+          - esat bumbojuši
+          - esat bumbojušas
+          - bijāt bumbojuši
+          - bijāt bumbojušas
+          - "būsiet bumbojuši, būsit bumbojuši"
+          - "būsiet bumbojušas, būsit bumbojušas"
+      - id: third person plural
+        values:
+          - ir bumbojuši
+          - ir bumbojušas
+          - bija bumbojuši
+          - bija bumbojušas
+          - būs bumbojuši
+          - būs bumbojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - bumbo
+      - id: first person plural
+        values:
+          - "bumbosim, bumbojam"
+      - id: second person plural
+        values:
+          - bumbojiet
+      - id: third person, singular and plural
+        values:
+          - lai bumbo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - bumbojot
+          - bumbošot
+      - id: second person, singular and plural
+        values:
+          - bumbojot
+          - bumbošot
+      - id: third person, singular and plural
+        values:
+          - bumbojot
+          - bumbošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot bumbojis
+          - esot bumbojuši
+          - esot bumbojusi
+          - esot bumbojušas
+      - id: perfect future
+        values:
+          - būšot bumbojis
+          - būšot bumbojuši
+          - būšot bumbojusi
+          - būšot bumbojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bumbotu
+          - bumbotu
+          - bumbotu
+          - bumbotu
+      - id: past
+        values:
+          - būtu bumbojis
+          - būtu bumbojuši
+          - būtu bumbojusi
+          - būtu bumbojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jābumbo
+      - id: past
+        values:
+          - bija jābumbo
+      - id: future
+        values:
+          - būs jābumbo
+      - id: reported
+        values:
+          - esot jābumbo
+      - id: conditional
+        values:
+          - būtu jābumbo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bumbojošs
+          - bumbojoši
+          - bumbojoša
+          - bumbojošas
+      - id: partly declinable
+        values:
+          - bumbodams
+          - bumbodami
+          - bumbodama
+          - bumbodamas
+      - id: indeclinable -ot
+        values:
+          - bumbojot
+          - bumbojot
+          - bumbojot
+          - bumbojot
+      - id: indeclinable -am
+        values:
+          - bumbojam
+          - bumbojam
+          - bumbojam
+          - bumbojam
+      - id: past active
+        values:
+          - bumbojis
+          - bumbojuši
+          - bumbojusi
+          - bumbojušas
+      - id: present passive
+        values:
+          - bumbojams
+          - bumbojami
+          - bumbojama
+          - bumbojamas
+      - id: past passive
+        values:
+          - bumbots
+          - bumboti
+          - bumbota
+          - bumbotas

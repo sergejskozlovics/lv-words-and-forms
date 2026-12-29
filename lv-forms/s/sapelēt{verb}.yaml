@@ -1,0 +1,364 @@
+entry: sapelēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sapelēju
+          - sapelēju
+          - sapelēšu
+      - id: second person singular
+        values:
+          - sapelē
+          - sapelēji
+          - sapelēsi
+      - id: third person singular
+        values:
+          - sapelē
+          - sapelēja
+          - sapelēs
+      - id: first person plural
+        values:
+          - sapelējam
+          - sapelējām
+          - sapelēsim
+      - id: second person plural
+        values:
+          - sapelējat
+          - sapelējāt
+          - "sapelēsiet, sapelēsit"
+      - id: third person plural
+        values:
+          - sapelē
+          - sapelēja
+          - sapelēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sapelu
+          - sapelēju
+          - sapelēšu
+      - id: second person singular
+        values:
+          - sapeli
+          - sapelēji
+          - sapelēsi
+      - id: third person singular
+        values:
+          - sapel
+          - sapelēja
+          - sapelēs
+      - id: first person plural
+        values:
+          - sapelam
+          - sapelējām
+          - sapelēsim
+      - id: second person plural
+        values:
+          - sapelat
+          - sapelējāt
+          - "sapelēsiet, sapelēsit"
+      - id: third person plural
+        values:
+          - sapel
+          - sapelēja
+          - sapelēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sapelējis
+          - esmu sapelējusi
+          - biju sapelējis
+          - biju sapelējusi
+          - būšu sapelējis
+          - būšu sapelējusi
+      - id: second person singular
+        values:
+          - esi sapelējis
+          - esi sapelējusi
+          - biji sapelējis
+          - biji sapelējusi
+          - būsi sapelējis
+          - būsi sapelējusi
+      - id: third person singular
+        values:
+          - ir sapelējis
+          - ir sapelējusi
+          - bija sapelējis
+          - bija sapelējusi
+          - būs sapelējis
+          - būs sapelējusi
+      - id: first person plural
+        values:
+          - esam sapelējuši
+          - esam sapelējušas
+          - bijām sapelējuši
+          - bijām sapelējušas
+          - būsim sapelējuši
+          - būsim sapelējušas
+      - id: second person plural
+        values:
+          - esat sapelējuši
+          - esat sapelējušas
+          - bijāt sapelējuši
+          - bijāt sapelējušas
+          - "būsiet sapelējuši, būsit sapelējuši"
+          - "būsiet sapelējušas, būsit sapelējušas"
+      - id: third person plural
+        values:
+          - ir sapelējuši
+          - ir sapelējušas
+          - bija sapelējuši
+          - bija sapelējušas
+          - būs sapelējuši
+          - būs sapelējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - sapelē
+          - sapeli
+      - id: first person plural
+        values:
+          - "sapelēsim, sapelējam"
+          - "sapelēsim, sapelam"
+      - id: second person plural
+        values:
+          - sapelējiet
+          - sapeliet
+      - id: third person, singular and plural
+        values:
+          - lai sapelē
+          - lai sapel
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sapelējot
+          - sapelēšot
+      - id: second person, singular and plural
+        values:
+          - sapelējot
+          - sapelēšot
+      - id: third person, singular and plural
+        values:
+          - sapelējot
+          - sapelēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sapelot
+          - sapelēšot
+      - id: second person, singular and plural
+        values:
+          - sapelot
+          - sapelēšot
+      - id: third person, singular and plural
+        values:
+          - sapelot
+          - sapelēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sapelējis
+          - esot sapelējuši
+          - esot sapelējusi
+          - esot sapelējušas
+      - id: perfect future
+        values:
+          - būšot sapelējis
+          - būšot sapelējuši
+          - būšot sapelējusi
+          - būšot sapelējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sapelētu
+          - sapelētu
+          - sapelētu
+          - sapelētu
+      - id: past
+        values:
+          - būtu sapelējis
+          - būtu sapelējuši
+          - būtu sapelējusi
+          - būtu sapelējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāsapelē
+          - jāsapel
+      - id: past
+        values:
+          - bija jāsapelē
+          - bija jāsapel
+      - id: future
+        values:
+          - būs jāsapelē
+          - būs jāsapel
+      - id: reported
+        values:
+          - esot jāsapelē
+          - esot jāsapel
+      - id: conditional
+        values:
+          - būtu jāsapelē
+          - būtu jāsapel
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sapelējošs
+          - sapelējoši
+          - sapelējoša
+          - sapelējošas
+      - id: partly declinable
+        values:
+          - sapelēdams
+          - sapelēdami
+          - sapelēdama
+          - sapelēdamas
+      - id: indeclinable -ot
+        values:
+          - sapelējot
+          - sapelējot
+          - sapelējot
+          - sapelējot
+      - id: indeclinable -am
+        values:
+          - sapelējam
+          - sapelējam
+          - sapelējam
+          - sapelējam
+      - id: past active
+        values:
+          - sapelējis
+          - sapelējuši
+          - sapelējusi
+          - sapelējušas
+      - id: present passive
+        values:
+          - sapelējams
+          - sapelējami
+          - sapelējama
+          - sapelējamas
+      - id: past passive
+        values:
+          - sapelēts
+          - sapelēti
+          - sapelēta
+          - sapelētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sapelošs
+          - sapeloši
+          - sapeloša
+          - sapelošas
+      - id: partly declinable
+        values:
+          - sapelēdams
+          - sapelēdami
+          - sapelēdama
+          - sapelēdamas
+      - id: indeclinable -ot
+        values:
+          - sapelot
+          - sapelot
+          - sapelot
+          - sapelot
+      - id: indeclinable -am
+        values:
+          - sapelam
+          - sapelam
+          - sapelam
+          - sapelam
+      - id: past active
+        values:
+          - sapelējis
+          - sapelējuši
+          - sapelējusi
+          - sapelējušas
+      - id: present passive
+        values:
+          - sapelams
+          - sapelami
+          - sapelama
+          - sapelamas
+      - id: past passive
+        values:
+          - sapelēts
+          - sapelēti
+          - sapelēta
+          - sapelētas

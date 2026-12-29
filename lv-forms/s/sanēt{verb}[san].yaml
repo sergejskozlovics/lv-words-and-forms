@@ -1,0 +1,245 @@
+entry: sanēt
+part-of-speech: verb
+conjugation: 3
+variant: san
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sanu
+          - sanēju
+          - sanēšu
+      - id: second person singular
+        values:
+          - sani
+          - sanēji
+          - sanēsi
+      - id: third person singular
+        values:
+          - san
+          - sanēja
+          - sanēs
+      - id: first person plural
+        values:
+          - sanam
+          - sanējām
+          - sanēsim
+      - id: second person plural
+        values:
+          - sanat
+          - sanējāt
+          - "sanēsiet, sanēsit"
+      - id: third person plural
+        values:
+          - san
+          - sanēja
+          - sanēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sanējis
+          - esmu sanējusi
+          - biju sanējis
+          - biju sanējusi
+          - būšu sanējis
+          - būšu sanējusi
+      - id: second person singular
+        values:
+          - esi sanējis
+          - esi sanējusi
+          - biji sanējis
+          - biji sanējusi
+          - būsi sanējis
+          - būsi sanējusi
+      - id: third person singular
+        values:
+          - ir sanējis
+          - ir sanējusi
+          - bija sanējis
+          - bija sanējusi
+          - būs sanējis
+          - būs sanējusi
+      - id: first person plural
+        values:
+          - esam sanējuši
+          - esam sanējušas
+          - bijām sanējuši
+          - bijām sanējušas
+          - būsim sanējuši
+          - būsim sanējušas
+      - id: second person plural
+        values:
+          - esat sanējuši
+          - esat sanējušas
+          - bijāt sanējuši
+          - bijāt sanējušas
+          - "būsiet sanējuši, būsit sanējuši"
+          - "būsiet sanējušas, būsit sanējušas"
+      - id: third person plural
+        values:
+          - ir sanējuši
+          - ir sanējušas
+          - bija sanējuši
+          - bija sanējušas
+          - būs sanējuši
+          - būs sanējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sani
+      - id: first person plural
+        values:
+          - "sanēsim, sanam"
+      - id: second person plural
+        values:
+          - saniet
+      - id: third person, singular and plural
+        values:
+          - lai san
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sanot
+          - sanēšot
+      - id: second person, singular and plural
+        values:
+          - sanot
+          - sanēšot
+      - id: third person, singular and plural
+        values:
+          - sanot
+          - sanēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sanējis
+          - esot sanējuši
+          - esot sanējusi
+          - esot sanējušas
+      - id: perfect future
+        values:
+          - būšot sanējis
+          - būšot sanējuši
+          - būšot sanējusi
+          - būšot sanējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sanētu
+          - sanētu
+          - sanētu
+          - sanētu
+      - id: past
+        values:
+          - būtu sanējis
+          - būtu sanējuši
+          - būtu sanējusi
+          - būtu sanējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsan
+      - id: past
+        values:
+          - bija jāsan
+      - id: future
+        values:
+          - būs jāsan
+      - id: reported
+        values:
+          - esot jāsan
+      - id: conditional
+        values:
+          - būtu jāsan
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sanošs
+          - sanoši
+          - sanoša
+          - sanošas
+      - id: partly declinable
+        values:
+          - sanēdams
+          - sanēdami
+          - sanēdama
+          - sanēdamas
+      - id: indeclinable -ot
+        values:
+          - sanot
+          - sanot
+          - sanot
+          - sanot
+      - id: indeclinable -am
+        values:
+          - sanam
+          - sanam
+          - sanam
+          - sanam
+      - id: past active
+        values:
+          - sanējis
+          - sanējuši
+          - sanējusi
+          - sanējušas
+      - id: present passive
+        values:
+          - sanams
+          - sanami
+          - sanama
+          - sanamas
+      - id: past passive
+        values:
+          - sanēts
+          - sanēti
+          - sanēta
+          - sanētas

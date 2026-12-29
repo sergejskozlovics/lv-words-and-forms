@@ -1,0 +1,244 @@
+entry: salt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - salstu
+          - salu
+          - salšu
+      - id: second person singular
+        values:
+          - salsti
+          - sali
+          - salsi
+      - id: third person singular
+        values:
+          - salst
+          - sala
+          - sals
+      - id: first person plural
+        values:
+          - salstam
+          - salām
+          - salsim
+      - id: second person plural
+        values:
+          - salstat
+          - salāt
+          - "salsiet, salsit"
+      - id: third person plural
+        values:
+          - salst
+          - sala
+          - sals
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu salis
+          - esmu salusi
+          - biju salis
+          - biju salusi
+          - būšu salis
+          - būšu salusi
+      - id: second person singular
+        values:
+          - esi salis
+          - esi salusi
+          - biji salis
+          - biji salusi
+          - būsi salis
+          - būsi salusi
+      - id: third person singular
+        values:
+          - ir salis
+          - ir salusi
+          - bija salis
+          - bija salusi
+          - būs salis
+          - būs salusi
+      - id: first person plural
+        values:
+          - esam saluši
+          - esam salušas
+          - bijām saluši
+          - bijām salušas
+          - būsim saluši
+          - būsim salušas
+      - id: second person plural
+        values:
+          - esat saluši
+          - esat salušas
+          - bijāt saluši
+          - bijāt salušas
+          - "būsiet saluši, būsit saluši"
+          - "būsiet salušas, būsit salušas"
+      - id: third person plural
+        values:
+          - ir saluši
+          - ir salušas
+          - bija saluši
+          - bija salušas
+          - būs saluši
+          - būs salušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - salsti
+      - id: first person plural
+        values:
+          - salsim
+      - id: second person plural
+        values:
+          - salstiet
+      - id: third person, singular and plural
+        values:
+          - lai salst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - salstot
+          - salšot
+      - id: second person, singular and plural
+        values:
+          - salstot
+          - salšot
+      - id: third person, singular and plural
+        values:
+          - salstot
+          - salšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot salis
+          - esot saluši
+          - esot salusi
+          - esot salušas
+      - id: perfect future
+        values:
+          - būšot salis
+          - būšot saluši
+          - būšot salusi
+          - būšot salušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saltu
+          - saltu
+          - saltu
+          - saltu
+      - id: past
+        values:
+          - būtu salis
+          - būtu saluši
+          - būtu salusi
+          - būtu salušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsalst
+      - id: past
+        values:
+          - bija jāsalst
+      - id: future
+        values:
+          - būs jāsalst
+      - id: reported
+        values:
+          - esot jāsalst
+      - id: conditional
+        values:
+          - būtu jāsalst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - salstošs
+          - salstoši
+          - salstoša
+          - salstošas
+      - id: partly declinable
+        values:
+          - saldams
+          - saldami
+          - saldama
+          - saldamas
+      - id: indeclinable -ot
+        values:
+          - salstot
+          - salstot
+          - salstot
+          - salstot
+      - id: indeclinable -am
+        values:
+          - salstam
+          - salstam
+          - salstam
+          - salstam
+      - id: past active
+        values:
+          - salis
+          - saluši
+          - salusi
+          - salušas
+      - id: present passive
+        values:
+          - salstams
+          - salstami
+          - salstama
+          - salstamas
+      - id: past passive
+        values:
+          - salts
+          - salti
+          - salta
+          - saltas

@@ -1,0 +1,244 @@
+entry: latot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - latoju
+          - latoju
+          - latošu
+      - id: second person singular
+        values:
+          - lato
+          - latoji
+          - latosi
+      - id: third person singular
+        values:
+          - lato
+          - latoja
+          - latos
+      - id: first person plural
+        values:
+          - latojam
+          - latojām
+          - latosim
+      - id: second person plural
+        values:
+          - latojat
+          - latojāt
+          - "latosiet, latosit"
+      - id: third person plural
+        values:
+          - lato
+          - latoja
+          - latos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu latojis
+          - esmu latojusi
+          - biju latojis
+          - biju latojusi
+          - būšu latojis
+          - būšu latojusi
+      - id: second person singular
+        values:
+          - esi latojis
+          - esi latojusi
+          - biji latojis
+          - biji latojusi
+          - būsi latojis
+          - būsi latojusi
+      - id: third person singular
+        values:
+          - ir latojis
+          - ir latojusi
+          - bija latojis
+          - bija latojusi
+          - būs latojis
+          - būs latojusi
+      - id: first person plural
+        values:
+          - esam latojuši
+          - esam latojušas
+          - bijām latojuši
+          - bijām latojušas
+          - būsim latojuši
+          - būsim latojušas
+      - id: second person plural
+        values:
+          - esat latojuši
+          - esat latojušas
+          - bijāt latojuši
+          - bijāt latojušas
+          - "būsiet latojuši, būsit latojuši"
+          - "būsiet latojušas, būsit latojušas"
+      - id: third person plural
+        values:
+          - ir latojuši
+          - ir latojušas
+          - bija latojuši
+          - bija latojušas
+          - būs latojuši
+          - būs latojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - lato
+      - id: first person plural
+        values:
+          - "latosim, latojam"
+      - id: second person plural
+        values:
+          - latojiet
+      - id: third person, singular and plural
+        values:
+          - lai lato
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - latojot
+          - latošot
+      - id: second person, singular and plural
+        values:
+          - latojot
+          - latošot
+      - id: third person, singular and plural
+        values:
+          - latojot
+          - latošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot latojis
+          - esot latojuši
+          - esot latojusi
+          - esot latojušas
+      - id: perfect future
+        values:
+          - būšot latojis
+          - būšot latojuši
+          - būšot latojusi
+          - būšot latojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - latotu
+          - latotu
+          - latotu
+          - latotu
+      - id: past
+        values:
+          - būtu latojis
+          - būtu latojuši
+          - būtu latojusi
+          - būtu latojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jālato
+      - id: past
+        values:
+          - bija jālato
+      - id: future
+        values:
+          - būs jālato
+      - id: reported
+        values:
+          - esot jālato
+      - id: conditional
+        values:
+          - būtu jālato
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - latojošs
+          - latojoši
+          - latojoša
+          - latojošas
+      - id: partly declinable
+        values:
+          - latodams
+          - latodami
+          - latodama
+          - latodamas
+      - id: indeclinable -ot
+        values:
+          - latojot
+          - latojot
+          - latojot
+          - latojot
+      - id: indeclinable -am
+        values:
+          - latojam
+          - latojam
+          - latojam
+          - latojam
+      - id: past active
+        values:
+          - latojis
+          - latojuši
+          - latojusi
+          - latojušas
+      - id: present passive
+        values:
+          - latojams
+          - latojami
+          - latojama
+          - latojamas
+      - id: past passive
+        values:
+          - latots
+          - latoti
+          - latota
+          - latotas

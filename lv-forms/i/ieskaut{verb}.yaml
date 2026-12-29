@@ -1,0 +1,244 @@
+entry: ieskaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ieskauju**"
+          - "**ieskāvu**"
+          - ieskaušu
+      - id: second person singular
+        values:
+          - "**ieskauj**"
+          - "**ieskāvi**"
+          - ieskausi
+      - id: third person singular
+        values:
+          - "**ieskauj**"
+          - "**ieskāva**"
+          - ieskaus
+      - id: first person plural
+        values:
+          - "**ieskaujam**"
+          - "**ieskāvām**"
+          - ieskausim
+      - id: second person plural
+        values:
+          - "**ieskaujat**"
+          - "**ieskāvāt**"
+          - "ieskausiet, ieskausit"
+      - id: third person plural
+        values:
+          - "**ieskauj**"
+          - "**ieskāva**"
+          - ieskaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieskāvis**"
+          - "esmu **ieskāvusi**"
+          - "biju **ieskāvis**"
+          - "biju **ieskāvusi**"
+          - "būšu **ieskāvis**"
+          - "būšu **ieskāvusi**"
+      - id: second person singular
+        values:
+          - "esi **ieskāvis**"
+          - "esi **ieskāvusi**"
+          - "biji **ieskāvis**"
+          - "biji **ieskāvusi**"
+          - "būsi **ieskāvis**"
+          - "būsi **ieskāvusi**"
+      - id: third person singular
+        values:
+          - "ir **ieskāvis**"
+          - "ir **ieskāvusi**"
+          - "bija **ieskāvis**"
+          - "bija **ieskāvusi**"
+          - "būs **ieskāvis**"
+          - "būs **ieskāvusi**"
+      - id: first person plural
+        values:
+          - "esam **ieskāvuši**"
+          - "esam **ieskāvušas**"
+          - "bijām **ieskāvuši**"
+          - "bijām **ieskāvušas**"
+          - "būsim **ieskāvuši**"
+          - "būsim **ieskāvušas**"
+      - id: second person plural
+        values:
+          - "esat **ieskāvuši**"
+          - "esat **ieskāvušas**"
+          - "bijāt **ieskāvuši**"
+          - "bijāt **ieskāvušas**"
+          - "būsiet **ieskāvuši**, būsit **ieskāvuši**"
+          - "būsiet **ieskāvušas**, būsit **ieskāvušas**"
+      - id: third person plural
+        values:
+          - "ir **ieskāvuši**"
+          - "ir **ieskāvušas**"
+          - "bija **ieskāvuši**"
+          - "bija **ieskāvušas**"
+          - "būs **ieskāvuši**"
+          - "būs **ieskāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ieskauj**"
+      - id: first person plural
+        values:
+          - ieskausim
+      - id: second person plural
+        values:
+          - "**ieskaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ieskauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ieskaujot**"
+          - ieskaušot
+      - id: second person, singular and plural
+        values:
+          - "**ieskaujot**"
+          - ieskaušot
+      - id: third person, singular and plural
+        values:
+          - "**ieskaujot**"
+          - ieskaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieskāvis**"
+          - "esot **ieskāvuši**"
+          - "esot **ieskāvusi**"
+          - "esot **ieskāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **ieskāvis**"
+          - "būšot **ieskāvuši**"
+          - "būšot **ieskāvusi**"
+          - "būšot **ieskāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ieskautu
+          - ieskautu
+          - ieskautu
+          - ieskautu
+      - id: past
+        values:
+          - "būtu **ieskāvis**"
+          - "būtu **ieskāvuši**"
+          - "būtu **ieskāvusi**"
+          - "būtu **ieskāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāieskauj**"
+      - id: past
+        values:
+          - "bija **jāieskauj**"
+      - id: future
+        values:
+          - "būs **jāieskauj**"
+      - id: reported
+        values:
+          - "esot **jāieskauj**"
+      - id: conditional
+        values:
+          - "būtu **jāieskauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ieskaujošs**"
+          - "**ieskaujoši**"
+          - "**ieskaujoša**"
+          - "**ieskaujošas**"
+      - id: partly declinable
+        values:
+          - ieskaudams
+          - ieskaudami
+          - ieskaudama
+          - ieskaudamas
+      - id: indeclinable -ot
+        values:
+          - "**ieskaujot**"
+          - "**ieskaujot**"
+          - "**ieskaujot**"
+          - "**ieskaujot**"
+      - id: indeclinable -am
+        values:
+          - "**ieskaujam**"
+          - "**ieskaujam**"
+          - "**ieskaujam**"
+          - "**ieskaujam**"
+      - id: past active
+        values:
+          - "**ieskāvis**"
+          - "**ieskāvuši**"
+          - "**ieskāvusi**"
+          - "**ieskāvušas**"
+      - id: present passive
+        values:
+          - "**ieskaujams**"
+          - "**ieskaujami**"
+          - "**ieskaujama**"
+          - "**ieskaujamas**"
+      - id: past passive
+        values:
+          - ieskauts
+          - ieskauti
+          - ieskauta
+          - ieskautas

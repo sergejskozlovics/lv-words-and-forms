@@ -1,0 +1,244 @@
+entry: vest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**vedu**"
+          - "**vedu**"
+          - "**vedīšu**"
+      - id: second person singular
+        values:
+          - "**ved**"
+          - "**vedi**"
+          - "**vedīsi**"
+      - id: third person singular
+        values:
+          - "**ved**"
+          - "**veda**"
+          - "**vedīs**"
+      - id: first person plural
+        values:
+          - "**vedam**"
+          - "**vedām**"
+          - "**vedīsim**"
+      - id: second person plural
+        values:
+          - "**vedat**"
+          - "**vedāt**"
+          - "**vedīsiet**, **vedīsit**"
+      - id: third person plural
+        values:
+          - "**ved**"
+          - "**veda**"
+          - "**vedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vedis**"
+          - "esmu **vedusi**"
+          - "biju **vedis**"
+          - "biju **vedusi**"
+          - "būšu **vedis**"
+          - "būšu **vedusi**"
+      - id: second person singular
+        values:
+          - "esi **vedis**"
+          - "esi **vedusi**"
+          - "biji **vedis**"
+          - "biji **vedusi**"
+          - "būsi **vedis**"
+          - "būsi **vedusi**"
+      - id: third person singular
+        values:
+          - "ir **vedis**"
+          - "ir **vedusi**"
+          - "bija **vedis**"
+          - "bija **vedusi**"
+          - "būs **vedis**"
+          - "būs **vedusi**"
+      - id: first person plural
+        values:
+          - "esam **veduši**"
+          - "esam **vedušas**"
+          - "bijām **veduši**"
+          - "bijām **vedušas**"
+          - "būsim **veduši**"
+          - "būsim **vedušas**"
+      - id: second person plural
+        values:
+          - "esat **veduši**"
+          - "esat **vedušas**"
+          - "bijāt **veduši**"
+          - "bijāt **vedušas**"
+          - "būsiet **veduši**, būsit **veduši**"
+          - "būsiet **vedušas**, būsit **vedušas**"
+      - id: third person plural
+        values:
+          - "ir **veduši**"
+          - "ir **vedušas**"
+          - "bija **veduši**"
+          - "bija **vedušas**"
+          - "būs **veduši**"
+          - "būs **vedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ved**"
+      - id: first person plural
+        values:
+          - "**vedīsim**"
+      - id: second person plural
+        values:
+          - "**vediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ved**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**vedot**"
+          - "**vedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**vedot**"
+          - "**vedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**vedot**"
+          - "**vedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vedis**"
+          - "esot **veduši**"
+          - "esot **vedusi**"
+          - "esot **vedušas**"
+      - id: perfect future
+        values:
+          - "būšot **vedis**"
+          - "būšot **veduši**"
+          - "būšot **vedusi**"
+          - "būšot **vedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vestu
+          - vestu
+          - vestu
+          - vestu
+      - id: past
+        values:
+          - "būtu **vedis**"
+          - "būtu **veduši**"
+          - "būtu **vedusi**"
+          - "būtu **vedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāved**"
+      - id: past
+        values:
+          - "bija **jāved**"
+      - id: future
+        values:
+          - "būs **jāved**"
+      - id: reported
+        values:
+          - "esot **jāved**"
+      - id: conditional
+        values:
+          - "būtu **jāved**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**vedošs**"
+          - "**vedoši**"
+          - "**vedoša**"
+          - "**vedošas**"
+      - id: partly declinable
+        values:
+          - "**vezdams**"
+          - "**vezdami**"
+          - "**vezdama**"
+          - "**vezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**vedot**"
+          - "**vedot**"
+          - "**vedot**"
+          - "**vedot**"
+      - id: indeclinable -am
+        values:
+          - "**vedam**"
+          - "**vedam**"
+          - "**vedam**"
+          - "**vedam**"
+      - id: past active
+        values:
+          - "**vedis**"
+          - "**veduši**"
+          - "**vedusi**"
+          - "**vedušas**"
+      - id: present passive
+        values:
+          - "**vedams**"
+          - "**vedami**"
+          - "**vedama**"
+          - "**vedamas**"
+      - id: past passive
+        values:
+          - vests
+          - vesti
+          - vesta
+          - vestas

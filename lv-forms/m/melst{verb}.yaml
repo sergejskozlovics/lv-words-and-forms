@@ -1,0 +1,244 @@
+entry: melst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**melšu**"
+          - melsu
+          - melsīšu
+      - id: second person singular
+        values:
+          - mels
+          - melsi
+          - melsīsi
+      - id: third person singular
+        values:
+          - "**melš**"
+          - melsa
+          - melsīs
+      - id: first person plural
+        values:
+          - "**melšam**"
+          - melsām
+          - melsīsim
+      - id: second person plural
+        values:
+          - "**melšat**"
+          - melsāt
+          - "melsīsiet, melsīsit"
+      - id: third person plural
+        values:
+          - "**melš**"
+          - melsa
+          - melsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu melsis
+          - esmu melsusi
+          - biju melsis
+          - biju melsusi
+          - būšu melsis
+          - būšu melsusi
+      - id: second person singular
+        values:
+          - esi melsis
+          - esi melsusi
+          - biji melsis
+          - biji melsusi
+          - būsi melsis
+          - būsi melsusi
+      - id: third person singular
+        values:
+          - ir melsis
+          - ir melsusi
+          - bija melsis
+          - bija melsusi
+          - būs melsis
+          - būs melsusi
+      - id: first person plural
+        values:
+          - esam melsuši
+          - esam melsušas
+          - bijām melsuši
+          - bijām melsušas
+          - būsim melsuši
+          - būsim melsušas
+      - id: second person plural
+        values:
+          - esat melsuši
+          - esat melsušas
+          - bijāt melsuši
+          - bijāt melsušas
+          - "būsiet melsuši, būsit melsuši"
+          - "būsiet melsušas, būsit melsušas"
+      - id: third person plural
+        values:
+          - ir melsuši
+          - ir melsušas
+          - bija melsuši
+          - bija melsušas
+          - būs melsuši
+          - būs melsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mels
+      - id: first person plural
+        values:
+          - melsīsim
+      - id: second person plural
+        values:
+          - melsiet
+      - id: third person, singular and plural
+        values:
+          - "lai **melš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**melšot**"
+          - melsīšot
+      - id: second person, singular and plural
+        values:
+          - "**melšot**"
+          - melsīšot
+      - id: third person, singular and plural
+        values:
+          - "**melšot**"
+          - melsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot melsis
+          - esot melsuši
+          - esot melsusi
+          - esot melsušas
+      - id: perfect future
+        values:
+          - būšot melsis
+          - būšot melsuši
+          - būšot melsusi
+          - būšot melsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - melstu
+          - melstu
+          - melstu
+          - melstu
+      - id: past
+        values:
+          - būtu melsis
+          - būtu melsuši
+          - būtu melsusi
+          - būtu melsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmelš**"
+      - id: past
+        values:
+          - "bija **jāmelš**"
+      - id: future
+        values:
+          - "būs **jāmelš**"
+      - id: reported
+        values:
+          - "esot **jāmelš**"
+      - id: conditional
+        values:
+          - "būtu **jāmelš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**melšošs**"
+          - "**melšoši**"
+          - "**melšoša**"
+          - "**melšošas**"
+      - id: partly declinable
+        values:
+          - melsdams
+          - melsdami
+          - melsdama
+          - melsdamas
+      - id: indeclinable -ot
+        values:
+          - "**melšot**"
+          - "**melšot**"
+          - "**melšot**"
+          - "**melšot**"
+      - id: indeclinable -am
+        values:
+          - "**melšam**"
+          - "**melšam**"
+          - "**melšam**"
+          - "**melšam**"
+      - id: past active
+        values:
+          - melsis
+          - melsuši
+          - melsusi
+          - melsušas
+      - id: present passive
+        values:
+          - "**melšams**"
+          - "**melšami**"
+          - "**melšama**"
+          - "**melšamas**"
+      - id: past passive
+        values:
+          - melsts
+          - melsti
+          - melsta
+          - melstas

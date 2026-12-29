@@ -1,0 +1,244 @@
+entry: segt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sedzu**"
+          - "**sedzu**"
+          - segšu
+      - id: second person singular
+        values:
+          - "**sedz**"
+          - "**sedzi**"
+          - segsi
+      - id: third person singular
+        values:
+          - "**sedz**"
+          - "**sedza**"
+          - segs
+      - id: first person plural
+        values:
+          - "**sedzam**"
+          - "**sedzām**"
+          - segsim
+      - id: second person plural
+        values:
+          - "**sedzat**"
+          - "**sedzāt**"
+          - "segsiet, segsit"
+      - id: third person plural
+        values:
+          - "**sedz**"
+          - "**sedza**"
+          - segs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sedzis**"
+          - esmu segusi
+          - "biju **sedzis**"
+          - biju segusi
+          - "būšu **sedzis**"
+          - būšu segusi
+      - id: second person singular
+        values:
+          - "esi **sedzis**"
+          - esi segusi
+          - "biji **sedzis**"
+          - biji segusi
+          - "būsi **sedzis**"
+          - būsi segusi
+      - id: third person singular
+        values:
+          - "ir **sedzis**"
+          - ir segusi
+          - "bija **sedzis**"
+          - bija segusi
+          - "būs **sedzis**"
+          - būs segusi
+      - id: first person plural
+        values:
+          - esam seguši
+          - esam segušas
+          - bijām seguši
+          - bijām segušas
+          - būsim seguši
+          - būsim segušas
+      - id: second person plural
+        values:
+          - esat seguši
+          - esat segušas
+          - bijāt seguši
+          - bijāt segušas
+          - "būsiet seguši, būsit seguši"
+          - "būsiet segušas, būsit segušas"
+      - id: third person plural
+        values:
+          - ir seguši
+          - ir segušas
+          - bija seguši
+          - bija segušas
+          - būs seguši
+          - būs segušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sedz**"
+      - id: first person plural
+        values:
+          - segsim
+      - id: second person plural
+        values:
+          - "**sedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sedz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sedzot**"
+          - segšot
+      - id: second person, singular and plural
+        values:
+          - "**sedzot**"
+          - segšot
+      - id: third person, singular and plural
+        values:
+          - "**sedzot**"
+          - segšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sedzis**"
+          - esot seguši
+          - esot segusi
+          - esot segušas
+      - id: perfect future
+        values:
+          - "būšot **sedzis**"
+          - būšot seguši
+          - būšot segusi
+          - būšot segušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - segtu
+          - segtu
+          - segtu
+          - segtu
+      - id: past
+        values:
+          - "būtu **sedzis**"
+          - būtu seguši
+          - būtu segusi
+          - būtu segušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsedz**"
+      - id: past
+        values:
+          - "bija **jāsedz**"
+      - id: future
+        values:
+          - "būs **jāsedz**"
+      - id: reported
+        values:
+          - "esot **jāsedz**"
+      - id: conditional
+        values:
+          - "būtu **jāsedz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sedzošs**"
+          - "**sedzoši**"
+          - "**sedzoša**"
+          - "**sedzošas**"
+      - id: partly declinable
+        values:
+          - segdams
+          - segdami
+          - segdama
+          - segdamas
+      - id: indeclinable -ot
+        values:
+          - "**sedzot**"
+          - "**sedzot**"
+          - "**sedzot**"
+          - "**sedzot**"
+      - id: indeclinable -am
+        values:
+          - "**sedzam**"
+          - "**sedzam**"
+          - "**sedzam**"
+          - "**sedzam**"
+      - id: past active
+        values:
+          - "**sedzis**"
+          - seguši
+          - segusi
+          - segušas
+      - id: present passive
+        values:
+          - "**sedzams**"
+          - "**sedzami**"
+          - "**sedzama**"
+          - "**sedzamas**"
+      - id: past passive
+        values:
+          - segts
+          - segti
+          - segta
+          - segtas

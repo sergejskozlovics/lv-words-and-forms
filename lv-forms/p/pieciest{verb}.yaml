@@ -1,0 +1,244 @@
+entry: pieciest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieciešu**"
+          - "**piecietu**"
+          - "**piecietīšu**"
+      - id: second person singular
+        values:
+          - "**pieciet**"
+          - "**piecieti**"
+          - "**piecietīsi**"
+      - id: third person singular
+        values:
+          - "**piecieš**"
+          - "**piecieta**"
+          - "**piecietīs**"
+      - id: first person plural
+        values:
+          - "**pieciešam**"
+          - "**piecietām**"
+          - "**piecietīsim**"
+      - id: second person plural
+        values:
+          - "**pieciešat**"
+          - "**piecietāt**"
+          - "**piecietīsiet**, **piecietīsit**"
+      - id: third person plural
+        values:
+          - "**piecieš**"
+          - "**piecieta**"
+          - "**piecietīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piecietis**"
+          - "esmu **piecietusi**"
+          - "biju **piecietis**"
+          - "biju **piecietusi**"
+          - "būšu **piecietis**"
+          - "būšu **piecietusi**"
+      - id: second person singular
+        values:
+          - "esi **piecietis**"
+          - "esi **piecietusi**"
+          - "biji **piecietis**"
+          - "biji **piecietusi**"
+          - "būsi **piecietis**"
+          - "būsi **piecietusi**"
+      - id: third person singular
+        values:
+          - "ir **piecietis**"
+          - "ir **piecietusi**"
+          - "bija **piecietis**"
+          - "bija **piecietusi**"
+          - "būs **piecietis**"
+          - "būs **piecietusi**"
+      - id: first person plural
+        values:
+          - "esam **piecietuši**"
+          - "esam **piecietušas**"
+          - "bijām **piecietuši**"
+          - "bijām **piecietušas**"
+          - "būsim **piecietuši**"
+          - "būsim **piecietušas**"
+      - id: second person plural
+        values:
+          - "esat **piecietuši**"
+          - "esat **piecietušas**"
+          - "bijāt **piecietuši**"
+          - "bijāt **piecietušas**"
+          - "būsiet **piecietuši**, būsit **piecietuši**"
+          - "būsiet **piecietušas**, būsit **piecietušas**"
+      - id: third person plural
+        values:
+          - "ir **piecietuši**"
+          - "ir **piecietušas**"
+          - "bija **piecietuši**"
+          - "bija **piecietušas**"
+          - "būs **piecietuši**"
+          - "būs **piecietušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pieciet**"
+      - id: first person plural
+        values:
+          - "**piecietīsim**, **pieciešam**"
+      - id: second person plural
+        values:
+          - "**piecietiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piecieš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieciešot**"
+          - "**piecietīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pieciešot**"
+          - "**piecietīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pieciešot**"
+          - "**piecietīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piecietis**"
+          - "esot **piecietuši**"
+          - "esot **piecietusi**"
+          - "esot **piecietušas**"
+      - id: perfect future
+        values:
+          - "būšot **piecietis**"
+          - "būšot **piecietuši**"
+          - "būšot **piecietusi**"
+          - "būšot **piecietušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieciestu
+          - pieciestu
+          - pieciestu
+          - pieciestu
+      - id: past
+        values:
+          - "būtu **piecietis**"
+          - "būtu **piecietuši**"
+          - "būtu **piecietusi**"
+          - "būtu **piecietušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiecieš**"
+      - id: past
+        values:
+          - "bija **jāpiecieš**"
+      - id: future
+        values:
+          - "būs **jāpiecieš**"
+      - id: reported
+        values:
+          - "esot **jāpiecieš**"
+      - id: conditional
+        values:
+          - "būtu **jāpiecieš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieciešošs**"
+          - "**pieciešoši**"
+          - "**pieciešoša**"
+          - "**pieciešošas**"
+      - id: partly declinable
+        values:
+          - "**pieciezdams**"
+          - "**pieciezdami**"
+          - "**pieciezdama**"
+          - "**pieciezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pieciešot**"
+          - "**pieciešot**"
+          - "**pieciešot**"
+          - "**pieciešot**"
+      - id: indeclinable -am
+        values:
+          - "**pieciešam**"
+          - "**pieciešam**"
+          - "**pieciešam**"
+          - "**pieciešam**"
+      - id: past active
+        values:
+          - "**piecietis**"
+          - "**piecietuši**"
+          - "**piecietusi**"
+          - "**piecietušas**"
+      - id: present passive
+        values:
+          - "**pieciešams**"
+          - "**pieciešami**"
+          - "**pieciešama**"
+          - "**pieciešamas**"
+      - id: past passive
+        values:
+          - pieciests
+          - pieciesti
+          - pieciesta
+          - pieciestas

@@ -1,0 +1,244 @@
+entry: šaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**šauju**"
+          - "**šāvu**"
+          - šaušu
+      - id: second person singular
+        values:
+          - "**šauj**"
+          - "**šāvi**"
+          - šausi
+      - id: third person singular
+        values:
+          - "**šauj**"
+          - "**šāva**"
+          - šaus
+      - id: first person plural
+        values:
+          - "**šaujam**"
+          - "**šāvām**"
+          - šausim
+      - id: second person plural
+        values:
+          - "**šaujat**"
+          - "**šāvāt**"
+          - "šausiet, šausit"
+      - id: third person plural
+        values:
+          - "**šauj**"
+          - "**šāva**"
+          - šaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **šāvis**"
+          - "esmu **šāvusi**"
+          - "biju **šāvis**"
+          - "biju **šāvusi**"
+          - "būšu **šāvis**"
+          - "būšu **šāvusi**"
+      - id: second person singular
+        values:
+          - "esi **šāvis**"
+          - "esi **šāvusi**"
+          - "biji **šāvis**"
+          - "biji **šāvusi**"
+          - "būsi **šāvis**"
+          - "būsi **šāvusi**"
+      - id: third person singular
+        values:
+          - "ir **šāvis**"
+          - "ir **šāvusi**"
+          - "bija **šāvis**"
+          - "bija **šāvusi**"
+          - "būs **šāvis**"
+          - "būs **šāvusi**"
+      - id: first person plural
+        values:
+          - "esam **šāvuši**"
+          - "esam **šāvušas**"
+          - "bijām **šāvuši**"
+          - "bijām **šāvušas**"
+          - "būsim **šāvuši**"
+          - "būsim **šāvušas**"
+      - id: second person plural
+        values:
+          - "esat **šāvuši**"
+          - "esat **šāvušas**"
+          - "bijāt **šāvuši**"
+          - "bijāt **šāvušas**"
+          - "būsiet **šāvuši**, būsit **šāvuši**"
+          - "būsiet **šāvušas**, būsit **šāvušas**"
+      - id: third person plural
+        values:
+          - "ir **šāvuši**"
+          - "ir **šāvušas**"
+          - "bija **šāvuši**"
+          - "bija **šāvušas**"
+          - "būs **šāvuši**"
+          - "būs **šāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**šauj**"
+      - id: first person plural
+        values:
+          - šausim
+      - id: second person plural
+        values:
+          - "**šaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **šauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**šaujot**"
+          - šaušot
+      - id: second person, singular and plural
+        values:
+          - "**šaujot**"
+          - šaušot
+      - id: third person, singular and plural
+        values:
+          - "**šaujot**"
+          - šaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **šāvis**"
+          - "esot **šāvuši**"
+          - "esot **šāvusi**"
+          - "esot **šāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **šāvis**"
+          - "būšot **šāvuši**"
+          - "būšot **šāvusi**"
+          - "būšot **šāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - šautu
+          - šautu
+          - šautu
+          - šautu
+      - id: past
+        values:
+          - "būtu **šāvis**"
+          - "būtu **šāvuši**"
+          - "būtu **šāvusi**"
+          - "būtu **šāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāšauj**"
+      - id: past
+        values:
+          - "bija **jāšauj**"
+      - id: future
+        values:
+          - "būs **jāšauj**"
+      - id: reported
+        values:
+          - "esot **jāšauj**"
+      - id: conditional
+        values:
+          - "būtu **jāšauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**šaujošs**"
+          - "**šaujoši**"
+          - "**šaujoša**"
+          - "**šaujošas**"
+      - id: partly declinable
+        values:
+          - šaudams
+          - šaudami
+          - šaudama
+          - šaudamas
+      - id: indeclinable -ot
+        values:
+          - "**šaujot**"
+          - "**šaujot**"
+          - "**šaujot**"
+          - "**šaujot**"
+      - id: indeclinable -am
+        values:
+          - "**šaujam**"
+          - "**šaujam**"
+          - "**šaujam**"
+          - "**šaujam**"
+      - id: past active
+        values:
+          - "**šāvis**"
+          - "**šāvuši**"
+          - "**šāvusi**"
+          - "**šāvušas**"
+      - id: present passive
+        values:
+          - "**šaujams**"
+          - "**šaujami**"
+          - "**šaujama**"
+          - "**šaujamas**"
+      - id: past passive
+        values:
+          - šauts
+          - šauti
+          - šauta
+          - šautas

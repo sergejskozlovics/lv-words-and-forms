@@ -1,0 +1,244 @@
+entry: liet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**leju**"
+          - "**lēju**"
+          - liešu
+      - id: second person singular
+        values:
+          - "**lej**"
+          - "**lēji**"
+          - liesi
+      - id: third person singular
+        values:
+          - "**lej**"
+          - "**lēja**"
+          - lies
+      - id: first person plural
+        values:
+          - "**lejam**"
+          - "**lējām**"
+          - liesim
+      - id: second person plural
+        values:
+          - "**lejat**"
+          - "**lējāt**"
+          - "liesiet, liesit"
+      - id: third person plural
+        values:
+          - "**lej**"
+          - "**lēja**"
+          - lies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **lējis**"
+          - "esmu **lējusi**"
+          - "biju **lējis**"
+          - "biju **lējusi**"
+          - "būšu **lējis**"
+          - "būšu **lējusi**"
+      - id: second person singular
+        values:
+          - "esi **lējis**"
+          - "esi **lējusi**"
+          - "biji **lējis**"
+          - "biji **lējusi**"
+          - "būsi **lējis**"
+          - "būsi **lējusi**"
+      - id: third person singular
+        values:
+          - "ir **lējis**"
+          - "ir **lējusi**"
+          - "bija **lējis**"
+          - "bija **lējusi**"
+          - "būs **lējis**"
+          - "būs **lējusi**"
+      - id: first person plural
+        values:
+          - "esam **lējuši**"
+          - "esam **lējušas**"
+          - "bijām **lējuši**"
+          - "bijām **lējušas**"
+          - "būsim **lējuši**"
+          - "būsim **lējušas**"
+      - id: second person plural
+        values:
+          - "esat **lējuši**"
+          - "esat **lējušas**"
+          - "bijāt **lējuši**"
+          - "bijāt **lējušas**"
+          - "būsiet **lējuši**, būsit **lējuši**"
+          - "būsiet **lējušas**, būsit **lējušas**"
+      - id: third person plural
+        values:
+          - "ir **lējuši**"
+          - "ir **lējušas**"
+          - "bija **lējuši**"
+          - "bija **lējušas**"
+          - "būs **lējuši**"
+          - "būs **lējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**lej**"
+      - id: first person plural
+        values:
+          - liesim
+      - id: second person plural
+        values:
+          - "**lejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **lej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**lejot**"
+          - liešot
+      - id: second person, singular and plural
+        values:
+          - "**lejot**"
+          - liešot
+      - id: third person, singular and plural
+        values:
+          - "**lejot**"
+          - liešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **lējis**"
+          - "esot **lējuši**"
+          - "esot **lējusi**"
+          - "esot **lējušas**"
+      - id: perfect future
+        values:
+          - "būšot **lējis**"
+          - "būšot **lējuši**"
+          - "būšot **lējusi**"
+          - "būšot **lējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lietu
+          - lietu
+          - lietu
+          - lietu
+      - id: past
+        values:
+          - "būtu **lējis**"
+          - "būtu **lējuši**"
+          - "būtu **lējusi**"
+          - "būtu **lējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālej**"
+      - id: past
+        values:
+          - "bija **jālej**"
+      - id: future
+        values:
+          - "būs **jālej**"
+      - id: reported
+        values:
+          - "esot **jālej**"
+      - id: conditional
+        values:
+          - "būtu **jālej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**lejošs**"
+          - "**lejoši**"
+          - "**lejoša**"
+          - "**lejošas**"
+      - id: partly declinable
+        values:
+          - liedams
+          - liedami
+          - liedama
+          - liedamas
+      - id: indeclinable -ot
+        values:
+          - "**lejot**"
+          - "**lejot**"
+          - "**lejot**"
+          - "**lejot**"
+      - id: indeclinable -am
+        values:
+          - "**lejam**"
+          - "**lejam**"
+          - "**lejam**"
+          - "**lejam**"
+      - id: past active
+        values:
+          - "**lējis**"
+          - "**lējuši**"
+          - "**lējusi**"
+          - "**lējušas**"
+      - id: present passive
+        values:
+          - "**lejams**"
+          - "**lejami**"
+          - "**lejama**"
+          - "**lejamas**"
+      - id: past passive
+        values:
+          - liets
+          - lieti
+          - lieta
+          - lietas

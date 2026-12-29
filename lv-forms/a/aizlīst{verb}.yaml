@@ -1,0 +1,244 @@
+entry: aizlīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizlienu**"
+          - "**aizlīdu**"
+          - "**aizlīdīšu**"
+      - id: second person singular
+        values:
+          - "**aizlien**"
+          - "**aizlīdi**"
+          - "**aizlīdīsi**"
+      - id: third person singular
+        values:
+          - "**aizlien**"
+          - "**aizlīda**"
+          - "**aizlīdīs**"
+      - id: first person plural
+        values:
+          - "**aizlienam**"
+          - "**aizlīdām**"
+          - "**aizlīdīsim**"
+      - id: second person plural
+        values:
+          - "**aizlienat**"
+          - "**aizlīdāt**"
+          - "**aizlīdīsiet**, **aizlīdīsit**"
+      - id: third person plural
+        values:
+          - "**aizlien**"
+          - "**aizlīda**"
+          - "**aizlīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizlīdis**"
+          - "esmu **aizlīdusi**"
+          - "biju **aizlīdis**"
+          - "biju **aizlīdusi**"
+          - "būšu **aizlīdis**"
+          - "būšu **aizlīdusi**"
+      - id: second person singular
+        values:
+          - "esi **aizlīdis**"
+          - "esi **aizlīdusi**"
+          - "biji **aizlīdis**"
+          - "biji **aizlīdusi**"
+          - "būsi **aizlīdis**"
+          - "būsi **aizlīdusi**"
+      - id: third person singular
+        values:
+          - "ir **aizlīdis**"
+          - "ir **aizlīdusi**"
+          - "bija **aizlīdis**"
+          - "bija **aizlīdusi**"
+          - "būs **aizlīdis**"
+          - "būs **aizlīdusi**"
+      - id: first person plural
+        values:
+          - "esam **aizlīduši**"
+          - "esam **aizlīdušas**"
+          - "bijām **aizlīduši**"
+          - "bijām **aizlīdušas**"
+          - "būsim **aizlīduši**"
+          - "būsim **aizlīdušas**"
+      - id: second person plural
+        values:
+          - "esat **aizlīduši**"
+          - "esat **aizlīdušas**"
+          - "bijāt **aizlīduši**"
+          - "bijāt **aizlīdušas**"
+          - "būsiet **aizlīduši**, būsit **aizlīduši**"
+          - "būsiet **aizlīdušas**, būsit **aizlīdušas**"
+      - id: third person plural
+        values:
+          - "ir **aizlīduši**"
+          - "ir **aizlīdušas**"
+          - "bija **aizlīduši**"
+          - "bija **aizlīdušas**"
+          - "būs **aizlīduši**"
+          - "būs **aizlīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizlien**"
+      - id: first person plural
+        values:
+          - "**aizlīdīsim**"
+      - id: second person plural
+        values:
+          - "**aizlieniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizlien**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizlienot**"
+          - "**aizlīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**aizlienot**"
+          - "**aizlīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**aizlienot**"
+          - "**aizlīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizlīdis**"
+          - "esot **aizlīduši**"
+          - "esot **aizlīdusi**"
+          - "esot **aizlīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **aizlīdis**"
+          - "būšot **aizlīduši**"
+          - "būšot **aizlīdusi**"
+          - "būšot **aizlīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizlīstu
+          - aizlīstu
+          - aizlīstu
+          - aizlīstu
+      - id: past
+        values:
+          - "būtu **aizlīdis**"
+          - "būtu **aizlīduši**"
+          - "būtu **aizlīdusi**"
+          - "būtu **aizlīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizlien**"
+      - id: past
+        values:
+          - "bija **jāaizlien**"
+      - id: future
+        values:
+          - "būs **jāaizlien**"
+      - id: reported
+        values:
+          - "esot **jāaizlien**"
+      - id: conditional
+        values:
+          - "būtu **jāaizlien**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizlienošs**"
+          - "**aizlienoši**"
+          - "**aizlienoša**"
+          - "**aizlienošas**"
+      - id: partly declinable
+        values:
+          - "**aizlīzdams**"
+          - "**aizlīzdami**"
+          - "**aizlīzdama**"
+          - "**aizlīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**aizlienot**"
+          - "**aizlienot**"
+          - "**aizlienot**"
+          - "**aizlienot**"
+      - id: indeclinable -am
+        values:
+          - "**aizlienam**"
+          - "**aizlienam**"
+          - "**aizlienam**"
+          - "**aizlienam**"
+      - id: past active
+        values:
+          - "**aizlīdis**"
+          - "**aizlīduši**"
+          - "**aizlīdusi**"
+          - "**aizlīdušas**"
+      - id: present passive
+        values:
+          - "**aizlienams**"
+          - "**aizlienami**"
+          - "**aizlienama**"
+          - "**aizlienamas**"
+      - id: past passive
+        values:
+          - aizlīsts
+          - aizlīsti
+          - aizlīsta
+          - aizlīstas

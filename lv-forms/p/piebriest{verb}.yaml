@@ -1,0 +1,244 @@
+entry: piebriest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piebriestu
+          - "**piebriedu**"
+          - "**piebriedīšu**"
+      - id: second person singular
+        values:
+          - piebriesti
+          - "**piebriedi**"
+          - "**piebriedīsi**"
+      - id: third person singular
+        values:
+          - piebriest
+          - "**piebrieda**"
+          - "**piebriedīs**"
+      - id: first person plural
+        values:
+          - piebriestam
+          - "**piebriedām**"
+          - "**piebriedīsim**"
+      - id: second person plural
+        values:
+          - piebriestat
+          - "**piebriedāt**"
+          - "**piebriedīsiet**, **piebriedīsit**"
+      - id: third person plural
+        values:
+          - piebriest
+          - "**piebrieda**"
+          - "**piebriedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piebriedis**"
+          - "esmu **piebriedusi**"
+          - "biju **piebriedis**"
+          - "biju **piebriedusi**"
+          - "būšu **piebriedis**"
+          - "būšu **piebriedusi**"
+      - id: second person singular
+        values:
+          - "esi **piebriedis**"
+          - "esi **piebriedusi**"
+          - "biji **piebriedis**"
+          - "biji **piebriedusi**"
+          - "būsi **piebriedis**"
+          - "būsi **piebriedusi**"
+      - id: third person singular
+        values:
+          - "ir **piebriedis**"
+          - "ir **piebriedusi**"
+          - "bija **piebriedis**"
+          - "bija **piebriedusi**"
+          - "būs **piebriedis**"
+          - "būs **piebriedusi**"
+      - id: first person plural
+        values:
+          - "esam **piebrieduši**"
+          - "esam **piebriedušas**"
+          - "bijām **piebrieduši**"
+          - "bijām **piebriedušas**"
+          - "būsim **piebrieduši**"
+          - "būsim **piebriedušas**"
+      - id: second person plural
+        values:
+          - "esat **piebrieduši**"
+          - "esat **piebriedušas**"
+          - "bijāt **piebrieduši**"
+          - "bijāt **piebriedušas**"
+          - "būsiet **piebrieduši**, būsit **piebrieduši**"
+          - "būsiet **piebriedušas**, būsit **piebriedušas**"
+      - id: third person plural
+        values:
+          - "ir **piebrieduši**"
+          - "ir **piebriedušas**"
+          - "bija **piebrieduši**"
+          - "bija **piebriedušas**"
+          - "būs **piebrieduši**"
+          - "būs **piebriedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piebriesti
+      - id: first person plural
+        values:
+          - "**piebriedīsim**, piebriestam"
+      - id: second person plural
+        values:
+          - piebriestiet
+      - id: third person, singular and plural
+        values:
+          - lai piebriest
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piebriestot
+          - "**piebriedīšot**"
+      - id: second person, singular and plural
+        values:
+          - piebriestot
+          - "**piebriedīšot**"
+      - id: third person, singular and plural
+        values:
+          - piebriestot
+          - "**piebriedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piebriedis**"
+          - "esot **piebrieduši**"
+          - "esot **piebriedusi**"
+          - "esot **piebriedušas**"
+      - id: perfect future
+        values:
+          - "būšot **piebriedis**"
+          - "būšot **piebrieduši**"
+          - "būšot **piebriedusi**"
+          - "būšot **piebriedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piebriestu
+          - piebriestu
+          - piebriestu
+          - piebriestu
+      - id: past
+        values:
+          - "būtu **piebriedis**"
+          - "būtu **piebrieduši**"
+          - "būtu **piebriedusi**"
+          - "būtu **piebriedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiebriest
+      - id: past
+        values:
+          - bija jāpiebriest
+      - id: future
+        values:
+          - būs jāpiebriest
+      - id: reported
+        values:
+          - esot jāpiebriest
+      - id: conditional
+        values:
+          - būtu jāpiebriest
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piebriestošs
+          - piebriestoši
+          - piebriestoša
+          - piebriestošas
+      - id: partly declinable
+        values:
+          - "**piebriezdams**"
+          - "**piebriezdami**"
+          - "**piebriezdama**"
+          - "**piebriezdamas**"
+      - id: indeclinable -ot
+        values:
+          - piebriestot
+          - piebriestot
+          - piebriestot
+          - piebriestot
+      - id: indeclinable -am
+        values:
+          - piebriestam
+          - piebriestam
+          - piebriestam
+          - piebriestam
+      - id: past active
+        values:
+          - "**piebriedis**"
+          - "**piebrieduši**"
+          - "**piebriedusi**"
+          - "**piebriedušas**"
+      - id: present passive
+        values:
+          - piebriestams
+          - piebriestami
+          - piebriestama
+          - piebriestamas
+      - id: past passive
+        values:
+          - piebriests
+          - piebriesti
+          - piebriesta
+          - piebriestas

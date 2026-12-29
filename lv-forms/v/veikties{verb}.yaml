@@ -1,0 +1,244 @@
+entry: veikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**veicos**"
+          - "**veicos**"
+          - veikšos
+      - id: second person singular
+        values:
+          - "**veicies**"
+          - "**veicies**"
+          - veiksies
+      - id: third person singular
+        values:
+          - "**veicas**"
+          - "**veicās**"
+          - veiksies
+      - id: first person plural
+        values:
+          - "**veicamies**"
+          - "**veicāmies**"
+          - veiksimies
+      - id: second person plural
+        values:
+          - "**veicaties**"
+          - "**veicāties**"
+          - "veiksieties, veiksities"
+      - id: third person plural
+        values:
+          - "**veicas**"
+          - "**veicās**"
+          - veiksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **veicies**"
+          - esmu veikusies
+          - "biju **veicies**"
+          - biju veikusies
+          - "būšu **veicies**"
+          - būšu veikusies
+      - id: second person singular
+        values:
+          - "esi **veicies**"
+          - esi veikusies
+          - "biji **veicies**"
+          - biji veikusies
+          - "būsi **veicies**"
+          - būsi veikusies
+      - id: third person singular
+        values:
+          - "ir **veicies**"
+          - ir veikusies
+          - "bija **veicies**"
+          - bija veikusies
+          - "būs **veicies**"
+          - būs veikusies
+      - id: first person plural
+        values:
+          - esam veikušies
+          - esam veikušās
+          - bijām veikušies
+          - bijām veikušās
+          - būsim veikušies
+          - būsim veikušās
+      - id: second person plural
+        values:
+          - esat veikušies
+          - esat veikušās
+          - bijāt veikušies
+          - bijāt veikušās
+          - "būsiet veikušies, būsit veikušies"
+          - "būsiet veikušās, būsit veikušās"
+      - id: third person plural
+        values:
+          - ir veikušies
+          - ir veikušās
+          - bija veikušies
+          - bija veikušās
+          - būs veikušies
+          - būs veikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**veicies**"
+      - id: first person plural
+        values:
+          - veiksimies
+      - id: second person plural
+        values:
+          - "**veicieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **veicas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**veicoties**"
+          - veikšoties
+      - id: second person, singular and plural
+        values:
+          - "**veicoties**"
+          - veikšoties
+      - id: third person, singular and plural
+        values:
+          - "**veicoties**"
+          - veikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **veicies**"
+          - esot veikušies
+          - esot veikusies
+          - esot veikušās
+      - id: perfect future
+        values:
+          - "būšot **veicies**"
+          - būšot veikušies
+          - būšot veikusies
+          - būšot veikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - veiktos
+          - veiktos
+          - veiktos
+          - veiktos
+      - id: past
+        values:
+          - "būtu **veicies**"
+          - būtu veikušies
+          - būtu veikusies
+          - būtu veikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāveicas**"
+      - id: past
+        values:
+          - "bija **jāveicas**"
+      - id: future
+        values:
+          - "būs **jāveicas**"
+      - id: reported
+        values:
+          - "esot **jāveicas**"
+      - id: conditional
+        values:
+          - "būtu **jāveicas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**veicošies**"
+          - "**veicošies**"
+          - "**veicošās**"
+          - "**veicošās**"
+      - id: partly declinable
+        values:
+          - veikdamies
+          - veikdamies
+          - veikdamās
+          - veikdamās
+      - id: indeclinable -ot
+        values:
+          - "**veicoties**"
+          - "**veicoties**"
+          - "**veicoties**"
+          - "**veicoties**"
+      - id: indeclinable -am
+        values:
+          - "**veicamies**"
+          - "**veicamies**"
+          - "**veicamies**"
+          - "**veicamies**"
+      - id: past active
+        values:
+          - "**veicies**"
+          - veikušies
+          - veikusies
+          - veikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

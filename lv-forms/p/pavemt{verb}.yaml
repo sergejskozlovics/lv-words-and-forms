@@ -1,0 +1,244 @@
+entry: pavemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pavemju
+          - "**pavēmu**"
+          - pavemšu
+      - id: second person singular
+        values:
+          - pavem
+          - "**pavēmi**"
+          - pavemsi
+      - id: third person singular
+        values:
+          - pavemj
+          - "**pavēma**"
+          - pavems
+      - id: first person plural
+        values:
+          - pavemjam
+          - "**pavēmām**"
+          - pavemsim
+      - id: second person plural
+        values:
+          - pavemjat
+          - "**pavēmāt**"
+          - "pavemsiet, pavemsit"
+      - id: third person plural
+        values:
+          - pavemj
+          - "**pavēma**"
+          - pavems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pavēmis**"
+          - "esmu **pavēmusi**"
+          - "biju **pavēmis**"
+          - "biju **pavēmusi**"
+          - "būšu **pavēmis**"
+          - "būšu **pavēmusi**"
+      - id: second person singular
+        values:
+          - "esi **pavēmis**"
+          - "esi **pavēmusi**"
+          - "biji **pavēmis**"
+          - "biji **pavēmusi**"
+          - "būsi **pavēmis**"
+          - "būsi **pavēmusi**"
+      - id: third person singular
+        values:
+          - "ir **pavēmis**"
+          - "ir **pavēmusi**"
+          - "bija **pavēmis**"
+          - "bija **pavēmusi**"
+          - "būs **pavēmis**"
+          - "būs **pavēmusi**"
+      - id: first person plural
+        values:
+          - "esam **pavēmuši**"
+          - "esam **pavēmušas**"
+          - "bijām **pavēmuši**"
+          - "bijām **pavēmušas**"
+          - "būsim **pavēmuši**"
+          - "būsim **pavēmušas**"
+      - id: second person plural
+        values:
+          - "esat **pavēmuši**"
+          - "esat **pavēmušas**"
+          - "bijāt **pavēmuši**"
+          - "bijāt **pavēmušas**"
+          - "būsiet **pavēmuši**, būsit **pavēmuši**"
+          - "būsiet **pavēmušas**, būsit **pavēmušas**"
+      - id: third person plural
+        values:
+          - "ir **pavēmuši**"
+          - "ir **pavēmušas**"
+          - "bija **pavēmuši**"
+          - "bija **pavēmušas**"
+          - "būs **pavēmuši**"
+          - "būs **pavēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pavem
+      - id: first person plural
+        values:
+          - "pavemsim, pavemjam"
+      - id: second person plural
+        values:
+          - pavemiet
+      - id: third person, singular and plural
+        values:
+          - lai pavemj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pavemjot
+          - pavemšot
+      - id: second person, singular and plural
+        values:
+          - pavemjot
+          - pavemšot
+      - id: third person, singular and plural
+        values:
+          - pavemjot
+          - pavemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pavēmis**"
+          - "esot **pavēmuši**"
+          - "esot **pavēmusi**"
+          - "esot **pavēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **pavēmis**"
+          - "būšot **pavēmuši**"
+          - "būšot **pavēmusi**"
+          - "būšot **pavēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pavemtu
+          - pavemtu
+          - pavemtu
+          - pavemtu
+      - id: past
+        values:
+          - "būtu **pavēmis**"
+          - "būtu **pavēmuši**"
+          - "būtu **pavēmusi**"
+          - "būtu **pavēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpavemj
+      - id: past
+        values:
+          - bija jāpavemj
+      - id: future
+        values:
+          - būs jāpavemj
+      - id: reported
+        values:
+          - esot jāpavemj
+      - id: conditional
+        values:
+          - būtu jāpavemj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pavemjošs
+          - pavemjoši
+          - pavemjoša
+          - pavemjošas
+      - id: partly declinable
+        values:
+          - pavemdams
+          - pavemdami
+          - pavemdama
+          - pavemdamas
+      - id: indeclinable -ot
+        values:
+          - pavemjot
+          - pavemjot
+          - pavemjot
+          - pavemjot
+      - id: indeclinable -am
+        values:
+          - pavemjam
+          - pavemjam
+          - pavemjam
+          - pavemjam
+      - id: past active
+        values:
+          - "**pavēmis**"
+          - "**pavēmuši**"
+          - "**pavēmusi**"
+          - "**pavēmušas**"
+      - id: present passive
+        values:
+          - pavemjams
+          - pavemjami
+          - pavemjama
+          - pavemjamas
+      - id: past passive
+        values:
+          - pavemts
+          - pavemti
+          - pavemta
+          - pavemtas

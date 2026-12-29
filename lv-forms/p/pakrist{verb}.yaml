@@ -1,0 +1,244 @@
+entry: pakrist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pakrītu**"
+          - "**pakritu**"
+          - "**pakritīšu**"
+      - id: second person singular
+        values:
+          - "**pakrīti**"
+          - "**pakriti**"
+          - "**pakritīsi**"
+      - id: third person singular
+        values:
+          - "**pakrīt**"
+          - "**pakrita**"
+          - "**pakritīs**"
+      - id: first person plural
+        values:
+          - "**pakrītam**"
+          - "**pakritām**"
+          - "**pakritīsim**"
+      - id: second person plural
+        values:
+          - "**pakrītat**"
+          - "**pakritāt**"
+          - "**pakritīsiet**, **pakritīsit**"
+      - id: third person plural
+        values:
+          - "**pakrīt**"
+          - "**pakrita**"
+          - "**pakritīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pakritis**"
+          - "esmu **pakritusi**"
+          - "biju **pakritis**"
+          - "biju **pakritusi**"
+          - "būšu **pakritis**"
+          - "būšu **pakritusi**"
+      - id: second person singular
+        values:
+          - "esi **pakritis**"
+          - "esi **pakritusi**"
+          - "biji **pakritis**"
+          - "biji **pakritusi**"
+          - "būsi **pakritis**"
+          - "būsi **pakritusi**"
+      - id: third person singular
+        values:
+          - "ir **pakritis**"
+          - "ir **pakritusi**"
+          - "bija **pakritis**"
+          - "bija **pakritusi**"
+          - "būs **pakritis**"
+          - "būs **pakritusi**"
+      - id: first person plural
+        values:
+          - "esam **pakrituši**"
+          - "esam **pakritušas**"
+          - "bijām **pakrituši**"
+          - "bijām **pakritušas**"
+          - "būsim **pakrituši**"
+          - "būsim **pakritušas**"
+      - id: second person plural
+        values:
+          - "esat **pakrituši**"
+          - "esat **pakritušas**"
+          - "bijāt **pakrituši**"
+          - "bijāt **pakritušas**"
+          - "būsiet **pakrituši**, būsit **pakrituši**"
+          - "būsiet **pakritušas**, būsit **pakritušas**"
+      - id: third person plural
+        values:
+          - "ir **pakrituši**"
+          - "ir **pakritušas**"
+          - "bija **pakrituši**"
+          - "bija **pakritušas**"
+          - "būs **pakrituši**"
+          - "būs **pakritušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pakrīti**"
+      - id: first person plural
+        values:
+          - "**pakritīsim**"
+      - id: second person plural
+        values:
+          - "**pakrītiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pakrīt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pakrītot**"
+          - "**pakritīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pakrītot**"
+          - "**pakritīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pakrītot**"
+          - "**pakritīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pakritis**"
+          - "esot **pakrituši**"
+          - "esot **pakritusi**"
+          - "esot **pakritušas**"
+      - id: perfect future
+        values:
+          - "būšot **pakritis**"
+          - "būšot **pakrituši**"
+          - "būšot **pakritusi**"
+          - "būšot **pakritušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pakristu
+          - pakristu
+          - pakristu
+          - pakristu
+      - id: past
+        values:
+          - "būtu **pakritis**"
+          - "būtu **pakrituši**"
+          - "būtu **pakritusi**"
+          - "būtu **pakritušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpakrīt**"
+      - id: past
+        values:
+          - "bija **jāpakrīt**"
+      - id: future
+        values:
+          - "būs **jāpakrīt**"
+      - id: reported
+        values:
+          - "esot **jāpakrīt**"
+      - id: conditional
+        values:
+          - "būtu **jāpakrīt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pakrītošs**"
+          - "**pakrītoši**"
+          - "**pakrītoša**"
+          - "**pakrītošas**"
+      - id: partly declinable
+        values:
+          - "**pakrizdams**"
+          - "**pakrizdami**"
+          - "**pakrizdama**"
+          - "**pakrizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pakrītot**"
+          - "**pakrītot**"
+          - "**pakrītot**"
+          - "**pakrītot**"
+      - id: indeclinable -am
+        values:
+          - "**pakrītam**"
+          - "**pakrītam**"
+          - "**pakrītam**"
+          - "**pakrītam**"
+      - id: past active
+        values:
+          - "**pakritis**"
+          - "**pakrituši**"
+          - "**pakritusi**"
+          - "**pakritušas**"
+      - id: present passive
+        values:
+          - "**pakrītams**"
+          - "**pakrītami**"
+          - "**pakrītama**"
+          - "**pakrītamas**"
+      - id: past passive
+        values:
+          - pakrists
+          - pakristi
+          - pakrista
+          - pakristas

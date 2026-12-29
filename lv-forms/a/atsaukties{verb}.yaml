@@ -1,0 +1,244 @@
+entry: atsaukties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atsaucos**"
+          - "**atsaucos**"
+          - atsaukšos
+      - id: second person singular
+        values:
+          - "**atsaucies**"
+          - "**atsaucies**"
+          - atsauksies
+      - id: third person singular
+        values:
+          - "**atsaucas**"
+          - "**atsaucās**"
+          - atsauksies
+      - id: first person plural
+        values:
+          - "**atsaucamies**"
+          - "**atsaucāmies**"
+          - atsauksimies
+      - id: second person plural
+        values:
+          - "**atsaucaties**"
+          - "**atsaucāties**"
+          - "atsauksieties, atsauksities"
+      - id: third person plural
+        values:
+          - "**atsaucas**"
+          - "**atsaucās**"
+          - atsauksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atsaucies**"
+          - esmu atsaukusies
+          - "biju **atsaucies**"
+          - biju atsaukusies
+          - "būšu **atsaucies**"
+          - būšu atsaukusies
+      - id: second person singular
+        values:
+          - "esi **atsaucies**"
+          - esi atsaukusies
+          - "biji **atsaucies**"
+          - biji atsaukusies
+          - "būsi **atsaucies**"
+          - būsi atsaukusies
+      - id: third person singular
+        values:
+          - "ir **atsaucies**"
+          - ir atsaukusies
+          - "bija **atsaucies**"
+          - bija atsaukusies
+          - "būs **atsaucies**"
+          - būs atsaukusies
+      - id: first person plural
+        values:
+          - esam atsaukušies
+          - esam atsaukušās
+          - bijām atsaukušies
+          - bijām atsaukušās
+          - būsim atsaukušies
+          - būsim atsaukušās
+      - id: second person plural
+        values:
+          - esat atsaukušies
+          - esat atsaukušās
+          - bijāt atsaukušies
+          - bijāt atsaukušās
+          - "būsiet atsaukušies, būsit atsaukušies"
+          - "būsiet atsaukušās, būsit atsaukušās"
+      - id: third person plural
+        values:
+          - ir atsaukušies
+          - ir atsaukušās
+          - bija atsaukušies
+          - bija atsaukušās
+          - būs atsaukušies
+          - būs atsaukušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atsaucies**"
+      - id: first person plural
+        values:
+          - atsauksimies
+      - id: second person plural
+        values:
+          - "**atsaucieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atsaucas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atsaucoties**"
+          - atsaukšoties
+      - id: second person, singular and plural
+        values:
+          - "**atsaucoties**"
+          - atsaukšoties
+      - id: third person, singular and plural
+        values:
+          - "**atsaucoties**"
+          - atsaukšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atsaucies**"
+          - esot atsaukušies
+          - esot atsaukusies
+          - esot atsaukušās
+      - id: perfect future
+        values:
+          - "būšot **atsaucies**"
+          - būšot atsaukušies
+          - būšot atsaukusies
+          - būšot atsaukušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atsauktos
+          - atsauktos
+          - atsauktos
+          - atsauktos
+      - id: past
+        values:
+          - "būtu **atsaucies**"
+          - būtu atsaukušies
+          - būtu atsaukusies
+          - būtu atsaukušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatsaucas**"
+      - id: past
+        values:
+          - "bija **jāatsaucas**"
+      - id: future
+        values:
+          - "būs **jāatsaucas**"
+      - id: reported
+        values:
+          - "esot **jāatsaucas**"
+      - id: conditional
+        values:
+          - "būtu **jāatsaucas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atsaucošies**"
+          - "**atsaucošies**"
+          - "**atsaucošās**"
+          - "**atsaucošās**"
+      - id: partly declinable
+        values:
+          - atsaukdamies
+          - atsaukdamies
+          - atsaukdamās
+          - atsaukdamās
+      - id: indeclinable -ot
+        values:
+          - "**atsaucoties**"
+          - "**atsaucoties**"
+          - "**atsaucoties**"
+          - "**atsaucoties**"
+      - id: indeclinable -am
+        values:
+          - "**atsaucamies**"
+          - "**atsaucamies**"
+          - "**atsaucamies**"
+          - "**atsaucamies**"
+      - id: past active
+        values:
+          - "**atsaucies**"
+          - atsaukušies
+          - atsaukusies
+          - atsaukušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

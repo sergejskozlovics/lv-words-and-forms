@@ -1,0 +1,244 @@
+entry: saplakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saploku**"
+          - saplaku
+          - saplakšu
+      - id: second person singular
+        values:
+          - "**saploc**"
+          - saplaki
+          - saplaksi
+      - id: third person singular
+        values:
+          - "**saplok**"
+          - saplaka
+          - saplaks
+      - id: first person plural
+        values:
+          - "**saplokam**"
+          - saplakām
+          - saplaksim
+      - id: second person plural
+        values:
+          - "**saplokat**"
+          - saplakāt
+          - "saplaksiet, saplaksit"
+      - id: third person plural
+        values:
+          - "**saplok**"
+          - saplaka
+          - saplaks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saplacis**"
+          - esmu saplakusi
+          - "biju **saplacis**"
+          - biju saplakusi
+          - "būšu **saplacis**"
+          - būšu saplakusi
+      - id: second person singular
+        values:
+          - "esi **saplacis**"
+          - esi saplakusi
+          - "biji **saplacis**"
+          - biji saplakusi
+          - "būsi **saplacis**"
+          - būsi saplakusi
+      - id: third person singular
+        values:
+          - "ir **saplacis**"
+          - ir saplakusi
+          - "bija **saplacis**"
+          - bija saplakusi
+          - "būs **saplacis**"
+          - būs saplakusi
+      - id: first person plural
+        values:
+          - esam saplakuši
+          - esam saplakušas
+          - bijām saplakuši
+          - bijām saplakušas
+          - būsim saplakuši
+          - būsim saplakušas
+      - id: second person plural
+        values:
+          - esat saplakuši
+          - esat saplakušas
+          - bijāt saplakuši
+          - bijāt saplakušas
+          - "būsiet saplakuši, būsit saplakuši"
+          - "būsiet saplakušas, būsit saplakušas"
+      - id: third person plural
+        values:
+          - ir saplakuši
+          - ir saplakušas
+          - bija saplakuši
+          - bija saplakušas
+          - būs saplakuši
+          - būs saplakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saploc**"
+      - id: first person plural
+        values:
+          - saplaksim
+      - id: second person plural
+        values:
+          - "**saplociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **saplok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saplokot**"
+          - saplakšot
+      - id: second person, singular and plural
+        values:
+          - "**saplokot**"
+          - saplakšot
+      - id: third person, singular and plural
+        values:
+          - "**saplokot**"
+          - saplakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saplacis**"
+          - esot saplakuši
+          - esot saplakusi
+          - esot saplakušas
+      - id: perfect future
+        values:
+          - "būšot **saplacis**"
+          - būšot saplakuši
+          - būšot saplakusi
+          - būšot saplakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saplaktu
+          - saplaktu
+          - saplaktu
+          - saplaktu
+      - id: past
+        values:
+          - "būtu **saplacis**"
+          - būtu saplakuši
+          - būtu saplakusi
+          - būtu saplakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaplok**"
+      - id: past
+        values:
+          - "bija **jāsaplok**"
+      - id: future
+        values:
+          - "būs **jāsaplok**"
+      - id: reported
+        values:
+          - "esot **jāsaplok**"
+      - id: conditional
+        values:
+          - "būtu **jāsaplok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saplokošs**"
+          - "**saplokoši**"
+          - "**saplokoša**"
+          - "**saplokošas**"
+      - id: partly declinable
+        values:
+          - saplakdams
+          - saplakdami
+          - saplakdama
+          - saplakdamas
+      - id: indeclinable -ot
+        values:
+          - "**saplokot**"
+          - "**saplokot**"
+          - "**saplokot**"
+          - "**saplokot**"
+      - id: indeclinable -am
+        values:
+          - "**saplokam**"
+          - "**saplokam**"
+          - "**saplokam**"
+          - "**saplokam**"
+      - id: past active
+        values:
+          - "**saplacis**"
+          - saplakuši
+          - saplakusi
+          - saplakušas
+      - id: present passive
+        values:
+          - "**saplokams**"
+          - "**saplokami**"
+          - "**saplokama**"
+          - "**saplokamas**"
+      - id: past passive
+        values:
+          - saplakts
+          - saplakti
+          - saplakta
+          - saplaktas

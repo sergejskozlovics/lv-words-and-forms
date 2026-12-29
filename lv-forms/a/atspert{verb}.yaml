@@ -1,0 +1,244 @@
+entry: atspert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atsperu
+          - "**atspēru**"
+          - atsperšu
+      - id: second person singular
+        values:
+          - atsper
+          - "**atspēri**"
+          - atspersi
+      - id: third person singular
+        values:
+          - atsper
+          - "**atspēra**"
+          - atspers
+      - id: first person plural
+        values:
+          - atsperam
+          - "**atspērām**"
+          - atspersim
+      - id: second person plural
+        values:
+          - atsperat
+          - "**atspērāt**"
+          - "atspersiet, atspersit"
+      - id: third person plural
+        values:
+          - atsper
+          - "**atspēra**"
+          - atspers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atspēris**"
+          - "esmu **atspērusi**"
+          - "biju **atspēris**"
+          - "biju **atspērusi**"
+          - "būšu **atspēris**"
+          - "būšu **atspērusi**"
+      - id: second person singular
+        values:
+          - "esi **atspēris**"
+          - "esi **atspērusi**"
+          - "biji **atspēris**"
+          - "biji **atspērusi**"
+          - "būsi **atspēris**"
+          - "būsi **atspērusi**"
+      - id: third person singular
+        values:
+          - "ir **atspēris**"
+          - "ir **atspērusi**"
+          - "bija **atspēris**"
+          - "bija **atspērusi**"
+          - "būs **atspēris**"
+          - "būs **atspērusi**"
+      - id: first person plural
+        values:
+          - "esam **atspēruši**"
+          - "esam **atspērušas**"
+          - "bijām **atspēruši**"
+          - "bijām **atspērušas**"
+          - "būsim **atspēruši**"
+          - "būsim **atspērušas**"
+      - id: second person plural
+        values:
+          - "esat **atspēruši**"
+          - "esat **atspērušas**"
+          - "bijāt **atspēruši**"
+          - "bijāt **atspērušas**"
+          - "būsiet **atspēruši**, būsit **atspēruši**"
+          - "būsiet **atspērušas**, būsit **atspērušas**"
+      - id: third person plural
+        values:
+          - "ir **atspēruši**"
+          - "ir **atspērušas**"
+          - "bija **atspēruši**"
+          - "bija **atspērušas**"
+          - "būs **atspēruši**"
+          - "būs **atspērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atsper
+      - id: first person plural
+        values:
+          - atspersim
+      - id: second person plural
+        values:
+          - atsperiet
+      - id: third person, singular and plural
+        values:
+          - lai atsper
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atsperot
+          - atsperšot
+      - id: second person, singular and plural
+        values:
+          - atsperot
+          - atsperšot
+      - id: third person, singular and plural
+        values:
+          - atsperot
+          - atsperšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atspēris**"
+          - "esot **atspēruši**"
+          - "esot **atspērusi**"
+          - "esot **atspērušas**"
+      - id: perfect future
+        values:
+          - "būšot **atspēris**"
+          - "būšot **atspēruši**"
+          - "būšot **atspērusi**"
+          - "būšot **atspērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atspertu
+          - atspertu
+          - atspertu
+          - atspertu
+      - id: past
+        values:
+          - "būtu **atspēris**"
+          - "būtu **atspēruši**"
+          - "būtu **atspērusi**"
+          - "būtu **atspērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatsper
+      - id: past
+        values:
+          - bija jāatsper
+      - id: future
+        values:
+          - būs jāatsper
+      - id: reported
+        values:
+          - esot jāatsper
+      - id: conditional
+        values:
+          - būtu jāatsper
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atsperošs
+          - atsperoši
+          - atsperoša
+          - atsperošas
+      - id: partly declinable
+        values:
+          - atsperdams
+          - atsperdami
+          - atsperdama
+          - atsperdamas
+      - id: indeclinable -ot
+        values:
+          - atsperot
+          - atsperot
+          - atsperot
+          - atsperot
+      - id: indeclinable -am
+        values:
+          - atsperam
+          - atsperam
+          - atsperam
+          - atsperam
+      - id: past active
+        values:
+          - "**atspēris**"
+          - "**atspēruši**"
+          - "**atspērusi**"
+          - "**atspērušas**"
+      - id: present passive
+        values:
+          - atsperams
+          - atsperami
+          - atsperama
+          - atsperamas
+      - id: past passive
+        values:
+          - atsperts
+          - atsperti
+          - atsperta
+          - atspertas

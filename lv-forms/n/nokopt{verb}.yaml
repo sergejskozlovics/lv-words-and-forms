@@ -1,0 +1,244 @@
+entry: nokopt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nokopju
+          - nokopu
+          - nokopšu
+      - id: second person singular
+        values:
+          - nokop
+          - nokopi
+          - nokopsi
+      - id: third person singular
+        values:
+          - nokopj
+          - nokopa
+          - nokops
+      - id: first person plural
+        values:
+          - nokopjam
+          - nokopām
+          - nokopsim
+      - id: second person plural
+        values:
+          - nokopjat
+          - nokopāt
+          - "nokopsiet, nokopsit"
+      - id: third person plural
+        values:
+          - nokopj
+          - nokopa
+          - nokops
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nokopis
+          - esmu nokopusi
+          - biju nokopis
+          - biju nokopusi
+          - būšu nokopis
+          - būšu nokopusi
+      - id: second person singular
+        values:
+          - esi nokopis
+          - esi nokopusi
+          - biji nokopis
+          - biji nokopusi
+          - būsi nokopis
+          - būsi nokopusi
+      - id: third person singular
+        values:
+          - ir nokopis
+          - ir nokopusi
+          - bija nokopis
+          - bija nokopusi
+          - būs nokopis
+          - būs nokopusi
+      - id: first person plural
+        values:
+          - esam nokopuši
+          - esam nokopušas
+          - bijām nokopuši
+          - bijām nokopušas
+          - būsim nokopuši
+          - būsim nokopušas
+      - id: second person plural
+        values:
+          - esat nokopuši
+          - esat nokopušas
+          - bijāt nokopuši
+          - bijāt nokopušas
+          - "būsiet nokopuši, būsit nokopuši"
+          - "būsiet nokopušas, būsit nokopušas"
+      - id: third person plural
+        values:
+          - ir nokopuši
+          - ir nokopušas
+          - bija nokopuši
+          - bija nokopušas
+          - būs nokopuši
+          - būs nokopušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nokop
+      - id: first person plural
+        values:
+          - "nokopsim, nokopjam"
+      - id: second person plural
+        values:
+          - nokopiet
+      - id: third person, singular and plural
+        values:
+          - lai nokopj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nokopjot
+          - nokopšot
+      - id: second person, singular and plural
+        values:
+          - nokopjot
+          - nokopšot
+      - id: third person, singular and plural
+        values:
+          - nokopjot
+          - nokopšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nokopis
+          - esot nokopuši
+          - esot nokopusi
+          - esot nokopušas
+      - id: perfect future
+        values:
+          - būšot nokopis
+          - būšot nokopuši
+          - būšot nokopusi
+          - būšot nokopušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokoptu
+          - nokoptu
+          - nokoptu
+          - nokoptu
+      - id: past
+        values:
+          - būtu nokopis
+          - būtu nokopuši
+          - būtu nokopusi
+          - būtu nokopušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānokopj
+      - id: past
+        values:
+          - bija jānokopj
+      - id: future
+        values:
+          - būs jānokopj
+      - id: reported
+        values:
+          - esot jānokopj
+      - id: conditional
+        values:
+          - būtu jānokopj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nokopjošs
+          - nokopjoši
+          - nokopjoša
+          - nokopjošas
+      - id: partly declinable
+        values:
+          - nokopdams
+          - nokopdami
+          - nokopdama
+          - nokopdamas
+      - id: indeclinable -ot
+        values:
+          - nokopjot
+          - nokopjot
+          - nokopjot
+          - nokopjot
+      - id: indeclinable -am
+        values:
+          - nokopjam
+          - nokopjam
+          - nokopjam
+          - nokopjam
+      - id: past active
+        values:
+          - nokopis
+          - nokopuši
+          - nokopusi
+          - nokopušas
+      - id: present passive
+        values:
+          - nokopjams
+          - nokopjami
+          - nokopjama
+          - nokopjamas
+      - id: past passive
+        values:
+          - nokopts
+          - nokopti
+          - nokopta
+          - nokoptas

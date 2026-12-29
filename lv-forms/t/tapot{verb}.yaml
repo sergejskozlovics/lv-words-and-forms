@@ -1,0 +1,244 @@
+entry: tapot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - tapoju
+          - tapoju
+          - tapošu
+      - id: second person singular
+        values:
+          - tapo
+          - tapoji
+          - taposi
+      - id: third person singular
+        values:
+          - tapo
+          - tapoja
+          - tapos
+      - id: first person plural
+        values:
+          - tapojam
+          - tapojām
+          - taposim
+      - id: second person plural
+        values:
+          - tapojat
+          - tapojāt
+          - "taposiet, taposit"
+      - id: third person plural
+        values:
+          - tapo
+          - tapoja
+          - tapos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu tapojis
+          - esmu tapojusi
+          - biju tapojis
+          - biju tapojusi
+          - būšu tapojis
+          - būšu tapojusi
+      - id: second person singular
+        values:
+          - esi tapojis
+          - esi tapojusi
+          - biji tapojis
+          - biji tapojusi
+          - būsi tapojis
+          - būsi tapojusi
+      - id: third person singular
+        values:
+          - ir tapojis
+          - ir tapojusi
+          - bija tapojis
+          - bija tapojusi
+          - būs tapojis
+          - būs tapojusi
+      - id: first person plural
+        values:
+          - esam tapojuši
+          - esam tapojušas
+          - bijām tapojuši
+          - bijām tapojušas
+          - būsim tapojuši
+          - būsim tapojušas
+      - id: second person plural
+        values:
+          - esat tapojuši
+          - esat tapojušas
+          - bijāt tapojuši
+          - bijāt tapojušas
+          - "būsiet tapojuši, būsit tapojuši"
+          - "būsiet tapojušas, būsit tapojušas"
+      - id: third person plural
+        values:
+          - ir tapojuši
+          - ir tapojušas
+          - bija tapojuši
+          - bija tapojušas
+          - būs tapojuši
+          - būs tapojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - tapo
+      - id: first person plural
+        values:
+          - "taposim, tapojam"
+      - id: second person plural
+        values:
+          - tapojiet
+      - id: third person, singular and plural
+        values:
+          - lai tapo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - tapojot
+          - tapošot
+      - id: second person, singular and plural
+        values:
+          - tapojot
+          - tapošot
+      - id: third person, singular and plural
+        values:
+          - tapojot
+          - tapošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot tapojis
+          - esot tapojuši
+          - esot tapojusi
+          - esot tapojušas
+      - id: perfect future
+        values:
+          - būšot tapojis
+          - būšot tapojuši
+          - būšot tapojusi
+          - būšot tapojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tapotu
+          - tapotu
+          - tapotu
+          - tapotu
+      - id: past
+        values:
+          - būtu tapojis
+          - būtu tapojuši
+          - būtu tapojusi
+          - būtu tapojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātapo
+      - id: past
+        values:
+          - bija jātapo
+      - id: future
+        values:
+          - būs jātapo
+      - id: reported
+        values:
+          - esot jātapo
+      - id: conditional
+        values:
+          - būtu jātapo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - tapojošs
+          - tapojoši
+          - tapojoša
+          - tapojošas
+      - id: partly declinable
+        values:
+          - tapodams
+          - tapodami
+          - tapodama
+          - tapodamas
+      - id: indeclinable -ot
+        values:
+          - tapojot
+          - tapojot
+          - tapojot
+          - tapojot
+      - id: indeclinable -am
+        values:
+          - tapojam
+          - tapojam
+          - tapojam
+          - tapojam
+      - id: past active
+        values:
+          - tapojis
+          - tapojuši
+          - tapojusi
+          - tapojušas
+      - id: present passive
+        values:
+          - tapojams
+          - tapojami
+          - tapojama
+          - tapojamas
+      - id: past passive
+        values:
+          - tapots
+          - tapoti
+          - tapota
+          - tapotas

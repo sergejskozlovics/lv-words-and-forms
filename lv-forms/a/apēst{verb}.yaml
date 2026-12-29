@@ -1,0 +1,244 @@
+entry: apēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apēdu**"
+          - "**apēdu**"
+          - "**apēdīšu**"
+      - id: second person singular
+        values:
+          - "**apēd**"
+          - "**apēdi**"
+          - "**apēdīsi**"
+      - id: third person singular
+        values:
+          - "**apēd**"
+          - "**apēda**"
+          - "**apēdīs**"
+      - id: first person plural
+        values:
+          - "**apēdam**"
+          - "**apēdām**"
+          - "**apēdīsim**"
+      - id: second person plural
+        values:
+          - "**apēdat**"
+          - "**apēdāt**"
+          - "**apēdīsiet**, **apēdīsit**"
+      - id: third person plural
+        values:
+          - "**apēd**"
+          - "**apēda**"
+          - "**apēdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apēdis**"
+          - "esmu **apēdusi**"
+          - "biju **apēdis**"
+          - "biju **apēdusi**"
+          - "būšu **apēdis**"
+          - "būšu **apēdusi**"
+      - id: second person singular
+        values:
+          - "esi **apēdis**"
+          - "esi **apēdusi**"
+          - "biji **apēdis**"
+          - "biji **apēdusi**"
+          - "būsi **apēdis**"
+          - "būsi **apēdusi**"
+      - id: third person singular
+        values:
+          - "ir **apēdis**"
+          - "ir **apēdusi**"
+          - "bija **apēdis**"
+          - "bija **apēdusi**"
+          - "būs **apēdis**"
+          - "būs **apēdusi**"
+      - id: first person plural
+        values:
+          - "esam **apēduši**"
+          - "esam **apēdušas**"
+          - "bijām **apēduši**"
+          - "bijām **apēdušas**"
+          - "būsim **apēduši**"
+          - "būsim **apēdušas**"
+      - id: second person plural
+        values:
+          - "esat **apēduši**"
+          - "esat **apēdušas**"
+          - "bijāt **apēduši**"
+          - "bijāt **apēdušas**"
+          - "būsiet **apēduši**, būsit **apēduši**"
+          - "būsiet **apēdušas**, būsit **apēdušas**"
+      - id: third person plural
+        values:
+          - "ir **apēduši**"
+          - "ir **apēdušas**"
+          - "bija **apēduši**"
+          - "bija **apēdušas**"
+          - "būs **apēduši**"
+          - "būs **apēdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apēd**"
+      - id: first person plural
+        values:
+          - "**apēdīsim**"
+      - id: second person plural
+        values:
+          - "**apēdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apēd**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apēdot**"
+          - "**apēdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**apēdot**"
+          - "**apēdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**apēdot**"
+          - "**apēdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apēdis**"
+          - "esot **apēduši**"
+          - "esot **apēdusi**"
+          - "esot **apēdušas**"
+      - id: perfect future
+        values:
+          - "būšot **apēdis**"
+          - "būšot **apēduši**"
+          - "būšot **apēdusi**"
+          - "būšot **apēdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apēstu
+          - apēstu
+          - apēstu
+          - apēstu
+      - id: past
+        values:
+          - "būtu **apēdis**"
+          - "būtu **apēduši**"
+          - "būtu **apēdusi**"
+          - "būtu **apēdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapēd**"
+      - id: past
+        values:
+          - "bija **jāapēd**"
+      - id: future
+        values:
+          - "būs **jāapēd**"
+      - id: reported
+        values:
+          - "esot **jāapēd**"
+      - id: conditional
+        values:
+          - "būtu **jāapēd**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apēdošs**"
+          - "**apēdoši**"
+          - "**apēdoša**"
+          - "**apēdošas**"
+      - id: partly declinable
+        values:
+          - "**apēzdams**"
+          - "**apēzdami**"
+          - "**apēzdama**"
+          - "**apēzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**apēdot**"
+          - "**apēdot**"
+          - "**apēdot**"
+          - "**apēdot**"
+      - id: indeclinable -am
+        values:
+          - "**apēdam**"
+          - "**apēdam**"
+          - "**apēdam**"
+          - "**apēdam**"
+      - id: past active
+        values:
+          - "**apēdis**"
+          - "**apēduši**"
+          - "**apēdusi**"
+          - "**apēdušas**"
+      - id: present passive
+        values:
+          - "**apēdams**"
+          - "**apēdami**"
+          - "**apēdama**"
+          - "**apēdamas**"
+      - id: past passive
+        values:
+          - apēsts
+          - apēsti
+          - apēsta
+          - apēstas

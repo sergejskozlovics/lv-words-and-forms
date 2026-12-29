@@ -1,0 +1,244 @@
+entry: izspēlēties
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izspēlējos
+          - izspēlējos
+          - izspēlēšos
+      - id: second person singular
+        values:
+          - izspēlējies
+          - izspēlējies
+          - izspēlēsies
+      - id: third person singular
+        values:
+          - izspēlējas
+          - izspēlējās
+          - izspēlēsies
+      - id: first person plural
+        values:
+          - izspēlējamies
+          - izspēlējāmies
+          - izspēlēsimies
+      - id: second person plural
+        values:
+          - izspēlējaties
+          - izspēlējāties
+          - "izspēlēsieties, izspēlēsities"
+      - id: third person plural
+        values:
+          - izspēlējas
+          - izspēlējās
+          - izspēlēsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izspēlējies
+          - esmu izspēlējusies
+          - biju izspēlējies
+          - biju izspēlējusies
+          - būšu izspēlējies
+          - būšu izspēlējusies
+      - id: second person singular
+        values:
+          - esi izspēlējies
+          - esi izspēlējusies
+          - biji izspēlējies
+          - biji izspēlējusies
+          - būsi izspēlējies
+          - būsi izspēlējusies
+      - id: third person singular
+        values:
+          - ir izspēlējies
+          - ir izspēlējusies
+          - bija izspēlējies
+          - bija izspēlējusies
+          - būs izspēlējies
+          - būs izspēlējusies
+      - id: first person plural
+        values:
+          - esam izspēlējušies
+          - esam izspēlējušās
+          - bijām izspēlējušies
+          - bijām izspēlējušās
+          - būsim izspēlējušies
+          - būsim izspēlējušās
+      - id: second person plural
+        values:
+          - esat izspēlējušies
+          - esat izspēlējušās
+          - bijāt izspēlējušies
+          - bijāt izspēlējušās
+          - "būsiet izspēlējušies, būsit izspēlējušies"
+          - "būsiet izspēlējušās, būsit izspēlējušās"
+      - id: third person plural
+        values:
+          - ir izspēlējušies
+          - ir izspēlējušās
+          - bija izspēlējušies
+          - bija izspēlējušās
+          - būs izspēlējušies
+          - būs izspēlējušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izspēlējies
+      - id: first person plural
+        values:
+          - "izspēlēsimies, izspēlējamies"
+      - id: second person plural
+        values:
+          - izspēlējieties
+      - id: third person, singular and plural
+        values:
+          - lai izspēlējas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izspēlējoties
+          - izspēlēšoties
+      - id: second person, singular and plural
+        values:
+          - izspēlējoties
+          - izspēlēšoties
+      - id: third person, singular and plural
+        values:
+          - izspēlējoties
+          - izspēlēšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izspēlējies
+          - esot izspēlējušies
+          - esot izspēlējusies
+          - esot izspēlējušās
+      - id: perfect future
+        values:
+          - būšot izspēlējies
+          - būšot izspēlējušies
+          - būšot izspēlējusies
+          - būšot izspēlējušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izspēlētos
+          - izspēlētos
+          - izspēlētos
+          - izspēlētos
+      - id: past
+        values:
+          - būtu izspēlējies
+          - būtu izspēlējušies
+          - būtu izspēlējusies
+          - būtu izspēlējušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizspēlējas
+      - id: past
+        values:
+          - bija jāizspēlējas
+      - id: future
+        values:
+          - būs jāizspēlējas
+      - id: reported
+        values:
+          - esot jāizspēlējas
+      - id: conditional
+        values:
+          - būtu jāizspēlējas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izspēlējošies
+          - izspēlējošies
+          - izspēlējošās
+          - izspēlējošās
+      - id: partly declinable
+        values:
+          - izspēlēdamies
+          - izspēlēdamies
+          - izspēlēdamās
+          - izspēlēdamās
+      - id: indeclinable -ot
+        values:
+          - izspēlējoties
+          - izspēlējoties
+          - izspēlējoties
+          - izspēlējoties
+      - id: indeclinable -am
+        values:
+          - izspēlējamies
+          - izspēlējamies
+          - izspēlējamies
+          - izspēlējamies
+      - id: past active
+        values:
+          - izspēlējies
+          - izspēlējušies
+          - izspēlējusies
+          - izspēlējušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

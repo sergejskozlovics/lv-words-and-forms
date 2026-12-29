@@ -1,0 +1,244 @@
+entry: apmulst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - apmulstu
+          - apmulsu
+          - apmulsīšu
+      - id: second person singular
+        values:
+          - apmulsti
+          - apmulsi
+          - apmulsīsi
+      - id: third person singular
+        values:
+          - apmulst
+          - apmulsa
+          - apmulsīs
+      - id: first person plural
+        values:
+          - apmulstam
+          - apmulsām
+          - apmulsīsim
+      - id: second person plural
+        values:
+          - apmulstat
+          - apmulsāt
+          - "apmulsīsiet, apmulsīsit"
+      - id: third person plural
+        values:
+          - apmulst
+          - apmulsa
+          - apmulsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu apmulsis
+          - esmu apmulsusi
+          - biju apmulsis
+          - biju apmulsusi
+          - būšu apmulsis
+          - būšu apmulsusi
+      - id: second person singular
+        values:
+          - esi apmulsis
+          - esi apmulsusi
+          - biji apmulsis
+          - biji apmulsusi
+          - būsi apmulsis
+          - būsi apmulsusi
+      - id: third person singular
+        values:
+          - ir apmulsis
+          - ir apmulsusi
+          - bija apmulsis
+          - bija apmulsusi
+          - būs apmulsis
+          - būs apmulsusi
+      - id: first person plural
+        values:
+          - esam apmulsuši
+          - esam apmulsušas
+          - bijām apmulsuši
+          - bijām apmulsušas
+          - būsim apmulsuši
+          - būsim apmulsušas
+      - id: second person plural
+        values:
+          - esat apmulsuši
+          - esat apmulsušas
+          - bijāt apmulsuši
+          - bijāt apmulsušas
+          - "būsiet apmulsuši, būsit apmulsuši"
+          - "būsiet apmulsušas, būsit apmulsušas"
+      - id: third person plural
+        values:
+          - ir apmulsuši
+          - ir apmulsušas
+          - bija apmulsuši
+          - bija apmulsušas
+          - būs apmulsuši
+          - būs apmulsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apmulsti
+      - id: first person plural
+        values:
+          - apmulsīsim
+      - id: second person plural
+        values:
+          - apmulstiet
+      - id: third person, singular and plural
+        values:
+          - lai apmulst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - apmulstot
+          - apmulsīšot
+      - id: second person, singular and plural
+        values:
+          - apmulstot
+          - apmulsīšot
+      - id: third person, singular and plural
+        values:
+          - apmulstot
+          - apmulsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot apmulsis
+          - esot apmulsuši
+          - esot apmulsusi
+          - esot apmulsušas
+      - id: perfect future
+        values:
+          - būšot apmulsis
+          - būšot apmulsuši
+          - būšot apmulsusi
+          - būšot apmulsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apmulstu
+          - apmulstu
+          - apmulstu
+          - apmulstu
+      - id: past
+        values:
+          - būtu apmulsis
+          - būtu apmulsuši
+          - būtu apmulsusi
+          - būtu apmulsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāapmulst
+      - id: past
+        values:
+          - bija jāapmulst
+      - id: future
+        values:
+          - būs jāapmulst
+      - id: reported
+        values:
+          - esot jāapmulst
+      - id: conditional
+        values:
+          - būtu jāapmulst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - apmulstošs
+          - apmulstoši
+          - apmulstoša
+          - apmulstošas
+      - id: partly declinable
+        values:
+          - apmulsdams
+          - apmulsdami
+          - apmulsdama
+          - apmulsdamas
+      - id: indeclinable -ot
+        values:
+          - apmulstot
+          - apmulstot
+          - apmulstot
+          - apmulstot
+      - id: indeclinable -am
+        values:
+          - apmulstam
+          - apmulstam
+          - apmulstam
+          - apmulstam
+      - id: past active
+        values:
+          - apmulsis
+          - apmulsuši
+          - apmulsusi
+          - apmulsušas
+      - id: present passive
+        values:
+          - apmulstams
+          - apmulstami
+          - apmulstama
+          - apmulstamas
+      - id: past passive
+        values:
+          - apmulsts
+          - apmulsti
+          - apmulsta
+          - apmulstas

@@ -1,0 +1,244 @@
+entry: noraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**norauju**"
+          - "**norāvu**"
+          - noraušu
+      - id: second person singular
+        values:
+          - "**norauj**"
+          - "**norāvi**"
+          - norausi
+      - id: third person singular
+        values:
+          - "**norauj**"
+          - "**norāva**"
+          - noraus
+      - id: first person plural
+        values:
+          - "**noraujam**"
+          - "**norāvām**"
+          - norausim
+      - id: second person plural
+        values:
+          - "**noraujat**"
+          - "**norāvāt**"
+          - "norausiet, norausit"
+      - id: third person plural
+        values:
+          - "**norauj**"
+          - "**norāva**"
+          - noraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **norāvis**"
+          - "esmu **norāvusi**"
+          - "biju **norāvis**"
+          - "biju **norāvusi**"
+          - "būšu **norāvis**"
+          - "būšu **norāvusi**"
+      - id: second person singular
+        values:
+          - "esi **norāvis**"
+          - "esi **norāvusi**"
+          - "biji **norāvis**"
+          - "biji **norāvusi**"
+          - "būsi **norāvis**"
+          - "būsi **norāvusi**"
+      - id: third person singular
+        values:
+          - "ir **norāvis**"
+          - "ir **norāvusi**"
+          - "bija **norāvis**"
+          - "bija **norāvusi**"
+          - "būs **norāvis**"
+          - "būs **norāvusi**"
+      - id: first person plural
+        values:
+          - "esam **norāvuši**"
+          - "esam **norāvušas**"
+          - "bijām **norāvuši**"
+          - "bijām **norāvušas**"
+          - "būsim **norāvuši**"
+          - "būsim **norāvušas**"
+      - id: second person plural
+        values:
+          - "esat **norāvuši**"
+          - "esat **norāvušas**"
+          - "bijāt **norāvuši**"
+          - "bijāt **norāvušas**"
+          - "būsiet **norāvuši**, būsit **norāvuši**"
+          - "būsiet **norāvušas**, būsit **norāvušas**"
+      - id: third person plural
+        values:
+          - "ir **norāvuši**"
+          - "ir **norāvušas**"
+          - "bija **norāvuši**"
+          - "bija **norāvušas**"
+          - "būs **norāvuši**"
+          - "būs **norāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**norauj**"
+      - id: first person plural
+        values:
+          - norausim
+      - id: second person plural
+        values:
+          - "**noraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **norauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noraujot**"
+          - noraušot
+      - id: second person, singular and plural
+        values:
+          - "**noraujot**"
+          - noraušot
+      - id: third person, singular and plural
+        values:
+          - "**noraujot**"
+          - noraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **norāvis**"
+          - "esot **norāvuši**"
+          - "esot **norāvusi**"
+          - "esot **norāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **norāvis**"
+          - "būšot **norāvuši**"
+          - "būšot **norāvusi**"
+          - "būšot **norāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - norautu
+          - norautu
+          - norautu
+          - norautu
+      - id: past
+        values:
+          - "būtu **norāvis**"
+          - "būtu **norāvuši**"
+          - "būtu **norāvusi**"
+          - "būtu **norāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānorauj**"
+      - id: past
+        values:
+          - "bija **jānorauj**"
+      - id: future
+        values:
+          - "būs **jānorauj**"
+      - id: reported
+        values:
+          - "esot **jānorauj**"
+      - id: conditional
+        values:
+          - "būtu **jānorauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noraujošs**"
+          - "**noraujoši**"
+          - "**noraujoša**"
+          - "**noraujošas**"
+      - id: partly declinable
+        values:
+          - noraudams
+          - noraudami
+          - noraudama
+          - noraudamas
+      - id: indeclinable -ot
+        values:
+          - "**noraujot**"
+          - "**noraujot**"
+          - "**noraujot**"
+          - "**noraujot**"
+      - id: indeclinable -am
+        values:
+          - "**noraujam**"
+          - "**noraujam**"
+          - "**noraujam**"
+          - "**noraujam**"
+      - id: past active
+        values:
+          - "**norāvis**"
+          - "**norāvuši**"
+          - "**norāvusi**"
+          - "**norāvušas**"
+      - id: present passive
+        values:
+          - "**noraujams**"
+          - "**noraujami**"
+          - "**noraujama**"
+          - "**noraujamas**"
+      - id: past passive
+        values:
+          - norauts
+          - norauti
+          - norauta
+          - norautas

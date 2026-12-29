@@ -1,0 +1,244 @@
+entry: sažņaugt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sažņaudzu**"
+          - "**sažņaudzu**"
+          - sažņaugšu
+      - id: second person singular
+        values:
+          - "**sažņaudz**"
+          - "**sažņaudzi**"
+          - sažņaugsi
+      - id: third person singular
+        values:
+          - "**sažņaudz**"
+          - "**sažņaudza**"
+          - sažņaugs
+      - id: first person plural
+        values:
+          - "**sažņaudzam**"
+          - "**sažņaudzām**"
+          - sažņaugsim
+      - id: second person plural
+        values:
+          - "**sažņaudzat**"
+          - "**sažņaudzāt**"
+          - "sažņaugsiet, sažņaugsit"
+      - id: third person plural
+        values:
+          - "**sažņaudz**"
+          - "**sažņaudza**"
+          - sažņaugs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sažņaudzis**"
+          - esmu sažņaugusi
+          - "biju **sažņaudzis**"
+          - biju sažņaugusi
+          - "būšu **sažņaudzis**"
+          - būšu sažņaugusi
+      - id: second person singular
+        values:
+          - "esi **sažņaudzis**"
+          - esi sažņaugusi
+          - "biji **sažņaudzis**"
+          - biji sažņaugusi
+          - "būsi **sažņaudzis**"
+          - būsi sažņaugusi
+      - id: third person singular
+        values:
+          - "ir **sažņaudzis**"
+          - ir sažņaugusi
+          - "bija **sažņaudzis**"
+          - bija sažņaugusi
+          - "būs **sažņaudzis**"
+          - būs sažņaugusi
+      - id: first person plural
+        values:
+          - esam sažņauguši
+          - esam sažņaugušas
+          - bijām sažņauguši
+          - bijām sažņaugušas
+          - būsim sažņauguši
+          - būsim sažņaugušas
+      - id: second person plural
+        values:
+          - esat sažņauguši
+          - esat sažņaugušas
+          - bijāt sažņauguši
+          - bijāt sažņaugušas
+          - "būsiet sažņauguši, būsit sažņauguši"
+          - "būsiet sažņaugušas, būsit sažņaugušas"
+      - id: third person plural
+        values:
+          - ir sažņauguši
+          - ir sažņaugušas
+          - bija sažņauguši
+          - bija sažņaugušas
+          - būs sažņauguši
+          - būs sažņaugušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sažņaudz**"
+      - id: first person plural
+        values:
+          - sažņaugsim
+      - id: second person plural
+        values:
+          - "**sažņaudziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sažņaudz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sažņaudzot**"
+          - sažņaugšot
+      - id: second person, singular and plural
+        values:
+          - "**sažņaudzot**"
+          - sažņaugšot
+      - id: third person, singular and plural
+        values:
+          - "**sažņaudzot**"
+          - sažņaugšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sažņaudzis**"
+          - esot sažņauguši
+          - esot sažņaugusi
+          - esot sažņaugušas
+      - id: perfect future
+        values:
+          - "būšot **sažņaudzis**"
+          - būšot sažņauguši
+          - būšot sažņaugusi
+          - būšot sažņaugušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sažņaugtu
+          - sažņaugtu
+          - sažņaugtu
+          - sažņaugtu
+      - id: past
+        values:
+          - "būtu **sažņaudzis**"
+          - būtu sažņauguši
+          - būtu sažņaugusi
+          - būtu sažņaugušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsažņaudz**"
+      - id: past
+        values:
+          - "bija **jāsažņaudz**"
+      - id: future
+        values:
+          - "būs **jāsažņaudz**"
+      - id: reported
+        values:
+          - "esot **jāsažņaudz**"
+      - id: conditional
+        values:
+          - "būtu **jāsažņaudz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sažņaudzošs**"
+          - "**sažņaudzoši**"
+          - "**sažņaudzoša**"
+          - "**sažņaudzošas**"
+      - id: partly declinable
+        values:
+          - sažņaugdams
+          - sažņaugdami
+          - sažņaugdama
+          - sažņaugdamas
+      - id: indeclinable -ot
+        values:
+          - "**sažņaudzot**"
+          - "**sažņaudzot**"
+          - "**sažņaudzot**"
+          - "**sažņaudzot**"
+      - id: indeclinable -am
+        values:
+          - "**sažņaudzam**"
+          - "**sažņaudzam**"
+          - "**sažņaudzam**"
+          - "**sažņaudzam**"
+      - id: past active
+        values:
+          - "**sažņaudzis**"
+          - sažņauguši
+          - sažņaugusi
+          - sažņaugušas
+      - id: present passive
+        values:
+          - "**sažņaudzams**"
+          - "**sažņaudzami**"
+          - "**sažņaudzama**"
+          - "**sažņaudzamas**"
+      - id: past passive
+        values:
+          - sažņaugts
+          - sažņaugti
+          - sažņaugta
+          - sažņaugtas

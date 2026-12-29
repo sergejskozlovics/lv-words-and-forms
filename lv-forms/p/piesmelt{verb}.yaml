@@ -1,0 +1,244 @@
+entry: piesmelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piesmeļu**"
+          - "**piesmēlu**"
+          - piesmelšu
+      - id: second person singular
+        values:
+          - piesmel
+          - "**piesmēli**"
+          - piesmelsi
+      - id: third person singular
+        values:
+          - "**piesmeļ**"
+          - "**piesmēla**"
+          - piesmels
+      - id: first person plural
+        values:
+          - "**piesmeļam**"
+          - "**piesmēlām**"
+          - piesmelsim
+      - id: second person plural
+        values:
+          - "**piesmeļat**"
+          - "**piesmēlāt**"
+          - "piesmelsiet, piesmelsit"
+      - id: third person plural
+        values:
+          - "**piesmeļ**"
+          - "**piesmēla**"
+          - piesmels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piesmēlis**"
+          - "esmu **piesmēlusi**"
+          - "biju **piesmēlis**"
+          - "biju **piesmēlusi**"
+          - "būšu **piesmēlis**"
+          - "būšu **piesmēlusi**"
+      - id: second person singular
+        values:
+          - "esi **piesmēlis**"
+          - "esi **piesmēlusi**"
+          - "biji **piesmēlis**"
+          - "biji **piesmēlusi**"
+          - "būsi **piesmēlis**"
+          - "būsi **piesmēlusi**"
+      - id: third person singular
+        values:
+          - "ir **piesmēlis**"
+          - "ir **piesmēlusi**"
+          - "bija **piesmēlis**"
+          - "bija **piesmēlusi**"
+          - "būs **piesmēlis**"
+          - "būs **piesmēlusi**"
+      - id: first person plural
+        values:
+          - "esam **piesmēluši**"
+          - "esam **piesmēlušas**"
+          - "bijām **piesmēluši**"
+          - "bijām **piesmēlušas**"
+          - "būsim **piesmēluši**"
+          - "būsim **piesmēlušas**"
+      - id: second person plural
+        values:
+          - "esat **piesmēluši**"
+          - "esat **piesmēlušas**"
+          - "bijāt **piesmēluši**"
+          - "bijāt **piesmēlušas**"
+          - "būsiet **piesmēluši**, būsit **piesmēluši**"
+          - "būsiet **piesmēlušas**, būsit **piesmēlušas**"
+      - id: third person plural
+        values:
+          - "ir **piesmēluši**"
+          - "ir **piesmēlušas**"
+          - "bija **piesmēluši**"
+          - "bija **piesmēlušas**"
+          - "būs **piesmēluši**"
+          - "būs **piesmēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piesmel
+      - id: first person plural
+        values:
+          - piesmelsim
+      - id: second person plural
+        values:
+          - piesmeliet
+      - id: third person, singular and plural
+        values:
+          - "lai **piesmeļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piesmeļot**"
+          - piesmelšot
+      - id: second person, singular and plural
+        values:
+          - "**piesmeļot**"
+          - piesmelšot
+      - id: third person, singular and plural
+        values:
+          - "**piesmeļot**"
+          - piesmelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piesmēlis**"
+          - "esot **piesmēluši**"
+          - "esot **piesmēlusi**"
+          - "esot **piesmēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **piesmēlis**"
+          - "būšot **piesmēluši**"
+          - "būšot **piesmēlusi**"
+          - "būšot **piesmēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piesmeltu
+          - piesmeltu
+          - piesmeltu
+          - piesmeltu
+      - id: past
+        values:
+          - "būtu **piesmēlis**"
+          - "būtu **piesmēluši**"
+          - "būtu **piesmēlusi**"
+          - "būtu **piesmēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiesmeļ**"
+      - id: past
+        values:
+          - "bija **jāpiesmeļ**"
+      - id: future
+        values:
+          - "būs **jāpiesmeļ**"
+      - id: reported
+        values:
+          - "esot **jāpiesmeļ**"
+      - id: conditional
+        values:
+          - "būtu **jāpiesmeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piesmeļošs**"
+          - "**piesmeļoši**"
+          - "**piesmeļoša**"
+          - "**piesmeļošas**"
+      - id: partly declinable
+        values:
+          - piesmeldams
+          - piesmeldami
+          - piesmeldama
+          - piesmeldamas
+      - id: indeclinable -ot
+        values:
+          - "**piesmeļot**"
+          - "**piesmeļot**"
+          - "**piesmeļot**"
+          - "**piesmeļot**"
+      - id: indeclinable -am
+        values:
+          - "**piesmeļam**"
+          - "**piesmeļam**"
+          - "**piesmeļam**"
+          - "**piesmeļam**"
+      - id: past active
+        values:
+          - "**piesmēlis**"
+          - "**piesmēluši**"
+          - "**piesmēlusi**"
+          - "**piesmēlušas**"
+      - id: present passive
+        values:
+          - "**piesmeļams**"
+          - "**piesmeļami**"
+          - "**piesmeļama**"
+          - "**piesmeļamas**"
+      - id: past passive
+        values:
+          - piesmelts
+          - piesmelti
+          - piesmelta
+          - piesmeltas

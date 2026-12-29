@@ -1,0 +1,244 @@
+entry: rukt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**rūku**"
+          - ruku
+          - rukšu
+      - id: second person singular
+        values:
+          - "**rūc**"
+          - ruki
+          - ruksi
+      - id: third person singular
+        values:
+          - "**rūk**"
+          - ruka
+          - ruks
+      - id: first person plural
+        values:
+          - "**rūkam**"
+          - rukām
+          - ruksim
+      - id: second person plural
+        values:
+          - "**rūkat**"
+          - rukāt
+          - "ruksiet, ruksit"
+      - id: third person plural
+        values:
+          - "**rūk**"
+          - ruka
+          - ruks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **rucis**"
+          - esmu rukusi
+          - "biju **rucis**"
+          - biju rukusi
+          - "būšu **rucis**"
+          - būšu rukusi
+      - id: second person singular
+        values:
+          - "esi **rucis**"
+          - esi rukusi
+          - "biji **rucis**"
+          - biji rukusi
+          - "būsi **rucis**"
+          - būsi rukusi
+      - id: third person singular
+        values:
+          - "ir **rucis**"
+          - ir rukusi
+          - "bija **rucis**"
+          - bija rukusi
+          - "būs **rucis**"
+          - būs rukusi
+      - id: first person plural
+        values:
+          - esam rukuši
+          - esam rukušas
+          - bijām rukuši
+          - bijām rukušas
+          - būsim rukuši
+          - būsim rukušas
+      - id: second person plural
+        values:
+          - esat rukuši
+          - esat rukušas
+          - bijāt rukuši
+          - bijāt rukušas
+          - "būsiet rukuši, būsit rukuši"
+          - "būsiet rukušas, būsit rukušas"
+      - id: third person plural
+        values:
+          - ir rukuši
+          - ir rukušas
+          - bija rukuši
+          - bija rukušas
+          - būs rukuši
+          - būs rukušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**rūc**"
+      - id: first person plural
+        values:
+          - ruksim
+      - id: second person plural
+        values:
+          - "**rūciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **rūk**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**rūkot**"
+          - rukšot
+      - id: second person, singular and plural
+        values:
+          - "**rūkot**"
+          - rukšot
+      - id: third person, singular and plural
+        values:
+          - "**rūkot**"
+          - rukšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **rucis**"
+          - esot rukuši
+          - esot rukusi
+          - esot rukušas
+      - id: perfect future
+        values:
+          - "būšot **rucis**"
+          - būšot rukuši
+          - būšot rukusi
+          - būšot rukušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ruktu
+          - ruktu
+          - ruktu
+          - ruktu
+      - id: past
+        values:
+          - "būtu **rucis**"
+          - būtu rukuši
+          - būtu rukusi
+          - būtu rukušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārūk**"
+      - id: past
+        values:
+          - "bija **jārūk**"
+      - id: future
+        values:
+          - "būs **jārūk**"
+      - id: reported
+        values:
+          - "esot **jārūk**"
+      - id: conditional
+        values:
+          - "būtu **jārūk**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**rūkošs**"
+          - "**rūkoši**"
+          - "**rūkoša**"
+          - "**rūkošas**"
+      - id: partly declinable
+        values:
+          - rukdams
+          - rukdami
+          - rukdama
+          - rukdamas
+      - id: indeclinable -ot
+        values:
+          - "**rūkot**"
+          - "**rūkot**"
+          - "**rūkot**"
+          - "**rūkot**"
+      - id: indeclinable -am
+        values:
+          - "**rūkam**"
+          - "**rūkam**"
+          - "**rūkam**"
+          - "**rūkam**"
+      - id: past active
+        values:
+          - "**rucis**"
+          - rukuši
+          - rukusi
+          - rukušas
+      - id: present passive
+        values:
+          - "**rūkams**"
+          - "**rūkami**"
+          - "**rūkama**"
+          - "**rūkamas**"
+      - id: past passive
+        values:
+          - rukts
+          - rukti
+          - rukta
+          - ruktas

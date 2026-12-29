@@ -1,0 +1,244 @@
+entry: dzelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**dzeļu**"
+          - "**dzēlu**"
+          - dzelšu
+      - id: second person singular
+        values:
+          - dzel
+          - "**dzēli**"
+          - dzelsi
+      - id: third person singular
+        values:
+          - "**dzeļ**"
+          - "**dzēla**"
+          - dzels
+      - id: first person plural
+        values:
+          - "**dzeļam**"
+          - "**dzēlām**"
+          - dzelsim
+      - id: second person plural
+        values:
+          - "**dzeļat**"
+          - "**dzēlāt**"
+          - "dzelsiet, dzelsit"
+      - id: third person plural
+        values:
+          - "**dzeļ**"
+          - "**dzēla**"
+          - dzels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **dzēlis**"
+          - "esmu **dzēlusi**"
+          - "biju **dzēlis**"
+          - "biju **dzēlusi**"
+          - "būšu **dzēlis**"
+          - "būšu **dzēlusi**"
+      - id: second person singular
+        values:
+          - "esi **dzēlis**"
+          - "esi **dzēlusi**"
+          - "biji **dzēlis**"
+          - "biji **dzēlusi**"
+          - "būsi **dzēlis**"
+          - "būsi **dzēlusi**"
+      - id: third person singular
+        values:
+          - "ir **dzēlis**"
+          - "ir **dzēlusi**"
+          - "bija **dzēlis**"
+          - "bija **dzēlusi**"
+          - "būs **dzēlis**"
+          - "būs **dzēlusi**"
+      - id: first person plural
+        values:
+          - "esam **dzēluši**"
+          - "esam **dzēlušas**"
+          - "bijām **dzēluši**"
+          - "bijām **dzēlušas**"
+          - "būsim **dzēluši**"
+          - "būsim **dzēlušas**"
+      - id: second person plural
+        values:
+          - "esat **dzēluši**"
+          - "esat **dzēlušas**"
+          - "bijāt **dzēluši**"
+          - "bijāt **dzēlušas**"
+          - "būsiet **dzēluši**, būsit **dzēluši**"
+          - "būsiet **dzēlušas**, būsit **dzēlušas**"
+      - id: third person plural
+        values:
+          - "ir **dzēluši**"
+          - "ir **dzēlušas**"
+          - "bija **dzēluši**"
+          - "bija **dzēlušas**"
+          - "būs **dzēluši**"
+          - "būs **dzēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - dzel
+      - id: first person plural
+        values:
+          - "dzelsim, **dzeļam**"
+      - id: second person plural
+        values:
+          - dzeliet
+      - id: third person, singular and plural
+        values:
+          - "lai **dzeļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**dzeļot**"
+          - dzelšot
+      - id: second person, singular and plural
+        values:
+          - "**dzeļot**"
+          - dzelšot
+      - id: third person, singular and plural
+        values:
+          - "**dzeļot**"
+          - dzelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **dzēlis**"
+          - "esot **dzēluši**"
+          - "esot **dzēlusi**"
+          - "esot **dzēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **dzēlis**"
+          - "būšot **dzēluši**"
+          - "būšot **dzēlusi**"
+          - "būšot **dzēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dzeltu
+          - dzeltu
+          - dzeltu
+          - dzeltu
+      - id: past
+        values:
+          - "būtu **dzēlis**"
+          - "būtu **dzēluši**"
+          - "būtu **dzēlusi**"
+          - "būtu **dzēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jādzeļ**"
+      - id: past
+        values:
+          - "bija **jādzeļ**"
+      - id: future
+        values:
+          - "būs **jādzeļ**"
+      - id: reported
+        values:
+          - "esot **jādzeļ**"
+      - id: conditional
+        values:
+          - "būtu **jādzeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**dzeļošs**"
+          - "**dzeļoši**"
+          - "**dzeļoša**"
+          - "**dzeļošas**"
+      - id: partly declinable
+        values:
+          - dzeldams
+          - dzeldami
+          - dzeldama
+          - dzeldamas
+      - id: indeclinable -ot
+        values:
+          - "**dzeļot**"
+          - "**dzeļot**"
+          - "**dzeļot**"
+          - "**dzeļot**"
+      - id: indeclinable -am
+        values:
+          - "**dzeļam**"
+          - "**dzeļam**"
+          - "**dzeļam**"
+          - "**dzeļam**"
+      - id: past active
+        values:
+          - "**dzēlis**"
+          - "**dzēluši**"
+          - "**dzēlusi**"
+          - "**dzēlušas**"
+      - id: present passive
+        values:
+          - "**dzeļams**"
+          - "**dzeļami**"
+          - "**dzeļama**"
+          - "**dzeļamas**"
+      - id: past passive
+        values:
+          - dzelts
+          - dzelti
+          - dzelta
+          - dzeltas

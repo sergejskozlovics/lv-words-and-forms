@@ -1,0 +1,244 @@
+entry: izvarot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izvaroju
+          - izvaroju
+          - izvarošu
+      - id: second person singular
+        values:
+          - izvaro
+          - izvaroji
+          - izvarosi
+      - id: third person singular
+        values:
+          - izvaro
+          - izvaroja
+          - izvaros
+      - id: first person plural
+        values:
+          - izvarojam
+          - izvarojām
+          - izvarosim
+      - id: second person plural
+        values:
+          - izvarojat
+          - izvarojāt
+          - "izvarosiet, izvarosit"
+      - id: third person plural
+        values:
+          - izvaro
+          - izvaroja
+          - izvaros
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izvarojis
+          - esmu izvarojusi
+          - biju izvarojis
+          - biju izvarojusi
+          - būšu izvarojis
+          - būšu izvarojusi
+      - id: second person singular
+        values:
+          - esi izvarojis
+          - esi izvarojusi
+          - biji izvarojis
+          - biji izvarojusi
+          - būsi izvarojis
+          - būsi izvarojusi
+      - id: third person singular
+        values:
+          - ir izvarojis
+          - ir izvarojusi
+          - bija izvarojis
+          - bija izvarojusi
+          - būs izvarojis
+          - būs izvarojusi
+      - id: first person plural
+        values:
+          - esam izvarojuši
+          - esam izvarojušas
+          - bijām izvarojuši
+          - bijām izvarojušas
+          - būsim izvarojuši
+          - būsim izvarojušas
+      - id: second person plural
+        values:
+          - esat izvarojuši
+          - esat izvarojušas
+          - bijāt izvarojuši
+          - bijāt izvarojušas
+          - "būsiet izvarojuši, būsit izvarojuši"
+          - "būsiet izvarojušas, būsit izvarojušas"
+      - id: third person plural
+        values:
+          - ir izvarojuši
+          - ir izvarojušas
+          - bija izvarojuši
+          - bija izvarojušas
+          - būs izvarojuši
+          - būs izvarojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izvaro
+      - id: first person plural
+        values:
+          - izvarosim
+      - id: second person plural
+        values:
+          - izvarojiet
+      - id: third person, singular and plural
+        values:
+          - lai izvaro
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izvarojot
+          - izvarošot
+      - id: second person, singular and plural
+        values:
+          - izvarojot
+          - izvarošot
+      - id: third person, singular and plural
+        values:
+          - izvarojot
+          - izvarošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izvarojis
+          - esot izvarojuši
+          - esot izvarojusi
+          - esot izvarojušas
+      - id: perfect future
+        values:
+          - būšot izvarojis
+          - būšot izvarojuši
+          - būšot izvarojusi
+          - būšot izvarojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izvarotu
+          - izvarotu
+          - izvarotu
+          - izvarotu
+      - id: past
+        values:
+          - būtu izvarojis
+          - būtu izvarojuši
+          - būtu izvarojusi
+          - būtu izvarojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizvaro
+      - id: past
+        values:
+          - bija jāizvaro
+      - id: future
+        values:
+          - būs jāizvaro
+      - id: reported
+        values:
+          - esot jāizvaro
+      - id: conditional
+        values:
+          - būtu jāizvaro
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izvarojošs
+          - izvarojoši
+          - izvarojoša
+          - izvarojošas
+      - id: partly declinable
+        values:
+          - izvarodams
+          - izvarodami
+          - izvarodama
+          - izvarodamas
+      - id: indeclinable -ot
+        values:
+          - izvarojot
+          - izvarojot
+          - izvarojot
+          - izvarojot
+      - id: indeclinable -am
+        values:
+          - izvarojam
+          - izvarojam
+          - izvarojam
+          - izvarojam
+      - id: past active
+        values:
+          - izvarojis
+          - izvarojuši
+          - izvarojusi
+          - izvarojušas
+      - id: present passive
+        values:
+          - izvarojams
+          - izvarojami
+          - izvarojama
+          - izvarojamas
+      - id: past passive
+        values:
+          - izvarots
+          - izvaroti
+          - izvarota
+          - izvarotas

@@ -1,0 +1,244 @@
+entry: atteikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atteicos**"
+          - "**atteicos**"
+          - atteikšos
+      - id: second person singular
+        values:
+          - "**atteicies**"
+          - "**atteicies**"
+          - atteiksies
+      - id: third person singular
+        values:
+          - "**atteicas**"
+          - "**atteicās**"
+          - atteiksies
+      - id: first person plural
+        values:
+          - "**atteicamies**"
+          - "**atteicāmies**"
+          - atteiksimies
+      - id: second person plural
+        values:
+          - "**atteicaties**"
+          - "**atteicāties**"
+          - "atteiksieties, atteiksities"
+      - id: third person plural
+        values:
+          - "**atteicas**"
+          - "**atteicās**"
+          - atteiksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atteicies**"
+          - esmu atteikusies
+          - "biju **atteicies**"
+          - biju atteikusies
+          - "būšu **atteicies**"
+          - būšu atteikusies
+      - id: second person singular
+        values:
+          - "esi **atteicies**"
+          - esi atteikusies
+          - "biji **atteicies**"
+          - biji atteikusies
+          - "būsi **atteicies**"
+          - būsi atteikusies
+      - id: third person singular
+        values:
+          - "ir **atteicies**"
+          - ir atteikusies
+          - "bija **atteicies**"
+          - bija atteikusies
+          - "būs **atteicies**"
+          - būs atteikusies
+      - id: first person plural
+        values:
+          - esam atteikušies
+          - esam atteikušās
+          - bijām atteikušies
+          - bijām atteikušās
+          - būsim atteikušies
+          - būsim atteikušās
+      - id: second person plural
+        values:
+          - esat atteikušies
+          - esat atteikušās
+          - bijāt atteikušies
+          - bijāt atteikušās
+          - "būsiet atteikušies, būsit atteikušies"
+          - "būsiet atteikušās, būsit atteikušās"
+      - id: third person plural
+        values:
+          - ir atteikušies
+          - ir atteikušās
+          - bija atteikušies
+          - bija atteikušās
+          - būs atteikušies
+          - būs atteikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atteicies**"
+      - id: first person plural
+        values:
+          - atteiksimies
+      - id: second person plural
+        values:
+          - "**atteicieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atteicas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atteicoties**"
+          - atteikšoties
+      - id: second person, singular and plural
+        values:
+          - "**atteicoties**"
+          - atteikšoties
+      - id: third person, singular and plural
+        values:
+          - "**atteicoties**"
+          - atteikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atteicies**"
+          - esot atteikušies
+          - esot atteikusies
+          - esot atteikušās
+      - id: perfect future
+        values:
+          - "būšot **atteicies**"
+          - būšot atteikušies
+          - būšot atteikusies
+          - būšot atteikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atteiktos
+          - atteiktos
+          - atteiktos
+          - atteiktos
+      - id: past
+        values:
+          - "būtu **atteicies**"
+          - būtu atteikušies
+          - būtu atteikusies
+          - būtu atteikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatteicas**"
+      - id: past
+        values:
+          - "bija **jāatteicas**"
+      - id: future
+        values:
+          - "būs **jāatteicas**"
+      - id: reported
+        values:
+          - "esot **jāatteicas**"
+      - id: conditional
+        values:
+          - "būtu **jāatteicas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atteicošies**"
+          - "**atteicošies**"
+          - "**atteicošās**"
+          - "**atteicošās**"
+      - id: partly declinable
+        values:
+          - atteikdamies
+          - atteikdamies
+          - atteikdamās
+          - atteikdamās
+      - id: indeclinable -ot
+        values:
+          - "**atteicoties**"
+          - "**atteicoties**"
+          - "**atteicoties**"
+          - "**atteicoties**"
+      - id: indeclinable -am
+        values:
+          - "**atteicamies**"
+          - "**atteicamies**"
+          - "**atteicamies**"
+          - "**atteicamies**"
+      - id: past active
+        values:
+          - "**atteicies**"
+          - atteikušies
+          - atteikusies
+          - atteikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

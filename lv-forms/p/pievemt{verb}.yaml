@@ -1,0 +1,244 @@
+entry: pievemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pievemju
+          - "**pievēmu**"
+          - pievemšu
+      - id: second person singular
+        values:
+          - pievem
+          - "**pievēmi**"
+          - pievemsi
+      - id: third person singular
+        values:
+          - pievemj
+          - "**pievēma**"
+          - pievems
+      - id: first person plural
+        values:
+          - pievemjam
+          - "**pievēmām**"
+          - pievemsim
+      - id: second person plural
+        values:
+          - pievemjat
+          - "**pievēmāt**"
+          - "pievemsiet, pievemsit"
+      - id: third person plural
+        values:
+          - pievemj
+          - "**pievēma**"
+          - pievems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pievēmis**"
+          - "esmu **pievēmusi**"
+          - "biju **pievēmis**"
+          - "biju **pievēmusi**"
+          - "būšu **pievēmis**"
+          - "būšu **pievēmusi**"
+      - id: second person singular
+        values:
+          - "esi **pievēmis**"
+          - "esi **pievēmusi**"
+          - "biji **pievēmis**"
+          - "biji **pievēmusi**"
+          - "būsi **pievēmis**"
+          - "būsi **pievēmusi**"
+      - id: third person singular
+        values:
+          - "ir **pievēmis**"
+          - "ir **pievēmusi**"
+          - "bija **pievēmis**"
+          - "bija **pievēmusi**"
+          - "būs **pievēmis**"
+          - "būs **pievēmusi**"
+      - id: first person plural
+        values:
+          - "esam **pievēmuši**"
+          - "esam **pievēmušas**"
+          - "bijām **pievēmuši**"
+          - "bijām **pievēmušas**"
+          - "būsim **pievēmuši**"
+          - "būsim **pievēmušas**"
+      - id: second person plural
+        values:
+          - "esat **pievēmuši**"
+          - "esat **pievēmušas**"
+          - "bijāt **pievēmuši**"
+          - "bijāt **pievēmušas**"
+          - "būsiet **pievēmuši**, būsit **pievēmuši**"
+          - "būsiet **pievēmušas**, būsit **pievēmušas**"
+      - id: third person plural
+        values:
+          - "ir **pievēmuši**"
+          - "ir **pievēmušas**"
+          - "bija **pievēmuši**"
+          - "bija **pievēmušas**"
+          - "būs **pievēmuši**"
+          - "būs **pievēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pievem
+      - id: first person plural
+        values:
+          - pievemsim
+      - id: second person plural
+        values:
+          - pievemiet
+      - id: third person, singular and plural
+        values:
+          - lai pievemj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pievemjot
+          - pievemšot
+      - id: second person, singular and plural
+        values:
+          - pievemjot
+          - pievemšot
+      - id: third person, singular and plural
+        values:
+          - pievemjot
+          - pievemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pievēmis**"
+          - "esot **pievēmuši**"
+          - "esot **pievēmusi**"
+          - "esot **pievēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **pievēmis**"
+          - "būšot **pievēmuši**"
+          - "būšot **pievēmusi**"
+          - "būšot **pievēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pievemtu
+          - pievemtu
+          - pievemtu
+          - pievemtu
+      - id: past
+        values:
+          - "būtu **pievēmis**"
+          - "būtu **pievēmuši**"
+          - "būtu **pievēmusi**"
+          - "būtu **pievēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpievemj
+      - id: past
+        values:
+          - bija jāpievemj
+      - id: future
+        values:
+          - būs jāpievemj
+      - id: reported
+        values:
+          - esot jāpievemj
+      - id: conditional
+        values:
+          - būtu jāpievemj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pievemjošs
+          - pievemjoši
+          - pievemjoša
+          - pievemjošas
+      - id: partly declinable
+        values:
+          - pievemdams
+          - pievemdami
+          - pievemdama
+          - pievemdamas
+      - id: indeclinable -ot
+        values:
+          - pievemjot
+          - pievemjot
+          - pievemjot
+          - pievemjot
+      - id: indeclinable -am
+        values:
+          - pievemjam
+          - pievemjam
+          - pievemjam
+          - pievemjam
+      - id: past active
+        values:
+          - "**pievēmis**"
+          - "**pievēmuši**"
+          - "**pievēmusi**"
+          - "**pievēmušas**"
+      - id: present passive
+        values:
+          - pievemjams
+          - pievemjami
+          - pievemjama
+          - pievemjamas
+      - id: past passive
+        values:
+          - pievemts
+          - pievemti
+          - pievemta
+          - pievemtas

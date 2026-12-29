@@ -1,0 +1,244 @@
+entry: iet
+part-of-speech: verb
+conjugation: irregular
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**eju**"
+          - "**gāju**"
+          - "**iešu**"
+      - id: second person singular
+        values:
+          - "**ej**"
+          - "**gāji**"
+          - "**iesi**"
+      - id: third person singular
+        values:
+          - "**iet**"
+          - "**gāja**"
+          - "**ies**"
+      - id: first person plural
+        values:
+          - "**ejam**"
+          - "**gājām**"
+          - "**iesim**"
+      - id: second person plural
+        values:
+          - "**ejat**"
+          - "**gājāt**"
+          - "**iesiet**, **iesit**"
+      - id: third person plural
+        values:
+          - "**iet**"
+          - "**gāja**"
+          - "**ies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **gājis**"
+          - "esmu **gājusi**"
+          - "biju **gājis**"
+          - "biju **gājusi**"
+          - "būšu **gājis**"
+          - "būšu **gājusi**"
+      - id: second person singular
+        values:
+          - "esi **gājis**"
+          - "esi **gājusi**"
+          - "biji **gājis**"
+          - "biji **gājusi**"
+          - "būsi **gājis**"
+          - "būsi **gājusi**"
+      - id: third person singular
+        values:
+          - "ir **gājis**"
+          - "ir **gājusi**"
+          - "bija **gājis**"
+          - "bija **gājusi**"
+          - "būs **gājis**"
+          - "būs **gājusi**"
+      - id: first person plural
+        values:
+          - "esam **gājuši**"
+          - "esam **gājušas**"
+          - "bijām **gājuši**"
+          - "bijām **gājušas**"
+          - "būsim **gājuši**"
+          - "būsim **gājušas**"
+      - id: second person plural
+        values:
+          - "esat **gājuši**"
+          - "esat **gājušas**"
+          - "bijāt **gājuši**"
+          - "bijāt **gājušas**"
+          - "būsiet **gājuši**, būsit **gājuši**"
+          - "būsiet **gājušas**, būsit **gājušas**"
+      - id: third person plural
+        values:
+          - "ir **gājuši**"
+          - "ir **gājušas**"
+          - "bija **gājuši**"
+          - "bija **gājušas**"
+          - "būs **gājuši**"
+          - "būs **gājušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ej**"
+      - id: first person plural
+        values:
+          - "**iesim**"
+      - id: second person plural
+        values:
+          - "**ejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iet**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ejot**"
+          - "**iešot**"
+      - id: second person, singular and plural
+        values:
+          - "**ejot**"
+          - "**iešot**"
+      - id: third person, singular and plural
+        values:
+          - "**ejot**"
+          - "**iešot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **gājis**"
+          - "esot **gājuši**"
+          - "esot **gājusi**"
+          - "esot **gājušas**"
+      - id: perfect future
+        values:
+          - "būšot **gājis**"
+          - "būšot **gājuši**"
+          - "būšot **gājusi**"
+          - "būšot **gājušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**ietu**"
+          - "**ietu**"
+          - "**ietu**"
+          - "**ietu**"
+      - id: past
+        values:
+          - "būtu **gājis**"
+          - "būtu **gājuši**"
+          - "būtu **gājusi**"
+          - "būtu **gājušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiet**"
+      - id: past
+        values:
+          - "bija **jāiet**"
+      - id: future
+        values:
+          - "būs **jāiet**"
+      - id: reported
+        values:
+          - "esot **jāiet**"
+      - id: conditional
+        values:
+          - "būtu **jāiet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ejošs**"
+          - "**ejoši**"
+          - "**ejoša**"
+          - "**ejošas**"
+      - id: partly declinable
+        values:
+          - "**iedams**"
+          - "**iedami**"
+          - "**iedama**"
+          - "**iedamas**"
+      - id: indeclinable -ot
+        values:
+          - "**ejot**"
+          - "**ejot**"
+          - "**ejot**"
+          - "**ejot**"
+      - id: indeclinable -am
+        values:
+          - "**ejam**"
+          - "**ejam**"
+          - "**ejam**"
+          - "**ejam**"
+      - id: past active
+        values:
+          - "**gājis**"
+          - "**gājuši**"
+          - "**gājusi**"
+          - "**gājušas**"
+      - id: present passive
+        values:
+          - "**ejams**"
+          - "**ejami**"
+          - "**ejama**"
+          - "**ejamas**"
+      - id: past passive
+        values:
+          - "**iets**"
+          - "**ieti**"
+          - "**ieta**"
+          - "**ietas**"

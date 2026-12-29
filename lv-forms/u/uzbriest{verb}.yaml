@@ -1,0 +1,244 @@
+entry: uzbriest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - uzbriestu
+          - "**uzbriedu**"
+          - "**uzbriedīšu**"
+      - id: second person singular
+        values:
+          - uzbriesti
+          - "**uzbriedi**"
+          - "**uzbriedīsi**"
+      - id: third person singular
+        values:
+          - uzbriest
+          - "**uzbrieda**"
+          - "**uzbriedīs**"
+      - id: first person plural
+        values:
+          - uzbriestam
+          - "**uzbriedām**"
+          - "**uzbriedīsim**"
+      - id: second person plural
+        values:
+          - uzbriestat
+          - "**uzbriedāt**"
+          - "**uzbriedīsiet**, **uzbriedīsit**"
+      - id: third person plural
+        values:
+          - uzbriest
+          - "**uzbrieda**"
+          - "**uzbriedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzbriedis**"
+          - "esmu **uzbriedusi**"
+          - "biju **uzbriedis**"
+          - "biju **uzbriedusi**"
+          - "būšu **uzbriedis**"
+          - "būšu **uzbriedusi**"
+      - id: second person singular
+        values:
+          - "esi **uzbriedis**"
+          - "esi **uzbriedusi**"
+          - "biji **uzbriedis**"
+          - "biji **uzbriedusi**"
+          - "būsi **uzbriedis**"
+          - "būsi **uzbriedusi**"
+      - id: third person singular
+        values:
+          - "ir **uzbriedis**"
+          - "ir **uzbriedusi**"
+          - "bija **uzbriedis**"
+          - "bija **uzbriedusi**"
+          - "būs **uzbriedis**"
+          - "būs **uzbriedusi**"
+      - id: first person plural
+        values:
+          - "esam **uzbrieduši**"
+          - "esam **uzbriedušas**"
+          - "bijām **uzbrieduši**"
+          - "bijām **uzbriedušas**"
+          - "būsim **uzbrieduši**"
+          - "būsim **uzbriedušas**"
+      - id: second person plural
+        values:
+          - "esat **uzbrieduši**"
+          - "esat **uzbriedušas**"
+          - "bijāt **uzbrieduši**"
+          - "bijāt **uzbriedušas**"
+          - "būsiet **uzbrieduši**, būsit **uzbrieduši**"
+          - "būsiet **uzbriedušas**, būsit **uzbriedušas**"
+      - id: third person plural
+        values:
+          - "ir **uzbrieduši**"
+          - "ir **uzbriedušas**"
+          - "bija **uzbrieduši**"
+          - "bija **uzbriedušas**"
+          - "būs **uzbrieduši**"
+          - "būs **uzbriedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uzbriesti
+      - id: first person plural
+        values:
+          - "**uzbriedīsim**"
+      - id: second person plural
+        values:
+          - uzbriestiet
+      - id: third person, singular and plural
+        values:
+          - lai uzbriest
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - uzbriestot
+          - "**uzbriedīšot**"
+      - id: second person, singular and plural
+        values:
+          - uzbriestot
+          - "**uzbriedīšot**"
+      - id: third person, singular and plural
+        values:
+          - uzbriestot
+          - "**uzbriedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzbriedis**"
+          - "esot **uzbrieduši**"
+          - "esot **uzbriedusi**"
+          - "esot **uzbriedušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzbriedis**"
+          - "būšot **uzbrieduši**"
+          - "būšot **uzbriedusi**"
+          - "būšot **uzbriedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzbriestu
+          - uzbriestu
+          - uzbriestu
+          - uzbriestu
+      - id: past
+        values:
+          - "būtu **uzbriedis**"
+          - "būtu **uzbrieduši**"
+          - "būtu **uzbriedusi**"
+          - "būtu **uzbriedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāuzbriest
+      - id: past
+        values:
+          - bija jāuzbriest
+      - id: future
+        values:
+          - būs jāuzbriest
+      - id: reported
+        values:
+          - esot jāuzbriest
+      - id: conditional
+        values:
+          - būtu jāuzbriest
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - uzbriestošs
+          - uzbriestoši
+          - uzbriestoša
+          - uzbriestošas
+      - id: partly declinable
+        values:
+          - "**uzbriezdams**"
+          - "**uzbriezdami**"
+          - "**uzbriezdama**"
+          - "**uzbriezdamas**"
+      - id: indeclinable -ot
+        values:
+          - uzbriestot
+          - uzbriestot
+          - uzbriestot
+          - uzbriestot
+      - id: indeclinable -am
+        values:
+          - uzbriestam
+          - uzbriestam
+          - uzbriestam
+          - uzbriestam
+      - id: past active
+        values:
+          - "**uzbriedis**"
+          - "**uzbrieduši**"
+          - "**uzbriedusi**"
+          - "**uzbriedušas**"
+      - id: present passive
+        values:
+          - uzbriestams
+          - uzbriestami
+          - uzbriestama
+          - uzbriestamas
+      - id: past passive
+        values:
+          - uzbriests
+          - uzbriesti
+          - uzbriesta
+          - uzbriestas

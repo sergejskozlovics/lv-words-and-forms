@@ -1,0 +1,244 @@
+entry: pacelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paceļu**"
+          - "**pacēlu**"
+          - pacelšu
+      - id: second person singular
+        values:
+          - pacel
+          - "**pacēli**"
+          - pacelsi
+      - id: third person singular
+        values:
+          - "**paceļ**"
+          - "**pacēla**"
+          - pacels
+      - id: first person plural
+        values:
+          - "**paceļam**"
+          - "**pacēlām**"
+          - pacelsim
+      - id: second person plural
+        values:
+          - "**paceļat**"
+          - "**pacēlāt**"
+          - "pacelsiet, pacelsit"
+      - id: third person plural
+        values:
+          - "**paceļ**"
+          - "**pacēla**"
+          - pacels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pacēlis**"
+          - "esmu **pacēlusi**"
+          - "biju **pacēlis**"
+          - "biju **pacēlusi**"
+          - "būšu **pacēlis**"
+          - "būšu **pacēlusi**"
+      - id: second person singular
+        values:
+          - "esi **pacēlis**"
+          - "esi **pacēlusi**"
+          - "biji **pacēlis**"
+          - "biji **pacēlusi**"
+          - "būsi **pacēlis**"
+          - "būsi **pacēlusi**"
+      - id: third person singular
+        values:
+          - "ir **pacēlis**"
+          - "ir **pacēlusi**"
+          - "bija **pacēlis**"
+          - "bija **pacēlusi**"
+          - "būs **pacēlis**"
+          - "būs **pacēlusi**"
+      - id: first person plural
+        values:
+          - "esam **pacēluši**"
+          - "esam **pacēlušas**"
+          - "bijām **pacēluši**"
+          - "bijām **pacēlušas**"
+          - "būsim **pacēluši**"
+          - "būsim **pacēlušas**"
+      - id: second person plural
+        values:
+          - "esat **pacēluši**"
+          - "esat **pacēlušas**"
+          - "bijāt **pacēluši**"
+          - "bijāt **pacēlušas**"
+          - "būsiet **pacēluši**, būsit **pacēluši**"
+          - "būsiet **pacēlušas**, būsit **pacēlušas**"
+      - id: third person plural
+        values:
+          - "ir **pacēluši**"
+          - "ir **pacēlušas**"
+          - "bija **pacēluši**"
+          - "bija **pacēlušas**"
+          - "būs **pacēluši**"
+          - "būs **pacēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pacel
+      - id: first person plural
+        values:
+          - pacelsim
+      - id: second person plural
+        values:
+          - paceliet
+      - id: third person, singular and plural
+        values:
+          - "lai **paceļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paceļot**"
+          - pacelšot
+      - id: second person, singular and plural
+        values:
+          - "**paceļot**"
+          - pacelšot
+      - id: third person, singular and plural
+        values:
+          - "**paceļot**"
+          - pacelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pacēlis**"
+          - "esot **pacēluši**"
+          - "esot **pacēlusi**"
+          - "esot **pacēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **pacēlis**"
+          - "būšot **pacēluši**"
+          - "būšot **pacēlusi**"
+          - "būšot **pacēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paceltu
+          - paceltu
+          - paceltu
+          - paceltu
+      - id: past
+        values:
+          - "būtu **pacēlis**"
+          - "būtu **pacēluši**"
+          - "būtu **pacēlusi**"
+          - "būtu **pacēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaceļ**"
+      - id: past
+        values:
+          - "bija **jāpaceļ**"
+      - id: future
+        values:
+          - "būs **jāpaceļ**"
+      - id: reported
+        values:
+          - "esot **jāpaceļ**"
+      - id: conditional
+        values:
+          - "būtu **jāpaceļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paceļošs**"
+          - "**paceļoši**"
+          - "**paceļoša**"
+          - "**paceļošas**"
+      - id: partly declinable
+        values:
+          - paceldams
+          - paceldami
+          - paceldama
+          - paceldamas
+      - id: indeclinable -ot
+        values:
+          - "**paceļot**"
+          - "**paceļot**"
+          - "**paceļot**"
+          - "**paceļot**"
+      - id: indeclinable -am
+        values:
+          - "**paceļam**"
+          - "**paceļam**"
+          - "**paceļam**"
+          - "**paceļam**"
+      - id: past active
+        values:
+          - "**pacēlis**"
+          - "**pacēluši**"
+          - "**pacēlusi**"
+          - "**pacēlušas**"
+      - id: present passive
+        values:
+          - "**paceļams**"
+          - "**paceļami**"
+          - "**paceļama**"
+          - "**paceļamas**"
+      - id: past passive
+        values:
+          - pacelts
+          - pacelti
+          - pacelta
+          - paceltas

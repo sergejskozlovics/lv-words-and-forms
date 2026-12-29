@@ -1,0 +1,244 @@
+entry: iepūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iepūstu
+          - "**iepuvu**"
+          - iepūšu
+      - id: second person singular
+        values:
+          - iepūsti
+          - "**iepuvi**"
+          - iepūsi
+      - id: third person singular
+        values:
+          - iepūst
+          - "**iepuva**"
+          - iepūs
+      - id: first person plural
+        values:
+          - iepūstam
+          - "**iepuvām**"
+          - iepūsim
+      - id: second person plural
+        values:
+          - iepūstat
+          - "**iepuvāt**"
+          - "iepūsiet, iepūsit"
+      - id: third person plural
+        values:
+          - iepūst
+          - "**iepuva**"
+          - iepūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iepuvis**"
+          - "esmu **iepuvusi**"
+          - "biju **iepuvis**"
+          - "biju **iepuvusi**"
+          - "būšu **iepuvis**"
+          - "būšu **iepuvusi**"
+      - id: second person singular
+        values:
+          - "esi **iepuvis**"
+          - "esi **iepuvusi**"
+          - "biji **iepuvis**"
+          - "biji **iepuvusi**"
+          - "būsi **iepuvis**"
+          - "būsi **iepuvusi**"
+      - id: third person singular
+        values:
+          - "ir **iepuvis**"
+          - "ir **iepuvusi**"
+          - "bija **iepuvis**"
+          - "bija **iepuvusi**"
+          - "būs **iepuvis**"
+          - "būs **iepuvusi**"
+      - id: first person plural
+        values:
+          - "esam **iepuvuši**"
+          - "esam **iepuvušas**"
+          - "bijām **iepuvuši**"
+          - "bijām **iepuvušas**"
+          - "būsim **iepuvuši**"
+          - "būsim **iepuvušas**"
+      - id: second person plural
+        values:
+          - "esat **iepuvuši**"
+          - "esat **iepuvušas**"
+          - "bijāt **iepuvuši**"
+          - "bijāt **iepuvušas**"
+          - "būsiet **iepuvuši**, būsit **iepuvuši**"
+          - "būsiet **iepuvušas**, būsit **iepuvušas**"
+      - id: third person plural
+        values:
+          - "ir **iepuvuši**"
+          - "ir **iepuvušas**"
+          - "bija **iepuvuši**"
+          - "bija **iepuvušas**"
+          - "būs **iepuvuši**"
+          - "būs **iepuvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iepūsti
+      - id: first person plural
+        values:
+          - "iepūsim, iepūstam"
+      - id: second person plural
+        values:
+          - iepūstiet
+      - id: third person, singular and plural
+        values:
+          - lai iepūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iepūstot
+          - iepūšot
+      - id: second person, singular and plural
+        values:
+          - iepūstot
+          - iepūšot
+      - id: third person, singular and plural
+        values:
+          - iepūstot
+          - iepūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iepuvis**"
+          - "esot **iepuvuši**"
+          - "esot **iepuvusi**"
+          - "esot **iepuvušas**"
+      - id: perfect future
+        values:
+          - "būšot **iepuvis**"
+          - "būšot **iepuvuši**"
+          - "būšot **iepuvusi**"
+          - "būšot **iepuvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iepūtu
+          - iepūtu
+          - iepūtu
+          - iepūtu
+      - id: past
+        values:
+          - "būtu **iepuvis**"
+          - "būtu **iepuvuši**"
+          - "būtu **iepuvusi**"
+          - "būtu **iepuvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiepūst
+      - id: past
+        values:
+          - bija jāiepūst
+      - id: future
+        values:
+          - būs jāiepūst
+      - id: reported
+        values:
+          - esot jāiepūst
+      - id: conditional
+        values:
+          - būtu jāiepūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iepūstošs
+          - iepūstoši
+          - iepūstoša
+          - iepūstošas
+      - id: partly declinable
+        values:
+          - iepūdams
+          - iepūdami
+          - iepūdama
+          - iepūdamas
+      - id: indeclinable -ot
+        values:
+          - iepūstot
+          - iepūstot
+          - iepūstot
+          - iepūstot
+      - id: indeclinable -am
+        values:
+          - iepūstam
+          - iepūstam
+          - iepūstam
+          - iepūstam
+      - id: past active
+        values:
+          - "**iepuvis**"
+          - "**iepuvuši**"
+          - "**iepuvusi**"
+          - "**iepuvušas**"
+      - id: present passive
+        values:
+          - iepūstams
+          - iepūstami
+          - iepūstama
+          - iepūstamas
+      - id: past passive
+        values:
+          - iepūts
+          - iepūti
+          - iepūta
+          - iepūtas

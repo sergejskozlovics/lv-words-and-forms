@@ -1,0 +1,244 @@
+entry: atmest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atmetu**"
+          - "**atmetu**"
+          - "**atmetīšu**"
+      - id: second person singular
+        values:
+          - "**atmet**"
+          - "**atmeti**"
+          - "**atmetīsi**"
+      - id: third person singular
+        values:
+          - "**atmet**"
+          - "**atmeta**"
+          - "**atmetīs**"
+      - id: first person plural
+        values:
+          - "**atmetam**"
+          - "**atmetām**"
+          - "**atmetīsim**"
+      - id: second person plural
+        values:
+          - "**atmetat**"
+          - "**atmetāt**"
+          - "**atmetīsiet**, **atmetīsit**"
+      - id: third person plural
+        values:
+          - "**atmet**"
+          - "**atmeta**"
+          - "**atmetīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atmetis**"
+          - "esmu **atmetusi**"
+          - "biju **atmetis**"
+          - "biju **atmetusi**"
+          - "būšu **atmetis**"
+          - "būšu **atmetusi**"
+      - id: second person singular
+        values:
+          - "esi **atmetis**"
+          - "esi **atmetusi**"
+          - "biji **atmetis**"
+          - "biji **atmetusi**"
+          - "būsi **atmetis**"
+          - "būsi **atmetusi**"
+      - id: third person singular
+        values:
+          - "ir **atmetis**"
+          - "ir **atmetusi**"
+          - "bija **atmetis**"
+          - "bija **atmetusi**"
+          - "būs **atmetis**"
+          - "būs **atmetusi**"
+      - id: first person plural
+        values:
+          - "esam **atmetuši**"
+          - "esam **atmetušas**"
+          - "bijām **atmetuši**"
+          - "bijām **atmetušas**"
+          - "būsim **atmetuši**"
+          - "būsim **atmetušas**"
+      - id: second person plural
+        values:
+          - "esat **atmetuši**"
+          - "esat **atmetušas**"
+          - "bijāt **atmetuši**"
+          - "bijāt **atmetušas**"
+          - "būsiet **atmetuši**, būsit **atmetuši**"
+          - "būsiet **atmetušas**, būsit **atmetušas**"
+      - id: third person plural
+        values:
+          - "ir **atmetuši**"
+          - "ir **atmetušas**"
+          - "bija **atmetuši**"
+          - "bija **atmetušas**"
+          - "būs **atmetuši**"
+          - "būs **atmetušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atmet**"
+      - id: first person plural
+        values:
+          - "**atmetīsim**"
+      - id: second person plural
+        values:
+          - "**atmetiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atmet**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atmetot**"
+          - "**atmetīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**atmetot**"
+          - "**atmetīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**atmetot**"
+          - "**atmetīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atmetis**"
+          - "esot **atmetuši**"
+          - "esot **atmetusi**"
+          - "esot **atmetušas**"
+      - id: perfect future
+        values:
+          - "būšot **atmetis**"
+          - "būšot **atmetuši**"
+          - "būšot **atmetusi**"
+          - "būšot **atmetušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atmestu
+          - atmestu
+          - atmestu
+          - atmestu
+      - id: past
+        values:
+          - "būtu **atmetis**"
+          - "būtu **atmetuši**"
+          - "būtu **atmetusi**"
+          - "būtu **atmetušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatmet**"
+      - id: past
+        values:
+          - "bija **jāatmet**"
+      - id: future
+        values:
+          - "būs **jāatmet**"
+      - id: reported
+        values:
+          - "esot **jāatmet**"
+      - id: conditional
+        values:
+          - "būtu **jāatmet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atmetošs**"
+          - "**atmetoši**"
+          - "**atmetoša**"
+          - "**atmetošas**"
+      - id: partly declinable
+        values:
+          - "**atmezdams**"
+          - "**atmezdami**"
+          - "**atmezdama**"
+          - "**atmezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**atmetot**"
+          - "**atmetot**"
+          - "**atmetot**"
+          - "**atmetot**"
+      - id: indeclinable -am
+        values:
+          - "**atmetam**"
+          - "**atmetam**"
+          - "**atmetam**"
+          - "**atmetam**"
+      - id: past active
+        values:
+          - "**atmetis**"
+          - "**atmetuši**"
+          - "**atmetusi**"
+          - "**atmetušas**"
+      - id: present passive
+        values:
+          - "**atmetams**"
+          - "**atmetami**"
+          - "**atmetama**"
+          - "**atmetamas**"
+      - id: past passive
+        values:
+          - atmests
+          - atmesti
+          - atmesta
+          - atmestas

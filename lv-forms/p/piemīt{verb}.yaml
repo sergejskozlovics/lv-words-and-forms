@@ -1,0 +1,244 @@
+entry: piemīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieminu**"
+          - "**pieminu**"
+          - piemīšu
+      - id: second person singular
+        values:
+          - "**piemin**"
+          - "**piemini**"
+          - piemīsi
+      - id: third person singular
+        values:
+          - "**piemin**"
+          - "**piemina**"
+          - piemīs
+      - id: first person plural
+        values:
+          - "**pieminam**"
+          - "**pieminām**"
+          - piemīsim
+      - id: second person plural
+        values:
+          - "**pieminat**"
+          - "**piemināt**"
+          - "piemīsiet, piemīsit"
+      - id: third person plural
+        values:
+          - "**piemin**"
+          - "**piemina**"
+          - piemīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pieminis**"
+          - "esmu **pieminusi**"
+          - "biju **pieminis**"
+          - "biju **pieminusi**"
+          - "būšu **pieminis**"
+          - "būšu **pieminusi**"
+      - id: second person singular
+        values:
+          - "esi **pieminis**"
+          - "esi **pieminusi**"
+          - "biji **pieminis**"
+          - "biji **pieminusi**"
+          - "būsi **pieminis**"
+          - "būsi **pieminusi**"
+      - id: third person singular
+        values:
+          - "ir **pieminis**"
+          - "ir **pieminusi**"
+          - "bija **pieminis**"
+          - "bija **pieminusi**"
+          - "būs **pieminis**"
+          - "būs **pieminusi**"
+      - id: first person plural
+        values:
+          - "esam **pieminuši**"
+          - "esam **pieminušas**"
+          - "bijām **pieminuši**"
+          - "bijām **pieminušas**"
+          - "būsim **pieminuši**"
+          - "būsim **pieminušas**"
+      - id: second person plural
+        values:
+          - "esat **pieminuši**"
+          - "esat **pieminušas**"
+          - "bijāt **pieminuši**"
+          - "bijāt **pieminušas**"
+          - "būsiet **pieminuši**, būsit **pieminuši**"
+          - "būsiet **pieminušas**, būsit **pieminušas**"
+      - id: third person plural
+        values:
+          - "ir **pieminuši**"
+          - "ir **pieminušas**"
+          - "bija **pieminuši**"
+          - "bija **pieminušas**"
+          - "būs **pieminuši**"
+          - "būs **pieminušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piemin**"
+      - id: first person plural
+        values:
+          - piemīsim
+      - id: second person plural
+        values:
+          - "**pieminiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piemin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieminot**"
+          - piemīšot
+      - id: second person, singular and plural
+        values:
+          - "**pieminot**"
+          - piemīšot
+      - id: third person, singular and plural
+        values:
+          - "**pieminot**"
+          - piemīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pieminis**"
+          - "esot **pieminuši**"
+          - "esot **pieminusi**"
+          - "esot **pieminušas**"
+      - id: perfect future
+        values:
+          - "būšot **pieminis**"
+          - "būšot **pieminuši**"
+          - "būšot **pieminusi**"
+          - "būšot **pieminušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piemītu
+          - piemītu
+          - piemītu
+          - piemītu
+      - id: past
+        values:
+          - "būtu **pieminis**"
+          - "būtu **pieminuši**"
+          - "būtu **pieminusi**"
+          - "būtu **pieminušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiemin**"
+      - id: past
+        values:
+          - "bija **jāpiemin**"
+      - id: future
+        values:
+          - "būs **jāpiemin**"
+      - id: reported
+        values:
+          - "esot **jāpiemin**"
+      - id: conditional
+        values:
+          - "būtu **jāpiemin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieminošs**"
+          - "**pieminoši**"
+          - "**pieminoša**"
+          - "**pieminošas**"
+      - id: partly declinable
+        values:
+          - piemīdams
+          - piemīdami
+          - piemīdama
+          - piemīdamas
+      - id: indeclinable -ot
+        values:
+          - "**pieminot**"
+          - "**pieminot**"
+          - "**pieminot**"
+          - "**pieminot**"
+      - id: indeclinable -am
+        values:
+          - "**pieminam**"
+          - "**pieminam**"
+          - "**pieminam**"
+          - "**pieminam**"
+      - id: past active
+        values:
+          - "**pieminis**"
+          - "**pieminuši**"
+          - "**pieminusi**"
+          - "**pieminušas**"
+      - id: present passive
+        values:
+          - "**pieminams**"
+          - "**pieminami**"
+          - "**pieminama**"
+          - "**pieminamas**"
+      - id: past passive
+        values:
+          - piemīts
+          - piemīti
+          - piemīta
+          - piemītas

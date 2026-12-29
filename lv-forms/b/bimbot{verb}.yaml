@@ -1,0 +1,244 @@
+entry: bimbot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bimboju
+          - bimboju
+          - bimbošu
+      - id: second person singular
+        values:
+          - bimbo
+          - bimboji
+          - bimbosi
+      - id: third person singular
+        values:
+          - bimbo
+          - bimboja
+          - bimbos
+      - id: first person plural
+        values:
+          - bimbojam
+          - bimbojām
+          - bimbosim
+      - id: second person plural
+        values:
+          - bimbojat
+          - bimbojāt
+          - "bimbosiet, bimbosit"
+      - id: third person plural
+        values:
+          - bimbo
+          - bimboja
+          - bimbos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu bimbojis
+          - esmu bimbojusi
+          - biju bimbojis
+          - biju bimbojusi
+          - būšu bimbojis
+          - būšu bimbojusi
+      - id: second person singular
+        values:
+          - esi bimbojis
+          - esi bimbojusi
+          - biji bimbojis
+          - biji bimbojusi
+          - būsi bimbojis
+          - būsi bimbojusi
+      - id: third person singular
+        values:
+          - ir bimbojis
+          - ir bimbojusi
+          - bija bimbojis
+          - bija bimbojusi
+          - būs bimbojis
+          - būs bimbojusi
+      - id: first person plural
+        values:
+          - esam bimbojuši
+          - esam bimbojušas
+          - bijām bimbojuši
+          - bijām bimbojušas
+          - būsim bimbojuši
+          - būsim bimbojušas
+      - id: second person plural
+        values:
+          - esat bimbojuši
+          - esat bimbojušas
+          - bijāt bimbojuši
+          - bijāt bimbojušas
+          - "būsiet bimbojuši, būsit bimbojuši"
+          - "būsiet bimbojušas, būsit bimbojušas"
+      - id: third person plural
+        values:
+          - ir bimbojuši
+          - ir bimbojušas
+          - bija bimbojuši
+          - bija bimbojušas
+          - būs bimbojuši
+          - būs bimbojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - bimbo
+      - id: first person plural
+        values:
+          - "bimbosim, bimbojam"
+      - id: second person plural
+        values:
+          - bimbojiet
+      - id: third person, singular and plural
+        values:
+          - lai bimbo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - bimbojot
+          - bimbošot
+      - id: second person, singular and plural
+        values:
+          - bimbojot
+          - bimbošot
+      - id: third person, singular and plural
+        values:
+          - bimbojot
+          - bimbošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot bimbojis
+          - esot bimbojuši
+          - esot bimbojusi
+          - esot bimbojušas
+      - id: perfect future
+        values:
+          - būšot bimbojis
+          - būšot bimbojuši
+          - būšot bimbojusi
+          - būšot bimbojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bimbotu
+          - bimbotu
+          - bimbotu
+          - bimbotu
+      - id: past
+        values:
+          - būtu bimbojis
+          - būtu bimbojuši
+          - būtu bimbojusi
+          - būtu bimbojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jābimbo
+      - id: past
+        values:
+          - bija jābimbo
+      - id: future
+        values:
+          - būs jābimbo
+      - id: reported
+        values:
+          - esot jābimbo
+      - id: conditional
+        values:
+          - būtu jābimbo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bimbojošs
+          - bimbojoši
+          - bimbojoša
+          - bimbojošas
+      - id: partly declinable
+        values:
+          - bimbodams
+          - bimbodami
+          - bimbodama
+          - bimbodamas
+      - id: indeclinable -ot
+        values:
+          - bimbojot
+          - bimbojot
+          - bimbojot
+          - bimbojot
+      - id: indeclinable -am
+        values:
+          - bimbojam
+          - bimbojam
+          - bimbojam
+          - bimbojam
+      - id: past active
+        values:
+          - bimbojis
+          - bimbojuši
+          - bimbojusi
+          - bimbojušas
+      - id: present passive
+        values:
+          - bimbojams
+          - bimbojami
+          - bimbojama
+          - bimbojamas
+      - id: past passive
+        values:
+          - bimbots
+          - bimboti
+          - bimbota
+          - bimbotas

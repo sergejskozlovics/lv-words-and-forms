@@ -1,0 +1,244 @@
+entry: uzlēkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzlecu**"
+          - "**uzlēcu**"
+          - uzlēkšu
+      - id: second person singular
+        values:
+          - "**uzlec**"
+          - "**uzlēci**"
+          - uzlēksi
+      - id: third person singular
+        values:
+          - "**uzlec**"
+          - "**uzlēca**"
+          - uzlēks
+      - id: first person plural
+        values:
+          - "**uzlecam**"
+          - "**uzlēcām**"
+          - uzlēksim
+      - id: second person plural
+        values:
+          - "**uzlecat**"
+          - "**uzlēcāt**"
+          - "uzlēksiet, uzlēksit"
+      - id: third person plural
+        values:
+          - "**uzlec**"
+          - "**uzlēca**"
+          - uzlēks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzlēcis**"
+          - esmu uzlēkusi
+          - "biju **uzlēcis**"
+          - biju uzlēkusi
+          - "būšu **uzlēcis**"
+          - būšu uzlēkusi
+      - id: second person singular
+        values:
+          - "esi **uzlēcis**"
+          - esi uzlēkusi
+          - "biji **uzlēcis**"
+          - biji uzlēkusi
+          - "būsi **uzlēcis**"
+          - būsi uzlēkusi
+      - id: third person singular
+        values:
+          - "ir **uzlēcis**"
+          - ir uzlēkusi
+          - "bija **uzlēcis**"
+          - bija uzlēkusi
+          - "būs **uzlēcis**"
+          - būs uzlēkusi
+      - id: first person plural
+        values:
+          - esam uzlēkuši
+          - esam uzlēkušas
+          - bijām uzlēkuši
+          - bijām uzlēkušas
+          - būsim uzlēkuši
+          - būsim uzlēkušas
+      - id: second person plural
+        values:
+          - esat uzlēkuši
+          - esat uzlēkušas
+          - bijāt uzlēkuši
+          - bijāt uzlēkušas
+          - "būsiet uzlēkuši, būsit uzlēkuši"
+          - "būsiet uzlēkušas, būsit uzlēkušas"
+      - id: third person plural
+        values:
+          - ir uzlēkuši
+          - ir uzlēkušas
+          - bija uzlēkuši
+          - bija uzlēkušas
+          - būs uzlēkuši
+          - būs uzlēkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzlec**"
+      - id: first person plural
+        values:
+          - uzlēksim
+      - id: second person plural
+        values:
+          - "**uzleciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzlec**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzlecot**"
+          - uzlēkšot
+      - id: second person, singular and plural
+        values:
+          - "**uzlecot**"
+          - uzlēkšot
+      - id: third person, singular and plural
+        values:
+          - "**uzlecot**"
+          - uzlēkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzlēcis**"
+          - esot uzlēkuši
+          - esot uzlēkusi
+          - esot uzlēkušas
+      - id: perfect future
+        values:
+          - "būšot **uzlēcis**"
+          - būšot uzlēkuši
+          - būšot uzlēkusi
+          - būšot uzlēkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzlēktu
+          - uzlēktu
+          - uzlēktu
+          - uzlēktu
+      - id: past
+        values:
+          - "būtu **uzlēcis**"
+          - būtu uzlēkuši
+          - būtu uzlēkusi
+          - būtu uzlēkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzlec**"
+      - id: past
+        values:
+          - "bija **jāuzlec**"
+      - id: future
+        values:
+          - "būs **jāuzlec**"
+      - id: reported
+        values:
+          - "esot **jāuzlec**"
+      - id: conditional
+        values:
+          - "būtu **jāuzlec**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzlecošs**"
+          - "**uzlecoši**"
+          - "**uzlecoša**"
+          - "**uzlecošas**"
+      - id: partly declinable
+        values:
+          - uzlēkdams
+          - uzlēkdami
+          - uzlēkdama
+          - uzlēkdamas
+      - id: indeclinable -ot
+        values:
+          - "**uzlecot**"
+          - "**uzlecot**"
+          - "**uzlecot**"
+          - "**uzlecot**"
+      - id: indeclinable -am
+        values:
+          - "**uzlecam**"
+          - "**uzlecam**"
+          - "**uzlecam**"
+          - "**uzlecam**"
+      - id: past active
+        values:
+          - "**uzlēcis**"
+          - uzlēkuši
+          - uzlēkusi
+          - uzlēkušas
+      - id: present passive
+        values:
+          - "**uzlecams**"
+          - "**uzlecami**"
+          - "**uzlecama**"
+          - "**uzlecamas**"
+      - id: past passive
+        values:
+          - uzlēkts
+          - uzlēkti
+          - uzlēkta
+          - uzlēktas

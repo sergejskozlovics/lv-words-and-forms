@@ -1,0 +1,364 @@
+entry: sacerēt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - saceru
+          - sacerēju
+          - sacerēšu
+      - id: second person singular
+        values:
+          - saceri
+          - sacerēji
+          - sacerēsi
+      - id: third person singular
+        values:
+          - sacer
+          - sacerēja
+          - sacerēs
+      - id: first person plural
+        values:
+          - saceram
+          - sacerējām
+          - sacerēsim
+      - id: second person plural
+        values:
+          - sacerat
+          - sacerējāt
+          - "sacerēsiet, sacerēsit"
+      - id: third person plural
+        values:
+          - sacer
+          - sacerēja
+          - sacerēs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sacerēju
+          - sacerēju
+          - sacerēšu
+      - id: second person singular
+        values:
+          - sacerē
+          - sacerēji
+          - sacerēsi
+      - id: third person singular
+        values:
+          - sacerē
+          - sacerēja
+          - sacerēs
+      - id: first person plural
+        values:
+          - sacerējam
+          - sacerējām
+          - sacerēsim
+      - id: second person plural
+        values:
+          - sacerējat
+          - sacerējāt
+          - "sacerēsiet, sacerēsit"
+      - id: third person plural
+        values:
+          - sacerē
+          - sacerēja
+          - sacerēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sacerējis
+          - esmu sacerējusi
+          - biju sacerējis
+          - biju sacerējusi
+          - būšu sacerējis
+          - būšu sacerējusi
+      - id: second person singular
+        values:
+          - esi sacerējis
+          - esi sacerējusi
+          - biji sacerējis
+          - biji sacerējusi
+          - būsi sacerējis
+          - būsi sacerējusi
+      - id: third person singular
+        values:
+          - ir sacerējis
+          - ir sacerējusi
+          - bija sacerējis
+          - bija sacerējusi
+          - būs sacerējis
+          - būs sacerējusi
+      - id: first person plural
+        values:
+          - esam sacerējuši
+          - esam sacerējušas
+          - bijām sacerējuši
+          - bijām sacerējušas
+          - būsim sacerējuši
+          - būsim sacerējušas
+      - id: second person plural
+        values:
+          - esat sacerējuši
+          - esat sacerējušas
+          - bijāt sacerējuši
+          - bijāt sacerējušas
+          - "būsiet sacerējuši, būsit sacerējuši"
+          - "būsiet sacerējušas, būsit sacerējušas"
+      - id: third person plural
+        values:
+          - ir sacerējuši
+          - ir sacerējušas
+          - bija sacerējuši
+          - bija sacerējušas
+          - būs sacerējuši
+          - būs sacerējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - saceri
+          - sacerē
+      - id: first person plural
+        values:
+          - sacerēsim
+          - sacerēsim
+      - id: second person plural
+        values:
+          - saceriet
+          - sacerējiet
+      - id: third person, singular and plural
+        values:
+          - lai sacer
+          - lai sacerē
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sacerot
+          - sacerēšot
+      - id: second person, singular and plural
+        values:
+          - sacerot
+          - sacerēšot
+      - id: third person, singular and plural
+        values:
+          - sacerot
+          - sacerēšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sacerējot
+          - sacerēšot
+      - id: second person, singular and plural
+        values:
+          - sacerējot
+          - sacerēšot
+      - id: third person, singular and plural
+        values:
+          - sacerējot
+          - sacerēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sacerējis
+          - esot sacerējuši
+          - esot sacerējusi
+          - esot sacerējušas
+      - id: perfect future
+        values:
+          - būšot sacerējis
+          - būšot sacerējuši
+          - būšot sacerējusi
+          - būšot sacerējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sacerētu
+          - sacerētu
+          - sacerētu
+          - sacerētu
+      - id: past
+        values:
+          - būtu sacerējis
+          - būtu sacerējuši
+          - būtu sacerējusi
+          - būtu sacerējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāsacer
+          - jāsacerē
+      - id: past
+        values:
+          - bija jāsacer
+          - bija jāsacerē
+      - id: future
+        values:
+          - būs jāsacer
+          - būs jāsacerē
+      - id: reported
+        values:
+          - esot jāsacer
+          - esot jāsacerē
+      - id: conditional
+        values:
+          - būtu jāsacer
+          - būtu jāsacerē
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sacerošs
+          - saceroši
+          - saceroša
+          - sacerošas
+      - id: partly declinable
+        values:
+          - sacerēdams
+          - sacerēdami
+          - sacerēdama
+          - sacerēdamas
+      - id: indeclinable -ot
+        values:
+          - sacerot
+          - sacerot
+          - sacerot
+          - sacerot
+      - id: indeclinable -am
+        values:
+          - saceram
+          - saceram
+          - saceram
+          - saceram
+      - id: past active
+        values:
+          - sacerējis
+          - sacerējuši
+          - sacerējusi
+          - sacerējušas
+      - id: present passive
+        values:
+          - sacerams
+          - sacerami
+          - sacerama
+          - saceramas
+      - id: past passive
+        values:
+          - sacerēts
+          - sacerēti
+          - sacerēta
+          - sacerētas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sacerējošs
+          - sacerējoši
+          - sacerējoša
+          - sacerējošas
+      - id: partly declinable
+        values:
+          - sacerēdams
+          - sacerēdami
+          - sacerēdama
+          - sacerēdamas
+      - id: indeclinable -ot
+        values:
+          - sacerējot
+          - sacerējot
+          - sacerējot
+          - sacerējot
+      - id: indeclinable -am
+        values:
+          - sacerējam
+          - sacerējam
+          - sacerējam
+          - sacerējam
+      - id: past active
+        values:
+          - sacerējis
+          - sacerējuši
+          - sacerējusi
+          - sacerējušas
+      - id: present passive
+        values:
+          - sacerējams
+          - sacerējami
+          - sacerējama
+          - sacerējamas
+      - id: past passive
+        values:
+          - sacerēts
+          - sacerēti
+          - sacerēta
+          - sacerētas

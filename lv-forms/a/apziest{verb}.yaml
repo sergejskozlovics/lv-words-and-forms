@@ -1,0 +1,244 @@
+entry: apziest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apziežu**"
+          - "**apziedu**"
+          - "**apziedīšu**"
+      - id: second person singular
+        values:
+          - "**apzied**"
+          - "**apziedi**"
+          - "**apziedīsi**"
+      - id: third person singular
+        values:
+          - "**apziež**"
+          - "**apzieda**"
+          - "**apziedīs**"
+      - id: first person plural
+        values:
+          - "**apziežam**"
+          - "**apziedām**"
+          - "**apziedīsim**"
+      - id: second person plural
+        values:
+          - "**apziežat**"
+          - "**apziedāt**"
+          - "**apziedīsiet**, **apziedīsit**"
+      - id: third person plural
+        values:
+          - "**apziež**"
+          - "**apzieda**"
+          - "**apziedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apziedis**"
+          - "esmu **apziedusi**"
+          - "biju **apziedis**"
+          - "biju **apziedusi**"
+          - "būšu **apziedis**"
+          - "būšu **apziedusi**"
+      - id: second person singular
+        values:
+          - "esi **apziedis**"
+          - "esi **apziedusi**"
+          - "biji **apziedis**"
+          - "biji **apziedusi**"
+          - "būsi **apziedis**"
+          - "būsi **apziedusi**"
+      - id: third person singular
+        values:
+          - "ir **apziedis**"
+          - "ir **apziedusi**"
+          - "bija **apziedis**"
+          - "bija **apziedusi**"
+          - "būs **apziedis**"
+          - "būs **apziedusi**"
+      - id: first person plural
+        values:
+          - "esam **apzieduši**"
+          - "esam **apziedušas**"
+          - "bijām **apzieduši**"
+          - "bijām **apziedušas**"
+          - "būsim **apzieduši**"
+          - "būsim **apziedušas**"
+      - id: second person plural
+        values:
+          - "esat **apzieduši**"
+          - "esat **apziedušas**"
+          - "bijāt **apzieduši**"
+          - "bijāt **apziedušas**"
+          - "būsiet **apzieduši**, būsit **apzieduši**"
+          - "būsiet **apziedušas**, būsit **apziedušas**"
+      - id: third person plural
+        values:
+          - "ir **apzieduši**"
+          - "ir **apziedušas**"
+          - "bija **apzieduši**"
+          - "bija **apziedušas**"
+          - "būs **apzieduši**"
+          - "būs **apziedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apzied**"
+      - id: first person plural
+        values:
+          - "**apziedīsim**"
+      - id: second person plural
+        values:
+          - "**apziediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apziež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apziežot**"
+          - "**apziedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**apziežot**"
+          - "**apziedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**apziežot**"
+          - "**apziedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apziedis**"
+          - "esot **apzieduši**"
+          - "esot **apziedusi**"
+          - "esot **apziedušas**"
+      - id: perfect future
+        values:
+          - "būšot **apziedis**"
+          - "būšot **apzieduši**"
+          - "būšot **apziedusi**"
+          - "būšot **apziedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apziestu
+          - apziestu
+          - apziestu
+          - apziestu
+      - id: past
+        values:
+          - "būtu **apziedis**"
+          - "būtu **apzieduši**"
+          - "būtu **apziedusi**"
+          - "būtu **apziedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapziež**"
+      - id: past
+        values:
+          - "bija **jāapziež**"
+      - id: future
+        values:
+          - "būs **jāapziež**"
+      - id: reported
+        values:
+          - "esot **jāapziež**"
+      - id: conditional
+        values:
+          - "būtu **jāapziež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apziežošs**"
+          - "**apziežoši**"
+          - "**apziežoša**"
+          - "**apziežošas**"
+      - id: partly declinable
+        values:
+          - "**apziezdams**"
+          - "**apziezdami**"
+          - "**apziezdama**"
+          - "**apziezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**apziežot**"
+          - "**apziežot**"
+          - "**apziežot**"
+          - "**apziežot**"
+      - id: indeclinable -am
+        values:
+          - "**apziežam**"
+          - "**apziežam**"
+          - "**apziežam**"
+          - "**apziežam**"
+      - id: past active
+        values:
+          - "**apziedis**"
+          - "**apzieduši**"
+          - "**apziedusi**"
+          - "**apziedušas**"
+      - id: present passive
+        values:
+          - "**apziežams**"
+          - "**apziežami**"
+          - "**apziežama**"
+          - "**apziežamas**"
+      - id: past passive
+        values:
+          - apziests
+          - apziesti
+          - apziesta
+          - apziestas

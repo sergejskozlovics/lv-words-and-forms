@@ -1,0 +1,244 @@
+entry: iedzīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iedzenu**"
+          - "**iedzinu**"
+          - iedzīšu
+      - id: second person singular
+        values:
+          - "**iedzen**"
+          - "**iedzini**"
+          - iedzīsi
+      - id: third person singular
+        values:
+          - "**iedzen**"
+          - "**iedzina**"
+          - iedzīs
+      - id: first person plural
+        values:
+          - "**iedzenam**"
+          - "**iedzinām**"
+          - iedzīsim
+      - id: second person plural
+        values:
+          - "**iedzenat**"
+          - "**iedzināt**"
+          - "iedzīsiet, iedzīsit"
+      - id: third person plural
+        values:
+          - "**iedzen**"
+          - "**iedzina**"
+          - iedzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iedzinis**"
+          - "esmu **iedzinusi**"
+          - "biju **iedzinis**"
+          - "biju **iedzinusi**"
+          - "būšu **iedzinis**"
+          - "būšu **iedzinusi**"
+      - id: second person singular
+        values:
+          - "esi **iedzinis**"
+          - "esi **iedzinusi**"
+          - "biji **iedzinis**"
+          - "biji **iedzinusi**"
+          - "būsi **iedzinis**"
+          - "būsi **iedzinusi**"
+      - id: third person singular
+        values:
+          - "ir **iedzinis**"
+          - "ir **iedzinusi**"
+          - "bija **iedzinis**"
+          - "bija **iedzinusi**"
+          - "būs **iedzinis**"
+          - "būs **iedzinusi**"
+      - id: first person plural
+        values:
+          - "esam **iedzinuši**"
+          - "esam **iedzinušas**"
+          - "bijām **iedzinuši**"
+          - "bijām **iedzinušas**"
+          - "būsim **iedzinuši**"
+          - "būsim **iedzinušas**"
+      - id: second person plural
+        values:
+          - "esat **iedzinuši**"
+          - "esat **iedzinušas**"
+          - "bijāt **iedzinuši**"
+          - "bijāt **iedzinušas**"
+          - "būsiet **iedzinuši**, būsit **iedzinuši**"
+          - "būsiet **iedzinušas**, būsit **iedzinušas**"
+      - id: third person plural
+        values:
+          - "ir **iedzinuši**"
+          - "ir **iedzinušas**"
+          - "bija **iedzinuši**"
+          - "bija **iedzinušas**"
+          - "būs **iedzinuši**"
+          - "būs **iedzinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iedzen**"
+      - id: first person plural
+        values:
+          - iedzīsim
+      - id: second person plural
+        values:
+          - "**iedzeniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iedzen**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iedzenot**"
+          - iedzīšot
+      - id: second person, singular and plural
+        values:
+          - "**iedzenot**"
+          - iedzīšot
+      - id: third person, singular and plural
+        values:
+          - "**iedzenot**"
+          - iedzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iedzinis**"
+          - "esot **iedzinuši**"
+          - "esot **iedzinusi**"
+          - "esot **iedzinušas**"
+      - id: perfect future
+        values:
+          - "būšot **iedzinis**"
+          - "būšot **iedzinuši**"
+          - "būšot **iedzinusi**"
+          - "būšot **iedzinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iedzītu
+          - iedzītu
+          - iedzītu
+          - iedzītu
+      - id: past
+        values:
+          - "būtu **iedzinis**"
+          - "būtu **iedzinuši**"
+          - "būtu **iedzinusi**"
+          - "būtu **iedzinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiedzen**"
+      - id: past
+        values:
+          - "bija **jāiedzen**"
+      - id: future
+        values:
+          - "būs **jāiedzen**"
+      - id: reported
+        values:
+          - "esot **jāiedzen**"
+      - id: conditional
+        values:
+          - "būtu **jāiedzen**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iedzenošs**"
+          - "**iedzenoši**"
+          - "**iedzenoša**"
+          - "**iedzenošas**"
+      - id: partly declinable
+        values:
+          - iedzīdams
+          - iedzīdami
+          - iedzīdama
+          - iedzīdamas
+      - id: indeclinable -ot
+        values:
+          - "**iedzenot**"
+          - "**iedzenot**"
+          - "**iedzenot**"
+          - "**iedzenot**"
+      - id: indeclinable -am
+        values:
+          - "**iedzenam**"
+          - "**iedzenam**"
+          - "**iedzenam**"
+          - "**iedzenam**"
+      - id: past active
+        values:
+          - "**iedzinis**"
+          - "**iedzinuši**"
+          - "**iedzinusi**"
+          - "**iedzinušas**"
+      - id: present passive
+        values:
+          - "**iedzenams**"
+          - "**iedzenami**"
+          - "**iedzenama**"
+          - "**iedzenamas**"
+      - id: past passive
+        values:
+          - iedzīts
+          - iedzīti
+          - iedzīta
+          - iedzītas

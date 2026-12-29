@@ -1,0 +1,244 @@
+entry: apkopt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - apkopju
+          - apkopu
+          - apkopšu
+      - id: second person singular
+        values:
+          - apkop
+          - apkopi
+          - apkopsi
+      - id: third person singular
+        values:
+          - apkopj
+          - apkopa
+          - apkops
+      - id: first person plural
+        values:
+          - apkopjam
+          - apkopām
+          - apkopsim
+      - id: second person plural
+        values:
+          - apkopjat
+          - apkopāt
+          - "apkopsiet, apkopsit"
+      - id: third person plural
+        values:
+          - apkopj
+          - apkopa
+          - apkops
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu apkopis
+          - esmu apkopusi
+          - biju apkopis
+          - biju apkopusi
+          - būšu apkopis
+          - būšu apkopusi
+      - id: second person singular
+        values:
+          - esi apkopis
+          - esi apkopusi
+          - biji apkopis
+          - biji apkopusi
+          - būsi apkopis
+          - būsi apkopusi
+      - id: third person singular
+        values:
+          - ir apkopis
+          - ir apkopusi
+          - bija apkopis
+          - bija apkopusi
+          - būs apkopis
+          - būs apkopusi
+      - id: first person plural
+        values:
+          - esam apkopuši
+          - esam apkopušas
+          - bijām apkopuši
+          - bijām apkopušas
+          - būsim apkopuši
+          - būsim apkopušas
+      - id: second person plural
+        values:
+          - esat apkopuši
+          - esat apkopušas
+          - bijāt apkopuši
+          - bijāt apkopušas
+          - "būsiet apkopuši, būsit apkopuši"
+          - "būsiet apkopušas, būsit apkopušas"
+      - id: third person plural
+        values:
+          - ir apkopuši
+          - ir apkopušas
+          - bija apkopuši
+          - bija apkopušas
+          - būs apkopuši
+          - būs apkopušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - apkop
+      - id: first person plural
+        values:
+          - apkopsim
+      - id: second person plural
+        values:
+          - apkopiet
+      - id: third person, singular and plural
+        values:
+          - lai apkopj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - apkopjot
+          - apkopšot
+      - id: second person, singular and plural
+        values:
+          - apkopjot
+          - apkopšot
+      - id: third person, singular and plural
+        values:
+          - apkopjot
+          - apkopšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot apkopis
+          - esot apkopuši
+          - esot apkopusi
+          - esot apkopušas
+      - id: perfect future
+        values:
+          - būšot apkopis
+          - būšot apkopuši
+          - būšot apkopusi
+          - būšot apkopušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apkoptu
+          - apkoptu
+          - apkoptu
+          - apkoptu
+      - id: past
+        values:
+          - būtu apkopis
+          - būtu apkopuši
+          - būtu apkopusi
+          - būtu apkopušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāapkopj
+      - id: past
+        values:
+          - bija jāapkopj
+      - id: future
+        values:
+          - būs jāapkopj
+      - id: reported
+        values:
+          - esot jāapkopj
+      - id: conditional
+        values:
+          - būtu jāapkopj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - apkopjošs
+          - apkopjoši
+          - apkopjoša
+          - apkopjošas
+      - id: partly declinable
+        values:
+          - apkopdams
+          - apkopdami
+          - apkopdama
+          - apkopdamas
+      - id: indeclinable -ot
+        values:
+          - apkopjot
+          - apkopjot
+          - apkopjot
+          - apkopjot
+      - id: indeclinable -am
+        values:
+          - apkopjam
+          - apkopjam
+          - apkopjam
+          - apkopjam
+      - id: past active
+        values:
+          - apkopis
+          - apkopuši
+          - apkopusi
+          - apkopušas
+      - id: present passive
+        values:
+          - apkopjams
+          - apkopjami
+          - apkopjama
+          - apkopjamas
+      - id: past passive
+        values:
+          - apkopts
+          - apkopti
+          - apkopta
+          - apkoptas

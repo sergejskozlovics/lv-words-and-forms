@@ -1,0 +1,244 @@
+entry: dvest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**dvešu**"
+          - dvesu
+          - dvesīšu
+      - id: second person singular
+        values:
+          - dves
+          - dvesi
+          - dvesīsi
+      - id: third person singular
+        values:
+          - "**dveš**"
+          - dvesa
+          - dvesīs
+      - id: first person plural
+        values:
+          - "**dvešam**"
+          - dvesām
+          - dvesīsim
+      - id: second person plural
+        values:
+          - "**dvešat**"
+          - dvesāt
+          - "dvesīsiet, dvesīsit"
+      - id: third person plural
+        values:
+          - "**dveš**"
+          - dvesa
+          - dvesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu dvesis
+          - esmu dvesusi
+          - biju dvesis
+          - biju dvesusi
+          - būšu dvesis
+          - būšu dvesusi
+      - id: second person singular
+        values:
+          - esi dvesis
+          - esi dvesusi
+          - biji dvesis
+          - biji dvesusi
+          - būsi dvesis
+          - būsi dvesusi
+      - id: third person singular
+        values:
+          - ir dvesis
+          - ir dvesusi
+          - bija dvesis
+          - bija dvesusi
+          - būs dvesis
+          - būs dvesusi
+      - id: first person plural
+        values:
+          - esam dvesuši
+          - esam dvesušas
+          - bijām dvesuši
+          - bijām dvesušas
+          - būsim dvesuši
+          - būsim dvesušas
+      - id: second person plural
+        values:
+          - esat dvesuši
+          - esat dvesušas
+          - bijāt dvesuši
+          - bijāt dvesušas
+          - "būsiet dvesuši, būsit dvesuši"
+          - "būsiet dvesušas, būsit dvesušas"
+      - id: third person plural
+        values:
+          - ir dvesuši
+          - ir dvesušas
+          - bija dvesuši
+          - bija dvesušas
+          - būs dvesuši
+          - būs dvesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - dves
+      - id: first person plural
+        values:
+          - dvesīsim
+      - id: second person plural
+        values:
+          - dvesiet
+      - id: third person, singular and plural
+        values:
+          - "lai **dveš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**dvešot**"
+          - dvesīšot
+      - id: second person, singular and plural
+        values:
+          - "**dvešot**"
+          - dvesīšot
+      - id: third person, singular and plural
+        values:
+          - "**dvešot**"
+          - dvesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot dvesis
+          - esot dvesuši
+          - esot dvesusi
+          - esot dvesušas
+      - id: perfect future
+        values:
+          - būšot dvesis
+          - būšot dvesuši
+          - būšot dvesusi
+          - būšot dvesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dvestu
+          - dvestu
+          - dvestu
+          - dvestu
+      - id: past
+        values:
+          - būtu dvesis
+          - būtu dvesuši
+          - būtu dvesusi
+          - būtu dvesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jādveš**"
+      - id: past
+        values:
+          - "bija **jādveš**"
+      - id: future
+        values:
+          - "būs **jādveš**"
+      - id: reported
+        values:
+          - "esot **jādveš**"
+      - id: conditional
+        values:
+          - "būtu **jādveš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**dvešošs**"
+          - "**dvešoši**"
+          - "**dvešoša**"
+          - "**dvešošas**"
+      - id: partly declinable
+        values:
+          - dvesdams
+          - dvesdami
+          - dvesdama
+          - dvesdamas
+      - id: indeclinable -ot
+        values:
+          - "**dvešot**"
+          - "**dvešot**"
+          - "**dvešot**"
+          - "**dvešot**"
+      - id: indeclinable -am
+        values:
+          - "**dvešam**"
+          - "**dvešam**"
+          - "**dvešam**"
+          - "**dvešam**"
+      - id: past active
+        values:
+          - dvesis
+          - dvesuši
+          - dvesusi
+          - dvesušas
+      - id: present passive
+        values:
+          - "**dvešams**"
+          - "**dvešami**"
+          - "**dvešama**"
+          - "**dvešamas**"
+      - id: past passive
+        values:
+          - dvests
+          - dvesti
+          - dvesta
+          - dvestas

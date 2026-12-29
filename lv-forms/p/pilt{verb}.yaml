@@ -1,0 +1,244 @@
+entry: pilt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pilstu
+          - pilu
+          - pilšu
+      - id: second person singular
+        values:
+          - pilsti
+          - pili
+          - pilsi
+      - id: third person singular
+        values:
+          - pilst
+          - pila
+          - pils
+      - id: first person plural
+        values:
+          - pilstam
+          - pilām
+          - pilsim
+      - id: second person plural
+        values:
+          - pilstat
+          - pilāt
+          - "pilsiet, pilsit"
+      - id: third person plural
+        values:
+          - pilst
+          - pila
+          - pils
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pilis
+          - esmu pilusi
+          - biju pilis
+          - biju pilusi
+          - būšu pilis
+          - būšu pilusi
+      - id: second person singular
+        values:
+          - esi pilis
+          - esi pilusi
+          - biji pilis
+          - biji pilusi
+          - būsi pilis
+          - būsi pilusi
+      - id: third person singular
+        values:
+          - ir pilis
+          - ir pilusi
+          - bija pilis
+          - bija pilusi
+          - būs pilis
+          - būs pilusi
+      - id: first person plural
+        values:
+          - esam piluši
+          - esam pilušas
+          - bijām piluši
+          - bijām pilušas
+          - būsim piluši
+          - būsim pilušas
+      - id: second person plural
+        values:
+          - esat piluši
+          - esat pilušas
+          - bijāt piluši
+          - bijāt pilušas
+          - "būsiet piluši, būsit piluši"
+          - "būsiet pilušas, būsit pilušas"
+      - id: third person plural
+        values:
+          - ir piluši
+          - ir pilušas
+          - bija piluši
+          - bija pilušas
+          - būs piluši
+          - būs pilušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pilsti
+      - id: first person plural
+        values:
+          - "pilsim, pilstam"
+      - id: second person plural
+        values:
+          - pilstiet
+      - id: third person, singular and plural
+        values:
+          - lai pilst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pilstot
+          - pilšot
+      - id: second person, singular and plural
+        values:
+          - pilstot
+          - pilšot
+      - id: third person, singular and plural
+        values:
+          - pilstot
+          - pilšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pilis
+          - esot piluši
+          - esot pilusi
+          - esot pilušas
+      - id: perfect future
+        values:
+          - būšot pilis
+          - būšot piluši
+          - būšot pilusi
+          - būšot pilušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piltu
+          - piltu
+          - piltu
+          - piltu
+      - id: past
+        values:
+          - būtu pilis
+          - būtu piluši
+          - būtu pilusi
+          - būtu pilušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpilst
+      - id: past
+        values:
+          - bija jāpilst
+      - id: future
+        values:
+          - būs jāpilst
+      - id: reported
+        values:
+          - esot jāpilst
+      - id: conditional
+        values:
+          - būtu jāpilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pilstošs
+          - pilstoši
+          - pilstoša
+          - pilstošas
+      - id: partly declinable
+        values:
+          - pildams
+          - pildami
+          - pildama
+          - pildamas
+      - id: indeclinable -ot
+        values:
+          - pilstot
+          - pilstot
+          - pilstot
+          - pilstot
+      - id: indeclinable -am
+        values:
+          - pilstam
+          - pilstam
+          - pilstam
+          - pilstam
+      - id: past active
+        values:
+          - pilis
+          - piluši
+          - pilusi
+          - pilušas
+      - id: present passive
+        values:
+          - pilstams
+          - pilstami
+          - pilstama
+          - pilstamas
+      - id: past passive
+        values:
+          - pilts
+          - pilti
+          - pilta
+          - piltas

@@ -1,0 +1,244 @@
+entry: pastumt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pastumju
+          - "**pastūmu**"
+          - pastumšu
+      - id: second person singular
+        values:
+          - pastum
+          - "**pastūmi**"
+          - pastumsi
+      - id: third person singular
+        values:
+          - pastumj
+          - "**pastūma**"
+          - pastums
+      - id: first person plural
+        values:
+          - pastumjam
+          - "**pastūmām**"
+          - pastumsim
+      - id: second person plural
+        values:
+          - pastumjat
+          - "**pastūmāt**"
+          - "pastumsiet, pastumsit"
+      - id: third person plural
+        values:
+          - pastumj
+          - "**pastūma**"
+          - pastums
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pastūmis**"
+          - "esmu **pastūmusi**"
+          - "biju **pastūmis**"
+          - "biju **pastūmusi**"
+          - "būšu **pastūmis**"
+          - "būšu **pastūmusi**"
+      - id: second person singular
+        values:
+          - "esi **pastūmis**"
+          - "esi **pastūmusi**"
+          - "biji **pastūmis**"
+          - "biji **pastūmusi**"
+          - "būsi **pastūmis**"
+          - "būsi **pastūmusi**"
+      - id: third person singular
+        values:
+          - "ir **pastūmis**"
+          - "ir **pastūmusi**"
+          - "bija **pastūmis**"
+          - "bija **pastūmusi**"
+          - "būs **pastūmis**"
+          - "būs **pastūmusi**"
+      - id: first person plural
+        values:
+          - "esam **pastūmuši**"
+          - "esam **pastūmušas**"
+          - "bijām **pastūmuši**"
+          - "bijām **pastūmušas**"
+          - "būsim **pastūmuši**"
+          - "būsim **pastūmušas**"
+      - id: second person plural
+        values:
+          - "esat **pastūmuši**"
+          - "esat **pastūmušas**"
+          - "bijāt **pastūmuši**"
+          - "bijāt **pastūmušas**"
+          - "būsiet **pastūmuši**, būsit **pastūmuši**"
+          - "būsiet **pastūmušas**, būsit **pastūmušas**"
+      - id: third person plural
+        values:
+          - "ir **pastūmuši**"
+          - "ir **pastūmušas**"
+          - "bija **pastūmuši**"
+          - "bija **pastūmušas**"
+          - "būs **pastūmuši**"
+          - "būs **pastūmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pastum
+      - id: first person plural
+        values:
+          - "pastumsim, pastumjam"
+      - id: second person plural
+        values:
+          - pastumiet
+      - id: third person, singular and plural
+        values:
+          - lai pastumj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pastumjot
+          - pastumšot
+      - id: second person, singular and plural
+        values:
+          - pastumjot
+          - pastumšot
+      - id: third person, singular and plural
+        values:
+          - pastumjot
+          - pastumšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pastūmis**"
+          - "esot **pastūmuši**"
+          - "esot **pastūmusi**"
+          - "esot **pastūmušas**"
+      - id: perfect future
+        values:
+          - "būšot **pastūmis**"
+          - "būšot **pastūmuši**"
+          - "būšot **pastūmusi**"
+          - "būšot **pastūmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pastumtu
+          - pastumtu
+          - pastumtu
+          - pastumtu
+      - id: past
+        values:
+          - "būtu **pastūmis**"
+          - "būtu **pastūmuši**"
+          - "būtu **pastūmusi**"
+          - "būtu **pastūmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpastumj
+      - id: past
+        values:
+          - bija jāpastumj
+      - id: future
+        values:
+          - būs jāpastumj
+      - id: reported
+        values:
+          - esot jāpastumj
+      - id: conditional
+        values:
+          - būtu jāpastumj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pastumjošs
+          - pastumjoši
+          - pastumjoša
+          - pastumjošas
+      - id: partly declinable
+        values:
+          - pastumdams
+          - pastumdami
+          - pastumdama
+          - pastumdamas
+      - id: indeclinable -ot
+        values:
+          - pastumjot
+          - pastumjot
+          - pastumjot
+          - pastumjot
+      - id: indeclinable -am
+        values:
+          - pastumjam
+          - pastumjam
+          - pastumjam
+          - pastumjam
+      - id: past active
+        values:
+          - "**pastūmis**"
+          - "**pastūmuši**"
+          - "**pastūmusi**"
+          - "**pastūmušas**"
+      - id: present passive
+        values:
+          - pastumjams
+          - pastumjami
+          - pastumjama
+          - pastumjamas
+      - id: past passive
+        values:
+          - pastumts
+          - pastumti
+          - pastumta
+          - pastumtas

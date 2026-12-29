@@ -1,0 +1,244 @@
+entry: spraust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**spraužu**"
+          - "**spraudu**"
+          - "**spraudīšu**"
+      - id: second person singular
+        values:
+          - "**spraud**"
+          - "**spraudi**"
+          - "**spraudīsi**"
+      - id: third person singular
+        values:
+          - "**sprauž**"
+          - "**sprauda**"
+          - "**spraudīs**"
+      - id: first person plural
+        values:
+          - "**spraužam**"
+          - "**spraudām**"
+          - "**spraudīsim**"
+      - id: second person plural
+        values:
+          - "**spraužat**"
+          - "**spraudāt**"
+          - "**spraudīsiet**, **spraudīsit**"
+      - id: third person plural
+        values:
+          - "**sprauž**"
+          - "**sprauda**"
+          - "**spraudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **spraudis**"
+          - "esmu **spraudusi**"
+          - "biju **spraudis**"
+          - "biju **spraudusi**"
+          - "būšu **spraudis**"
+          - "būšu **spraudusi**"
+      - id: second person singular
+        values:
+          - "esi **spraudis**"
+          - "esi **spraudusi**"
+          - "biji **spraudis**"
+          - "biji **spraudusi**"
+          - "būsi **spraudis**"
+          - "būsi **spraudusi**"
+      - id: third person singular
+        values:
+          - "ir **spraudis**"
+          - "ir **spraudusi**"
+          - "bija **spraudis**"
+          - "bija **spraudusi**"
+          - "būs **spraudis**"
+          - "būs **spraudusi**"
+      - id: first person plural
+        values:
+          - "esam **sprauduši**"
+          - "esam **spraudušas**"
+          - "bijām **sprauduši**"
+          - "bijām **spraudušas**"
+          - "būsim **sprauduši**"
+          - "būsim **spraudušas**"
+      - id: second person plural
+        values:
+          - "esat **sprauduši**"
+          - "esat **spraudušas**"
+          - "bijāt **sprauduši**"
+          - "bijāt **spraudušas**"
+          - "būsiet **sprauduši**, būsit **sprauduši**"
+          - "būsiet **spraudušas**, būsit **spraudušas**"
+      - id: third person plural
+        values:
+          - "ir **sprauduši**"
+          - "ir **spraudušas**"
+          - "bija **sprauduši**"
+          - "bija **spraudušas**"
+          - "būs **sprauduši**"
+          - "būs **spraudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**spraud**"
+      - id: first person plural
+        values:
+          - "**spraudīsim**"
+      - id: second person plural
+        values:
+          - "**spraudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sprauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**spraužot**"
+          - "**spraudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**spraužot**"
+          - "**spraudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**spraužot**"
+          - "**spraudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **spraudis**"
+          - "esot **sprauduši**"
+          - "esot **spraudusi**"
+          - "esot **spraudušas**"
+      - id: perfect future
+        values:
+          - "būšot **spraudis**"
+          - "būšot **sprauduši**"
+          - "būšot **spraudusi**"
+          - "būšot **spraudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spraustu
+          - spraustu
+          - spraustu
+          - spraustu
+      - id: past
+        values:
+          - "būtu **spraudis**"
+          - "būtu **sprauduši**"
+          - "būtu **spraudusi**"
+          - "būtu **spraudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsprauž**"
+      - id: past
+        values:
+          - "bija **jāsprauž**"
+      - id: future
+        values:
+          - "būs **jāsprauž**"
+      - id: reported
+        values:
+          - "esot **jāsprauž**"
+      - id: conditional
+        values:
+          - "būtu **jāsprauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**spraužošs**"
+          - "**spraužoši**"
+          - "**spraužoša**"
+          - "**spraužošas**"
+      - id: partly declinable
+        values:
+          - "**sprauzdams**"
+          - "**sprauzdami**"
+          - "**sprauzdama**"
+          - "**sprauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**spraužot**"
+          - "**spraužot**"
+          - "**spraužot**"
+          - "**spraužot**"
+      - id: indeclinable -am
+        values:
+          - "**spraužam**"
+          - "**spraužam**"
+          - "**spraužam**"
+          - "**spraužam**"
+      - id: past active
+        values:
+          - "**spraudis**"
+          - "**sprauduši**"
+          - "**spraudusi**"
+          - "**spraudušas**"
+      - id: present passive
+        values:
+          - "**spraužams**"
+          - "**spraužami**"
+          - "**spraužama**"
+          - "**spraužamas**"
+      - id: past passive
+        values:
+          - sprausts
+          - sprausti
+          - sprausta
+          - spraustas

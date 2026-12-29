@@ -1,0 +1,244 @@
+entry: nocelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noceļu**"
+          - "**nocēlu**"
+          - nocelšu
+      - id: second person singular
+        values:
+          - nocel
+          - "**nocēli**"
+          - nocelsi
+      - id: third person singular
+        values:
+          - "**noceļ**"
+          - "**nocēla**"
+          - nocels
+      - id: first person plural
+        values:
+          - "**noceļam**"
+          - "**nocēlām**"
+          - nocelsim
+      - id: second person plural
+        values:
+          - "**noceļat**"
+          - "**nocēlāt**"
+          - "nocelsiet, nocelsit"
+      - id: third person plural
+        values:
+          - "**noceļ**"
+          - "**nocēla**"
+          - nocels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nocēlis**"
+          - "esmu **nocēlusi**"
+          - "biju **nocēlis**"
+          - "biju **nocēlusi**"
+          - "būšu **nocēlis**"
+          - "būšu **nocēlusi**"
+      - id: second person singular
+        values:
+          - "esi **nocēlis**"
+          - "esi **nocēlusi**"
+          - "biji **nocēlis**"
+          - "biji **nocēlusi**"
+          - "būsi **nocēlis**"
+          - "būsi **nocēlusi**"
+      - id: third person singular
+        values:
+          - "ir **nocēlis**"
+          - "ir **nocēlusi**"
+          - "bija **nocēlis**"
+          - "bija **nocēlusi**"
+          - "būs **nocēlis**"
+          - "būs **nocēlusi**"
+      - id: first person plural
+        values:
+          - "esam **nocēluši**"
+          - "esam **nocēlušas**"
+          - "bijām **nocēluši**"
+          - "bijām **nocēlušas**"
+          - "būsim **nocēluši**"
+          - "būsim **nocēlušas**"
+      - id: second person plural
+        values:
+          - "esat **nocēluši**"
+          - "esat **nocēlušas**"
+          - "bijāt **nocēluši**"
+          - "bijāt **nocēlušas**"
+          - "būsiet **nocēluši**, būsit **nocēluši**"
+          - "būsiet **nocēlušas**, būsit **nocēlušas**"
+      - id: third person plural
+        values:
+          - "ir **nocēluši**"
+          - "ir **nocēlušas**"
+          - "bija **nocēluši**"
+          - "bija **nocēlušas**"
+          - "būs **nocēluši**"
+          - "būs **nocēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nocel
+      - id: first person plural
+        values:
+          - nocelsim
+      - id: second person plural
+        values:
+          - noceliet
+      - id: third person, singular and plural
+        values:
+          - "lai **noceļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noceļot**"
+          - nocelšot
+      - id: second person, singular and plural
+        values:
+          - "**noceļot**"
+          - nocelšot
+      - id: third person, singular and plural
+        values:
+          - "**noceļot**"
+          - nocelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nocēlis**"
+          - "esot **nocēluši**"
+          - "esot **nocēlusi**"
+          - "esot **nocēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **nocēlis**"
+          - "būšot **nocēluši**"
+          - "būšot **nocēlusi**"
+          - "būšot **nocēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noceltu
+          - noceltu
+          - noceltu
+          - noceltu
+      - id: past
+        values:
+          - "būtu **nocēlis**"
+          - "būtu **nocēluši**"
+          - "būtu **nocēlusi**"
+          - "būtu **nocēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoceļ**"
+      - id: past
+        values:
+          - "bija **jānoceļ**"
+      - id: future
+        values:
+          - "būs **jānoceļ**"
+      - id: reported
+        values:
+          - "esot **jānoceļ**"
+      - id: conditional
+        values:
+          - "būtu **jānoceļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noceļošs**"
+          - "**noceļoši**"
+          - "**noceļoša**"
+          - "**noceļošas**"
+      - id: partly declinable
+        values:
+          - noceldams
+          - noceldami
+          - noceldama
+          - noceldamas
+      - id: indeclinable -ot
+        values:
+          - "**noceļot**"
+          - "**noceļot**"
+          - "**noceļot**"
+          - "**noceļot**"
+      - id: indeclinable -am
+        values:
+          - "**noceļam**"
+          - "**noceļam**"
+          - "**noceļam**"
+          - "**noceļam**"
+      - id: past active
+        values:
+          - "**nocēlis**"
+          - "**nocēluši**"
+          - "**nocēlusi**"
+          - "**nocēlušas**"
+      - id: present passive
+        values:
+          - "**noceļams**"
+          - "**noceļami**"
+          - "**noceļama**"
+          - "**noceļamas**"
+      - id: past passive
+        values:
+          - nocelts
+          - nocelti
+          - nocelta
+          - noceltas

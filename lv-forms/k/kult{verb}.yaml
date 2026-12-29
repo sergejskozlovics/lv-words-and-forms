@@ -1,0 +1,244 @@
+entry: kult
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kuļu**"
+          - "**kūlu**"
+          - kulšu
+      - id: second person singular
+        values:
+          - kul
+          - "**kūli**"
+          - kulsi
+      - id: third person singular
+        values:
+          - "**kuļ**"
+          - "**kūla**"
+          - kuls
+      - id: first person plural
+        values:
+          - "**kuļam**"
+          - "**kūlām**"
+          - kulsim
+      - id: second person plural
+        values:
+          - "**kuļat**"
+          - "**kūlāt**"
+          - "kulsiet, kulsit"
+      - id: third person plural
+        values:
+          - "**kuļ**"
+          - "**kūla**"
+          - kuls
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **kūlis**"
+          - "esmu **kūlusi**"
+          - "biju **kūlis**"
+          - "biju **kūlusi**"
+          - "būšu **kūlis**"
+          - "būšu **kūlusi**"
+      - id: second person singular
+        values:
+          - "esi **kūlis**"
+          - "esi **kūlusi**"
+          - "biji **kūlis**"
+          - "biji **kūlusi**"
+          - "būsi **kūlis**"
+          - "būsi **kūlusi**"
+      - id: third person singular
+        values:
+          - "ir **kūlis**"
+          - "ir **kūlusi**"
+          - "bija **kūlis**"
+          - "bija **kūlusi**"
+          - "būs **kūlis**"
+          - "būs **kūlusi**"
+      - id: first person plural
+        values:
+          - "esam **kūluši**"
+          - "esam **kūlušas**"
+          - "bijām **kūluši**"
+          - "bijām **kūlušas**"
+          - "būsim **kūluši**"
+          - "būsim **kūlušas**"
+      - id: second person plural
+        values:
+          - "esat **kūluši**"
+          - "esat **kūlušas**"
+          - "bijāt **kūluši**"
+          - "bijāt **kūlušas**"
+          - "būsiet **kūluši**, būsit **kūluši**"
+          - "būsiet **kūlušas**, būsit **kūlušas**"
+      - id: third person plural
+        values:
+          - "ir **kūluši**"
+          - "ir **kūlušas**"
+          - "bija **kūluši**"
+          - "bija **kūlušas**"
+          - "būs **kūluši**"
+          - "būs **kūlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kul
+      - id: first person plural
+        values:
+          - kulsim
+      - id: second person plural
+        values:
+          - kuliet
+      - id: third person, singular and plural
+        values:
+          - "lai **kuļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kuļot**"
+          - kulšot
+      - id: second person, singular and plural
+        values:
+          - "**kuļot**"
+          - kulšot
+      - id: third person, singular and plural
+        values:
+          - "**kuļot**"
+          - kulšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **kūlis**"
+          - "esot **kūluši**"
+          - "esot **kūlusi**"
+          - "esot **kūlušas**"
+      - id: perfect future
+        values:
+          - "būšot **kūlis**"
+          - "būšot **kūluši**"
+          - "būšot **kūlusi**"
+          - "būšot **kūlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kultu
+          - kultu
+          - kultu
+          - kultu
+      - id: past
+        values:
+          - "būtu **kūlis**"
+          - "būtu **kūluši**"
+          - "būtu **kūlusi**"
+          - "būtu **kūlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākuļ**"
+      - id: past
+        values:
+          - "bija **jākuļ**"
+      - id: future
+        values:
+          - "būs **jākuļ**"
+      - id: reported
+        values:
+          - "esot **jākuļ**"
+      - id: conditional
+        values:
+          - "būtu **jākuļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kuļošs**"
+          - "**kuļoši**"
+          - "**kuļoša**"
+          - "**kuļošas**"
+      - id: partly declinable
+        values:
+          - kuldams
+          - kuldami
+          - kuldama
+          - kuldamas
+      - id: indeclinable -ot
+        values:
+          - "**kuļot**"
+          - "**kuļot**"
+          - "**kuļot**"
+          - "**kuļot**"
+      - id: indeclinable -am
+        values:
+          - "**kuļam**"
+          - "**kuļam**"
+          - "**kuļam**"
+          - "**kuļam**"
+      - id: past active
+        values:
+          - "**kūlis**"
+          - "**kūluši**"
+          - "**kūlusi**"
+          - "**kūlušas**"
+      - id: present passive
+        values:
+          - "**kuļams**"
+          - "**kuļami**"
+          - "**kuļama**"
+          - "**kuļamas**"
+      - id: past passive
+        values:
+          - kults
+          - kulti
+          - kulta
+          - kultas

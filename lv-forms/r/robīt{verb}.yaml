@@ -1,0 +1,364 @@
+entry: robīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - robu
+          - robīju
+          - robīšu
+      - id: second person singular
+        values:
+          - robi
+          - robīji
+          - robīsi
+      - id: third person singular
+        values:
+          - roba
+          - robīja
+          - robīs
+      - id: first person plural
+        values:
+          - robām
+          - robījām
+          - robīsim
+      - id: second person plural
+        values:
+          - robāt
+          - robījāt
+          - "robīsiet, robīsit"
+      - id: third person plural
+        values:
+          - roba
+          - robīja
+          - robīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - robīju
+          - robīju
+          - robīšu
+      - id: second person singular
+        values:
+          - robī
+          - robīji
+          - robīsi
+      - id: third person singular
+        values:
+          - robī
+          - robīja
+          - robīs
+      - id: first person plural
+        values:
+          - robījam
+          - robījām
+          - robīsim
+      - id: second person plural
+        values:
+          - robījat
+          - robījāt
+          - "robīsiet, robīsit"
+      - id: third person plural
+        values:
+          - robī
+          - robīja
+          - robīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu robījis
+          - esmu robījusi
+          - biju robījis
+          - biju robījusi
+          - būšu robījis
+          - būšu robījusi
+      - id: second person singular
+        values:
+          - esi robījis
+          - esi robījusi
+          - biji robījis
+          - biji robījusi
+          - būsi robījis
+          - būsi robījusi
+      - id: third person singular
+        values:
+          - ir robījis
+          - ir robījusi
+          - bija robījis
+          - bija robījusi
+          - būs robījis
+          - būs robījusi
+      - id: first person plural
+        values:
+          - esam robījuši
+          - esam robījušas
+          - bijām robījuši
+          - bijām robījušas
+          - būsim robījuši
+          - būsim robījušas
+      - id: second person plural
+        values:
+          - esat robījuši
+          - esat robījušas
+          - bijāt robījuši
+          - bijāt robījušas
+          - "būsiet robījuši, būsit robījuši"
+          - "būsiet robījušas, būsit robījušas"
+      - id: third person plural
+        values:
+          - ir robījuši
+          - ir robījušas
+          - bija robījuši
+          - bija robījušas
+          - būs robījuši
+          - būs robījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - robi
+          - robī
+      - id: first person plural
+        values:
+          - "robīsim, robām"
+          - "robīsim, robījam"
+      - id: second person plural
+        values:
+          - robiet
+          - robījiet
+      - id: third person, singular and plural
+        values:
+          - lai roba
+          - lai robī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - robot
+          - robīšot
+      - id: second person, singular and plural
+        values:
+          - robot
+          - robīšot
+      - id: third person, singular and plural
+        values:
+          - robot
+          - robīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - robījot
+          - robīšot
+      - id: second person, singular and plural
+        values:
+          - robījot
+          - robīšot
+      - id: third person, singular and plural
+        values:
+          - robījot
+          - robīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot robījis
+          - esot robījuši
+          - esot robījusi
+          - esot robījušas
+      - id: perfect future
+        values:
+          - būšot robījis
+          - būšot robījuši
+          - būšot robījusi
+          - būšot robījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - robītu
+          - robītu
+          - robītu
+          - robītu
+      - id: past
+        values:
+          - būtu robījis
+          - būtu robījuši
+          - būtu robījusi
+          - būtu robījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāroba
+          - jārobī
+      - id: past
+        values:
+          - bija jāroba
+          - bija jārobī
+      - id: future
+        values:
+          - būs jāroba
+          - būs jārobī
+      - id: reported
+        values:
+          - esot jāroba
+          - esot jārobī
+      - id: conditional
+        values:
+          - būtu jāroba
+          - būtu jārobī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - robošs
+          - roboši
+          - roboša
+          - robošas
+      - id: partly declinable
+        values:
+          - robīdams
+          - robīdami
+          - robīdama
+          - robīdamas
+      - id: indeclinable -ot
+        values:
+          - robot
+          - robot
+          - robot
+          - robot
+      - id: indeclinable -am
+        values:
+          - robām
+          - robām
+          - robām
+          - robām
+      - id: past active
+        values:
+          - robījis
+          - robījuši
+          - robījusi
+          - robījušas
+      - id: present passive
+        values:
+          - robāms
+          - robāmi
+          - robāma
+          - robāmas
+      - id: past passive
+        values:
+          - robīts
+          - robīti
+          - robīta
+          - robītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - robījošs
+          - robījoši
+          - robījoša
+          - robījošas
+      - id: partly declinable
+        values:
+          - robīdams
+          - robīdami
+          - robīdama
+          - robīdamas
+      - id: indeclinable -ot
+        values:
+          - robījot
+          - robījot
+          - robījot
+          - robījot
+      - id: indeclinable -am
+        values:
+          - robījam
+          - robījam
+          - robījam
+          - robījam
+      - id: past active
+        values:
+          - robījis
+          - robījuši
+          - robījusi
+          - robījušas
+      - id: present passive
+        values:
+          - robījams
+          - robījami
+          - robījama
+          - robījamas
+      - id: past passive
+        values:
+          - robīts
+          - robīti
+          - robīta
+          - robītas

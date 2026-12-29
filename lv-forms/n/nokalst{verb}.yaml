@@ -1,0 +1,244 @@
+entry: nokalst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nokalstu
+          - "**nokaltu**"
+          - "**nokaltīšu**"
+      - id: second person singular
+        values:
+          - nokalsti
+          - "**nokalti**"
+          - "**nokaltīsi**"
+      - id: third person singular
+        values:
+          - nokalst
+          - "**nokalta**"
+          - "**nokaltīs**"
+      - id: first person plural
+        values:
+          - nokalstam
+          - "**nokaltām**"
+          - "**nokaltīsim**"
+      - id: second person plural
+        values:
+          - nokalstat
+          - "**nokaltāt**"
+          - "**nokaltīsiet**, **nokaltīsit**"
+      - id: third person plural
+        values:
+          - nokalst
+          - "**nokalta**"
+          - "**nokaltīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nokaltis**"
+          - "esmu **nokaltusi**"
+          - "biju **nokaltis**"
+          - "biju **nokaltusi**"
+          - "būšu **nokaltis**"
+          - "būšu **nokaltusi**"
+      - id: second person singular
+        values:
+          - "esi **nokaltis**"
+          - "esi **nokaltusi**"
+          - "biji **nokaltis**"
+          - "biji **nokaltusi**"
+          - "būsi **nokaltis**"
+          - "būsi **nokaltusi**"
+      - id: third person singular
+        values:
+          - "ir **nokaltis**"
+          - "ir **nokaltusi**"
+          - "bija **nokaltis**"
+          - "bija **nokaltusi**"
+          - "būs **nokaltis**"
+          - "būs **nokaltusi**"
+      - id: first person plural
+        values:
+          - "esam **nokaltuši**"
+          - "esam **nokaltušas**"
+          - "bijām **nokaltuši**"
+          - "bijām **nokaltušas**"
+          - "būsim **nokaltuši**"
+          - "būsim **nokaltušas**"
+      - id: second person plural
+        values:
+          - "esat **nokaltuši**"
+          - "esat **nokaltušas**"
+          - "bijāt **nokaltuši**"
+          - "bijāt **nokaltušas**"
+          - "būsiet **nokaltuši**, būsit **nokaltuši**"
+          - "būsiet **nokaltušas**, būsit **nokaltušas**"
+      - id: third person plural
+        values:
+          - "ir **nokaltuši**"
+          - "ir **nokaltušas**"
+          - "bija **nokaltuši**"
+          - "bija **nokaltušas**"
+          - "būs **nokaltuši**"
+          - "būs **nokaltušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nokalsti
+      - id: first person plural
+        values:
+          - "**nokaltīsim**, nokalstam"
+      - id: second person plural
+        values:
+          - nokalstiet
+      - id: third person, singular and plural
+        values:
+          - lai nokalst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nokalstot
+          - "**nokaltīšot**"
+      - id: second person, singular and plural
+        values:
+          - nokalstot
+          - "**nokaltīšot**"
+      - id: third person, singular and plural
+        values:
+          - nokalstot
+          - "**nokaltīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nokaltis**"
+          - "esot **nokaltuši**"
+          - "esot **nokaltusi**"
+          - "esot **nokaltušas**"
+      - id: perfect future
+        values:
+          - "būšot **nokaltis**"
+          - "būšot **nokaltuši**"
+          - "būšot **nokaltusi**"
+          - "būšot **nokaltušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokalstu
+          - nokalstu
+          - nokalstu
+          - nokalstu
+      - id: past
+        values:
+          - "būtu **nokaltis**"
+          - "būtu **nokaltuši**"
+          - "būtu **nokaltusi**"
+          - "būtu **nokaltušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānokalst
+      - id: past
+        values:
+          - bija jānokalst
+      - id: future
+        values:
+          - būs jānokalst
+      - id: reported
+        values:
+          - esot jānokalst
+      - id: conditional
+        values:
+          - būtu jānokalst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nokalstošs
+          - nokalstoši
+          - nokalstoša
+          - nokalstošas
+      - id: partly declinable
+        values:
+          - "**nokalzdams**"
+          - "**nokalzdami**"
+          - "**nokalzdama**"
+          - "**nokalzdamas**"
+      - id: indeclinable -ot
+        values:
+          - nokalstot
+          - nokalstot
+          - nokalstot
+          - nokalstot
+      - id: indeclinable -am
+        values:
+          - nokalstam
+          - nokalstam
+          - nokalstam
+          - nokalstam
+      - id: past active
+        values:
+          - "**nokaltis**"
+          - "**nokaltuši**"
+          - "**nokaltusi**"
+          - "**nokaltušas**"
+      - id: present passive
+        values:
+          - nokalstams
+          - nokalstami
+          - nokalstama
+          - nokalstamas
+      - id: past passive
+        values:
+          - nokalsts
+          - nokalsti
+          - nokalsta
+          - nokalstas

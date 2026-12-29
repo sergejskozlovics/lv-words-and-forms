@@ -1,0 +1,244 @@
+entry: liekt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**liecu**"
+          - "**liecu**"
+          - liekšu
+      - id: second person singular
+        values:
+          - "**liec**"
+          - "**lieci**"
+          - lieksi
+      - id: third person singular
+        values:
+          - "**liec**"
+          - "**lieca**"
+          - lieks
+      - id: first person plural
+        values:
+          - "**liecam**"
+          - "**liecām**"
+          - lieksim
+      - id: second person plural
+        values:
+          - "**liecat**"
+          - "**liecāt**"
+          - "lieksiet, lieksit"
+      - id: third person plural
+        values:
+          - "**liec**"
+          - "**lieca**"
+          - lieks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **liecis**"
+          - esmu liekusi
+          - "biju **liecis**"
+          - biju liekusi
+          - "būšu **liecis**"
+          - būšu liekusi
+      - id: second person singular
+        values:
+          - "esi **liecis**"
+          - esi liekusi
+          - "biji **liecis**"
+          - biji liekusi
+          - "būsi **liecis**"
+          - būsi liekusi
+      - id: third person singular
+        values:
+          - "ir **liecis**"
+          - ir liekusi
+          - "bija **liecis**"
+          - bija liekusi
+          - "būs **liecis**"
+          - būs liekusi
+      - id: first person plural
+        values:
+          - esam liekuši
+          - esam liekušas
+          - bijām liekuši
+          - bijām liekušas
+          - būsim liekuši
+          - būsim liekušas
+      - id: second person plural
+        values:
+          - esat liekuši
+          - esat liekušas
+          - bijāt liekuši
+          - bijāt liekušas
+          - "būsiet liekuši, būsit liekuši"
+          - "būsiet liekušas, būsit liekušas"
+      - id: third person plural
+        values:
+          - ir liekuši
+          - ir liekušas
+          - bija liekuši
+          - bija liekušas
+          - būs liekuši
+          - būs liekušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**liec**"
+      - id: first person plural
+        values:
+          - lieksim
+      - id: second person plural
+        values:
+          - "**lieciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **liec**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**liecot**"
+          - liekšot
+      - id: second person, singular and plural
+        values:
+          - "**liecot**"
+          - liekšot
+      - id: third person, singular and plural
+        values:
+          - "**liecot**"
+          - liekšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **liecis**"
+          - esot liekuši
+          - esot liekusi
+          - esot liekušas
+      - id: perfect future
+        values:
+          - "būšot **liecis**"
+          - būšot liekuši
+          - būšot liekusi
+          - būšot liekušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - liektu
+          - liektu
+          - liektu
+          - liektu
+      - id: past
+        values:
+          - "būtu **liecis**"
+          - būtu liekuši
+          - būtu liekusi
+          - būtu liekušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāliec**"
+      - id: past
+        values:
+          - "bija **jāliec**"
+      - id: future
+        values:
+          - "būs **jāliec**"
+      - id: reported
+        values:
+          - "esot **jāliec**"
+      - id: conditional
+        values:
+          - "būtu **jāliec**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**liecošs**"
+          - "**liecoši**"
+          - "**liecoša**"
+          - "**liecošas**"
+      - id: partly declinable
+        values:
+          - liekdams
+          - liekdami
+          - liekdama
+          - liekdamas
+      - id: indeclinable -ot
+        values:
+          - "**liecot**"
+          - "**liecot**"
+          - "**liecot**"
+          - "**liecot**"
+      - id: indeclinable -am
+        values:
+          - "**liecam**"
+          - "**liecam**"
+          - "**liecam**"
+          - "**liecam**"
+      - id: past active
+        values:
+          - "**liecis**"
+          - liekuši
+          - liekusi
+          - liekušas
+      - id: present passive
+        values:
+          - "**liecams**"
+          - "**liecami**"
+          - "**liecama**"
+          - "**liecamas**"
+      - id: past passive
+        values:
+          - liekts
+          - liekti
+          - liekta
+          - liektas

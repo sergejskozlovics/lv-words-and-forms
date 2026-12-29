@@ -1,0 +1,244 @@
+entry: belzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**belžu**"
+          - belzu
+          - belzīšu
+      - id: second person singular
+        values:
+          - belz
+          - belzi
+          - belzīsi
+      - id: third person singular
+        values:
+          - "**belž**"
+          - belza
+          - belzīs
+      - id: first person plural
+        values:
+          - "**belžam**"
+          - belzām
+          - belzīsim
+      - id: second person plural
+        values:
+          - "**belžat**"
+          - belzāt
+          - "belzīsiet, belzīsit"
+      - id: third person plural
+        values:
+          - "**belž**"
+          - belza
+          - belzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu belzis
+          - esmu belzusi
+          - biju belzis
+          - biju belzusi
+          - būšu belzis
+          - būšu belzusi
+      - id: second person singular
+        values:
+          - esi belzis
+          - esi belzusi
+          - biji belzis
+          - biji belzusi
+          - būsi belzis
+          - būsi belzusi
+      - id: third person singular
+        values:
+          - ir belzis
+          - ir belzusi
+          - bija belzis
+          - bija belzusi
+          - būs belzis
+          - būs belzusi
+      - id: first person plural
+        values:
+          - esam belzuši
+          - esam belzušas
+          - bijām belzuši
+          - bijām belzušas
+          - būsim belzuši
+          - būsim belzušas
+      - id: second person plural
+        values:
+          - esat belzuši
+          - esat belzušas
+          - bijāt belzuši
+          - bijāt belzušas
+          - "būsiet belzuši, būsit belzuši"
+          - "būsiet belzušas, būsit belzušas"
+      - id: third person plural
+        values:
+          - ir belzuši
+          - ir belzušas
+          - bija belzuši
+          - bija belzušas
+          - būs belzuši
+          - būs belzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - belz
+      - id: first person plural
+        values:
+          - belzīsim
+      - id: second person plural
+        values:
+          - belziet
+      - id: third person, singular and plural
+        values:
+          - "lai **belž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**belžot**"
+          - belzīšot
+      - id: second person, singular and plural
+        values:
+          - "**belžot**"
+          - belzīšot
+      - id: third person, singular and plural
+        values:
+          - "**belžot**"
+          - belzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot belzis
+          - esot belzuši
+          - esot belzusi
+          - esot belzušas
+      - id: perfect future
+        values:
+          - būšot belzis
+          - būšot belzuši
+          - būšot belzusi
+          - būšot belzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - belztu
+          - belztu
+          - belztu
+          - belztu
+      - id: past
+        values:
+          - būtu belzis
+          - būtu belzuši
+          - būtu belzusi
+          - būtu belzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jābelž**"
+      - id: past
+        values:
+          - "bija **jābelž**"
+      - id: future
+        values:
+          - "būs **jābelž**"
+      - id: reported
+        values:
+          - "esot **jābelž**"
+      - id: conditional
+        values:
+          - "būtu **jābelž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**belžošs**"
+          - "**belžoši**"
+          - "**belžoša**"
+          - "**belžošas**"
+      - id: partly declinable
+        values:
+          - belzdams
+          - belzdami
+          - belzdama
+          - belzdamas
+      - id: indeclinable -ot
+        values:
+          - "**belžot**"
+          - "**belžot**"
+          - "**belžot**"
+          - "**belžot**"
+      - id: indeclinable -am
+        values:
+          - "**belžam**"
+          - "**belžam**"
+          - "**belžam**"
+          - "**belžam**"
+      - id: past active
+        values:
+          - belzis
+          - belzuši
+          - belzusi
+          - belzušas
+      - id: present passive
+        values:
+          - "**belžams**"
+          - "**belžami**"
+          - "**belžama**"
+          - "**belžamas**"
+      - id: past passive
+        values:
+          - belzts
+          - belzti
+          - belzta
+          - belztas

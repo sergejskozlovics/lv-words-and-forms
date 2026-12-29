@@ -1,0 +1,244 @@
+entry: nospert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nosperu
+          - "**nospēru**"
+          - nosperšu
+      - id: second person singular
+        values:
+          - nosper
+          - "**nospēri**"
+          - nospersi
+      - id: third person singular
+        values:
+          - nosper
+          - "**nospēra**"
+          - nospers
+      - id: first person plural
+        values:
+          - nosperam
+          - "**nospērām**"
+          - nospersim
+      - id: second person plural
+        values:
+          - nosperat
+          - "**nospērāt**"
+          - "nospersiet, nospersit"
+      - id: third person plural
+        values:
+          - nosper
+          - "**nospēra**"
+          - nospers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nospēris**"
+          - "esmu **nospērusi**"
+          - "biju **nospēris**"
+          - "biju **nospērusi**"
+          - "būšu **nospēris**"
+          - "būšu **nospērusi**"
+      - id: second person singular
+        values:
+          - "esi **nospēris**"
+          - "esi **nospērusi**"
+          - "biji **nospēris**"
+          - "biji **nospērusi**"
+          - "būsi **nospēris**"
+          - "būsi **nospērusi**"
+      - id: third person singular
+        values:
+          - "ir **nospēris**"
+          - "ir **nospērusi**"
+          - "bija **nospēris**"
+          - "bija **nospērusi**"
+          - "būs **nospēris**"
+          - "būs **nospērusi**"
+      - id: first person plural
+        values:
+          - "esam **nospēruši**"
+          - "esam **nospērušas**"
+          - "bijām **nospēruši**"
+          - "bijām **nospērušas**"
+          - "būsim **nospēruši**"
+          - "būsim **nospērušas**"
+      - id: second person plural
+        values:
+          - "esat **nospēruši**"
+          - "esat **nospērušas**"
+          - "bijāt **nospēruši**"
+          - "bijāt **nospērušas**"
+          - "būsiet **nospēruši**, būsit **nospēruši**"
+          - "būsiet **nospērušas**, būsit **nospērušas**"
+      - id: third person plural
+        values:
+          - "ir **nospēruši**"
+          - "ir **nospērušas**"
+          - "bija **nospēruši**"
+          - "bija **nospērušas**"
+          - "būs **nospēruši**"
+          - "būs **nospērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nosper
+      - id: first person plural
+        values:
+          - "nospersim, nosperam"
+      - id: second person plural
+        values:
+          - nosperiet
+      - id: third person, singular and plural
+        values:
+          - lai nosper
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nosperot
+          - nosperšot
+      - id: second person, singular and plural
+        values:
+          - nosperot
+          - nosperšot
+      - id: third person, singular and plural
+        values:
+          - nosperot
+          - nosperšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nospēris**"
+          - "esot **nospēruši**"
+          - "esot **nospērusi**"
+          - "esot **nospērušas**"
+      - id: perfect future
+        values:
+          - "būšot **nospēris**"
+          - "būšot **nospēruši**"
+          - "būšot **nospērusi**"
+          - "būšot **nospērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nospertu
+          - nospertu
+          - nospertu
+          - nospertu
+      - id: past
+        values:
+          - "būtu **nospēris**"
+          - "būtu **nospēruši**"
+          - "būtu **nospērusi**"
+          - "būtu **nospērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānosper
+      - id: past
+        values:
+          - bija jānosper
+      - id: future
+        values:
+          - būs jānosper
+      - id: reported
+        values:
+          - esot jānosper
+      - id: conditional
+        values:
+          - būtu jānosper
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nosperošs
+          - nosperoši
+          - nosperoša
+          - nosperošas
+      - id: partly declinable
+        values:
+          - nosperdams
+          - nosperdami
+          - nosperdama
+          - nosperdamas
+      - id: indeclinable -ot
+        values:
+          - nosperot
+          - nosperot
+          - nosperot
+          - nosperot
+      - id: indeclinable -am
+        values:
+          - nosperam
+          - nosperam
+          - nosperam
+          - nosperam
+      - id: past active
+        values:
+          - "**nospēris**"
+          - "**nospēruši**"
+          - "**nospērusi**"
+          - "**nospērušas**"
+      - id: present passive
+        values:
+          - nosperams
+          - nosperami
+          - nosperama
+          - nosperamas
+      - id: past passive
+        values:
+          - nosperts
+          - nosperti
+          - nosperta
+          - nospertas

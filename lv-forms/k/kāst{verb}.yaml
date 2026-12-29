@@ -1,0 +1,244 @@
+entry: kāst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kāšu**"
+          - kāsu
+          - kāsīšu
+      - id: second person singular
+        values:
+          - kās
+          - kāsi
+          - kāsīsi
+      - id: third person singular
+        values:
+          - "**kāš**"
+          - kāsa
+          - kāsīs
+      - id: first person plural
+        values:
+          - "**kāšam**"
+          - kāsām
+          - kāsīsim
+      - id: second person plural
+        values:
+          - "**kāšat**"
+          - kāsāt
+          - "kāsīsiet, kāsīsit"
+      - id: third person plural
+        values:
+          - "**kāš**"
+          - kāsa
+          - kāsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu kāsis
+          - esmu kāsusi
+          - biju kāsis
+          - biju kāsusi
+          - būšu kāsis
+          - būšu kāsusi
+      - id: second person singular
+        values:
+          - esi kāsis
+          - esi kāsusi
+          - biji kāsis
+          - biji kāsusi
+          - būsi kāsis
+          - būsi kāsusi
+      - id: third person singular
+        values:
+          - ir kāsis
+          - ir kāsusi
+          - bija kāsis
+          - bija kāsusi
+          - būs kāsis
+          - būs kāsusi
+      - id: first person plural
+        values:
+          - esam kāsuši
+          - esam kāsušas
+          - bijām kāsuši
+          - bijām kāsušas
+          - būsim kāsuši
+          - būsim kāsušas
+      - id: second person plural
+        values:
+          - esat kāsuši
+          - esat kāsušas
+          - bijāt kāsuši
+          - bijāt kāsušas
+          - "būsiet kāsuši, būsit kāsuši"
+          - "būsiet kāsušas, būsit kāsušas"
+      - id: third person plural
+        values:
+          - ir kāsuši
+          - ir kāsušas
+          - bija kāsuši
+          - bija kāsušas
+          - būs kāsuši
+          - būs kāsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kās
+      - id: first person plural
+        values:
+          - kāsīsim
+      - id: second person plural
+        values:
+          - kāsiet
+      - id: third person, singular and plural
+        values:
+          - "lai **kāš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kāšot**"
+          - kāsīšot
+      - id: second person, singular and plural
+        values:
+          - "**kāšot**"
+          - kāsīšot
+      - id: third person, singular and plural
+        values:
+          - "**kāšot**"
+          - kāsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot kāsis
+          - esot kāsuši
+          - esot kāsusi
+          - esot kāsušas
+      - id: perfect future
+        values:
+          - būšot kāsis
+          - būšot kāsuši
+          - būšot kāsusi
+          - būšot kāsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kāstu
+          - kāstu
+          - kāstu
+          - kāstu
+      - id: past
+        values:
+          - būtu kāsis
+          - būtu kāsuši
+          - būtu kāsusi
+          - būtu kāsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākāš**"
+      - id: past
+        values:
+          - "bija **jākāš**"
+      - id: future
+        values:
+          - "būs **jākāš**"
+      - id: reported
+        values:
+          - "esot **jākāš**"
+      - id: conditional
+        values:
+          - "būtu **jākāš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kāšošs**"
+          - "**kāšoši**"
+          - "**kāšoša**"
+          - "**kāšošas**"
+      - id: partly declinable
+        values:
+          - kāsdams
+          - kāsdami
+          - kāsdama
+          - kāsdamas
+      - id: indeclinable -ot
+        values:
+          - "**kāšot**"
+          - "**kāšot**"
+          - "**kāšot**"
+          - "**kāšot**"
+      - id: indeclinable -am
+        values:
+          - "**kāšam**"
+          - "**kāšam**"
+          - "**kāšam**"
+          - "**kāšam**"
+      - id: past active
+        values:
+          - kāsis
+          - kāsuši
+          - kāsusi
+          - kāsušas
+      - id: present passive
+        values:
+          - "**kāšams**"
+          - "**kāšami**"
+          - "**kāšama**"
+          - "**kāšamas**"
+      - id: past passive
+        values:
+          - kāsts
+          - kāsti
+          - kāsta
+          - kāstas

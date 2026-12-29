@@ -1,0 +1,244 @@
+entry: apspriest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apspriežu**"
+          - "**apspriedu**"
+          - "**apspriedīšu**"
+      - id: second person singular
+        values:
+          - "**apspried**"
+          - "**apspriedi**"
+          - "**apspriedīsi**"
+      - id: third person singular
+        values:
+          - "**apspriež**"
+          - "**apsprieda**"
+          - "**apspriedīs**"
+      - id: first person plural
+        values:
+          - "**apspriežam**"
+          - "**apspriedām**"
+          - "**apspriedīsim**"
+      - id: second person plural
+        values:
+          - "**apspriežat**"
+          - "**apspriedāt**"
+          - "**apspriedīsiet**, **apspriedīsit**"
+      - id: third person plural
+        values:
+          - "**apspriež**"
+          - "**apsprieda**"
+          - "**apspriedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apspriedis**"
+          - "esmu **apspriedusi**"
+          - "biju **apspriedis**"
+          - "biju **apspriedusi**"
+          - "būšu **apspriedis**"
+          - "būšu **apspriedusi**"
+      - id: second person singular
+        values:
+          - "esi **apspriedis**"
+          - "esi **apspriedusi**"
+          - "biji **apspriedis**"
+          - "biji **apspriedusi**"
+          - "būsi **apspriedis**"
+          - "būsi **apspriedusi**"
+      - id: third person singular
+        values:
+          - "ir **apspriedis**"
+          - "ir **apspriedusi**"
+          - "bija **apspriedis**"
+          - "bija **apspriedusi**"
+          - "būs **apspriedis**"
+          - "būs **apspriedusi**"
+      - id: first person plural
+        values:
+          - "esam **apsprieduši**"
+          - "esam **apspriedušas**"
+          - "bijām **apsprieduši**"
+          - "bijām **apspriedušas**"
+          - "būsim **apsprieduši**"
+          - "būsim **apspriedušas**"
+      - id: second person plural
+        values:
+          - "esat **apsprieduši**"
+          - "esat **apspriedušas**"
+          - "bijāt **apsprieduši**"
+          - "bijāt **apspriedušas**"
+          - "būsiet **apsprieduši**, būsit **apsprieduši**"
+          - "būsiet **apspriedušas**, būsit **apspriedušas**"
+      - id: third person plural
+        values:
+          - "ir **apsprieduši**"
+          - "ir **apspriedušas**"
+          - "bija **apsprieduši**"
+          - "bija **apspriedušas**"
+          - "būs **apsprieduši**"
+          - "būs **apspriedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apspried**"
+      - id: first person plural
+        values:
+          - "**apspriedīsim**"
+      - id: second person plural
+        values:
+          - "**apspriediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apspriež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apspriežot**"
+          - "**apspriedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**apspriežot**"
+          - "**apspriedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**apspriežot**"
+          - "**apspriedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apspriedis**"
+          - "esot **apsprieduši**"
+          - "esot **apspriedusi**"
+          - "esot **apspriedušas**"
+      - id: perfect future
+        values:
+          - "būšot **apspriedis**"
+          - "būšot **apsprieduši**"
+          - "būšot **apspriedusi**"
+          - "būšot **apspriedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apspriestu
+          - apspriestu
+          - apspriestu
+          - apspriestu
+      - id: past
+        values:
+          - "būtu **apspriedis**"
+          - "būtu **apsprieduši**"
+          - "būtu **apspriedusi**"
+          - "būtu **apspriedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapspriež**"
+      - id: past
+        values:
+          - "bija **jāapspriež**"
+      - id: future
+        values:
+          - "būs **jāapspriež**"
+      - id: reported
+        values:
+          - "esot **jāapspriež**"
+      - id: conditional
+        values:
+          - "būtu **jāapspriež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apspriežošs**"
+          - "**apspriežoši**"
+          - "**apspriežoša**"
+          - "**apspriežošas**"
+      - id: partly declinable
+        values:
+          - "**apspriezdams**"
+          - "**apspriezdami**"
+          - "**apspriezdama**"
+          - "**apspriezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**apspriežot**"
+          - "**apspriežot**"
+          - "**apspriežot**"
+          - "**apspriežot**"
+      - id: indeclinable -am
+        values:
+          - "**apspriežam**"
+          - "**apspriežam**"
+          - "**apspriežam**"
+          - "**apspriežam**"
+      - id: past active
+        values:
+          - "**apspriedis**"
+          - "**apsprieduši**"
+          - "**apspriedusi**"
+          - "**apspriedušas**"
+      - id: present passive
+        values:
+          - "**apspriežams**"
+          - "**apspriežami**"
+          - "**apspriežama**"
+          - "**apspriežamas**"
+      - id: past passive
+        values:
+          - apspriests
+          - apspriesti
+          - apspriesta
+          - apspriestas

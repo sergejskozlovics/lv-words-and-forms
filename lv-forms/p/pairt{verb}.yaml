@@ -1,0 +1,244 @@
+entry: pairt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "pairu, pairstu"
+          - "**paīru**, pairu"
+          - pairšu
+      - id: second person singular
+        values:
+          - "pair, pairsti"
+          - "**paīri**, pairi"
+          - pairsi
+      - id: third person singular
+        values:
+          - "pair, pairst"
+          - "**paīra**, paira"
+          - pairs
+      - id: first person plural
+        values:
+          - "pairam, pairstam"
+          - "**paīrām**, pairām"
+          - pairsim
+      - id: second person plural
+        values:
+          - "pairat, pairstat"
+          - "**paīrāt**, pairāt"
+          - "pairsiet, pairsit"
+      - id: third person plural
+        values:
+          - "pair, pairst"
+          - "**paīra**, paira"
+          - pairs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paīris**, esmu pairis"
+          - "esmu **paīrusi**, esmu pairusi"
+          - "biju **paīris**, biju pairis"
+          - "biju **paīrusi**, biju pairusi"
+          - "būšu **paīris**, būšu pairis"
+          - "būšu **paīrusi**, būšu pairusi"
+      - id: second person singular
+        values:
+          - "esi **paīris**, esi pairis"
+          - "esi **paīrusi**, esi pairusi"
+          - "biji **paīris**, biji pairis"
+          - "biji **paīrusi**, biji pairusi"
+          - "būsi **paīris**, būsi pairis"
+          - "būsi **paīrusi**, būsi pairusi"
+      - id: third person singular
+        values:
+          - "ir **paīris**, ir pairis"
+          - "ir **paīrusi**, ir pairusi"
+          - "bija **paīris**, bija pairis"
+          - "bija **paīrusi**, bija pairusi"
+          - "būs **paīris**, būs pairis"
+          - "būs **paīrusi**, būs pairusi"
+      - id: first person plural
+        values:
+          - "esam **paīruši**, esam pairuši"
+          - "esam **paīrušas**, esam pairušas"
+          - "bijām **paīruši**, bijām pairuši"
+          - "bijām **paīrušas**, bijām pairušas"
+          - "būsim **paīruši**, būsim pairuši"
+          - "būsim **paīrušas**, būsim pairušas"
+      - id: second person plural
+        values:
+          - "esat **paīruši**, esat pairuši"
+          - "esat **paīrušas**, esat pairušas"
+          - "bijāt **paīruši**, bijāt pairuši"
+          - "bijāt **paīrušas**, bijāt pairušas"
+          - "būsiet **paīruši**, būsiet pairuši, būsit **paīruši**, būsit pairuši"
+          - "būsiet **paīrušas**, būsiet pairušas, būsit **paīrušas**, būsit pairušas"
+      - id: third person plural
+        values:
+          - "ir **paīruši**, ir pairuši"
+          - "ir **paīrušas**, ir pairušas"
+          - "bija **paīruši**, bija pairuši"
+          - "bija **paīrušas**, bija pairušas"
+          - "būs **paīruši**, būs pairuši"
+          - "būs **paīrušas**, būs pairušas"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "pair, pairsti"
+      - id: first person plural
+        values:
+          - "pairsim, pairam, pairstam"
+      - id: second person plural
+        values:
+          - "pairiet, pairstiet"
+      - id: third person, singular and plural
+        values:
+          - "lai pair, lai pairst"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "pairot, pairstot"
+          - pairšot
+      - id: second person, singular and plural
+        values:
+          - "pairot, pairstot"
+          - pairšot
+      - id: third person, singular and plural
+        values:
+          - "pairot, pairstot"
+          - pairšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paīris**, esot pairis"
+          - "esot **paīruši**, esot pairuši"
+          - "esot **paīrusi**, esot pairusi"
+          - "esot **paīrušas**, esot pairušas"
+      - id: perfect future
+        values:
+          - "būšot **paīris**, būšot pairis"
+          - "būšot **paīruši**, būšot pairuši"
+          - "būšot **paīrusi**, būšot pairusi"
+          - "būšot **paīrušas**, būšot pairušas"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pairtu
+          - pairtu
+          - pairtu
+          - pairtu
+      - id: past
+        values:
+          - "būtu **paīris**, būtu pairis"
+          - "būtu **paīruši**, būtu pairuši"
+          - "būtu **paīrusi**, būtu pairusi"
+          - "būtu **paīrušas**, būtu pairušas"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "jāpair, jāpairst"
+      - id: past
+        values:
+          - "bija jāpair, bija jāpairst"
+      - id: future
+        values:
+          - "būs jāpair, būs jāpairst"
+      - id: reported
+        values:
+          - "esot jāpair, esot jāpairst"
+      - id: conditional
+        values:
+          - "būtu jāpair, būtu jāpairst"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "pairošs, pairstošs"
+          - "pairoši, pairstoši"
+          - "pairoša, pairstoša"
+          - "pairošas, pairstošas"
+      - id: partly declinable
+        values:
+          - pairdams
+          - pairdami
+          - pairdama
+          - pairdamas
+      - id: indeclinable -ot
+        values:
+          - "pairot, pairstot"
+          - "pairot, pairstot"
+          - "pairot, pairstot"
+          - "pairot, pairstot"
+      - id: indeclinable -am
+        values:
+          - "pairam, pairstam"
+          - "pairam, pairstam"
+          - "pairam, pairstam"
+          - "pairam, pairstam"
+      - id: past active
+        values:
+          - "**paīris**, pairis"
+          - "**paīruši**, pairuši"
+          - "**paīrusi**, pairusi"
+          - "**paīrušas**, pairušas"
+      - id: present passive
+        values:
+          - "pairams, pairstams"
+          - "pairami, pairstami"
+          - "pairama, pairstama"
+          - "pairamas, pairstamas"
+      - id: past passive
+        values:
+          - pairts
+          - pairti
+          - pairta
+          - pairtas

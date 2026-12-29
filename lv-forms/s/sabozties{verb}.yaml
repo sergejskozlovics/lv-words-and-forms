@@ -1,0 +1,244 @@
+entry: sabozties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sabožos**"
+          - sabozos
+          - sabozīšos
+      - id: second person singular
+        values:
+          - sabozies
+          - sabozies
+          - sabozīsies
+      - id: third person singular
+        values:
+          - "**sabožas**"
+          - sabozās
+          - sabozīsies
+      - id: first person plural
+        values:
+          - "**sabožamies**"
+          - sabozāmies
+          - sabozīsimies
+      - id: second person plural
+        values:
+          - "**sabožaties**"
+          - sabozāties
+          - "sabozīsieties, sabozīsities"
+      - id: third person plural
+        values:
+          - "**sabožas**"
+          - sabozās
+          - sabozīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sabozies
+          - esmu sabozusies
+          - biju sabozies
+          - biju sabozusies
+          - būšu sabozies
+          - būšu sabozusies
+      - id: second person singular
+        values:
+          - esi sabozies
+          - esi sabozusies
+          - biji sabozies
+          - biji sabozusies
+          - būsi sabozies
+          - būsi sabozusies
+      - id: third person singular
+        values:
+          - ir sabozies
+          - ir sabozusies
+          - bija sabozies
+          - bija sabozusies
+          - būs sabozies
+          - būs sabozusies
+      - id: first person plural
+        values:
+          - esam sabozušies
+          - esam sabozušās
+          - bijām sabozušies
+          - bijām sabozušās
+          - būsim sabozušies
+          - būsim sabozušās
+      - id: second person plural
+        values:
+          - esat sabozušies
+          - esat sabozušās
+          - bijāt sabozušies
+          - bijāt sabozušās
+          - "būsiet sabozušies, būsit sabozušies"
+          - "būsiet sabozušās, būsit sabozušās"
+      - id: third person plural
+        values:
+          - ir sabozušies
+          - ir sabozušās
+          - bija sabozušies
+          - bija sabozušās
+          - būs sabozušies
+          - būs sabozušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sabozies
+      - id: first person plural
+        values:
+          - "sabozīsimies, **sabožamies**"
+      - id: second person plural
+        values:
+          - sabozieties
+      - id: third person, singular and plural
+        values:
+          - "lai **sabožas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sabožoties**"
+          - sabozīšoties
+      - id: second person, singular and plural
+        values:
+          - "**sabožoties**"
+          - sabozīšoties
+      - id: third person, singular and plural
+        values:
+          - "**sabožoties**"
+          - sabozīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sabozies
+          - esot sabozušies
+          - esot sabozusies
+          - esot sabozušās
+      - id: perfect future
+        values:
+          - būšot sabozies
+          - būšot sabozušies
+          - būšot sabozusies
+          - būšot sabozušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saboztos
+          - saboztos
+          - saboztos
+          - saboztos
+      - id: past
+        values:
+          - būtu sabozies
+          - būtu sabozušies
+          - būtu sabozusies
+          - būtu sabozušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsabožas**"
+      - id: past
+        values:
+          - "bija **jāsabožas**"
+      - id: future
+        values:
+          - "būs **jāsabožas**"
+      - id: reported
+        values:
+          - "esot **jāsabožas**"
+      - id: conditional
+        values:
+          - "būtu **jāsabožas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sabožošies**"
+          - "**sabožošies**"
+          - "**sabožošās**"
+          - "**sabožošās**"
+      - id: partly declinable
+        values:
+          - sabozdamies
+          - sabozdamies
+          - sabozdamās
+          - sabozdamās
+      - id: indeclinable -ot
+        values:
+          - "**sabožoties**"
+          - "**sabožoties**"
+          - "**sabožoties**"
+          - "**sabožoties**"
+      - id: indeclinable -am
+        values:
+          - "**sabožamies**"
+          - "**sabožamies**"
+          - "**sabožamies**"
+          - "**sabožamies**"
+      - id: past active
+        values:
+          - sabozies
+          - sabozušies
+          - sabozusies
+          - sabozušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

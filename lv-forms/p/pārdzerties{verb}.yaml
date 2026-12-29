@@ -1,0 +1,244 @@
+entry: pārdzerties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pārdzeros
+          - "**pārdzēros**"
+          - pārdzeršos
+      - id: second person singular
+        values:
+          - pārdzeries
+          - "**pārdzēries**"
+          - pārdzersies
+      - id: third person singular
+        values:
+          - pārdzeras
+          - "**pārdzērās**"
+          - pārdzersies
+      - id: first person plural
+        values:
+          - pārdzeramies
+          - "**pārdzērāmies**"
+          - pārdzersimies
+      - id: second person plural
+        values:
+          - pārdzeraties
+          - "**pārdzērāties**"
+          - "pārdzersieties, pārdzersities"
+      - id: third person plural
+        values:
+          - pārdzeras
+          - "**pārdzērās**"
+          - pārdzersies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pārdzēries**"
+          - "esmu **pārdzērusies**"
+          - "biju **pārdzēries**"
+          - "biju **pārdzērusies**"
+          - "būšu **pārdzēries**"
+          - "būšu **pārdzērusies**"
+      - id: second person singular
+        values:
+          - "esi **pārdzēries**"
+          - "esi **pārdzērusies**"
+          - "biji **pārdzēries**"
+          - "biji **pārdzērusies**"
+          - "būsi **pārdzēries**"
+          - "būsi **pārdzērusies**"
+      - id: third person singular
+        values:
+          - "ir **pārdzēries**"
+          - "ir **pārdzērusies**"
+          - "bija **pārdzēries**"
+          - "bija **pārdzērusies**"
+          - "būs **pārdzēries**"
+          - "būs **pārdzērusies**"
+      - id: first person plural
+        values:
+          - "esam **pārdzērušies**"
+          - "esam **pārdzērušās**"
+          - "bijām **pārdzērušies**"
+          - "bijām **pārdzērušās**"
+          - "būsim **pārdzērušies**"
+          - "būsim **pārdzērušās**"
+      - id: second person plural
+        values:
+          - "esat **pārdzērušies**"
+          - "esat **pārdzērušās**"
+          - "bijāt **pārdzērušies**"
+          - "bijāt **pārdzērušās**"
+          - "būsiet **pārdzērušies**, būsit **pārdzērušies**"
+          - "būsiet **pārdzērušās**, būsit **pārdzērušās**"
+      - id: third person plural
+        values:
+          - "ir **pārdzērušies**"
+          - "ir **pārdzērušās**"
+          - "bija **pārdzērušies**"
+          - "bija **pārdzērušās**"
+          - "būs **pārdzērušies**"
+          - "būs **pārdzērušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pārdzeries
+      - id: first person plural
+        values:
+          - "pārdzersimies, pārdzeramies"
+      - id: second person plural
+        values:
+          - pārdzerieties
+      - id: third person, singular and plural
+        values:
+          - lai pārdzeras
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pārdzeroties
+          - pārdzeršoties
+      - id: second person, singular and plural
+        values:
+          - pārdzeroties
+          - pārdzeršoties
+      - id: third person, singular and plural
+        values:
+          - pārdzeroties
+          - pārdzeršoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pārdzēries**"
+          - "esot **pārdzērušies**"
+          - "esot **pārdzērusies**"
+          - "esot **pārdzērušās**"
+      - id: perfect future
+        values:
+          - "būšot **pārdzēries**"
+          - "būšot **pārdzērušies**"
+          - "būšot **pārdzērusies**"
+          - "būšot **pārdzērušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pārdzertos
+          - pārdzertos
+          - pārdzertos
+          - pārdzertos
+      - id: past
+        values:
+          - "būtu **pārdzēries**"
+          - "būtu **pārdzērušies**"
+          - "būtu **pārdzērusies**"
+          - "būtu **pārdzērušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpārdzeras
+      - id: past
+        values:
+          - bija jāpārdzeras
+      - id: future
+        values:
+          - būs jāpārdzeras
+      - id: reported
+        values:
+          - esot jāpārdzeras
+      - id: conditional
+        values:
+          - būtu jāpārdzeras
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pārdzerošies
+          - pārdzerošies
+          - pārdzerošās
+          - pārdzerošās
+      - id: partly declinable
+        values:
+          - pārdzerdamies
+          - pārdzerdamies
+          - pārdzerdamās
+          - pārdzerdamās
+      - id: indeclinable -ot
+        values:
+          - pārdzeroties
+          - pārdzeroties
+          - pārdzeroties
+          - pārdzeroties
+      - id: indeclinable -am
+        values:
+          - pārdzeramies
+          - pārdzeramies
+          - pārdzeramies
+          - pārdzeramies
+      - id: past active
+        values:
+          - "**pārdzēries**"
+          - "**pārdzērušies**"
+          - "**pārdzērusies**"
+          - "**pārdzērušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: nolaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nolaižu**"
+          - "**nolaidu**"
+          - "**nolaidīšu**"
+      - id: second person singular
+        values:
+          - "**nolaid**"
+          - "**nolaidi**"
+          - "**nolaidīsi**"
+      - id: third person singular
+        values:
+          - "**nolaiž**"
+          - "**nolaida**"
+          - "**nolaidīs**"
+      - id: first person plural
+        values:
+          - "**nolaižam**"
+          - "**nolaidām**"
+          - "**nolaidīsim**"
+      - id: second person plural
+        values:
+          - "**nolaižat**"
+          - "**nolaidāt**"
+          - "**nolaidīsiet**, **nolaidīsit**"
+      - id: third person plural
+        values:
+          - "**nolaiž**"
+          - "**nolaida**"
+          - "**nolaidīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nolaidis**"
+          - "esmu **nolaidusi**"
+          - "biju **nolaidis**"
+          - "biju **nolaidusi**"
+          - "būšu **nolaidis**"
+          - "būšu **nolaidusi**"
+      - id: second person singular
+        values:
+          - "esi **nolaidis**"
+          - "esi **nolaidusi**"
+          - "biji **nolaidis**"
+          - "biji **nolaidusi**"
+          - "būsi **nolaidis**"
+          - "būsi **nolaidusi**"
+      - id: third person singular
+        values:
+          - "ir **nolaidis**"
+          - "ir **nolaidusi**"
+          - "bija **nolaidis**"
+          - "bija **nolaidusi**"
+          - "būs **nolaidis**"
+          - "būs **nolaidusi**"
+      - id: first person plural
+        values:
+          - "esam **nolaiduši**"
+          - "esam **nolaidušas**"
+          - "bijām **nolaiduši**"
+          - "bijām **nolaidušas**"
+          - "būsim **nolaiduši**"
+          - "būsim **nolaidušas**"
+      - id: second person plural
+        values:
+          - "esat **nolaiduši**"
+          - "esat **nolaidušas**"
+          - "bijāt **nolaiduši**"
+          - "bijāt **nolaidušas**"
+          - "būsiet **nolaiduši**, būsit **nolaiduši**"
+          - "būsiet **nolaidušas**, būsit **nolaidušas**"
+      - id: third person plural
+        values:
+          - "ir **nolaiduši**"
+          - "ir **nolaidušas**"
+          - "bija **nolaiduši**"
+          - "bija **nolaidušas**"
+          - "būs **nolaiduši**"
+          - "būs **nolaidušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nolaid**"
+      - id: first person plural
+        values:
+          - "**nolaidīsim**"
+      - id: second person plural
+        values:
+          - "**nolaidiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nolaiž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nolaižot**"
+          - "**nolaidīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**nolaižot**"
+          - "**nolaidīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**nolaižot**"
+          - "**nolaidīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nolaidis**"
+          - "esot **nolaiduši**"
+          - "esot **nolaidusi**"
+          - "esot **nolaidušas**"
+      - id: perfect future
+        values:
+          - "būšot **nolaidis**"
+          - "būšot **nolaiduši**"
+          - "būšot **nolaidusi**"
+          - "būšot **nolaidušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nolaistu
+          - nolaistu
+          - nolaistu
+          - nolaistu
+      - id: past
+        values:
+          - "būtu **nolaidis**"
+          - "būtu **nolaiduši**"
+          - "būtu **nolaidusi**"
+          - "būtu **nolaidušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānolaiž**"
+      - id: past
+        values:
+          - "bija **jānolaiž**"
+      - id: future
+        values:
+          - "būs **jānolaiž**"
+      - id: reported
+        values:
+          - "esot **jānolaiž**"
+      - id: conditional
+        values:
+          - "būtu **jānolaiž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nolaižošs**"
+          - "**nolaižoši**"
+          - "**nolaižoša**"
+          - "**nolaižošas**"
+      - id: partly declinable
+        values:
+          - "**nolaizdams**"
+          - "**nolaizdami**"
+          - "**nolaizdama**"
+          - "**nolaizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**nolaižot**"
+          - "**nolaižot**"
+          - "**nolaižot**"
+          - "**nolaižot**"
+      - id: indeclinable -am
+        values:
+          - "**nolaižam**"
+          - "**nolaižam**"
+          - "**nolaižam**"
+          - "**nolaižam**"
+      - id: past active
+        values:
+          - "**nolaidis**"
+          - "**nolaiduši**"
+          - "**nolaidusi**"
+          - "**nolaidušas**"
+      - id: present passive
+        values:
+          - "**nolaižams**"
+          - "**nolaižami**"
+          - "**nolaižama**"
+          - "**nolaižamas**"
+      - id: past passive
+        values:
+          - nolaists
+          - nolaisti
+          - nolaista
+          - nolaistas

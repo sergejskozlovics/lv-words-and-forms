@@ -1,0 +1,244 @@
+entry: noprast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noprotu**"
+          - "**nopratu**"
+          - "**nopratīšu**"
+      - id: second person singular
+        values:
+          - "**noproti**"
+          - "**noprati**"
+          - "**nopratīsi**"
+      - id: third person singular
+        values:
+          - "**noprot**"
+          - "**noprata**"
+          - "**nopratīs**"
+      - id: first person plural
+        values:
+          - "**noprotam**"
+          - "**nopratām**"
+          - "**nopratīsim**"
+      - id: second person plural
+        values:
+          - "**noprotat**"
+          - "**nopratāt**"
+          - "**nopratīsiet**, **nopratīsit**"
+      - id: third person plural
+        values:
+          - "**noprot**"
+          - "**noprata**"
+          - "**nopratīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nopratis**"
+          - "esmu **nopratusi**"
+          - "biju **nopratis**"
+          - "biju **nopratusi**"
+          - "būšu **nopratis**"
+          - "būšu **nopratusi**"
+      - id: second person singular
+        values:
+          - "esi **nopratis**"
+          - "esi **nopratusi**"
+          - "biji **nopratis**"
+          - "biji **nopratusi**"
+          - "būsi **nopratis**"
+          - "būsi **nopratusi**"
+      - id: third person singular
+        values:
+          - "ir **nopratis**"
+          - "ir **nopratusi**"
+          - "bija **nopratis**"
+          - "bija **nopratusi**"
+          - "būs **nopratis**"
+          - "būs **nopratusi**"
+      - id: first person plural
+        values:
+          - "esam **nopratuši**"
+          - "esam **nopratušas**"
+          - "bijām **nopratuši**"
+          - "bijām **nopratušas**"
+          - "būsim **nopratuši**"
+          - "būsim **nopratušas**"
+      - id: second person plural
+        values:
+          - "esat **nopratuši**"
+          - "esat **nopratušas**"
+          - "bijāt **nopratuši**"
+          - "bijāt **nopratušas**"
+          - "būsiet **nopratuši**, būsit **nopratuši**"
+          - "būsiet **nopratušas**, būsit **nopratušas**"
+      - id: third person plural
+        values:
+          - "ir **nopratuši**"
+          - "ir **nopratušas**"
+          - "bija **nopratuši**"
+          - "bija **nopratušas**"
+          - "būs **nopratuši**"
+          - "būs **nopratušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noproti**"
+      - id: first person plural
+        values:
+          - "**nopratīsim**"
+      - id: second person plural
+        values:
+          - "**noprotiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **noprot**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noprotot**"
+          - "**nopratīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**noprotot**"
+          - "**nopratīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**noprotot**"
+          - "**nopratīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nopratis**"
+          - "esot **nopratuši**"
+          - "esot **nopratusi**"
+          - "esot **nopratušas**"
+      - id: perfect future
+        values:
+          - "būšot **nopratis**"
+          - "būšot **nopratuši**"
+          - "būšot **nopratusi**"
+          - "būšot **nopratušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noprastu
+          - noprastu
+          - noprastu
+          - noprastu
+      - id: past
+        values:
+          - "būtu **nopratis**"
+          - "būtu **nopratuši**"
+          - "būtu **nopratusi**"
+          - "būtu **nopratušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoprot**"
+      - id: past
+        values:
+          - "bija **jānoprot**"
+      - id: future
+        values:
+          - "būs **jānoprot**"
+      - id: reported
+        values:
+          - "esot **jānoprot**"
+      - id: conditional
+        values:
+          - "būtu **jānoprot**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noprotošs**"
+          - "**noprotoši**"
+          - "**noprotoša**"
+          - "**noprotošas**"
+      - id: partly declinable
+        values:
+          - "**noprazdams**"
+          - "**noprazdami**"
+          - "**noprazdama**"
+          - "**noprazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**noprotot**"
+          - "**noprotot**"
+          - "**noprotot**"
+          - "**noprotot**"
+      - id: indeclinable -am
+        values:
+          - "**noprotam**"
+          - "**noprotam**"
+          - "**noprotam**"
+          - "**noprotam**"
+      - id: past active
+        values:
+          - "**nopratis**"
+          - "**nopratuši**"
+          - "**nopratusi**"
+          - "**nopratušas**"
+      - id: present passive
+        values:
+          - "**noprotams**"
+          - "**noprotami**"
+          - "**noprotama**"
+          - "**noprotamas**"
+      - id: past passive
+        values:
+          - noprasts
+          - noprasti
+          - noprasta
+          - noprastas

@@ -1,0 +1,244 @@
+entry: zelt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**zeļu**"
+          - "**zēlu**"
+          - zelšu
+      - id: second person singular
+        values:
+          - zel
+          - "**zēli**"
+          - zelsi
+      - id: third person singular
+        values:
+          - "**zeļ**"
+          - "**zēla**"
+          - zels
+      - id: first person plural
+        values:
+          - "**zeļam**"
+          - "**zēlām**"
+          - zelsim
+      - id: second person plural
+        values:
+          - "**zeļat**"
+          - "**zēlāt**"
+          - "zelsiet, zelsit"
+      - id: third person plural
+        values:
+          - "**zeļ**"
+          - "**zēla**"
+          - zels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **zēlis**"
+          - "esmu **zēlusi**"
+          - "biju **zēlis**"
+          - "biju **zēlusi**"
+          - "būšu **zēlis**"
+          - "būšu **zēlusi**"
+      - id: second person singular
+        values:
+          - "esi **zēlis**"
+          - "esi **zēlusi**"
+          - "biji **zēlis**"
+          - "biji **zēlusi**"
+          - "būsi **zēlis**"
+          - "būsi **zēlusi**"
+      - id: third person singular
+        values:
+          - "ir **zēlis**"
+          - "ir **zēlusi**"
+          - "bija **zēlis**"
+          - "bija **zēlusi**"
+          - "būs **zēlis**"
+          - "būs **zēlusi**"
+      - id: first person plural
+        values:
+          - "esam **zēluši**"
+          - "esam **zēlušas**"
+          - "bijām **zēluši**"
+          - "bijām **zēlušas**"
+          - "būsim **zēluši**"
+          - "būsim **zēlušas**"
+      - id: second person plural
+        values:
+          - "esat **zēluši**"
+          - "esat **zēlušas**"
+          - "bijāt **zēluši**"
+          - "bijāt **zēlušas**"
+          - "būsiet **zēluši**, būsit **zēluši**"
+          - "būsiet **zēlušas**, būsit **zēlušas**"
+      - id: third person plural
+        values:
+          - "ir **zēluši**"
+          - "ir **zēlušas**"
+          - "bija **zēluši**"
+          - "bija **zēlušas**"
+          - "būs **zēluši**"
+          - "būs **zēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - zel
+      - id: first person plural
+        values:
+          - zelsim
+      - id: second person plural
+        values:
+          - zeliet
+      - id: third person, singular and plural
+        values:
+          - "lai **zeļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**zeļot**"
+          - zelšot
+      - id: second person, singular and plural
+        values:
+          - "**zeļot**"
+          - zelšot
+      - id: third person, singular and plural
+        values:
+          - "**zeļot**"
+          - zelšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **zēlis**"
+          - "esot **zēluši**"
+          - "esot **zēlusi**"
+          - "esot **zēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **zēlis**"
+          - "būšot **zēluši**"
+          - "būšot **zēlusi**"
+          - "būšot **zēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - zeltu
+          - zeltu
+          - zeltu
+          - zeltu
+      - id: past
+        values:
+          - "būtu **zēlis**"
+          - "būtu **zēluši**"
+          - "būtu **zēlusi**"
+          - "būtu **zēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāzeļ**"
+      - id: past
+        values:
+          - "bija **jāzeļ**"
+      - id: future
+        values:
+          - "būs **jāzeļ**"
+      - id: reported
+        values:
+          - "esot **jāzeļ**"
+      - id: conditional
+        values:
+          - "būtu **jāzeļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**zeļošs**"
+          - "**zeļoši**"
+          - "**zeļoša**"
+          - "**zeļošas**"
+      - id: partly declinable
+        values:
+          - zeldams
+          - zeldami
+          - zeldama
+          - zeldamas
+      - id: indeclinable -ot
+        values:
+          - "**zeļot**"
+          - "**zeļot**"
+          - "**zeļot**"
+          - "**zeļot**"
+      - id: indeclinable -am
+        values:
+          - "**zeļam**"
+          - "**zeļam**"
+          - "**zeļam**"
+          - "**zeļam**"
+      - id: past active
+        values:
+          - "**zēlis**"
+          - "**zēluši**"
+          - "**zēlusi**"
+          - "**zēlušas**"
+      - id: present passive
+        values:
+          - "**zeļams**"
+          - "**zeļami**"
+          - "**zeļama**"
+          - "**zeļamas**"
+      - id: past passive
+        values:
+          - zelts
+          - zelti
+          - zelta
+          - zeltas

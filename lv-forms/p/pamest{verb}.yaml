@@ -1,0 +1,244 @@
+entry: pamest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pametu**"
+          - "**pametu**"
+          - "**pametīšu**"
+      - id: second person singular
+        values:
+          - "**pamet**"
+          - "**pameti**"
+          - "**pametīsi**"
+      - id: third person singular
+        values:
+          - "**pamet**"
+          - "**pameta**"
+          - "**pametīs**"
+      - id: first person plural
+        values:
+          - "**pametam**"
+          - "**pametām**"
+          - "**pametīsim**"
+      - id: second person plural
+        values:
+          - "**pametat**"
+          - "**pametāt**"
+          - "**pametīsiet**, **pametīsit**"
+      - id: third person plural
+        values:
+          - "**pamet**"
+          - "**pameta**"
+          - "**pametīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pametis**"
+          - "esmu **pametusi**"
+          - "biju **pametis**"
+          - "biju **pametusi**"
+          - "būšu **pametis**"
+          - "būšu **pametusi**"
+      - id: second person singular
+        values:
+          - "esi **pametis**"
+          - "esi **pametusi**"
+          - "biji **pametis**"
+          - "biji **pametusi**"
+          - "būsi **pametis**"
+          - "būsi **pametusi**"
+      - id: third person singular
+        values:
+          - "ir **pametis**"
+          - "ir **pametusi**"
+          - "bija **pametis**"
+          - "bija **pametusi**"
+          - "būs **pametis**"
+          - "būs **pametusi**"
+      - id: first person plural
+        values:
+          - "esam **pametuši**"
+          - "esam **pametušas**"
+          - "bijām **pametuši**"
+          - "bijām **pametušas**"
+          - "būsim **pametuši**"
+          - "būsim **pametušas**"
+      - id: second person plural
+        values:
+          - "esat **pametuši**"
+          - "esat **pametušas**"
+          - "bijāt **pametuši**"
+          - "bijāt **pametušas**"
+          - "būsiet **pametuši**, būsit **pametuši**"
+          - "būsiet **pametušas**, būsit **pametušas**"
+      - id: third person plural
+        values:
+          - "ir **pametuši**"
+          - "ir **pametušas**"
+          - "bija **pametuši**"
+          - "bija **pametušas**"
+          - "būs **pametuši**"
+          - "būs **pametušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pamet**"
+      - id: first person plural
+        values:
+          - "**pametīsim**"
+      - id: second person plural
+        values:
+          - "**pametiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pamet**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pametot**"
+          - "**pametīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pametot**"
+          - "**pametīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pametot**"
+          - "**pametīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pametis**"
+          - "esot **pametuši**"
+          - "esot **pametusi**"
+          - "esot **pametušas**"
+      - id: perfect future
+        values:
+          - "būšot **pametis**"
+          - "būšot **pametuši**"
+          - "būšot **pametusi**"
+          - "būšot **pametušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pamestu
+          - pamestu
+          - pamestu
+          - pamestu
+      - id: past
+        values:
+          - "būtu **pametis**"
+          - "būtu **pametuši**"
+          - "būtu **pametusi**"
+          - "būtu **pametušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpamet**"
+      - id: past
+        values:
+          - "bija **jāpamet**"
+      - id: future
+        values:
+          - "būs **jāpamet**"
+      - id: reported
+        values:
+          - "esot **jāpamet**"
+      - id: conditional
+        values:
+          - "būtu **jāpamet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pametošs**"
+          - "**pametoši**"
+          - "**pametoša**"
+          - "**pametošas**"
+      - id: partly declinable
+        values:
+          - "**pamezdams**"
+          - "**pamezdami**"
+          - "**pamezdama**"
+          - "**pamezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pametot**"
+          - "**pametot**"
+          - "**pametot**"
+          - "**pametot**"
+      - id: indeclinable -am
+        values:
+          - "**pametam**"
+          - "**pametam**"
+          - "**pametam**"
+          - "**pametam**"
+      - id: past active
+        values:
+          - "**pametis**"
+          - "**pametuši**"
+          - "**pametusi**"
+          - "**pametušas**"
+      - id: present passive
+        values:
+          - "**pametams**"
+          - "**pametami**"
+          - "**pametama**"
+          - "**pametamas**"
+      - id: past passive
+        values:
+          - pamests
+          - pamesti
+          - pamesta
+          - pamestas

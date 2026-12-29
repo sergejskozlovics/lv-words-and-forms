@@ -1,0 +1,244 @@
+entry: velt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**veļu**"
+          - "**vēlu**"
+          - velšu
+      - id: second person singular
+        values:
+          - vel
+          - "**vēli**"
+          - velsi
+      - id: third person singular
+        values:
+          - "**veļ**"
+          - "**vēla**"
+          - vels
+      - id: first person plural
+        values:
+          - "**veļam**"
+          - "**vēlām**"
+          - velsim
+      - id: second person plural
+        values:
+          - "**veļat**"
+          - "**vēlāt**"
+          - "velsiet, velsit"
+      - id: third person plural
+        values:
+          - "**veļ**"
+          - "**vēla**"
+          - vels
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vēlis**"
+          - "esmu **vēlusi**"
+          - "biju **vēlis**"
+          - "biju **vēlusi**"
+          - "būšu **vēlis**"
+          - "būšu **vēlusi**"
+      - id: second person singular
+        values:
+          - "esi **vēlis**"
+          - "esi **vēlusi**"
+          - "biji **vēlis**"
+          - "biji **vēlusi**"
+          - "būsi **vēlis**"
+          - "būsi **vēlusi**"
+      - id: third person singular
+        values:
+          - "ir **vēlis**"
+          - "ir **vēlusi**"
+          - "bija **vēlis**"
+          - "bija **vēlusi**"
+          - "būs **vēlis**"
+          - "būs **vēlusi**"
+      - id: first person plural
+        values:
+          - "esam **vēluši**"
+          - "esam **vēlušas**"
+          - "bijām **vēluši**"
+          - "bijām **vēlušas**"
+          - "būsim **vēluši**"
+          - "būsim **vēlušas**"
+      - id: second person plural
+        values:
+          - "esat **vēluši**"
+          - "esat **vēlušas**"
+          - "bijāt **vēluši**"
+          - "bijāt **vēlušas**"
+          - "būsiet **vēluši**, būsit **vēluši**"
+          - "būsiet **vēlušas**, būsit **vēlušas**"
+      - id: third person plural
+        values:
+          - "ir **vēluši**"
+          - "ir **vēlušas**"
+          - "bija **vēluši**"
+          - "bija **vēlušas**"
+          - "būs **vēluši**"
+          - "būs **vēlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vel
+      - id: first person plural
+        values:
+          - velsim
+      - id: second person plural
+        values:
+          - veliet
+      - id: third person, singular and plural
+        values:
+          - "lai **veļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**veļot**"
+          - velšot
+      - id: second person, singular and plural
+        values:
+          - "**veļot**"
+          - velšot
+      - id: third person, singular and plural
+        values:
+          - "**veļot**"
+          - velšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vēlis**"
+          - "esot **vēluši**"
+          - "esot **vēlusi**"
+          - "esot **vēlušas**"
+      - id: perfect future
+        values:
+          - "būšot **vēlis**"
+          - "būšot **vēluši**"
+          - "būšot **vēlusi**"
+          - "būšot **vēlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - veltu
+          - veltu
+          - veltu
+          - veltu
+      - id: past
+        values:
+          - "būtu **vēlis**"
+          - "būtu **vēluši**"
+          - "būtu **vēlusi**"
+          - "būtu **vēlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāveļ**"
+      - id: past
+        values:
+          - "bija **jāveļ**"
+      - id: future
+        values:
+          - "būs **jāveļ**"
+      - id: reported
+        values:
+          - "esot **jāveļ**"
+      - id: conditional
+        values:
+          - "būtu **jāveļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**veļošs**"
+          - "**veļoši**"
+          - "**veļoša**"
+          - "**veļošas**"
+      - id: partly declinable
+        values:
+          - veldams
+          - veldami
+          - veldama
+          - veldamas
+      - id: indeclinable -ot
+        values:
+          - "**veļot**"
+          - "**veļot**"
+          - "**veļot**"
+          - "**veļot**"
+      - id: indeclinable -am
+        values:
+          - "**veļam**"
+          - "**veļam**"
+          - "**veļam**"
+          - "**veļam**"
+      - id: past active
+        values:
+          - "**vēlis**"
+          - "**vēluši**"
+          - "**vēlusi**"
+          - "**vēlušas**"
+      - id: present passive
+        values:
+          - "**veļams**"
+          - "**veļami**"
+          - "**veļama**"
+          - "**veļamas**"
+      - id: past passive
+        values:
+          - velts
+          - velti
+          - velta
+          - veltas

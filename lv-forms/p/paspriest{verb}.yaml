@@ -1,0 +1,244 @@
+entry: paspriest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paspriežu**"
+          - "**paspriedu**"
+          - "**paspriedīšu**"
+      - id: second person singular
+        values:
+          - "**paspried**"
+          - "**paspriedi**"
+          - "**paspriedīsi**"
+      - id: third person singular
+        values:
+          - "**paspriež**"
+          - "**pasprieda**"
+          - "**paspriedīs**"
+      - id: first person plural
+        values:
+          - "**paspriežam**"
+          - "**paspriedām**"
+          - "**paspriedīsim**"
+      - id: second person plural
+        values:
+          - "**paspriežat**"
+          - "**paspriedāt**"
+          - "**paspriedīsiet**, **paspriedīsit**"
+      - id: third person plural
+        values:
+          - "**paspriež**"
+          - "**pasprieda**"
+          - "**paspriedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paspriedis**"
+          - "esmu **paspriedusi**"
+          - "biju **paspriedis**"
+          - "biju **paspriedusi**"
+          - "būšu **paspriedis**"
+          - "būšu **paspriedusi**"
+      - id: second person singular
+        values:
+          - "esi **paspriedis**"
+          - "esi **paspriedusi**"
+          - "biji **paspriedis**"
+          - "biji **paspriedusi**"
+          - "būsi **paspriedis**"
+          - "būsi **paspriedusi**"
+      - id: third person singular
+        values:
+          - "ir **paspriedis**"
+          - "ir **paspriedusi**"
+          - "bija **paspriedis**"
+          - "bija **paspriedusi**"
+          - "būs **paspriedis**"
+          - "būs **paspriedusi**"
+      - id: first person plural
+        values:
+          - "esam **pasprieduši**"
+          - "esam **paspriedušas**"
+          - "bijām **pasprieduši**"
+          - "bijām **paspriedušas**"
+          - "būsim **pasprieduši**"
+          - "būsim **paspriedušas**"
+      - id: second person plural
+        values:
+          - "esat **pasprieduši**"
+          - "esat **paspriedušas**"
+          - "bijāt **pasprieduši**"
+          - "bijāt **paspriedušas**"
+          - "būsiet **pasprieduši**, būsit **pasprieduši**"
+          - "būsiet **paspriedušas**, būsit **paspriedušas**"
+      - id: third person plural
+        values:
+          - "ir **pasprieduši**"
+          - "ir **paspriedušas**"
+          - "bija **pasprieduši**"
+          - "bija **paspriedušas**"
+          - "būs **pasprieduši**"
+          - "būs **paspriedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paspried**"
+      - id: first person plural
+        values:
+          - "**paspriedīsim**, **paspriežam**"
+      - id: second person plural
+        values:
+          - "**paspriediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paspriež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paspriežot**"
+          - "**paspriedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**paspriežot**"
+          - "**paspriedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**paspriežot**"
+          - "**paspriedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paspriedis**"
+          - "esot **pasprieduši**"
+          - "esot **paspriedusi**"
+          - "esot **paspriedušas**"
+      - id: perfect future
+        values:
+          - "būšot **paspriedis**"
+          - "būšot **pasprieduši**"
+          - "būšot **paspriedusi**"
+          - "būšot **paspriedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paspriestu
+          - paspriestu
+          - paspriestu
+          - paspriestu
+      - id: past
+        values:
+          - "būtu **paspriedis**"
+          - "būtu **pasprieduši**"
+          - "būtu **paspriedusi**"
+          - "būtu **paspriedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaspriež**"
+      - id: past
+        values:
+          - "bija **jāpaspriež**"
+      - id: future
+        values:
+          - "būs **jāpaspriež**"
+      - id: reported
+        values:
+          - "esot **jāpaspriež**"
+      - id: conditional
+        values:
+          - "būtu **jāpaspriež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paspriežošs**"
+          - "**paspriežoši**"
+          - "**paspriežoša**"
+          - "**paspriežošas**"
+      - id: partly declinable
+        values:
+          - "**paspriezdams**"
+          - "**paspriezdami**"
+          - "**paspriezdama**"
+          - "**paspriezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**paspriežot**"
+          - "**paspriežot**"
+          - "**paspriežot**"
+          - "**paspriežot**"
+      - id: indeclinable -am
+        values:
+          - "**paspriežam**"
+          - "**paspriežam**"
+          - "**paspriežam**"
+          - "**paspriežam**"
+      - id: past active
+        values:
+          - "**paspriedis**"
+          - "**pasprieduši**"
+          - "**paspriedusi**"
+          - "**paspriedušas**"
+      - id: present passive
+        values:
+          - "**paspriežams**"
+          - "**paspriežami**"
+          - "**paspriežama**"
+          - "**paspriežamas**"
+      - id: past passive
+        values:
+          - paspriests
+          - paspriesti
+          - paspriesta
+          - paspriestas

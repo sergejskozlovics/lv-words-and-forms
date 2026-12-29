@@ -1,0 +1,244 @@
+entry: skaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**skauju**"
+          - "**skāvu**"
+          - skaušu
+      - id: second person singular
+        values:
+          - "**skauj**"
+          - "**skāvi**"
+          - skausi
+      - id: third person singular
+        values:
+          - "**skauj**"
+          - "**skāva**"
+          - skaus
+      - id: first person plural
+        values:
+          - "**skaujam**"
+          - "**skāvām**"
+          - skausim
+      - id: second person plural
+        values:
+          - "**skaujat**"
+          - "**skāvāt**"
+          - "skausiet, skausit"
+      - id: third person plural
+        values:
+          - "**skauj**"
+          - "**skāva**"
+          - skaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **skāvis**"
+          - "esmu **skāvusi**"
+          - "biju **skāvis**"
+          - "biju **skāvusi**"
+          - "būšu **skāvis**"
+          - "būšu **skāvusi**"
+      - id: second person singular
+        values:
+          - "esi **skāvis**"
+          - "esi **skāvusi**"
+          - "biji **skāvis**"
+          - "biji **skāvusi**"
+          - "būsi **skāvis**"
+          - "būsi **skāvusi**"
+      - id: third person singular
+        values:
+          - "ir **skāvis**"
+          - "ir **skāvusi**"
+          - "bija **skāvis**"
+          - "bija **skāvusi**"
+          - "būs **skāvis**"
+          - "būs **skāvusi**"
+      - id: first person plural
+        values:
+          - "esam **skāvuši**"
+          - "esam **skāvušas**"
+          - "bijām **skāvuši**"
+          - "bijām **skāvušas**"
+          - "būsim **skāvuši**"
+          - "būsim **skāvušas**"
+      - id: second person plural
+        values:
+          - "esat **skāvuši**"
+          - "esat **skāvušas**"
+          - "bijāt **skāvuši**"
+          - "bijāt **skāvušas**"
+          - "būsiet **skāvuši**, būsit **skāvuši**"
+          - "būsiet **skāvušas**, būsit **skāvušas**"
+      - id: third person plural
+        values:
+          - "ir **skāvuši**"
+          - "ir **skāvušas**"
+          - "bija **skāvuši**"
+          - "bija **skāvušas**"
+          - "būs **skāvuši**"
+          - "būs **skāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**skauj**"
+      - id: first person plural
+        values:
+          - skausim
+      - id: second person plural
+        values:
+          - "**skaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **skauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**skaujot**"
+          - skaušot
+      - id: second person, singular and plural
+        values:
+          - "**skaujot**"
+          - skaušot
+      - id: third person, singular and plural
+        values:
+          - "**skaujot**"
+          - skaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **skāvis**"
+          - "esot **skāvuši**"
+          - "esot **skāvusi**"
+          - "esot **skāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **skāvis**"
+          - "būšot **skāvuši**"
+          - "būšot **skāvusi**"
+          - "būšot **skāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - skautu
+          - skautu
+          - skautu
+          - skautu
+      - id: past
+        values:
+          - "būtu **skāvis**"
+          - "būtu **skāvuši**"
+          - "būtu **skāvusi**"
+          - "būtu **skāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāskauj**"
+      - id: past
+        values:
+          - "bija **jāskauj**"
+      - id: future
+        values:
+          - "būs **jāskauj**"
+      - id: reported
+        values:
+          - "esot **jāskauj**"
+      - id: conditional
+        values:
+          - "būtu **jāskauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**skaujošs**"
+          - "**skaujoši**"
+          - "**skaujoša**"
+          - "**skaujošas**"
+      - id: partly declinable
+        values:
+          - skaudams
+          - skaudami
+          - skaudama
+          - skaudamas
+      - id: indeclinable -ot
+        values:
+          - "**skaujot**"
+          - "**skaujot**"
+          - "**skaujot**"
+          - "**skaujot**"
+      - id: indeclinable -am
+        values:
+          - "**skaujam**"
+          - "**skaujam**"
+          - "**skaujam**"
+          - "**skaujam**"
+      - id: past active
+        values:
+          - "**skāvis**"
+          - "**skāvuši**"
+          - "**skāvusi**"
+          - "**skāvušas**"
+      - id: present passive
+        values:
+          - "**skaujams**"
+          - "**skaujami**"
+          - "**skaujama**"
+          - "**skaujamas**"
+      - id: past passive
+        values:
+          - skauts
+          - skauti
+          - skauta
+          - skautas

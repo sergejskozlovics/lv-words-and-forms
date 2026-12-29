@@ -1,0 +1,244 @@
+entry: ienīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ienīstu
+          - "**ienīdu**"
+          - "**ienīdīšu**"
+      - id: second person singular
+        values:
+          - ienīsti
+          - "**ienīdi**"
+          - "**ienīdīsi**"
+      - id: third person singular
+        values:
+          - ienīst
+          - "**ienīda**"
+          - "**ienīdīs**"
+      - id: first person plural
+        values:
+          - ienīstam
+          - "**ienīdām**"
+          - "**ienīdīsim**"
+      - id: second person plural
+        values:
+          - ienīstat
+          - "**ienīdāt**"
+          - "**ienīdīsiet**, **ienīdīsit**"
+      - id: third person plural
+        values:
+          - ienīst
+          - "**ienīda**"
+          - "**ienīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ienīdis**"
+          - "esmu **ienīdusi**"
+          - "biju **ienīdis**"
+          - "biju **ienīdusi**"
+          - "būšu **ienīdis**"
+          - "būšu **ienīdusi**"
+      - id: second person singular
+        values:
+          - "esi **ienīdis**"
+          - "esi **ienīdusi**"
+          - "biji **ienīdis**"
+          - "biji **ienīdusi**"
+          - "būsi **ienīdis**"
+          - "būsi **ienīdusi**"
+      - id: third person singular
+        values:
+          - "ir **ienīdis**"
+          - "ir **ienīdusi**"
+          - "bija **ienīdis**"
+          - "bija **ienīdusi**"
+          - "būs **ienīdis**"
+          - "būs **ienīdusi**"
+      - id: first person plural
+        values:
+          - "esam **ienīduši**"
+          - "esam **ienīdušas**"
+          - "bijām **ienīduši**"
+          - "bijām **ienīdušas**"
+          - "būsim **ienīduši**"
+          - "būsim **ienīdušas**"
+      - id: second person plural
+        values:
+          - "esat **ienīduši**"
+          - "esat **ienīdušas**"
+          - "bijāt **ienīduši**"
+          - "bijāt **ienīdušas**"
+          - "būsiet **ienīduši**, būsit **ienīduši**"
+          - "būsiet **ienīdušas**, būsit **ienīdušas**"
+      - id: third person plural
+        values:
+          - "ir **ienīduši**"
+          - "ir **ienīdušas**"
+          - "bija **ienīduši**"
+          - "bija **ienīdušas**"
+          - "būs **ienīduši**"
+          - "būs **ienīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ienīsti
+      - id: first person plural
+        values:
+          - "**ienīdīsim**"
+      - id: second person plural
+        values:
+          - ienīstiet
+      - id: third person, singular and plural
+        values:
+          - lai ienīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - ienīstot
+          - "**ienīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - ienīstot
+          - "**ienīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - ienīstot
+          - "**ienīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ienīdis**"
+          - "esot **ienīduši**"
+          - "esot **ienīdusi**"
+          - "esot **ienīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **ienīdis**"
+          - "būšot **ienīduši**"
+          - "būšot **ienīdusi**"
+          - "būšot **ienīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ienīstu
+          - ienīstu
+          - ienīstu
+          - ienīstu
+      - id: past
+        values:
+          - "būtu **ienīdis**"
+          - "būtu **ienīduši**"
+          - "būtu **ienīdusi**"
+          - "būtu **ienīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāienīst
+      - id: past
+        values:
+          - bija jāienīst
+      - id: future
+        values:
+          - būs jāienīst
+      - id: reported
+        values:
+          - esot jāienīst
+      - id: conditional
+        values:
+          - būtu jāienīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ienīstošs
+          - ienīstoši
+          - ienīstoša
+          - ienīstošas
+      - id: partly declinable
+        values:
+          - "**ienīzdams**"
+          - "**ienīzdami**"
+          - "**ienīzdama**"
+          - "**ienīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - ienīstot
+          - ienīstot
+          - ienīstot
+          - ienīstot
+      - id: indeclinable -am
+        values:
+          - ienīstam
+          - ienīstam
+          - ienīstam
+          - ienīstam
+      - id: past active
+        values:
+          - "**ienīdis**"
+          - "**ienīduši**"
+          - "**ienīdusi**"
+          - "**ienīdušas**"
+      - id: present passive
+        values:
+          - ienīstams
+          - ienīstami
+          - ienīstama
+          - ienīstamas
+      - id: past passive
+        values:
+          - ienīsts
+          - ienīsti
+          - ienīsta
+          - ienīstas

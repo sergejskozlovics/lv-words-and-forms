@@ -1,0 +1,244 @@
+entry: kalt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kaļu**"
+          - kalu
+          - kalšu
+      - id: second person singular
+        values:
+          - kal
+          - kali
+          - kalsi
+      - id: third person singular
+        values:
+          - "**kaļ**"
+          - kala
+          - kals
+      - id: first person plural
+        values:
+          - "**kaļam**"
+          - kalām
+          - kalsim
+      - id: second person plural
+        values:
+          - "**kaļat**"
+          - kalāt
+          - "kalsiet, kalsit"
+      - id: third person plural
+        values:
+          - "**kaļ**"
+          - kala
+          - kals
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu kalis
+          - esmu kalusi
+          - biju kalis
+          - biju kalusi
+          - būšu kalis
+          - būšu kalusi
+      - id: second person singular
+        values:
+          - esi kalis
+          - esi kalusi
+          - biji kalis
+          - biji kalusi
+          - būsi kalis
+          - būsi kalusi
+      - id: third person singular
+        values:
+          - ir kalis
+          - ir kalusi
+          - bija kalis
+          - bija kalusi
+          - būs kalis
+          - būs kalusi
+      - id: first person plural
+        values:
+          - esam kaluši
+          - esam kalušas
+          - bijām kaluši
+          - bijām kalušas
+          - būsim kaluši
+          - būsim kalušas
+      - id: second person plural
+        values:
+          - esat kaluši
+          - esat kalušas
+          - bijāt kaluši
+          - bijāt kalušas
+          - "būsiet kaluši, būsit kaluši"
+          - "būsiet kalušas, būsit kalušas"
+      - id: third person plural
+        values:
+          - ir kaluši
+          - ir kalušas
+          - bija kaluši
+          - bija kalušas
+          - būs kaluši
+          - būs kalušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kal
+      - id: first person plural
+        values:
+          - kalsim
+      - id: second person plural
+        values:
+          - kaliet
+      - id: third person, singular and plural
+        values:
+          - "lai **kaļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kaļot**"
+          - kalšot
+      - id: second person, singular and plural
+        values:
+          - "**kaļot**"
+          - kalšot
+      - id: third person, singular and plural
+        values:
+          - "**kaļot**"
+          - kalšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot kalis
+          - esot kaluši
+          - esot kalusi
+          - esot kalušas
+      - id: perfect future
+        values:
+          - būšot kalis
+          - būšot kaluši
+          - būšot kalusi
+          - būšot kalušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kaltu
+          - kaltu
+          - kaltu
+          - kaltu
+      - id: past
+        values:
+          - būtu kalis
+          - būtu kaluši
+          - būtu kalusi
+          - būtu kalušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākaļ**"
+      - id: past
+        values:
+          - "bija **jākaļ**"
+      - id: future
+        values:
+          - "būs **jākaļ**"
+      - id: reported
+        values:
+          - "esot **jākaļ**"
+      - id: conditional
+        values:
+          - "būtu **jākaļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kaļošs**"
+          - "**kaļoši**"
+          - "**kaļoša**"
+          - "**kaļošas**"
+      - id: partly declinable
+        values:
+          - kaldams
+          - kaldami
+          - kaldama
+          - kaldamas
+      - id: indeclinable -ot
+        values:
+          - "**kaļot**"
+          - "**kaļot**"
+          - "**kaļot**"
+          - "**kaļot**"
+      - id: indeclinable -am
+        values:
+          - "**kaļam**"
+          - "**kaļam**"
+          - "**kaļam**"
+          - "**kaļam**"
+      - id: past active
+        values:
+          - kalis
+          - kaluši
+          - kalusi
+          - kalušas
+      - id: present passive
+        values:
+          - "**kaļams**"
+          - "**kaļami**"
+          - "**kaļama**"
+          - "**kaļamas**"
+      - id: past passive
+        values:
+          - kalts
+          - kalti
+          - kalta
+          - kaltas

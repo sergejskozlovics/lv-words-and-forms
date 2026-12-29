@@ -1,0 +1,244 @@
+entry: sasalt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sasalstu
+          - sasalu
+          - sasalšu
+      - id: second person singular
+        values:
+          - sasalsti
+          - sasali
+          - sasalsi
+      - id: third person singular
+        values:
+          - sasalst
+          - sasala
+          - sasals
+      - id: first person plural
+        values:
+          - sasalstam
+          - sasalām
+          - sasalsim
+      - id: second person plural
+        values:
+          - sasalstat
+          - sasalāt
+          - "sasalsiet, sasalsit"
+      - id: third person plural
+        values:
+          - sasalst
+          - sasala
+          - sasals
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sasalis
+          - esmu sasalusi
+          - biju sasalis
+          - biju sasalusi
+          - būšu sasalis
+          - būšu sasalusi
+      - id: second person singular
+        values:
+          - esi sasalis
+          - esi sasalusi
+          - biji sasalis
+          - biji sasalusi
+          - būsi sasalis
+          - būsi sasalusi
+      - id: third person singular
+        values:
+          - ir sasalis
+          - ir sasalusi
+          - bija sasalis
+          - bija sasalusi
+          - būs sasalis
+          - būs sasalusi
+      - id: first person plural
+        values:
+          - esam sasaluši
+          - esam sasalušas
+          - bijām sasaluši
+          - bijām sasalušas
+          - būsim sasaluši
+          - būsim sasalušas
+      - id: second person plural
+        values:
+          - esat sasaluši
+          - esat sasalušas
+          - bijāt sasaluši
+          - bijāt sasalušas
+          - "būsiet sasaluši, būsit sasaluši"
+          - "būsiet sasalušas, būsit sasalušas"
+      - id: third person plural
+        values:
+          - ir sasaluši
+          - ir sasalušas
+          - bija sasaluši
+          - bija sasalušas
+          - būs sasaluši
+          - būs sasalušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sasalsti
+      - id: first person plural
+        values:
+          - sasalsim
+      - id: second person plural
+        values:
+          - sasalstiet
+      - id: third person, singular and plural
+        values:
+          - lai sasalst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sasalstot
+          - sasalšot
+      - id: second person, singular and plural
+        values:
+          - sasalstot
+          - sasalšot
+      - id: third person, singular and plural
+        values:
+          - sasalstot
+          - sasalšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sasalis
+          - esot sasaluši
+          - esot sasalusi
+          - esot sasalušas
+      - id: perfect future
+        values:
+          - būšot sasalis
+          - būšot sasaluši
+          - būšot sasalusi
+          - būšot sasalušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sasaltu
+          - sasaltu
+          - sasaltu
+          - sasaltu
+      - id: past
+        values:
+          - būtu sasalis
+          - būtu sasaluši
+          - būtu sasalusi
+          - būtu sasalušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsasalst
+      - id: past
+        values:
+          - bija jāsasalst
+      - id: future
+        values:
+          - būs jāsasalst
+      - id: reported
+        values:
+          - esot jāsasalst
+      - id: conditional
+        values:
+          - būtu jāsasalst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sasalstošs
+          - sasalstoši
+          - sasalstoša
+          - sasalstošas
+      - id: partly declinable
+        values:
+          - sasaldams
+          - sasaldami
+          - sasaldama
+          - sasaldamas
+      - id: indeclinable -ot
+        values:
+          - sasalstot
+          - sasalstot
+          - sasalstot
+          - sasalstot
+      - id: indeclinable -am
+        values:
+          - sasalstam
+          - sasalstam
+          - sasalstam
+          - sasalstam
+      - id: past active
+        values:
+          - sasalis
+          - sasaluši
+          - sasalusi
+          - sasalušas
+      - id: present passive
+        values:
+          - sasalstams
+          - sasalstami
+          - sasalstama
+          - sasalstamas
+      - id: past passive
+        values:
+          - sasalts
+          - sasalti
+          - sasalta
+          - sasaltas

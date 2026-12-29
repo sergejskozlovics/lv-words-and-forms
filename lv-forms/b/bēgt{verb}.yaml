@@ -1,0 +1,244 @@
+entry: bēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bēgu
+          - bēgu
+          - bēgšu
+      - id: second person singular
+        values:
+          - "**bēdz**"
+          - bēgi
+          - bēgsi
+      - id: third person singular
+        values:
+          - bēg
+          - bēga
+          - bēgs
+      - id: first person plural
+        values:
+          - bēgam
+          - bēgām
+          - bēgsim
+      - id: second person plural
+        values:
+          - bēgat
+          - bēgāt
+          - "bēgsiet, bēgsit"
+      - id: third person plural
+        values:
+          - bēg
+          - bēga
+          - bēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **bēdzis**"
+          - esmu bēgusi
+          - "biju **bēdzis**"
+          - biju bēgusi
+          - "būšu **bēdzis**"
+          - būšu bēgusi
+      - id: second person singular
+        values:
+          - "esi **bēdzis**"
+          - esi bēgusi
+          - "biji **bēdzis**"
+          - biji bēgusi
+          - "būsi **bēdzis**"
+          - būsi bēgusi
+      - id: third person singular
+        values:
+          - "ir **bēdzis**"
+          - ir bēgusi
+          - "bija **bēdzis**"
+          - bija bēgusi
+          - "būs **bēdzis**"
+          - būs bēgusi
+      - id: first person plural
+        values:
+          - esam bēguši
+          - esam bēgušas
+          - bijām bēguši
+          - bijām bēgušas
+          - būsim bēguši
+          - būsim bēgušas
+      - id: second person plural
+        values:
+          - esat bēguši
+          - esat bēgušas
+          - bijāt bēguši
+          - bijāt bēgušas
+          - "būsiet bēguši, būsit bēguši"
+          - "būsiet bēgušas, būsit bēgušas"
+      - id: third person plural
+        values:
+          - ir bēguši
+          - ir bēgušas
+          - bija bēguši
+          - bija bēgušas
+          - būs bēguši
+          - būs bēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**bēdz**"
+      - id: first person plural
+        values:
+          - bēgsim
+      - id: second person plural
+        values:
+          - "**bēdziet**"
+      - id: third person, singular and plural
+        values:
+          - lai bēg
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - bēgot
+          - bēgšot
+      - id: second person, singular and plural
+        values:
+          - bēgot
+          - bēgšot
+      - id: third person, singular and plural
+        values:
+          - bēgot
+          - bēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **bēdzis**"
+          - esot bēguši
+          - esot bēgusi
+          - esot bēgušas
+      - id: perfect future
+        values:
+          - "būšot **bēdzis**"
+          - būšot bēguši
+          - būšot bēgusi
+          - būšot bēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bēgtu
+          - bēgtu
+          - bēgtu
+          - bēgtu
+      - id: past
+        values:
+          - "būtu **bēdzis**"
+          - būtu bēguši
+          - būtu bēgusi
+          - būtu bēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jābēg
+      - id: past
+        values:
+          - bija jābēg
+      - id: future
+        values:
+          - būs jābēg
+      - id: reported
+        values:
+          - esot jābēg
+      - id: conditional
+        values:
+          - būtu jābēg
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bēgošs
+          - bēgoši
+          - bēgoša
+          - bēgošas
+      - id: partly declinable
+        values:
+          - bēgdams
+          - bēgdami
+          - bēgdama
+          - bēgdamas
+      - id: indeclinable -ot
+        values:
+          - bēgot
+          - bēgot
+          - bēgot
+          - bēgot
+      - id: indeclinable -am
+        values:
+          - bēgam
+          - bēgam
+          - bēgam
+          - bēgam
+      - id: past active
+        values:
+          - "**bēdzis**"
+          - bēguši
+          - bēgusi
+          - bēgušas
+      - id: present passive
+        values:
+          - bēgams
+          - bēgami
+          - bēgama
+          - bēgamas
+      - id: past passive
+        values:
+          - bēgts
+          - bēgti
+          - bēgta
+          - bēgtas

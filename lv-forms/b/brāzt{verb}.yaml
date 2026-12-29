@@ -1,0 +1,244 @@
+entry: brāzt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**brāžu**"
+          - brāzu
+          - brāzīšu
+      - id: second person singular
+        values:
+          - brāz
+          - brāzi
+          - brāzīsi
+      - id: third person singular
+        values:
+          - "**brāž**"
+          - brāza
+          - brāzīs
+      - id: first person plural
+        values:
+          - "**brāžam**"
+          - brāzām
+          - brāzīsim
+      - id: second person plural
+        values:
+          - "**brāžat**"
+          - brāzāt
+          - "brāzīsiet, brāzīsit"
+      - id: third person plural
+        values:
+          - "**brāž**"
+          - brāza
+          - brāzīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu brāzis
+          - esmu brāzusi
+          - biju brāzis
+          - biju brāzusi
+          - būšu brāzis
+          - būšu brāzusi
+      - id: second person singular
+        values:
+          - esi brāzis
+          - esi brāzusi
+          - biji brāzis
+          - biji brāzusi
+          - būsi brāzis
+          - būsi brāzusi
+      - id: third person singular
+        values:
+          - ir brāzis
+          - ir brāzusi
+          - bija brāzis
+          - bija brāzusi
+          - būs brāzis
+          - būs brāzusi
+      - id: first person plural
+        values:
+          - esam brāzuši
+          - esam brāzušas
+          - bijām brāzuši
+          - bijām brāzušas
+          - būsim brāzuši
+          - būsim brāzušas
+      - id: second person plural
+        values:
+          - esat brāzuši
+          - esat brāzušas
+          - bijāt brāzuši
+          - bijāt brāzušas
+          - "būsiet brāzuši, būsit brāzuši"
+          - "būsiet brāzušas, būsit brāzušas"
+      - id: third person plural
+        values:
+          - ir brāzuši
+          - ir brāzušas
+          - bija brāzuši
+          - bija brāzušas
+          - būs brāzuši
+          - būs brāzušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - brāz
+      - id: first person plural
+        values:
+          - brāzīsim
+      - id: second person plural
+        values:
+          - brāziet
+      - id: third person, singular and plural
+        values:
+          - "lai **brāž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**brāžot**"
+          - brāzīšot
+      - id: second person, singular and plural
+        values:
+          - "**brāžot**"
+          - brāzīšot
+      - id: third person, singular and plural
+        values:
+          - "**brāžot**"
+          - brāzīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot brāzis
+          - esot brāzuši
+          - esot brāzusi
+          - esot brāzušas
+      - id: perfect future
+        values:
+          - būšot brāzis
+          - būšot brāzuši
+          - būšot brāzusi
+          - būšot brāzušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - brāztu
+          - brāztu
+          - brāztu
+          - brāztu
+      - id: past
+        values:
+          - būtu brāzis
+          - būtu brāzuši
+          - būtu brāzusi
+          - būtu brāzušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jābrāž**"
+      - id: past
+        values:
+          - "bija **jābrāž**"
+      - id: future
+        values:
+          - "būs **jābrāž**"
+      - id: reported
+        values:
+          - "esot **jābrāž**"
+      - id: conditional
+        values:
+          - "būtu **jābrāž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**brāžošs**"
+          - "**brāžoši**"
+          - "**brāžoša**"
+          - "**brāžošas**"
+      - id: partly declinable
+        values:
+          - brāzdams
+          - brāzdami
+          - brāzdama
+          - brāzdamas
+      - id: indeclinable -ot
+        values:
+          - "**brāžot**"
+          - "**brāžot**"
+          - "**brāžot**"
+          - "**brāžot**"
+      - id: indeclinable -am
+        values:
+          - "**brāžam**"
+          - "**brāžam**"
+          - "**brāžam**"
+          - "**brāžam**"
+      - id: past active
+        values:
+          - brāzis
+          - brāzuši
+          - brāzusi
+          - brāzušas
+      - id: present passive
+        values:
+          - "**brāžams**"
+          - "**brāžami**"
+          - "**brāžama**"
+          - "**brāžamas**"
+      - id: past passive
+        values:
+          - brāzts
+          - brāzti
+          - brāzta
+          - brāztas

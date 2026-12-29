@@ -1,0 +1,244 @@
+entry: aizliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizleju**"
+          - "**aizlēju**"
+          - aizliešu
+      - id: second person singular
+        values:
+          - "**aizlej**"
+          - "**aizlēji**"
+          - aizliesi
+      - id: third person singular
+        values:
+          - "**aizlej**"
+          - "**aizlēja**"
+          - aizlies
+      - id: first person plural
+        values:
+          - "**aizlejam**"
+          - "**aizlējām**"
+          - aizliesim
+      - id: second person plural
+        values:
+          - "**aizlejat**"
+          - "**aizlējāt**"
+          - "aizliesiet, aizliesit"
+      - id: third person plural
+        values:
+          - "**aizlej**"
+          - "**aizlēja**"
+          - aizlies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizlējis**"
+          - "esmu **aizlējusi**"
+          - "biju **aizlējis**"
+          - "biju **aizlējusi**"
+          - "būšu **aizlējis**"
+          - "būšu **aizlējusi**"
+      - id: second person singular
+        values:
+          - "esi **aizlējis**"
+          - "esi **aizlējusi**"
+          - "biji **aizlējis**"
+          - "biji **aizlējusi**"
+          - "būsi **aizlējis**"
+          - "būsi **aizlējusi**"
+      - id: third person singular
+        values:
+          - "ir **aizlējis**"
+          - "ir **aizlējusi**"
+          - "bija **aizlējis**"
+          - "bija **aizlējusi**"
+          - "būs **aizlējis**"
+          - "būs **aizlējusi**"
+      - id: first person plural
+        values:
+          - "esam **aizlējuši**"
+          - "esam **aizlējušas**"
+          - "bijām **aizlējuši**"
+          - "bijām **aizlējušas**"
+          - "būsim **aizlējuši**"
+          - "būsim **aizlējušas**"
+      - id: second person plural
+        values:
+          - "esat **aizlējuši**"
+          - "esat **aizlējušas**"
+          - "bijāt **aizlējuši**"
+          - "bijāt **aizlējušas**"
+          - "būsiet **aizlējuši**, būsit **aizlējuši**"
+          - "būsiet **aizlējušas**, būsit **aizlējušas**"
+      - id: third person plural
+        values:
+          - "ir **aizlējuši**"
+          - "ir **aizlējušas**"
+          - "bija **aizlējuši**"
+          - "bija **aizlējušas**"
+          - "būs **aizlējuši**"
+          - "būs **aizlējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizlej**"
+      - id: first person plural
+        values:
+          - aizliesim
+      - id: second person plural
+        values:
+          - "**aizlejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizlej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizlejot**"
+          - aizliešot
+      - id: second person, singular and plural
+        values:
+          - "**aizlejot**"
+          - aizliešot
+      - id: third person, singular and plural
+        values:
+          - "**aizlejot**"
+          - aizliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizlējis**"
+          - "esot **aizlējuši**"
+          - "esot **aizlējusi**"
+          - "esot **aizlējušas**"
+      - id: perfect future
+        values:
+          - "būšot **aizlējis**"
+          - "būšot **aizlējuši**"
+          - "būšot **aizlējusi**"
+          - "būšot **aizlējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizlietu
+          - aizlietu
+          - aizlietu
+          - aizlietu
+      - id: past
+        values:
+          - "būtu **aizlējis**"
+          - "būtu **aizlējuši**"
+          - "būtu **aizlējusi**"
+          - "būtu **aizlējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizlej**"
+      - id: past
+        values:
+          - "bija **jāaizlej**"
+      - id: future
+        values:
+          - "būs **jāaizlej**"
+      - id: reported
+        values:
+          - "esot **jāaizlej**"
+      - id: conditional
+        values:
+          - "būtu **jāaizlej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizlejošs**"
+          - "**aizlejoši**"
+          - "**aizlejoša**"
+          - "**aizlejošas**"
+      - id: partly declinable
+        values:
+          - aizliedams
+          - aizliedami
+          - aizliedama
+          - aizliedamas
+      - id: indeclinable -ot
+        values:
+          - "**aizlejot**"
+          - "**aizlejot**"
+          - "**aizlejot**"
+          - "**aizlejot**"
+      - id: indeclinable -am
+        values:
+          - "**aizlejam**"
+          - "**aizlejam**"
+          - "**aizlejam**"
+          - "**aizlejam**"
+      - id: past active
+        values:
+          - "**aizlējis**"
+          - "**aizlējuši**"
+          - "**aizlējusi**"
+          - "**aizlējušas**"
+      - id: present passive
+        values:
+          - "**aizlejams**"
+          - "**aizlejami**"
+          - "**aizlejama**"
+          - "**aizlejamas**"
+      - id: past passive
+        values:
+          - aizliets
+          - aizlieti
+          - aizlieta
+          - aizlietas

@@ -1,0 +1,244 @@
+entry: pierast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pierodu**"
+          - "**pieradu**"
+          - "**pieradīšu**"
+      - id: second person singular
+        values:
+          - "**pierodi**"
+          - "**pieradi**"
+          - "**pieradīsi**"
+      - id: third person singular
+        values:
+          - "**pierod**"
+          - "**pierada**"
+          - "**pieradīs**"
+      - id: first person plural
+        values:
+          - "**pierodam**"
+          - "**pieradām**"
+          - "**pieradīsim**"
+      - id: second person plural
+        values:
+          - "**pierodat**"
+          - "**pieradāt**"
+          - "**pieradīsiet**, **pieradīsit**"
+      - id: third person plural
+        values:
+          - "**pierod**"
+          - "**pierada**"
+          - "**pieradīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pieradis**"
+          - "esmu **pieradusi**"
+          - "biju **pieradis**"
+          - "biju **pieradusi**"
+          - "būšu **pieradis**"
+          - "būšu **pieradusi**"
+      - id: second person singular
+        values:
+          - "esi **pieradis**"
+          - "esi **pieradusi**"
+          - "biji **pieradis**"
+          - "biji **pieradusi**"
+          - "būsi **pieradis**"
+          - "būsi **pieradusi**"
+      - id: third person singular
+        values:
+          - "ir **pieradis**"
+          - "ir **pieradusi**"
+          - "bija **pieradis**"
+          - "bija **pieradusi**"
+          - "būs **pieradis**"
+          - "būs **pieradusi**"
+      - id: first person plural
+        values:
+          - "esam **pieraduši**"
+          - "esam **pieradušas**"
+          - "bijām **pieraduši**"
+          - "bijām **pieradušas**"
+          - "būsim **pieraduši**"
+          - "būsim **pieradušas**"
+      - id: second person plural
+        values:
+          - "esat **pieraduši**"
+          - "esat **pieradušas**"
+          - "bijāt **pieraduši**"
+          - "bijāt **pieradušas**"
+          - "būsiet **pieraduši**, būsit **pieraduši**"
+          - "būsiet **pieradušas**, būsit **pieradušas**"
+      - id: third person plural
+        values:
+          - "ir **pieraduši**"
+          - "ir **pieradušas**"
+          - "bija **pieraduši**"
+          - "bija **pieradušas**"
+          - "būs **pieraduši**"
+          - "būs **pieradušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pierodi**"
+      - id: first person plural
+        values:
+          - "**pieradīsim**"
+      - id: second person plural
+        values:
+          - "**pierodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pierod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pierodot**"
+          - "**pieradīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pierodot**"
+          - "**pieradīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pierodot**"
+          - "**pieradīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pieradis**"
+          - "esot **pieraduši**"
+          - "esot **pieradusi**"
+          - "esot **pieradušas**"
+      - id: perfect future
+        values:
+          - "būšot **pieradis**"
+          - "būšot **pieraduši**"
+          - "būšot **pieradusi**"
+          - "būšot **pieradušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pierastu
+          - pierastu
+          - pierastu
+          - pierastu
+      - id: past
+        values:
+          - "būtu **pieradis**"
+          - "būtu **pieraduši**"
+          - "būtu **pieradusi**"
+          - "būtu **pieradušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpierod**"
+      - id: past
+        values:
+          - "bija **jāpierod**"
+      - id: future
+        values:
+          - "būs **jāpierod**"
+      - id: reported
+        values:
+          - "esot **jāpierod**"
+      - id: conditional
+        values:
+          - "būtu **jāpierod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pierodošs**"
+          - "**pierodoši**"
+          - "**pierodoša**"
+          - "**pierodošas**"
+      - id: partly declinable
+        values:
+          - "**pierazdams**"
+          - "**pierazdami**"
+          - "**pierazdama**"
+          - "**pierazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pierodot**"
+          - "**pierodot**"
+          - "**pierodot**"
+          - "**pierodot**"
+      - id: indeclinable -am
+        values:
+          - "**pierodam**"
+          - "**pierodam**"
+          - "**pierodam**"
+          - "**pierodam**"
+      - id: past active
+        values:
+          - "**pieradis**"
+          - "**pieraduši**"
+          - "**pieradusi**"
+          - "**pieradušas**"
+      - id: present passive
+        values:
+          - "**pierodams**"
+          - "**pierodami**"
+          - "**pierodama**"
+          - "**pierodamas**"
+      - id: past passive
+        values:
+          - pierasts
+          - pierasti
+          - pierasta
+          - pierastas

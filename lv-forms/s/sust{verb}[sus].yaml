@@ -1,0 +1,245 @@
+entry: sust
+part-of-speech: verb
+conjugation: 1
+variant: sus
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - susu
+          - susu
+          - susīšu
+      - id: second person singular
+        values:
+          - sus
+          - susi
+          - susīsi
+      - id: third person singular
+        values:
+          - sus
+          - susa
+          - susīs
+      - id: first person plural
+        values:
+          - susam
+          - susām
+          - susīsim
+      - id: second person plural
+        values:
+          - susat
+          - susāt
+          - "susīsiet, susīsit"
+      - id: third person plural
+        values:
+          - sus
+          - susa
+          - susīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu susis
+          - esmu sususi
+          - biju susis
+          - biju sususi
+          - būšu susis
+          - būšu sususi
+      - id: second person singular
+        values:
+          - esi susis
+          - esi sususi
+          - biji susis
+          - biji sususi
+          - būsi susis
+          - būsi sususi
+      - id: third person singular
+        values:
+          - ir susis
+          - ir sususi
+          - bija susis
+          - bija sususi
+          - būs susis
+          - būs sususi
+      - id: first person plural
+        values:
+          - esam susuši
+          - esam susušas
+          - bijām susuši
+          - bijām susušas
+          - būsim susuši
+          - būsim susušas
+      - id: second person plural
+        values:
+          - esat susuši
+          - esat susušas
+          - bijāt susuši
+          - bijāt susušas
+          - "būsiet susuši, būsit susuši"
+          - "būsiet susušas, būsit susušas"
+      - id: third person plural
+        values:
+          - ir susuši
+          - ir susušas
+          - bija susuši
+          - bija susušas
+          - būs susuši
+          - būs susušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sus
+      - id: first person plural
+        values:
+          - "susīsim, susam"
+      - id: second person plural
+        values:
+          - susiet
+      - id: third person, singular and plural
+        values:
+          - lai sus
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - susot
+          - susīšot
+      - id: second person, singular and plural
+        values:
+          - susot
+          - susīšot
+      - id: third person, singular and plural
+        values:
+          - susot
+          - susīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot susis
+          - esot susuši
+          - esot sususi
+          - esot susušas
+      - id: perfect future
+        values:
+          - būšot susis
+          - būšot susuši
+          - būšot sususi
+          - būšot susušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sustu
+          - sustu
+          - sustu
+          - sustu
+      - id: past
+        values:
+          - būtu susis
+          - būtu susuši
+          - būtu sususi
+          - būtu susušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsus
+      - id: past
+        values:
+          - bija jāsus
+      - id: future
+        values:
+          - būs jāsus
+      - id: reported
+        values:
+          - esot jāsus
+      - id: conditional
+        values:
+          - būtu jāsus
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - susošs
+          - susoši
+          - susoša
+          - susošas
+      - id: partly declinable
+        values:
+          - susdams
+          - susdami
+          - susdama
+          - susdamas
+      - id: indeclinable -ot
+        values:
+          - susot
+          - susot
+          - susot
+          - susot
+      - id: indeclinable -am
+        values:
+          - susam
+          - susam
+          - susam
+          - susam
+      - id: past active
+        values:
+          - susis
+          - susuši
+          - sususi
+          - susušas
+      - id: present passive
+        values:
+          - susams
+          - susami
+          - susama
+          - susamas
+      - id: past passive
+        values:
+          - susts
+          - susti
+          - susta
+          - sustas

@@ -1,0 +1,244 @@
+entry: graust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**graužu**"
+          - "**graudu**"
+          - "**graudīšu**"
+      - id: second person singular
+        values:
+          - "**graud**"
+          - "**graudi**"
+          - "**graudīsi**"
+      - id: third person singular
+        values:
+          - "**grauž**"
+          - "**grauda**"
+          - "**graudīs**"
+      - id: first person plural
+        values:
+          - "**graužam**"
+          - "**graudām**"
+          - "**graudīsim**"
+      - id: second person plural
+        values:
+          - "**graužat**"
+          - "**graudāt**"
+          - "**graudīsiet**, **graudīsit**"
+      - id: third person plural
+        values:
+          - "**grauž**"
+          - "**grauda**"
+          - "**graudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **graudis**"
+          - "esmu **graudusi**"
+          - "biju **graudis**"
+          - "biju **graudusi**"
+          - "būšu **graudis**"
+          - "būšu **graudusi**"
+      - id: second person singular
+        values:
+          - "esi **graudis**"
+          - "esi **graudusi**"
+          - "biji **graudis**"
+          - "biji **graudusi**"
+          - "būsi **graudis**"
+          - "būsi **graudusi**"
+      - id: third person singular
+        values:
+          - "ir **graudis**"
+          - "ir **graudusi**"
+          - "bija **graudis**"
+          - "bija **graudusi**"
+          - "būs **graudis**"
+          - "būs **graudusi**"
+      - id: first person plural
+        values:
+          - "esam **grauduši**"
+          - "esam **graudušas**"
+          - "bijām **grauduši**"
+          - "bijām **graudušas**"
+          - "būsim **grauduši**"
+          - "būsim **graudušas**"
+      - id: second person plural
+        values:
+          - "esat **grauduši**"
+          - "esat **graudušas**"
+          - "bijāt **grauduši**"
+          - "bijāt **graudušas**"
+          - "būsiet **grauduši**, būsit **grauduši**"
+          - "būsiet **graudušas**, būsit **graudušas**"
+      - id: third person plural
+        values:
+          - "ir **grauduši**"
+          - "ir **graudušas**"
+          - "bija **grauduši**"
+          - "bija **graudušas**"
+          - "būs **grauduši**"
+          - "būs **graudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**graud**"
+      - id: first person plural
+        values:
+          - "**graudīsim**, **graužam**"
+      - id: second person plural
+        values:
+          - "**graudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **grauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**graužot**"
+          - "**graudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**graužot**"
+          - "**graudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**graužot**"
+          - "**graudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **graudis**"
+          - "esot **grauduši**"
+          - "esot **graudusi**"
+          - "esot **graudušas**"
+      - id: perfect future
+        values:
+          - "būšot **graudis**"
+          - "būšot **grauduši**"
+          - "būšot **graudusi**"
+          - "būšot **graudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - graustu
+          - graustu
+          - graustu
+          - graustu
+      - id: past
+        values:
+          - "būtu **graudis**"
+          - "būtu **grauduši**"
+          - "būtu **graudusi**"
+          - "būtu **graudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāgrauž**"
+      - id: past
+        values:
+          - "bija **jāgrauž**"
+      - id: future
+        values:
+          - "būs **jāgrauž**"
+      - id: reported
+        values:
+          - "esot **jāgrauž**"
+      - id: conditional
+        values:
+          - "būtu **jāgrauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**graužošs**"
+          - "**graužoši**"
+          - "**graužoša**"
+          - "**graužošas**"
+      - id: partly declinable
+        values:
+          - "**grauzdams**"
+          - "**grauzdami**"
+          - "**grauzdama**"
+          - "**grauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**graužot**"
+          - "**graužot**"
+          - "**graužot**"
+          - "**graužot**"
+      - id: indeclinable -am
+        values:
+          - "**graužam**"
+          - "**graužam**"
+          - "**graužam**"
+          - "**graužam**"
+      - id: past active
+        values:
+          - "**graudis**"
+          - "**grauduši**"
+          - "**graudusi**"
+          - "**graudušas**"
+      - id: present passive
+        values:
+          - "**graužams**"
+          - "**graužami**"
+          - "**graužama**"
+          - "**graužamas**"
+      - id: past passive
+        values:
+          - grausts
+          - grausti
+          - grausta
+          - graustas

@@ -1,0 +1,244 @@
+entry: izkļūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izkļūstu
+          - "**izkļuvu**"
+          - izkļūšu
+      - id: second person singular
+        values:
+          - izkļūsti
+          - "**izkļuvi**"
+          - izkļūsi
+      - id: third person singular
+        values:
+          - izkļūst
+          - "**izkļuva**"
+          - izkļūs
+      - id: first person plural
+        values:
+          - izkļūstam
+          - "**izkļuvām**"
+          - izkļūsim
+      - id: second person plural
+        values:
+          - izkļūstat
+          - "**izkļuvāt**"
+          - "izkļūsiet, izkļūsit"
+      - id: third person plural
+        values:
+          - izkļūst
+          - "**izkļuva**"
+          - izkļūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izkļuvis**"
+          - "esmu **izkļuvusi**"
+          - "biju **izkļuvis**"
+          - "biju **izkļuvusi**"
+          - "būšu **izkļuvis**"
+          - "būšu **izkļuvusi**"
+      - id: second person singular
+        values:
+          - "esi **izkļuvis**"
+          - "esi **izkļuvusi**"
+          - "biji **izkļuvis**"
+          - "biji **izkļuvusi**"
+          - "būsi **izkļuvis**"
+          - "būsi **izkļuvusi**"
+      - id: third person singular
+        values:
+          - "ir **izkļuvis**"
+          - "ir **izkļuvusi**"
+          - "bija **izkļuvis**"
+          - "bija **izkļuvusi**"
+          - "būs **izkļuvis**"
+          - "būs **izkļuvusi**"
+      - id: first person plural
+        values:
+          - "esam **izkļuvuši**"
+          - "esam **izkļuvušas**"
+          - "bijām **izkļuvuši**"
+          - "bijām **izkļuvušas**"
+          - "būsim **izkļuvuši**"
+          - "būsim **izkļuvušas**"
+      - id: second person plural
+        values:
+          - "esat **izkļuvuši**"
+          - "esat **izkļuvušas**"
+          - "bijāt **izkļuvuši**"
+          - "bijāt **izkļuvušas**"
+          - "būsiet **izkļuvuši**, būsit **izkļuvuši**"
+          - "būsiet **izkļuvušas**, būsit **izkļuvušas**"
+      - id: third person plural
+        values:
+          - "ir **izkļuvuši**"
+          - "ir **izkļuvušas**"
+          - "bija **izkļuvuši**"
+          - "bija **izkļuvušas**"
+          - "būs **izkļuvuši**"
+          - "būs **izkļuvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izkļūsti
+      - id: first person plural
+        values:
+          - izkļūsim
+      - id: second person plural
+        values:
+          - izkļūstiet
+      - id: third person, singular and plural
+        values:
+          - lai izkļūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izkļūstot
+          - izkļūšot
+      - id: second person, singular and plural
+        values:
+          - izkļūstot
+          - izkļūšot
+      - id: third person, singular and plural
+        values:
+          - izkļūstot
+          - izkļūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izkļuvis**"
+          - "esot **izkļuvuši**"
+          - "esot **izkļuvusi**"
+          - "esot **izkļuvušas**"
+      - id: perfect future
+        values:
+          - "būšot **izkļuvis**"
+          - "būšot **izkļuvuši**"
+          - "būšot **izkļuvusi**"
+          - "būšot **izkļuvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izkļūtu
+          - izkļūtu
+          - izkļūtu
+          - izkļūtu
+      - id: past
+        values:
+          - "būtu **izkļuvis**"
+          - "būtu **izkļuvuši**"
+          - "būtu **izkļuvusi**"
+          - "būtu **izkļuvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizkļūst
+      - id: past
+        values:
+          - bija jāizkļūst
+      - id: future
+        values:
+          - būs jāizkļūst
+      - id: reported
+        values:
+          - esot jāizkļūst
+      - id: conditional
+        values:
+          - būtu jāizkļūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izkļūstošs
+          - izkļūstoši
+          - izkļūstoša
+          - izkļūstošas
+      - id: partly declinable
+        values:
+          - izkļūdams
+          - izkļūdami
+          - izkļūdama
+          - izkļūdamas
+      - id: indeclinable -ot
+        values:
+          - izkļūstot
+          - izkļūstot
+          - izkļūstot
+          - izkļūstot
+      - id: indeclinable -am
+        values:
+          - izkļūstam
+          - izkļūstam
+          - izkļūstam
+          - izkļūstam
+      - id: past active
+        values:
+          - "**izkļuvis**"
+          - "**izkļuvuši**"
+          - "**izkļuvusi**"
+          - "**izkļuvušas**"
+      - id: present passive
+        values:
+          - izkļūstams
+          - izkļūstami
+          - izkļūstama
+          - izkļūstamas
+      - id: past passive
+        values:
+          - izkļūts
+          - izkļūti
+          - izkļūta
+          - izkļūtas

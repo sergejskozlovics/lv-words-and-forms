@@ -1,0 +1,244 @@
+entry: izlīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izlienu**"
+          - "**izlīdu**"
+          - "**izlīdīšu**"
+      - id: second person singular
+        values:
+          - "**izlien**"
+          - "**izlīdi**"
+          - "**izlīdīsi**"
+      - id: third person singular
+        values:
+          - "**izlien**"
+          - "**izlīda**"
+          - "**izlīdīs**"
+      - id: first person plural
+        values:
+          - "**izlienam**"
+          - "**izlīdām**"
+          - "**izlīdīsim**"
+      - id: second person plural
+        values:
+          - "**izlienat**"
+          - "**izlīdāt**"
+          - "**izlīdīsiet**, **izlīdīsit**"
+      - id: third person plural
+        values:
+          - "**izlien**"
+          - "**izlīda**"
+          - "**izlīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izlīdis**"
+          - "esmu **izlīdusi**"
+          - "biju **izlīdis**"
+          - "biju **izlīdusi**"
+          - "būšu **izlīdis**"
+          - "būšu **izlīdusi**"
+      - id: second person singular
+        values:
+          - "esi **izlīdis**"
+          - "esi **izlīdusi**"
+          - "biji **izlīdis**"
+          - "biji **izlīdusi**"
+          - "būsi **izlīdis**"
+          - "būsi **izlīdusi**"
+      - id: third person singular
+        values:
+          - "ir **izlīdis**"
+          - "ir **izlīdusi**"
+          - "bija **izlīdis**"
+          - "bija **izlīdusi**"
+          - "būs **izlīdis**"
+          - "būs **izlīdusi**"
+      - id: first person plural
+        values:
+          - "esam **izlīduši**"
+          - "esam **izlīdušas**"
+          - "bijām **izlīduši**"
+          - "bijām **izlīdušas**"
+          - "būsim **izlīduši**"
+          - "būsim **izlīdušas**"
+      - id: second person plural
+        values:
+          - "esat **izlīduši**"
+          - "esat **izlīdušas**"
+          - "bijāt **izlīduši**"
+          - "bijāt **izlīdušas**"
+          - "būsiet **izlīduši**, būsit **izlīduši**"
+          - "būsiet **izlīdušas**, būsit **izlīdušas**"
+      - id: third person plural
+        values:
+          - "ir **izlīduši**"
+          - "ir **izlīdušas**"
+          - "bija **izlīduši**"
+          - "bija **izlīdušas**"
+          - "būs **izlīduši**"
+          - "būs **izlīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izlien**"
+      - id: first person plural
+        values:
+          - "**izlīdīsim**"
+      - id: second person plural
+        values:
+          - "**izlieniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izlien**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izlienot**"
+          - "**izlīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izlienot**"
+          - "**izlīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izlienot**"
+          - "**izlīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izlīdis**"
+          - "esot **izlīduši**"
+          - "esot **izlīdusi**"
+          - "esot **izlīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **izlīdis**"
+          - "būšot **izlīduši**"
+          - "būšot **izlīdusi**"
+          - "būšot **izlīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izlīstu
+          - izlīstu
+          - izlīstu
+          - izlīstu
+      - id: past
+        values:
+          - "būtu **izlīdis**"
+          - "būtu **izlīduši**"
+          - "būtu **izlīdusi**"
+          - "būtu **izlīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizlien**"
+      - id: past
+        values:
+          - "bija **jāizlien**"
+      - id: future
+        values:
+          - "būs **jāizlien**"
+      - id: reported
+        values:
+          - "esot **jāizlien**"
+      - id: conditional
+        values:
+          - "būtu **jāizlien**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izlienošs**"
+          - "**izlienoši**"
+          - "**izlienoša**"
+          - "**izlienošas**"
+      - id: partly declinable
+        values:
+          - "**izlīzdams**"
+          - "**izlīzdami**"
+          - "**izlīzdama**"
+          - "**izlīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izlienot**"
+          - "**izlienot**"
+          - "**izlienot**"
+          - "**izlienot**"
+      - id: indeclinable -am
+        values:
+          - "**izlienam**"
+          - "**izlienam**"
+          - "**izlienam**"
+          - "**izlienam**"
+      - id: past active
+        values:
+          - "**izlīdis**"
+          - "**izlīduši**"
+          - "**izlīdusi**"
+          - "**izlīdušas**"
+      - id: present passive
+        values:
+          - "**izlienams**"
+          - "**izlienami**"
+          - "**izlienama**"
+          - "**izlienamas**"
+      - id: past passive
+        values:
+          - izlīsts
+          - izlīsti
+          - izlīsta
+          - izlīstas

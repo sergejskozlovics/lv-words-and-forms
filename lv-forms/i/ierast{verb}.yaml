@@ -1,0 +1,244 @@
+entry: ierast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ierodu**"
+          - "**ieradu**"
+          - "**ieradīšu**"
+      - id: second person singular
+        values:
+          - "**ierodi**"
+          - "**ieradi**"
+          - "**ieradīsi**"
+      - id: third person singular
+        values:
+          - "**ierod**"
+          - "**ierada**"
+          - "**ieradīs**"
+      - id: first person plural
+        values:
+          - "**ierodam**"
+          - "**ieradām**"
+          - "**ieradīsim**"
+      - id: second person plural
+        values:
+          - "**ierodat**"
+          - "**ieradāt**"
+          - "**ieradīsiet**, **ieradīsit**"
+      - id: third person plural
+        values:
+          - "**ierod**"
+          - "**ierada**"
+          - "**ieradīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieradis**"
+          - "esmu **ieradusi**"
+          - "biju **ieradis**"
+          - "biju **ieradusi**"
+          - "būšu **ieradis**"
+          - "būšu **ieradusi**"
+      - id: second person singular
+        values:
+          - "esi **ieradis**"
+          - "esi **ieradusi**"
+          - "biji **ieradis**"
+          - "biji **ieradusi**"
+          - "būsi **ieradis**"
+          - "būsi **ieradusi**"
+      - id: third person singular
+        values:
+          - "ir **ieradis**"
+          - "ir **ieradusi**"
+          - "bija **ieradis**"
+          - "bija **ieradusi**"
+          - "būs **ieradis**"
+          - "būs **ieradusi**"
+      - id: first person plural
+        values:
+          - "esam **ieraduši**"
+          - "esam **ieradušas**"
+          - "bijām **ieraduši**"
+          - "bijām **ieradušas**"
+          - "būsim **ieraduši**"
+          - "būsim **ieradušas**"
+      - id: second person plural
+        values:
+          - "esat **ieraduši**"
+          - "esat **ieradušas**"
+          - "bijāt **ieraduši**"
+          - "bijāt **ieradušas**"
+          - "būsiet **ieraduši**, būsit **ieraduši**"
+          - "būsiet **ieradušas**, būsit **ieradušas**"
+      - id: third person plural
+        values:
+          - "ir **ieraduši**"
+          - "ir **ieradušas**"
+          - "bija **ieraduši**"
+          - "bija **ieradušas**"
+          - "būs **ieraduši**"
+          - "būs **ieradušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ierodi**"
+      - id: first person plural
+        values:
+          - "**ieradīsim**"
+      - id: second person plural
+        values:
+          - "**ierodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ierod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ierodot**"
+          - "**ieradīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**ierodot**"
+          - "**ieradīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**ierodot**"
+          - "**ieradīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieradis**"
+          - "esot **ieraduši**"
+          - "esot **ieradusi**"
+          - "esot **ieradušas**"
+      - id: perfect future
+        values:
+          - "būšot **ieradis**"
+          - "būšot **ieraduši**"
+          - "būšot **ieradusi**"
+          - "būšot **ieradušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ierastu
+          - ierastu
+          - ierastu
+          - ierastu
+      - id: past
+        values:
+          - "būtu **ieradis**"
+          - "būtu **ieraduši**"
+          - "būtu **ieradusi**"
+          - "būtu **ieradušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāierod**"
+      - id: past
+        values:
+          - "bija **jāierod**"
+      - id: future
+        values:
+          - "būs **jāierod**"
+      - id: reported
+        values:
+          - "esot **jāierod**"
+      - id: conditional
+        values:
+          - "būtu **jāierod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ierodošs**"
+          - "**ierodoši**"
+          - "**ierodoša**"
+          - "**ierodošas**"
+      - id: partly declinable
+        values:
+          - "**ierazdams**"
+          - "**ierazdami**"
+          - "**ierazdama**"
+          - "**ierazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**ierodot**"
+          - "**ierodot**"
+          - "**ierodot**"
+          - "**ierodot**"
+      - id: indeclinable -am
+        values:
+          - "**ierodam**"
+          - "**ierodam**"
+          - "**ierodam**"
+          - "**ierodam**"
+      - id: past active
+        values:
+          - "**ieradis**"
+          - "**ieraduši**"
+          - "**ieradusi**"
+          - "**ieradušas**"
+      - id: present passive
+        values:
+          - "**ierodams**"
+          - "**ierodami**"
+          - "**ierodama**"
+          - "**ierodamas**"
+      - id: past passive
+        values:
+          - ierasts
+          - ierasti
+          - ierasta
+          - ierastas

@@ -1,0 +1,244 @@
+entry: nokauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nokaujos**"
+          - "**nokāvos**"
+          - nokaušos
+      - id: second person singular
+        values:
+          - "**nokaujies**"
+          - "**nokāvies**"
+          - nokausies
+      - id: third person singular
+        values:
+          - "**nokaujas**"
+          - "**nokāvās**"
+          - nokausies
+      - id: first person plural
+        values:
+          - "**nokaujamies**"
+          - "**nokāvāmies**"
+          - nokausimies
+      - id: second person plural
+        values:
+          - "**nokaujaties**"
+          - "**nokāvāties**"
+          - "nokausieties, nokausities"
+      - id: third person plural
+        values:
+          - "**nokaujas**"
+          - "**nokāvās**"
+          - nokausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nokāvies**"
+          - "esmu **nokāvusies**"
+          - "biju **nokāvies**"
+          - "biju **nokāvusies**"
+          - "būšu **nokāvies**"
+          - "būšu **nokāvusies**"
+      - id: second person singular
+        values:
+          - "esi **nokāvies**"
+          - "esi **nokāvusies**"
+          - "biji **nokāvies**"
+          - "biji **nokāvusies**"
+          - "būsi **nokāvies**"
+          - "būsi **nokāvusies**"
+      - id: third person singular
+        values:
+          - "ir **nokāvies**"
+          - "ir **nokāvusies**"
+          - "bija **nokāvies**"
+          - "bija **nokāvusies**"
+          - "būs **nokāvies**"
+          - "būs **nokāvusies**"
+      - id: first person plural
+        values:
+          - "esam **nokāvušies**"
+          - "esam **nokāvušās**"
+          - "bijām **nokāvušies**"
+          - "bijām **nokāvušās**"
+          - "būsim **nokāvušies**"
+          - "būsim **nokāvušās**"
+      - id: second person plural
+        values:
+          - "esat **nokāvušies**"
+          - "esat **nokāvušās**"
+          - "bijāt **nokāvušies**"
+          - "bijāt **nokāvušās**"
+          - "būsiet **nokāvušies**, būsit **nokāvušies**"
+          - "būsiet **nokāvušās**, būsit **nokāvušās**"
+      - id: third person plural
+        values:
+          - "ir **nokāvušies**"
+          - "ir **nokāvušās**"
+          - "bija **nokāvušies**"
+          - "bija **nokāvušās**"
+          - "būs **nokāvušies**"
+          - "būs **nokāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nokaujies**"
+      - id: first person plural
+        values:
+          - "nokausimies, **nokaujamies**"
+      - id: second person plural
+        values:
+          - "**nokaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nokaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nokaujoties**"
+          - nokaušoties
+      - id: second person, singular and plural
+        values:
+          - "**nokaujoties**"
+          - nokaušoties
+      - id: third person, singular and plural
+        values:
+          - "**nokaujoties**"
+          - nokaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nokāvies**"
+          - "esot **nokāvušies**"
+          - "esot **nokāvusies**"
+          - "esot **nokāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **nokāvies**"
+          - "būšot **nokāvušies**"
+          - "būšot **nokāvusies**"
+          - "būšot **nokāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokautos
+          - nokautos
+          - nokautos
+          - nokautos
+      - id: past
+        values:
+          - "būtu **nokāvies**"
+          - "būtu **nokāvušies**"
+          - "būtu **nokāvusies**"
+          - "būtu **nokāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānokaujas**"
+      - id: past
+        values:
+          - "bija **jānokaujas**"
+      - id: future
+        values:
+          - "būs **jānokaujas**"
+      - id: reported
+        values:
+          - "esot **jānokaujas**"
+      - id: conditional
+        values:
+          - "būtu **jānokaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nokaujošies**"
+          - "**nokaujošies**"
+          - "**nokaujošās**"
+          - "**nokaujošās**"
+      - id: partly declinable
+        values:
+          - nokaudamies
+          - nokaudamies
+          - nokaudamās
+          - nokaudamās
+      - id: indeclinable -ot
+        values:
+          - "**nokaujoties**"
+          - "**nokaujoties**"
+          - "**nokaujoties**"
+          - "**nokaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**nokaujamies**"
+          - "**nokaujamies**"
+          - "**nokaujamies**"
+          - "**nokaujamies**"
+      - id: past active
+        values:
+          - "**nokāvies**"
+          - "**nokāvušies**"
+          - "**nokāvusies**"
+          - "**nokāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

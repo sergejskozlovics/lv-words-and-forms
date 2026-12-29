@@ -1,0 +1,244 @@
+entry: noriet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noreju**"
+          - "**norēju**"
+          - noriešu
+      - id: second person singular
+        values:
+          - "**norej**"
+          - "**norēji**"
+          - noriesi
+      - id: third person singular
+        values:
+          - "**norej**"
+          - "**norēja**"
+          - nories
+      - id: first person plural
+        values:
+          - "**norejam**"
+          - "**norējām**"
+          - noriesim
+      - id: second person plural
+        values:
+          - "**norejat**"
+          - "**norējāt**"
+          - "noriesiet, noriesit"
+      - id: third person plural
+        values:
+          - "**norej**"
+          - "**norēja**"
+          - nories
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **norējis**"
+          - "esmu **norējusi**"
+          - "biju **norējis**"
+          - "biju **norējusi**"
+          - "būšu **norējis**"
+          - "būšu **norējusi**"
+      - id: second person singular
+        values:
+          - "esi **norējis**"
+          - "esi **norējusi**"
+          - "biji **norējis**"
+          - "biji **norējusi**"
+          - "būsi **norējis**"
+          - "būsi **norējusi**"
+      - id: third person singular
+        values:
+          - "ir **norējis**"
+          - "ir **norējusi**"
+          - "bija **norējis**"
+          - "bija **norējusi**"
+          - "būs **norējis**"
+          - "būs **norējusi**"
+      - id: first person plural
+        values:
+          - "esam **norējuši**"
+          - "esam **norējušas**"
+          - "bijām **norējuši**"
+          - "bijām **norējušas**"
+          - "būsim **norējuši**"
+          - "būsim **norējušas**"
+      - id: second person plural
+        values:
+          - "esat **norējuši**"
+          - "esat **norējušas**"
+          - "bijāt **norējuši**"
+          - "bijāt **norējušas**"
+          - "būsiet **norējuši**, būsit **norējuši**"
+          - "būsiet **norējušas**, būsit **norējušas**"
+      - id: third person plural
+        values:
+          - "ir **norējuši**"
+          - "ir **norējušas**"
+          - "bija **norējuši**"
+          - "bija **norējušas**"
+          - "būs **norējuši**"
+          - "būs **norējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**norej**"
+      - id: first person plural
+        values:
+          - "noriesim, **norejam**"
+      - id: second person plural
+        values:
+          - "**norejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **norej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**norejot**"
+          - noriešot
+      - id: second person, singular and plural
+        values:
+          - "**norejot**"
+          - noriešot
+      - id: third person, singular and plural
+        values:
+          - "**norejot**"
+          - noriešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **norējis**"
+          - "esot **norējuši**"
+          - "esot **norējusi**"
+          - "esot **norējušas**"
+      - id: perfect future
+        values:
+          - "būšot **norējis**"
+          - "būšot **norējuši**"
+          - "būšot **norējusi**"
+          - "būšot **norējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - norietu
+          - norietu
+          - norietu
+          - norietu
+      - id: past
+        values:
+          - "būtu **norējis**"
+          - "būtu **norējuši**"
+          - "būtu **norējusi**"
+          - "būtu **norējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānorej**"
+      - id: past
+        values:
+          - "bija **jānorej**"
+      - id: future
+        values:
+          - "būs **jānorej**"
+      - id: reported
+        values:
+          - "esot **jānorej**"
+      - id: conditional
+        values:
+          - "būtu **jānorej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**norejošs**"
+          - "**norejoši**"
+          - "**norejoša**"
+          - "**norejošas**"
+      - id: partly declinable
+        values:
+          - noriedams
+          - noriedami
+          - noriedama
+          - noriedamas
+      - id: indeclinable -ot
+        values:
+          - "**norejot**"
+          - "**norejot**"
+          - "**norejot**"
+          - "**norejot**"
+      - id: indeclinable -am
+        values:
+          - "**norejam**"
+          - "**norejam**"
+          - "**norejam**"
+          - "**norejam**"
+      - id: past active
+        values:
+          - "**norējis**"
+          - "**norējuši**"
+          - "**norējusi**"
+          - "**norējušas**"
+      - id: present passive
+        values:
+          - "**norejams**"
+          - "**norejami**"
+          - "**norejama**"
+          - "**norejamas**"
+      - id: past passive
+        values:
+          - noriets
+          - norieti
+          - norieta
+          - norietas

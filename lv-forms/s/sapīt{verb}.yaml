@@ -1,0 +1,244 @@
+entry: sapīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sapinu**"
+          - "**sapinu**"
+          - sapīšu
+      - id: second person singular
+        values:
+          - "**sapin**"
+          - "**sapini**"
+          - sapīsi
+      - id: third person singular
+        values:
+          - "**sapin**"
+          - "**sapina**"
+          - sapīs
+      - id: first person plural
+        values:
+          - "**sapinam**"
+          - "**sapinām**"
+          - sapīsim
+      - id: second person plural
+        values:
+          - "**sapinat**"
+          - "**sapināt**"
+          - "sapīsiet, sapīsit"
+      - id: third person plural
+        values:
+          - "**sapin**"
+          - "**sapina**"
+          - sapīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sapinis**"
+          - "esmu **sapinusi**"
+          - "biju **sapinis**"
+          - "biju **sapinusi**"
+          - "būšu **sapinis**"
+          - "būšu **sapinusi**"
+      - id: second person singular
+        values:
+          - "esi **sapinis**"
+          - "esi **sapinusi**"
+          - "biji **sapinis**"
+          - "biji **sapinusi**"
+          - "būsi **sapinis**"
+          - "būsi **sapinusi**"
+      - id: third person singular
+        values:
+          - "ir **sapinis**"
+          - "ir **sapinusi**"
+          - "bija **sapinis**"
+          - "bija **sapinusi**"
+          - "būs **sapinis**"
+          - "būs **sapinusi**"
+      - id: first person plural
+        values:
+          - "esam **sapinuši**"
+          - "esam **sapinušas**"
+          - "bijām **sapinuši**"
+          - "bijām **sapinušas**"
+          - "būsim **sapinuši**"
+          - "būsim **sapinušas**"
+      - id: second person plural
+        values:
+          - "esat **sapinuši**"
+          - "esat **sapinušas**"
+          - "bijāt **sapinuši**"
+          - "bijāt **sapinušas**"
+          - "būsiet **sapinuši**, būsit **sapinuši**"
+          - "būsiet **sapinušas**, būsit **sapinušas**"
+      - id: third person plural
+        values:
+          - "ir **sapinuši**"
+          - "ir **sapinušas**"
+          - "bija **sapinuši**"
+          - "bija **sapinušas**"
+          - "būs **sapinuši**"
+          - "būs **sapinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sapin**"
+      - id: first person plural
+        values:
+          - sapīsim
+      - id: second person plural
+        values:
+          - "**sapiniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sapin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sapinot**"
+          - sapīšot
+      - id: second person, singular and plural
+        values:
+          - "**sapinot**"
+          - sapīšot
+      - id: third person, singular and plural
+        values:
+          - "**sapinot**"
+          - sapīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sapinis**"
+          - "esot **sapinuši**"
+          - "esot **sapinusi**"
+          - "esot **sapinušas**"
+      - id: perfect future
+        values:
+          - "būšot **sapinis**"
+          - "būšot **sapinuši**"
+          - "būšot **sapinusi**"
+          - "būšot **sapinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sapītu
+          - sapītu
+          - sapītu
+          - sapītu
+      - id: past
+        values:
+          - "būtu **sapinis**"
+          - "būtu **sapinuši**"
+          - "būtu **sapinusi**"
+          - "būtu **sapinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsapin**"
+      - id: past
+        values:
+          - "bija **jāsapin**"
+      - id: future
+        values:
+          - "būs **jāsapin**"
+      - id: reported
+        values:
+          - "esot **jāsapin**"
+      - id: conditional
+        values:
+          - "būtu **jāsapin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sapinošs**"
+          - "**sapinoši**"
+          - "**sapinoša**"
+          - "**sapinošas**"
+      - id: partly declinable
+        values:
+          - sapīdams
+          - sapīdami
+          - sapīdama
+          - sapīdamas
+      - id: indeclinable -ot
+        values:
+          - "**sapinot**"
+          - "**sapinot**"
+          - "**sapinot**"
+          - "**sapinot**"
+      - id: indeclinable -am
+        values:
+          - "**sapinam**"
+          - "**sapinam**"
+          - "**sapinam**"
+          - "**sapinam**"
+      - id: past active
+        values:
+          - "**sapinis**"
+          - "**sapinuši**"
+          - "**sapinusi**"
+          - "**sapinušas**"
+      - id: present passive
+        values:
+          - "**sapinams**"
+          - "**sapinami**"
+          - "**sapinama**"
+          - "**sapinamas**"
+      - id: past passive
+        values:
+          - sapīts
+          - sapīti
+          - sapīta
+          - sapītas

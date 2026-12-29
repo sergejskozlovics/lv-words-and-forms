@@ -1,0 +1,364 @@
+entry: sargāt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sargu
+          - sargāju
+          - sargāšu
+      - id: second person singular
+        values:
+          - sargi
+          - sargāji
+          - sargāsi
+      - id: third person singular
+        values:
+          - sarga
+          - sargāja
+          - sargās
+      - id: first person plural
+        values:
+          - sargām
+          - sargājām
+          - sargāsim
+      - id: second person plural
+        values:
+          - sargāt
+          - sargājāt
+          - "sargāsiet, sargāsit"
+      - id: third person plural
+        values:
+          - sarga
+          - sargāja
+          - sargās
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sargāju
+          - sargāju
+          - sargāšu
+      - id: second person singular
+        values:
+          - sargā
+          - sargāji
+          - sargāsi
+      - id: third person singular
+        values:
+          - sargā
+          - sargāja
+          - sargās
+      - id: first person plural
+        values:
+          - sargājam
+          - sargājām
+          - sargāsim
+      - id: second person plural
+        values:
+          - sargājat
+          - sargājāt
+          - "sargāsiet, sargāsit"
+      - id: third person plural
+        values:
+          - sargā
+          - sargāja
+          - sargās
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sargājis
+          - esmu sargājusi
+          - biju sargājis
+          - biju sargājusi
+          - būšu sargājis
+          - būšu sargājusi
+      - id: second person singular
+        values:
+          - esi sargājis
+          - esi sargājusi
+          - biji sargājis
+          - biji sargājusi
+          - būsi sargājis
+          - būsi sargājusi
+      - id: third person singular
+        values:
+          - ir sargājis
+          - ir sargājusi
+          - bija sargājis
+          - bija sargājusi
+          - būs sargājis
+          - būs sargājusi
+      - id: first person plural
+        values:
+          - esam sargājuši
+          - esam sargājušas
+          - bijām sargājuši
+          - bijām sargājušas
+          - būsim sargājuši
+          - būsim sargājušas
+      - id: second person plural
+        values:
+          - esat sargājuši
+          - esat sargājušas
+          - bijāt sargājuši
+          - bijāt sargājušas
+          - "būsiet sargājuši, būsit sargājuši"
+          - "būsiet sargājušas, būsit sargājušas"
+      - id: third person plural
+        values:
+          - ir sargājuši
+          - ir sargājušas
+          - bija sargājuši
+          - bija sargājušas
+          - būs sargājuši
+          - būs sargājušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - sargi
+          - sargā
+      - id: first person plural
+        values:
+          - sargāsim
+          - sargāsim
+      - id: second person plural
+        values:
+          - sargiet
+          - sargājiet
+      - id: third person, singular and plural
+        values:
+          - lai sarga
+          - lai sargā
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sargot
+          - sargāšot
+      - id: second person, singular and plural
+        values:
+          - sargot
+          - sargāšot
+      - id: third person, singular and plural
+        values:
+          - sargot
+          - sargāšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sargājot
+          - sargāšot
+      - id: second person, singular and plural
+        values:
+          - sargājot
+          - sargāšot
+      - id: third person, singular and plural
+        values:
+          - sargājot
+          - sargāšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sargājis
+          - esot sargājuši
+          - esot sargājusi
+          - esot sargājušas
+      - id: perfect future
+        values:
+          - būšot sargājis
+          - būšot sargājuši
+          - būšot sargājusi
+          - būšot sargājušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sargātu
+          - sargātu
+          - sargātu
+          - sargātu
+      - id: past
+        values:
+          - būtu sargājis
+          - būtu sargājuši
+          - būtu sargājusi
+          - būtu sargājušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāsarga
+          - jāsargā
+      - id: past
+        values:
+          - bija jāsarga
+          - bija jāsargā
+      - id: future
+        values:
+          - būs jāsarga
+          - būs jāsargā
+      - id: reported
+        values:
+          - esot jāsarga
+          - esot jāsargā
+      - id: conditional
+        values:
+          - būtu jāsarga
+          - būtu jāsargā
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sargošs
+          - sargoši
+          - sargoša
+          - sargošas
+      - id: partly declinable
+        values:
+          - sargādams
+          - sargādami
+          - sargādama
+          - sargādamas
+      - id: indeclinable -ot
+        values:
+          - sargot
+          - sargot
+          - sargot
+          - sargot
+      - id: indeclinable -am
+        values:
+          - sargām
+          - sargām
+          - sargām
+          - sargām
+      - id: past active
+        values:
+          - sargājis
+          - sargājuši
+          - sargājusi
+          - sargājušas
+      - id: present passive
+        values:
+          - sargāms
+          - sargāmi
+          - sargāma
+          - sargāmas
+      - id: past passive
+        values:
+          - sargāts
+          - sargāti
+          - sargāta
+          - sargātas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sargājošs
+          - sargājoši
+          - sargājoša
+          - sargājošas
+      - id: partly declinable
+        values:
+          - sargādams
+          - sargādami
+          - sargādama
+          - sargādamas
+      - id: indeclinable -ot
+        values:
+          - sargājot
+          - sargājot
+          - sargājot
+          - sargājot
+      - id: indeclinable -am
+        values:
+          - sargājam
+          - sargājam
+          - sargājam
+          - sargājam
+      - id: past active
+        values:
+          - sargājis
+          - sargājuši
+          - sargājusi
+          - sargājušas
+      - id: present passive
+        values:
+          - sargājams
+          - sargājami
+          - sargājama
+          - sargājamas
+      - id: past passive
+        values:
+          - sargāts
+          - sargāti
+          - sargāta
+          - sargātas

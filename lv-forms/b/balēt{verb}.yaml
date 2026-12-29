@@ -1,0 +1,364 @@
+entry: balēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - balēju
+          - balēju
+          - balēšu
+      - id: second person singular
+        values:
+          - balē
+          - balēji
+          - balēsi
+      - id: third person singular
+        values:
+          - balē
+          - balēja
+          - balēs
+      - id: first person plural
+        values:
+          - balējam
+          - balējām
+          - balēsim
+      - id: second person plural
+        values:
+          - balējat
+          - balējāt
+          - "balēsiet, balēsit"
+      - id: third person plural
+        values:
+          - balē
+          - balēja
+          - balēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - balu
+          - balēju
+          - balēšu
+      - id: second person singular
+        values:
+          - bali
+          - balēji
+          - balēsi
+      - id: third person singular
+        values:
+          - bal
+          - balēja
+          - balēs
+      - id: first person plural
+        values:
+          - balam
+          - balējām
+          - balēsim
+      - id: second person plural
+        values:
+          - balat
+          - balējāt
+          - "balēsiet, balēsit"
+      - id: third person plural
+        values:
+          - bal
+          - balēja
+          - balēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu balējis
+          - esmu balējusi
+          - biju balējis
+          - biju balējusi
+          - būšu balējis
+          - būšu balējusi
+      - id: second person singular
+        values:
+          - esi balējis
+          - esi balējusi
+          - biji balējis
+          - biji balējusi
+          - būsi balējis
+          - būsi balējusi
+      - id: third person singular
+        values:
+          - ir balējis
+          - ir balējusi
+          - bija balējis
+          - bija balējusi
+          - būs balējis
+          - būs balējusi
+      - id: first person plural
+        values:
+          - esam balējuši
+          - esam balējušas
+          - bijām balējuši
+          - bijām balējušas
+          - būsim balējuši
+          - būsim balējušas
+      - id: second person plural
+        values:
+          - esat balējuši
+          - esat balējušas
+          - bijāt balējuši
+          - bijāt balējušas
+          - "būsiet balējuši, būsit balējuši"
+          - "būsiet balējušas, būsit balējušas"
+      - id: third person plural
+        values:
+          - ir balējuši
+          - ir balējušas
+          - bija balējuši
+          - bija balējušas
+          - būs balējuši
+          - būs balējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - balē
+          - bali
+      - id: first person plural
+        values:
+          - balēsim
+          - balēsim
+      - id: second person plural
+        values:
+          - balējiet
+          - baliet
+      - id: third person, singular and plural
+        values:
+          - lai balē
+          - lai bal
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - balējot
+          - balēšot
+      - id: second person, singular and plural
+        values:
+          - balējot
+          - balēšot
+      - id: third person, singular and plural
+        values:
+          - balējot
+          - balēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - balot
+          - balēšot
+      - id: second person, singular and plural
+        values:
+          - balot
+          - balēšot
+      - id: third person, singular and plural
+        values:
+          - balot
+          - balēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot balējis
+          - esot balējuši
+          - esot balējusi
+          - esot balējušas
+      - id: perfect future
+        values:
+          - būšot balējis
+          - būšot balējuši
+          - būšot balējusi
+          - būšot balējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - balētu
+          - balētu
+          - balētu
+          - balētu
+      - id: past
+        values:
+          - būtu balējis
+          - būtu balējuši
+          - būtu balējusi
+          - būtu balējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jābalē
+          - jābal
+      - id: past
+        values:
+          - bija jābalē
+          - bija jābal
+      - id: future
+        values:
+          - būs jābalē
+          - būs jābal
+      - id: reported
+        values:
+          - esot jābalē
+          - esot jābal
+      - id: conditional
+        values:
+          - būtu jābalē
+          - būtu jābal
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - balējošs
+          - balējoši
+          - balējoša
+          - balējošas
+      - id: partly declinable
+        values:
+          - balēdams
+          - balēdami
+          - balēdama
+          - balēdamas
+      - id: indeclinable -ot
+        values:
+          - balējot
+          - balējot
+          - balējot
+          - balējot
+      - id: indeclinable -am
+        values:
+          - balējam
+          - balējam
+          - balējam
+          - balējam
+      - id: past active
+        values:
+          - balējis
+          - balējuši
+          - balējusi
+          - balējušas
+      - id: present passive
+        values:
+          - balējams
+          - balējami
+          - balējama
+          - balējamas
+      - id: past passive
+        values:
+          - balēts
+          - balēti
+          - balēta
+          - balētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - balošs
+          - baloši
+          - baloša
+          - balošas
+      - id: partly declinable
+        values:
+          - balēdams
+          - balēdami
+          - balēdama
+          - balēdamas
+      - id: indeclinable -ot
+        values:
+          - balot
+          - balot
+          - balot
+          - balot
+      - id: indeclinable -am
+        values:
+          - balam
+          - balam
+          - balam
+          - balam
+      - id: past active
+        values:
+          - balējis
+          - balējuši
+          - balējusi
+          - balējušas
+      - id: present passive
+        values:
+          - balams
+          - balami
+          - balama
+          - balamas
+      - id: past passive
+        values:
+          - balēts
+          - balēti
+          - balēta
+          - balētas

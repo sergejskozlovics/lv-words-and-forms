@@ -1,0 +1,244 @@
+entry: pist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pišu**"
+          - pisu
+          - pisīšu
+      - id: second person singular
+        values:
+          - pis
+          - pisi
+          - pisīsi
+      - id: third person singular
+        values:
+          - "**piš**"
+          - pisa
+          - pisīs
+      - id: first person plural
+        values:
+          - "**pišam**"
+          - pisām
+          - pisīsim
+      - id: second person plural
+        values:
+          - "**pišat**"
+          - pisāt
+          - "pisīsiet, pisīsit"
+      - id: third person plural
+        values:
+          - "**piš**"
+          - pisa
+          - pisīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pisis
+          - esmu pisusi
+          - biju pisis
+          - biju pisusi
+          - būšu pisis
+          - būšu pisusi
+      - id: second person singular
+        values:
+          - esi pisis
+          - esi pisusi
+          - biji pisis
+          - biji pisusi
+          - būsi pisis
+          - būsi pisusi
+      - id: third person singular
+        values:
+          - ir pisis
+          - ir pisusi
+          - bija pisis
+          - bija pisusi
+          - būs pisis
+          - būs pisusi
+      - id: first person plural
+        values:
+          - esam pisuši
+          - esam pisušas
+          - bijām pisuši
+          - bijām pisušas
+          - būsim pisuši
+          - būsim pisušas
+      - id: second person plural
+        values:
+          - esat pisuši
+          - esat pisušas
+          - bijāt pisuši
+          - bijāt pisušas
+          - "būsiet pisuši, būsit pisuši"
+          - "būsiet pisušas, būsit pisušas"
+      - id: third person plural
+        values:
+          - ir pisuši
+          - ir pisušas
+          - bija pisuši
+          - bija pisušas
+          - būs pisuši
+          - būs pisušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pis
+      - id: first person plural
+        values:
+          - "pisīsim, **pišam**"
+      - id: second person plural
+        values:
+          - pisiet
+      - id: third person, singular and plural
+        values:
+          - "lai **piš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pišot**"
+          - pisīšot
+      - id: second person, singular and plural
+        values:
+          - "**pišot**"
+          - pisīšot
+      - id: third person, singular and plural
+        values:
+          - "**pišot**"
+          - pisīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pisis
+          - esot pisuši
+          - esot pisusi
+          - esot pisušas
+      - id: perfect future
+        values:
+          - būšot pisis
+          - būšot pisuši
+          - būšot pisusi
+          - būšot pisušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pistu
+          - pistu
+          - pistu
+          - pistu
+      - id: past
+        values:
+          - būtu pisis
+          - būtu pisuši
+          - būtu pisusi
+          - būtu pisušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiš**"
+      - id: past
+        values:
+          - "bija **jāpiš**"
+      - id: future
+        values:
+          - "būs **jāpiš**"
+      - id: reported
+        values:
+          - "esot **jāpiš**"
+      - id: conditional
+        values:
+          - "būtu **jāpiš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pišošs**"
+          - "**pišoši**"
+          - "**pišoša**"
+          - "**pišošas**"
+      - id: partly declinable
+        values:
+          - pisdams
+          - pisdami
+          - pisdama
+          - pisdamas
+      - id: indeclinable -ot
+        values:
+          - "**pišot**"
+          - "**pišot**"
+          - "**pišot**"
+          - "**pišot**"
+      - id: indeclinable -am
+        values:
+          - "**pišam**"
+          - "**pišam**"
+          - "**pišam**"
+          - "**pišam**"
+      - id: past active
+        values:
+          - pisis
+          - pisuši
+          - pisusi
+          - pisušas
+      - id: present passive
+        values:
+          - "**pišams**"
+          - "**pišami**"
+          - "**pišama**"
+          - "**pišamas**"
+      - id: past passive
+        values:
+          - pists
+          - pisti
+          - pista
+          - pistas

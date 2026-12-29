@@ -1,0 +1,244 @@
+entry: pasviest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pasviežu**"
+          - "**pasviedu**"
+          - "**pasviedīšu**"
+      - id: second person singular
+        values:
+          - "**pasvied**"
+          - "**pasviedi**"
+          - "**pasviedīsi**"
+      - id: third person singular
+        values:
+          - "**pasviež**"
+          - "**pasvieda**"
+          - "**pasviedīs**"
+      - id: first person plural
+        values:
+          - "**pasviežam**"
+          - "**pasviedām**"
+          - "**pasviedīsim**"
+      - id: second person plural
+        values:
+          - "**pasviežat**"
+          - "**pasviedāt**"
+          - "**pasviedīsiet**, **pasviedīsit**"
+      - id: third person plural
+        values:
+          - "**pasviež**"
+          - "**pasvieda**"
+          - "**pasviedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pasviedis**"
+          - "esmu **pasviedusi**"
+          - "biju **pasviedis**"
+          - "biju **pasviedusi**"
+          - "būšu **pasviedis**"
+          - "būšu **pasviedusi**"
+      - id: second person singular
+        values:
+          - "esi **pasviedis**"
+          - "esi **pasviedusi**"
+          - "biji **pasviedis**"
+          - "biji **pasviedusi**"
+          - "būsi **pasviedis**"
+          - "būsi **pasviedusi**"
+      - id: third person singular
+        values:
+          - "ir **pasviedis**"
+          - "ir **pasviedusi**"
+          - "bija **pasviedis**"
+          - "bija **pasviedusi**"
+          - "būs **pasviedis**"
+          - "būs **pasviedusi**"
+      - id: first person plural
+        values:
+          - "esam **pasvieduši**"
+          - "esam **pasviedušas**"
+          - "bijām **pasvieduši**"
+          - "bijām **pasviedušas**"
+          - "būsim **pasvieduši**"
+          - "būsim **pasviedušas**"
+      - id: second person plural
+        values:
+          - "esat **pasvieduši**"
+          - "esat **pasviedušas**"
+          - "bijāt **pasvieduši**"
+          - "bijāt **pasviedušas**"
+          - "būsiet **pasvieduši**, būsit **pasvieduši**"
+          - "būsiet **pasviedušas**, būsit **pasviedušas**"
+      - id: third person plural
+        values:
+          - "ir **pasvieduši**"
+          - "ir **pasviedušas**"
+          - "bija **pasvieduši**"
+          - "bija **pasviedušas**"
+          - "būs **pasvieduši**"
+          - "būs **pasviedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pasvied**"
+      - id: first person plural
+        values:
+          - "**pasviedīsim**, **pasviežam**"
+      - id: second person plural
+        values:
+          - "**pasviediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pasviež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pasviežot**"
+          - "**pasviedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pasviežot**"
+          - "**pasviedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pasviežot**"
+          - "**pasviedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pasviedis**"
+          - "esot **pasvieduši**"
+          - "esot **pasviedusi**"
+          - "esot **pasviedušas**"
+      - id: perfect future
+        values:
+          - "būšot **pasviedis**"
+          - "būšot **pasvieduši**"
+          - "būšot **pasviedusi**"
+          - "būšot **pasviedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pasviestu
+          - pasviestu
+          - pasviestu
+          - pasviestu
+      - id: past
+        values:
+          - "būtu **pasviedis**"
+          - "būtu **pasvieduši**"
+          - "būtu **pasviedusi**"
+          - "būtu **pasviedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpasviež**"
+      - id: past
+        values:
+          - "bija **jāpasviež**"
+      - id: future
+        values:
+          - "būs **jāpasviež**"
+      - id: reported
+        values:
+          - "esot **jāpasviež**"
+      - id: conditional
+        values:
+          - "būtu **jāpasviež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pasviežošs**"
+          - "**pasviežoši**"
+          - "**pasviežoša**"
+          - "**pasviežošas**"
+      - id: partly declinable
+        values:
+          - "**pasviezdams**"
+          - "**pasviezdami**"
+          - "**pasviezdama**"
+          - "**pasviezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pasviežot**"
+          - "**pasviežot**"
+          - "**pasviežot**"
+          - "**pasviežot**"
+      - id: indeclinable -am
+        values:
+          - "**pasviežam**"
+          - "**pasviežam**"
+          - "**pasviežam**"
+          - "**pasviežam**"
+      - id: past active
+        values:
+          - "**pasviedis**"
+          - "**pasvieduši**"
+          - "**pasviedusi**"
+          - "**pasviedušas**"
+      - id: present passive
+        values:
+          - "**pasviežams**"
+          - "**pasviežami**"
+          - "**pasviežama**"
+          - "**pasviežamas**"
+      - id: past passive
+        values:
+          - pasviests
+          - pasviesti
+          - pasviesta
+          - pasviestas

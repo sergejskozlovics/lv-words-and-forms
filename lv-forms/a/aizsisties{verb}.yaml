@@ -1,0 +1,244 @@
+entry: aizsisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aizsitos**"
+          - "**aizsitos**"
+          - "**aizsitīšos**"
+      - id: second person singular
+        values:
+          - "**aizsities**"
+          - "**aizsities**"
+          - "**aizsitīsies**"
+      - id: third person singular
+        values:
+          - "**aizsitas**"
+          - "**aizsitās**"
+          - "**aizsitīsies**"
+      - id: first person plural
+        values:
+          - "**aizsitamies**"
+          - "**aizsitāmies**"
+          - "**aizsitīsimies**"
+      - id: second person plural
+        values:
+          - "**aizsitaties**"
+          - "**aizsitāties**"
+          - "**aizsitīsieties**, **aizsitīsities**"
+      - id: third person plural
+        values:
+          - "**aizsitas**"
+          - "**aizsitās**"
+          - "**aizsitīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizsities**"
+          - "esmu **aizsitusies**"
+          - "biju **aizsities**"
+          - "biju **aizsitusies**"
+          - "būšu **aizsities**"
+          - "būšu **aizsitusies**"
+      - id: second person singular
+        values:
+          - "esi **aizsities**"
+          - "esi **aizsitusies**"
+          - "biji **aizsities**"
+          - "biji **aizsitusies**"
+          - "būsi **aizsities**"
+          - "būsi **aizsitusies**"
+      - id: third person singular
+        values:
+          - "ir **aizsities**"
+          - "ir **aizsitusies**"
+          - "bija **aizsities**"
+          - "bija **aizsitusies**"
+          - "būs **aizsities**"
+          - "būs **aizsitusies**"
+      - id: first person plural
+        values:
+          - "esam **aizsitušies**"
+          - "esam **aizsitušās**"
+          - "bijām **aizsitušies**"
+          - "bijām **aizsitušās**"
+          - "būsim **aizsitušies**"
+          - "būsim **aizsitušās**"
+      - id: second person plural
+        values:
+          - "esat **aizsitušies**"
+          - "esat **aizsitušās**"
+          - "bijāt **aizsitušies**"
+          - "bijāt **aizsitušās**"
+          - "būsiet **aizsitušies**, būsit **aizsitušies**"
+          - "būsiet **aizsitušās**, būsit **aizsitušās**"
+      - id: third person plural
+        values:
+          - "ir **aizsitušies**"
+          - "ir **aizsitušās**"
+          - "bija **aizsitušies**"
+          - "bija **aizsitušās**"
+          - "būs **aizsitušies**"
+          - "būs **aizsitušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aizsities**"
+      - id: first person plural
+        values:
+          - "**aizsitīsimies**, **aizsitamies**"
+      - id: second person plural
+        values:
+          - "**aizsitieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aizsitas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aizsitoties**"
+          - "**aizsitīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**aizsitoties**"
+          - "**aizsitīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**aizsitoties**"
+          - "**aizsitīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizsities**"
+          - "esot **aizsitušies**"
+          - "esot **aizsitusies**"
+          - "esot **aizsitušās**"
+      - id: perfect future
+        values:
+          - "būšot **aizsities**"
+          - "būšot **aizsitušies**"
+          - "būšot **aizsitusies**"
+          - "būšot **aizsitušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizsistos
+          - aizsistos
+          - aizsistos
+          - aizsistos
+      - id: past
+        values:
+          - "būtu **aizsities**"
+          - "būtu **aizsitušies**"
+          - "būtu **aizsitusies**"
+          - "būtu **aizsitušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaizsitas**"
+      - id: past
+        values:
+          - "bija **jāaizsitas**"
+      - id: future
+        values:
+          - "būs **jāaizsitas**"
+      - id: reported
+        values:
+          - "esot **jāaizsitas**"
+      - id: conditional
+        values:
+          - "būtu **jāaizsitas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aizsitošies**"
+          - "**aizsitošies**"
+          - "**aizsitošās**"
+          - "**aizsitošās**"
+      - id: partly declinable
+        values:
+          - "**aizsizdamies**"
+          - "**aizsizdamies**"
+          - "**aizsizdamās**"
+          - "**aizsizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**aizsitoties**"
+          - "**aizsitoties**"
+          - "**aizsitoties**"
+          - "**aizsitoties**"
+      - id: indeclinable -am
+        values:
+          - "**aizsitamies**"
+          - "**aizsitamies**"
+          - "**aizsitamies**"
+          - "**aizsitamies**"
+      - id: past active
+        values:
+          - "**aizsities**"
+          - "**aizsitušies**"
+          - "**aizsitusies**"
+          - "**aizsitušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

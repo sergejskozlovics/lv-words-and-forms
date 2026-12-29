@@ -1,0 +1,244 @@
+entry: nokult
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nokuļu**"
+          - "**nokūlu**"
+          - nokulšu
+      - id: second person singular
+        values:
+          - nokul
+          - "**nokūli**"
+          - nokulsi
+      - id: third person singular
+        values:
+          - "**nokuļ**"
+          - "**nokūla**"
+          - nokuls
+      - id: first person plural
+        values:
+          - "**nokuļam**"
+          - "**nokūlām**"
+          - nokulsim
+      - id: second person plural
+        values:
+          - "**nokuļat**"
+          - "**nokūlāt**"
+          - "nokulsiet, nokulsit"
+      - id: third person plural
+        values:
+          - "**nokuļ**"
+          - "**nokūla**"
+          - nokuls
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nokūlis**"
+          - "esmu **nokūlusi**"
+          - "biju **nokūlis**"
+          - "biju **nokūlusi**"
+          - "būšu **nokūlis**"
+          - "būšu **nokūlusi**"
+      - id: second person singular
+        values:
+          - "esi **nokūlis**"
+          - "esi **nokūlusi**"
+          - "biji **nokūlis**"
+          - "biji **nokūlusi**"
+          - "būsi **nokūlis**"
+          - "būsi **nokūlusi**"
+      - id: third person singular
+        values:
+          - "ir **nokūlis**"
+          - "ir **nokūlusi**"
+          - "bija **nokūlis**"
+          - "bija **nokūlusi**"
+          - "būs **nokūlis**"
+          - "būs **nokūlusi**"
+      - id: first person plural
+        values:
+          - "esam **nokūluši**"
+          - "esam **nokūlušas**"
+          - "bijām **nokūluši**"
+          - "bijām **nokūlušas**"
+          - "būsim **nokūluši**"
+          - "būsim **nokūlušas**"
+      - id: second person plural
+        values:
+          - "esat **nokūluši**"
+          - "esat **nokūlušas**"
+          - "bijāt **nokūluši**"
+          - "bijāt **nokūlušas**"
+          - "būsiet **nokūluši**, būsit **nokūluši**"
+          - "būsiet **nokūlušas**, būsit **nokūlušas**"
+      - id: third person plural
+        values:
+          - "ir **nokūluši**"
+          - "ir **nokūlušas**"
+          - "bija **nokūluši**"
+          - "bija **nokūlušas**"
+          - "būs **nokūluši**"
+          - "būs **nokūlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nokul
+      - id: first person plural
+        values:
+          - "nokulsim, **nokuļam**"
+      - id: second person plural
+        values:
+          - nokuliet
+      - id: third person, singular and plural
+        values:
+          - "lai **nokuļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nokuļot**"
+          - nokulšot
+      - id: second person, singular and plural
+        values:
+          - "**nokuļot**"
+          - nokulšot
+      - id: third person, singular and plural
+        values:
+          - "**nokuļot**"
+          - nokulšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nokūlis**"
+          - "esot **nokūluši**"
+          - "esot **nokūlusi**"
+          - "esot **nokūlušas**"
+      - id: perfect future
+        values:
+          - "būšot **nokūlis**"
+          - "būšot **nokūluši**"
+          - "būšot **nokūlusi**"
+          - "būšot **nokūlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokultu
+          - nokultu
+          - nokultu
+          - nokultu
+      - id: past
+        values:
+          - "būtu **nokūlis**"
+          - "būtu **nokūluši**"
+          - "būtu **nokūlusi**"
+          - "būtu **nokūlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānokuļ**"
+      - id: past
+        values:
+          - "bija **jānokuļ**"
+      - id: future
+        values:
+          - "būs **jānokuļ**"
+      - id: reported
+        values:
+          - "esot **jānokuļ**"
+      - id: conditional
+        values:
+          - "būtu **jānokuļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nokuļošs**"
+          - "**nokuļoši**"
+          - "**nokuļoša**"
+          - "**nokuļošas**"
+      - id: partly declinable
+        values:
+          - nokuldams
+          - nokuldami
+          - nokuldama
+          - nokuldamas
+      - id: indeclinable -ot
+        values:
+          - "**nokuļot**"
+          - "**nokuļot**"
+          - "**nokuļot**"
+          - "**nokuļot**"
+      - id: indeclinable -am
+        values:
+          - "**nokuļam**"
+          - "**nokuļam**"
+          - "**nokuļam**"
+          - "**nokuļam**"
+      - id: past active
+        values:
+          - "**nokūlis**"
+          - "**nokūluši**"
+          - "**nokūlusi**"
+          - "**nokūlušas**"
+      - id: present passive
+        values:
+          - "**nokuļams**"
+          - "**nokuļami**"
+          - "**nokuļama**"
+          - "**nokuļamas**"
+      - id: past passive
+        values:
+          - nokults
+          - nokulti
+          - nokulta
+          - nokultas

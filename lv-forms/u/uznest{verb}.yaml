@@ -1,0 +1,244 @@
+entry: uznest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - uznesu
+          - uznesu
+          - uznesīšu
+      - id: second person singular
+        values:
+          - uznes
+          - uznesi
+          - uznesīsi
+      - id: third person singular
+        values:
+          - uznes
+          - uznesa
+          - uznesīs
+      - id: first person plural
+        values:
+          - uznesam
+          - uznesām
+          - uznesīsim
+      - id: second person plural
+        values:
+          - uznesat
+          - uznesāt
+          - "uznesīsiet, uznesīsit"
+      - id: third person plural
+        values:
+          - uznes
+          - uznesa
+          - uznesīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu uznesis
+          - esmu uznesusi
+          - biju uznesis
+          - biju uznesusi
+          - būšu uznesis
+          - būšu uznesusi
+      - id: second person singular
+        values:
+          - esi uznesis
+          - esi uznesusi
+          - biji uznesis
+          - biji uznesusi
+          - būsi uznesis
+          - būsi uznesusi
+      - id: third person singular
+        values:
+          - ir uznesis
+          - ir uznesusi
+          - bija uznesis
+          - bija uznesusi
+          - būs uznesis
+          - būs uznesusi
+      - id: first person plural
+        values:
+          - esam uznesuši
+          - esam uznesušas
+          - bijām uznesuši
+          - bijām uznesušas
+          - būsim uznesuši
+          - būsim uznesušas
+      - id: second person plural
+        values:
+          - esat uznesuši
+          - esat uznesušas
+          - bijāt uznesuši
+          - bijāt uznesušas
+          - "būsiet uznesuši, būsit uznesuši"
+          - "būsiet uznesušas, būsit uznesušas"
+      - id: third person plural
+        values:
+          - ir uznesuši
+          - ir uznesušas
+          - bija uznesuši
+          - bija uznesušas
+          - būs uznesuši
+          - būs uznesušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uznes
+      - id: first person plural
+        values:
+          - "uznesīsim, uznesam"
+      - id: second person plural
+        values:
+          - uznesiet
+      - id: third person, singular and plural
+        values:
+          - lai uznes
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - uznesot
+          - uznesīšot
+      - id: second person, singular and plural
+        values:
+          - uznesot
+          - uznesīšot
+      - id: third person, singular and plural
+        values:
+          - uznesot
+          - uznesīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot uznesis
+          - esot uznesuši
+          - esot uznesusi
+          - esot uznesušas
+      - id: perfect future
+        values:
+          - būšot uznesis
+          - būšot uznesuši
+          - būšot uznesusi
+          - būšot uznesušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uznestu
+          - uznestu
+          - uznestu
+          - uznestu
+      - id: past
+        values:
+          - būtu uznesis
+          - būtu uznesuši
+          - būtu uznesusi
+          - būtu uznesušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāuznes
+      - id: past
+        values:
+          - bija jāuznes
+      - id: future
+        values:
+          - būs jāuznes
+      - id: reported
+        values:
+          - esot jāuznes
+      - id: conditional
+        values:
+          - būtu jāuznes
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - uznesošs
+          - uznesoši
+          - uznesoša
+          - uznesošas
+      - id: partly declinable
+        values:
+          - uznesdams
+          - uznesdami
+          - uznesdama
+          - uznesdamas
+      - id: indeclinable -ot
+        values:
+          - uznesot
+          - uznesot
+          - uznesot
+          - uznesot
+      - id: indeclinable -am
+        values:
+          - uznesam
+          - uznesam
+          - uznesam
+          - uznesam
+      - id: past active
+        values:
+          - uznesis
+          - uznesuši
+          - uznesusi
+          - uznesušas
+      - id: present passive
+        values:
+          - uznesams
+          - uznesami
+          - uznesama
+          - uznesamas
+      - id: past passive
+        values:
+          - uznests
+          - uznesti
+          - uznesta
+          - uznestas

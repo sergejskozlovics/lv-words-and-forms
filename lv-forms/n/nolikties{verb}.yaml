@@ -1,0 +1,244 @@
+entry: nolikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noliekos**"
+          - nolikos
+          - nolikšos
+      - id: second person singular
+        values:
+          - "**noliecies**"
+          - nolikies
+          - noliksies
+      - id: third person singular
+        values:
+          - "**noliekas**"
+          - nolikās
+          - noliksies
+      - id: first person plural
+        values:
+          - "**noliekamies**"
+          - nolikāmies
+          - noliksimies
+      - id: second person plural
+        values:
+          - "**noliekaties**"
+          - nolikāties
+          - "noliksieties, noliksities"
+      - id: third person plural
+        values:
+          - "**noliekas**"
+          - nolikās
+          - noliksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nolicies**"
+          - esmu nolikusies
+          - "biju **nolicies**"
+          - biju nolikusies
+          - "būšu **nolicies**"
+          - būšu nolikusies
+      - id: second person singular
+        values:
+          - "esi **nolicies**"
+          - esi nolikusies
+          - "biji **nolicies**"
+          - biji nolikusies
+          - "būsi **nolicies**"
+          - būsi nolikusies
+      - id: third person singular
+        values:
+          - "ir **nolicies**"
+          - ir nolikusies
+          - "bija **nolicies**"
+          - bija nolikusies
+          - "būs **nolicies**"
+          - būs nolikusies
+      - id: first person plural
+        values:
+          - esam nolikušies
+          - esam nolikušās
+          - bijām nolikušies
+          - bijām nolikušās
+          - būsim nolikušies
+          - būsim nolikušās
+      - id: second person plural
+        values:
+          - esat nolikušies
+          - esat nolikušās
+          - bijāt nolikušies
+          - bijāt nolikušās
+          - "būsiet nolikušies, būsit nolikušies"
+          - "būsiet nolikušās, būsit nolikušās"
+      - id: third person plural
+        values:
+          - ir nolikušies
+          - ir nolikušās
+          - bija nolikušies
+          - bija nolikušās
+          - būs nolikušies
+          - būs nolikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noliecies**"
+      - id: first person plural
+        values:
+          - "noliksimies, **noliekamies**"
+      - id: second person plural
+        values:
+          - "**noliecieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **noliekas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noliekoties**"
+          - nolikšoties
+      - id: second person, singular and plural
+        values:
+          - "**noliekoties**"
+          - nolikšoties
+      - id: third person, singular and plural
+        values:
+          - "**noliekoties**"
+          - nolikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nolicies**"
+          - esot nolikušies
+          - esot nolikusies
+          - esot nolikušās
+      - id: perfect future
+        values:
+          - "būšot **nolicies**"
+          - būšot nolikušies
+          - būšot nolikusies
+          - būšot nolikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noliktos
+          - noliktos
+          - noliktos
+          - noliktos
+      - id: past
+        values:
+          - "būtu **nolicies**"
+          - būtu nolikušies
+          - būtu nolikusies
+          - būtu nolikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoliekas**"
+      - id: past
+        values:
+          - "bija **jānoliekas**"
+      - id: future
+        values:
+          - "būs **jānoliekas**"
+      - id: reported
+        values:
+          - "esot **jānoliekas**"
+      - id: conditional
+        values:
+          - "būtu **jānoliekas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noliekošies**"
+          - "**noliekošies**"
+          - "**noliekošās**"
+          - "**noliekošās**"
+      - id: partly declinable
+        values:
+          - nolikdamies
+          - nolikdamies
+          - nolikdamās
+          - nolikdamās
+      - id: indeclinable -ot
+        values:
+          - "**noliekoties**"
+          - "**noliekoties**"
+          - "**noliekoties**"
+          - "**noliekoties**"
+      - id: indeclinable -am
+        values:
+          - "**noliekamies**"
+          - "**noliekamies**"
+          - "**noliekamies**"
+          - "**noliekamies**"
+      - id: past active
+        values:
+          - "**nolicies**"
+          - nolikušies
+          - nolikusies
+          - nolikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

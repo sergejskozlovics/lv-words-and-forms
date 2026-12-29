@@ -1,0 +1,244 @@
+entry: izskaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izskaužu**"
+          - "**izskaudu**"
+          - "**izskaudīšu**"
+      - id: second person singular
+        values:
+          - "**izskaud**"
+          - "**izskaudi**"
+          - "**izskaudīsi**"
+      - id: third person singular
+        values:
+          - "**izskauž**"
+          - "**izskauda**"
+          - "**izskaudīs**"
+      - id: first person plural
+        values:
+          - "**izskaužam**"
+          - "**izskaudām**"
+          - "**izskaudīsim**"
+      - id: second person plural
+        values:
+          - "**izskaužat**"
+          - "**izskaudāt**"
+          - "**izskaudīsiet**, **izskaudīsit**"
+      - id: third person plural
+        values:
+          - "**izskauž**"
+          - "**izskauda**"
+          - "**izskaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izskaudis**"
+          - "esmu **izskaudusi**"
+          - "biju **izskaudis**"
+          - "biju **izskaudusi**"
+          - "būšu **izskaudis**"
+          - "būšu **izskaudusi**"
+      - id: second person singular
+        values:
+          - "esi **izskaudis**"
+          - "esi **izskaudusi**"
+          - "biji **izskaudis**"
+          - "biji **izskaudusi**"
+          - "būsi **izskaudis**"
+          - "būsi **izskaudusi**"
+      - id: third person singular
+        values:
+          - "ir **izskaudis**"
+          - "ir **izskaudusi**"
+          - "bija **izskaudis**"
+          - "bija **izskaudusi**"
+          - "būs **izskaudis**"
+          - "būs **izskaudusi**"
+      - id: first person plural
+        values:
+          - "esam **izskauduši**"
+          - "esam **izskaudušas**"
+          - "bijām **izskauduši**"
+          - "bijām **izskaudušas**"
+          - "būsim **izskauduši**"
+          - "būsim **izskaudušas**"
+      - id: second person plural
+        values:
+          - "esat **izskauduši**"
+          - "esat **izskaudušas**"
+          - "bijāt **izskauduši**"
+          - "bijāt **izskaudušas**"
+          - "būsiet **izskauduši**, būsit **izskauduši**"
+          - "būsiet **izskaudušas**, būsit **izskaudušas**"
+      - id: third person plural
+        values:
+          - "ir **izskauduši**"
+          - "ir **izskaudušas**"
+          - "bija **izskauduši**"
+          - "bija **izskaudušas**"
+          - "būs **izskauduši**"
+          - "būs **izskaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izskaud**"
+      - id: first person plural
+        values:
+          - "**izskaudīsim**"
+      - id: second person plural
+        values:
+          - "**izskaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izskauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izskaužot**"
+          - "**izskaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izskaužot**"
+          - "**izskaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izskaužot**"
+          - "**izskaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izskaudis**"
+          - "esot **izskauduši**"
+          - "esot **izskaudusi**"
+          - "esot **izskaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **izskaudis**"
+          - "būšot **izskauduši**"
+          - "būšot **izskaudusi**"
+          - "būšot **izskaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izskaustu
+          - izskaustu
+          - izskaustu
+          - izskaustu
+      - id: past
+        values:
+          - "būtu **izskaudis**"
+          - "būtu **izskauduši**"
+          - "būtu **izskaudusi**"
+          - "būtu **izskaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizskauž**"
+      - id: past
+        values:
+          - "bija **jāizskauž**"
+      - id: future
+        values:
+          - "būs **jāizskauž**"
+      - id: reported
+        values:
+          - "esot **jāizskauž**"
+      - id: conditional
+        values:
+          - "būtu **jāizskauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izskaužošs**"
+          - "**izskaužoši**"
+          - "**izskaužoša**"
+          - "**izskaužošas**"
+      - id: partly declinable
+        values:
+          - "**izskauzdams**"
+          - "**izskauzdami**"
+          - "**izskauzdama**"
+          - "**izskauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izskaužot**"
+          - "**izskaužot**"
+          - "**izskaužot**"
+          - "**izskaužot**"
+      - id: indeclinable -am
+        values:
+          - "**izskaužam**"
+          - "**izskaužam**"
+          - "**izskaužam**"
+          - "**izskaužam**"
+      - id: past active
+        values:
+          - "**izskaudis**"
+          - "**izskauduši**"
+          - "**izskaudusi**"
+          - "**izskaudušas**"
+      - id: present passive
+        values:
+          - "**izskaužams**"
+          - "**izskaužami**"
+          - "**izskaužama**"
+          - "**izskaužamas**"
+      - id: past passive
+        values:
+          - izskausts
+          - izskausti
+          - izskausta
+          - izskaustas

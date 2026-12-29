@@ -1,0 +1,244 @@
+entry: sist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**situ**"
+          - "**situ**"
+          - "**sitīšu**"
+      - id: second person singular
+        values:
+          - "**sit**"
+          - "**siti**"
+          - "**sitīsi**"
+      - id: third person singular
+        values:
+          - "**sit**"
+          - "**sita**"
+          - "**sitīs**"
+      - id: first person plural
+        values:
+          - "**sitam**"
+          - "**sitām**"
+          - "**sitīsim**"
+      - id: second person plural
+        values:
+          - "**sitat**"
+          - "**sitāt**"
+          - "**sitīsiet**, **sitīsit**"
+      - id: third person plural
+        values:
+          - "**sit**"
+          - "**sita**"
+          - "**sitīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sitis**"
+          - "esmu **situsi**"
+          - "biju **sitis**"
+          - "biju **situsi**"
+          - "būšu **sitis**"
+          - "būšu **situsi**"
+      - id: second person singular
+        values:
+          - "esi **sitis**"
+          - "esi **situsi**"
+          - "biji **sitis**"
+          - "biji **situsi**"
+          - "būsi **sitis**"
+          - "būsi **situsi**"
+      - id: third person singular
+        values:
+          - "ir **sitis**"
+          - "ir **situsi**"
+          - "bija **sitis**"
+          - "bija **situsi**"
+          - "būs **sitis**"
+          - "būs **situsi**"
+      - id: first person plural
+        values:
+          - "esam **situši**"
+          - "esam **situšas**"
+          - "bijām **situši**"
+          - "bijām **situšas**"
+          - "būsim **situši**"
+          - "būsim **situšas**"
+      - id: second person plural
+        values:
+          - "esat **situši**"
+          - "esat **situšas**"
+          - "bijāt **situši**"
+          - "bijāt **situšas**"
+          - "būsiet **situši**, būsit **situši**"
+          - "būsiet **situšas**, būsit **situšas**"
+      - id: third person plural
+        values:
+          - "ir **situši**"
+          - "ir **situšas**"
+          - "bija **situši**"
+          - "bija **situšas**"
+          - "būs **situši**"
+          - "būs **situšas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sit**"
+      - id: first person plural
+        values:
+          - "**sitīsim**"
+      - id: second person plural
+        values:
+          - "**sitiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sit**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sitot**"
+          - "**sitīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sitot**"
+          - "**sitīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sitot**"
+          - "**sitīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sitis**"
+          - "esot **situši**"
+          - "esot **situsi**"
+          - "esot **situšas**"
+      - id: perfect future
+        values:
+          - "būšot **sitis**"
+          - "būšot **situši**"
+          - "būšot **situsi**"
+          - "būšot **situšas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sistu
+          - sistu
+          - sistu
+          - sistu
+      - id: past
+        values:
+          - "būtu **sitis**"
+          - "būtu **situši**"
+          - "būtu **situsi**"
+          - "būtu **situšas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsit**"
+      - id: past
+        values:
+          - "bija **jāsit**"
+      - id: future
+        values:
+          - "būs **jāsit**"
+      - id: reported
+        values:
+          - "esot **jāsit**"
+      - id: conditional
+        values:
+          - "būtu **jāsit**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sitošs**"
+          - "**sitoši**"
+          - "**sitoša**"
+          - "**sitošas**"
+      - id: partly declinable
+        values:
+          - "**sizdams**"
+          - "**sizdami**"
+          - "**sizdama**"
+          - "**sizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sitot**"
+          - "**sitot**"
+          - "**sitot**"
+          - "**sitot**"
+      - id: indeclinable -am
+        values:
+          - "**sitam**"
+          - "**sitam**"
+          - "**sitam**"
+          - "**sitam**"
+      - id: past active
+        values:
+          - "**sitis**"
+          - "**situši**"
+          - "**situsi**"
+          - "**situšas**"
+      - id: present passive
+        values:
+          - "**sitams**"
+          - "**sitami**"
+          - "**sitama**"
+          - "**sitamas**"
+      - id: past passive
+        values:
+          - sists
+          - sisti
+          - sista
+          - sistas

@@ -1,0 +1,364 @@
+entry: nosargāt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nosargu
+          - nosargāju
+          - nosargāšu
+      - id: second person singular
+        values:
+          - nosargi
+          - nosargāji
+          - nosargāsi
+      - id: third person singular
+        values:
+          - nosarga
+          - nosargāja
+          - nosargās
+      - id: first person plural
+        values:
+          - nosargām
+          - nosargājām
+          - nosargāsim
+      - id: second person plural
+        values:
+          - nosargāt
+          - nosargājāt
+          - "nosargāsiet, nosargāsit"
+      - id: third person plural
+        values:
+          - nosarga
+          - nosargāja
+          - nosargās
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nosargāju
+          - nosargāju
+          - nosargāšu
+      - id: second person singular
+        values:
+          - nosargā
+          - nosargāji
+          - nosargāsi
+      - id: third person singular
+        values:
+          - nosargā
+          - nosargāja
+          - nosargās
+      - id: first person plural
+        values:
+          - nosargājam
+          - nosargājām
+          - nosargāsim
+      - id: second person plural
+        values:
+          - nosargājat
+          - nosargājāt
+          - "nosargāsiet, nosargāsit"
+      - id: third person plural
+        values:
+          - nosargā
+          - nosargāja
+          - nosargās
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nosargājis
+          - esmu nosargājusi
+          - biju nosargājis
+          - biju nosargājusi
+          - būšu nosargājis
+          - būšu nosargājusi
+      - id: second person singular
+        values:
+          - esi nosargājis
+          - esi nosargājusi
+          - biji nosargājis
+          - biji nosargājusi
+          - būsi nosargājis
+          - būsi nosargājusi
+      - id: third person singular
+        values:
+          - ir nosargājis
+          - ir nosargājusi
+          - bija nosargājis
+          - bija nosargājusi
+          - būs nosargājis
+          - būs nosargājusi
+      - id: first person plural
+        values:
+          - esam nosargājuši
+          - esam nosargājušas
+          - bijām nosargājuši
+          - bijām nosargājušas
+          - būsim nosargājuši
+          - būsim nosargājušas
+      - id: second person plural
+        values:
+          - esat nosargājuši
+          - esat nosargājušas
+          - bijāt nosargājuši
+          - bijāt nosargājušas
+          - "būsiet nosargājuši, būsit nosargājuši"
+          - "būsiet nosargājušas, būsit nosargājušas"
+      - id: third person plural
+        values:
+          - ir nosargājuši
+          - ir nosargājušas
+          - bija nosargājuši
+          - bija nosargājušas
+          - būs nosargājuši
+          - būs nosargājušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - nosargi
+          - nosargā
+      - id: first person plural
+        values:
+          - nosargāsim
+          - nosargāsim
+      - id: second person plural
+        values:
+          - nosargiet
+          - nosargājiet
+      - id: third person, singular and plural
+        values:
+          - lai nosarga
+          - lai nosargā
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nosargot
+          - nosargāšot
+      - id: second person, singular and plural
+        values:
+          - nosargot
+          - nosargāšot
+      - id: third person, singular and plural
+        values:
+          - nosargot
+          - nosargāšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nosargājot
+          - nosargāšot
+      - id: second person, singular and plural
+        values:
+          - nosargājot
+          - nosargāšot
+      - id: third person, singular and plural
+        values:
+          - nosargājot
+          - nosargāšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nosargājis
+          - esot nosargājuši
+          - esot nosargājusi
+          - esot nosargājušas
+      - id: perfect future
+        values:
+          - būšot nosargājis
+          - būšot nosargājuši
+          - būšot nosargājusi
+          - būšot nosargājušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nosargātu
+          - nosargātu
+          - nosargātu
+          - nosargātu
+      - id: past
+        values:
+          - būtu nosargājis
+          - būtu nosargājuši
+          - būtu nosargājusi
+          - būtu nosargājušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jānosarga
+          - jānosargā
+      - id: past
+        values:
+          - bija jānosarga
+          - bija jānosargā
+      - id: future
+        values:
+          - būs jānosarga
+          - būs jānosargā
+      - id: reported
+        values:
+          - esot jānosarga
+          - esot jānosargā
+      - id: conditional
+        values:
+          - būtu jānosarga
+          - būtu jānosargā
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nosargošs
+          - nosargoši
+          - nosargoša
+          - nosargošas
+      - id: partly declinable
+        values:
+          - nosargādams
+          - nosargādami
+          - nosargādama
+          - nosargādamas
+      - id: indeclinable -ot
+        values:
+          - nosargot
+          - nosargot
+          - nosargot
+          - nosargot
+      - id: indeclinable -am
+        values:
+          - nosargām
+          - nosargām
+          - nosargām
+          - nosargām
+      - id: past active
+        values:
+          - nosargājis
+          - nosargājuši
+          - nosargājusi
+          - nosargājušas
+      - id: present passive
+        values:
+          - nosargāms
+          - nosargāmi
+          - nosargāma
+          - nosargāmas
+      - id: past passive
+        values:
+          - nosargāts
+          - nosargāti
+          - nosargāta
+          - nosargātas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nosargājošs
+          - nosargājoši
+          - nosargājoša
+          - nosargājošas
+      - id: partly declinable
+        values:
+          - nosargādams
+          - nosargādami
+          - nosargādama
+          - nosargādamas
+      - id: indeclinable -ot
+        values:
+          - nosargājot
+          - nosargājot
+          - nosargājot
+          - nosargājot
+      - id: indeclinable -am
+        values:
+          - nosargājam
+          - nosargājam
+          - nosargājam
+          - nosargājam
+      - id: past active
+        values:
+          - nosargājis
+          - nosargājuši
+          - nosargājusi
+          - nosargājušas
+      - id: present passive
+        values:
+          - nosargājams
+          - nosargājami
+          - nosargājama
+          - nosargājamas
+      - id: past passive
+        values:
+          - nosargāts
+          - nosargāti
+          - nosargāta
+          - nosargātas

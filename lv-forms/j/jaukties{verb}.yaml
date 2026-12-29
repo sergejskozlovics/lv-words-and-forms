@@ -1,0 +1,244 @@
+entry: jaukties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**jaucos**"
+          - "**jaucos**"
+          - jaukšos
+      - id: second person singular
+        values:
+          - "**jaucies**"
+          - "**jaucies**"
+          - jauksies
+      - id: third person singular
+        values:
+          - "**jaucas**"
+          - "**jaucās**"
+          - jauksies
+      - id: first person plural
+        values:
+          - "**jaucamies**"
+          - "**jaucāmies**"
+          - jauksimies
+      - id: second person plural
+        values:
+          - "**jaucaties**"
+          - "**jaucāties**"
+          - "jauksieties, jauksities"
+      - id: third person plural
+        values:
+          - "**jaucas**"
+          - "**jaucās**"
+          - jauksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **jaucies**"
+          - esmu jaukusies
+          - "biju **jaucies**"
+          - biju jaukusies
+          - "būšu **jaucies**"
+          - būšu jaukusies
+      - id: second person singular
+        values:
+          - "esi **jaucies**"
+          - esi jaukusies
+          - "biji **jaucies**"
+          - biji jaukusies
+          - "būsi **jaucies**"
+          - būsi jaukusies
+      - id: third person singular
+        values:
+          - "ir **jaucies**"
+          - ir jaukusies
+          - "bija **jaucies**"
+          - bija jaukusies
+          - "būs **jaucies**"
+          - būs jaukusies
+      - id: first person plural
+        values:
+          - esam jaukušies
+          - esam jaukušās
+          - bijām jaukušies
+          - bijām jaukušās
+          - būsim jaukušies
+          - būsim jaukušās
+      - id: second person plural
+        values:
+          - esat jaukušies
+          - esat jaukušās
+          - bijāt jaukušies
+          - bijāt jaukušās
+          - "būsiet jaukušies, būsit jaukušies"
+          - "būsiet jaukušās, būsit jaukušās"
+      - id: third person plural
+        values:
+          - ir jaukušies
+          - ir jaukušās
+          - bija jaukušies
+          - bija jaukušās
+          - būs jaukušies
+          - būs jaukušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**jaucies**"
+      - id: first person plural
+        values:
+          - jauksimies
+      - id: second person plural
+        values:
+          - "**jaucieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **jaucas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**jaucoties**"
+          - jaukšoties
+      - id: second person, singular and plural
+        values:
+          - "**jaucoties**"
+          - jaukšoties
+      - id: third person, singular and plural
+        values:
+          - "**jaucoties**"
+          - jaukšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **jaucies**"
+          - esot jaukušies
+          - esot jaukusies
+          - esot jaukušās
+      - id: perfect future
+        values:
+          - "būšot **jaucies**"
+          - būšot jaukušies
+          - būšot jaukusies
+          - būšot jaukušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - jauktos
+          - jauktos
+          - jauktos
+          - jauktos
+      - id: past
+        values:
+          - "būtu **jaucies**"
+          - būtu jaukušies
+          - būtu jaukusies
+          - būtu jaukušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jājaucas**"
+      - id: past
+        values:
+          - "bija **jājaucas**"
+      - id: future
+        values:
+          - "būs **jājaucas**"
+      - id: reported
+        values:
+          - "esot **jājaucas**"
+      - id: conditional
+        values:
+          - "būtu **jājaucas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**jaucošies**"
+          - "**jaucošies**"
+          - "**jaucošās**"
+          - "**jaucošās**"
+      - id: partly declinable
+        values:
+          - jaukdamies
+          - jaukdamies
+          - jaukdamās
+          - jaukdamās
+      - id: indeclinable -ot
+        values:
+          - "**jaucoties**"
+          - "**jaucoties**"
+          - "**jaucoties**"
+          - "**jaucoties**"
+      - id: indeclinable -am
+        values:
+          - "**jaucamies**"
+          - "**jaucamies**"
+          - "**jaucamies**"
+          - "**jaucamies**"
+      - id: past active
+        values:
+          - "**jaucies**"
+          - jaukušies
+          - jaukusies
+          - jaukušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

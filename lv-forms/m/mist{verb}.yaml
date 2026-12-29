@@ -1,0 +1,244 @@
+entry: mist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**mītu**"
+          - "**mitu**"
+          - "**mitīšu**"
+      - id: second person singular
+        values:
+          - "**mīti**"
+          - "**miti**"
+          - "**mitīsi**"
+      - id: third person singular
+        values:
+          - "**mīt**"
+          - "**mita**"
+          - "**mitīs**"
+      - id: first person plural
+        values:
+          - "**mītam**"
+          - "**mitām**"
+          - "**mitīsim**"
+      - id: second person plural
+        values:
+          - "**mītat**"
+          - "**mitāt**"
+          - "**mitīsiet**, **mitīsit**"
+      - id: third person plural
+        values:
+          - "**mīt**"
+          - "**mita**"
+          - "**mitīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **mitis**"
+          - "esmu **mitusi**"
+          - "biju **mitis**"
+          - "biju **mitusi**"
+          - "būšu **mitis**"
+          - "būšu **mitusi**"
+      - id: second person singular
+        values:
+          - "esi **mitis**"
+          - "esi **mitusi**"
+          - "biji **mitis**"
+          - "biji **mitusi**"
+          - "būsi **mitis**"
+          - "būsi **mitusi**"
+      - id: third person singular
+        values:
+          - "ir **mitis**"
+          - "ir **mitusi**"
+          - "bija **mitis**"
+          - "bija **mitusi**"
+          - "būs **mitis**"
+          - "būs **mitusi**"
+      - id: first person plural
+        values:
+          - "esam **mituši**"
+          - "esam **mitušas**"
+          - "bijām **mituši**"
+          - "bijām **mitušas**"
+          - "būsim **mituši**"
+          - "būsim **mitušas**"
+      - id: second person plural
+        values:
+          - "esat **mituši**"
+          - "esat **mitušas**"
+          - "bijāt **mituši**"
+          - "bijāt **mitušas**"
+          - "būsiet **mituši**, būsit **mituši**"
+          - "būsiet **mitušas**, būsit **mitušas**"
+      - id: third person plural
+        values:
+          - "ir **mituši**"
+          - "ir **mitušas**"
+          - "bija **mituši**"
+          - "bija **mitušas**"
+          - "būs **mituši**"
+          - "būs **mitušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**mīti**"
+      - id: first person plural
+        values:
+          - "**mitīsim**"
+      - id: second person plural
+        values:
+          - "**mītiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **mīt**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**mītot**"
+          - "**mitīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**mītot**"
+          - "**mitīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**mītot**"
+          - "**mitīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **mitis**"
+          - "esot **mituši**"
+          - "esot **mitusi**"
+          - "esot **mitušas**"
+      - id: perfect future
+        values:
+          - "būšot **mitis**"
+          - "būšot **mituši**"
+          - "būšot **mitusi**"
+          - "būšot **mitušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mistu
+          - mistu
+          - mistu
+          - mistu
+      - id: past
+        values:
+          - "būtu **mitis**"
+          - "būtu **mituši**"
+          - "būtu **mitusi**"
+          - "būtu **mitušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmīt**"
+      - id: past
+        values:
+          - "bija **jāmīt**"
+      - id: future
+        values:
+          - "būs **jāmīt**"
+      - id: reported
+        values:
+          - "esot **jāmīt**"
+      - id: conditional
+        values:
+          - "būtu **jāmīt**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**mītošs**"
+          - "**mītoši**"
+          - "**mītoša**"
+          - "**mītošas**"
+      - id: partly declinable
+        values:
+          - "**mizdams**"
+          - "**mizdami**"
+          - "**mizdama**"
+          - "**mizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**mītot**"
+          - "**mītot**"
+          - "**mītot**"
+          - "**mītot**"
+      - id: indeclinable -am
+        values:
+          - "**mītam**"
+          - "**mītam**"
+          - "**mītam**"
+          - "**mītam**"
+      - id: past active
+        values:
+          - "**mitis**"
+          - "**mituši**"
+          - "**mitusi**"
+          - "**mitušas**"
+      - id: present passive
+        values:
+          - "**mītams**"
+          - "**mītami**"
+          - "**mītama**"
+          - "**mītamas**"
+      - id: past passive
+        values:
+          - mists
+          - misti
+          - mista
+          - mistas

@@ -1,0 +1,244 @@
+entry: pļaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pļauju**"
+          - "**pļāvu**"
+          - pļaušu
+      - id: second person singular
+        values:
+          - "**pļauj**"
+          - "**pļāvi**"
+          - pļausi
+      - id: third person singular
+        values:
+          - "**pļauj**"
+          - "**pļāva**"
+          - pļaus
+      - id: first person plural
+        values:
+          - "**pļaujam**"
+          - "**pļāvām**"
+          - pļausim
+      - id: second person plural
+        values:
+          - "**pļaujat**"
+          - "**pļāvāt**"
+          - "pļausiet, pļausit"
+      - id: third person plural
+        values:
+          - "**pļauj**"
+          - "**pļāva**"
+          - pļaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pļāvis**"
+          - "esmu **pļāvusi**"
+          - "biju **pļāvis**"
+          - "biju **pļāvusi**"
+          - "būšu **pļāvis**"
+          - "būšu **pļāvusi**"
+      - id: second person singular
+        values:
+          - "esi **pļāvis**"
+          - "esi **pļāvusi**"
+          - "biji **pļāvis**"
+          - "biji **pļāvusi**"
+          - "būsi **pļāvis**"
+          - "būsi **pļāvusi**"
+      - id: third person singular
+        values:
+          - "ir **pļāvis**"
+          - "ir **pļāvusi**"
+          - "bija **pļāvis**"
+          - "bija **pļāvusi**"
+          - "būs **pļāvis**"
+          - "būs **pļāvusi**"
+      - id: first person plural
+        values:
+          - "esam **pļāvuši**"
+          - "esam **pļāvušas**"
+          - "bijām **pļāvuši**"
+          - "bijām **pļāvušas**"
+          - "būsim **pļāvuši**"
+          - "būsim **pļāvušas**"
+      - id: second person plural
+        values:
+          - "esat **pļāvuši**"
+          - "esat **pļāvušas**"
+          - "bijāt **pļāvuši**"
+          - "bijāt **pļāvušas**"
+          - "būsiet **pļāvuši**, būsit **pļāvuši**"
+          - "būsiet **pļāvušas**, būsit **pļāvušas**"
+      - id: third person plural
+        values:
+          - "ir **pļāvuši**"
+          - "ir **pļāvušas**"
+          - "bija **pļāvuši**"
+          - "bija **pļāvušas**"
+          - "būs **pļāvuši**"
+          - "būs **pļāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pļauj**"
+      - id: first person plural
+        values:
+          - pļausim
+      - id: second person plural
+        values:
+          - "**pļaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pļauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pļaujot**"
+          - pļaušot
+      - id: second person, singular and plural
+        values:
+          - "**pļaujot**"
+          - pļaušot
+      - id: third person, singular and plural
+        values:
+          - "**pļaujot**"
+          - pļaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pļāvis**"
+          - "esot **pļāvuši**"
+          - "esot **pļāvusi**"
+          - "esot **pļāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **pļāvis**"
+          - "būšot **pļāvuši**"
+          - "būšot **pļāvusi**"
+          - "būšot **pļāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pļautu
+          - pļautu
+          - pļautu
+          - pļautu
+      - id: past
+        values:
+          - "būtu **pļāvis**"
+          - "būtu **pļāvuši**"
+          - "būtu **pļāvusi**"
+          - "būtu **pļāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpļauj**"
+      - id: past
+        values:
+          - "bija **jāpļauj**"
+      - id: future
+        values:
+          - "būs **jāpļauj**"
+      - id: reported
+        values:
+          - "esot **jāpļauj**"
+      - id: conditional
+        values:
+          - "būtu **jāpļauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pļaujošs**"
+          - "**pļaujoši**"
+          - "**pļaujoša**"
+          - "**pļaujošas**"
+      - id: partly declinable
+        values:
+          - pļaudams
+          - pļaudami
+          - pļaudama
+          - pļaudamas
+      - id: indeclinable -ot
+        values:
+          - "**pļaujot**"
+          - "**pļaujot**"
+          - "**pļaujot**"
+          - "**pļaujot**"
+      - id: indeclinable -am
+        values:
+          - "**pļaujam**"
+          - "**pļaujam**"
+          - "**pļaujam**"
+          - "**pļaujam**"
+      - id: past active
+        values:
+          - "**pļāvis**"
+          - "**pļāvuši**"
+          - "**pļāvusi**"
+          - "**pļāvušas**"
+      - id: present passive
+        values:
+          - "**pļaujams**"
+          - "**pļaujami**"
+          - "**pļaujama**"
+          - "**pļaujamas**"
+      - id: past passive
+        values:
+          - pļauts
+          - pļauti
+          - pļauta
+          - pļautas

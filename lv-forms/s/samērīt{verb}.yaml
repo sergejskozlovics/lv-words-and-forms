@@ -1,0 +1,364 @@
+entry: samērīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - samēru
+          - samērīju
+          - samērīšu
+      - id: second person singular
+        values:
+          - samēri
+          - samērīji
+          - samērīsi
+      - id: third person singular
+        values:
+          - samēra
+          - samērīja
+          - samērīs
+      - id: first person plural
+        values:
+          - samērām
+          - samērījām
+          - samērīsim
+      - id: second person plural
+        values:
+          - samērāt
+          - samērījāt
+          - "samērīsiet, samērīsit"
+      - id: third person plural
+        values:
+          - samēra
+          - samērīja
+          - samērīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - samērīju
+          - samērīju
+          - samērīšu
+      - id: second person singular
+        values:
+          - samērī
+          - samērīji
+          - samērīsi
+      - id: third person singular
+        values:
+          - samērī
+          - samērīja
+          - samērīs
+      - id: first person plural
+        values:
+          - samērījam
+          - samērījām
+          - samērīsim
+      - id: second person plural
+        values:
+          - samērījat
+          - samērījāt
+          - "samērīsiet, samērīsit"
+      - id: third person plural
+        values:
+          - samērī
+          - samērīja
+          - samērīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu samērījis
+          - esmu samērījusi
+          - biju samērījis
+          - biju samērījusi
+          - būšu samērījis
+          - būšu samērījusi
+      - id: second person singular
+        values:
+          - esi samērījis
+          - esi samērījusi
+          - biji samērījis
+          - biji samērījusi
+          - būsi samērījis
+          - būsi samērījusi
+      - id: third person singular
+        values:
+          - ir samērījis
+          - ir samērījusi
+          - bija samērījis
+          - bija samērījusi
+          - būs samērījis
+          - būs samērījusi
+      - id: first person plural
+        values:
+          - esam samērījuši
+          - esam samērījušas
+          - bijām samērījuši
+          - bijām samērījušas
+          - būsim samērījuši
+          - būsim samērījušas
+      - id: second person plural
+        values:
+          - esat samērījuši
+          - esat samērījušas
+          - bijāt samērījuši
+          - bijāt samērījušas
+          - "būsiet samērījuši, būsit samērījuši"
+          - "būsiet samērījušas, būsit samērījušas"
+      - id: third person plural
+        values:
+          - ir samērījuši
+          - ir samērījušas
+          - bija samērījuši
+          - bija samērījušas
+          - būs samērījuši
+          - būs samērījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - samēri
+          - samērī
+      - id: first person plural
+        values:
+          - "samērīsim, samērām"
+          - "samērīsim, samērījam"
+      - id: second person plural
+        values:
+          - samēriet
+          - samērījiet
+      - id: third person, singular and plural
+        values:
+          - lai samēra
+          - lai samērī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - samērot
+          - samērīšot
+      - id: second person, singular and plural
+        values:
+          - samērot
+          - samērīšot
+      - id: third person, singular and plural
+        values:
+          - samērot
+          - samērīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - samērījot
+          - samērīšot
+      - id: second person, singular and plural
+        values:
+          - samērījot
+          - samērīšot
+      - id: third person, singular and plural
+        values:
+          - samērījot
+          - samērīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot samērījis
+          - esot samērījuši
+          - esot samērījusi
+          - esot samērījušas
+      - id: perfect future
+        values:
+          - būšot samērījis
+          - būšot samērījuši
+          - būšot samērījusi
+          - būšot samērījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - samērītu
+          - samērītu
+          - samērītu
+          - samērītu
+      - id: past
+        values:
+          - būtu samērījis
+          - būtu samērījuši
+          - būtu samērījusi
+          - būtu samērījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāsamēra
+          - jāsamērī
+      - id: past
+        values:
+          - bija jāsamēra
+          - bija jāsamērī
+      - id: future
+        values:
+          - būs jāsamēra
+          - būs jāsamērī
+      - id: reported
+        values:
+          - esot jāsamēra
+          - esot jāsamērī
+      - id: conditional
+        values:
+          - būtu jāsamēra
+          - būtu jāsamērī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - samērošs
+          - samēroši
+          - samēroša
+          - samērošas
+      - id: partly declinable
+        values:
+          - samērīdams
+          - samērīdami
+          - samērīdama
+          - samērīdamas
+      - id: indeclinable -ot
+        values:
+          - samērot
+          - samērot
+          - samērot
+          - samērot
+      - id: indeclinable -am
+        values:
+          - samērām
+          - samērām
+          - samērām
+          - samērām
+      - id: past active
+        values:
+          - samērījis
+          - samērījuši
+          - samērījusi
+          - samērījušas
+      - id: present passive
+        values:
+          - samērāms
+          - samērāmi
+          - samērāma
+          - samērāmas
+      - id: past passive
+        values:
+          - samērīts
+          - samērīti
+          - samērīta
+          - samērītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - samērījošs
+          - samērījoši
+          - samērījoša
+          - samērījošas
+      - id: partly declinable
+        values:
+          - samērīdams
+          - samērīdami
+          - samērīdama
+          - samērīdamas
+      - id: indeclinable -ot
+        values:
+          - samērījot
+          - samērījot
+          - samērījot
+          - samērījot
+      - id: indeclinable -am
+        values:
+          - samērījam
+          - samērījam
+          - samērījam
+          - samērījam
+      - id: past active
+        values:
+          - samērījis
+          - samērījuši
+          - samērījusi
+          - samērījušas
+      - id: present passive
+        values:
+          - samērījams
+          - samērījami
+          - samērījama
+          - samērījamas
+      - id: past passive
+        values:
+          - samērīts
+          - samērīti
+          - samērīta
+          - samērītas

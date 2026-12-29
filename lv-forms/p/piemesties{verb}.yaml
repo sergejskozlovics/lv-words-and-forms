@@ -1,0 +1,244 @@
+entry: piemesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piemetos**"
+          - "**piemetos**"
+          - "**piemetīšos**"
+      - id: second person singular
+        values:
+          - "**piemeties**"
+          - "**piemeties**"
+          - "**piemetīsies**"
+      - id: third person singular
+        values:
+          - "**piemetas**"
+          - "**piemetās**"
+          - "**piemetīsies**"
+      - id: first person plural
+        values:
+          - "**piemetamies**"
+          - "**piemetāmies**"
+          - "**piemetīsimies**"
+      - id: second person plural
+        values:
+          - "**piemetaties**"
+          - "**piemetāties**"
+          - "**piemetīsieties**, **piemetīsities**"
+      - id: third person plural
+        values:
+          - "**piemetas**"
+          - "**piemetās**"
+          - "**piemetīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piemeties**"
+          - "esmu **piemetusies**"
+          - "biju **piemeties**"
+          - "biju **piemetusies**"
+          - "būšu **piemeties**"
+          - "būšu **piemetusies**"
+      - id: second person singular
+        values:
+          - "esi **piemeties**"
+          - "esi **piemetusies**"
+          - "biji **piemeties**"
+          - "biji **piemetusies**"
+          - "būsi **piemeties**"
+          - "būsi **piemetusies**"
+      - id: third person singular
+        values:
+          - "ir **piemeties**"
+          - "ir **piemetusies**"
+          - "bija **piemeties**"
+          - "bija **piemetusies**"
+          - "būs **piemeties**"
+          - "būs **piemetusies**"
+      - id: first person plural
+        values:
+          - "esam **piemetušies**"
+          - "esam **piemetušās**"
+          - "bijām **piemetušies**"
+          - "bijām **piemetušās**"
+          - "būsim **piemetušies**"
+          - "būsim **piemetušās**"
+      - id: second person plural
+        values:
+          - "esat **piemetušies**"
+          - "esat **piemetušās**"
+          - "bijāt **piemetušies**"
+          - "bijāt **piemetušās**"
+          - "būsiet **piemetušies**, būsit **piemetušies**"
+          - "būsiet **piemetušās**, būsit **piemetušās**"
+      - id: third person plural
+        values:
+          - "ir **piemetušies**"
+          - "ir **piemetušās**"
+          - "bija **piemetušies**"
+          - "bija **piemetušās**"
+          - "būs **piemetušies**"
+          - "būs **piemetušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piemeties**"
+      - id: first person plural
+        values:
+          - "**piemetīsimies**, **piemetamies**"
+      - id: second person plural
+        values:
+          - "**piemetieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piemetas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piemetoties**"
+          - "**piemetīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**piemetoties**"
+          - "**piemetīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**piemetoties**"
+          - "**piemetīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piemeties**"
+          - "esot **piemetušies**"
+          - "esot **piemetusies**"
+          - "esot **piemetušās**"
+      - id: perfect future
+        values:
+          - "būšot **piemeties**"
+          - "būšot **piemetušies**"
+          - "būšot **piemetusies**"
+          - "būšot **piemetušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piemestos
+          - piemestos
+          - piemestos
+          - piemestos
+      - id: past
+        values:
+          - "būtu **piemeties**"
+          - "būtu **piemetušies**"
+          - "būtu **piemetusies**"
+          - "būtu **piemetušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiemetas**"
+      - id: past
+        values:
+          - "bija **jāpiemetas**"
+      - id: future
+        values:
+          - "būs **jāpiemetas**"
+      - id: reported
+        values:
+          - "esot **jāpiemetas**"
+      - id: conditional
+        values:
+          - "būtu **jāpiemetas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piemetošies**"
+          - "**piemetošies**"
+          - "**piemetošās**"
+          - "**piemetošās**"
+      - id: partly declinable
+        values:
+          - "**piemezdamies**"
+          - "**piemezdamies**"
+          - "**piemezdamās**"
+          - "**piemezdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**piemetoties**"
+          - "**piemetoties**"
+          - "**piemetoties**"
+          - "**piemetoties**"
+      - id: indeclinable -am
+        values:
+          - "**piemetamies**"
+          - "**piemetamies**"
+          - "**piemetamies**"
+          - "**piemetamies**"
+      - id: past active
+        values:
+          - "**piemeties**"
+          - "**piemetušies**"
+          - "**piemetusies**"
+          - "**piemetušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: saprast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saprotu**"
+          - "**sapratu**"
+          - "**sapratīšu**"
+      - id: second person singular
+        values:
+          - "**saproti**"
+          - "**saprati**"
+          - "**sapratīsi**"
+      - id: third person singular
+        values:
+          - "**saprot**"
+          - "**saprata**"
+          - "**sapratīs**"
+      - id: first person plural
+        values:
+          - "**saprotam**"
+          - "**sapratām**"
+          - "**sapratīsim**"
+      - id: second person plural
+        values:
+          - "**saprotat**"
+          - "**sapratāt**"
+          - "**sapratīsiet**, **sapratīsit**"
+      - id: third person plural
+        values:
+          - "**saprot**"
+          - "**saprata**"
+          - "**sapratīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sapratis**"
+          - "esmu **sapratusi**"
+          - "biju **sapratis**"
+          - "biju **sapratusi**"
+          - "būšu **sapratis**"
+          - "būšu **sapratusi**"
+      - id: second person singular
+        values:
+          - "esi **sapratis**"
+          - "esi **sapratusi**"
+          - "biji **sapratis**"
+          - "biji **sapratusi**"
+          - "būsi **sapratis**"
+          - "būsi **sapratusi**"
+      - id: third person singular
+        values:
+          - "ir **sapratis**"
+          - "ir **sapratusi**"
+          - "bija **sapratis**"
+          - "bija **sapratusi**"
+          - "būs **sapratis**"
+          - "būs **sapratusi**"
+      - id: first person plural
+        values:
+          - "esam **sapratuši**"
+          - "esam **sapratušas**"
+          - "bijām **sapratuši**"
+          - "bijām **sapratušas**"
+          - "būsim **sapratuši**"
+          - "būsim **sapratušas**"
+      - id: second person plural
+        values:
+          - "esat **sapratuši**"
+          - "esat **sapratušas**"
+          - "bijāt **sapratuši**"
+          - "bijāt **sapratušas**"
+          - "būsiet **sapratuši**, būsit **sapratuši**"
+          - "būsiet **sapratušas**, būsit **sapratušas**"
+      - id: third person plural
+        values:
+          - "ir **sapratuši**"
+          - "ir **sapratušas**"
+          - "bija **sapratuši**"
+          - "bija **sapratušas**"
+          - "būs **sapratuši**"
+          - "būs **sapratušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saproti**"
+      - id: first person plural
+        values:
+          - "**sapratīsim**"
+      - id: second person plural
+        values:
+          - "**saprotiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **saprot**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saprotot**"
+          - "**sapratīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**saprotot**"
+          - "**sapratīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**saprotot**"
+          - "**sapratīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sapratis**"
+          - "esot **sapratuši**"
+          - "esot **sapratusi**"
+          - "esot **sapratušas**"
+      - id: perfect future
+        values:
+          - "būšot **sapratis**"
+          - "būšot **sapratuši**"
+          - "būšot **sapratusi**"
+          - "būšot **sapratušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saprastu
+          - saprastu
+          - saprastu
+          - saprastu
+      - id: past
+        values:
+          - "būtu **sapratis**"
+          - "būtu **sapratuši**"
+          - "būtu **sapratusi**"
+          - "būtu **sapratušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaprot**"
+      - id: past
+        values:
+          - "bija **jāsaprot**"
+      - id: future
+        values:
+          - "būs **jāsaprot**"
+      - id: reported
+        values:
+          - "esot **jāsaprot**"
+      - id: conditional
+        values:
+          - "būtu **jāsaprot**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saprotošs**"
+          - "**saprotoši**"
+          - "**saprotoša**"
+          - "**saprotošas**"
+      - id: partly declinable
+        values:
+          - "**saprazdams**"
+          - "**saprazdami**"
+          - "**saprazdama**"
+          - "**saprazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**saprotot**"
+          - "**saprotot**"
+          - "**saprotot**"
+          - "**saprotot**"
+      - id: indeclinable -am
+        values:
+          - "**saprotam**"
+          - "**saprotam**"
+          - "**saprotam**"
+          - "**saprotam**"
+      - id: past active
+        values:
+          - "**sapratis**"
+          - "**sapratuši**"
+          - "**sapratusi**"
+          - "**sapratušas**"
+      - id: present passive
+        values:
+          - "**saprotams**"
+          - "**saprotami**"
+          - "**saprotama**"
+          - "**saprotamas**"
+      - id: past passive
+        values:
+          - saprasts
+          - saprasti
+          - saprasta
+          - saprastas

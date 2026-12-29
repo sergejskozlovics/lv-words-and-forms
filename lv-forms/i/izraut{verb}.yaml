@@ -1,0 +1,244 @@
+entry: izraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izrauju**"
+          - "**izrāvu**"
+          - izraušu
+      - id: second person singular
+        values:
+          - "**izrauj**"
+          - "**izrāvi**"
+          - izrausi
+      - id: third person singular
+        values:
+          - "**izrauj**"
+          - "**izrāva**"
+          - izraus
+      - id: first person plural
+        values:
+          - "**izraujam**"
+          - "**izrāvām**"
+          - izrausim
+      - id: second person plural
+        values:
+          - "**izraujat**"
+          - "**izrāvāt**"
+          - "izrausiet, izrausit"
+      - id: third person plural
+        values:
+          - "**izrauj**"
+          - "**izrāva**"
+          - izraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izrāvis**"
+          - "esmu **izrāvusi**"
+          - "biju **izrāvis**"
+          - "biju **izrāvusi**"
+          - "būšu **izrāvis**"
+          - "būšu **izrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **izrāvis**"
+          - "esi **izrāvusi**"
+          - "biji **izrāvis**"
+          - "biji **izrāvusi**"
+          - "būsi **izrāvis**"
+          - "būsi **izrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **izrāvis**"
+          - "ir **izrāvusi**"
+          - "bija **izrāvis**"
+          - "bija **izrāvusi**"
+          - "būs **izrāvis**"
+          - "būs **izrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **izrāvuši**"
+          - "esam **izrāvušas**"
+          - "bijām **izrāvuši**"
+          - "bijām **izrāvušas**"
+          - "būsim **izrāvuši**"
+          - "būsim **izrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **izrāvuši**"
+          - "esat **izrāvušas**"
+          - "bijāt **izrāvuši**"
+          - "bijāt **izrāvušas**"
+          - "būsiet **izrāvuši**, būsit **izrāvuši**"
+          - "būsiet **izrāvušas**, būsit **izrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **izrāvuši**"
+          - "ir **izrāvušas**"
+          - "bija **izrāvuši**"
+          - "bija **izrāvušas**"
+          - "būs **izrāvuši**"
+          - "būs **izrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izrauj**"
+      - id: first person plural
+        values:
+          - izrausim
+      - id: second person plural
+        values:
+          - "**izraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izrauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izraujot**"
+          - izraušot
+      - id: second person, singular and plural
+        values:
+          - "**izraujot**"
+          - izraušot
+      - id: third person, singular and plural
+        values:
+          - "**izraujot**"
+          - izraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izrāvis**"
+          - "esot **izrāvuši**"
+          - "esot **izrāvusi**"
+          - "esot **izrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **izrāvis**"
+          - "būšot **izrāvuši**"
+          - "būšot **izrāvusi**"
+          - "būšot **izrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izrautu
+          - izrautu
+          - izrautu
+          - izrautu
+      - id: past
+        values:
+          - "būtu **izrāvis**"
+          - "būtu **izrāvuši**"
+          - "būtu **izrāvusi**"
+          - "būtu **izrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizrauj**"
+      - id: past
+        values:
+          - "bija **jāizrauj**"
+      - id: future
+        values:
+          - "būs **jāizrauj**"
+      - id: reported
+        values:
+          - "esot **jāizrauj**"
+      - id: conditional
+        values:
+          - "būtu **jāizrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izraujošs**"
+          - "**izraujoši**"
+          - "**izraujoša**"
+          - "**izraujošas**"
+      - id: partly declinable
+        values:
+          - izraudams
+          - izraudami
+          - izraudama
+          - izraudamas
+      - id: indeclinable -ot
+        values:
+          - "**izraujot**"
+          - "**izraujot**"
+          - "**izraujot**"
+          - "**izraujot**"
+      - id: indeclinable -am
+        values:
+          - "**izraujam**"
+          - "**izraujam**"
+          - "**izraujam**"
+          - "**izraujam**"
+      - id: past active
+        values:
+          - "**izrāvis**"
+          - "**izrāvuši**"
+          - "**izrāvusi**"
+          - "**izrāvušas**"
+      - id: present passive
+        values:
+          - "**izraujams**"
+          - "**izraujami**"
+          - "**izraujama**"
+          - "**izraujamas**"
+      - id: past passive
+        values:
+          - izrauts
+          - izrauti
+          - izrauta
+          - izrautas

@@ -1,0 +1,244 @@
+entry: sprāgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sprāgstu
+          - sprāgu
+          - sprāgšu
+      - id: second person singular
+        values:
+          - sprāgsti
+          - sprāgi
+          - sprāgsi
+      - id: third person singular
+        values:
+          - sprāgst
+          - sprāga
+          - sprāgs
+      - id: first person plural
+        values:
+          - sprāgstam
+          - sprāgām
+          - sprāgsim
+      - id: second person plural
+        values:
+          - sprāgstat
+          - sprāgāt
+          - "sprāgsiet, sprāgsit"
+      - id: third person plural
+        values:
+          - sprāgst
+          - sprāga
+          - sprāgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sprādzis**"
+          - esmu sprāgusi
+          - "biju **sprādzis**"
+          - biju sprāgusi
+          - "būšu **sprādzis**"
+          - būšu sprāgusi
+      - id: second person singular
+        values:
+          - "esi **sprādzis**"
+          - esi sprāgusi
+          - "biji **sprādzis**"
+          - biji sprāgusi
+          - "būsi **sprādzis**"
+          - būsi sprāgusi
+      - id: third person singular
+        values:
+          - "ir **sprādzis**"
+          - ir sprāgusi
+          - "bija **sprādzis**"
+          - bija sprāgusi
+          - "būs **sprādzis**"
+          - būs sprāgusi
+      - id: first person plural
+        values:
+          - esam sprāguši
+          - esam sprāgušas
+          - bijām sprāguši
+          - bijām sprāgušas
+          - būsim sprāguši
+          - būsim sprāgušas
+      - id: second person plural
+        values:
+          - esat sprāguši
+          - esat sprāgušas
+          - bijāt sprāguši
+          - bijāt sprāgušas
+          - "būsiet sprāguši, būsit sprāguši"
+          - "būsiet sprāgušas, būsit sprāgušas"
+      - id: third person plural
+        values:
+          - ir sprāguši
+          - ir sprāgušas
+          - bija sprāguši
+          - bija sprāgušas
+          - būs sprāguši
+          - būs sprāgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sprāgsti
+      - id: first person plural
+        values:
+          - sprāgsim
+      - id: second person plural
+        values:
+          - sprāgstiet
+      - id: third person, singular and plural
+        values:
+          - lai sprāgst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sprāgstot
+          - sprāgšot
+      - id: second person, singular and plural
+        values:
+          - sprāgstot
+          - sprāgšot
+      - id: third person, singular and plural
+        values:
+          - sprāgstot
+          - sprāgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sprādzis**"
+          - esot sprāguši
+          - esot sprāgusi
+          - esot sprāgušas
+      - id: perfect future
+        values:
+          - "būšot **sprādzis**"
+          - būšot sprāguši
+          - būšot sprāgusi
+          - būšot sprāgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sprāgtu
+          - sprāgtu
+          - sprāgtu
+          - sprāgtu
+      - id: past
+        values:
+          - "būtu **sprādzis**"
+          - būtu sprāguši
+          - būtu sprāgusi
+          - būtu sprāgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsprāgst
+      - id: past
+        values:
+          - bija jāsprāgst
+      - id: future
+        values:
+          - būs jāsprāgst
+      - id: reported
+        values:
+          - esot jāsprāgst
+      - id: conditional
+        values:
+          - būtu jāsprāgst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sprāgstošs
+          - sprāgstoši
+          - sprāgstoša
+          - sprāgstošas
+      - id: partly declinable
+        values:
+          - sprāgdams
+          - sprāgdami
+          - sprāgdama
+          - sprāgdamas
+      - id: indeclinable -ot
+        values:
+          - sprāgstot
+          - sprāgstot
+          - sprāgstot
+          - sprāgstot
+      - id: indeclinable -am
+        values:
+          - sprāgstam
+          - sprāgstam
+          - sprāgstam
+          - sprāgstam
+      - id: past active
+        values:
+          - "**sprādzis**"
+          - sprāguši
+          - sprāgusi
+          - sprāgušas
+      - id: present passive
+        values:
+          - sprāgstams
+          - sprāgstami
+          - sprāgstama
+          - sprāgstamas
+      - id: past passive
+        values:
+          - sprāgts
+          - sprāgti
+          - sprāgta
+          - sprāgtas

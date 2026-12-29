@@ -1,0 +1,244 @@
+entry: pisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pišos**"
+          - pisos
+          - pisīšos
+      - id: second person singular
+        values:
+          - pisies
+          - pisies
+          - pisīsies
+      - id: third person singular
+        values:
+          - "**pišas**"
+          - pisās
+          - pisīsies
+      - id: first person plural
+        values:
+          - "**pišamies**"
+          - pisāmies
+          - pisīsimies
+      - id: second person plural
+        values:
+          - "**pišaties**"
+          - pisāties
+          - "pisīsieties, pisīsities"
+      - id: third person plural
+        values:
+          - "**pišas**"
+          - pisās
+          - pisīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pisies
+          - esmu pisusies
+          - biju pisies
+          - biju pisusies
+          - būšu pisies
+          - būšu pisusies
+      - id: second person singular
+        values:
+          - esi pisies
+          - esi pisusies
+          - biji pisies
+          - biji pisusies
+          - būsi pisies
+          - būsi pisusies
+      - id: third person singular
+        values:
+          - ir pisies
+          - ir pisusies
+          - bija pisies
+          - bija pisusies
+          - būs pisies
+          - būs pisusies
+      - id: first person plural
+        values:
+          - esam pisušies
+          - esam pisušās
+          - bijām pisušies
+          - bijām pisušās
+          - būsim pisušies
+          - būsim pisušās
+      - id: second person plural
+        values:
+          - esat pisušies
+          - esat pisušās
+          - bijāt pisušies
+          - bijāt pisušās
+          - "būsiet pisušies, būsit pisušies"
+          - "būsiet pisušās, būsit pisušās"
+      - id: third person plural
+        values:
+          - ir pisušies
+          - ir pisušās
+          - bija pisušies
+          - bija pisušās
+          - būs pisušies
+          - būs pisušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pisies
+      - id: first person plural
+        values:
+          - "pisīsimies, **pišamies**"
+      - id: second person plural
+        values:
+          - pisieties
+      - id: third person, singular and plural
+        values:
+          - "lai **pišas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pišoties**"
+          - pisīšoties
+      - id: second person, singular and plural
+        values:
+          - "**pišoties**"
+          - pisīšoties
+      - id: third person, singular and plural
+        values:
+          - "**pišoties**"
+          - pisīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pisies
+          - esot pisušies
+          - esot pisusies
+          - esot pisušās
+      - id: perfect future
+        values:
+          - būšot pisies
+          - būšot pisušies
+          - būšot pisusies
+          - būšot pisušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pistos
+          - pistos
+          - pistos
+          - pistos
+      - id: past
+        values:
+          - būtu pisies
+          - būtu pisušies
+          - būtu pisusies
+          - būtu pisušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpišas**"
+      - id: past
+        values:
+          - "bija **jāpišas**"
+      - id: future
+        values:
+          - "būs **jāpišas**"
+      - id: reported
+        values:
+          - "esot **jāpišas**"
+      - id: conditional
+        values:
+          - "būtu **jāpišas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pišošies**"
+          - "**pišošies**"
+          - "**pišošās**"
+          - "**pišošās**"
+      - id: partly declinable
+        values:
+          - "**pizdamies**"
+          - "**pizdamies**"
+          - "**pizdamās**"
+          - "**pizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**pišoties**"
+          - "**pišoties**"
+          - "**pišoties**"
+          - "**pišoties**"
+      - id: indeclinable -am
+        values:
+          - "**pišamies**"
+          - "**pišamies**"
+          - "**pišamies**"
+          - "**pišamies**"
+      - id: past active
+        values:
+          - pisies
+          - pisušies
+          - pisusies
+          - pisušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

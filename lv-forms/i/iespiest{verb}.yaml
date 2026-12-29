@@ -1,0 +1,244 @@
+entry: iespiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iespiežu**"
+          - "**iespiedu**"
+          - "**iespiedīšu**"
+      - id: second person singular
+        values:
+          - "**iespied**"
+          - "**iespiedi**"
+          - "**iespiedīsi**"
+      - id: third person singular
+        values:
+          - "**iespiež**"
+          - "**iespieda**"
+          - "**iespiedīs**"
+      - id: first person plural
+        values:
+          - "**iespiežam**"
+          - "**iespiedām**"
+          - "**iespiedīsim**"
+      - id: second person plural
+        values:
+          - "**iespiežat**"
+          - "**iespiedāt**"
+          - "**iespiedīsiet**, **iespiedīsit**"
+      - id: third person plural
+        values:
+          - "**iespiež**"
+          - "**iespieda**"
+          - "**iespiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iespiedis**"
+          - "esmu **iespiedusi**"
+          - "biju **iespiedis**"
+          - "biju **iespiedusi**"
+          - "būšu **iespiedis**"
+          - "būšu **iespiedusi**"
+      - id: second person singular
+        values:
+          - "esi **iespiedis**"
+          - "esi **iespiedusi**"
+          - "biji **iespiedis**"
+          - "biji **iespiedusi**"
+          - "būsi **iespiedis**"
+          - "būsi **iespiedusi**"
+      - id: third person singular
+        values:
+          - "ir **iespiedis**"
+          - "ir **iespiedusi**"
+          - "bija **iespiedis**"
+          - "bija **iespiedusi**"
+          - "būs **iespiedis**"
+          - "būs **iespiedusi**"
+      - id: first person plural
+        values:
+          - "esam **iespieduši**"
+          - "esam **iespiedušas**"
+          - "bijām **iespieduši**"
+          - "bijām **iespiedušas**"
+          - "būsim **iespieduši**"
+          - "būsim **iespiedušas**"
+      - id: second person plural
+        values:
+          - "esat **iespieduši**"
+          - "esat **iespiedušas**"
+          - "bijāt **iespieduši**"
+          - "bijāt **iespiedušas**"
+          - "būsiet **iespieduši**, būsit **iespieduši**"
+          - "būsiet **iespiedušas**, būsit **iespiedušas**"
+      - id: third person plural
+        values:
+          - "ir **iespieduši**"
+          - "ir **iespiedušas**"
+          - "bija **iespieduši**"
+          - "bija **iespiedušas**"
+          - "būs **iespieduši**"
+          - "būs **iespiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iespied**"
+      - id: first person plural
+        values:
+          - "**iespiedīsim**"
+      - id: second person plural
+        values:
+          - "**iespiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iespiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iespiežot**"
+          - "**iespiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**iespiežot**"
+          - "**iespiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**iespiežot**"
+          - "**iespiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iespiedis**"
+          - "esot **iespieduši**"
+          - "esot **iespiedusi**"
+          - "esot **iespiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **iespiedis**"
+          - "būšot **iespieduši**"
+          - "būšot **iespiedusi**"
+          - "būšot **iespiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iespiestu
+          - iespiestu
+          - iespiestu
+          - iespiestu
+      - id: past
+        values:
+          - "būtu **iespiedis**"
+          - "būtu **iespieduši**"
+          - "būtu **iespiedusi**"
+          - "būtu **iespiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiespiež**"
+      - id: past
+        values:
+          - "bija **jāiespiež**"
+      - id: future
+        values:
+          - "būs **jāiespiež**"
+      - id: reported
+        values:
+          - "esot **jāiespiež**"
+      - id: conditional
+        values:
+          - "būtu **jāiespiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iespiežošs**"
+          - "**iespiežoši**"
+          - "**iespiežoša**"
+          - "**iespiežošas**"
+      - id: partly declinable
+        values:
+          - "**iespiezdams**"
+          - "**iespiezdami**"
+          - "**iespiezdama**"
+          - "**iespiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**iespiežot**"
+          - "**iespiežot**"
+          - "**iespiežot**"
+          - "**iespiežot**"
+      - id: indeclinable -am
+        values:
+          - "**iespiežam**"
+          - "**iespiežam**"
+          - "**iespiežam**"
+          - "**iespiežam**"
+      - id: past active
+        values:
+          - "**iespiedis**"
+          - "**iespieduši**"
+          - "**iespiedusi**"
+          - "**iespiedušas**"
+      - id: present passive
+        values:
+          - "**iespiežams**"
+          - "**iespiežami**"
+          - "**iespiežama**"
+          - "**iespiežamas**"
+      - id: past passive
+        values:
+          - iespiests
+          - iespiesti
+          - iespiesta
+          - iespiestas

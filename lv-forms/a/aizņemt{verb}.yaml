@@ -1,0 +1,244 @@
+entry: aizņemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - aizņemu
+          - "**aizņēmu**"
+          - aizņemšu
+      - id: second person singular
+        values:
+          - aizņem
+          - "**aizņēmi**"
+          - aizņemsi
+      - id: third person singular
+        values:
+          - aizņem
+          - "**aizņēma**"
+          - aizņems
+      - id: first person plural
+        values:
+          - aizņemam
+          - "**aizņēmām**"
+          - aizņemsim
+      - id: second person plural
+        values:
+          - aizņemat
+          - "**aizņēmāt**"
+          - "aizņemsiet, aizņemsit"
+      - id: third person plural
+        values:
+          - aizņem
+          - "**aizņēma**"
+          - aizņems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aizņēmis**"
+          - "esmu **aizņēmusi**"
+          - "biju **aizņēmis**"
+          - "biju **aizņēmusi**"
+          - "būšu **aizņēmis**"
+          - "būšu **aizņēmusi**"
+      - id: second person singular
+        values:
+          - "esi **aizņēmis**"
+          - "esi **aizņēmusi**"
+          - "biji **aizņēmis**"
+          - "biji **aizņēmusi**"
+          - "būsi **aizņēmis**"
+          - "būsi **aizņēmusi**"
+      - id: third person singular
+        values:
+          - "ir **aizņēmis**"
+          - "ir **aizņēmusi**"
+          - "bija **aizņēmis**"
+          - "bija **aizņēmusi**"
+          - "būs **aizņēmis**"
+          - "būs **aizņēmusi**"
+      - id: first person plural
+        values:
+          - "esam **aizņēmuši**"
+          - "esam **aizņēmušas**"
+          - "bijām **aizņēmuši**"
+          - "bijām **aizņēmušas**"
+          - "būsim **aizņēmuši**"
+          - "būsim **aizņēmušas**"
+      - id: second person plural
+        values:
+          - "esat **aizņēmuši**"
+          - "esat **aizņēmušas**"
+          - "bijāt **aizņēmuši**"
+          - "bijāt **aizņēmušas**"
+          - "būsiet **aizņēmuši**, būsit **aizņēmuši**"
+          - "būsiet **aizņēmušas**, būsit **aizņēmušas**"
+      - id: third person plural
+        values:
+          - "ir **aizņēmuši**"
+          - "ir **aizņēmušas**"
+          - "bija **aizņēmuši**"
+          - "bija **aizņēmušas**"
+          - "būs **aizņēmuši**"
+          - "būs **aizņēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - aizņem
+      - id: first person plural
+        values:
+          - aizņemsim
+      - id: second person plural
+        values:
+          - aizņemiet
+      - id: third person, singular and plural
+        values:
+          - lai aizņem
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - aizņemot
+          - aizņemšot
+      - id: second person, singular and plural
+        values:
+          - aizņemot
+          - aizņemšot
+      - id: third person, singular and plural
+        values:
+          - aizņemot
+          - aizņemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aizņēmis**"
+          - "esot **aizņēmuši**"
+          - "esot **aizņēmusi**"
+          - "esot **aizņēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **aizņēmis**"
+          - "būšot **aizņēmuši**"
+          - "būšot **aizņēmusi**"
+          - "būšot **aizņēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aizņemtu
+          - aizņemtu
+          - aizņemtu
+          - aizņemtu
+      - id: past
+        values:
+          - "būtu **aizņēmis**"
+          - "būtu **aizņēmuši**"
+          - "būtu **aizņēmusi**"
+          - "būtu **aizņēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāaizņem
+      - id: past
+        values:
+          - bija jāaizņem
+      - id: future
+        values:
+          - būs jāaizņem
+      - id: reported
+        values:
+          - esot jāaizņem
+      - id: conditional
+        values:
+          - būtu jāaizņem
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - aizņemošs
+          - aizņemoši
+          - aizņemoša
+          - aizņemošas
+      - id: partly declinable
+        values:
+          - aizņemdams
+          - aizņemdami
+          - aizņemdama
+          - aizņemdamas
+      - id: indeclinable -ot
+        values:
+          - aizņemot
+          - aizņemot
+          - aizņemot
+          - aizņemot
+      - id: indeclinable -am
+        values:
+          - aizņemam
+          - aizņemam
+          - aizņemam
+          - aizņemam
+      - id: past active
+        values:
+          - "**aizņēmis**"
+          - "**aizņēmuši**"
+          - "**aizņēmusi**"
+          - "**aizņēmušas**"
+      - id: present passive
+        values:
+          - aizņemams
+          - aizņemami
+          - aizņemama
+          - aizņemamas
+      - id: past passive
+        values:
+          - aizņemts
+          - aizņemti
+          - aizņemta
+          - aizņemtas

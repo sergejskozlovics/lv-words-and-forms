@@ -1,0 +1,364 @@
+entry: vētīt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vētīju
+          - vētīju
+          - vētīšu
+      - id: second person singular
+        values:
+          - vētī
+          - vētīji
+          - vētīsi
+      - id: third person singular
+        values:
+          - vētī
+          - vētīja
+          - vētīs
+      - id: first person plural
+        values:
+          - vētījam
+          - vētījām
+          - vētīsim
+      - id: second person plural
+        values:
+          - vētījat
+          - vētījāt
+          - "vētīsiet, vētīsit"
+      - id: third person plural
+        values:
+          - vētī
+          - vētīja
+          - vētīs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vētu
+          - vētīju
+          - vētīšu
+      - id: second person singular
+        values:
+          - vēti
+          - vētīji
+          - vētīsi
+      - id: third person singular
+        values:
+          - vēta
+          - vētīja
+          - vētīs
+      - id: first person plural
+        values:
+          - vētām
+          - vētījām
+          - vētīsim
+      - id: second person plural
+        values:
+          - vētāt
+          - vētījāt
+          - "vētīsiet, vētīsit"
+      - id: third person plural
+        values:
+          - vēta
+          - vētīja
+          - vētīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu vētījis
+          - esmu vētījusi
+          - biju vētījis
+          - biju vētījusi
+          - būšu vētījis
+          - būšu vētījusi
+      - id: second person singular
+        values:
+          - esi vētījis
+          - esi vētījusi
+          - biji vētījis
+          - biji vētījusi
+          - būsi vētījis
+          - būsi vētījusi
+      - id: third person singular
+        values:
+          - ir vētījis
+          - ir vētījusi
+          - bija vētījis
+          - bija vētījusi
+          - būs vētījis
+          - būs vētījusi
+      - id: first person plural
+        values:
+          - esam vētījuši
+          - esam vētījušas
+          - bijām vētījuši
+          - bijām vētījušas
+          - būsim vētījuši
+          - būsim vētījušas
+      - id: second person plural
+        values:
+          - esat vētījuši
+          - esat vētījušas
+          - bijāt vētījuši
+          - bijāt vētījušas
+          - "būsiet vētījuši, būsit vētījuši"
+          - "būsiet vētījušas, būsit vētījušas"
+      - id: third person plural
+        values:
+          - ir vētījuši
+          - ir vētījušas
+          - bija vētījuši
+          - bija vētījušas
+          - būs vētījuši
+          - būs vētījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - vētī
+          - vēti
+      - id: first person plural
+        values:
+          - vētīsim
+          - vētīsim
+      - id: second person plural
+        values:
+          - vētījiet
+          - vētiet
+      - id: third person, singular and plural
+        values:
+          - lai vētī
+          - lai vēta
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vētījot
+          - vētīšot
+      - id: second person, singular and plural
+        values:
+          - vētījot
+          - vētīšot
+      - id: third person, singular and plural
+        values:
+          - vētījot
+          - vētīšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vētot
+          - vētīšot
+      - id: second person, singular and plural
+        values:
+          - vētot
+          - vētīšot
+      - id: third person, singular and plural
+        values:
+          - vētot
+          - vētīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot vētījis
+          - esot vētījuši
+          - esot vētījusi
+          - esot vētījušas
+      - id: perfect future
+        values:
+          - būšot vētījis
+          - būšot vētījuši
+          - būšot vētījusi
+          - būšot vētījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vētītu
+          - vētītu
+          - vētītu
+          - vētītu
+      - id: past
+        values:
+          - būtu vētījis
+          - būtu vētījuši
+          - būtu vētījusi
+          - būtu vētījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāvētī
+          - jāvēta
+      - id: past
+        values:
+          - bija jāvētī
+          - bija jāvēta
+      - id: future
+        values:
+          - būs jāvētī
+          - būs jāvēta
+      - id: reported
+        values:
+          - esot jāvētī
+          - esot jāvēta
+      - id: conditional
+        values:
+          - būtu jāvētī
+          - būtu jāvēta
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vētījošs
+          - vētījoši
+          - vētījoša
+          - vētījošas
+      - id: partly declinable
+        values:
+          - vētīdams
+          - vētīdami
+          - vētīdama
+          - vētīdamas
+      - id: indeclinable -ot
+        values:
+          - vētījot
+          - vētījot
+          - vētījot
+          - vētījot
+      - id: indeclinable -am
+        values:
+          - vētījam
+          - vētījam
+          - vētījam
+          - vētījam
+      - id: past active
+        values:
+          - vētījis
+          - vētījuši
+          - vētījusi
+          - vētījušas
+      - id: present passive
+        values:
+          - vētījams
+          - vētījami
+          - vētījama
+          - vētījamas
+      - id: past passive
+        values:
+          - vētīts
+          - vētīti
+          - vētīta
+          - vētītas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vētošs
+          - vētoši
+          - vētoša
+          - vētošas
+      - id: partly declinable
+        values:
+          - vētīdams
+          - vētīdami
+          - vētīdama
+          - vētīdamas
+      - id: indeclinable -ot
+        values:
+          - vētot
+          - vētot
+          - vētot
+          - vētot
+      - id: indeclinable -am
+        values:
+          - vētām
+          - vētām
+          - vētām
+          - vētām
+      - id: past active
+        values:
+          - vētījis
+          - vētījuši
+          - vētījusi
+          - vētījušas
+      - id: present passive
+        values:
+          - vētāms
+          - vētāmi
+          - vētāma
+          - vētāmas
+      - id: past passive
+        values:
+          - vētīts
+          - vētīti
+          - vētīta
+          - vētītas

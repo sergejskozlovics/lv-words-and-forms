@@ -1,0 +1,244 @@
+entry: nodilt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nodilstu
+          - nodilu
+          - nodilšu
+      - id: second person singular
+        values:
+          - nodilsti
+          - nodili
+          - nodilsi
+      - id: third person singular
+        values:
+          - nodilst
+          - nodila
+          - nodils
+      - id: first person plural
+        values:
+          - nodilstam
+          - nodilām
+          - nodilsim
+      - id: second person plural
+        values:
+          - nodilstat
+          - nodilāt
+          - "nodilsiet, nodilsit"
+      - id: third person plural
+        values:
+          - nodilst
+          - nodila
+          - nodils
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu nodilis
+          - esmu nodilusi
+          - biju nodilis
+          - biju nodilusi
+          - būšu nodilis
+          - būšu nodilusi
+      - id: second person singular
+        values:
+          - esi nodilis
+          - esi nodilusi
+          - biji nodilis
+          - biji nodilusi
+          - būsi nodilis
+          - būsi nodilusi
+      - id: third person singular
+        values:
+          - ir nodilis
+          - ir nodilusi
+          - bija nodilis
+          - bija nodilusi
+          - būs nodilis
+          - būs nodilusi
+      - id: first person plural
+        values:
+          - esam nodiluši
+          - esam nodilušas
+          - bijām nodiluši
+          - bijām nodilušas
+          - būsim nodiluši
+          - būsim nodilušas
+      - id: second person plural
+        values:
+          - esat nodiluši
+          - esat nodilušas
+          - bijāt nodiluši
+          - bijāt nodilušas
+          - "būsiet nodiluši, būsit nodiluši"
+          - "būsiet nodilušas, būsit nodilušas"
+      - id: third person plural
+        values:
+          - ir nodiluši
+          - ir nodilušas
+          - bija nodiluši
+          - bija nodilušas
+          - būs nodiluši
+          - būs nodilušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nodilsti
+      - id: first person plural
+        values:
+          - "nodilsim, nodilstam"
+      - id: second person plural
+        values:
+          - nodilstiet
+      - id: third person, singular and plural
+        values:
+          - lai nodilst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nodilstot
+          - nodilšot
+      - id: second person, singular and plural
+        values:
+          - nodilstot
+          - nodilšot
+      - id: third person, singular and plural
+        values:
+          - nodilstot
+          - nodilšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot nodilis
+          - esot nodiluši
+          - esot nodilusi
+          - esot nodilušas
+      - id: perfect future
+        values:
+          - būšot nodilis
+          - būšot nodiluši
+          - būšot nodilusi
+          - būšot nodilušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nodiltu
+          - nodiltu
+          - nodiltu
+          - nodiltu
+      - id: past
+        values:
+          - būtu nodilis
+          - būtu nodiluši
+          - būtu nodilusi
+          - būtu nodilušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānodilst
+      - id: past
+        values:
+          - bija jānodilst
+      - id: future
+        values:
+          - būs jānodilst
+      - id: reported
+        values:
+          - esot jānodilst
+      - id: conditional
+        values:
+          - būtu jānodilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nodilstošs
+          - nodilstoši
+          - nodilstoša
+          - nodilstošas
+      - id: partly declinable
+        values:
+          - nodildams
+          - nodildami
+          - nodildama
+          - nodildamas
+      - id: indeclinable -ot
+        values:
+          - nodilstot
+          - nodilstot
+          - nodilstot
+          - nodilstot
+      - id: indeclinable -am
+        values:
+          - nodilstam
+          - nodilstam
+          - nodilstam
+          - nodilstam
+      - id: past active
+        values:
+          - nodilis
+          - nodiluši
+          - nodilusi
+          - nodilušas
+      - id: present passive
+        values:
+          - nodilstams
+          - nodilstami
+          - nodilstama
+          - nodilstamas
+      - id: past passive
+        values:
+          - nodilts
+          - nodilti
+          - nodilta
+          - nodiltas

@@ -1,0 +1,244 @@
+entry: atkopt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atkopju
+          - atkopu
+          - atkopšu
+      - id: second person singular
+        values:
+          - atkop
+          - atkopi
+          - atkopsi
+      - id: third person singular
+        values:
+          - atkopj
+          - atkopa
+          - atkops
+      - id: first person plural
+        values:
+          - atkopjam
+          - atkopām
+          - atkopsim
+      - id: second person plural
+        values:
+          - atkopjat
+          - atkopāt
+          - "atkopsiet, atkopsit"
+      - id: third person plural
+        values:
+          - atkopj
+          - atkopa
+          - atkops
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu atkopis
+          - esmu atkopusi
+          - biju atkopis
+          - biju atkopusi
+          - būšu atkopis
+          - būšu atkopusi
+      - id: second person singular
+        values:
+          - esi atkopis
+          - esi atkopusi
+          - biji atkopis
+          - biji atkopusi
+          - būsi atkopis
+          - būsi atkopusi
+      - id: third person singular
+        values:
+          - ir atkopis
+          - ir atkopusi
+          - bija atkopis
+          - bija atkopusi
+          - būs atkopis
+          - būs atkopusi
+      - id: first person plural
+        values:
+          - esam atkopuši
+          - esam atkopušas
+          - bijām atkopuši
+          - bijām atkopušas
+          - būsim atkopuši
+          - būsim atkopušas
+      - id: second person plural
+        values:
+          - esat atkopuši
+          - esat atkopušas
+          - bijāt atkopuši
+          - bijāt atkopušas
+          - "būsiet atkopuši, būsit atkopuši"
+          - "būsiet atkopušas, būsit atkopušas"
+      - id: third person plural
+        values:
+          - ir atkopuši
+          - ir atkopušas
+          - bija atkopuši
+          - bija atkopušas
+          - būs atkopuši
+          - būs atkopušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atkop
+      - id: first person plural
+        values:
+          - "atkopsim, atkopjam"
+      - id: second person plural
+        values:
+          - atkopiet
+      - id: third person, singular and plural
+        values:
+          - lai atkopj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atkopjot
+          - atkopšot
+      - id: second person, singular and plural
+        values:
+          - atkopjot
+          - atkopšot
+      - id: third person, singular and plural
+        values:
+          - atkopjot
+          - atkopšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot atkopis
+          - esot atkopuši
+          - esot atkopusi
+          - esot atkopušas
+      - id: perfect future
+        values:
+          - būšot atkopis
+          - būšot atkopuši
+          - būšot atkopusi
+          - būšot atkopušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atkoptu
+          - atkoptu
+          - atkoptu
+          - atkoptu
+      - id: past
+        values:
+          - būtu atkopis
+          - būtu atkopuši
+          - būtu atkopusi
+          - būtu atkopušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatkopj
+      - id: past
+        values:
+          - bija jāatkopj
+      - id: future
+        values:
+          - būs jāatkopj
+      - id: reported
+        values:
+          - esot jāatkopj
+      - id: conditional
+        values:
+          - būtu jāatkopj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atkopjošs
+          - atkopjoši
+          - atkopjoša
+          - atkopjošas
+      - id: partly declinable
+        values:
+          - atkopdams
+          - atkopdami
+          - atkopdama
+          - atkopdamas
+      - id: indeclinable -ot
+        values:
+          - atkopjot
+          - atkopjot
+          - atkopjot
+          - atkopjot
+      - id: indeclinable -am
+        values:
+          - atkopjam
+          - atkopjam
+          - atkopjam
+          - atkopjam
+      - id: past active
+        values:
+          - atkopis
+          - atkopuši
+          - atkopusi
+          - atkopušas
+      - id: present passive
+        values:
+          - atkopjams
+          - atkopjami
+          - atkopjama
+          - atkopjamas
+      - id: past passive
+        values:
+          - atkopts
+          - atkopti
+          - atkopta
+          - atkoptas

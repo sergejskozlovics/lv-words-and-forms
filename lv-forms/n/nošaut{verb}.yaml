@@ -1,0 +1,244 @@
+entry: nošaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nošauju**"
+          - "**nošāvu**"
+          - nošaušu
+      - id: second person singular
+        values:
+          - "**nošauj**"
+          - "**nošāvi**"
+          - nošausi
+      - id: third person singular
+        values:
+          - "**nošauj**"
+          - "**nošāva**"
+          - nošaus
+      - id: first person plural
+        values:
+          - "**nošaujam**"
+          - "**nošāvām**"
+          - nošausim
+      - id: second person plural
+        values:
+          - "**nošaujat**"
+          - "**nošāvāt**"
+          - "nošausiet, nošausit"
+      - id: third person plural
+        values:
+          - "**nošauj**"
+          - "**nošāva**"
+          - nošaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nošāvis**"
+          - "esmu **nošāvusi**"
+          - "biju **nošāvis**"
+          - "biju **nošāvusi**"
+          - "būšu **nošāvis**"
+          - "būšu **nošāvusi**"
+      - id: second person singular
+        values:
+          - "esi **nošāvis**"
+          - "esi **nošāvusi**"
+          - "biji **nošāvis**"
+          - "biji **nošāvusi**"
+          - "būsi **nošāvis**"
+          - "būsi **nošāvusi**"
+      - id: third person singular
+        values:
+          - "ir **nošāvis**"
+          - "ir **nošāvusi**"
+          - "bija **nošāvis**"
+          - "bija **nošāvusi**"
+          - "būs **nošāvis**"
+          - "būs **nošāvusi**"
+      - id: first person plural
+        values:
+          - "esam **nošāvuši**"
+          - "esam **nošāvušas**"
+          - "bijām **nošāvuši**"
+          - "bijām **nošāvušas**"
+          - "būsim **nošāvuši**"
+          - "būsim **nošāvušas**"
+      - id: second person plural
+        values:
+          - "esat **nošāvuši**"
+          - "esat **nošāvušas**"
+          - "bijāt **nošāvuši**"
+          - "bijāt **nošāvušas**"
+          - "būsiet **nošāvuši**, būsit **nošāvuši**"
+          - "būsiet **nošāvušas**, būsit **nošāvušas**"
+      - id: third person plural
+        values:
+          - "ir **nošāvuši**"
+          - "ir **nošāvušas**"
+          - "bija **nošāvuši**"
+          - "bija **nošāvušas**"
+          - "būs **nošāvuši**"
+          - "būs **nošāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nošauj**"
+      - id: first person plural
+        values:
+          - nošausim
+      - id: second person plural
+        values:
+          - "**nošaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nošauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nošaujot**"
+          - nošaušot
+      - id: second person, singular and plural
+        values:
+          - "**nošaujot**"
+          - nošaušot
+      - id: third person, singular and plural
+        values:
+          - "**nošaujot**"
+          - nošaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nošāvis**"
+          - "esot **nošāvuši**"
+          - "esot **nošāvusi**"
+          - "esot **nošāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **nošāvis**"
+          - "būšot **nošāvuši**"
+          - "būšot **nošāvusi**"
+          - "būšot **nošāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nošautu
+          - nošautu
+          - nošautu
+          - nošautu
+      - id: past
+        values:
+          - "būtu **nošāvis**"
+          - "būtu **nošāvuši**"
+          - "būtu **nošāvusi**"
+          - "būtu **nošāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānošauj**"
+      - id: past
+        values:
+          - "bija **jānošauj**"
+      - id: future
+        values:
+          - "būs **jānošauj**"
+      - id: reported
+        values:
+          - "esot **jānošauj**"
+      - id: conditional
+        values:
+          - "būtu **jānošauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nošaujošs**"
+          - "**nošaujoši**"
+          - "**nošaujoša**"
+          - "**nošaujošas**"
+      - id: partly declinable
+        values:
+          - nošaudams
+          - nošaudami
+          - nošaudama
+          - nošaudamas
+      - id: indeclinable -ot
+        values:
+          - "**nošaujot**"
+          - "**nošaujot**"
+          - "**nošaujot**"
+          - "**nošaujot**"
+      - id: indeclinable -am
+        values:
+          - "**nošaujam**"
+          - "**nošaujam**"
+          - "**nošaujam**"
+          - "**nošaujam**"
+      - id: past active
+        values:
+          - "**nošāvis**"
+          - "**nošāvuši**"
+          - "**nošāvusi**"
+          - "**nošāvušas**"
+      - id: present passive
+        values:
+          - "**nošaujams**"
+          - "**nošaujami**"
+          - "**nošaujama**"
+          - "**nošaujamas**"
+      - id: past passive
+        values:
+          - nošauts
+          - nošauti
+          - nošauta
+          - nošautas

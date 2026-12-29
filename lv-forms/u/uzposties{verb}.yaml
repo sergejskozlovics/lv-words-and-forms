@@ -1,0 +1,244 @@
+entry: uzposties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzpošos**"
+          - uzposos
+          - uzposīšos
+      - id: second person singular
+        values:
+          - uzposies
+          - uzposies
+          - uzposīsies
+      - id: third person singular
+        values:
+          - "**uzpošas**"
+          - uzposās
+          - uzposīsies
+      - id: first person plural
+        values:
+          - "**uzpošamies**"
+          - uzposāmies
+          - uzposīsimies
+      - id: second person plural
+        values:
+          - "**uzpošaties**"
+          - uzposāties
+          - "uzposīsieties, uzposīsities"
+      - id: third person plural
+        values:
+          - "**uzpošas**"
+          - uzposās
+          - uzposīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu uzposies
+          - esmu uzposusies
+          - biju uzposies
+          - biju uzposusies
+          - būšu uzposies
+          - būšu uzposusies
+      - id: second person singular
+        values:
+          - esi uzposies
+          - esi uzposusies
+          - biji uzposies
+          - biji uzposusies
+          - būsi uzposies
+          - būsi uzposusies
+      - id: third person singular
+        values:
+          - ir uzposies
+          - ir uzposusies
+          - bija uzposies
+          - bija uzposusies
+          - būs uzposies
+          - būs uzposusies
+      - id: first person plural
+        values:
+          - esam uzposušies
+          - esam uzposušās
+          - bijām uzposušies
+          - bijām uzposušās
+          - būsim uzposušies
+          - būsim uzposušās
+      - id: second person plural
+        values:
+          - esat uzposušies
+          - esat uzposušās
+          - bijāt uzposušies
+          - bijāt uzposušās
+          - "būsiet uzposušies, būsit uzposušies"
+          - "būsiet uzposušās, būsit uzposušās"
+      - id: third person plural
+        values:
+          - ir uzposušies
+          - ir uzposušās
+          - bija uzposušies
+          - bija uzposušās
+          - būs uzposušies
+          - būs uzposušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uzposies
+      - id: first person plural
+        values:
+          - "uzposīsimies, **uzpošamies**"
+      - id: second person plural
+        values:
+          - uzposieties
+      - id: third person, singular and plural
+        values:
+          - "lai **uzpošas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzpošoties**"
+          - uzposīšoties
+      - id: second person, singular and plural
+        values:
+          - "**uzpošoties**"
+          - uzposīšoties
+      - id: third person, singular and plural
+        values:
+          - "**uzpošoties**"
+          - uzposīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot uzposies
+          - esot uzposušies
+          - esot uzposusies
+          - esot uzposušās
+      - id: perfect future
+        values:
+          - būšot uzposies
+          - būšot uzposušies
+          - būšot uzposusies
+          - būšot uzposušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzpostos
+          - uzpostos
+          - uzpostos
+          - uzpostos
+      - id: past
+        values:
+          - būtu uzposies
+          - būtu uzposušies
+          - būtu uzposusies
+          - būtu uzposušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzpošas**"
+      - id: past
+        values:
+          - "bija **jāuzpošas**"
+      - id: future
+        values:
+          - "būs **jāuzpošas**"
+      - id: reported
+        values:
+          - "esot **jāuzpošas**"
+      - id: conditional
+        values:
+          - "būtu **jāuzpošas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzpošošies**"
+          - "**uzpošošies**"
+          - "**uzpošošās**"
+          - "**uzpošošās**"
+      - id: partly declinable
+        values:
+          - "**uzpozdamies**"
+          - "**uzpozdamies**"
+          - "**uzpozdamās**"
+          - "**uzpozdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**uzpošoties**"
+          - "**uzpošoties**"
+          - "**uzpošoties**"
+          - "**uzpošoties**"
+      - id: indeclinable -am
+        values:
+          - "**uzpošamies**"
+          - "**uzpošamies**"
+          - "**uzpošamies**"
+          - "**uzpošamies**"
+      - id: past active
+        values:
+          - uzposies
+          - uzposušies
+          - uzposusies
+          - uzposušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: norakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noroku**"
+          - noraku
+          - norakšu
+      - id: second person singular
+        values:
+          - "**noroc**"
+          - noraki
+          - noraksi
+      - id: third person singular
+        values:
+          - "**norok**"
+          - noraka
+          - noraks
+      - id: first person plural
+        values:
+          - "**norokam**"
+          - norakām
+          - noraksim
+      - id: second person plural
+        values:
+          - "**norokat**"
+          - norakāt
+          - "noraksiet, noraksit"
+      - id: third person plural
+        values:
+          - "**norok**"
+          - noraka
+          - noraks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noracis**"
+          - esmu norakusi
+          - "biju **noracis**"
+          - biju norakusi
+          - "būšu **noracis**"
+          - būšu norakusi
+      - id: second person singular
+        values:
+          - "esi **noracis**"
+          - esi norakusi
+          - "biji **noracis**"
+          - biji norakusi
+          - "būsi **noracis**"
+          - būsi norakusi
+      - id: third person singular
+        values:
+          - "ir **noracis**"
+          - ir norakusi
+          - "bija **noracis**"
+          - bija norakusi
+          - "būs **noracis**"
+          - būs norakusi
+      - id: first person plural
+        values:
+          - esam norakuši
+          - esam norakušas
+          - bijām norakuši
+          - bijām norakušas
+          - būsim norakuši
+          - būsim norakušas
+      - id: second person plural
+        values:
+          - esat norakuši
+          - esat norakušas
+          - bijāt norakuši
+          - bijāt norakušas
+          - "būsiet norakuši, būsit norakuši"
+          - "būsiet norakušas, būsit norakušas"
+      - id: third person plural
+        values:
+          - ir norakuši
+          - ir norakušas
+          - bija norakuši
+          - bija norakušas
+          - būs norakuši
+          - būs norakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noroc**"
+      - id: first person plural
+        values:
+          - noraksim
+      - id: second person plural
+        values:
+          - "**norociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **norok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**norokot**"
+          - norakšot
+      - id: second person, singular and plural
+        values:
+          - "**norokot**"
+          - norakšot
+      - id: third person, singular and plural
+        values:
+          - "**norokot**"
+          - norakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noracis**"
+          - esot norakuši
+          - esot norakusi
+          - esot norakušas
+      - id: perfect future
+        values:
+          - "būšot **noracis**"
+          - būšot norakuši
+          - būšot norakusi
+          - būšot norakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noraktu
+          - noraktu
+          - noraktu
+          - noraktu
+      - id: past
+        values:
+          - "būtu **noracis**"
+          - būtu norakuši
+          - būtu norakusi
+          - būtu norakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānorok**"
+      - id: past
+        values:
+          - "bija **jānorok**"
+      - id: future
+        values:
+          - "būs **jānorok**"
+      - id: reported
+        values:
+          - "esot **jānorok**"
+      - id: conditional
+        values:
+          - "būtu **jānorok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**norokošs**"
+          - "**norokoši**"
+          - "**norokoša**"
+          - "**norokošas**"
+      - id: partly declinable
+        values:
+          - norakdams
+          - norakdami
+          - norakdama
+          - norakdamas
+      - id: indeclinable -ot
+        values:
+          - "**norokot**"
+          - "**norokot**"
+          - "**norokot**"
+          - "**norokot**"
+      - id: indeclinable -am
+        values:
+          - "**norokam**"
+          - "**norokam**"
+          - "**norokam**"
+          - "**norokam**"
+      - id: past active
+        values:
+          - "**noracis**"
+          - norakuši
+          - norakusi
+          - norakušas
+      - id: present passive
+        values:
+          - "**norokams**"
+          - "**norokami**"
+          - "**norokama**"
+          - "**norokamas**"
+      - id: past passive
+        values:
+          - norakts
+          - norakti
+          - norakta
+          - noraktas

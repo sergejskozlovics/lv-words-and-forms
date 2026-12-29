@@ -1,0 +1,244 @@
+entry: saart
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - saaru
+          - saaru
+          - saaršu
+      - id: second person singular
+        values:
+          - saar
+          - saari
+          - saarsi
+      - id: third person singular
+        values:
+          - saar
+          - saara
+          - saars
+      - id: first person plural
+        values:
+          - saaram
+          - saarām
+          - saarsim
+      - id: second person plural
+        values:
+          - saarat
+          - saarāt
+          - "saarsiet, saarsit"
+      - id: third person plural
+        values:
+          - saar
+          - saara
+          - saars
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu saaris
+          - esmu saarusi
+          - biju saaris
+          - biju saarusi
+          - būšu saaris
+          - būšu saarusi
+      - id: second person singular
+        values:
+          - esi saaris
+          - esi saarusi
+          - biji saaris
+          - biji saarusi
+          - būsi saaris
+          - būsi saarusi
+      - id: third person singular
+        values:
+          - ir saaris
+          - ir saarusi
+          - bija saaris
+          - bija saarusi
+          - būs saaris
+          - būs saarusi
+      - id: first person plural
+        values:
+          - esam saaruši
+          - esam saarušas
+          - bijām saaruši
+          - bijām saarušas
+          - būsim saaruši
+          - būsim saarušas
+      - id: second person plural
+        values:
+          - esat saaruši
+          - esat saarušas
+          - bijāt saaruši
+          - bijāt saarušas
+          - "būsiet saaruši, būsit saaruši"
+          - "būsiet saarušas, būsit saarušas"
+      - id: third person plural
+        values:
+          - ir saaruši
+          - ir saarušas
+          - bija saaruši
+          - bija saarušas
+          - būs saaruši
+          - būs saarušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - saar
+      - id: first person plural
+        values:
+          - saarsim
+      - id: second person plural
+        values:
+          - saariet
+      - id: third person, singular and plural
+        values:
+          - lai saar
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - saarot
+          - saaršot
+      - id: second person, singular and plural
+        values:
+          - saarot
+          - saaršot
+      - id: third person, singular and plural
+        values:
+          - saarot
+          - saaršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot saaris
+          - esot saaruši
+          - esot saarusi
+          - esot saarušas
+      - id: perfect future
+        values:
+          - būšot saaris
+          - būšot saaruši
+          - būšot saarusi
+          - būšot saarušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saartu
+          - saartu
+          - saartu
+          - saartu
+      - id: past
+        values:
+          - būtu saaris
+          - būtu saaruši
+          - būtu saarusi
+          - būtu saarušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsaar
+      - id: past
+        values:
+          - bija jāsaar
+      - id: future
+        values:
+          - būs jāsaar
+      - id: reported
+        values:
+          - esot jāsaar
+      - id: conditional
+        values:
+          - būtu jāsaar
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - saarošs
+          - saaroši
+          - saaroša
+          - saarošas
+      - id: partly declinable
+        values:
+          - saardams
+          - saardami
+          - saardama
+          - saardamas
+      - id: indeclinable -ot
+        values:
+          - saarot
+          - saarot
+          - saarot
+          - saarot
+      - id: indeclinable -am
+        values:
+          - saaram
+          - saaram
+          - saaram
+          - saaram
+      - id: past active
+        values:
+          - saaris
+          - saaruši
+          - saarusi
+          - saarušas
+      - id: present passive
+        values:
+          - saarams
+          - saarami
+          - saarama
+          - saaramas
+      - id: past passive
+        values:
+          - saarts
+          - saarti
+          - saarta
+          - saartas

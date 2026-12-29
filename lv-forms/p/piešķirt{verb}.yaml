@@ -1,0 +1,244 @@
+entry: piešķirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - piešķiru
+          - "**piešķīru**"
+          - piešķiršu
+      - id: second person singular
+        values:
+          - piešķir
+          - "**piešķīri**"
+          - piešķirsi
+      - id: third person singular
+        values:
+          - piešķir
+          - "**piešķīra**"
+          - piešķirs
+      - id: first person plural
+        values:
+          - piešķiram
+          - "**piešķīrām**"
+          - piešķirsim
+      - id: second person plural
+        values:
+          - piešķirat
+          - "**piešķīrāt**"
+          - "piešķirsiet, piešķirsit"
+      - id: third person plural
+        values:
+          - piešķir
+          - "**piešķīra**"
+          - piešķirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piešķīris**"
+          - "esmu **piešķīrusi**"
+          - "biju **piešķīris**"
+          - "biju **piešķīrusi**"
+          - "būšu **piešķīris**"
+          - "būšu **piešķīrusi**"
+      - id: second person singular
+        values:
+          - "esi **piešķīris**"
+          - "esi **piešķīrusi**"
+          - "biji **piešķīris**"
+          - "biji **piešķīrusi**"
+          - "būsi **piešķīris**"
+          - "būsi **piešķīrusi**"
+      - id: third person singular
+        values:
+          - "ir **piešķīris**"
+          - "ir **piešķīrusi**"
+          - "bija **piešķīris**"
+          - "bija **piešķīrusi**"
+          - "būs **piešķīris**"
+          - "būs **piešķīrusi**"
+      - id: first person plural
+        values:
+          - "esam **piešķīruši**"
+          - "esam **piešķīrušas**"
+          - "bijām **piešķīruši**"
+          - "bijām **piešķīrušas**"
+          - "būsim **piešķīruši**"
+          - "būsim **piešķīrušas**"
+      - id: second person plural
+        values:
+          - "esat **piešķīruši**"
+          - "esat **piešķīrušas**"
+          - "bijāt **piešķīruši**"
+          - "bijāt **piešķīrušas**"
+          - "būsiet **piešķīruši**, būsit **piešķīruši**"
+          - "būsiet **piešķīrušas**, būsit **piešķīrušas**"
+      - id: third person plural
+        values:
+          - "ir **piešķīruši**"
+          - "ir **piešķīrušas**"
+          - "bija **piešķīruši**"
+          - "bija **piešķīrušas**"
+          - "būs **piešķīruši**"
+          - "būs **piešķīrušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - piešķir
+      - id: first person plural
+        values:
+          - piešķirsim
+      - id: second person plural
+        values:
+          - piešķiriet
+      - id: third person, singular and plural
+        values:
+          - lai piešķir
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - piešķirot
+          - piešķiršot
+      - id: second person, singular and plural
+        values:
+          - piešķirot
+          - piešķiršot
+      - id: third person, singular and plural
+        values:
+          - piešķirot
+          - piešķiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piešķīris**"
+          - "esot **piešķīruši**"
+          - "esot **piešķīrusi**"
+          - "esot **piešķīrušas**"
+      - id: perfect future
+        values:
+          - "būšot **piešķīris**"
+          - "būšot **piešķīruši**"
+          - "būšot **piešķīrusi**"
+          - "būšot **piešķīrušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piešķirtu
+          - piešķirtu
+          - piešķirtu
+          - piešķirtu
+      - id: past
+        values:
+          - "būtu **piešķīris**"
+          - "būtu **piešķīruši**"
+          - "būtu **piešķīrusi**"
+          - "būtu **piešķīrušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpiešķir
+      - id: past
+        values:
+          - bija jāpiešķir
+      - id: future
+        values:
+          - būs jāpiešķir
+      - id: reported
+        values:
+          - esot jāpiešķir
+      - id: conditional
+        values:
+          - būtu jāpiešķir
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - piešķirošs
+          - piešķiroši
+          - piešķiroša
+          - piešķirošas
+      - id: partly declinable
+        values:
+          - piešķirdams
+          - piešķirdami
+          - piešķirdama
+          - piešķirdamas
+      - id: indeclinable -ot
+        values:
+          - piešķirot
+          - piešķirot
+          - piešķirot
+          - piešķirot
+      - id: indeclinable -am
+        values:
+          - piešķiram
+          - piešķiram
+          - piešķiram
+          - piešķiram
+      - id: past active
+        values:
+          - "**piešķīris**"
+          - "**piešķīruši**"
+          - "**piešķīrusi**"
+          - "**piešķīrušas**"
+      - id: present passive
+        values:
+          - piešķirams
+          - piešķirami
+          - piešķirama
+          - piešķiramas
+      - id: past passive
+        values:
+          - piešķirts
+          - piešķirti
+          - piešķirta
+          - piešķirtas

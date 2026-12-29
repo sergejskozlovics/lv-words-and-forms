@@ -1,0 +1,244 @@
+entry: paļauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paļaujos**"
+          - "**paļāvos**"
+          - paļaušos
+      - id: second person singular
+        values:
+          - "**paļaujies**"
+          - "**paļāvies**"
+          - paļausies
+      - id: third person singular
+        values:
+          - "**paļaujas**"
+          - "**paļāvās**"
+          - paļausies
+      - id: first person plural
+        values:
+          - "**paļaujamies**"
+          - "**paļāvāmies**"
+          - paļausimies
+      - id: second person plural
+        values:
+          - "**paļaujaties**"
+          - "**paļāvāties**"
+          - "paļausieties, paļausities"
+      - id: third person plural
+        values:
+          - "**paļaujas**"
+          - "**paļāvās**"
+          - paļausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paļāvies**"
+          - "esmu **paļāvusies**"
+          - "biju **paļāvies**"
+          - "biju **paļāvusies**"
+          - "būšu **paļāvies**"
+          - "būšu **paļāvusies**"
+      - id: second person singular
+        values:
+          - "esi **paļāvies**"
+          - "esi **paļāvusies**"
+          - "biji **paļāvies**"
+          - "biji **paļāvusies**"
+          - "būsi **paļāvies**"
+          - "būsi **paļāvusies**"
+      - id: third person singular
+        values:
+          - "ir **paļāvies**"
+          - "ir **paļāvusies**"
+          - "bija **paļāvies**"
+          - "bija **paļāvusies**"
+          - "būs **paļāvies**"
+          - "būs **paļāvusies**"
+      - id: first person plural
+        values:
+          - "esam **paļāvušies**"
+          - "esam **paļāvušās**"
+          - "bijām **paļāvušies**"
+          - "bijām **paļāvušās**"
+          - "būsim **paļāvušies**"
+          - "būsim **paļāvušās**"
+      - id: second person plural
+        values:
+          - "esat **paļāvušies**"
+          - "esat **paļāvušās**"
+          - "bijāt **paļāvušies**"
+          - "bijāt **paļāvušās**"
+          - "būsiet **paļāvušies**, būsit **paļāvušies**"
+          - "būsiet **paļāvušās**, būsit **paļāvušās**"
+      - id: third person plural
+        values:
+          - "ir **paļāvušies**"
+          - "ir **paļāvušās**"
+          - "bija **paļāvušies**"
+          - "bija **paļāvušās**"
+          - "būs **paļāvušies**"
+          - "būs **paļāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paļaujies**"
+      - id: first person plural
+        values:
+          - paļausimies
+      - id: second person plural
+        values:
+          - "**paļaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paļaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paļaujoties**"
+          - paļaušoties
+      - id: second person, singular and plural
+        values:
+          - "**paļaujoties**"
+          - paļaušoties
+      - id: third person, singular and plural
+        values:
+          - "**paļaujoties**"
+          - paļaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paļāvies**"
+          - "esot **paļāvušies**"
+          - "esot **paļāvusies**"
+          - "esot **paļāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **paļāvies**"
+          - "būšot **paļāvušies**"
+          - "būšot **paļāvusies**"
+          - "būšot **paļāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paļautos
+          - paļautos
+          - paļautos
+          - paļautos
+      - id: past
+        values:
+          - "būtu **paļāvies**"
+          - "būtu **paļāvušies**"
+          - "būtu **paļāvusies**"
+          - "būtu **paļāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaļaujas**"
+      - id: past
+        values:
+          - "bija **jāpaļaujas**"
+      - id: future
+        values:
+          - "būs **jāpaļaujas**"
+      - id: reported
+        values:
+          - "esot **jāpaļaujas**"
+      - id: conditional
+        values:
+          - "būtu **jāpaļaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paļaujošies**"
+          - "**paļaujošies**"
+          - "**paļaujošās**"
+          - "**paļaujošās**"
+      - id: partly declinable
+        values:
+          - paļaudamies
+          - paļaudamies
+          - paļaudamās
+          - paļaudamās
+      - id: indeclinable -ot
+        values:
+          - "**paļaujoties**"
+          - "**paļaujoties**"
+          - "**paļaujoties**"
+          - "**paļaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**paļaujamies**"
+          - "**paļaujamies**"
+          - "**paļaujamies**"
+          - "**paļaujamies**"
+      - id: past active
+        values:
+          - "**paļāvies**"
+          - "**paļāvušies**"
+          - "**paļāvusies**"
+          - "**paļāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

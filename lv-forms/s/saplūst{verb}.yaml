@@ -1,0 +1,244 @@
+entry: saplūst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - saplūstu
+          - "**saplūdu**"
+          - "**saplūdīšu**"
+      - id: second person singular
+        values:
+          - saplūsti
+          - "**saplūdi**"
+          - "**saplūdīsi**"
+      - id: third person singular
+        values:
+          - saplūst
+          - "**saplūda**"
+          - "**saplūdīs**"
+      - id: first person plural
+        values:
+          - saplūstam
+          - "**saplūdām**"
+          - "**saplūdīsim**"
+      - id: second person plural
+        values:
+          - saplūstat
+          - "**saplūdāt**"
+          - "**saplūdīsiet**, **saplūdīsit**"
+      - id: third person plural
+        values:
+          - saplūst
+          - "**saplūda**"
+          - "**saplūdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saplūdis**"
+          - "esmu **saplūdusi**"
+          - "biju **saplūdis**"
+          - "biju **saplūdusi**"
+          - "būšu **saplūdis**"
+          - "būšu **saplūdusi**"
+      - id: second person singular
+        values:
+          - "esi **saplūdis**"
+          - "esi **saplūdusi**"
+          - "biji **saplūdis**"
+          - "biji **saplūdusi**"
+          - "būsi **saplūdis**"
+          - "būsi **saplūdusi**"
+      - id: third person singular
+        values:
+          - "ir **saplūdis**"
+          - "ir **saplūdusi**"
+          - "bija **saplūdis**"
+          - "bija **saplūdusi**"
+          - "būs **saplūdis**"
+          - "būs **saplūdusi**"
+      - id: first person plural
+        values:
+          - "esam **saplūduši**"
+          - "esam **saplūdušas**"
+          - "bijām **saplūduši**"
+          - "bijām **saplūdušas**"
+          - "būsim **saplūduši**"
+          - "būsim **saplūdušas**"
+      - id: second person plural
+        values:
+          - "esat **saplūduši**"
+          - "esat **saplūdušas**"
+          - "bijāt **saplūduši**"
+          - "bijāt **saplūdušas**"
+          - "būsiet **saplūduši**, būsit **saplūduši**"
+          - "būsiet **saplūdušas**, būsit **saplūdušas**"
+      - id: third person plural
+        values:
+          - "ir **saplūduši**"
+          - "ir **saplūdušas**"
+          - "bija **saplūduši**"
+          - "bija **saplūdušas**"
+          - "būs **saplūduši**"
+          - "būs **saplūdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - saplūsti
+      - id: first person plural
+        values:
+          - "**saplūdīsim**"
+      - id: second person plural
+        values:
+          - saplūstiet
+      - id: third person, singular and plural
+        values:
+          - lai saplūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - saplūstot
+          - "**saplūdīšot**"
+      - id: second person, singular and plural
+        values:
+          - saplūstot
+          - "**saplūdīšot**"
+      - id: third person, singular and plural
+        values:
+          - saplūstot
+          - "**saplūdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saplūdis**"
+          - "esot **saplūduši**"
+          - "esot **saplūdusi**"
+          - "esot **saplūdušas**"
+      - id: perfect future
+        values:
+          - "būšot **saplūdis**"
+          - "būšot **saplūduši**"
+          - "būšot **saplūdusi**"
+          - "būšot **saplūdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saplūstu
+          - saplūstu
+          - saplūstu
+          - saplūstu
+      - id: past
+        values:
+          - "būtu **saplūdis**"
+          - "būtu **saplūduši**"
+          - "būtu **saplūdusi**"
+          - "būtu **saplūdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsaplūst
+      - id: past
+        values:
+          - bija jāsaplūst
+      - id: future
+        values:
+          - būs jāsaplūst
+      - id: reported
+        values:
+          - esot jāsaplūst
+      - id: conditional
+        values:
+          - būtu jāsaplūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - saplūstošs
+          - saplūstoši
+          - saplūstoša
+          - saplūstošas
+      - id: partly declinable
+        values:
+          - "**saplūzdams**"
+          - "**saplūzdami**"
+          - "**saplūzdama**"
+          - "**saplūzdamas**"
+      - id: indeclinable -ot
+        values:
+          - saplūstot
+          - saplūstot
+          - saplūstot
+          - saplūstot
+      - id: indeclinable -am
+        values:
+          - saplūstam
+          - saplūstam
+          - saplūstam
+          - saplūstam
+      - id: past active
+        values:
+          - "**saplūdis**"
+          - "**saplūduši**"
+          - "**saplūdusi**"
+          - "**saplūdušas**"
+      - id: present passive
+        values:
+          - saplūstams
+          - saplūstami
+          - saplūstama
+          - saplūstamas
+      - id: past passive
+        values:
+          - saplūsts
+          - saplūsti
+          - saplūsta
+          - saplūstas

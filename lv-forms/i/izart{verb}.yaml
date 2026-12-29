@@ -1,0 +1,244 @@
+entry: izart
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izaru
+          - izaru
+          - izaršu
+      - id: second person singular
+        values:
+          - izar
+          - izari
+          - izarsi
+      - id: third person singular
+        values:
+          - izar
+          - izara
+          - izars
+      - id: first person plural
+        values:
+          - izaram
+          - izarām
+          - izarsim
+      - id: second person plural
+        values:
+          - izarat
+          - izarāt
+          - "izarsiet, izarsit"
+      - id: third person plural
+        values:
+          - izar
+          - izara
+          - izars
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izaris
+          - esmu izarusi
+          - biju izaris
+          - biju izarusi
+          - būšu izaris
+          - būšu izarusi
+      - id: second person singular
+        values:
+          - esi izaris
+          - esi izarusi
+          - biji izaris
+          - biji izarusi
+          - būsi izaris
+          - būsi izarusi
+      - id: third person singular
+        values:
+          - ir izaris
+          - ir izarusi
+          - bija izaris
+          - bija izarusi
+          - būs izaris
+          - būs izarusi
+      - id: first person plural
+        values:
+          - esam izaruši
+          - esam izarušas
+          - bijām izaruši
+          - bijām izarušas
+          - būsim izaruši
+          - būsim izarušas
+      - id: second person plural
+        values:
+          - esat izaruši
+          - esat izarušas
+          - bijāt izaruši
+          - bijāt izarušas
+          - "būsiet izaruši, būsit izaruši"
+          - "būsiet izarušas, būsit izarušas"
+      - id: third person plural
+        values:
+          - ir izaruši
+          - ir izarušas
+          - bija izaruši
+          - bija izarušas
+          - būs izaruši
+          - būs izarušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izar
+      - id: first person plural
+        values:
+          - izarsim
+      - id: second person plural
+        values:
+          - izariet
+      - id: third person, singular and plural
+        values:
+          - lai izar
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izarot
+          - izaršot
+      - id: second person, singular and plural
+        values:
+          - izarot
+          - izaršot
+      - id: third person, singular and plural
+        values:
+          - izarot
+          - izaršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izaris
+          - esot izaruši
+          - esot izarusi
+          - esot izarušas
+      - id: perfect future
+        values:
+          - būšot izaris
+          - būšot izaruši
+          - būšot izarusi
+          - būšot izarušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izartu
+          - izartu
+          - izartu
+          - izartu
+      - id: past
+        values:
+          - būtu izaris
+          - būtu izaruši
+          - būtu izarusi
+          - būtu izarušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizar
+      - id: past
+        values:
+          - bija jāizar
+      - id: future
+        values:
+          - būs jāizar
+      - id: reported
+        values:
+          - esot jāizar
+      - id: conditional
+        values:
+          - būtu jāizar
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izarošs
+          - izaroši
+          - izaroša
+          - izarošas
+      - id: partly declinable
+        values:
+          - izardams
+          - izardami
+          - izardama
+          - izardamas
+      - id: indeclinable -ot
+        values:
+          - izarot
+          - izarot
+          - izarot
+          - izarot
+      - id: indeclinable -am
+        values:
+          - izaram
+          - izaram
+          - izaram
+          - izaram
+      - id: past active
+        values:
+          - izaris
+          - izaruši
+          - izarusi
+          - izarušas
+      - id: present passive
+        values:
+          - izarams
+          - izarami
+          - izarama
+          - izaramas
+      - id: past passive
+        values:
+          - izarts
+          - izarti
+          - izarta
+          - izartas

@@ -1,0 +1,244 @@
+entry: aprast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**aprodu**"
+          - "**apradu**"
+          - "**apradīšu**"
+      - id: second person singular
+        values:
+          - "**aprodi**"
+          - "**apradi**"
+          - "**apradīsi**"
+      - id: third person singular
+        values:
+          - "**aprod**"
+          - "**aprada**"
+          - "**apradīs**"
+      - id: first person plural
+        values:
+          - "**aprodam**"
+          - "**apradām**"
+          - "**apradīsim**"
+      - id: second person plural
+        values:
+          - "**aprodat**"
+          - "**apradāt**"
+          - "**apradīsiet**, **apradīsit**"
+      - id: third person plural
+        values:
+          - "**aprod**"
+          - "**aprada**"
+          - "**apradīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apradis**"
+          - "esmu **apradusi**"
+          - "biju **apradis**"
+          - "biju **apradusi**"
+          - "būšu **apradis**"
+          - "būšu **apradusi**"
+      - id: second person singular
+        values:
+          - "esi **apradis**"
+          - "esi **apradusi**"
+          - "biji **apradis**"
+          - "biji **apradusi**"
+          - "būsi **apradis**"
+          - "būsi **apradusi**"
+      - id: third person singular
+        values:
+          - "ir **apradis**"
+          - "ir **apradusi**"
+          - "bija **apradis**"
+          - "bija **apradusi**"
+          - "būs **apradis**"
+          - "būs **apradusi**"
+      - id: first person plural
+        values:
+          - "esam **apraduši**"
+          - "esam **apradušas**"
+          - "bijām **apraduši**"
+          - "bijām **apradušas**"
+          - "būsim **apraduši**"
+          - "būsim **apradušas**"
+      - id: second person plural
+        values:
+          - "esat **apraduši**"
+          - "esat **apradušas**"
+          - "bijāt **apraduši**"
+          - "bijāt **apradušas**"
+          - "būsiet **apraduši**, būsit **apraduši**"
+          - "būsiet **apradušas**, būsit **apradušas**"
+      - id: third person plural
+        values:
+          - "ir **apraduši**"
+          - "ir **apradušas**"
+          - "bija **apraduši**"
+          - "bija **apradušas**"
+          - "būs **apraduši**"
+          - "būs **apradušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**aprodi**"
+      - id: first person plural
+        values:
+          - "**apradīsim**, **aprodam**"
+      - id: second person plural
+        values:
+          - "**aprodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **aprod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**aprodot**"
+          - "**apradīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**aprodot**"
+          - "**apradīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**aprodot**"
+          - "**apradīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apradis**"
+          - "esot **apraduši**"
+          - "esot **apradusi**"
+          - "esot **apradušas**"
+      - id: perfect future
+        values:
+          - "būšot **apradis**"
+          - "būšot **apraduši**"
+          - "būšot **apradusi**"
+          - "būšot **apradušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aprastu
+          - aprastu
+          - aprastu
+          - aprastu
+      - id: past
+        values:
+          - "būtu **apradis**"
+          - "būtu **apraduši**"
+          - "būtu **apradusi**"
+          - "būtu **apradušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāaprod**"
+      - id: past
+        values:
+          - "bija **jāaprod**"
+      - id: future
+        values:
+          - "būs **jāaprod**"
+      - id: reported
+        values:
+          - "esot **jāaprod**"
+      - id: conditional
+        values:
+          - "būtu **jāaprod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**aprodošs**"
+          - "**aprodoši**"
+          - "**aprodoša**"
+          - "**aprodošas**"
+      - id: partly declinable
+        values:
+          - "**aprazdams**"
+          - "**aprazdami**"
+          - "**aprazdama**"
+          - "**aprazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**aprodot**"
+          - "**aprodot**"
+          - "**aprodot**"
+          - "**aprodot**"
+      - id: indeclinable -am
+        values:
+          - "**aprodam**"
+          - "**aprodam**"
+          - "**aprodam**"
+          - "**aprodam**"
+      - id: past active
+        values:
+          - "**apradis**"
+          - "**apraduši**"
+          - "**apradusi**"
+          - "**apradušas**"
+      - id: present passive
+        values:
+          - "**aprodams**"
+          - "**aprodami**"
+          - "**aprodama**"
+          - "**aprodamas**"
+      - id: past passive
+        values:
+          - aprasts
+          - aprasti
+          - aprasta
+          - aprastas

@@ -1,0 +1,244 @@
+entry: parakties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**parokos**"
+          - parakos
+          - parakšos
+      - id: second person singular
+        values:
+          - "**parocies**"
+          - parakies
+          - paraksies
+      - id: third person singular
+        values:
+          - "**parokas**"
+          - parakās
+          - paraksies
+      - id: first person plural
+        values:
+          - "**parokamies**"
+          - parakāmies
+          - paraksimies
+      - id: second person plural
+        values:
+          - "**parokaties**"
+          - parakāties
+          - "paraksieties, paraksities"
+      - id: third person plural
+        values:
+          - "**parokas**"
+          - parakās
+          - paraksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paracies**"
+          - esmu parakusies
+          - "biju **paracies**"
+          - biju parakusies
+          - "būšu **paracies**"
+          - būšu parakusies
+      - id: second person singular
+        values:
+          - "esi **paracies**"
+          - esi parakusies
+          - "biji **paracies**"
+          - biji parakusies
+          - "būsi **paracies**"
+          - būsi parakusies
+      - id: third person singular
+        values:
+          - "ir **paracies**"
+          - ir parakusies
+          - "bija **paracies**"
+          - bija parakusies
+          - "būs **paracies**"
+          - būs parakusies
+      - id: first person plural
+        values:
+          - esam parakušies
+          - esam parakušās
+          - bijām parakušies
+          - bijām parakušās
+          - būsim parakušies
+          - būsim parakušās
+      - id: second person plural
+        values:
+          - esat parakušies
+          - esat parakušās
+          - bijāt parakušies
+          - bijāt parakušās
+          - "būsiet parakušies, būsit parakušies"
+          - "būsiet parakušās, būsit parakušās"
+      - id: third person plural
+        values:
+          - ir parakušies
+          - ir parakušās
+          - bija parakušies
+          - bija parakušās
+          - būs parakušies
+          - būs parakušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**parocies**"
+      - id: first person plural
+        values:
+          - paraksimies
+      - id: second person plural
+        values:
+          - "**parocieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **parokas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**parokoties**"
+          - parakšoties
+      - id: second person, singular and plural
+        values:
+          - "**parokoties**"
+          - parakšoties
+      - id: third person, singular and plural
+        values:
+          - "**parokoties**"
+          - parakšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paracies**"
+          - esot parakušies
+          - esot parakusies
+          - esot parakušās
+      - id: perfect future
+        values:
+          - "būšot **paracies**"
+          - būšot parakušies
+          - būšot parakusies
+          - būšot parakušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paraktos
+          - paraktos
+          - paraktos
+          - paraktos
+      - id: past
+        values:
+          - "būtu **paracies**"
+          - būtu parakušies
+          - būtu parakusies
+          - būtu parakušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāparokas**"
+      - id: past
+        values:
+          - "bija **jāparokas**"
+      - id: future
+        values:
+          - "būs **jāparokas**"
+      - id: reported
+        values:
+          - "esot **jāparokas**"
+      - id: conditional
+        values:
+          - "būtu **jāparokas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**parokošies**"
+          - "**parokošies**"
+          - "**parokošās**"
+          - "**parokošās**"
+      - id: partly declinable
+        values:
+          - parakdamies
+          - parakdamies
+          - parakdamās
+          - parakdamās
+      - id: indeclinable -ot
+        values:
+          - "**parokoties**"
+          - "**parokoties**"
+          - "**parokoties**"
+          - "**parokoties**"
+      - id: indeclinable -am
+        values:
+          - "**parokamies**"
+          - "**parokamies**"
+          - "**parokamies**"
+          - "**parokamies**"
+      - id: past active
+        values:
+          - "**paracies**"
+          - parakušies
+          - parakusies
+          - parakušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

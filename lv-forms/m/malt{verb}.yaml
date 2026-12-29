@@ -1,0 +1,244 @@
+entry: malt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**maļu**"
+          - malu
+          - malšu
+      - id: second person singular
+        values:
+          - mal
+          - mali
+          - malsi
+      - id: third person singular
+        values:
+          - "**maļ**"
+          - mala
+          - mals
+      - id: first person plural
+        values:
+          - "**maļam**"
+          - malām
+          - malsim
+      - id: second person plural
+        values:
+          - "**maļat**"
+          - malāt
+          - "malsiet, malsit"
+      - id: third person plural
+        values:
+          - "**maļ**"
+          - mala
+          - mals
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu malis
+          - esmu malusi
+          - biju malis
+          - biju malusi
+          - būšu malis
+          - būšu malusi
+      - id: second person singular
+        values:
+          - esi malis
+          - esi malusi
+          - biji malis
+          - biji malusi
+          - būsi malis
+          - būsi malusi
+      - id: third person singular
+        values:
+          - ir malis
+          - ir malusi
+          - bija malis
+          - bija malusi
+          - būs malis
+          - būs malusi
+      - id: first person plural
+        values:
+          - esam maluši
+          - esam malušas
+          - bijām maluši
+          - bijām malušas
+          - būsim maluši
+          - būsim malušas
+      - id: second person plural
+        values:
+          - esat maluši
+          - esat malušas
+          - bijāt maluši
+          - bijāt malušas
+          - "būsiet maluši, būsit maluši"
+          - "būsiet malušas, būsit malušas"
+      - id: third person plural
+        values:
+          - ir maluši
+          - ir malušas
+          - bija maluši
+          - bija malušas
+          - būs maluši
+          - būs malušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mal
+      - id: first person plural
+        values:
+          - malsim
+      - id: second person plural
+        values:
+          - maliet
+      - id: third person, singular and plural
+        values:
+          - "lai **maļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**maļot**"
+          - malšot
+      - id: second person, singular and plural
+        values:
+          - "**maļot**"
+          - malšot
+      - id: third person, singular and plural
+        values:
+          - "**maļot**"
+          - malšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot malis
+          - esot maluši
+          - esot malusi
+          - esot malušas
+      - id: perfect future
+        values:
+          - būšot malis
+          - būšot maluši
+          - būšot malusi
+          - būšot malušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - maltu
+          - maltu
+          - maltu
+          - maltu
+      - id: past
+        values:
+          - būtu malis
+          - būtu maluši
+          - būtu malusi
+          - būtu malušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmaļ**"
+      - id: past
+        values:
+          - "bija **jāmaļ**"
+      - id: future
+        values:
+          - "būs **jāmaļ**"
+      - id: reported
+        values:
+          - "esot **jāmaļ**"
+      - id: conditional
+        values:
+          - "būtu **jāmaļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**maļošs**"
+          - "**maļoši**"
+          - "**maļoša**"
+          - "**maļošas**"
+      - id: partly declinable
+        values:
+          - maldams
+          - maldami
+          - maldama
+          - maldamas
+      - id: indeclinable -ot
+        values:
+          - "**maļot**"
+          - "**maļot**"
+          - "**maļot**"
+          - "**maļot**"
+      - id: indeclinable -am
+        values:
+          - "**maļam**"
+          - "**maļam**"
+          - "**maļam**"
+          - "**maļam**"
+      - id: past active
+        values:
+          - malis
+          - maluši
+          - malusi
+          - malušas
+      - id: present passive
+        values:
+          - "**maļams**"
+          - "**maļami**"
+          - "**maļama**"
+          - "**maļamas**"
+      - id: past passive
+        values:
+          - malts
+          - malti
+          - malta
+          - maltas

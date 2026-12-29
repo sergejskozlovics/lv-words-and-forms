@@ -1,0 +1,244 @@
+entry: laist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**laižu**"
+          - "**laidu**"
+          - "**laidīšu**"
+      - id: second person singular
+        values:
+          - "**laid**"
+          - "**laidi**"
+          - "**laidīsi**"
+      - id: third person singular
+        values:
+          - "**laiž**"
+          - "**laida**"
+          - "**laidīs**"
+      - id: first person plural
+        values:
+          - "**laižam**"
+          - "**laidām**"
+          - "**laidīsim**"
+      - id: second person plural
+        values:
+          - "**laižat**"
+          - "**laidāt**"
+          - "**laidīsiet**, **laidīsit**"
+      - id: third person plural
+        values:
+          - "**laiž**"
+          - "**laida**"
+          - "**laidīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **laidis**"
+          - "esmu **laidusi**"
+          - "biju **laidis**"
+          - "biju **laidusi**"
+          - "būšu **laidis**"
+          - "būšu **laidusi**"
+      - id: second person singular
+        values:
+          - "esi **laidis**"
+          - "esi **laidusi**"
+          - "biji **laidis**"
+          - "biji **laidusi**"
+          - "būsi **laidis**"
+          - "būsi **laidusi**"
+      - id: third person singular
+        values:
+          - "ir **laidis**"
+          - "ir **laidusi**"
+          - "bija **laidis**"
+          - "bija **laidusi**"
+          - "būs **laidis**"
+          - "būs **laidusi**"
+      - id: first person plural
+        values:
+          - "esam **laiduši**"
+          - "esam **laidušas**"
+          - "bijām **laiduši**"
+          - "bijām **laidušas**"
+          - "būsim **laiduši**"
+          - "būsim **laidušas**"
+      - id: second person plural
+        values:
+          - "esat **laiduši**"
+          - "esat **laidušas**"
+          - "bijāt **laiduši**"
+          - "bijāt **laidušas**"
+          - "būsiet **laiduši**, būsit **laiduši**"
+          - "būsiet **laidušas**, būsit **laidušas**"
+      - id: third person plural
+        values:
+          - "ir **laiduši**"
+          - "ir **laidušas**"
+          - "bija **laiduši**"
+          - "bija **laidušas**"
+          - "būs **laiduši**"
+          - "būs **laidušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**laid**"
+      - id: first person plural
+        values:
+          - "**laidīsim**"
+      - id: second person plural
+        values:
+          - "**laidiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **laiž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**laižot**"
+          - "**laidīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**laižot**"
+          - "**laidīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**laižot**"
+          - "**laidīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **laidis**"
+          - "esot **laiduši**"
+          - "esot **laidusi**"
+          - "esot **laidušas**"
+      - id: perfect future
+        values:
+          - "būšot **laidis**"
+          - "būšot **laiduši**"
+          - "būšot **laidusi**"
+          - "būšot **laidušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - laistu
+          - laistu
+          - laistu
+          - laistu
+      - id: past
+        values:
+          - "būtu **laidis**"
+          - "būtu **laiduši**"
+          - "būtu **laidusi**"
+          - "būtu **laidušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālaiž**"
+      - id: past
+        values:
+          - "bija **jālaiž**"
+      - id: future
+        values:
+          - "būs **jālaiž**"
+      - id: reported
+        values:
+          - "esot **jālaiž**"
+      - id: conditional
+        values:
+          - "būtu **jālaiž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**laižošs**"
+          - "**laižoši**"
+          - "**laižoša**"
+          - "**laižošas**"
+      - id: partly declinable
+        values:
+          - "**laizdams**"
+          - "**laizdami**"
+          - "**laizdama**"
+          - "**laizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**laižot**"
+          - "**laižot**"
+          - "**laižot**"
+          - "**laižot**"
+      - id: indeclinable -am
+        values:
+          - "**laižam**"
+          - "**laižam**"
+          - "**laižam**"
+          - "**laižam**"
+      - id: past active
+        values:
+          - "**laidis**"
+          - "**laiduši**"
+          - "**laidusi**"
+          - "**laidušas**"
+      - id: present passive
+        values:
+          - "**laižams**"
+          - "**laižami**"
+          - "**laižama**"
+          - "**laižamas**"
+      - id: past passive
+        values:
+          - laists
+          - laisti
+          - laista
+          - laistas

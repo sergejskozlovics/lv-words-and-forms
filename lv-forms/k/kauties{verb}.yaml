@@ -1,0 +1,244 @@
+entry: kauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**kaujos**"
+          - "**kāvos**"
+          - kaušos
+      - id: second person singular
+        values:
+          - "**kaujies**"
+          - "**kāvies**"
+          - kausies
+      - id: third person singular
+        values:
+          - "**kaujas**"
+          - "**kāvās**"
+          - kausies
+      - id: first person plural
+        values:
+          - "**kaujamies**"
+          - "**kāvāmies**"
+          - kausimies
+      - id: second person plural
+        values:
+          - "**kaujaties**"
+          - "**kāvāties**"
+          - "kausieties, kausities"
+      - id: third person plural
+        values:
+          - "**kaujas**"
+          - "**kāvās**"
+          - kausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **kāvies**"
+          - "esmu **kāvusies**"
+          - "biju **kāvies**"
+          - "biju **kāvusies**"
+          - "būšu **kāvies**"
+          - "būšu **kāvusies**"
+      - id: second person singular
+        values:
+          - "esi **kāvies**"
+          - "esi **kāvusies**"
+          - "biji **kāvies**"
+          - "biji **kāvusies**"
+          - "būsi **kāvies**"
+          - "būsi **kāvusies**"
+      - id: third person singular
+        values:
+          - "ir **kāvies**"
+          - "ir **kāvusies**"
+          - "bija **kāvies**"
+          - "bija **kāvusies**"
+          - "būs **kāvies**"
+          - "būs **kāvusies**"
+      - id: first person plural
+        values:
+          - "esam **kāvušies**"
+          - "esam **kāvušās**"
+          - "bijām **kāvušies**"
+          - "bijām **kāvušās**"
+          - "būsim **kāvušies**"
+          - "būsim **kāvušās**"
+      - id: second person plural
+        values:
+          - "esat **kāvušies**"
+          - "esat **kāvušās**"
+          - "bijāt **kāvušies**"
+          - "bijāt **kāvušās**"
+          - "būsiet **kāvušies**, būsit **kāvušies**"
+          - "būsiet **kāvušās**, būsit **kāvušās**"
+      - id: third person plural
+        values:
+          - "ir **kāvušies**"
+          - "ir **kāvušās**"
+          - "bija **kāvušies**"
+          - "bija **kāvušās**"
+          - "būs **kāvušies**"
+          - "būs **kāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**kaujies**"
+      - id: first person plural
+        values:
+          - kausimies
+      - id: second person plural
+        values:
+          - "**kaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **kaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**kaujoties**"
+          - kaušoties
+      - id: second person, singular and plural
+        values:
+          - "**kaujoties**"
+          - kaušoties
+      - id: third person, singular and plural
+        values:
+          - "**kaujoties**"
+          - kaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **kāvies**"
+          - "esot **kāvušies**"
+          - "esot **kāvusies**"
+          - "esot **kāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **kāvies**"
+          - "būšot **kāvušies**"
+          - "būšot **kāvusies**"
+          - "būšot **kāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kautos
+          - kautos
+          - kautos
+          - kautos
+      - id: past
+        values:
+          - "būtu **kāvies**"
+          - "būtu **kāvušies**"
+          - "būtu **kāvusies**"
+          - "būtu **kāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jākaujas**"
+      - id: past
+        values:
+          - "bija **jākaujas**"
+      - id: future
+        values:
+          - "būs **jākaujas**"
+      - id: reported
+        values:
+          - "esot **jākaujas**"
+      - id: conditional
+        values:
+          - "būtu **jākaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**kaujošies**"
+          - "**kaujošies**"
+          - "**kaujošās**"
+          - "**kaujošās**"
+      - id: partly declinable
+        values:
+          - kaudamies
+          - kaudamies
+          - kaudamās
+          - kaudamās
+      - id: indeclinable -ot
+        values:
+          - "**kaujoties**"
+          - "**kaujoties**"
+          - "**kaujoties**"
+          - "**kaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**kaujamies**"
+          - "**kaujamies**"
+          - "**kaujamies**"
+          - "**kaujamies**"
+      - id: past active
+        values:
+          - "**kāvies**"
+          - "**kāvušies**"
+          - "**kāvusies**"
+          - "**kāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

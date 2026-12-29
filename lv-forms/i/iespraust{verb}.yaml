@@ -1,0 +1,244 @@
+entry: iespraust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iespraužu**"
+          - "**iespraudu**"
+          - "**iespraudīšu**"
+      - id: second person singular
+        values:
+          - "**iespraud**"
+          - "**iespraudi**"
+          - "**iespraudīsi**"
+      - id: third person singular
+        values:
+          - "**iesprauž**"
+          - "**iesprauda**"
+          - "**iespraudīs**"
+      - id: first person plural
+        values:
+          - "**iespraužam**"
+          - "**iespraudām**"
+          - "**iespraudīsim**"
+      - id: second person plural
+        values:
+          - "**iespraužat**"
+          - "**iespraudāt**"
+          - "**iespraudīsiet**, **iespraudīsit**"
+      - id: third person plural
+        values:
+          - "**iesprauž**"
+          - "**iesprauda**"
+          - "**iespraudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iespraudis**"
+          - "esmu **iespraudusi**"
+          - "biju **iespraudis**"
+          - "biju **iespraudusi**"
+          - "būšu **iespraudis**"
+          - "būšu **iespraudusi**"
+      - id: second person singular
+        values:
+          - "esi **iespraudis**"
+          - "esi **iespraudusi**"
+          - "biji **iespraudis**"
+          - "biji **iespraudusi**"
+          - "būsi **iespraudis**"
+          - "būsi **iespraudusi**"
+      - id: third person singular
+        values:
+          - "ir **iespraudis**"
+          - "ir **iespraudusi**"
+          - "bija **iespraudis**"
+          - "bija **iespraudusi**"
+          - "būs **iespraudis**"
+          - "būs **iespraudusi**"
+      - id: first person plural
+        values:
+          - "esam **iesprauduši**"
+          - "esam **iespraudušas**"
+          - "bijām **iesprauduši**"
+          - "bijām **iespraudušas**"
+          - "būsim **iesprauduši**"
+          - "būsim **iespraudušas**"
+      - id: second person plural
+        values:
+          - "esat **iesprauduši**"
+          - "esat **iespraudušas**"
+          - "bijāt **iesprauduši**"
+          - "bijāt **iespraudušas**"
+          - "būsiet **iesprauduši**, būsit **iesprauduši**"
+          - "būsiet **iespraudušas**, būsit **iespraudušas**"
+      - id: third person plural
+        values:
+          - "ir **iesprauduši**"
+          - "ir **iespraudušas**"
+          - "bija **iesprauduši**"
+          - "bija **iespraudušas**"
+          - "būs **iesprauduši**"
+          - "būs **iespraudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iespraud**"
+      - id: first person plural
+        values:
+          - "**iespraudīsim**"
+      - id: second person plural
+        values:
+          - "**iespraudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iesprauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iespraužot**"
+          - "**iespraudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**iespraužot**"
+          - "**iespraudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**iespraužot**"
+          - "**iespraudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iespraudis**"
+          - "esot **iesprauduši**"
+          - "esot **iespraudusi**"
+          - "esot **iespraudušas**"
+      - id: perfect future
+        values:
+          - "būšot **iespraudis**"
+          - "būšot **iesprauduši**"
+          - "būšot **iespraudusi**"
+          - "būšot **iespraudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iespraustu
+          - iespraustu
+          - iespraustu
+          - iespraustu
+      - id: past
+        values:
+          - "būtu **iespraudis**"
+          - "būtu **iesprauduši**"
+          - "būtu **iespraudusi**"
+          - "būtu **iespraudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiesprauž**"
+      - id: past
+        values:
+          - "bija **jāiesprauž**"
+      - id: future
+        values:
+          - "būs **jāiesprauž**"
+      - id: reported
+        values:
+          - "esot **jāiesprauž**"
+      - id: conditional
+        values:
+          - "būtu **jāiesprauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iespraužošs**"
+          - "**iespraužoši**"
+          - "**iespraužoša**"
+          - "**iespraužošas**"
+      - id: partly declinable
+        values:
+          - "**iesprauzdams**"
+          - "**iesprauzdami**"
+          - "**iesprauzdama**"
+          - "**iesprauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**iespraužot**"
+          - "**iespraužot**"
+          - "**iespraužot**"
+          - "**iespraužot**"
+      - id: indeclinable -am
+        values:
+          - "**iespraužam**"
+          - "**iespraužam**"
+          - "**iespraužam**"
+          - "**iespraužam**"
+      - id: past active
+        values:
+          - "**iespraudis**"
+          - "**iesprauduši**"
+          - "**iespraudusi**"
+          - "**iespraudušas**"
+      - id: present passive
+        values:
+          - "**iespraužams**"
+          - "**iespraužami**"
+          - "**iespraužama**"
+          - "**iespraužamas**"
+      - id: past passive
+        values:
+          - iesprausts
+          - iesprausti
+          - iesprausta
+          - iespraustas

@@ -1,0 +1,244 @@
+entry: saglaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saglaužu**"
+          - "**saglaudu**"
+          - "**saglaudīšu**"
+      - id: second person singular
+        values:
+          - "**saglaud**"
+          - "**saglaudi**"
+          - "**saglaudīsi**"
+      - id: third person singular
+        values:
+          - "**saglauž**"
+          - "**saglauda**"
+          - "**saglaudīs**"
+      - id: first person plural
+        values:
+          - "**saglaužam**"
+          - "**saglaudām**"
+          - "**saglaudīsim**"
+      - id: second person plural
+        values:
+          - "**saglaužat**"
+          - "**saglaudāt**"
+          - "**saglaudīsiet**, **saglaudīsit**"
+      - id: third person plural
+        values:
+          - "**saglauž**"
+          - "**saglauda**"
+          - "**saglaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saglaudis**"
+          - "esmu **saglaudusi**"
+          - "biju **saglaudis**"
+          - "biju **saglaudusi**"
+          - "būšu **saglaudis**"
+          - "būšu **saglaudusi**"
+      - id: second person singular
+        values:
+          - "esi **saglaudis**"
+          - "esi **saglaudusi**"
+          - "biji **saglaudis**"
+          - "biji **saglaudusi**"
+          - "būsi **saglaudis**"
+          - "būsi **saglaudusi**"
+      - id: third person singular
+        values:
+          - "ir **saglaudis**"
+          - "ir **saglaudusi**"
+          - "bija **saglaudis**"
+          - "bija **saglaudusi**"
+          - "būs **saglaudis**"
+          - "būs **saglaudusi**"
+      - id: first person plural
+        values:
+          - "esam **saglauduši**"
+          - "esam **saglaudušas**"
+          - "bijām **saglauduši**"
+          - "bijām **saglaudušas**"
+          - "būsim **saglauduši**"
+          - "būsim **saglaudušas**"
+      - id: second person plural
+        values:
+          - "esat **saglauduši**"
+          - "esat **saglaudušas**"
+          - "bijāt **saglauduši**"
+          - "bijāt **saglaudušas**"
+          - "būsiet **saglauduši**, būsit **saglauduši**"
+          - "būsiet **saglaudušas**, būsit **saglaudušas**"
+      - id: third person plural
+        values:
+          - "ir **saglauduši**"
+          - "ir **saglaudušas**"
+          - "bija **saglauduši**"
+          - "bija **saglaudušas**"
+          - "būs **saglauduši**"
+          - "būs **saglaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saglaud**"
+      - id: first person plural
+        values:
+          - "**saglaudīsim**"
+      - id: second person plural
+        values:
+          - "**saglaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **saglauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saglaužot**"
+          - "**saglaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**saglaužot**"
+          - "**saglaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**saglaužot**"
+          - "**saglaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saglaudis**"
+          - "esot **saglauduši**"
+          - "esot **saglaudusi**"
+          - "esot **saglaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **saglaudis**"
+          - "būšot **saglauduši**"
+          - "būšot **saglaudusi**"
+          - "būšot **saglaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saglaustu
+          - saglaustu
+          - saglaustu
+          - saglaustu
+      - id: past
+        values:
+          - "būtu **saglaudis**"
+          - "būtu **saglauduši**"
+          - "būtu **saglaudusi**"
+          - "būtu **saglaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaglauž**"
+      - id: past
+        values:
+          - "bija **jāsaglauž**"
+      - id: future
+        values:
+          - "būs **jāsaglauž**"
+      - id: reported
+        values:
+          - "esot **jāsaglauž**"
+      - id: conditional
+        values:
+          - "būtu **jāsaglauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saglaužošs**"
+          - "**saglaužoši**"
+          - "**saglaužoša**"
+          - "**saglaužošas**"
+      - id: partly declinable
+        values:
+          - "**saglauzdams**"
+          - "**saglauzdami**"
+          - "**saglauzdama**"
+          - "**saglauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**saglaužot**"
+          - "**saglaužot**"
+          - "**saglaužot**"
+          - "**saglaužot**"
+      - id: indeclinable -am
+        values:
+          - "**saglaužam**"
+          - "**saglaužam**"
+          - "**saglaužam**"
+          - "**saglaužam**"
+      - id: past active
+        values:
+          - "**saglaudis**"
+          - "**saglauduši**"
+          - "**saglaudusi**"
+          - "**saglaudušas**"
+      - id: present passive
+        values:
+          - "**saglaužams**"
+          - "**saglaužami**"
+          - "**saglaužama**"
+          - "**saglaužamas**"
+      - id: past passive
+        values:
+          - saglausts
+          - saglausti
+          - saglausta
+          - saglaustas

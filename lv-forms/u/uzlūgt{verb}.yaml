@@ -1,0 +1,244 @@
+entry: uzlūgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzlūdzu**"
+          - "**uzlūdzu**"
+          - uzlūgšu
+      - id: second person singular
+        values:
+          - "**uzlūdz**"
+          - "**uzlūdzi**"
+          - uzlūgsi
+      - id: third person singular
+        values:
+          - "**uzlūdz**"
+          - "**uzlūdza**"
+          - uzlūgs
+      - id: first person plural
+        values:
+          - "**uzlūdzam**"
+          - "**uzlūdzām**"
+          - uzlūgsim
+      - id: second person plural
+        values:
+          - "**uzlūdzat**"
+          - "**uzlūdzāt**"
+          - "uzlūgsiet, uzlūgsit"
+      - id: third person plural
+        values:
+          - "**uzlūdz**"
+          - "**uzlūdza**"
+          - uzlūgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzlūdzis**"
+          - esmu uzlūgusi
+          - "biju **uzlūdzis**"
+          - biju uzlūgusi
+          - "būšu **uzlūdzis**"
+          - būšu uzlūgusi
+      - id: second person singular
+        values:
+          - "esi **uzlūdzis**"
+          - esi uzlūgusi
+          - "biji **uzlūdzis**"
+          - biji uzlūgusi
+          - "būsi **uzlūdzis**"
+          - būsi uzlūgusi
+      - id: third person singular
+        values:
+          - "ir **uzlūdzis**"
+          - ir uzlūgusi
+          - "bija **uzlūdzis**"
+          - bija uzlūgusi
+          - "būs **uzlūdzis**"
+          - būs uzlūgusi
+      - id: first person plural
+        values:
+          - esam uzlūguši
+          - esam uzlūgušas
+          - bijām uzlūguši
+          - bijām uzlūgušas
+          - būsim uzlūguši
+          - būsim uzlūgušas
+      - id: second person plural
+        values:
+          - esat uzlūguši
+          - esat uzlūgušas
+          - bijāt uzlūguši
+          - bijāt uzlūgušas
+          - "būsiet uzlūguši, būsit uzlūguši"
+          - "būsiet uzlūgušas, būsit uzlūgušas"
+      - id: third person plural
+        values:
+          - ir uzlūguši
+          - ir uzlūgušas
+          - bija uzlūguši
+          - bija uzlūgušas
+          - būs uzlūguši
+          - būs uzlūgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzlūdz**"
+      - id: first person plural
+        values:
+          - uzlūgsim
+      - id: second person plural
+        values:
+          - "**uzlūdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzlūdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzlūdzot**"
+          - uzlūgšot
+      - id: second person, singular and plural
+        values:
+          - "**uzlūdzot**"
+          - uzlūgšot
+      - id: third person, singular and plural
+        values:
+          - "**uzlūdzot**"
+          - uzlūgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzlūdzis**"
+          - esot uzlūguši
+          - esot uzlūgusi
+          - esot uzlūgušas
+      - id: perfect future
+        values:
+          - "būšot **uzlūdzis**"
+          - būšot uzlūguši
+          - būšot uzlūgusi
+          - būšot uzlūgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzlūgtu
+          - uzlūgtu
+          - uzlūgtu
+          - uzlūgtu
+      - id: past
+        values:
+          - "būtu **uzlūdzis**"
+          - būtu uzlūguši
+          - būtu uzlūgusi
+          - būtu uzlūgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzlūdz**"
+      - id: past
+        values:
+          - "bija **jāuzlūdz**"
+      - id: future
+        values:
+          - "būs **jāuzlūdz**"
+      - id: reported
+        values:
+          - "esot **jāuzlūdz**"
+      - id: conditional
+        values:
+          - "būtu **jāuzlūdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzlūdzošs**"
+          - "**uzlūdzoši**"
+          - "**uzlūdzoša**"
+          - "**uzlūdzošas**"
+      - id: partly declinable
+        values:
+          - uzlūgdams
+          - uzlūgdami
+          - uzlūgdama
+          - uzlūgdamas
+      - id: indeclinable -ot
+        values:
+          - "**uzlūdzot**"
+          - "**uzlūdzot**"
+          - "**uzlūdzot**"
+          - "**uzlūdzot**"
+      - id: indeclinable -am
+        values:
+          - "**uzlūdzam**"
+          - "**uzlūdzam**"
+          - "**uzlūdzam**"
+          - "**uzlūdzam**"
+      - id: past active
+        values:
+          - "**uzlūdzis**"
+          - uzlūguši
+          - uzlūgusi
+          - uzlūgušas
+      - id: present passive
+        values:
+          - "**uzlūdzams**"
+          - "**uzlūdzami**"
+          - "**uzlūdzama**"
+          - "**uzlūdzamas**"
+      - id: past passive
+        values:
+          - uzlūgts
+          - uzlūgti
+          - uzlūgta
+          - uzlūgtas

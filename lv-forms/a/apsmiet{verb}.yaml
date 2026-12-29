@@ -1,0 +1,244 @@
+entry: apsmiet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apsmeju**"
+          - "**apsmēju**"
+          - apsmiešu
+      - id: second person singular
+        values:
+          - "**apsmej**"
+          - "**apsmēji**"
+          - apsmiesi
+      - id: third person singular
+        values:
+          - "**apsmej**"
+          - "**apsmēja**"
+          - apsmies
+      - id: first person plural
+        values:
+          - "**apsmejam**"
+          - "**apsmējām**"
+          - apsmiesim
+      - id: second person plural
+        values:
+          - "**apsmejat**"
+          - "**apsmējāt**"
+          - "apsmiesiet, apsmiesit"
+      - id: third person plural
+        values:
+          - "**apsmej**"
+          - "**apsmēja**"
+          - apsmies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apsmējis**"
+          - "esmu **apsmējusi**"
+          - "biju **apsmējis**"
+          - "biju **apsmējusi**"
+          - "būšu **apsmējis**"
+          - "būšu **apsmējusi**"
+      - id: second person singular
+        values:
+          - "esi **apsmējis**"
+          - "esi **apsmējusi**"
+          - "biji **apsmējis**"
+          - "biji **apsmējusi**"
+          - "būsi **apsmējis**"
+          - "būsi **apsmējusi**"
+      - id: third person singular
+        values:
+          - "ir **apsmējis**"
+          - "ir **apsmējusi**"
+          - "bija **apsmējis**"
+          - "bija **apsmējusi**"
+          - "būs **apsmējis**"
+          - "būs **apsmējusi**"
+      - id: first person plural
+        values:
+          - "esam **apsmējuši**"
+          - "esam **apsmējušas**"
+          - "bijām **apsmējuši**"
+          - "bijām **apsmējušas**"
+          - "būsim **apsmējuši**"
+          - "būsim **apsmējušas**"
+      - id: second person plural
+        values:
+          - "esat **apsmējuši**"
+          - "esat **apsmējušas**"
+          - "bijāt **apsmējuši**"
+          - "bijāt **apsmējušas**"
+          - "būsiet **apsmējuši**, būsit **apsmējuši**"
+          - "būsiet **apsmējušas**, būsit **apsmējušas**"
+      - id: third person plural
+        values:
+          - "ir **apsmējuši**"
+          - "ir **apsmējušas**"
+          - "bija **apsmējuši**"
+          - "bija **apsmējušas**"
+          - "būs **apsmējuši**"
+          - "būs **apsmējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apsmej**"
+      - id: first person plural
+        values:
+          - apsmiesim
+      - id: second person plural
+        values:
+          - "**apsmejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apsmej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apsmejot**"
+          - apsmiešot
+      - id: second person, singular and plural
+        values:
+          - "**apsmejot**"
+          - apsmiešot
+      - id: third person, singular and plural
+        values:
+          - "**apsmejot**"
+          - apsmiešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apsmējis**"
+          - "esot **apsmējuši**"
+          - "esot **apsmējusi**"
+          - "esot **apsmējušas**"
+      - id: perfect future
+        values:
+          - "būšot **apsmējis**"
+          - "būšot **apsmējuši**"
+          - "būšot **apsmējusi**"
+          - "būšot **apsmējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apsmietu
+          - apsmietu
+          - apsmietu
+          - apsmietu
+      - id: past
+        values:
+          - "būtu **apsmējis**"
+          - "būtu **apsmējuši**"
+          - "būtu **apsmējusi**"
+          - "būtu **apsmējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapsmej**"
+      - id: past
+        values:
+          - "bija **jāapsmej**"
+      - id: future
+        values:
+          - "būs **jāapsmej**"
+      - id: reported
+        values:
+          - "esot **jāapsmej**"
+      - id: conditional
+        values:
+          - "būtu **jāapsmej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apsmejošs**"
+          - "**apsmejoši**"
+          - "**apsmejoša**"
+          - "**apsmejošas**"
+      - id: partly declinable
+        values:
+          - apsmiedams
+          - apsmiedami
+          - apsmiedama
+          - apsmiedamas
+      - id: indeclinable -ot
+        values:
+          - "**apsmejot**"
+          - "**apsmejot**"
+          - "**apsmejot**"
+          - "**apsmejot**"
+      - id: indeclinable -am
+        values:
+          - "**apsmejam**"
+          - "**apsmejam**"
+          - "**apsmejam**"
+          - "**apsmejam**"
+      - id: past active
+        values:
+          - "**apsmējis**"
+          - "**apsmējuši**"
+          - "**apsmējusi**"
+          - "**apsmējušas**"
+      - id: present passive
+        values:
+          - "**apsmejams**"
+          - "**apsmejami**"
+          - "**apsmejama**"
+          - "**apsmejamas**"
+      - id: past passive
+        values:
+          - apsmiets
+          - apsmieti
+          - apsmieta
+          - apsmietas

@@ -1,0 +1,244 @@
+entry: durties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - duros
+          - "**dūros**"
+          - duršos
+      - id: second person singular
+        values:
+          - duries
+          - "**dūries**"
+          - dursies
+      - id: third person singular
+        values:
+          - duras
+          - "**dūrās**"
+          - dursies
+      - id: first person plural
+        values:
+          - duramies
+          - "**dūrāmies**"
+          - dursimies
+      - id: second person plural
+        values:
+          - duraties
+          - "**dūrāties**"
+          - "dursieties, dursities"
+      - id: third person plural
+        values:
+          - duras
+          - "**dūrās**"
+          - dursies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **dūries**"
+          - "esmu **dūrusies**"
+          - "biju **dūries**"
+          - "biju **dūrusies**"
+          - "būšu **dūries**"
+          - "būšu **dūrusies**"
+      - id: second person singular
+        values:
+          - "esi **dūries**"
+          - "esi **dūrusies**"
+          - "biji **dūries**"
+          - "biji **dūrusies**"
+          - "būsi **dūries**"
+          - "būsi **dūrusies**"
+      - id: third person singular
+        values:
+          - "ir **dūries**"
+          - "ir **dūrusies**"
+          - "bija **dūries**"
+          - "bija **dūrusies**"
+          - "būs **dūries**"
+          - "būs **dūrusies**"
+      - id: first person plural
+        values:
+          - "esam **dūrušies**"
+          - "esam **dūrušās**"
+          - "bijām **dūrušies**"
+          - "bijām **dūrušās**"
+          - "būsim **dūrušies**"
+          - "būsim **dūrušās**"
+      - id: second person plural
+        values:
+          - "esat **dūrušies**"
+          - "esat **dūrušās**"
+          - "bijāt **dūrušies**"
+          - "bijāt **dūrušās**"
+          - "būsiet **dūrušies**, būsit **dūrušies**"
+          - "būsiet **dūrušās**, būsit **dūrušās**"
+      - id: third person plural
+        values:
+          - "ir **dūrušies**"
+          - "ir **dūrušās**"
+          - "bija **dūrušies**"
+          - "bija **dūrušās**"
+          - "būs **dūrušies**"
+          - "būs **dūrušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - duries
+      - id: first person plural
+        values:
+          - "dursimies, duramies"
+      - id: second person plural
+        values:
+          - durieties
+      - id: third person, singular and plural
+        values:
+          - lai duras
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - duroties
+          - duršoties
+      - id: second person, singular and plural
+        values:
+          - duroties
+          - duršoties
+      - id: third person, singular and plural
+        values:
+          - duroties
+          - duršoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **dūries**"
+          - "esot **dūrušies**"
+          - "esot **dūrusies**"
+          - "esot **dūrušās**"
+      - id: perfect future
+        values:
+          - "būšot **dūries**"
+          - "būšot **dūrušies**"
+          - "būšot **dūrusies**"
+          - "būšot **dūrušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - durtos
+          - durtos
+          - durtos
+          - durtos
+      - id: past
+        values:
+          - "būtu **dūries**"
+          - "būtu **dūrušies**"
+          - "būtu **dūrusies**"
+          - "būtu **dūrušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāduras
+      - id: past
+        values:
+          - bija jāduras
+      - id: future
+        values:
+          - būs jāduras
+      - id: reported
+        values:
+          - esot jāduras
+      - id: conditional
+        values:
+          - būtu jāduras
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - durošies
+          - durošies
+          - durošās
+          - durošās
+      - id: partly declinable
+        values:
+          - durdamies
+          - durdamies
+          - durdamās
+          - durdamās
+      - id: indeclinable -ot
+        values:
+          - duroties
+          - duroties
+          - duroties
+          - duroties
+      - id: indeclinable -am
+        values:
+          - duramies
+          - duramies
+          - duramies
+          - duramies
+      - id: past active
+        values:
+          - "**dūries**"
+          - "**dūrušies**"
+          - "**dūrusies**"
+          - "**dūrušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

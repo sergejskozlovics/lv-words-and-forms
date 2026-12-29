@@ -1,0 +1,244 @@
+entry: piekaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piekauju**"
+          - "**piekāvu**"
+          - piekaušu
+      - id: second person singular
+        values:
+          - "**piekauj**"
+          - "**piekāvi**"
+          - piekausi
+      - id: third person singular
+        values:
+          - "**piekauj**"
+          - "**piekāva**"
+          - piekaus
+      - id: first person plural
+        values:
+          - "**piekaujam**"
+          - "**piekāvām**"
+          - piekausim
+      - id: second person plural
+        values:
+          - "**piekaujat**"
+          - "**piekāvāt**"
+          - "piekausiet, piekausit"
+      - id: third person plural
+        values:
+          - "**piekauj**"
+          - "**piekāva**"
+          - piekaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piekāvis**"
+          - "esmu **piekāvusi**"
+          - "biju **piekāvis**"
+          - "biju **piekāvusi**"
+          - "būšu **piekāvis**"
+          - "būšu **piekāvusi**"
+      - id: second person singular
+        values:
+          - "esi **piekāvis**"
+          - "esi **piekāvusi**"
+          - "biji **piekāvis**"
+          - "biji **piekāvusi**"
+          - "būsi **piekāvis**"
+          - "būsi **piekāvusi**"
+      - id: third person singular
+        values:
+          - "ir **piekāvis**"
+          - "ir **piekāvusi**"
+          - "bija **piekāvis**"
+          - "bija **piekāvusi**"
+          - "būs **piekāvis**"
+          - "būs **piekāvusi**"
+      - id: first person plural
+        values:
+          - "esam **piekāvuši**"
+          - "esam **piekāvušas**"
+          - "bijām **piekāvuši**"
+          - "bijām **piekāvušas**"
+          - "būsim **piekāvuši**"
+          - "būsim **piekāvušas**"
+      - id: second person plural
+        values:
+          - "esat **piekāvuši**"
+          - "esat **piekāvušas**"
+          - "bijāt **piekāvuši**"
+          - "bijāt **piekāvušas**"
+          - "būsiet **piekāvuši**, būsit **piekāvuši**"
+          - "būsiet **piekāvušas**, būsit **piekāvušas**"
+      - id: third person plural
+        values:
+          - "ir **piekāvuši**"
+          - "ir **piekāvušas**"
+          - "bija **piekāvuši**"
+          - "bija **piekāvušas**"
+          - "būs **piekāvuši**"
+          - "būs **piekāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piekauj**"
+      - id: first person plural
+        values:
+          - piekausim
+      - id: second person plural
+        values:
+          - "**piekaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piekauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piekaujot**"
+          - piekaušot
+      - id: second person, singular and plural
+        values:
+          - "**piekaujot**"
+          - piekaušot
+      - id: third person, singular and plural
+        values:
+          - "**piekaujot**"
+          - piekaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piekāvis**"
+          - "esot **piekāvuši**"
+          - "esot **piekāvusi**"
+          - "esot **piekāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **piekāvis**"
+          - "būšot **piekāvuši**"
+          - "būšot **piekāvusi**"
+          - "būšot **piekāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piekautu
+          - piekautu
+          - piekautu
+          - piekautu
+      - id: past
+        values:
+          - "būtu **piekāvis**"
+          - "būtu **piekāvuši**"
+          - "būtu **piekāvusi**"
+          - "būtu **piekāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiekauj**"
+      - id: past
+        values:
+          - "bija **jāpiekauj**"
+      - id: future
+        values:
+          - "būs **jāpiekauj**"
+      - id: reported
+        values:
+          - "esot **jāpiekauj**"
+      - id: conditional
+        values:
+          - "būtu **jāpiekauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piekaujošs**"
+          - "**piekaujoši**"
+          - "**piekaujoša**"
+          - "**piekaujošas**"
+      - id: partly declinable
+        values:
+          - piekaudams
+          - piekaudami
+          - piekaudama
+          - piekaudamas
+      - id: indeclinable -ot
+        values:
+          - "**piekaujot**"
+          - "**piekaujot**"
+          - "**piekaujot**"
+          - "**piekaujot**"
+      - id: indeclinable -am
+        values:
+          - "**piekaujam**"
+          - "**piekaujam**"
+          - "**piekaujam**"
+          - "**piekaujam**"
+      - id: past active
+        values:
+          - "**piekāvis**"
+          - "**piekāvuši**"
+          - "**piekāvusi**"
+          - "**piekāvušas**"
+      - id: present passive
+        values:
+          - "**piekaujams**"
+          - "**piekaujami**"
+          - "**piekaujama**"
+          - "**piekaujamas**"
+      - id: past passive
+        values:
+          - piekauts
+          - piekauti
+          - piekauta
+          - piekautas

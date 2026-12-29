@@ -1,0 +1,75 @@
+entry: miests
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - miests
+          - miesti
+      - id: genitive
+        values:
+          - miesta
+          - miestu
+      - id: dative
+        values:
+          - miestam
+          - miestiem
+      - id: accusative
+        values:
+          - miestu
+          - miestus
+      - id: instrumental
+        values:
+          - ar miestu
+          - ar miestiem
+      - id: locative
+        values:
+          - miestā
+          - miestos
+      - id: vocative
+        values:
+          - "miests, miest"
+          - miesti
+  - type: diminutive forms
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - miestiņš
+          - miestiņi
+      - id: genitive
+        values:
+          - miestiņa
+          - miestiņu
+      - id: dative
+        values:
+          - miestiņam
+          - miestiņiem
+      - id: accusative
+        values:
+          - miestiņu
+          - miestiņus
+      - id: instrumental
+        values:
+          - ar miestiņu
+          - ar miestiņiem
+      - id: locative
+        values:
+          - miestiņā
+          - miestiņos
+      - id: vocative
+        values:
+          - miestiņ
+          - miestiņi

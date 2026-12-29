@@ -1,0 +1,244 @@
+entry: izpūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izpūstu
+          - "**izpuvu**"
+          - izpūšu
+      - id: second person singular
+        values:
+          - izpūsti
+          - "**izpuvi**"
+          - izpūsi
+      - id: third person singular
+        values:
+          - izpūst
+          - "**izpuva**"
+          - izpūs
+      - id: first person plural
+        values:
+          - izpūstam
+          - "**izpuvām**"
+          - izpūsim
+      - id: second person plural
+        values:
+          - izpūstat
+          - "**izpuvāt**"
+          - "izpūsiet, izpūsit"
+      - id: third person plural
+        values:
+          - izpūst
+          - "**izpuva**"
+          - izpūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izpuvis**"
+          - "esmu **izpuvusi**"
+          - "biju **izpuvis**"
+          - "biju **izpuvusi**"
+          - "būšu **izpuvis**"
+          - "būšu **izpuvusi**"
+      - id: second person singular
+        values:
+          - "esi **izpuvis**"
+          - "esi **izpuvusi**"
+          - "biji **izpuvis**"
+          - "biji **izpuvusi**"
+          - "būsi **izpuvis**"
+          - "būsi **izpuvusi**"
+      - id: third person singular
+        values:
+          - "ir **izpuvis**"
+          - "ir **izpuvusi**"
+          - "bija **izpuvis**"
+          - "bija **izpuvusi**"
+          - "būs **izpuvis**"
+          - "būs **izpuvusi**"
+      - id: first person plural
+        values:
+          - "esam **izpuvuši**"
+          - "esam **izpuvušas**"
+          - "bijām **izpuvuši**"
+          - "bijām **izpuvušas**"
+          - "būsim **izpuvuši**"
+          - "būsim **izpuvušas**"
+      - id: second person plural
+        values:
+          - "esat **izpuvuši**"
+          - "esat **izpuvušas**"
+          - "bijāt **izpuvuši**"
+          - "bijāt **izpuvušas**"
+          - "būsiet **izpuvuši**, būsit **izpuvuši**"
+          - "būsiet **izpuvušas**, būsit **izpuvušas**"
+      - id: third person plural
+        values:
+          - "ir **izpuvuši**"
+          - "ir **izpuvušas**"
+          - "bija **izpuvuši**"
+          - "bija **izpuvušas**"
+          - "būs **izpuvuši**"
+          - "būs **izpuvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izpūsti
+      - id: first person plural
+        values:
+          - izpūsim
+      - id: second person plural
+        values:
+          - izpūstiet
+      - id: third person, singular and plural
+        values:
+          - lai izpūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izpūstot
+          - izpūšot
+      - id: second person, singular and plural
+        values:
+          - izpūstot
+          - izpūšot
+      - id: third person, singular and plural
+        values:
+          - izpūstot
+          - izpūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izpuvis**"
+          - "esot **izpuvuši**"
+          - "esot **izpuvusi**"
+          - "esot **izpuvušas**"
+      - id: perfect future
+        values:
+          - "būšot **izpuvis**"
+          - "būšot **izpuvuši**"
+          - "būšot **izpuvusi**"
+          - "būšot **izpuvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izpūtu
+          - izpūtu
+          - izpūtu
+          - izpūtu
+      - id: past
+        values:
+          - "būtu **izpuvis**"
+          - "būtu **izpuvuši**"
+          - "būtu **izpuvusi**"
+          - "būtu **izpuvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizpūst
+      - id: past
+        values:
+          - bija jāizpūst
+      - id: future
+        values:
+          - būs jāizpūst
+      - id: reported
+        values:
+          - esot jāizpūst
+      - id: conditional
+        values:
+          - būtu jāizpūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izpūstošs
+          - izpūstoši
+          - izpūstoša
+          - izpūstošas
+      - id: partly declinable
+        values:
+          - izpūdams
+          - izpūdami
+          - izpūdama
+          - izpūdamas
+      - id: indeclinable -ot
+        values:
+          - izpūstot
+          - izpūstot
+          - izpūstot
+          - izpūstot
+      - id: indeclinable -am
+        values:
+          - izpūstam
+          - izpūstam
+          - izpūstam
+          - izpūstam
+      - id: past active
+        values:
+          - "**izpuvis**"
+          - "**izpuvuši**"
+          - "**izpuvusi**"
+          - "**izpuvušas**"
+      - id: present passive
+        values:
+          - izpūstams
+          - izpūstami
+          - izpūstama
+          - izpūstamas
+      - id: past passive
+        values:
+          - izpūts
+          - izpūti
+          - izpūta
+          - izpūtas

@@ -1,0 +1,244 @@
+entry: apsiet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apsienu**"
+          - "**apsēju**"
+          - apsiešu
+      - id: second person singular
+        values:
+          - "**apsien**"
+          - "**apsēji**"
+          - apsiesi
+      - id: third person singular
+        values:
+          - "**apsien**"
+          - "**apsēja**"
+          - apsies
+      - id: first person plural
+        values:
+          - "**apsienam**"
+          - "**apsējām**"
+          - apsiesim
+      - id: second person plural
+        values:
+          - "**apsienat**"
+          - "**apsējāt**"
+          - "apsiesiet, apsiesit"
+      - id: third person plural
+        values:
+          - "**apsien**"
+          - "**apsēja**"
+          - apsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apsējis**"
+          - "esmu **apsējusi**"
+          - "biju **apsējis**"
+          - "biju **apsējusi**"
+          - "būšu **apsējis**"
+          - "būšu **apsējusi**"
+      - id: second person singular
+        values:
+          - "esi **apsējis**"
+          - "esi **apsējusi**"
+          - "biji **apsējis**"
+          - "biji **apsējusi**"
+          - "būsi **apsējis**"
+          - "būsi **apsējusi**"
+      - id: third person singular
+        values:
+          - "ir **apsējis**"
+          - "ir **apsējusi**"
+          - "bija **apsējis**"
+          - "bija **apsējusi**"
+          - "būs **apsējis**"
+          - "būs **apsējusi**"
+      - id: first person plural
+        values:
+          - "esam **apsējuši**"
+          - "esam **apsējušas**"
+          - "bijām **apsējuši**"
+          - "bijām **apsējušas**"
+          - "būsim **apsējuši**"
+          - "būsim **apsējušas**"
+      - id: second person plural
+        values:
+          - "esat **apsējuši**"
+          - "esat **apsējušas**"
+          - "bijāt **apsējuši**"
+          - "bijāt **apsējušas**"
+          - "būsiet **apsējuši**, būsit **apsējuši**"
+          - "būsiet **apsējušas**, būsit **apsējušas**"
+      - id: third person plural
+        values:
+          - "ir **apsējuši**"
+          - "ir **apsējušas**"
+          - "bija **apsējuši**"
+          - "bija **apsējušas**"
+          - "būs **apsējuši**"
+          - "būs **apsējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apsien**"
+      - id: first person plural
+        values:
+          - apsiesim
+      - id: second person plural
+        values:
+          - "**apsieniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apsien**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apsienot**"
+          - apsiešot
+      - id: second person, singular and plural
+        values:
+          - "**apsienot**"
+          - apsiešot
+      - id: third person, singular and plural
+        values:
+          - "**apsienot**"
+          - apsiešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apsējis**"
+          - "esot **apsējuši**"
+          - "esot **apsējusi**"
+          - "esot **apsējušas**"
+      - id: perfect future
+        values:
+          - "būšot **apsējis**"
+          - "būšot **apsējuši**"
+          - "būšot **apsējusi**"
+          - "būšot **apsējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apsietu
+          - apsietu
+          - apsietu
+          - apsietu
+      - id: past
+        values:
+          - "būtu **apsējis**"
+          - "būtu **apsējuši**"
+          - "būtu **apsējusi**"
+          - "būtu **apsējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapsien**"
+      - id: past
+        values:
+          - "bija **jāapsien**"
+      - id: future
+        values:
+          - "būs **jāapsien**"
+      - id: reported
+        values:
+          - "esot **jāapsien**"
+      - id: conditional
+        values:
+          - "būtu **jāapsien**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apsienošs**"
+          - "**apsienoši**"
+          - "**apsienoša**"
+          - "**apsienošas**"
+      - id: partly declinable
+        values:
+          - apsiedams
+          - apsiedami
+          - apsiedama
+          - apsiedamas
+      - id: indeclinable -ot
+        values:
+          - "**apsienot**"
+          - "**apsienot**"
+          - "**apsienot**"
+          - "**apsienot**"
+      - id: indeclinable -am
+        values:
+          - "**apsienam**"
+          - "**apsienam**"
+          - "**apsienam**"
+          - "**apsienam**"
+      - id: past active
+        values:
+          - "**apsējis**"
+          - "**apsējuši**"
+          - "**apsējusi**"
+          - "**apsējušas**"
+      - id: present passive
+        values:
+          - "**apsienams**"
+          - "**apsienami**"
+          - "**apsienama**"
+          - "**apsienamas**"
+      - id: past passive
+        values:
+          - apsiets
+          - apsieti
+          - apsieta
+          - apsietas

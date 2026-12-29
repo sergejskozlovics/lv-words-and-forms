@@ -1,0 +1,244 @@
+entry: atrast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atrodu**"
+          - "**atradu**"
+          - "**atradīšu**"
+      - id: second person singular
+        values:
+          - "**atrodi**"
+          - "**atradi**"
+          - "**atradīsi**"
+      - id: third person singular
+        values:
+          - "**atrod**"
+          - "**atrada**"
+          - "**atradīs**"
+      - id: first person plural
+        values:
+          - "**atrodam**"
+          - "**atradām**"
+          - "**atradīsim**"
+      - id: second person plural
+        values:
+          - "**atrodat**"
+          - "**atradāt**"
+          - "**atradīsiet**, **atradīsit**"
+      - id: third person plural
+        values:
+          - "**atrod**"
+          - "**atrada**"
+          - "**atradīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atradis**"
+          - "esmu **atradusi**"
+          - "biju **atradis**"
+          - "biju **atradusi**"
+          - "būšu **atradis**"
+          - "būšu **atradusi**"
+      - id: second person singular
+        values:
+          - "esi **atradis**"
+          - "esi **atradusi**"
+          - "biji **atradis**"
+          - "biji **atradusi**"
+          - "būsi **atradis**"
+          - "būsi **atradusi**"
+      - id: third person singular
+        values:
+          - "ir **atradis**"
+          - "ir **atradusi**"
+          - "bija **atradis**"
+          - "bija **atradusi**"
+          - "būs **atradis**"
+          - "būs **atradusi**"
+      - id: first person plural
+        values:
+          - "esam **atraduši**"
+          - "esam **atradušas**"
+          - "bijām **atraduši**"
+          - "bijām **atradušas**"
+          - "būsim **atraduši**"
+          - "būsim **atradušas**"
+      - id: second person plural
+        values:
+          - "esat **atraduši**"
+          - "esat **atradušas**"
+          - "bijāt **atraduši**"
+          - "bijāt **atradušas**"
+          - "būsiet **atraduši**, būsit **atraduši**"
+          - "būsiet **atradušas**, būsit **atradušas**"
+      - id: third person plural
+        values:
+          - "ir **atraduši**"
+          - "ir **atradušas**"
+          - "bija **atraduši**"
+          - "bija **atradušas**"
+          - "būs **atraduši**"
+          - "būs **atradušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atrodi**"
+      - id: first person plural
+        values:
+          - "**atradīsim**"
+      - id: second person plural
+        values:
+          - "**atrodiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atrod**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atrodot**"
+          - "**atradīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**atrodot**"
+          - "**atradīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**atrodot**"
+          - "**atradīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atradis**"
+          - "esot **atraduši**"
+          - "esot **atradusi**"
+          - "esot **atradušas**"
+      - id: perfect future
+        values:
+          - "būšot **atradis**"
+          - "būšot **atraduši**"
+          - "būšot **atradusi**"
+          - "būšot **atradušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atrastu
+          - atrastu
+          - atrastu
+          - atrastu
+      - id: past
+        values:
+          - "būtu **atradis**"
+          - "būtu **atraduši**"
+          - "būtu **atradusi**"
+          - "būtu **atradušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatrod**"
+      - id: past
+        values:
+          - "bija **jāatrod**"
+      - id: future
+        values:
+          - "būs **jāatrod**"
+      - id: reported
+        values:
+          - "esot **jāatrod**"
+      - id: conditional
+        values:
+          - "būtu **jāatrod**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atrodošs**"
+          - "**atrodoši**"
+          - "**atrodoša**"
+          - "**atrodošas**"
+      - id: partly declinable
+        values:
+          - "**atrazdams**"
+          - "**atrazdami**"
+          - "**atrazdama**"
+          - "**atrazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**atrodot**"
+          - "**atrodot**"
+          - "**atrodot**"
+          - "**atrodot**"
+      - id: indeclinable -am
+        values:
+          - "**atrodam**"
+          - "**atrodam**"
+          - "**atrodam**"
+          - "**atrodam**"
+      - id: past active
+        values:
+          - "**atradis**"
+          - "**atraduši**"
+          - "**atradusi**"
+          - "**atradušas**"
+      - id: present passive
+        values:
+          - "**atrodams**"
+          - "**atrodami**"
+          - "**atrodama**"
+          - "**atrodamas**"
+      - id: past passive
+        values:
+          - atrasts
+          - atrasti
+          - atrasta
+          - atrastas

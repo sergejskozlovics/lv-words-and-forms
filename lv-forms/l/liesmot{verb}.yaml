@@ -1,0 +1,244 @@
+entry: liesmot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - liesmoju
+          - liesmoju
+          - liesmošu
+      - id: second person singular
+        values:
+          - liesmo
+          - liesmoji
+          - liesmosi
+      - id: third person singular
+        values:
+          - liesmo
+          - liesmoja
+          - liesmos
+      - id: first person plural
+        values:
+          - liesmojam
+          - liesmojām
+          - liesmosim
+      - id: second person plural
+        values:
+          - liesmojat
+          - liesmojāt
+          - "liesmosiet, liesmosit"
+      - id: third person plural
+        values:
+          - liesmo
+          - liesmoja
+          - liesmos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu liesmojis
+          - esmu liesmojusi
+          - biju liesmojis
+          - biju liesmojusi
+          - būšu liesmojis
+          - būšu liesmojusi
+      - id: second person singular
+        values:
+          - esi liesmojis
+          - esi liesmojusi
+          - biji liesmojis
+          - biji liesmojusi
+          - būsi liesmojis
+          - būsi liesmojusi
+      - id: third person singular
+        values:
+          - ir liesmojis
+          - ir liesmojusi
+          - bija liesmojis
+          - bija liesmojusi
+          - būs liesmojis
+          - būs liesmojusi
+      - id: first person plural
+        values:
+          - esam liesmojuši
+          - esam liesmojušas
+          - bijām liesmojuši
+          - bijām liesmojušas
+          - būsim liesmojuši
+          - būsim liesmojušas
+      - id: second person plural
+        values:
+          - esat liesmojuši
+          - esat liesmojušas
+          - bijāt liesmojuši
+          - bijāt liesmojušas
+          - "būsiet liesmojuši, būsit liesmojuši"
+          - "būsiet liesmojušas, būsit liesmojušas"
+      - id: third person plural
+        values:
+          - ir liesmojuši
+          - ir liesmojušas
+          - bija liesmojuši
+          - bija liesmojušas
+          - būs liesmojuši
+          - būs liesmojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - liesmo
+      - id: first person plural
+        values:
+          - liesmosim
+      - id: second person plural
+        values:
+          - liesmojiet
+      - id: third person, singular and plural
+        values:
+          - lai liesmo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - liesmojot
+          - liesmošot
+      - id: second person, singular and plural
+        values:
+          - liesmojot
+          - liesmošot
+      - id: third person, singular and plural
+        values:
+          - liesmojot
+          - liesmošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot liesmojis
+          - esot liesmojuši
+          - esot liesmojusi
+          - esot liesmojušas
+      - id: perfect future
+        values:
+          - būšot liesmojis
+          - būšot liesmojuši
+          - būšot liesmojusi
+          - būšot liesmojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - liesmotu
+          - liesmotu
+          - liesmotu
+          - liesmotu
+      - id: past
+        values:
+          - būtu liesmojis
+          - būtu liesmojuši
+          - būtu liesmojusi
+          - būtu liesmojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāliesmo
+      - id: past
+        values:
+          - bija jāliesmo
+      - id: future
+        values:
+          - būs jāliesmo
+      - id: reported
+        values:
+          - esot jāliesmo
+      - id: conditional
+        values:
+          - būtu jāliesmo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - liesmojošs
+          - liesmojoši
+          - liesmojoša
+          - liesmojošas
+      - id: partly declinable
+        values:
+          - liesmodams
+          - liesmodami
+          - liesmodama
+          - liesmodamas
+      - id: indeclinable -ot
+        values:
+          - liesmojot
+          - liesmojot
+          - liesmojot
+          - liesmojot
+      - id: indeclinable -am
+        values:
+          - liesmojam
+          - liesmojam
+          - liesmojam
+          - liesmojam
+      - id: past active
+        values:
+          - liesmojis
+          - liesmojuši
+          - liesmojusi
+          - liesmojušas
+      - id: present passive
+        values:
+          - liesmojams
+          - liesmojami
+          - liesmojama
+          - liesmojamas
+      - id: past passive
+        values:
+          - liesmots
+          - liesmoti
+          - liesmota
+          - liesmotas

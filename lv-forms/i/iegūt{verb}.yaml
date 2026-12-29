@@ -1,0 +1,244 @@
+entry: iegūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iegūstu
+          - "**ieguvu**"
+          - iegūšu
+      - id: second person singular
+        values:
+          - iegūsti
+          - "**ieguvi**"
+          - iegūsi
+      - id: third person singular
+        values:
+          - iegūst
+          - "**ieguva**"
+          - iegūs
+      - id: first person plural
+        values:
+          - iegūstam
+          - "**ieguvām**"
+          - iegūsim
+      - id: second person plural
+        values:
+          - iegūstat
+          - "**ieguvāt**"
+          - "iegūsiet, iegūsit"
+      - id: third person plural
+        values:
+          - iegūst
+          - "**ieguva**"
+          - iegūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ieguvis**"
+          - "esmu **ieguvusi**"
+          - "biju **ieguvis**"
+          - "biju **ieguvusi**"
+          - "būšu **ieguvis**"
+          - "būšu **ieguvusi**"
+      - id: second person singular
+        values:
+          - "esi **ieguvis**"
+          - "esi **ieguvusi**"
+          - "biji **ieguvis**"
+          - "biji **ieguvusi**"
+          - "būsi **ieguvis**"
+          - "būsi **ieguvusi**"
+      - id: third person singular
+        values:
+          - "ir **ieguvis**"
+          - "ir **ieguvusi**"
+          - "bija **ieguvis**"
+          - "bija **ieguvusi**"
+          - "būs **ieguvis**"
+          - "būs **ieguvusi**"
+      - id: first person plural
+        values:
+          - "esam **ieguvuši**"
+          - "esam **ieguvušas**"
+          - "bijām **ieguvuši**"
+          - "bijām **ieguvušas**"
+          - "būsim **ieguvuši**"
+          - "būsim **ieguvušas**"
+      - id: second person plural
+        values:
+          - "esat **ieguvuši**"
+          - "esat **ieguvušas**"
+          - "bijāt **ieguvuši**"
+          - "bijāt **ieguvušas**"
+          - "būsiet **ieguvuši**, būsit **ieguvuši**"
+          - "būsiet **ieguvušas**, būsit **ieguvušas**"
+      - id: third person plural
+        values:
+          - "ir **ieguvuši**"
+          - "ir **ieguvušas**"
+          - "bija **ieguvuši**"
+          - "bija **ieguvušas**"
+          - "būs **ieguvuši**"
+          - "būs **ieguvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iegūsti
+      - id: first person plural
+        values:
+          - iegūsim
+      - id: second person plural
+        values:
+          - iegūstiet
+      - id: third person, singular and plural
+        values:
+          - lai iegūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iegūstot
+          - iegūšot
+      - id: second person, singular and plural
+        values:
+          - iegūstot
+          - iegūšot
+      - id: third person, singular and plural
+        values:
+          - iegūstot
+          - iegūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ieguvis**"
+          - "esot **ieguvuši**"
+          - "esot **ieguvusi**"
+          - "esot **ieguvušas**"
+      - id: perfect future
+        values:
+          - "būšot **ieguvis**"
+          - "būšot **ieguvuši**"
+          - "būšot **ieguvusi**"
+          - "būšot **ieguvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iegūtu
+          - iegūtu
+          - iegūtu
+          - iegūtu
+      - id: past
+        values:
+          - "būtu **ieguvis**"
+          - "būtu **ieguvuši**"
+          - "būtu **ieguvusi**"
+          - "būtu **ieguvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiegūst
+      - id: past
+        values:
+          - bija jāiegūst
+      - id: future
+        values:
+          - būs jāiegūst
+      - id: reported
+        values:
+          - esot jāiegūst
+      - id: conditional
+        values:
+          - būtu jāiegūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iegūstošs
+          - iegūstoši
+          - iegūstoša
+          - iegūstošas
+      - id: partly declinable
+        values:
+          - iegūdams
+          - iegūdami
+          - iegūdama
+          - iegūdamas
+      - id: indeclinable -ot
+        values:
+          - iegūstot
+          - iegūstot
+          - iegūstot
+          - iegūstot
+      - id: indeclinable -am
+        values:
+          - iegūstam
+          - iegūstam
+          - iegūstam
+          - iegūstam
+      - id: past active
+        values:
+          - "**ieguvis**"
+          - "**ieguvuši**"
+          - "**ieguvusi**"
+          - "**ieguvušas**"
+      - id: present passive
+        values:
+          - iegūstams
+          - iegūstami
+          - iegūstama
+          - iegūstamas
+      - id: past passive
+        values:
+          - iegūts
+          - iegūti
+          - iegūta
+          - iegūtas

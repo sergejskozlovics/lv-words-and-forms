@@ -1,0 +1,244 @@
+entry: sakult
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sakuļu**"
+          - "**sakūlu**"
+          - sakulšu
+      - id: second person singular
+        values:
+          - sakul
+          - "**sakūli**"
+          - sakulsi
+      - id: third person singular
+        values:
+          - "**sakuļ**"
+          - "**sakūla**"
+          - sakuls
+      - id: first person plural
+        values:
+          - "**sakuļam**"
+          - "**sakūlām**"
+          - sakulsim
+      - id: second person plural
+        values:
+          - "**sakuļat**"
+          - "**sakūlāt**"
+          - "sakulsiet, sakulsit"
+      - id: third person plural
+        values:
+          - "**sakuļ**"
+          - "**sakūla**"
+          - sakuls
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sakūlis**"
+          - "esmu **sakūlusi**"
+          - "biju **sakūlis**"
+          - "biju **sakūlusi**"
+          - "būšu **sakūlis**"
+          - "būšu **sakūlusi**"
+      - id: second person singular
+        values:
+          - "esi **sakūlis**"
+          - "esi **sakūlusi**"
+          - "biji **sakūlis**"
+          - "biji **sakūlusi**"
+          - "būsi **sakūlis**"
+          - "būsi **sakūlusi**"
+      - id: third person singular
+        values:
+          - "ir **sakūlis**"
+          - "ir **sakūlusi**"
+          - "bija **sakūlis**"
+          - "bija **sakūlusi**"
+          - "būs **sakūlis**"
+          - "būs **sakūlusi**"
+      - id: first person plural
+        values:
+          - "esam **sakūluši**"
+          - "esam **sakūlušas**"
+          - "bijām **sakūluši**"
+          - "bijām **sakūlušas**"
+          - "būsim **sakūluši**"
+          - "būsim **sakūlušas**"
+      - id: second person plural
+        values:
+          - "esat **sakūluši**"
+          - "esat **sakūlušas**"
+          - "bijāt **sakūluši**"
+          - "bijāt **sakūlušas**"
+          - "būsiet **sakūluši**, būsit **sakūluši**"
+          - "būsiet **sakūlušas**, būsit **sakūlušas**"
+      - id: third person plural
+        values:
+          - "ir **sakūluši**"
+          - "ir **sakūlušas**"
+          - "bija **sakūluši**"
+          - "bija **sakūlušas**"
+          - "būs **sakūluši**"
+          - "būs **sakūlušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sakul
+      - id: first person plural
+        values:
+          - sakulsim
+      - id: second person plural
+        values:
+          - sakuliet
+      - id: third person, singular and plural
+        values:
+          - "lai **sakuļ**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sakuļot**"
+          - sakulšot
+      - id: second person, singular and plural
+        values:
+          - "**sakuļot**"
+          - sakulšot
+      - id: third person, singular and plural
+        values:
+          - "**sakuļot**"
+          - sakulšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sakūlis**"
+          - "esot **sakūluši**"
+          - "esot **sakūlusi**"
+          - "esot **sakūlušas**"
+      - id: perfect future
+        values:
+          - "būšot **sakūlis**"
+          - "būšot **sakūluši**"
+          - "būšot **sakūlusi**"
+          - "būšot **sakūlušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sakultu
+          - sakultu
+          - sakultu
+          - sakultu
+      - id: past
+        values:
+          - "būtu **sakūlis**"
+          - "būtu **sakūluši**"
+          - "būtu **sakūlusi**"
+          - "būtu **sakūlušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsakuļ**"
+      - id: past
+        values:
+          - "bija **jāsakuļ**"
+      - id: future
+        values:
+          - "būs **jāsakuļ**"
+      - id: reported
+        values:
+          - "esot **jāsakuļ**"
+      - id: conditional
+        values:
+          - "būtu **jāsakuļ**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sakuļošs**"
+          - "**sakuļoši**"
+          - "**sakuļoša**"
+          - "**sakuļošas**"
+      - id: partly declinable
+        values:
+          - sakuldams
+          - sakuldami
+          - sakuldama
+          - sakuldamas
+      - id: indeclinable -ot
+        values:
+          - "**sakuļot**"
+          - "**sakuļot**"
+          - "**sakuļot**"
+          - "**sakuļot**"
+      - id: indeclinable -am
+        values:
+          - "**sakuļam**"
+          - "**sakuļam**"
+          - "**sakuļam**"
+          - "**sakuļam**"
+      - id: past active
+        values:
+          - "**sakūlis**"
+          - "**sakūluši**"
+          - "**sakūlusi**"
+          - "**sakūlušas**"
+      - id: present passive
+        values:
+          - "**sakuļams**"
+          - "**sakuļami**"
+          - "**sakuļama**"
+          - "**sakuļamas**"
+      - id: past passive
+        values:
+          - sakults
+          - sakulti
+          - sakulta
+          - sakultas

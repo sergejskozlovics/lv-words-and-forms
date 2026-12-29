@@ -1,0 +1,244 @@
+entry: zust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**zūdu**"
+          - "**zudu**"
+          - "**zudīšu**"
+      - id: second person singular
+        values:
+          - "**zūdi**"
+          - "**zudi**"
+          - "**zudīsi**"
+      - id: third person singular
+        values:
+          - "**zūd**"
+          - "**zuda**"
+          - "**zudīs**"
+      - id: first person plural
+        values:
+          - "**zūdam**"
+          - "**zudām**"
+          - "**zudīsim**"
+      - id: second person plural
+        values:
+          - "**zūdat**"
+          - "**zudāt**"
+          - "**zudīsiet**, **zudīsit**"
+      - id: third person plural
+        values:
+          - "**zūd**"
+          - "**zuda**"
+          - "**zudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **zudis**"
+          - "esmu **zudusi**"
+          - "biju **zudis**"
+          - "biju **zudusi**"
+          - "būšu **zudis**"
+          - "būšu **zudusi**"
+      - id: second person singular
+        values:
+          - "esi **zudis**"
+          - "esi **zudusi**"
+          - "biji **zudis**"
+          - "biji **zudusi**"
+          - "būsi **zudis**"
+          - "būsi **zudusi**"
+      - id: third person singular
+        values:
+          - "ir **zudis**"
+          - "ir **zudusi**"
+          - "bija **zudis**"
+          - "bija **zudusi**"
+          - "būs **zudis**"
+          - "būs **zudusi**"
+      - id: first person plural
+        values:
+          - "esam **zuduši**"
+          - "esam **zudušas**"
+          - "bijām **zuduši**"
+          - "bijām **zudušas**"
+          - "būsim **zuduši**"
+          - "būsim **zudušas**"
+      - id: second person plural
+        values:
+          - "esat **zuduši**"
+          - "esat **zudušas**"
+          - "bijāt **zuduši**"
+          - "bijāt **zudušas**"
+          - "būsiet **zuduši**, būsit **zuduši**"
+          - "būsiet **zudušas**, būsit **zudušas**"
+      - id: third person plural
+        values:
+          - "ir **zuduši**"
+          - "ir **zudušas**"
+          - "bija **zuduši**"
+          - "bija **zudušas**"
+          - "būs **zuduši**"
+          - "būs **zudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**zūdi**"
+      - id: first person plural
+        values:
+          - "**zudīsim**"
+      - id: second person plural
+        values:
+          - "**zūdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **zūd**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**zūdot**"
+          - "**zudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**zūdot**"
+          - "**zudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**zūdot**"
+          - "**zudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **zudis**"
+          - "esot **zuduši**"
+          - "esot **zudusi**"
+          - "esot **zudušas**"
+      - id: perfect future
+        values:
+          - "būšot **zudis**"
+          - "būšot **zuduši**"
+          - "būšot **zudusi**"
+          - "būšot **zudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - zustu
+          - zustu
+          - zustu
+          - zustu
+      - id: past
+        values:
+          - "būtu **zudis**"
+          - "būtu **zuduši**"
+          - "būtu **zudusi**"
+          - "būtu **zudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāzūd**"
+      - id: past
+        values:
+          - "bija **jāzūd**"
+      - id: future
+        values:
+          - "būs **jāzūd**"
+      - id: reported
+        values:
+          - "esot **jāzūd**"
+      - id: conditional
+        values:
+          - "būtu **jāzūd**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**zūdošs**"
+          - "**zūdoši**"
+          - "**zūdoša**"
+          - "**zūdošas**"
+      - id: partly declinable
+        values:
+          - "**zuzdams**"
+          - "**zuzdami**"
+          - "**zuzdama**"
+          - "**zuzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**zūdot**"
+          - "**zūdot**"
+          - "**zūdot**"
+          - "**zūdot**"
+      - id: indeclinable -am
+        values:
+          - "**zūdam**"
+          - "**zūdam**"
+          - "**zūdam**"
+          - "**zūdam**"
+      - id: past active
+        values:
+          - "**zudis**"
+          - "**zuduši**"
+          - "**zudusi**"
+          - "**zudušas**"
+      - id: present passive
+        values:
+          - "**zūdams**"
+          - "**zūdami**"
+          - "**zūdama**"
+          - "**zūdamas**"
+      - id: past passive
+        values:
+          - zusts
+          - zusti
+          - zusta
+          - zustas

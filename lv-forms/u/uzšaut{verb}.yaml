@@ -1,0 +1,244 @@
+entry: uzšaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzšauju**"
+          - "**uzšāvu**"
+          - uzšaušu
+      - id: second person singular
+        values:
+          - "**uzšauj**"
+          - "**uzšāvi**"
+          - uzšausi
+      - id: third person singular
+        values:
+          - "**uzšauj**"
+          - "**uzšāva**"
+          - uzšaus
+      - id: first person plural
+        values:
+          - "**uzšaujam**"
+          - "**uzšāvām**"
+          - uzšausim
+      - id: second person plural
+        values:
+          - "**uzšaujat**"
+          - "**uzšāvāt**"
+          - "uzšausiet, uzšausit"
+      - id: third person plural
+        values:
+          - "**uzšauj**"
+          - "**uzšāva**"
+          - uzšaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzšāvis**"
+          - "esmu **uzšāvusi**"
+          - "biju **uzšāvis**"
+          - "biju **uzšāvusi**"
+          - "būšu **uzšāvis**"
+          - "būšu **uzšāvusi**"
+      - id: second person singular
+        values:
+          - "esi **uzšāvis**"
+          - "esi **uzšāvusi**"
+          - "biji **uzšāvis**"
+          - "biji **uzšāvusi**"
+          - "būsi **uzšāvis**"
+          - "būsi **uzšāvusi**"
+      - id: third person singular
+        values:
+          - "ir **uzšāvis**"
+          - "ir **uzšāvusi**"
+          - "bija **uzšāvis**"
+          - "bija **uzšāvusi**"
+          - "būs **uzšāvis**"
+          - "būs **uzšāvusi**"
+      - id: first person plural
+        values:
+          - "esam **uzšāvuši**"
+          - "esam **uzšāvušas**"
+          - "bijām **uzšāvuši**"
+          - "bijām **uzšāvušas**"
+          - "būsim **uzšāvuši**"
+          - "būsim **uzšāvušas**"
+      - id: second person plural
+        values:
+          - "esat **uzšāvuši**"
+          - "esat **uzšāvušas**"
+          - "bijāt **uzšāvuši**"
+          - "bijāt **uzšāvušas**"
+          - "būsiet **uzšāvuši**, būsit **uzšāvuši**"
+          - "būsiet **uzšāvušas**, būsit **uzšāvušas**"
+      - id: third person plural
+        values:
+          - "ir **uzšāvuši**"
+          - "ir **uzšāvušas**"
+          - "bija **uzšāvuši**"
+          - "bija **uzšāvušas**"
+          - "būs **uzšāvuši**"
+          - "būs **uzšāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzšauj**"
+      - id: first person plural
+        values:
+          - "uzšausim, **uzšaujam**"
+      - id: second person plural
+        values:
+          - "**uzšaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzšauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzšaujot**"
+          - uzšaušot
+      - id: second person, singular and plural
+        values:
+          - "**uzšaujot**"
+          - uzšaušot
+      - id: third person, singular and plural
+        values:
+          - "**uzšaujot**"
+          - uzšaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzšāvis**"
+          - "esot **uzšāvuši**"
+          - "esot **uzšāvusi**"
+          - "esot **uzšāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzšāvis**"
+          - "būšot **uzšāvuši**"
+          - "būšot **uzšāvusi**"
+          - "būšot **uzšāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzšautu
+          - uzšautu
+          - uzšautu
+          - uzšautu
+      - id: past
+        values:
+          - "būtu **uzšāvis**"
+          - "būtu **uzšāvuši**"
+          - "būtu **uzšāvusi**"
+          - "būtu **uzšāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzšauj**"
+      - id: past
+        values:
+          - "bija **jāuzšauj**"
+      - id: future
+        values:
+          - "būs **jāuzšauj**"
+      - id: reported
+        values:
+          - "esot **jāuzšauj**"
+      - id: conditional
+        values:
+          - "būtu **jāuzšauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzšaujošs**"
+          - "**uzšaujoši**"
+          - "**uzšaujoša**"
+          - "**uzšaujošas**"
+      - id: partly declinable
+        values:
+          - uzšaudams
+          - uzšaudami
+          - uzšaudama
+          - uzšaudamas
+      - id: indeclinable -ot
+        values:
+          - "**uzšaujot**"
+          - "**uzšaujot**"
+          - "**uzšaujot**"
+          - "**uzšaujot**"
+      - id: indeclinable -am
+        values:
+          - "**uzšaujam**"
+          - "**uzšaujam**"
+          - "**uzšaujam**"
+          - "**uzšaujam**"
+      - id: past active
+        values:
+          - "**uzšāvis**"
+          - "**uzšāvuši**"
+          - "**uzšāvusi**"
+          - "**uzšāvušas**"
+      - id: present passive
+        values:
+          - "**uzšaujams**"
+          - "**uzšaujami**"
+          - "**uzšaujama**"
+          - "**uzšaujamas**"
+      - id: past passive
+        values:
+          - uzšauts
+          - uzšauti
+          - uzšauta
+          - uzšautas

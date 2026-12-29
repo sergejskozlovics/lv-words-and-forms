@@ -1,0 +1,244 @@
+entry: atkulties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atkuļos**"
+          - "**atkūlos**"
+          - atkulšos
+      - id: second person singular
+        values:
+          - atkulies
+          - "**atkūlies**"
+          - atkulsies
+      - id: third person singular
+        values:
+          - "**atkuļas**"
+          - "**atkūlās**"
+          - atkulsies
+      - id: first person plural
+        values:
+          - "**atkuļamies**"
+          - "**atkūlāmies**"
+          - atkulsimies
+      - id: second person plural
+        values:
+          - "**atkuļaties**"
+          - "**atkūlāties**"
+          - "atkulsieties, atkulsities"
+      - id: third person plural
+        values:
+          - "**atkuļas**"
+          - "**atkūlās**"
+          - atkulsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atkūlies**"
+          - "esmu **atkūlusies**"
+          - "biju **atkūlies**"
+          - "biju **atkūlusies**"
+          - "būšu **atkūlies**"
+          - "būšu **atkūlusies**"
+      - id: second person singular
+        values:
+          - "esi **atkūlies**"
+          - "esi **atkūlusies**"
+          - "biji **atkūlies**"
+          - "biji **atkūlusies**"
+          - "būsi **atkūlies**"
+          - "būsi **atkūlusies**"
+      - id: third person singular
+        values:
+          - "ir **atkūlies**"
+          - "ir **atkūlusies**"
+          - "bija **atkūlies**"
+          - "bija **atkūlusies**"
+          - "būs **atkūlies**"
+          - "būs **atkūlusies**"
+      - id: first person plural
+        values:
+          - "esam **atkūlušies**"
+          - "esam **atkūlušās**"
+          - "bijām **atkūlušies**"
+          - "bijām **atkūlušās**"
+          - "būsim **atkūlušies**"
+          - "būsim **atkūlušās**"
+      - id: second person plural
+        values:
+          - "esat **atkūlušies**"
+          - "esat **atkūlušās**"
+          - "bijāt **atkūlušies**"
+          - "bijāt **atkūlušās**"
+          - "būsiet **atkūlušies**, būsit **atkūlušies**"
+          - "būsiet **atkūlušās**, būsit **atkūlušās**"
+      - id: third person plural
+        values:
+          - "ir **atkūlušies**"
+          - "ir **atkūlušās**"
+          - "bija **atkūlušies**"
+          - "bija **atkūlušās**"
+          - "būs **atkūlušies**"
+          - "būs **atkūlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atkulies
+      - id: first person plural
+        values:
+          - "atkulsimies, **atkuļamies**"
+      - id: second person plural
+        values:
+          - atkulieties
+      - id: third person, singular and plural
+        values:
+          - "lai **atkuļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atkuļoties**"
+          - atkulšoties
+      - id: second person, singular and plural
+        values:
+          - "**atkuļoties**"
+          - atkulšoties
+      - id: third person, singular and plural
+        values:
+          - "**atkuļoties**"
+          - atkulšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atkūlies**"
+          - "esot **atkūlušies**"
+          - "esot **atkūlusies**"
+          - "esot **atkūlušās**"
+      - id: perfect future
+        values:
+          - "būšot **atkūlies**"
+          - "būšot **atkūlušies**"
+          - "būšot **atkūlusies**"
+          - "būšot **atkūlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atkultos
+          - atkultos
+          - atkultos
+          - atkultos
+      - id: past
+        values:
+          - "būtu **atkūlies**"
+          - "būtu **atkūlušies**"
+          - "būtu **atkūlusies**"
+          - "būtu **atkūlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatkuļas**"
+      - id: past
+        values:
+          - "bija **jāatkuļas**"
+      - id: future
+        values:
+          - "būs **jāatkuļas**"
+      - id: reported
+        values:
+          - "esot **jāatkuļas**"
+      - id: conditional
+        values:
+          - "būtu **jāatkuļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atkuļošies**"
+          - "**atkuļošies**"
+          - "**atkuļošās**"
+          - "**atkuļošās**"
+      - id: partly declinable
+        values:
+          - atkuldamies
+          - atkuldamies
+          - atkuldamās
+          - atkuldamās
+      - id: indeclinable -ot
+        values:
+          - "**atkuļoties**"
+          - "**atkuļoties**"
+          - "**atkuļoties**"
+          - "**atkuļoties**"
+      - id: indeclinable -am
+        values:
+          - "**atkuļamies**"
+          - "**atkuļamies**"
+          - "**atkuļamies**"
+          - "**atkuļamies**"
+      - id: past active
+        values:
+          - "**atkūlies**"
+          - "**atkūlušies**"
+          - "**atkūlusies**"
+          - "**atkūlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

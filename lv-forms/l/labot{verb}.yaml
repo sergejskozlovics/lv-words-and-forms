@@ -1,0 +1,244 @@
+entry: labot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - laboju
+          - laboju
+          - labošu
+      - id: second person singular
+        values:
+          - labo
+          - laboji
+          - labosi
+      - id: third person singular
+        values:
+          - labo
+          - laboja
+          - labos
+      - id: first person plural
+        values:
+          - labojam
+          - labojām
+          - labosim
+      - id: second person plural
+        values:
+          - labojat
+          - labojāt
+          - "labosiet, labosit"
+      - id: third person plural
+        values:
+          - labo
+          - laboja
+          - labos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu labojis
+          - esmu labojusi
+          - biju labojis
+          - biju labojusi
+          - būšu labojis
+          - būšu labojusi
+      - id: second person singular
+        values:
+          - esi labojis
+          - esi labojusi
+          - biji labojis
+          - biji labojusi
+          - būsi labojis
+          - būsi labojusi
+      - id: third person singular
+        values:
+          - ir labojis
+          - ir labojusi
+          - bija labojis
+          - bija labojusi
+          - būs labojis
+          - būs labojusi
+      - id: first person plural
+        values:
+          - esam labojuši
+          - esam labojušas
+          - bijām labojuši
+          - bijām labojušas
+          - būsim labojuši
+          - būsim labojušas
+      - id: second person plural
+        values:
+          - esat labojuši
+          - esat labojušas
+          - bijāt labojuši
+          - bijāt labojušas
+          - "būsiet labojuši, būsit labojuši"
+          - "būsiet labojušas, būsit labojušas"
+      - id: third person plural
+        values:
+          - ir labojuši
+          - ir labojušas
+          - bija labojuši
+          - bija labojušas
+          - būs labojuši
+          - būs labojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - labo
+      - id: first person plural
+        values:
+          - labosim
+      - id: second person plural
+        values:
+          - labojiet
+      - id: third person, singular and plural
+        values:
+          - lai labo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - labojot
+          - labošot
+      - id: second person, singular and plural
+        values:
+          - labojot
+          - labošot
+      - id: third person, singular and plural
+        values:
+          - labojot
+          - labošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot labojis
+          - esot labojuši
+          - esot labojusi
+          - esot labojušas
+      - id: perfect future
+        values:
+          - būšot labojis
+          - būšot labojuši
+          - būšot labojusi
+          - būšot labojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - labotu
+          - labotu
+          - labotu
+          - labotu
+      - id: past
+        values:
+          - būtu labojis
+          - būtu labojuši
+          - būtu labojusi
+          - būtu labojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jālabo
+      - id: past
+        values:
+          - bija jālabo
+      - id: future
+        values:
+          - būs jālabo
+      - id: reported
+        values:
+          - esot jālabo
+      - id: conditional
+        values:
+          - būtu jālabo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - labojošs
+          - labojoši
+          - labojoša
+          - labojošas
+      - id: partly declinable
+        values:
+          - labodams
+          - labodami
+          - labodama
+          - labodamas
+      - id: indeclinable -ot
+        values:
+          - labojot
+          - labojot
+          - labojot
+          - labojot
+      - id: indeclinable -am
+        values:
+          - labojam
+          - labojam
+          - labojam
+          - labojam
+      - id: past active
+        values:
+          - labojis
+          - labojuši
+          - labojusi
+          - labojušas
+      - id: present passive
+        values:
+          - labojams
+          - labojami
+          - labojama
+          - labojamas
+      - id: past passive
+        values:
+          - labots
+          - laboti
+          - labota
+          - labotas

@@ -1,0 +1,364 @@
+entry: gandarīt
+part-of-speech: verb
+conjugation: "3,2"
+tables:
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gandaru
+          - gandarīju
+          - gandarīšu
+      - id: second person singular
+        values:
+          - gandari
+          - gandarīji
+          - gandarīsi
+      - id: third person singular
+        values:
+          - gandara
+          - gandarīja
+          - gandarīs
+      - id: first person plural
+        values:
+          - gandarām
+          - gandarījām
+          - gandarīsim
+      - id: second person plural
+        values:
+          - gandarāt
+          - gandarījāt
+          - "gandarīsiet, gandarīsit"
+      - id: third person plural
+        values:
+          - gandara
+          - gandarīja
+          - gandarīs
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gandarīju
+          - gandarīju
+          - gandarīšu
+      - id: second person singular
+        values:
+          - gandarī
+          - gandarīji
+          - gandarīsi
+      - id: third person singular
+        values:
+          - gandarī
+          - gandarīja
+          - gandarīs
+      - id: first person plural
+        values:
+          - gandarījam
+          - gandarījām
+          - gandarīsim
+      - id: second person plural
+        values:
+          - gandarījat
+          - gandarījāt
+          - "gandarīsiet, gandarīsit"
+      - id: third person plural
+        values:
+          - gandarī
+          - gandarīja
+          - gandarīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu gandarījis
+          - esmu gandarījusi
+          - biju gandarījis
+          - biju gandarījusi
+          - būšu gandarījis
+          - būšu gandarījusi
+      - id: second person singular
+        values:
+          - esi gandarījis
+          - esi gandarījusi
+          - biji gandarījis
+          - biji gandarījusi
+          - būsi gandarījis
+          - būsi gandarījusi
+      - id: third person singular
+        values:
+          - ir gandarījis
+          - ir gandarījusi
+          - bija gandarījis
+          - bija gandarījusi
+          - būs gandarījis
+          - būs gandarījusi
+      - id: first person plural
+        values:
+          - esam gandarījuši
+          - esam gandarījušas
+          - bijām gandarījuši
+          - bijām gandarījušas
+          - būsim gandarījuši
+          - būsim gandarījušas
+      - id: second person plural
+        values:
+          - esat gandarījuši
+          - esat gandarījušas
+          - bijāt gandarījuši
+          - bijāt gandarījušas
+          - "būsiet gandarījuši, būsit gandarījuši"
+          - "būsiet gandarījušas, būsit gandarījušas"
+      - id: third person plural
+        values:
+          - ir gandarījuši
+          - ir gandarījušas
+          - bija gandarījuši
+          - bija gandarījušas
+          - būs gandarījuši
+          - būs gandarījušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: second person singular
+        values:
+          - gandari
+          - gandarī
+      - id: first person plural
+        values:
+          - "gandarīsim, gandarām"
+          - "gandarīsim, gandarījam"
+      - id: second person plural
+        values:
+          - gandariet
+          - gandarījiet
+      - id: third person, singular and plural
+        values:
+          - lai gandara
+          - lai gandarī
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - gandarot
+          - gandarīšot
+      - id: second person, singular and plural
+        values:
+          - gandarot
+          - gandarīšot
+      - id: third person, singular and plural
+        values:
+          - gandarot
+          - gandarīšot
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - gandarījot
+          - gandarīšot
+      - id: second person, singular and plural
+        values:
+          - gandarījot
+          - gandarīšot
+      - id: third person, singular and plural
+        values:
+          - gandarījot
+          - gandarīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot gandarījis
+          - esot gandarījuši
+          - esot gandarījusi
+          - esot gandarījušas
+      - id: perfect future
+        values:
+          - būšot gandarījis
+          - būšot gandarījuši
+          - būšot gandarījusi
+          - būšot gandarījušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gandarītu
+          - gandarītu
+          - gandarītu
+          - gandarītu
+      - id: past
+        values:
+          - būtu gandarījis
+          - būtu gandarījuši
+          - būtu gandarījusi
+          - būtu gandarījušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - third conjugation
+          - second conjugation
+      - id: present
+        values:
+          - jāgandara
+          - jāgandarī
+      - id: past
+        values:
+          - bija jāgandara
+          - bija jāgandarī
+      - id: future
+        values:
+          - būs jāgandara
+          - būs jāgandarī
+      - id: reported
+        values:
+          - esot jāgandara
+          - esot jāgandarī
+      - id: conditional
+        values:
+          - būtu jāgandara
+          - būtu jāgandarī
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gandarošs
+          - gandaroši
+          - gandaroša
+          - gandarošas
+      - id: partly declinable
+        values:
+          - gandarīdams
+          - gandarīdami
+          - gandarīdama
+          - gandarīdamas
+      - id: indeclinable -ot
+        values:
+          - gandarot
+          - gandarot
+          - gandarot
+          - gandarot
+      - id: indeclinable -am
+        values:
+          - gandarām
+          - gandarām
+          - gandarām
+          - gandarām
+      - id: past active
+        values:
+          - gandarījis
+          - gandarījuši
+          - gandarījusi
+          - gandarījušas
+      - id: present passive
+        values:
+          - gandarāms
+          - gandarāmi
+          - gandarāma
+          - gandarāmas
+      - id: past passive
+        values:
+          - gandarīts
+          - gandarīti
+          - gandarīta
+          - gandarītas
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gandarījošs
+          - gandarījoši
+          - gandarījoša
+          - gandarījošas
+      - id: partly declinable
+        values:
+          - gandarīdams
+          - gandarīdami
+          - gandarīdama
+          - gandarīdamas
+      - id: indeclinable -ot
+        values:
+          - gandarījot
+          - gandarījot
+          - gandarījot
+          - gandarījot
+      - id: indeclinable -am
+        values:
+          - gandarījam
+          - gandarījam
+          - gandarījam
+          - gandarījam
+      - id: past active
+        values:
+          - gandarījis
+          - gandarījuši
+          - gandarījusi
+          - gandarījušas
+      - id: present passive
+        values:
+          - gandarījams
+          - gandarījami
+          - gandarījama
+          - gandarījamas
+      - id: past passive
+        values:
+          - gandarīts
+          - gandarīti
+          - gandarīta
+          - gandarītas

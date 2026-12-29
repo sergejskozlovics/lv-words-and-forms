@@ -1,0 +1,244 @@
+entry: karot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - karoju
+          - karoju
+          - karošu
+      - id: second person singular
+        values:
+          - karo
+          - karoji
+          - karosi
+      - id: third person singular
+        values:
+          - karo
+          - karoja
+          - karos
+      - id: first person plural
+        values:
+          - karojam
+          - karojām
+          - karosim
+      - id: second person plural
+        values:
+          - karojat
+          - karojāt
+          - "karosiet, karosit"
+      - id: third person plural
+        values:
+          - karo
+          - karoja
+          - karos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu karojis
+          - esmu karojusi
+          - biju karojis
+          - biju karojusi
+          - būšu karojis
+          - būšu karojusi
+      - id: second person singular
+        values:
+          - esi karojis
+          - esi karojusi
+          - biji karojis
+          - biji karojusi
+          - būsi karojis
+          - būsi karojusi
+      - id: third person singular
+        values:
+          - ir karojis
+          - ir karojusi
+          - bija karojis
+          - bija karojusi
+          - būs karojis
+          - būs karojusi
+      - id: first person plural
+        values:
+          - esam karojuši
+          - esam karojušas
+          - bijām karojuši
+          - bijām karojušas
+          - būsim karojuši
+          - būsim karojušas
+      - id: second person plural
+        values:
+          - esat karojuši
+          - esat karojušas
+          - bijāt karojuši
+          - bijāt karojušas
+          - "būsiet karojuši, būsit karojuši"
+          - "būsiet karojušas, būsit karojušas"
+      - id: third person plural
+        values:
+          - ir karojuši
+          - ir karojušas
+          - bija karojuši
+          - bija karojušas
+          - būs karojuši
+          - būs karojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - karo
+      - id: first person plural
+        values:
+          - karosim
+      - id: second person plural
+        values:
+          - karojiet
+      - id: third person, singular and plural
+        values:
+          - lai karo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - karojot
+          - karošot
+      - id: second person, singular and plural
+        values:
+          - karojot
+          - karošot
+      - id: third person, singular and plural
+        values:
+          - karojot
+          - karošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot karojis
+          - esot karojuši
+          - esot karojusi
+          - esot karojušas
+      - id: perfect future
+        values:
+          - būšot karojis
+          - būšot karojuši
+          - būšot karojusi
+          - būšot karojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - karotu
+          - karotu
+          - karotu
+          - karotu
+      - id: past
+        values:
+          - būtu karojis
+          - būtu karojuši
+          - būtu karojusi
+          - būtu karojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jākaro
+      - id: past
+        values:
+          - bija jākaro
+      - id: future
+        values:
+          - būs jākaro
+      - id: reported
+        values:
+          - esot jākaro
+      - id: conditional
+        values:
+          - būtu jākaro
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - karojošs
+          - karojoši
+          - karojoša
+          - karojošas
+      - id: partly declinable
+        values:
+          - karodams
+          - karodami
+          - karodama
+          - karodamas
+      - id: indeclinable -ot
+        values:
+          - karojot
+          - karojot
+          - karojot
+          - karojot
+      - id: indeclinable -am
+        values:
+          - karojam
+          - karojam
+          - karojam
+          - karojam
+      - id: past active
+        values:
+          - karojis
+          - karojuši
+          - karojusi
+          - karojušas
+      - id: present passive
+        values:
+          - karojams
+          - karojami
+          - karojama
+          - karojamas
+      - id: past passive
+        values:
+          - karots
+          - karoti
+          - karota
+          - karotas

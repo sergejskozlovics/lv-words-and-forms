@@ -1,0 +1,244 @@
+entry: elst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**elšu**"
+          - elsu
+          - elsīšu
+      - id: second person singular
+        values:
+          - els
+          - elsi
+          - elsīsi
+      - id: third person singular
+        values:
+          - "**elš**"
+          - elsa
+          - elsīs
+      - id: first person plural
+        values:
+          - "**elšam**"
+          - elsām
+          - elsīsim
+      - id: second person plural
+        values:
+          - "**elšat**"
+          - elsāt
+          - "elsīsiet, elsīsit"
+      - id: third person plural
+        values:
+          - "**elš**"
+          - elsa
+          - elsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu elsis
+          - esmu elsusi
+          - biju elsis
+          - biju elsusi
+          - būšu elsis
+          - būšu elsusi
+      - id: second person singular
+        values:
+          - esi elsis
+          - esi elsusi
+          - biji elsis
+          - biji elsusi
+          - būsi elsis
+          - būsi elsusi
+      - id: third person singular
+        values:
+          - ir elsis
+          - ir elsusi
+          - bija elsis
+          - bija elsusi
+          - būs elsis
+          - būs elsusi
+      - id: first person plural
+        values:
+          - esam elsuši
+          - esam elsušas
+          - bijām elsuši
+          - bijām elsušas
+          - būsim elsuši
+          - būsim elsušas
+      - id: second person plural
+        values:
+          - esat elsuši
+          - esat elsušas
+          - bijāt elsuši
+          - bijāt elsušas
+          - "būsiet elsuši, būsit elsuši"
+          - "būsiet elsušas, būsit elsušas"
+      - id: third person plural
+        values:
+          - ir elsuši
+          - ir elsušas
+          - bija elsuši
+          - bija elsušas
+          - būs elsuši
+          - būs elsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - els
+      - id: first person plural
+        values:
+          - elsīsim
+      - id: second person plural
+        values:
+          - elsiet
+      - id: third person, singular and plural
+        values:
+          - "lai **elš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**elšot**"
+          - elsīšot
+      - id: second person, singular and plural
+        values:
+          - "**elšot**"
+          - elsīšot
+      - id: third person, singular and plural
+        values:
+          - "**elšot**"
+          - elsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot elsis
+          - esot elsuši
+          - esot elsusi
+          - esot elsušas
+      - id: perfect future
+        values:
+          - būšot elsis
+          - būšot elsuši
+          - būšot elsusi
+          - būšot elsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - elstu
+          - elstu
+          - elstu
+          - elstu
+      - id: past
+        values:
+          - būtu elsis
+          - būtu elsuši
+          - būtu elsusi
+          - būtu elsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāelš**"
+      - id: past
+        values:
+          - "bija **jāelš**"
+      - id: future
+        values:
+          - "būs **jāelš**"
+      - id: reported
+        values:
+          - "esot **jāelš**"
+      - id: conditional
+        values:
+          - "būtu **jāelš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**elšošs**"
+          - "**elšoši**"
+          - "**elšoša**"
+          - "**elšošas**"
+      - id: partly declinable
+        values:
+          - elsdams
+          - elsdami
+          - elsdama
+          - elsdamas
+      - id: indeclinable -ot
+        values:
+          - "**elšot**"
+          - "**elšot**"
+          - "**elšot**"
+          - "**elšot**"
+      - id: indeclinable -am
+        values:
+          - "**elšam**"
+          - "**elšam**"
+          - "**elšam**"
+          - "**elšam**"
+      - id: past active
+        values:
+          - elsis
+          - elsuši
+          - elsusi
+          - elsušas
+      - id: present passive
+        values:
+          - "**elšams**"
+          - "**elšami**"
+          - "**elšama**"
+          - "**elšamas**"
+      - id: past passive
+        values:
+          - elsts
+          - elsti
+          - elsta
+          - elstas

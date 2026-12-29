@@ -1,0 +1,244 @@
+entry: likt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**lieku**"
+          - liku
+          - likšu
+      - id: second person singular
+        values:
+          - "**liec**"
+          - liki
+          - liksi
+      - id: third person singular
+        values:
+          - "**liek**"
+          - lika
+          - liks
+      - id: first person plural
+        values:
+          - "**liekam**"
+          - likām
+          - liksim
+      - id: second person plural
+        values:
+          - "**liekat**"
+          - likāt
+          - "liksiet, liksit"
+      - id: third person plural
+        values:
+          - "**liek**"
+          - lika
+          - liks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **licis**"
+          - esmu likusi
+          - "biju **licis**"
+          - biju likusi
+          - "būšu **licis**"
+          - būšu likusi
+      - id: second person singular
+        values:
+          - "esi **licis**"
+          - esi likusi
+          - "biji **licis**"
+          - biji likusi
+          - "būsi **licis**"
+          - būsi likusi
+      - id: third person singular
+        values:
+          - "ir **licis**"
+          - ir likusi
+          - "bija **licis**"
+          - bija likusi
+          - "būs **licis**"
+          - būs likusi
+      - id: first person plural
+        values:
+          - esam likuši
+          - esam likušas
+          - bijām likuši
+          - bijām likušas
+          - būsim likuši
+          - būsim likušas
+      - id: second person plural
+        values:
+          - esat likuši
+          - esat likušas
+          - bijāt likuši
+          - bijāt likušas
+          - "būsiet likuši, būsit likuši"
+          - "būsiet likušas, būsit likušas"
+      - id: third person plural
+        values:
+          - ir likuši
+          - ir likušas
+          - bija likuši
+          - bija likušas
+          - būs likuši
+          - būs likušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**liec**"
+      - id: first person plural
+        values:
+          - liksim
+      - id: second person plural
+        values:
+          - "**lieciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **liek**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**liekot**"
+          - likšot
+      - id: second person, singular and plural
+        values:
+          - "**liekot**"
+          - likšot
+      - id: third person, singular and plural
+        values:
+          - "**liekot**"
+          - likšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **licis**"
+          - esot likuši
+          - esot likusi
+          - esot likušas
+      - id: perfect future
+        values:
+          - "būšot **licis**"
+          - būšot likuši
+          - būšot likusi
+          - būšot likušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - liktu
+          - liktu
+          - liktu
+          - liktu
+      - id: past
+        values:
+          - "būtu **licis**"
+          - būtu likuši
+          - būtu likusi
+          - būtu likušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāliek**"
+      - id: past
+        values:
+          - "bija **jāliek**"
+      - id: future
+        values:
+          - "būs **jāliek**"
+      - id: reported
+        values:
+          - "esot **jāliek**"
+      - id: conditional
+        values:
+          - "būtu **jāliek**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**liekošs**"
+          - "**liekoši**"
+          - "**liekoša**"
+          - "**liekošas**"
+      - id: partly declinable
+        values:
+          - likdams
+          - likdami
+          - likdama
+          - likdamas
+      - id: indeclinable -ot
+        values:
+          - "**liekot**"
+          - "**liekot**"
+          - "**liekot**"
+          - "**liekot**"
+      - id: indeclinable -am
+        values:
+          - "**liekam**"
+          - "**liekam**"
+          - "**liekam**"
+          - "**liekam**"
+      - id: past active
+        values:
+          - "**licis**"
+          - likuši
+          - likusi
+          - likušas
+      - id: present passive
+        values:
+          - "**liekams**"
+          - "**liekami**"
+          - "**liekama**"
+          - "**liekamas**"
+      - id: past passive
+        values:
+          - likts
+          - likti
+          - likta
+          - liktas

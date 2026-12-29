@@ -1,0 +1,244 @@
+entry: aptvert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - aptveru
+          - "**aptvēru**"
+          - aptveršu
+      - id: second person singular
+        values:
+          - aptver
+          - "**aptvēri**"
+          - aptversi
+      - id: third person singular
+        values:
+          - aptver
+          - "**aptvēra**"
+          - aptvers
+      - id: first person plural
+        values:
+          - aptveram
+          - "**aptvērām**"
+          - aptversim
+      - id: second person plural
+        values:
+          - aptverat
+          - "**aptvērāt**"
+          - "aptversiet, aptversit"
+      - id: third person plural
+        values:
+          - aptver
+          - "**aptvēra**"
+          - aptvers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **aptvēris**"
+          - "esmu **aptvērusi**"
+          - "biju **aptvēris**"
+          - "biju **aptvērusi**"
+          - "būšu **aptvēris**"
+          - "būšu **aptvērusi**"
+      - id: second person singular
+        values:
+          - "esi **aptvēris**"
+          - "esi **aptvērusi**"
+          - "biji **aptvēris**"
+          - "biji **aptvērusi**"
+          - "būsi **aptvēris**"
+          - "būsi **aptvērusi**"
+      - id: third person singular
+        values:
+          - "ir **aptvēris**"
+          - "ir **aptvērusi**"
+          - "bija **aptvēris**"
+          - "bija **aptvērusi**"
+          - "būs **aptvēris**"
+          - "būs **aptvērusi**"
+      - id: first person plural
+        values:
+          - "esam **aptvēruši**"
+          - "esam **aptvērušas**"
+          - "bijām **aptvēruši**"
+          - "bijām **aptvērušas**"
+          - "būsim **aptvēruši**"
+          - "būsim **aptvērušas**"
+      - id: second person plural
+        values:
+          - "esat **aptvēruši**"
+          - "esat **aptvērušas**"
+          - "bijāt **aptvēruši**"
+          - "bijāt **aptvērušas**"
+          - "būsiet **aptvēruši**, būsit **aptvēruši**"
+          - "būsiet **aptvērušas**, būsit **aptvērušas**"
+      - id: third person plural
+        values:
+          - "ir **aptvēruši**"
+          - "ir **aptvērušas**"
+          - "bija **aptvēruši**"
+          - "bija **aptvērušas**"
+          - "būs **aptvēruši**"
+          - "būs **aptvērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - aptver
+      - id: first person plural
+        values:
+          - aptversim
+      - id: second person plural
+        values:
+          - aptveriet
+      - id: third person, singular and plural
+        values:
+          - lai aptver
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - aptverot
+          - aptveršot
+      - id: second person, singular and plural
+        values:
+          - aptverot
+          - aptveršot
+      - id: third person, singular and plural
+        values:
+          - aptverot
+          - aptveršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **aptvēris**"
+          - "esot **aptvēruši**"
+          - "esot **aptvērusi**"
+          - "esot **aptvērušas**"
+      - id: perfect future
+        values:
+          - "būšot **aptvēris**"
+          - "būšot **aptvēruši**"
+          - "būšot **aptvērusi**"
+          - "būšot **aptvērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aptvertu
+          - aptvertu
+          - aptvertu
+          - aptvertu
+      - id: past
+        values:
+          - "būtu **aptvēris**"
+          - "būtu **aptvēruši**"
+          - "būtu **aptvērusi**"
+          - "būtu **aptvērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāaptver
+      - id: past
+        values:
+          - bija jāaptver
+      - id: future
+        values:
+          - būs jāaptver
+      - id: reported
+        values:
+          - esot jāaptver
+      - id: conditional
+        values:
+          - būtu jāaptver
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - aptverošs
+          - aptveroši
+          - aptveroša
+          - aptverošas
+      - id: partly declinable
+        values:
+          - aptverdams
+          - aptverdami
+          - aptverdama
+          - aptverdamas
+      - id: indeclinable -ot
+        values:
+          - aptverot
+          - aptverot
+          - aptverot
+          - aptverot
+      - id: indeclinable -am
+        values:
+          - aptveram
+          - aptveram
+          - aptveram
+          - aptveram
+      - id: past active
+        values:
+          - "**aptvēris**"
+          - "**aptvēruši**"
+          - "**aptvērusi**"
+          - "**aptvērušas**"
+      - id: present passive
+        values:
+          - aptverams
+          - aptverami
+          - aptverama
+          - aptveramas
+      - id: past passive
+        values:
+          - aptverts
+          - aptverti
+          - aptverta
+          - aptvertas

@@ -1,0 +1,244 @@
+entry: nokaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nokaistu
+          - "**nokaitu**, nokaisu"
+          - "**nokaitīšu**, nokaisīšu"
+      - id: second person singular
+        values:
+          - nokaisti
+          - "**nokaiti**, nokaisi"
+          - "**nokaitīsi**, nokaisīsi"
+      - id: third person singular
+        values:
+          - nokaist
+          - "**nokaita**, nokaisa"
+          - "**nokaitīs**, nokaisīs"
+      - id: first person plural
+        values:
+          - nokaistam
+          - "**nokaitām**, nokaisām"
+          - "**nokaitīsim**, nokaisīsim"
+      - id: second person plural
+        values:
+          - nokaistat
+          - "**nokaitāt**, nokaisāt"
+          - "**nokaitīsiet**, **nokaitīsit**, nokaisīsiet, nokaisīsit"
+      - id: third person plural
+        values:
+          - nokaist
+          - "**nokaita**, nokaisa"
+          - "**nokaitīs**, nokaisīs"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nokaitis**, esmu nokaisis"
+          - "esmu **nokaitusi**, esmu nokaisusi"
+          - "biju **nokaitis**, biju nokaisis"
+          - "biju **nokaitusi**, biju nokaisusi"
+          - "būšu **nokaitis**, būšu nokaisis"
+          - "būšu **nokaitusi**, būšu nokaisusi"
+      - id: second person singular
+        values:
+          - "esi **nokaitis**, esi nokaisis"
+          - "esi **nokaitusi**, esi nokaisusi"
+          - "biji **nokaitis**, biji nokaisis"
+          - "biji **nokaitusi**, biji nokaisusi"
+          - "būsi **nokaitis**, būsi nokaisis"
+          - "būsi **nokaitusi**, būsi nokaisusi"
+      - id: third person singular
+        values:
+          - "ir **nokaitis**, ir nokaisis"
+          - "ir **nokaitusi**, ir nokaisusi"
+          - "bija **nokaitis**, bija nokaisis"
+          - "bija **nokaitusi**, bija nokaisusi"
+          - "būs **nokaitis**, būs nokaisis"
+          - "būs **nokaitusi**, būs nokaisusi"
+      - id: first person plural
+        values:
+          - "esam **nokaituši**, esam nokaisuši"
+          - "esam **nokaitušas**, esam nokaisušas"
+          - "bijām **nokaituši**, bijām nokaisuši"
+          - "bijām **nokaitušas**, bijām nokaisušas"
+          - "būsim **nokaituši**, būsim nokaisuši"
+          - "būsim **nokaitušas**, būsim nokaisušas"
+      - id: second person plural
+        values:
+          - "esat **nokaituši**, esat nokaisuši"
+          - "esat **nokaitušas**, esat nokaisušas"
+          - "bijāt **nokaituši**, bijāt nokaisuši"
+          - "bijāt **nokaitušas**, bijāt nokaisušas"
+          - "būsiet **nokaituši**, būsiet nokaisuši, būsit **nokaituši**, būsit nokaisuši"
+          - "būsiet **nokaitušas**, būsiet nokaisušas, būsit **nokaitušas**, būsit nokaisušas"
+      - id: third person plural
+        values:
+          - "ir **nokaituši**, ir nokaisuši"
+          - "ir **nokaitušas**, ir nokaisušas"
+          - "bija **nokaituši**, bija nokaisuši"
+          - "bija **nokaitušas**, bija nokaisušas"
+          - "būs **nokaituši**, būs nokaisuši"
+          - "būs **nokaitušas**, būs nokaisušas"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nokaisti
+      - id: first person plural
+        values:
+          - "**nokaitīsim**, nokaisīsim, nokaistam"
+      - id: second person plural
+        values:
+          - nokaistiet
+      - id: third person, singular and plural
+        values:
+          - lai nokaist
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nokaistot
+          - "**nokaitīšot**, nokaisīšot"
+      - id: second person, singular and plural
+        values:
+          - nokaistot
+          - "**nokaitīšot**, nokaisīšot"
+      - id: third person, singular and plural
+        values:
+          - nokaistot
+          - "**nokaitīšot**, nokaisīšot"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nokaitis**, esot nokaisis"
+          - "esot **nokaituši**, esot nokaisuši"
+          - "esot **nokaitusi**, esot nokaisusi"
+          - "esot **nokaitušas**, esot nokaisušas"
+      - id: perfect future
+        values:
+          - "būšot **nokaitis**, būšot nokaisis"
+          - "būšot **nokaituši**, būšot nokaisuši"
+          - "būšot **nokaitusi**, būšot nokaisusi"
+          - "būšot **nokaitušas**, būšot nokaisušas"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nokaistu
+          - nokaistu
+          - nokaistu
+          - nokaistu
+      - id: past
+        values:
+          - "būtu **nokaitis**, būtu nokaisis"
+          - "būtu **nokaituši**, būtu nokaisuši"
+          - "būtu **nokaitusi**, būtu nokaisusi"
+          - "būtu **nokaitušas**, būtu nokaisušas"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānokaist
+      - id: past
+        values:
+          - bija jānokaist
+      - id: future
+        values:
+          - būs jānokaist
+      - id: reported
+        values:
+          - esot jānokaist
+      - id: conditional
+        values:
+          - būtu jānokaist
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nokaistošs
+          - nokaistoši
+          - nokaistoša
+          - nokaistošas
+      - id: partly declinable
+        values:
+          - "**nokaizdams**, nokaisdams"
+          - "**nokaizdami**, nokaisdami"
+          - "**nokaizdama**, nokaisdama"
+          - "**nokaizdamas**, nokaisdamas"
+      - id: indeclinable -ot
+        values:
+          - nokaistot
+          - nokaistot
+          - nokaistot
+          - nokaistot
+      - id: indeclinable -am
+        values:
+          - nokaistam
+          - nokaistam
+          - nokaistam
+          - nokaistam
+      - id: past active
+        values:
+          - "**nokaitis**, nokaisis"
+          - "**nokaituši**, nokaisuši"
+          - "**nokaitusi**, nokaisusi"
+          - "**nokaitušas**, nokaisušas"
+      - id: present passive
+        values:
+          - nokaistams
+          - nokaistami
+          - nokaistama
+          - nokaistamas
+      - id: past passive
+        values:
+          - nokaists
+          - nokaisti
+          - nokaista
+          - nokaistas

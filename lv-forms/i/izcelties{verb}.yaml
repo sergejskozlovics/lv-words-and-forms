@@ -1,0 +1,244 @@
+entry: izcelties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izceļos**"
+          - "**izcēlos**"
+          - izcelšos
+      - id: second person singular
+        values:
+          - izcelies
+          - "**izcēlies**"
+          - izcelsies
+      - id: third person singular
+        values:
+          - "**izceļas**"
+          - "**izcēlās**"
+          - izcelsies
+      - id: first person plural
+        values:
+          - "**izceļamies**"
+          - "**izcēlāmies**"
+          - izcelsimies
+      - id: second person plural
+        values:
+          - "**izceļaties**"
+          - "**izcēlāties**"
+          - "izcelsieties, izcelsities"
+      - id: third person plural
+        values:
+          - "**izceļas**"
+          - "**izcēlās**"
+          - izcelsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izcēlies**"
+          - "esmu **izcēlusies**"
+          - "biju **izcēlies**"
+          - "biju **izcēlusies**"
+          - "būšu **izcēlies**"
+          - "būšu **izcēlusies**"
+      - id: second person singular
+        values:
+          - "esi **izcēlies**"
+          - "esi **izcēlusies**"
+          - "biji **izcēlies**"
+          - "biji **izcēlusies**"
+          - "būsi **izcēlies**"
+          - "būsi **izcēlusies**"
+      - id: third person singular
+        values:
+          - "ir **izcēlies**"
+          - "ir **izcēlusies**"
+          - "bija **izcēlies**"
+          - "bija **izcēlusies**"
+          - "būs **izcēlies**"
+          - "būs **izcēlusies**"
+      - id: first person plural
+        values:
+          - "esam **izcēlušies**"
+          - "esam **izcēlušās**"
+          - "bijām **izcēlušies**"
+          - "bijām **izcēlušās**"
+          - "būsim **izcēlušies**"
+          - "būsim **izcēlušās**"
+      - id: second person plural
+        values:
+          - "esat **izcēlušies**"
+          - "esat **izcēlušās**"
+          - "bijāt **izcēlušies**"
+          - "bijāt **izcēlušās**"
+          - "būsiet **izcēlušies**, būsit **izcēlušies**"
+          - "būsiet **izcēlušās**, būsit **izcēlušās**"
+      - id: third person plural
+        values:
+          - "ir **izcēlušies**"
+          - "ir **izcēlušās**"
+          - "bija **izcēlušies**"
+          - "bija **izcēlušās**"
+          - "būs **izcēlušies**"
+          - "būs **izcēlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izcelies
+      - id: first person plural
+        values:
+          - izcelsimies
+      - id: second person plural
+        values:
+          - izcelieties
+      - id: third person, singular and plural
+        values:
+          - "lai **izceļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izceļoties**"
+          - izcelšoties
+      - id: second person, singular and plural
+        values:
+          - "**izceļoties**"
+          - izcelšoties
+      - id: third person, singular and plural
+        values:
+          - "**izceļoties**"
+          - izcelšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izcēlies**"
+          - "esot **izcēlušies**"
+          - "esot **izcēlusies**"
+          - "esot **izcēlušās**"
+      - id: perfect future
+        values:
+          - "būšot **izcēlies**"
+          - "būšot **izcēlušies**"
+          - "būšot **izcēlusies**"
+          - "būšot **izcēlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izceltos
+          - izceltos
+          - izceltos
+          - izceltos
+      - id: past
+        values:
+          - "būtu **izcēlies**"
+          - "būtu **izcēlušies**"
+          - "būtu **izcēlusies**"
+          - "būtu **izcēlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizceļas**"
+      - id: past
+        values:
+          - "bija **jāizceļas**"
+      - id: future
+        values:
+          - "būs **jāizceļas**"
+      - id: reported
+        values:
+          - "esot **jāizceļas**"
+      - id: conditional
+        values:
+          - "būtu **jāizceļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izceļošies**"
+          - "**izceļošies**"
+          - "**izceļošās**"
+          - "**izceļošās**"
+      - id: partly declinable
+        values:
+          - izceldamies
+          - izceldamies
+          - izceldamās
+          - izceldamās
+      - id: indeclinable -ot
+        values:
+          - "**izceļoties**"
+          - "**izceļoties**"
+          - "**izceļoties**"
+          - "**izceļoties**"
+      - id: indeclinable -am
+        values:
+          - "**izceļamies**"
+          - "**izceļamies**"
+          - "**izceļamies**"
+          - "**izceļamies**"
+      - id: past active
+        values:
+          - "**izcēlies**"
+          - "**izcēlušies**"
+          - "**izcēlusies**"
+          - "**izcēlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

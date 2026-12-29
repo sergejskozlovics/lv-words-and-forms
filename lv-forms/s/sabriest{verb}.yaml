@@ -1,0 +1,244 @@
+entry: sabriest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sabriestu
+          - "**sabriedu**"
+          - "**sabriedīšu**"
+      - id: second person singular
+        values:
+          - sabriesti
+          - "**sabriedi**"
+          - "**sabriedīsi**"
+      - id: third person singular
+        values:
+          - sabriest
+          - "**sabrieda**"
+          - "**sabriedīs**"
+      - id: first person plural
+        values:
+          - sabriestam
+          - "**sabriedām**"
+          - "**sabriedīsim**"
+      - id: second person plural
+        values:
+          - sabriestat
+          - "**sabriedāt**"
+          - "**sabriedīsiet**, **sabriedīsit**"
+      - id: third person plural
+        values:
+          - sabriest
+          - "**sabrieda**"
+          - "**sabriedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sabriedis**"
+          - "esmu **sabriedusi**"
+          - "biju **sabriedis**"
+          - "biju **sabriedusi**"
+          - "būšu **sabriedis**"
+          - "būšu **sabriedusi**"
+      - id: second person singular
+        values:
+          - "esi **sabriedis**"
+          - "esi **sabriedusi**"
+          - "biji **sabriedis**"
+          - "biji **sabriedusi**"
+          - "būsi **sabriedis**"
+          - "būsi **sabriedusi**"
+      - id: third person singular
+        values:
+          - "ir **sabriedis**"
+          - "ir **sabriedusi**"
+          - "bija **sabriedis**"
+          - "bija **sabriedusi**"
+          - "būs **sabriedis**"
+          - "būs **sabriedusi**"
+      - id: first person plural
+        values:
+          - "esam **sabrieduši**"
+          - "esam **sabriedušas**"
+          - "bijām **sabrieduši**"
+          - "bijām **sabriedušas**"
+          - "būsim **sabrieduši**"
+          - "būsim **sabriedušas**"
+      - id: second person plural
+        values:
+          - "esat **sabrieduši**"
+          - "esat **sabriedušas**"
+          - "bijāt **sabrieduši**"
+          - "bijāt **sabriedušas**"
+          - "būsiet **sabrieduši**, būsit **sabrieduši**"
+          - "būsiet **sabriedušas**, būsit **sabriedušas**"
+      - id: third person plural
+        values:
+          - "ir **sabrieduši**"
+          - "ir **sabriedušas**"
+          - "bija **sabrieduši**"
+          - "bija **sabriedušas**"
+          - "būs **sabrieduši**"
+          - "būs **sabriedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sabriesti
+      - id: first person plural
+        values:
+          - "**sabriedīsim**, sabriestam"
+      - id: second person plural
+        values:
+          - sabriestiet
+      - id: third person, singular and plural
+        values:
+          - lai sabriest
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sabriestot
+          - "**sabriedīšot**"
+      - id: second person, singular and plural
+        values:
+          - sabriestot
+          - "**sabriedīšot**"
+      - id: third person, singular and plural
+        values:
+          - sabriestot
+          - "**sabriedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sabriedis**"
+          - "esot **sabrieduši**"
+          - "esot **sabriedusi**"
+          - "esot **sabriedušas**"
+      - id: perfect future
+        values:
+          - "būšot **sabriedis**"
+          - "būšot **sabrieduši**"
+          - "būšot **sabriedusi**"
+          - "būšot **sabriedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sabriestu
+          - sabriestu
+          - sabriestu
+          - sabriestu
+      - id: past
+        values:
+          - "būtu **sabriedis**"
+          - "būtu **sabrieduši**"
+          - "būtu **sabriedusi**"
+          - "būtu **sabriedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsabriest
+      - id: past
+        values:
+          - bija jāsabriest
+      - id: future
+        values:
+          - būs jāsabriest
+      - id: reported
+        values:
+          - esot jāsabriest
+      - id: conditional
+        values:
+          - būtu jāsabriest
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sabriestošs
+          - sabriestoši
+          - sabriestoša
+          - sabriestošas
+      - id: partly declinable
+        values:
+          - "**sabriezdams**"
+          - "**sabriezdami**"
+          - "**sabriezdama**"
+          - "**sabriezdamas**"
+      - id: indeclinable -ot
+        values:
+          - sabriestot
+          - sabriestot
+          - sabriestot
+          - sabriestot
+      - id: indeclinable -am
+        values:
+          - sabriestam
+          - sabriestam
+          - sabriestam
+          - sabriestam
+      - id: past active
+        values:
+          - "**sabriedis**"
+          - "**sabrieduši**"
+          - "**sabriedusi**"
+          - "**sabriedušas**"
+      - id: present passive
+        values:
+          - sabriestams
+          - sabriestami
+          - sabriestama
+          - sabriestamas
+      - id: past passive
+        values:
+          - sabriests
+          - sabriesti
+          - sabriesta
+          - sabriestas

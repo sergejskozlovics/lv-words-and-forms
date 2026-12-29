@@ -1,0 +1,244 @@
+entry: ļaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ļauju**"
+          - "**ļāvu**"
+          - ļaušu
+      - id: second person singular
+        values:
+          - "**ļauj**"
+          - "**ļāvi**"
+          - ļausi
+      - id: third person singular
+        values:
+          - "**ļauj**"
+          - "**ļāva**"
+          - ļaus
+      - id: first person plural
+        values:
+          - "**ļaujam**"
+          - "**ļāvām**"
+          - ļausim
+      - id: second person plural
+        values:
+          - "**ļaujat**"
+          - "**ļāvāt**"
+          - "ļausiet, ļausit"
+      - id: third person plural
+        values:
+          - "**ļauj**"
+          - "**ļāva**"
+          - ļaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ļāvis**"
+          - "esmu **ļāvusi**"
+          - "biju **ļāvis**"
+          - "biju **ļāvusi**"
+          - "būšu **ļāvis**"
+          - "būšu **ļāvusi**"
+      - id: second person singular
+        values:
+          - "esi **ļāvis**"
+          - "esi **ļāvusi**"
+          - "biji **ļāvis**"
+          - "biji **ļāvusi**"
+          - "būsi **ļāvis**"
+          - "būsi **ļāvusi**"
+      - id: third person singular
+        values:
+          - "ir **ļāvis**"
+          - "ir **ļāvusi**"
+          - "bija **ļāvis**"
+          - "bija **ļāvusi**"
+          - "būs **ļāvis**"
+          - "būs **ļāvusi**"
+      - id: first person plural
+        values:
+          - "esam **ļāvuši**"
+          - "esam **ļāvušas**"
+          - "bijām **ļāvuši**"
+          - "bijām **ļāvušas**"
+          - "būsim **ļāvuši**"
+          - "būsim **ļāvušas**"
+      - id: second person plural
+        values:
+          - "esat **ļāvuši**"
+          - "esat **ļāvušas**"
+          - "bijāt **ļāvuši**"
+          - "bijāt **ļāvušas**"
+          - "būsiet **ļāvuši**, būsit **ļāvuši**"
+          - "būsiet **ļāvušas**, būsit **ļāvušas**"
+      - id: third person plural
+        values:
+          - "ir **ļāvuši**"
+          - "ir **ļāvušas**"
+          - "bija **ļāvuši**"
+          - "bija **ļāvušas**"
+          - "būs **ļāvuši**"
+          - "būs **ļāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ļauj**"
+      - id: first person plural
+        values:
+          - ļausim
+      - id: second person plural
+        values:
+          - "**ļaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ļauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ļaujot**"
+          - ļaušot
+      - id: second person, singular and plural
+        values:
+          - "**ļaujot**"
+          - ļaušot
+      - id: third person, singular and plural
+        values:
+          - "**ļaujot**"
+          - ļaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ļāvis**"
+          - "esot **ļāvuši**"
+          - "esot **ļāvusi**"
+          - "esot **ļāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **ļāvis**"
+          - "būšot **ļāvuši**"
+          - "būšot **ļāvusi**"
+          - "būšot **ļāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ļautu
+          - ļautu
+          - ļautu
+          - ļautu
+      - id: past
+        values:
+          - "būtu **ļāvis**"
+          - "būtu **ļāvuši**"
+          - "būtu **ļāvusi**"
+          - "būtu **ļāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāļauj**"
+      - id: past
+        values:
+          - "bija **jāļauj**"
+      - id: future
+        values:
+          - "būs **jāļauj**"
+      - id: reported
+        values:
+          - "esot **jāļauj**"
+      - id: conditional
+        values:
+          - "būtu **jāļauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ļaujošs**"
+          - "**ļaujoši**"
+          - "**ļaujoša**"
+          - "**ļaujošas**"
+      - id: partly declinable
+        values:
+          - ļaudams
+          - ļaudami
+          - ļaudama
+          - ļaudamas
+      - id: indeclinable -ot
+        values:
+          - "**ļaujot**"
+          - "**ļaujot**"
+          - "**ļaujot**"
+          - "**ļaujot**"
+      - id: indeclinable -am
+        values:
+          - "**ļaujam**"
+          - "**ļaujam**"
+          - "**ļaujam**"
+          - "**ļaujam**"
+      - id: past active
+        values:
+          - "**ļāvis**"
+          - "**ļāvuši**"
+          - "**ļāvusi**"
+          - "**ļāvušas**"
+      - id: present passive
+        values:
+          - "**ļaujams**"
+          - "**ļaujami**"
+          - "**ļaujama**"
+          - "**ļaujamas**"
+      - id: past passive
+        values:
+          - ļauts
+          - ļauti
+          - ļauta
+          - ļautas

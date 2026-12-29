@@ -1,0 +1,244 @@
+entry: nomest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nometu**"
+          - "**nometu**"
+          - "**nometīšu**"
+      - id: second person singular
+        values:
+          - "**nomet**"
+          - "**nometi**"
+          - "**nometīsi**"
+      - id: third person singular
+        values:
+          - "**nomet**"
+          - "**nometa**"
+          - "**nometīs**"
+      - id: first person plural
+        values:
+          - "**nometam**"
+          - "**nometām**"
+          - "**nometīsim**"
+      - id: second person plural
+        values:
+          - "**nometat**"
+          - "**nometāt**"
+          - "**nometīsiet**, **nometīsit**"
+      - id: third person plural
+        values:
+          - "**nomet**"
+          - "**nometa**"
+          - "**nometīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nometis**"
+          - "esmu **nometusi**"
+          - "biju **nometis**"
+          - "biju **nometusi**"
+          - "būšu **nometis**"
+          - "būšu **nometusi**"
+      - id: second person singular
+        values:
+          - "esi **nometis**"
+          - "esi **nometusi**"
+          - "biji **nometis**"
+          - "biji **nometusi**"
+          - "būsi **nometis**"
+          - "būsi **nometusi**"
+      - id: third person singular
+        values:
+          - "ir **nometis**"
+          - "ir **nometusi**"
+          - "bija **nometis**"
+          - "bija **nometusi**"
+          - "būs **nometis**"
+          - "būs **nometusi**"
+      - id: first person plural
+        values:
+          - "esam **nometuši**"
+          - "esam **nometušas**"
+          - "bijām **nometuši**"
+          - "bijām **nometušas**"
+          - "būsim **nometuši**"
+          - "būsim **nometušas**"
+      - id: second person plural
+        values:
+          - "esat **nometuši**"
+          - "esat **nometušas**"
+          - "bijāt **nometuši**"
+          - "bijāt **nometušas**"
+          - "būsiet **nometuši**, būsit **nometuši**"
+          - "būsiet **nometušas**, būsit **nometušas**"
+      - id: third person plural
+        values:
+          - "ir **nometuši**"
+          - "ir **nometušas**"
+          - "bija **nometuši**"
+          - "bija **nometušas**"
+          - "būs **nometuši**"
+          - "būs **nometušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nomet**"
+      - id: first person plural
+        values:
+          - "**nometīsim**"
+      - id: second person plural
+        values:
+          - "**nometiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nomet**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nometot**"
+          - "**nometīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**nometot**"
+          - "**nometīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**nometot**"
+          - "**nometīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nometis**"
+          - "esot **nometuši**"
+          - "esot **nometusi**"
+          - "esot **nometušas**"
+      - id: perfect future
+        values:
+          - "būšot **nometis**"
+          - "būšot **nometuši**"
+          - "būšot **nometusi**"
+          - "būšot **nometušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nomestu
+          - nomestu
+          - nomestu
+          - nomestu
+      - id: past
+        values:
+          - "būtu **nometis**"
+          - "būtu **nometuši**"
+          - "būtu **nometusi**"
+          - "būtu **nometušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānomet**"
+      - id: past
+        values:
+          - "bija **jānomet**"
+      - id: future
+        values:
+          - "būs **jānomet**"
+      - id: reported
+        values:
+          - "esot **jānomet**"
+      - id: conditional
+        values:
+          - "būtu **jānomet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nometošs**"
+          - "**nometoši**"
+          - "**nometoša**"
+          - "**nometošas**"
+      - id: partly declinable
+        values:
+          - "**nomezdams**"
+          - "**nomezdami**"
+          - "**nomezdama**"
+          - "**nomezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**nometot**"
+          - "**nometot**"
+          - "**nometot**"
+          - "**nometot**"
+      - id: indeclinable -am
+        values:
+          - "**nometam**"
+          - "**nometam**"
+          - "**nometam**"
+          - "**nometam**"
+      - id: past active
+        values:
+          - "**nometis**"
+          - "**nometuši**"
+          - "**nometusi**"
+          - "**nometušas**"
+      - id: present passive
+        values:
+          - "**nometams**"
+          - "**nometami**"
+          - "**nometama**"
+          - "**nometamas**"
+      - id: past passive
+        values:
+          - nomests
+          - nomesti
+          - nomesta
+          - nomestas

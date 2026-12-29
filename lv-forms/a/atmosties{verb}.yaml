@@ -1,0 +1,244 @@
+entry: atmosties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atmostos
+          - "**atmodos**"
+          - "**atmodīšos**"
+      - id: second person singular
+        values:
+          - atmosties
+          - "**atmodies**"
+          - "**atmodīsies**"
+      - id: third person singular
+        values:
+          - atmostas
+          - "**atmodās**"
+          - "**atmodīsies**"
+      - id: first person plural
+        values:
+          - atmostamies
+          - "**atmodāmies**"
+          - "**atmodīsimies**"
+      - id: second person plural
+        values:
+          - atmostaties
+          - "**atmodāties**"
+          - "**atmodīsieties**, **atmodīsities**"
+      - id: third person plural
+        values:
+          - atmostas
+          - "**atmodās**"
+          - "**atmodīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atmodies**"
+          - "esmu **atmodusies**"
+          - "biju **atmodies**"
+          - "biju **atmodusies**"
+          - "būšu **atmodies**"
+          - "būšu **atmodusies**"
+      - id: second person singular
+        values:
+          - "esi **atmodies**"
+          - "esi **atmodusies**"
+          - "biji **atmodies**"
+          - "biji **atmodusies**"
+          - "būsi **atmodies**"
+          - "būsi **atmodusies**"
+      - id: third person singular
+        values:
+          - "ir **atmodies**"
+          - "ir **atmodusies**"
+          - "bija **atmodies**"
+          - "bija **atmodusies**"
+          - "būs **atmodies**"
+          - "būs **atmodusies**"
+      - id: first person plural
+        values:
+          - "esam **atmodušies**"
+          - "esam **atmodušās**"
+          - "bijām **atmodušies**"
+          - "bijām **atmodušās**"
+          - "būsim **atmodušies**"
+          - "būsim **atmodušās**"
+      - id: second person plural
+        values:
+          - "esat **atmodušies**"
+          - "esat **atmodušās**"
+          - "bijāt **atmodušies**"
+          - "bijāt **atmodušās**"
+          - "būsiet **atmodušies**, būsit **atmodušies**"
+          - "būsiet **atmodušās**, būsit **atmodušās**"
+      - id: third person plural
+        values:
+          - "ir **atmodušies**"
+          - "ir **atmodušās**"
+          - "bija **atmodušies**"
+          - "bija **atmodušās**"
+          - "būs **atmodušies**"
+          - "būs **atmodušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atmosties
+      - id: first person plural
+        values:
+          - "**atmodīsimies**, atmostamies"
+      - id: second person plural
+        values:
+          - atmostieties
+      - id: third person, singular and plural
+        values:
+          - lai atmostas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atmostoties
+          - "**atmodīšoties**"
+      - id: second person, singular and plural
+        values:
+          - atmostoties
+          - "**atmodīšoties**"
+      - id: third person, singular and plural
+        values:
+          - atmostoties
+          - "**atmodīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atmodies**"
+          - "esot **atmodušies**"
+          - "esot **atmodusies**"
+          - "esot **atmodušās**"
+      - id: perfect future
+        values:
+          - "būšot **atmodies**"
+          - "būšot **atmodušies**"
+          - "būšot **atmodusies**"
+          - "būšot **atmodušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atmostos
+          - atmostos
+          - atmostos
+          - atmostos
+      - id: past
+        values:
+          - "būtu **atmodies**"
+          - "būtu **atmodušies**"
+          - "būtu **atmodusies**"
+          - "būtu **atmodušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatmostas
+      - id: past
+        values:
+          - bija jāatmostas
+      - id: future
+        values:
+          - būs jāatmostas
+      - id: reported
+        values:
+          - esot jāatmostas
+      - id: conditional
+        values:
+          - būtu jāatmostas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atmostošies
+          - atmostošies
+          - atmostošās
+          - atmostošās
+      - id: partly declinable
+        values:
+          - "**atmozdamies**"
+          - "**atmozdamies**"
+          - "**atmozdamās**"
+          - "**atmozdamās**"
+      - id: indeclinable -ot
+        values:
+          - atmostoties
+          - atmostoties
+          - atmostoties
+          - atmostoties
+      - id: indeclinable -am
+        values:
+          - atmostamies
+          - atmostamies
+          - atmostamies
+          - atmostamies
+      - id: past active
+        values:
+          - "**atmodies**"
+          - "**atmodušies**"
+          - "**atmodusies**"
+          - "**atmodušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

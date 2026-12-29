@@ -1,0 +1,244 @@
+entry: sabļaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sabļauju**"
+          - "**sabļāvu**"
+          - sabļaušu
+      - id: second person singular
+        values:
+          - "**sabļauj**"
+          - "**sabļāvi**"
+          - sabļausi
+      - id: third person singular
+        values:
+          - "**sabļauj**"
+          - "**sabļāva**"
+          - sabļaus
+      - id: first person plural
+        values:
+          - "**sabļaujam**"
+          - "**sabļāvām**"
+          - sabļausim
+      - id: second person plural
+        values:
+          - "**sabļaujat**"
+          - "**sabļāvāt**"
+          - "sabļausiet, sabļausit"
+      - id: third person plural
+        values:
+          - "**sabļauj**"
+          - "**sabļāva**"
+          - sabļaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sabļāvis**"
+          - "esmu **sabļāvusi**"
+          - "biju **sabļāvis**"
+          - "biju **sabļāvusi**"
+          - "būšu **sabļāvis**"
+          - "būšu **sabļāvusi**"
+      - id: second person singular
+        values:
+          - "esi **sabļāvis**"
+          - "esi **sabļāvusi**"
+          - "biji **sabļāvis**"
+          - "biji **sabļāvusi**"
+          - "būsi **sabļāvis**"
+          - "būsi **sabļāvusi**"
+      - id: third person singular
+        values:
+          - "ir **sabļāvis**"
+          - "ir **sabļāvusi**"
+          - "bija **sabļāvis**"
+          - "bija **sabļāvusi**"
+          - "būs **sabļāvis**"
+          - "būs **sabļāvusi**"
+      - id: first person plural
+        values:
+          - "esam **sabļāvuši**"
+          - "esam **sabļāvušas**"
+          - "bijām **sabļāvuši**"
+          - "bijām **sabļāvušas**"
+          - "būsim **sabļāvuši**"
+          - "būsim **sabļāvušas**"
+      - id: second person plural
+        values:
+          - "esat **sabļāvuši**"
+          - "esat **sabļāvušas**"
+          - "bijāt **sabļāvuši**"
+          - "bijāt **sabļāvušas**"
+          - "būsiet **sabļāvuši**, būsit **sabļāvuši**"
+          - "būsiet **sabļāvušas**, būsit **sabļāvušas**"
+      - id: third person plural
+        values:
+          - "ir **sabļāvuši**"
+          - "ir **sabļāvušas**"
+          - "bija **sabļāvuši**"
+          - "bija **sabļāvušas**"
+          - "būs **sabļāvuši**"
+          - "būs **sabļāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sabļauj**"
+      - id: first person plural
+        values:
+          - "sabļausim, **sabļaujam**"
+      - id: second person plural
+        values:
+          - "**sabļaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sabļauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sabļaujot**"
+          - sabļaušot
+      - id: second person, singular and plural
+        values:
+          - "**sabļaujot**"
+          - sabļaušot
+      - id: third person, singular and plural
+        values:
+          - "**sabļaujot**"
+          - sabļaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sabļāvis**"
+          - "esot **sabļāvuši**"
+          - "esot **sabļāvusi**"
+          - "esot **sabļāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **sabļāvis**"
+          - "būšot **sabļāvuši**"
+          - "būšot **sabļāvusi**"
+          - "būšot **sabļāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sabļautu
+          - sabļautu
+          - sabļautu
+          - sabļautu
+      - id: past
+        values:
+          - "būtu **sabļāvis**"
+          - "būtu **sabļāvuši**"
+          - "būtu **sabļāvusi**"
+          - "būtu **sabļāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsabļauj**"
+      - id: past
+        values:
+          - "bija **jāsabļauj**"
+      - id: future
+        values:
+          - "būs **jāsabļauj**"
+      - id: reported
+        values:
+          - "esot **jāsabļauj**"
+      - id: conditional
+        values:
+          - "būtu **jāsabļauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sabļaujošs**"
+          - "**sabļaujoši**"
+          - "**sabļaujoša**"
+          - "**sabļaujošas**"
+      - id: partly declinable
+        values:
+          - sabļaudams
+          - sabļaudami
+          - sabļaudama
+          - sabļaudamas
+      - id: indeclinable -ot
+        values:
+          - "**sabļaujot**"
+          - "**sabļaujot**"
+          - "**sabļaujot**"
+          - "**sabļaujot**"
+      - id: indeclinable -am
+        values:
+          - "**sabļaujam**"
+          - "**sabļaujam**"
+          - "**sabļaujam**"
+          - "**sabļaujam**"
+      - id: past active
+        values:
+          - "**sabļāvis**"
+          - "**sabļāvuši**"
+          - "**sabļāvusi**"
+          - "**sabļāvušas**"
+      - id: present passive
+        values:
+          - "**sabļaujams**"
+          - "**sabļaujami**"
+          - "**sabļaujama**"
+          - "**sabļaujamas**"
+      - id: past passive
+        values:
+          - sabļauts
+          - sabļauti
+          - sabļauta
+          - sabļautas

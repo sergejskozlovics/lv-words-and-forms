@@ -1,0 +1,244 @@
+entry: sakraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sakrauju**"
+          - "**sakrāvu**"
+          - sakraušu
+      - id: second person singular
+        values:
+          - "**sakrauj**"
+          - "**sakrāvi**"
+          - sakrausi
+      - id: third person singular
+        values:
+          - "**sakrauj**"
+          - "**sakrāva**"
+          - sakraus
+      - id: first person plural
+        values:
+          - "**sakraujam**"
+          - "**sakrāvām**"
+          - sakrausim
+      - id: second person plural
+        values:
+          - "**sakraujat**"
+          - "**sakrāvāt**"
+          - "sakrausiet, sakrausit"
+      - id: third person plural
+        values:
+          - "**sakrauj**"
+          - "**sakrāva**"
+          - sakraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sakrāvis**"
+          - "esmu **sakrāvusi**"
+          - "biju **sakrāvis**"
+          - "biju **sakrāvusi**"
+          - "būšu **sakrāvis**"
+          - "būšu **sakrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **sakrāvis**"
+          - "esi **sakrāvusi**"
+          - "biji **sakrāvis**"
+          - "biji **sakrāvusi**"
+          - "būsi **sakrāvis**"
+          - "būsi **sakrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **sakrāvis**"
+          - "ir **sakrāvusi**"
+          - "bija **sakrāvis**"
+          - "bija **sakrāvusi**"
+          - "būs **sakrāvis**"
+          - "būs **sakrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **sakrāvuši**"
+          - "esam **sakrāvušas**"
+          - "bijām **sakrāvuši**"
+          - "bijām **sakrāvušas**"
+          - "būsim **sakrāvuši**"
+          - "būsim **sakrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **sakrāvuši**"
+          - "esat **sakrāvušas**"
+          - "bijāt **sakrāvuši**"
+          - "bijāt **sakrāvušas**"
+          - "būsiet **sakrāvuši**, būsit **sakrāvuši**"
+          - "būsiet **sakrāvušas**, būsit **sakrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **sakrāvuši**"
+          - "ir **sakrāvušas**"
+          - "bija **sakrāvuši**"
+          - "bija **sakrāvušas**"
+          - "būs **sakrāvuši**"
+          - "būs **sakrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sakrauj**"
+      - id: first person plural
+        values:
+          - sakrausim
+      - id: second person plural
+        values:
+          - "**sakraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sakrauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sakraujot**"
+          - sakraušot
+      - id: second person, singular and plural
+        values:
+          - "**sakraujot**"
+          - sakraušot
+      - id: third person, singular and plural
+        values:
+          - "**sakraujot**"
+          - sakraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sakrāvis**"
+          - "esot **sakrāvuši**"
+          - "esot **sakrāvusi**"
+          - "esot **sakrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **sakrāvis**"
+          - "būšot **sakrāvuši**"
+          - "būšot **sakrāvusi**"
+          - "būšot **sakrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sakrautu
+          - sakrautu
+          - sakrautu
+          - sakrautu
+      - id: past
+        values:
+          - "būtu **sakrāvis**"
+          - "būtu **sakrāvuši**"
+          - "būtu **sakrāvusi**"
+          - "būtu **sakrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsakrauj**"
+      - id: past
+        values:
+          - "bija **jāsakrauj**"
+      - id: future
+        values:
+          - "būs **jāsakrauj**"
+      - id: reported
+        values:
+          - "esot **jāsakrauj**"
+      - id: conditional
+        values:
+          - "būtu **jāsakrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sakraujošs**"
+          - "**sakraujoši**"
+          - "**sakraujoša**"
+          - "**sakraujošas**"
+      - id: partly declinable
+        values:
+          - sakraudams
+          - sakraudami
+          - sakraudama
+          - sakraudamas
+      - id: indeclinable -ot
+        values:
+          - "**sakraujot**"
+          - "**sakraujot**"
+          - "**sakraujot**"
+          - "**sakraujot**"
+      - id: indeclinable -am
+        values:
+          - "**sakraujam**"
+          - "**sakraujam**"
+          - "**sakraujam**"
+          - "**sakraujam**"
+      - id: past active
+        values:
+          - "**sakrāvis**"
+          - "**sakrāvuši**"
+          - "**sakrāvusi**"
+          - "**sakrāvušas**"
+      - id: present passive
+        values:
+          - "**sakraujams**"
+          - "**sakraujami**"
+          - "**sakraujama**"
+          - "**sakraujamas**"
+      - id: past passive
+        values:
+          - sakrauts
+          - sakrauti
+          - sakrauta
+          - sakrautas

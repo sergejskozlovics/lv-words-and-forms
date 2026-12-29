@@ -1,0 +1,244 @@
+entry: pavest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pavedu**"
+          - "**pavedu**"
+          - "**pavedīšu**"
+      - id: second person singular
+        values:
+          - "**paved**"
+          - "**pavedi**"
+          - "**pavedīsi**"
+      - id: third person singular
+        values:
+          - "**paved**"
+          - "**paveda**"
+          - "**pavedīs**"
+      - id: first person plural
+        values:
+          - "**pavedam**"
+          - "**pavedām**"
+          - "**pavedīsim**"
+      - id: second person plural
+        values:
+          - "**pavedat**"
+          - "**pavedāt**"
+          - "**pavedīsiet**, **pavedīsit**"
+      - id: third person plural
+        values:
+          - "**paved**"
+          - "**paveda**"
+          - "**pavedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pavedis**"
+          - "esmu **pavedusi**"
+          - "biju **pavedis**"
+          - "biju **pavedusi**"
+          - "būšu **pavedis**"
+          - "būšu **pavedusi**"
+      - id: second person singular
+        values:
+          - "esi **pavedis**"
+          - "esi **pavedusi**"
+          - "biji **pavedis**"
+          - "biji **pavedusi**"
+          - "būsi **pavedis**"
+          - "būsi **pavedusi**"
+      - id: third person singular
+        values:
+          - "ir **pavedis**"
+          - "ir **pavedusi**"
+          - "bija **pavedis**"
+          - "bija **pavedusi**"
+          - "būs **pavedis**"
+          - "būs **pavedusi**"
+      - id: first person plural
+        values:
+          - "esam **paveduši**"
+          - "esam **pavedušas**"
+          - "bijām **paveduši**"
+          - "bijām **pavedušas**"
+          - "būsim **paveduši**"
+          - "būsim **pavedušas**"
+      - id: second person plural
+        values:
+          - "esat **paveduši**"
+          - "esat **pavedušas**"
+          - "bijāt **paveduši**"
+          - "bijāt **pavedušas**"
+          - "būsiet **paveduši**, būsit **paveduši**"
+          - "būsiet **pavedušas**, būsit **pavedušas**"
+      - id: third person plural
+        values:
+          - "ir **paveduši**"
+          - "ir **pavedušas**"
+          - "bija **paveduši**"
+          - "bija **pavedušas**"
+          - "būs **paveduši**"
+          - "būs **pavedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paved**"
+      - id: first person plural
+        values:
+          - "**pavedīsim**"
+      - id: second person plural
+        values:
+          - "**pavediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paved**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pavedot**"
+          - "**pavedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pavedot**"
+          - "**pavedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pavedot**"
+          - "**pavedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pavedis**"
+          - "esot **paveduši**"
+          - "esot **pavedusi**"
+          - "esot **pavedušas**"
+      - id: perfect future
+        values:
+          - "būšot **pavedis**"
+          - "būšot **paveduši**"
+          - "būšot **pavedusi**"
+          - "būšot **pavedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pavestu
+          - pavestu
+          - pavestu
+          - pavestu
+      - id: past
+        values:
+          - "būtu **pavedis**"
+          - "būtu **paveduši**"
+          - "būtu **pavedusi**"
+          - "būtu **pavedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaved**"
+      - id: past
+        values:
+          - "bija **jāpaved**"
+      - id: future
+        values:
+          - "būs **jāpaved**"
+      - id: reported
+        values:
+          - "esot **jāpaved**"
+      - id: conditional
+        values:
+          - "būtu **jāpaved**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pavedošs**"
+          - "**pavedoši**"
+          - "**pavedoša**"
+          - "**pavedošas**"
+      - id: partly declinable
+        values:
+          - "**pavezdams**"
+          - "**pavezdami**"
+          - "**pavezdama**"
+          - "**pavezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pavedot**"
+          - "**pavedot**"
+          - "**pavedot**"
+          - "**pavedot**"
+      - id: indeclinable -am
+        values:
+          - "**pavedam**"
+          - "**pavedam**"
+          - "**pavedam**"
+          - "**pavedam**"
+      - id: past active
+        values:
+          - "**pavedis**"
+          - "**paveduši**"
+          - "**pavedusi**"
+          - "**pavedušas**"
+      - id: present passive
+        values:
+          - "**pavedams**"
+          - "**pavedami**"
+          - "**pavedama**"
+          - "**pavedamas**"
+      - id: past passive
+        values:
+          - pavests
+          - pavesti
+          - pavesta
+          - pavestas

@@ -1,0 +1,244 @@
+entry: ciesties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ciešos**"
+          - "**cietos**"
+          - "**cietīšos**"
+      - id: second person singular
+        values:
+          - "**cieties**"
+          - "**cieties**"
+          - "**cietīsies**"
+      - id: third person singular
+        values:
+          - "**ciešas**"
+          - "**cietās**"
+          - "**cietīsies**"
+      - id: first person plural
+        values:
+          - "**ciešamies**"
+          - "**cietāmies**"
+          - "**cietīsimies**"
+      - id: second person plural
+        values:
+          - "**ciešaties**"
+          - "**cietāties**"
+          - "**cietīsieties**, **cietīsities**"
+      - id: third person plural
+        values:
+          - "**ciešas**"
+          - "**cietās**"
+          - "**cietīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **cieties**"
+          - "esmu **cietusies**"
+          - "biju **cieties**"
+          - "biju **cietusies**"
+          - "būšu **cieties**"
+          - "būšu **cietusies**"
+      - id: second person singular
+        values:
+          - "esi **cieties**"
+          - "esi **cietusies**"
+          - "biji **cieties**"
+          - "biji **cietusies**"
+          - "būsi **cieties**"
+          - "būsi **cietusies**"
+      - id: third person singular
+        values:
+          - "ir **cieties**"
+          - "ir **cietusies**"
+          - "bija **cieties**"
+          - "bija **cietusies**"
+          - "būs **cieties**"
+          - "būs **cietusies**"
+      - id: first person plural
+        values:
+          - "esam **cietušies**"
+          - "esam **cietušās**"
+          - "bijām **cietušies**"
+          - "bijām **cietušās**"
+          - "būsim **cietušies**"
+          - "būsim **cietušās**"
+      - id: second person plural
+        values:
+          - "esat **cietušies**"
+          - "esat **cietušās**"
+          - "bijāt **cietušies**"
+          - "bijāt **cietušās**"
+          - "būsiet **cietušies**, būsit **cietušies**"
+          - "būsiet **cietušās**, būsit **cietušās**"
+      - id: third person plural
+        values:
+          - "ir **cietušies**"
+          - "ir **cietušās**"
+          - "bija **cietušies**"
+          - "bija **cietušās**"
+          - "būs **cietušies**"
+          - "būs **cietušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**cieties**"
+      - id: first person plural
+        values:
+          - "**cietīsimies**, **ciešamies**"
+      - id: second person plural
+        values:
+          - "**cietieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ciešas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ciešoties**"
+          - "**cietīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**ciešoties**"
+          - "**cietīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**ciešoties**"
+          - "**cietīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **cieties**"
+          - "esot **cietušies**"
+          - "esot **cietusies**"
+          - "esot **cietušās**"
+      - id: perfect future
+        values:
+          - "būšot **cieties**"
+          - "būšot **cietušies**"
+          - "būšot **cietusies**"
+          - "būšot **cietušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ciestos
+          - ciestos
+          - ciestos
+          - ciestos
+      - id: past
+        values:
+          - "būtu **cieties**"
+          - "būtu **cietušies**"
+          - "būtu **cietusies**"
+          - "būtu **cietušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāciešas**"
+      - id: past
+        values:
+          - "bija **jāciešas**"
+      - id: future
+        values:
+          - "būs **jāciešas**"
+      - id: reported
+        values:
+          - "esot **jāciešas**"
+      - id: conditional
+        values:
+          - "būtu **jāciešas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ciešošies**"
+          - "**ciešošies**"
+          - "**ciešošās**"
+          - "**ciešošās**"
+      - id: partly declinable
+        values:
+          - "**ciezdamies**"
+          - "**ciezdamies**"
+          - "**ciezdamās**"
+          - "**ciezdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**ciešoties**"
+          - "**ciešoties**"
+          - "**ciešoties**"
+          - "**ciešoties**"
+      - id: indeclinable -am
+        values:
+          - "**ciešamies**"
+          - "**ciešamies**"
+          - "**ciešamies**"
+          - "**ciešamies**"
+      - id: past active
+        values:
+          - "**cieties**"
+          - "**cietušies**"
+          - "**cietusies**"
+          - "**cietušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

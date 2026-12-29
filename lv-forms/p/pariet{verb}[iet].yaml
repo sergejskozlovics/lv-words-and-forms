@@ -1,0 +1,245 @@
+entry: pariet
+part-of-speech: verb
+conjugation: irregular
+variant: iet
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pareju**"
+          - "**pargāju**"
+          - "**pariešu**"
+      - id: second person singular
+        values:
+          - "**parej**"
+          - "**pargāji**"
+          - "**pariesi**"
+      - id: third person singular
+        values:
+          - "**pariet**"
+          - "**pargāja**"
+          - "**paries**"
+      - id: first person plural
+        values:
+          - "**parejam**"
+          - "**pargājām**"
+          - "**pariesim**"
+      - id: second person plural
+        values:
+          - "**parejat**"
+          - "**pargājāt**"
+          - "**pariesiet**, **pariesit**"
+      - id: third person plural
+        values:
+          - "**pariet**"
+          - "**pargāja**"
+          - "**paries**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pargājis**"
+          - "esmu **pargājusi**"
+          - "biju **pargājis**"
+          - "biju **pargājusi**"
+          - "būšu **pargājis**"
+          - "būšu **pargājusi**"
+      - id: second person singular
+        values:
+          - "esi **pargājis**"
+          - "esi **pargājusi**"
+          - "biji **pargājis**"
+          - "biji **pargājusi**"
+          - "būsi **pargājis**"
+          - "būsi **pargājusi**"
+      - id: third person singular
+        values:
+          - "ir **pargājis**"
+          - "ir **pargājusi**"
+          - "bija **pargājis**"
+          - "bija **pargājusi**"
+          - "būs **pargājis**"
+          - "būs **pargājusi**"
+      - id: first person plural
+        values:
+          - "esam **pargājuši**"
+          - "esam **pargājušas**"
+          - "bijām **pargājuši**"
+          - "bijām **pargājušas**"
+          - "būsim **pargājuši**"
+          - "būsim **pargājušas**"
+      - id: second person plural
+        values:
+          - "esat **pargājuši**"
+          - "esat **pargājušas**"
+          - "bijāt **pargājuši**"
+          - "bijāt **pargājušas**"
+          - "būsiet **pargājuši**, būsit **pargājuši**"
+          - "būsiet **pargājušas**, būsit **pargājušas**"
+      - id: third person plural
+        values:
+          - "ir **pargājuši**"
+          - "ir **pargājušas**"
+          - "bija **pargājuši**"
+          - "bija **pargājušas**"
+          - "būs **pargājuši**"
+          - "būs **pargājušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**parej**"
+      - id: first person plural
+        values:
+          - "**pariesim**, **parejam**"
+      - id: second person plural
+        values:
+          - "**parejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pariet**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**parejot**"
+          - "**pariešot**"
+      - id: second person, singular and plural
+        values:
+          - "**parejot**"
+          - "**pariešot**"
+      - id: third person, singular and plural
+        values:
+          - "**parejot**"
+          - "**pariešot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pargājis**"
+          - "esot **pargājuši**"
+          - "esot **pargājusi**"
+          - "esot **pargājušas**"
+      - id: perfect future
+        values:
+          - "būšot **pargājis**"
+          - "būšot **pargājuši**"
+          - "būšot **pargājusi**"
+          - "būšot **pargājušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - "**parietu**"
+          - "**parietu**"
+          - "**parietu**"
+          - "**parietu**"
+      - id: past
+        values:
+          - "būtu **pargājis**"
+          - "būtu **pargājuši**"
+          - "būtu **pargājusi**"
+          - "būtu **pargājušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpariet**"
+      - id: past
+        values:
+          - "bija **jāpariet**"
+      - id: future
+        values:
+          - "būs **jāpariet**"
+      - id: reported
+        values:
+          - "esot **jāpariet**"
+      - id: conditional
+        values:
+          - "būtu **jāpariet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**parejošs**"
+          - "**parejoši**"
+          - "**parejoša**"
+          - "**parejošas**"
+      - id: partly declinable
+        values:
+          - "**pariedams**"
+          - "**pariedami**"
+          - "**pariedama**"
+          - "**pariedamas**"
+      - id: indeclinable -ot
+        values:
+          - "**parejot**"
+          - "**parejot**"
+          - "**parejot**"
+          - "**parejot**"
+      - id: indeclinable -am
+        values:
+          - "**parejam**"
+          - "**parejam**"
+          - "**parejam**"
+          - "**parejam**"
+      - id: past active
+        values:
+          - "**pargājis**"
+          - "**pargājuši**"
+          - "**pargājusi**"
+          - "**pargājušas**"
+      - id: present passive
+        values:
+          - "**parejams**"
+          - "**parejami**"
+          - "**parejama**"
+          - "**parejamas**"
+      - id: past passive
+        values:
+          - "**pariets**"
+          - "**parieti**"
+          - "**parieta**"
+          - "**parietas**"

@@ -1,0 +1,244 @@
+entry: izlemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izlemju
+          - "**izlēmu**"
+          - izlemšu
+      - id: second person singular
+        values:
+          - izlem
+          - "**izlēmi**"
+          - izlemsi
+      - id: third person singular
+        values:
+          - izlemj
+          - "**izlēma**"
+          - izlems
+      - id: first person plural
+        values:
+          - izlemjam
+          - "**izlēmām**"
+          - izlemsim
+      - id: second person plural
+        values:
+          - izlemjat
+          - "**izlēmāt**"
+          - "izlemsiet, izlemsit"
+      - id: third person plural
+        values:
+          - izlemj
+          - "**izlēma**"
+          - izlems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izlēmis**"
+          - "esmu **izlēmusi**"
+          - "biju **izlēmis**"
+          - "biju **izlēmusi**"
+          - "būšu **izlēmis**"
+          - "būšu **izlēmusi**"
+      - id: second person singular
+        values:
+          - "esi **izlēmis**"
+          - "esi **izlēmusi**"
+          - "biji **izlēmis**"
+          - "biji **izlēmusi**"
+          - "būsi **izlēmis**"
+          - "būsi **izlēmusi**"
+      - id: third person singular
+        values:
+          - "ir **izlēmis**"
+          - "ir **izlēmusi**"
+          - "bija **izlēmis**"
+          - "bija **izlēmusi**"
+          - "būs **izlēmis**"
+          - "būs **izlēmusi**"
+      - id: first person plural
+        values:
+          - "esam **izlēmuši**"
+          - "esam **izlēmušas**"
+          - "bijām **izlēmuši**"
+          - "bijām **izlēmušas**"
+          - "būsim **izlēmuši**"
+          - "būsim **izlēmušas**"
+      - id: second person plural
+        values:
+          - "esat **izlēmuši**"
+          - "esat **izlēmušas**"
+          - "bijāt **izlēmuši**"
+          - "bijāt **izlēmušas**"
+          - "būsiet **izlēmuši**, būsit **izlēmuši**"
+          - "būsiet **izlēmušas**, būsit **izlēmušas**"
+      - id: third person plural
+        values:
+          - "ir **izlēmuši**"
+          - "ir **izlēmušas**"
+          - "bija **izlēmuši**"
+          - "bija **izlēmušas**"
+          - "būs **izlēmuši**"
+          - "būs **izlēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izlem
+      - id: first person plural
+        values:
+          - izlemsim
+      - id: second person plural
+        values:
+          - izlemiet
+      - id: third person, singular and plural
+        values:
+          - lai izlemj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izlemjot
+          - izlemšot
+      - id: second person, singular and plural
+        values:
+          - izlemjot
+          - izlemšot
+      - id: third person, singular and plural
+        values:
+          - izlemjot
+          - izlemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izlēmis**"
+          - "esot **izlēmuši**"
+          - "esot **izlēmusi**"
+          - "esot **izlēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **izlēmis**"
+          - "būšot **izlēmuši**"
+          - "būšot **izlēmusi**"
+          - "būšot **izlēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izlemtu
+          - izlemtu
+          - izlemtu
+          - izlemtu
+      - id: past
+        values:
+          - "būtu **izlēmis**"
+          - "būtu **izlēmuši**"
+          - "būtu **izlēmusi**"
+          - "būtu **izlēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizlemj
+      - id: past
+        values:
+          - bija jāizlemj
+      - id: future
+        values:
+          - būs jāizlemj
+      - id: reported
+        values:
+          - esot jāizlemj
+      - id: conditional
+        values:
+          - būtu jāizlemj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izlemjošs
+          - izlemjoši
+          - izlemjoša
+          - izlemjošas
+      - id: partly declinable
+        values:
+          - izlemdams
+          - izlemdami
+          - izlemdama
+          - izlemdamas
+      - id: indeclinable -ot
+        values:
+          - izlemjot
+          - izlemjot
+          - izlemjot
+          - izlemjot
+      - id: indeclinable -am
+        values:
+          - izlemjam
+          - izlemjam
+          - izlemjam
+          - izlemjam
+      - id: past active
+        values:
+          - "**izlēmis**"
+          - "**izlēmuši**"
+          - "**izlēmusi**"
+          - "**izlēmušas**"
+      - id: present passive
+        values:
+          - izlemjams
+          - izlemjami
+          - izlemjama
+          - izlemjamas
+      - id: past passive
+        values:
+          - izlemts
+          - izlemti
+          - izlemta
+          - izlemtas

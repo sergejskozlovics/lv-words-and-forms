@@ -1,0 +1,244 @@
+entry: dzist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**dziestu**"
+          - dzisu
+          - dzisīšu
+      - id: second person singular
+        values:
+          - "**dziesti**"
+          - dzisi
+          - dzisīsi
+      - id: third person singular
+        values:
+          - "**dziest**"
+          - dzisa
+          - dzisīs
+      - id: first person plural
+        values:
+          - "**dziestam**"
+          - dzisām
+          - dzisīsim
+      - id: second person plural
+        values:
+          - "**dziestat**"
+          - dzisāt
+          - "dzisīsiet, dzisīsit"
+      - id: third person plural
+        values:
+          - "**dziest**"
+          - dzisa
+          - dzisīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu dzisis
+          - esmu dzisusi
+          - biju dzisis
+          - biju dzisusi
+          - būšu dzisis
+          - būšu dzisusi
+      - id: second person singular
+        values:
+          - esi dzisis
+          - esi dzisusi
+          - biji dzisis
+          - biji dzisusi
+          - būsi dzisis
+          - būsi dzisusi
+      - id: third person singular
+        values:
+          - ir dzisis
+          - ir dzisusi
+          - bija dzisis
+          - bija dzisusi
+          - būs dzisis
+          - būs dzisusi
+      - id: first person plural
+        values:
+          - esam dzisuši
+          - esam dzisušas
+          - bijām dzisuši
+          - bijām dzisušas
+          - būsim dzisuši
+          - būsim dzisušas
+      - id: second person plural
+        values:
+          - esat dzisuši
+          - esat dzisušas
+          - bijāt dzisuši
+          - bijāt dzisušas
+          - "būsiet dzisuši, būsit dzisuši"
+          - "būsiet dzisušas, būsit dzisušas"
+      - id: third person plural
+        values:
+          - ir dzisuši
+          - ir dzisušas
+          - bija dzisuši
+          - bija dzisušas
+          - būs dzisuši
+          - būs dzisušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**dziesti**"
+      - id: first person plural
+        values:
+          - dzisīsim
+      - id: second person plural
+        values:
+          - "**dziestiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **dziest**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**dziestot**"
+          - dzisīšot
+      - id: second person, singular and plural
+        values:
+          - "**dziestot**"
+          - dzisīšot
+      - id: third person, singular and plural
+        values:
+          - "**dziestot**"
+          - dzisīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot dzisis
+          - esot dzisuši
+          - esot dzisusi
+          - esot dzisušas
+      - id: perfect future
+        values:
+          - būšot dzisis
+          - būšot dzisuši
+          - būšot dzisusi
+          - būšot dzisušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dzistu
+          - dzistu
+          - dzistu
+          - dzistu
+      - id: past
+        values:
+          - būtu dzisis
+          - būtu dzisuši
+          - būtu dzisusi
+          - būtu dzisušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jādziest**"
+      - id: past
+        values:
+          - "bija **jādziest**"
+      - id: future
+        values:
+          - "būs **jādziest**"
+      - id: reported
+        values:
+          - "esot **jādziest**"
+      - id: conditional
+        values:
+          - "būtu **jādziest**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**dziestošs**"
+          - "**dziestoši**"
+          - "**dziestoša**"
+          - "**dziestošas**"
+      - id: partly declinable
+        values:
+          - dzisdams
+          - dzisdami
+          - dzisdama
+          - dzisdamas
+      - id: indeclinable -ot
+        values:
+          - "**dziestot**"
+          - "**dziestot**"
+          - "**dziestot**"
+          - "**dziestot**"
+      - id: indeclinable -am
+        values:
+          - "**dziestam**"
+          - "**dziestam**"
+          - "**dziestam**"
+          - "**dziestam**"
+      - id: past active
+        values:
+          - dzisis
+          - dzisuši
+          - dzisusi
+          - dzisušas
+      - id: present passive
+        values:
+          - "**dziestams**"
+          - "**dziestami**"
+          - "**dziestama**"
+          - "**dziestamas**"
+      - id: past passive
+        values:
+          - dzists
+          - dzisti
+          - dzista
+          - dzistas

@@ -1,0 +1,75 @@
+entry: rasa
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - rasa
+          - rasas
+      - id: genitive
+        values:
+          - rasas
+          - rasu
+      - id: dative
+        values:
+          - rasai
+          - rasām
+      - id: accusative
+        values:
+          - rasu
+          - rasas
+      - id: instrumental
+        values:
+          - ar rasu
+          - ar rasām
+      - id: locative
+        values:
+          - rasā
+          - rasās
+      - id: vocative
+        values:
+          - rasa
+          - rasas
+  - type: diminutive forms
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - rasiņa
+          - rasiņas
+      - id: genitive
+        values:
+          - rasiņas
+          - rasiņu
+      - id: dative
+        values:
+          - rasiņai
+          - rasiņām
+      - id: accusative
+        values:
+          - rasiņu
+          - rasiņas
+      - id: instrumental
+        values:
+          - ar rasiņu
+          - ar rasiņām
+      - id: locative
+        values:
+          - rasiņā
+          - rasiņās
+      - id: vocative
+        values:
+          - rasiņ
+          - rasiņas

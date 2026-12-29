@@ -1,0 +1,244 @@
+entry: sviest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sviežu**"
+          - "**sviedu**"
+          - "**sviedīšu**"
+      - id: second person singular
+        values:
+          - "**svied**"
+          - "**sviedi**"
+          - "**sviedīsi**"
+      - id: third person singular
+        values:
+          - "**sviež**"
+          - "**svieda**"
+          - "**sviedīs**"
+      - id: first person plural
+        values:
+          - "**sviežam**"
+          - "**sviedām**"
+          - "**sviedīsim**"
+      - id: second person plural
+        values:
+          - "**sviežat**"
+          - "**sviedāt**"
+          - "**sviedīsiet**, **sviedīsit**"
+      - id: third person plural
+        values:
+          - "**sviež**"
+          - "**svieda**"
+          - "**sviedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sviedis**"
+          - "esmu **sviedusi**"
+          - "biju **sviedis**"
+          - "biju **sviedusi**"
+          - "būšu **sviedis**"
+          - "būšu **sviedusi**"
+      - id: second person singular
+        values:
+          - "esi **sviedis**"
+          - "esi **sviedusi**"
+          - "biji **sviedis**"
+          - "biji **sviedusi**"
+          - "būsi **sviedis**"
+          - "būsi **sviedusi**"
+      - id: third person singular
+        values:
+          - "ir **sviedis**"
+          - "ir **sviedusi**"
+          - "bija **sviedis**"
+          - "bija **sviedusi**"
+          - "būs **sviedis**"
+          - "būs **sviedusi**"
+      - id: first person plural
+        values:
+          - "esam **svieduši**"
+          - "esam **sviedušas**"
+          - "bijām **svieduši**"
+          - "bijām **sviedušas**"
+          - "būsim **svieduši**"
+          - "būsim **sviedušas**"
+      - id: second person plural
+        values:
+          - "esat **svieduši**"
+          - "esat **sviedušas**"
+          - "bijāt **svieduši**"
+          - "bijāt **sviedušas**"
+          - "būsiet **svieduši**, būsit **svieduši**"
+          - "būsiet **sviedušas**, būsit **sviedušas**"
+      - id: third person plural
+        values:
+          - "ir **svieduši**"
+          - "ir **sviedušas**"
+          - "bija **svieduši**"
+          - "bija **sviedušas**"
+          - "būs **svieduši**"
+          - "būs **sviedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**svied**"
+      - id: first person plural
+        values:
+          - "**sviedīsim**, **sviežam**"
+      - id: second person plural
+        values:
+          - "**sviediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sviež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sviežot**"
+          - "**sviedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sviežot**"
+          - "**sviedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sviežot**"
+          - "**sviedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sviedis**"
+          - "esot **svieduši**"
+          - "esot **sviedusi**"
+          - "esot **sviedušas**"
+      - id: perfect future
+        values:
+          - "būšot **sviedis**"
+          - "būšot **svieduši**"
+          - "būšot **sviedusi**"
+          - "būšot **sviedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sviestu
+          - sviestu
+          - sviestu
+          - sviestu
+      - id: past
+        values:
+          - "būtu **sviedis**"
+          - "būtu **svieduši**"
+          - "būtu **sviedusi**"
+          - "būtu **sviedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsviež**"
+      - id: past
+        values:
+          - "bija **jāsviež**"
+      - id: future
+        values:
+          - "būs **jāsviež**"
+      - id: reported
+        values:
+          - "esot **jāsviež**"
+      - id: conditional
+        values:
+          - "būtu **jāsviež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sviežošs**"
+          - "**sviežoši**"
+          - "**sviežoša**"
+          - "**sviežošas**"
+      - id: partly declinable
+        values:
+          - "**sviezdams**"
+          - "**sviezdami**"
+          - "**sviezdama**"
+          - "**sviezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sviežot**"
+          - "**sviežot**"
+          - "**sviežot**"
+          - "**sviežot**"
+      - id: indeclinable -am
+        values:
+          - "**sviežam**"
+          - "**sviežam**"
+          - "**sviežam**"
+          - "**sviežam**"
+      - id: past active
+        values:
+          - "**sviedis**"
+          - "**svieduši**"
+          - "**sviedusi**"
+          - "**sviedušas**"
+      - id: present passive
+        values:
+          - "**sviežams**"
+          - "**sviežami**"
+          - "**sviežama**"
+          - "**sviežamas**"
+      - id: past passive
+        values:
+          - sviests
+          - sviesti
+          - sviesta
+          - sviestas

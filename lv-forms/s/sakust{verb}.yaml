@@ -1,0 +1,244 @@
+entry: sakust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sakūstu**"
+          - sakusu
+          - sakusīšu
+      - id: second person singular
+        values:
+          - "**sakūsti**"
+          - sakusi
+          - sakusīsi
+      - id: third person singular
+        values:
+          - "**sakūst**"
+          - sakusa
+          - sakusīs
+      - id: first person plural
+        values:
+          - "**sakūstam**"
+          - sakusām
+          - sakusīsim
+      - id: second person plural
+        values:
+          - "**sakūstat**"
+          - sakusāt
+          - "sakusīsiet, sakusīsit"
+      - id: third person plural
+        values:
+          - "**sakūst**"
+          - sakusa
+          - sakusīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sakusis
+          - esmu sakususi
+          - biju sakusis
+          - biju sakususi
+          - būšu sakusis
+          - būšu sakususi
+      - id: second person singular
+        values:
+          - esi sakusis
+          - esi sakususi
+          - biji sakusis
+          - biji sakususi
+          - būsi sakusis
+          - būsi sakususi
+      - id: third person singular
+        values:
+          - ir sakusis
+          - ir sakususi
+          - bija sakusis
+          - bija sakususi
+          - būs sakusis
+          - būs sakususi
+      - id: first person plural
+        values:
+          - esam sakusuši
+          - esam sakusušas
+          - bijām sakusuši
+          - bijām sakusušas
+          - būsim sakusuši
+          - būsim sakusušas
+      - id: second person plural
+        values:
+          - esat sakusuši
+          - esat sakusušas
+          - bijāt sakusuši
+          - bijāt sakusušas
+          - "būsiet sakusuši, būsit sakusuši"
+          - "būsiet sakusušas, būsit sakusušas"
+      - id: third person plural
+        values:
+          - ir sakusuši
+          - ir sakusušas
+          - bija sakusuši
+          - bija sakusušas
+          - būs sakusuši
+          - būs sakusušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sakūsti**"
+      - id: first person plural
+        values:
+          - sakusīsim
+      - id: second person plural
+        values:
+          - "**sakūstiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sakūst**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sakūstot**"
+          - sakusīšot
+      - id: second person, singular and plural
+        values:
+          - "**sakūstot**"
+          - sakusīšot
+      - id: third person, singular and plural
+        values:
+          - "**sakūstot**"
+          - sakusīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sakusis
+          - esot sakusuši
+          - esot sakususi
+          - esot sakusušas
+      - id: perfect future
+        values:
+          - būšot sakusis
+          - būšot sakusuši
+          - būšot sakususi
+          - būšot sakusušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sakustu
+          - sakustu
+          - sakustu
+          - sakustu
+      - id: past
+        values:
+          - būtu sakusis
+          - būtu sakusuši
+          - būtu sakususi
+          - būtu sakusušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsakūst**"
+      - id: past
+        values:
+          - "bija **jāsakūst**"
+      - id: future
+        values:
+          - "būs **jāsakūst**"
+      - id: reported
+        values:
+          - "esot **jāsakūst**"
+      - id: conditional
+        values:
+          - "būtu **jāsakūst**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sakūstošs**"
+          - "**sakūstoši**"
+          - "**sakūstoša**"
+          - "**sakūstošas**"
+      - id: partly declinable
+        values:
+          - sakusdams
+          - sakusdami
+          - sakusdama
+          - sakusdamas
+      - id: indeclinable -ot
+        values:
+          - "**sakūstot**"
+          - "**sakūstot**"
+          - "**sakūstot**"
+          - "**sakūstot**"
+      - id: indeclinable -am
+        values:
+          - "**sakūstam**"
+          - "**sakūstam**"
+          - "**sakūstam**"
+          - "**sakūstam**"
+      - id: past active
+        values:
+          - sakusis
+          - sakusuši
+          - sakususi
+          - sakusušas
+      - id: present passive
+        values:
+          - "**sakūstams**"
+          - "**sakūstami**"
+          - "**sakūstama**"
+          - "**sakūstamas**"
+      - id: past passive
+        values:
+          - sakusts
+          - sakusti
+          - sakusta
+          - sakustas

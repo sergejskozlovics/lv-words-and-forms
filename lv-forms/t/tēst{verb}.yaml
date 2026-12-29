@@ -1,0 +1,244 @@
+entry: tēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**tēšu**"
+          - tēsu
+          - tēsīšu
+      - id: second person singular
+        values:
+          - tēs
+          - tēsi
+          - tēsīsi
+      - id: third person singular
+        values:
+          - "**tēš**"
+          - tēsa
+          - tēsīs
+      - id: first person plural
+        values:
+          - "**tēšam**"
+          - tēsām
+          - tēsīsim
+      - id: second person plural
+        values:
+          - "**tēšat**"
+          - tēsāt
+          - "tēsīsiet, tēsīsit"
+      - id: third person plural
+        values:
+          - "**tēš**"
+          - tēsa
+          - tēsīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu tēsis
+          - esmu tēsusi
+          - biju tēsis
+          - biju tēsusi
+          - būšu tēsis
+          - būšu tēsusi
+      - id: second person singular
+        values:
+          - esi tēsis
+          - esi tēsusi
+          - biji tēsis
+          - biji tēsusi
+          - būsi tēsis
+          - būsi tēsusi
+      - id: third person singular
+        values:
+          - ir tēsis
+          - ir tēsusi
+          - bija tēsis
+          - bija tēsusi
+          - būs tēsis
+          - būs tēsusi
+      - id: first person plural
+        values:
+          - esam tēsuši
+          - esam tēsušas
+          - bijām tēsuši
+          - bijām tēsušas
+          - būsim tēsuši
+          - būsim tēsušas
+      - id: second person plural
+        values:
+          - esat tēsuši
+          - esat tēsušas
+          - bijāt tēsuši
+          - bijāt tēsušas
+          - "būsiet tēsuši, būsit tēsuši"
+          - "būsiet tēsušas, būsit tēsušas"
+      - id: third person plural
+        values:
+          - ir tēsuši
+          - ir tēsušas
+          - bija tēsuši
+          - bija tēsušas
+          - būs tēsuši
+          - būs tēsušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - tēs
+      - id: first person plural
+        values:
+          - tēsīsim
+      - id: second person plural
+        values:
+          - tēsiet
+      - id: third person, singular and plural
+        values:
+          - "lai **tēš**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**tēšot**"
+          - tēsīšot
+      - id: second person, singular and plural
+        values:
+          - "**tēšot**"
+          - tēsīšot
+      - id: third person, singular and plural
+        values:
+          - "**tēšot**"
+          - tēsīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot tēsis
+          - esot tēsuši
+          - esot tēsusi
+          - esot tēsušas
+      - id: perfect future
+        values:
+          - būšot tēsis
+          - būšot tēsuši
+          - būšot tēsusi
+          - būšot tēsušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tēstu
+          - tēstu
+          - tēstu
+          - tēstu
+      - id: past
+        values:
+          - būtu tēsis
+          - būtu tēsuši
+          - būtu tēsusi
+          - būtu tēsušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jātēš**"
+      - id: past
+        values:
+          - "bija **jātēš**"
+      - id: future
+        values:
+          - "būs **jātēš**"
+      - id: reported
+        values:
+          - "esot **jātēš**"
+      - id: conditional
+        values:
+          - "būtu **jātēš**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**tēšošs**"
+          - "**tēšoši**"
+          - "**tēšoša**"
+          - "**tēšošas**"
+      - id: partly declinable
+        values:
+          - tēsdams
+          - tēsdami
+          - tēsdama
+          - tēsdamas
+      - id: indeclinable -ot
+        values:
+          - "**tēšot**"
+          - "**tēšot**"
+          - "**tēšot**"
+          - "**tēšot**"
+      - id: indeclinable -am
+        values:
+          - "**tēšam**"
+          - "**tēšam**"
+          - "**tēšam**"
+          - "**tēšam**"
+      - id: past active
+        values:
+          - tēsis
+          - tēsuši
+          - tēsusi
+          - tēsušas
+      - id: present passive
+        values:
+          - "**tēšams**"
+          - "**tēšami**"
+          - "**tēšama**"
+          - "**tēšamas**"
+      - id: past passive
+        values:
+          - tēsts
+          - tēsti
+          - tēsta
+          - tēstas

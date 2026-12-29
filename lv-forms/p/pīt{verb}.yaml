@@ -1,0 +1,244 @@
+entry: pīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pinu**"
+          - "**pinu**"
+          - pīšu
+      - id: second person singular
+        values:
+          - "**pin**"
+          - "**pini**"
+          - pīsi
+      - id: third person singular
+        values:
+          - "**pin**"
+          - "**pina**"
+          - pīs
+      - id: first person plural
+        values:
+          - "**pinam**"
+          - "**pinām**"
+          - pīsim
+      - id: second person plural
+        values:
+          - "**pinat**"
+          - "**pināt**"
+          - "pīsiet, pīsit"
+      - id: third person plural
+        values:
+          - "**pin**"
+          - "**pina**"
+          - pīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pinis**"
+          - "esmu **pinusi**"
+          - "biju **pinis**"
+          - "biju **pinusi**"
+          - "būšu **pinis**"
+          - "būšu **pinusi**"
+      - id: second person singular
+        values:
+          - "esi **pinis**"
+          - "esi **pinusi**"
+          - "biji **pinis**"
+          - "biji **pinusi**"
+          - "būsi **pinis**"
+          - "būsi **pinusi**"
+      - id: third person singular
+        values:
+          - "ir **pinis**"
+          - "ir **pinusi**"
+          - "bija **pinis**"
+          - "bija **pinusi**"
+          - "būs **pinis**"
+          - "būs **pinusi**"
+      - id: first person plural
+        values:
+          - "esam **pinuši**"
+          - "esam **pinušas**"
+          - "bijām **pinuši**"
+          - "bijām **pinušas**"
+          - "būsim **pinuši**"
+          - "būsim **pinušas**"
+      - id: second person plural
+        values:
+          - "esat **pinuši**"
+          - "esat **pinušas**"
+          - "bijāt **pinuši**"
+          - "bijāt **pinušas**"
+          - "būsiet **pinuši**, būsit **pinuši**"
+          - "būsiet **pinušas**, būsit **pinušas**"
+      - id: third person plural
+        values:
+          - "ir **pinuši**"
+          - "ir **pinušas**"
+          - "bija **pinuši**"
+          - "bija **pinušas**"
+          - "būs **pinuši**"
+          - "būs **pinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pin**"
+      - id: first person plural
+        values:
+          - pīsim
+      - id: second person plural
+        values:
+          - "**piniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pinot**"
+          - pīšot
+      - id: second person, singular and plural
+        values:
+          - "**pinot**"
+          - pīšot
+      - id: third person, singular and plural
+        values:
+          - "**pinot**"
+          - pīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pinis**"
+          - "esot **pinuši**"
+          - "esot **pinusi**"
+          - "esot **pinušas**"
+      - id: perfect future
+        values:
+          - "būšot **pinis**"
+          - "būšot **pinuši**"
+          - "būšot **pinusi**"
+          - "būšot **pinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pītu
+          - pītu
+          - pītu
+          - pītu
+      - id: past
+        values:
+          - "būtu **pinis**"
+          - "būtu **pinuši**"
+          - "būtu **pinusi**"
+          - "būtu **pinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpin**"
+      - id: past
+        values:
+          - "bija **jāpin**"
+      - id: future
+        values:
+          - "būs **jāpin**"
+      - id: reported
+        values:
+          - "esot **jāpin**"
+      - id: conditional
+        values:
+          - "būtu **jāpin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pinošs**"
+          - "**pinoši**"
+          - "**pinoša**"
+          - "**pinošas**"
+      - id: partly declinable
+        values:
+          - pīdams
+          - pīdami
+          - pīdama
+          - pīdamas
+      - id: indeclinable -ot
+        values:
+          - "**pinot**"
+          - "**pinot**"
+          - "**pinot**"
+          - "**pinot**"
+      - id: indeclinable -am
+        values:
+          - "**pinam**"
+          - "**pinam**"
+          - "**pinam**"
+          - "**pinam**"
+      - id: past active
+        values:
+          - "**pinis**"
+          - "**pinuši**"
+          - "**pinusi**"
+          - "**pinušas**"
+      - id: present passive
+        values:
+          - "**pinams**"
+          - "**pinami**"
+          - "**pinama**"
+          - "**pinamas**"
+      - id: past passive
+        values:
+          - pīts
+          - pīti
+          - pīta
+          - pītas

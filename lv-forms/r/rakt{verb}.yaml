@@ -1,0 +1,244 @@
+entry: rakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**roku**"
+          - raku
+          - rakšu
+      - id: second person singular
+        values:
+          - "**roc**"
+          - raki
+          - raksi
+      - id: third person singular
+        values:
+          - "**rok**"
+          - raka
+          - raks
+      - id: first person plural
+        values:
+          - "**rokam**"
+          - rakām
+          - raksim
+      - id: second person plural
+        values:
+          - "**rokat**"
+          - rakāt
+          - "raksiet, raksit"
+      - id: third person plural
+        values:
+          - "**rok**"
+          - raka
+          - raks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **racis**"
+          - esmu rakusi
+          - "biju **racis**"
+          - biju rakusi
+          - "būšu **racis**"
+          - būšu rakusi
+      - id: second person singular
+        values:
+          - "esi **racis**"
+          - esi rakusi
+          - "biji **racis**"
+          - biji rakusi
+          - "būsi **racis**"
+          - būsi rakusi
+      - id: third person singular
+        values:
+          - "ir **racis**"
+          - ir rakusi
+          - "bija **racis**"
+          - bija rakusi
+          - "būs **racis**"
+          - būs rakusi
+      - id: first person plural
+        values:
+          - esam rakuši
+          - esam rakušas
+          - bijām rakuši
+          - bijām rakušas
+          - būsim rakuši
+          - būsim rakušas
+      - id: second person plural
+        values:
+          - esat rakuši
+          - esat rakušas
+          - bijāt rakuši
+          - bijāt rakušas
+          - "būsiet rakuši, būsit rakuši"
+          - "būsiet rakušas, būsit rakušas"
+      - id: third person plural
+        values:
+          - ir rakuši
+          - ir rakušas
+          - bija rakuši
+          - bija rakušas
+          - būs rakuši
+          - būs rakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**roc**"
+      - id: first person plural
+        values:
+          - raksim
+      - id: second person plural
+        values:
+          - "**rociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **rok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**rokot**"
+          - rakšot
+      - id: second person, singular and plural
+        values:
+          - "**rokot**"
+          - rakšot
+      - id: third person, singular and plural
+        values:
+          - "**rokot**"
+          - rakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **racis**"
+          - esot rakuši
+          - esot rakusi
+          - esot rakušas
+      - id: perfect future
+        values:
+          - "būšot **racis**"
+          - būšot rakuši
+          - būšot rakusi
+          - būšot rakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - raktu
+          - raktu
+          - raktu
+          - raktu
+      - id: past
+        values:
+          - "būtu **racis**"
+          - būtu rakuši
+          - būtu rakusi
+          - būtu rakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārok**"
+      - id: past
+        values:
+          - "bija **jārok**"
+      - id: future
+        values:
+          - "būs **jārok**"
+      - id: reported
+        values:
+          - "esot **jārok**"
+      - id: conditional
+        values:
+          - "būtu **jārok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**rokošs**"
+          - "**rokoši**"
+          - "**rokoša**"
+          - "**rokošas**"
+      - id: partly declinable
+        values:
+          - rakdams
+          - rakdami
+          - rakdama
+          - rakdamas
+      - id: indeclinable -ot
+        values:
+          - "**rokot**"
+          - "**rokot**"
+          - "**rokot**"
+          - "**rokot**"
+      - id: indeclinable -am
+        values:
+          - "**rokam**"
+          - "**rokam**"
+          - "**rokam**"
+          - "**rokam**"
+      - id: past active
+        values:
+          - "**racis**"
+          - rakuši
+          - rakusi
+          - rakušas
+      - id: present passive
+        values:
+          - "**rokams**"
+          - "**rokami**"
+          - "**rokama**"
+          - "**rokamas**"
+      - id: past passive
+        values:
+          - rakts
+          - rakti
+          - rakta
+          - raktas

@@ -1,0 +1,244 @@
+entry: jaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**jauju**"
+          - "**jāvu**"
+          - jaušu
+      - id: second person singular
+        values:
+          - "**jauj**"
+          - "**jāvi**"
+          - jausi
+      - id: third person singular
+        values:
+          - "**jauj**"
+          - "**jāva**"
+          - jaus
+      - id: first person plural
+        values:
+          - "**jaujam**"
+          - "**jāvām**"
+          - jausim
+      - id: second person plural
+        values:
+          - "**jaujat**"
+          - "**jāvāt**"
+          - "jausiet, jausit"
+      - id: third person plural
+        values:
+          - "**jauj**"
+          - "**jāva**"
+          - jaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **jāvis**"
+          - "esmu **jāvusi**"
+          - "biju **jāvis**"
+          - "biju **jāvusi**"
+          - "būšu **jāvis**"
+          - "būšu **jāvusi**"
+      - id: second person singular
+        values:
+          - "esi **jāvis**"
+          - "esi **jāvusi**"
+          - "biji **jāvis**"
+          - "biji **jāvusi**"
+          - "būsi **jāvis**"
+          - "būsi **jāvusi**"
+      - id: third person singular
+        values:
+          - "ir **jāvis**"
+          - "ir **jāvusi**"
+          - "bija **jāvis**"
+          - "bija **jāvusi**"
+          - "būs **jāvis**"
+          - "būs **jāvusi**"
+      - id: first person plural
+        values:
+          - "esam **jāvuši**"
+          - "esam **jāvušas**"
+          - "bijām **jāvuši**"
+          - "bijām **jāvušas**"
+          - "būsim **jāvuši**"
+          - "būsim **jāvušas**"
+      - id: second person plural
+        values:
+          - "esat **jāvuši**"
+          - "esat **jāvušas**"
+          - "bijāt **jāvuši**"
+          - "bijāt **jāvušas**"
+          - "būsiet **jāvuši**, būsit **jāvuši**"
+          - "būsiet **jāvušas**, būsit **jāvušas**"
+      - id: third person plural
+        values:
+          - "ir **jāvuši**"
+          - "ir **jāvušas**"
+          - "bija **jāvuši**"
+          - "bija **jāvušas**"
+          - "būs **jāvuši**"
+          - "būs **jāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**jauj**"
+      - id: first person plural
+        values:
+          - "jausim, **jaujam**"
+      - id: second person plural
+        values:
+          - "**jaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **jauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**jaujot**"
+          - jaušot
+      - id: second person, singular and plural
+        values:
+          - "**jaujot**"
+          - jaušot
+      - id: third person, singular and plural
+        values:
+          - "**jaujot**"
+          - jaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **jāvis**"
+          - "esot **jāvuši**"
+          - "esot **jāvusi**"
+          - "esot **jāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **jāvis**"
+          - "būšot **jāvuši**"
+          - "būšot **jāvusi**"
+          - "būšot **jāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - jautu
+          - jautu
+          - jautu
+          - jautu
+      - id: past
+        values:
+          - "būtu **jāvis**"
+          - "būtu **jāvuši**"
+          - "būtu **jāvusi**"
+          - "būtu **jāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jājauj**"
+      - id: past
+        values:
+          - "bija **jājauj**"
+      - id: future
+        values:
+          - "būs **jājauj**"
+      - id: reported
+        values:
+          - "esot **jājauj**"
+      - id: conditional
+        values:
+          - "būtu **jājauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**jaujošs**"
+          - "**jaujoši**"
+          - "**jaujoša**"
+          - "**jaujošas**"
+      - id: partly declinable
+        values:
+          - jaudams
+          - jaudami
+          - jaudama
+          - jaudamas
+      - id: indeclinable -ot
+        values:
+          - "**jaujot**"
+          - "**jaujot**"
+          - "**jaujot**"
+          - "**jaujot**"
+      - id: indeclinable -am
+        values:
+          - "**jaujam**"
+          - "**jaujam**"
+          - "**jaujam**"
+          - "**jaujam**"
+      - id: past active
+        values:
+          - "**jāvis**"
+          - "**jāvuši**"
+          - "**jāvusi**"
+          - "**jāvušas**"
+      - id: present passive
+        values:
+          - "**jaujams**"
+          - "**jaujami**"
+          - "**jaujama**"
+          - "**jaujamas**"
+      - id: past passive
+        values:
+          - jauts
+          - jauti
+          - jauta
+          - jautas

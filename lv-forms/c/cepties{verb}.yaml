@@ -1,0 +1,244 @@
+entry: cepties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "cepos, cepjos"
+          - cepos
+          - cepšos
+      - id: second person singular
+        values:
+          - cepies
+          - cepies
+          - cepsies
+      - id: third person singular
+        values:
+          - "cepas, cepjas"
+          - cepās
+          - cepsies
+      - id: first person plural
+        values:
+          - "cepamies, cepjamies"
+          - cepāmies
+          - cepsimies
+      - id: second person plural
+        values:
+          - "cepaties, cepjaties"
+          - cepāties
+          - "cepsieties, cepsities"
+      - id: third person plural
+        values:
+          - "cepas, cepjas"
+          - cepās
+          - cepsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu cepies
+          - esmu cepusies
+          - biju cepies
+          - biju cepusies
+          - būšu cepies
+          - būšu cepusies
+      - id: second person singular
+        values:
+          - esi cepies
+          - esi cepusies
+          - biji cepies
+          - biji cepusies
+          - būsi cepies
+          - būsi cepusies
+      - id: third person singular
+        values:
+          - ir cepies
+          - ir cepusies
+          - bija cepies
+          - bija cepusies
+          - būs cepies
+          - būs cepusies
+      - id: first person plural
+        values:
+          - esam cepušies
+          - esam cepušās
+          - bijām cepušies
+          - bijām cepušās
+          - būsim cepušies
+          - būsim cepušās
+      - id: second person plural
+        values:
+          - esat cepušies
+          - esat cepušās
+          - bijāt cepušies
+          - bijāt cepušās
+          - "būsiet cepušies, būsit cepušies"
+          - "būsiet cepušās, būsit cepušās"
+      - id: third person plural
+        values:
+          - ir cepušies
+          - ir cepušās
+          - bija cepušies
+          - bija cepušās
+          - būs cepušies
+          - būs cepušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - cepies
+      - id: first person plural
+        values:
+          - cepsimies
+      - id: second person plural
+        values:
+          - cepieties
+      - id: third person, singular and plural
+        values:
+          - "lai cepas, lai cepjas"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "cepoties, cepjoties"
+          - cepšoties
+      - id: second person, singular and plural
+        values:
+          - "cepoties, cepjoties"
+          - cepšoties
+      - id: third person, singular and plural
+        values:
+          - "cepoties, cepjoties"
+          - cepšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot cepies
+          - esot cepušies
+          - esot cepusies
+          - esot cepušās
+      - id: perfect future
+        values:
+          - būšot cepies
+          - būšot cepušies
+          - būšot cepusies
+          - būšot cepušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ceptos
+          - ceptos
+          - ceptos
+          - ceptos
+      - id: past
+        values:
+          - būtu cepies
+          - būtu cepušies
+          - būtu cepusies
+          - būtu cepušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "jācepas, jācepjas"
+      - id: past
+        values:
+          - "bija jācepas, bija jācepjas"
+      - id: future
+        values:
+          - "būs jācepas, būs jācepjas"
+      - id: reported
+        values:
+          - "esot jācepas, esot jācepjas"
+      - id: conditional
+        values:
+          - "būtu jācepas, būtu jācepjas"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - cepošies
+          - cepošies
+          - cepošās
+          - cepošās
+      - id: partly declinable
+        values:
+          - cepdamies
+          - cepdamies
+          - cepdamās
+          - cepdamās
+      - id: indeclinable -ot
+        values:
+          - "cepoties, cepjoties"
+          - "cepoties, cepjoties"
+          - "cepoties, cepjoties"
+          - "cepoties, cepjoties"
+      - id: indeclinable -am
+        values:
+          - "cepamies, cepjamies"
+          - "cepamies, cepjamies"
+          - "cepamies, cepjamies"
+          - "cepamies, cepjamies"
+      - id: past active
+        values:
+          - cepies
+          - cepušies
+          - cepusies
+          - cepušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

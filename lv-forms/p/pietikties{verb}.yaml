@@ -1,0 +1,244 @@
+entry: pietikties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pietiekos**"
+          - pietikos
+          - pietikšos
+      - id: second person singular
+        values:
+          - "**pietiecies**"
+          - pietikies
+          - pietiksies
+      - id: third person singular
+        values:
+          - "**pietiekas**"
+          - pietikās
+          - pietiksies
+      - id: first person plural
+        values:
+          - "**pietiekamies**"
+          - pietikāmies
+          - pietiksimies
+      - id: second person plural
+        values:
+          - "**pietiekaties**"
+          - pietikāties
+          - "pietiksieties, pietiksities"
+      - id: third person plural
+        values:
+          - "**pietiekas**"
+          - pietikās
+          - pietiksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pieticies**"
+          - esmu pietikusies
+          - "biju **pieticies**"
+          - biju pietikusies
+          - "būšu **pieticies**"
+          - būšu pietikusies
+      - id: second person singular
+        values:
+          - "esi **pieticies**"
+          - esi pietikusies
+          - "biji **pieticies**"
+          - biji pietikusies
+          - "būsi **pieticies**"
+          - būsi pietikusies
+      - id: third person singular
+        values:
+          - "ir **pieticies**"
+          - ir pietikusies
+          - "bija **pieticies**"
+          - bija pietikusies
+          - "būs **pieticies**"
+          - būs pietikusies
+      - id: first person plural
+        values:
+          - esam pietikušies
+          - esam pietikušās
+          - bijām pietikušies
+          - bijām pietikušās
+          - būsim pietikušies
+          - būsim pietikušās
+      - id: second person plural
+        values:
+          - esat pietikušies
+          - esat pietikušās
+          - bijāt pietikušies
+          - bijāt pietikušās
+          - "būsiet pietikušies, būsit pietikušies"
+          - "būsiet pietikušās, būsit pietikušās"
+      - id: third person plural
+        values:
+          - ir pietikušies
+          - ir pietikušās
+          - bija pietikušies
+          - bija pietikušās
+          - būs pietikušies
+          - būs pietikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pietiecies**"
+      - id: first person plural
+        values:
+          - "pietiksimies, **pietiekamies**"
+      - id: second person plural
+        values:
+          - "**pietiecieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pietiekas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pietiekoties**"
+          - pietikšoties
+      - id: second person, singular and plural
+        values:
+          - "**pietiekoties**"
+          - pietikšoties
+      - id: third person, singular and plural
+        values:
+          - "**pietiekoties**"
+          - pietikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pieticies**"
+          - esot pietikušies
+          - esot pietikusies
+          - esot pietikušās
+      - id: perfect future
+        values:
+          - "būšot **pieticies**"
+          - būšot pietikušies
+          - būšot pietikusies
+          - būšot pietikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pietiktos
+          - pietiktos
+          - pietiktos
+          - pietiktos
+      - id: past
+        values:
+          - "būtu **pieticies**"
+          - būtu pietikušies
+          - būtu pietikusies
+          - būtu pietikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpietiekas**"
+      - id: past
+        values:
+          - "bija **jāpietiekas**"
+      - id: future
+        values:
+          - "būs **jāpietiekas**"
+      - id: reported
+        values:
+          - "esot **jāpietiekas**"
+      - id: conditional
+        values:
+          - "būtu **jāpietiekas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pietiekošies**"
+          - "**pietiekošies**"
+          - "**pietiekošās**"
+          - "**pietiekošās**"
+      - id: partly declinable
+        values:
+          - pietikdamies
+          - pietikdamies
+          - pietikdamās
+          - pietikdamās
+      - id: indeclinable -ot
+        values:
+          - "**pietiekoties**"
+          - "**pietiekoties**"
+          - "**pietiekoties**"
+          - "**pietiekoties**"
+      - id: indeclinable -am
+        values:
+          - "**pietiekamies**"
+          - "**pietiekamies**"
+          - "**pietiekamies**"
+          - "**pietiekamies**"
+      - id: past active
+        values:
+          - "**pieticies**"
+          - pietikušies
+          - pietikusies
+          - pietikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

@@ -1,0 +1,244 @@
+entry: bilst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bilstu
+          - "**bildu**"
+          - "**bildīšu**"
+      - id: second person singular
+        values:
+          - bilsti
+          - "**bildi**"
+          - "**bildīsi**"
+      - id: third person singular
+        values:
+          - bilst
+          - "**bilda**"
+          - "**bildīs**"
+      - id: first person plural
+        values:
+          - bilstam
+          - "**bildām**"
+          - "**bildīsim**"
+      - id: second person plural
+        values:
+          - bilstat
+          - "**bildāt**"
+          - "**bildīsiet**, **bildīsit**"
+      - id: third person plural
+        values:
+          - bilst
+          - "**bilda**"
+          - "**bildīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **bildis**"
+          - "esmu **bildusi**"
+          - "biju **bildis**"
+          - "biju **bildusi**"
+          - "būšu **bildis**"
+          - "būšu **bildusi**"
+      - id: second person singular
+        values:
+          - "esi **bildis**"
+          - "esi **bildusi**"
+          - "biji **bildis**"
+          - "biji **bildusi**"
+          - "būsi **bildis**"
+          - "būsi **bildusi**"
+      - id: third person singular
+        values:
+          - "ir **bildis**"
+          - "ir **bildusi**"
+          - "bija **bildis**"
+          - "bija **bildusi**"
+          - "būs **bildis**"
+          - "būs **bildusi**"
+      - id: first person plural
+        values:
+          - "esam **bilduši**"
+          - "esam **bildušas**"
+          - "bijām **bilduši**"
+          - "bijām **bildušas**"
+          - "būsim **bilduši**"
+          - "būsim **bildušas**"
+      - id: second person plural
+        values:
+          - "esat **bilduši**"
+          - "esat **bildušas**"
+          - "bijāt **bilduši**"
+          - "bijāt **bildušas**"
+          - "būsiet **bilduši**, būsit **bilduši**"
+          - "būsiet **bildušas**, būsit **bildušas**"
+      - id: third person plural
+        values:
+          - "ir **bilduši**"
+          - "ir **bildušas**"
+          - "bija **bilduši**"
+          - "bija **bildušas**"
+          - "būs **bilduši**"
+          - "būs **bildušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - bilsti
+      - id: first person plural
+        values:
+          - "**bildīsim**"
+      - id: second person plural
+        values:
+          - bilstiet
+      - id: third person, singular and plural
+        values:
+          - lai bilst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - bilstot
+          - "**bildīšot**"
+      - id: second person, singular and plural
+        values:
+          - bilstot
+          - "**bildīšot**"
+      - id: third person, singular and plural
+        values:
+          - bilstot
+          - "**bildīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **bildis**"
+          - "esot **bilduši**"
+          - "esot **bildusi**"
+          - "esot **bildušas**"
+      - id: perfect future
+        values:
+          - "būšot **bildis**"
+          - "būšot **bilduši**"
+          - "būšot **bildusi**"
+          - "būšot **bildušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bilstu
+          - bilstu
+          - bilstu
+          - bilstu
+      - id: past
+        values:
+          - "būtu **bildis**"
+          - "būtu **bilduši**"
+          - "būtu **bildusi**"
+          - "būtu **bildušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jābilst
+      - id: past
+        values:
+          - bija jābilst
+      - id: future
+        values:
+          - būs jābilst
+      - id: reported
+        values:
+          - esot jābilst
+      - id: conditional
+        values:
+          - būtu jābilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bilstošs
+          - bilstoši
+          - bilstoša
+          - bilstošas
+      - id: partly declinable
+        values:
+          - "**bilzdams**"
+          - "**bilzdami**"
+          - "**bilzdama**"
+          - "**bilzdamas**"
+      - id: indeclinable -ot
+        values:
+          - bilstot
+          - bilstot
+          - bilstot
+          - bilstot
+      - id: indeclinable -am
+        values:
+          - bilstam
+          - bilstam
+          - bilstam
+          - bilstam
+      - id: past active
+        values:
+          - "**bildis**"
+          - "**bilduši**"
+          - "**bildusi**"
+          - "**bildušas**"
+      - id: present passive
+        values:
+          - bilstams
+          - bilstami
+          - bilstama
+          - bilstamas
+      - id: past passive
+        values:
+          - bilsts
+          - bilsti
+          - bilsta
+          - bilstas

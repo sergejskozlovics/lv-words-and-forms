@@ -1,0 +1,244 @@
+entry: ēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ēdu**"
+          - "**ēdu**"
+          - "**ēdīšu**"
+      - id: second person singular
+        values:
+          - "**ēd**"
+          - "**ēdi**"
+          - "**ēdīsi**"
+      - id: third person singular
+        values:
+          - "**ēd**"
+          - "**ēda**"
+          - "**ēdīs**"
+      - id: first person plural
+        values:
+          - "**ēdam**"
+          - "**ēdām**"
+          - "**ēdīsim**"
+      - id: second person plural
+        values:
+          - "**ēdat**"
+          - "**ēdāt**"
+          - "**ēdīsiet**, **ēdīsit**"
+      - id: third person plural
+        values:
+          - "**ēd**"
+          - "**ēda**"
+          - "**ēdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ēdis**"
+          - "esmu **ēdusi**"
+          - "biju **ēdis**"
+          - "biju **ēdusi**"
+          - "būšu **ēdis**"
+          - "būšu **ēdusi**"
+      - id: second person singular
+        values:
+          - "esi **ēdis**"
+          - "esi **ēdusi**"
+          - "biji **ēdis**"
+          - "biji **ēdusi**"
+          - "būsi **ēdis**"
+          - "būsi **ēdusi**"
+      - id: third person singular
+        values:
+          - "ir **ēdis**"
+          - "ir **ēdusi**"
+          - "bija **ēdis**"
+          - "bija **ēdusi**"
+          - "būs **ēdis**"
+          - "būs **ēdusi**"
+      - id: first person plural
+        values:
+          - "esam **ēduši**"
+          - "esam **ēdušas**"
+          - "bijām **ēduši**"
+          - "bijām **ēdušas**"
+          - "būsim **ēduši**"
+          - "būsim **ēdušas**"
+      - id: second person plural
+        values:
+          - "esat **ēduši**"
+          - "esat **ēdušas**"
+          - "bijāt **ēduši**"
+          - "bijāt **ēdušas**"
+          - "būsiet **ēduši**, būsit **ēduši**"
+          - "būsiet **ēdušas**, būsit **ēdušas**"
+      - id: third person plural
+        values:
+          - "ir **ēduši**"
+          - "ir **ēdušas**"
+          - "bija **ēduši**"
+          - "bija **ēdušas**"
+          - "būs **ēduši**"
+          - "būs **ēdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ēd**"
+      - id: first person plural
+        values:
+          - "**ēdīsim**"
+      - id: second person plural
+        values:
+          - "**ēdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ēd**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ēdot**"
+          - "**ēdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**ēdot**"
+          - "**ēdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**ēdot**"
+          - "**ēdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ēdis**"
+          - "esot **ēduši**"
+          - "esot **ēdusi**"
+          - "esot **ēdušas**"
+      - id: perfect future
+        values:
+          - "būšot **ēdis**"
+          - "būšot **ēduši**"
+          - "būšot **ēdusi**"
+          - "būšot **ēdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ēstu
+          - ēstu
+          - ēstu
+          - ēstu
+      - id: past
+        values:
+          - "būtu **ēdis**"
+          - "būtu **ēduši**"
+          - "būtu **ēdusi**"
+          - "būtu **ēdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāēd**"
+      - id: past
+        values:
+          - "bija **jāēd**"
+      - id: future
+        values:
+          - "būs **jāēd**"
+      - id: reported
+        values:
+          - "esot **jāēd**"
+      - id: conditional
+        values:
+          - "būtu **jāēd**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ēdošs**"
+          - "**ēdoši**"
+          - "**ēdoša**"
+          - "**ēdošas**"
+      - id: partly declinable
+        values:
+          - "**ēzdams**"
+          - "**ēzdami**"
+          - "**ēzdama**"
+          - "**ēzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**ēdot**"
+          - "**ēdot**"
+          - "**ēdot**"
+          - "**ēdot**"
+      - id: indeclinable -am
+        values:
+          - "**ēdam**"
+          - "**ēdam**"
+          - "**ēdam**"
+          - "**ēdam**"
+      - id: past active
+        values:
+          - "**ēdis**"
+          - "**ēduši**"
+          - "**ēdusi**"
+          - "**ēdušas**"
+      - id: present passive
+        values:
+          - "**ēdams**"
+          - "**ēdami**"
+          - "**ēdama**"
+          - "**ēdamas**"
+      - id: past passive
+        values:
+          - ēsts
+          - ēsti
+          - ēsta
+          - ēstas

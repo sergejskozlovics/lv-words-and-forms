@@ -1,0 +1,244 @@
+entry: uzgāzties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzgāžos**"
+          - uzgāzos
+          - uzgāzīšos
+      - id: second person singular
+        values:
+          - uzgāzies
+          - uzgāzies
+          - uzgāzīsies
+      - id: third person singular
+        values:
+          - "**uzgāžas**"
+          - uzgāzās
+          - uzgāzīsies
+      - id: first person plural
+        values:
+          - "**uzgāžamies**"
+          - uzgāzāmies
+          - uzgāzīsimies
+      - id: second person plural
+        values:
+          - "**uzgāžaties**"
+          - uzgāzāties
+          - "uzgāzīsieties, uzgāzīsities"
+      - id: third person plural
+        values:
+          - "**uzgāžas**"
+          - uzgāzās
+          - uzgāzīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu uzgāzies
+          - esmu uzgāzusies
+          - biju uzgāzies
+          - biju uzgāzusies
+          - būšu uzgāzies
+          - būšu uzgāzusies
+      - id: second person singular
+        values:
+          - esi uzgāzies
+          - esi uzgāzusies
+          - biji uzgāzies
+          - biji uzgāzusies
+          - būsi uzgāzies
+          - būsi uzgāzusies
+      - id: third person singular
+        values:
+          - ir uzgāzies
+          - ir uzgāzusies
+          - bija uzgāzies
+          - bija uzgāzusies
+          - būs uzgāzies
+          - būs uzgāzusies
+      - id: first person plural
+        values:
+          - esam uzgāzušies
+          - esam uzgāzušās
+          - bijām uzgāzušies
+          - bijām uzgāzušās
+          - būsim uzgāzušies
+          - būsim uzgāzušās
+      - id: second person plural
+        values:
+          - esat uzgāzušies
+          - esat uzgāzušās
+          - bijāt uzgāzušies
+          - bijāt uzgāzušās
+          - "būsiet uzgāzušies, būsit uzgāzušies"
+          - "būsiet uzgāzušās, būsit uzgāzušās"
+      - id: third person plural
+        values:
+          - ir uzgāzušies
+          - ir uzgāzušās
+          - bija uzgāzušies
+          - bija uzgāzušās
+          - būs uzgāzušies
+          - būs uzgāzušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uzgāzies
+      - id: first person plural
+        values:
+          - "uzgāzīsimies, **uzgāžamies**"
+      - id: second person plural
+        values:
+          - uzgāzieties
+      - id: third person, singular and plural
+        values:
+          - "lai **uzgāžas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzgāžoties**"
+          - uzgāzīšoties
+      - id: second person, singular and plural
+        values:
+          - "**uzgāžoties**"
+          - uzgāzīšoties
+      - id: third person, singular and plural
+        values:
+          - "**uzgāžoties**"
+          - uzgāzīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot uzgāzies
+          - esot uzgāzušies
+          - esot uzgāzusies
+          - esot uzgāzušās
+      - id: perfect future
+        values:
+          - būšot uzgāzies
+          - būšot uzgāzušies
+          - būšot uzgāzusies
+          - būšot uzgāzušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzgāztos
+          - uzgāztos
+          - uzgāztos
+          - uzgāztos
+      - id: past
+        values:
+          - būtu uzgāzies
+          - būtu uzgāzušies
+          - būtu uzgāzusies
+          - būtu uzgāzušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzgāžas**"
+      - id: past
+        values:
+          - "bija **jāuzgāžas**"
+      - id: future
+        values:
+          - "būs **jāuzgāžas**"
+      - id: reported
+        values:
+          - "esot **jāuzgāžas**"
+      - id: conditional
+        values:
+          - "būtu **jāuzgāžas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzgāžošies**"
+          - "**uzgāžošies**"
+          - "**uzgāžošās**"
+          - "**uzgāžošās**"
+      - id: partly declinable
+        values:
+          - uzgāzdamies
+          - uzgāzdamies
+          - uzgāzdamās
+          - uzgāzdamās
+      - id: indeclinable -ot
+        values:
+          - "**uzgāžoties**"
+          - "**uzgāžoties**"
+          - "**uzgāžoties**"
+          - "**uzgāžoties**"
+      - id: indeclinable -am
+        values:
+          - "**uzgāžamies**"
+          - "**uzgāžamies**"
+          - "**uzgāžamies**"
+          - "**uzgāžamies**"
+      - id: past active
+        values:
+          - uzgāzies
+          - uzgāzušies
+          - uzgāzusies
+          - uzgāzušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

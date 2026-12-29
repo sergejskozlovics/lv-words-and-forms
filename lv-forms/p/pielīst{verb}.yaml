@@ -1,0 +1,244 @@
+entry: pielīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pielienu**"
+          - "**pielīdu**"
+          - "**pielīdīšu**"
+      - id: second person singular
+        values:
+          - "**pielien**"
+          - "**pielīdi**"
+          - "**pielīdīsi**"
+      - id: third person singular
+        values:
+          - "**pielien**"
+          - "**pielīda**"
+          - "**pielīdīs**"
+      - id: first person plural
+        values:
+          - "**pielienam**"
+          - "**pielīdām**"
+          - "**pielīdīsim**"
+      - id: second person plural
+        values:
+          - "**pielienat**"
+          - "**pielīdāt**"
+          - "**pielīdīsiet**, **pielīdīsit**"
+      - id: third person plural
+        values:
+          - "**pielien**"
+          - "**pielīda**"
+          - "**pielīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pielīdis**"
+          - "esmu **pielīdusi**"
+          - "biju **pielīdis**"
+          - "biju **pielīdusi**"
+          - "būšu **pielīdis**"
+          - "būšu **pielīdusi**"
+      - id: second person singular
+        values:
+          - "esi **pielīdis**"
+          - "esi **pielīdusi**"
+          - "biji **pielīdis**"
+          - "biji **pielīdusi**"
+          - "būsi **pielīdis**"
+          - "būsi **pielīdusi**"
+      - id: third person singular
+        values:
+          - "ir **pielīdis**"
+          - "ir **pielīdusi**"
+          - "bija **pielīdis**"
+          - "bija **pielīdusi**"
+          - "būs **pielīdis**"
+          - "būs **pielīdusi**"
+      - id: first person plural
+        values:
+          - "esam **pielīduši**"
+          - "esam **pielīdušas**"
+          - "bijām **pielīduši**"
+          - "bijām **pielīdušas**"
+          - "būsim **pielīduši**"
+          - "būsim **pielīdušas**"
+      - id: second person plural
+        values:
+          - "esat **pielīduši**"
+          - "esat **pielīdušas**"
+          - "bijāt **pielīduši**"
+          - "bijāt **pielīdušas**"
+          - "būsiet **pielīduši**, būsit **pielīduši**"
+          - "būsiet **pielīdušas**, būsit **pielīdušas**"
+      - id: third person plural
+        values:
+          - "ir **pielīduši**"
+          - "ir **pielīdušas**"
+          - "bija **pielīduši**"
+          - "bija **pielīdušas**"
+          - "būs **pielīduši**"
+          - "būs **pielīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pielien**"
+      - id: first person plural
+        values:
+          - "**pielīdīsim**, **pielienam**"
+      - id: second person plural
+        values:
+          - "**pielieniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pielien**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pielienot**"
+          - "**pielīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pielienot**"
+          - "**pielīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pielienot**"
+          - "**pielīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pielīdis**"
+          - "esot **pielīduši**"
+          - "esot **pielīdusi**"
+          - "esot **pielīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **pielīdis**"
+          - "būšot **pielīduši**"
+          - "būšot **pielīdusi**"
+          - "būšot **pielīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pielīstu
+          - pielīstu
+          - pielīstu
+          - pielīstu
+      - id: past
+        values:
+          - "būtu **pielīdis**"
+          - "būtu **pielīduši**"
+          - "būtu **pielīdusi**"
+          - "būtu **pielīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpielien**"
+      - id: past
+        values:
+          - "bija **jāpielien**"
+      - id: future
+        values:
+          - "būs **jāpielien**"
+      - id: reported
+        values:
+          - "esot **jāpielien**"
+      - id: conditional
+        values:
+          - "būtu **jāpielien**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pielienošs**"
+          - "**pielienoši**"
+          - "**pielienoša**"
+          - "**pielienošas**"
+      - id: partly declinable
+        values:
+          - "**pielīzdams**"
+          - "**pielīzdami**"
+          - "**pielīzdama**"
+          - "**pielīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pielienot**"
+          - "**pielienot**"
+          - "**pielienot**"
+          - "**pielienot**"
+      - id: indeclinable -am
+        values:
+          - "**pielienam**"
+          - "**pielienam**"
+          - "**pielienam**"
+          - "**pielienam**"
+      - id: past active
+        values:
+          - "**pielīdis**"
+          - "**pielīduši**"
+          - "**pielīdusi**"
+          - "**pielīdušas**"
+      - id: present passive
+        values:
+          - "**pielienams**"
+          - "**pielienami**"
+          - "**pielienama**"
+          - "**pielienamas**"
+      - id: past passive
+        values:
+          - pielīsts
+          - pielīsti
+          - pielīsta
+          - pielīstas

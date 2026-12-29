@@ -1,0 +1,244 @@
+entry: nosmiet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**nosmeju**"
+          - "**nosmēju**"
+          - nosmiešu
+      - id: second person singular
+        values:
+          - "**nosmej**"
+          - "**nosmēji**"
+          - nosmiesi
+      - id: third person singular
+        values:
+          - "**nosmej**"
+          - "**nosmēja**"
+          - nosmies
+      - id: first person plural
+        values:
+          - "**nosmejam**"
+          - "**nosmējām**"
+          - nosmiesim
+      - id: second person plural
+        values:
+          - "**nosmejat**"
+          - "**nosmējāt**"
+          - "nosmiesiet, nosmiesit"
+      - id: third person plural
+        values:
+          - "**nosmej**"
+          - "**nosmēja**"
+          - nosmies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nosmējis**"
+          - "esmu **nosmējusi**"
+          - "biju **nosmējis**"
+          - "biju **nosmējusi**"
+          - "būšu **nosmējis**"
+          - "būšu **nosmējusi**"
+      - id: second person singular
+        values:
+          - "esi **nosmējis**"
+          - "esi **nosmējusi**"
+          - "biji **nosmējis**"
+          - "biji **nosmējusi**"
+          - "būsi **nosmējis**"
+          - "būsi **nosmējusi**"
+      - id: third person singular
+        values:
+          - "ir **nosmējis**"
+          - "ir **nosmējusi**"
+          - "bija **nosmējis**"
+          - "bija **nosmējusi**"
+          - "būs **nosmējis**"
+          - "būs **nosmējusi**"
+      - id: first person plural
+        values:
+          - "esam **nosmējuši**"
+          - "esam **nosmējušas**"
+          - "bijām **nosmējuši**"
+          - "bijām **nosmējušas**"
+          - "būsim **nosmējuši**"
+          - "būsim **nosmējušas**"
+      - id: second person plural
+        values:
+          - "esat **nosmējuši**"
+          - "esat **nosmējušas**"
+          - "bijāt **nosmējuši**"
+          - "bijāt **nosmējušas**"
+          - "būsiet **nosmējuši**, būsit **nosmējuši**"
+          - "būsiet **nosmējušas**, būsit **nosmējušas**"
+      - id: third person plural
+        values:
+          - "ir **nosmējuši**"
+          - "ir **nosmējušas**"
+          - "bija **nosmējuši**"
+          - "bija **nosmējušas**"
+          - "būs **nosmējuši**"
+          - "būs **nosmējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**nosmej**"
+      - id: first person plural
+        values:
+          - nosmiesim
+      - id: second person plural
+        values:
+          - "**nosmejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **nosmej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**nosmejot**"
+          - nosmiešot
+      - id: second person, singular and plural
+        values:
+          - "**nosmejot**"
+          - nosmiešot
+      - id: third person, singular and plural
+        values:
+          - "**nosmejot**"
+          - nosmiešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nosmējis**"
+          - "esot **nosmējuši**"
+          - "esot **nosmējusi**"
+          - "esot **nosmējušas**"
+      - id: perfect future
+        values:
+          - "būšot **nosmējis**"
+          - "būšot **nosmējuši**"
+          - "būšot **nosmējusi**"
+          - "būšot **nosmējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nosmietu
+          - nosmietu
+          - nosmietu
+          - nosmietu
+      - id: past
+        values:
+          - "būtu **nosmējis**"
+          - "būtu **nosmējuši**"
+          - "būtu **nosmējusi**"
+          - "būtu **nosmējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānosmej**"
+      - id: past
+        values:
+          - "bija **jānosmej**"
+      - id: future
+        values:
+          - "būs **jānosmej**"
+      - id: reported
+        values:
+          - "esot **jānosmej**"
+      - id: conditional
+        values:
+          - "būtu **jānosmej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**nosmejošs**"
+          - "**nosmejoši**"
+          - "**nosmejoša**"
+          - "**nosmejošas**"
+      - id: partly declinable
+        values:
+          - nosmiedams
+          - nosmiedami
+          - nosmiedama
+          - nosmiedamas
+      - id: indeclinable -ot
+        values:
+          - "**nosmejot**"
+          - "**nosmejot**"
+          - "**nosmejot**"
+          - "**nosmejot**"
+      - id: indeclinable -am
+        values:
+          - "**nosmejam**"
+          - "**nosmejam**"
+          - "**nosmejam**"
+          - "**nosmejam**"
+      - id: past active
+        values:
+          - "**nosmējis**"
+          - "**nosmējuši**"
+          - "**nosmējusi**"
+          - "**nosmējušas**"
+      - id: present passive
+        values:
+          - "**nosmejams**"
+          - "**nosmejami**"
+          - "**nosmejama**"
+          - "**nosmejamas**"
+      - id: past passive
+        values:
+          - nosmiets
+          - nosmieti
+          - nosmieta
+          - nosmietas

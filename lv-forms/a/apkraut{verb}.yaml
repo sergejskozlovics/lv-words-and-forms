@@ -1,0 +1,244 @@
+entry: apkraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apkrauju**"
+          - "**apkrāvu**"
+          - apkraušu
+      - id: second person singular
+        values:
+          - "**apkrauj**"
+          - "**apkrāvi**"
+          - apkrausi
+      - id: third person singular
+        values:
+          - "**apkrauj**"
+          - "**apkrāva**"
+          - apkraus
+      - id: first person plural
+        values:
+          - "**apkraujam**"
+          - "**apkrāvām**"
+          - apkrausim
+      - id: second person plural
+        values:
+          - "**apkraujat**"
+          - "**apkrāvāt**"
+          - "apkrausiet, apkrausit"
+      - id: third person plural
+        values:
+          - "**apkrauj**"
+          - "**apkrāva**"
+          - apkraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apkrāvis**"
+          - "esmu **apkrāvusi**"
+          - "biju **apkrāvis**"
+          - "biju **apkrāvusi**"
+          - "būšu **apkrāvis**"
+          - "būšu **apkrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **apkrāvis**"
+          - "esi **apkrāvusi**"
+          - "biji **apkrāvis**"
+          - "biji **apkrāvusi**"
+          - "būsi **apkrāvis**"
+          - "būsi **apkrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **apkrāvis**"
+          - "ir **apkrāvusi**"
+          - "bija **apkrāvis**"
+          - "bija **apkrāvusi**"
+          - "būs **apkrāvis**"
+          - "būs **apkrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **apkrāvuši**"
+          - "esam **apkrāvušas**"
+          - "bijām **apkrāvuši**"
+          - "bijām **apkrāvušas**"
+          - "būsim **apkrāvuši**"
+          - "būsim **apkrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **apkrāvuši**"
+          - "esat **apkrāvušas**"
+          - "bijāt **apkrāvuši**"
+          - "bijāt **apkrāvušas**"
+          - "būsiet **apkrāvuši**, būsit **apkrāvuši**"
+          - "būsiet **apkrāvušas**, būsit **apkrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **apkrāvuši**"
+          - "ir **apkrāvušas**"
+          - "bija **apkrāvuši**"
+          - "bija **apkrāvušas**"
+          - "būs **apkrāvuši**"
+          - "būs **apkrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apkrauj**"
+      - id: first person plural
+        values:
+          - apkrausim
+      - id: second person plural
+        values:
+          - "**apkraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apkrauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apkraujot**"
+          - apkraušot
+      - id: second person, singular and plural
+        values:
+          - "**apkraujot**"
+          - apkraušot
+      - id: third person, singular and plural
+        values:
+          - "**apkraujot**"
+          - apkraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apkrāvis**"
+          - "esot **apkrāvuši**"
+          - "esot **apkrāvusi**"
+          - "esot **apkrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **apkrāvis**"
+          - "būšot **apkrāvuši**"
+          - "būšot **apkrāvusi**"
+          - "būšot **apkrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apkrautu
+          - apkrautu
+          - apkrautu
+          - apkrautu
+      - id: past
+        values:
+          - "būtu **apkrāvis**"
+          - "būtu **apkrāvuši**"
+          - "būtu **apkrāvusi**"
+          - "būtu **apkrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapkrauj**"
+      - id: past
+        values:
+          - "bija **jāapkrauj**"
+      - id: future
+        values:
+          - "būs **jāapkrauj**"
+      - id: reported
+        values:
+          - "esot **jāapkrauj**"
+      - id: conditional
+        values:
+          - "būtu **jāapkrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apkraujošs**"
+          - "**apkraujoši**"
+          - "**apkraujoša**"
+          - "**apkraujošas**"
+      - id: partly declinable
+        values:
+          - apkraudams
+          - apkraudami
+          - apkraudama
+          - apkraudamas
+      - id: indeclinable -ot
+        values:
+          - "**apkraujot**"
+          - "**apkraujot**"
+          - "**apkraujot**"
+          - "**apkraujot**"
+      - id: indeclinable -am
+        values:
+          - "**apkraujam**"
+          - "**apkraujam**"
+          - "**apkraujam**"
+          - "**apkraujam**"
+      - id: past active
+        values:
+          - "**apkrāvis**"
+          - "**apkrāvuši**"
+          - "**apkrāvusi**"
+          - "**apkrāvušas**"
+      - id: present passive
+        values:
+          - "**apkraujams**"
+          - "**apkraujami**"
+          - "**apkraujama**"
+          - "**apkraujamas**"
+      - id: past passive
+        values:
+          - apkrauts
+          - apkrauti
+          - apkrauta
+          - apkrautas

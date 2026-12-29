@@ -1,0 +1,244 @@
+entry: piesiet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**piesienu**"
+          - "**piesēju**"
+          - piesiešu
+      - id: second person singular
+        values:
+          - "**piesien**"
+          - "**piesēji**"
+          - piesiesi
+      - id: third person singular
+        values:
+          - "**piesien**"
+          - "**piesēja**"
+          - piesies
+      - id: first person plural
+        values:
+          - "**piesienam**"
+          - "**piesējām**"
+          - piesiesim
+      - id: second person plural
+        values:
+          - "**piesienat**"
+          - "**piesējāt**"
+          - "piesiesiet, piesiesit"
+      - id: third person plural
+        values:
+          - "**piesien**"
+          - "**piesēja**"
+          - piesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piesējis**"
+          - "esmu **piesējusi**"
+          - "biju **piesējis**"
+          - "biju **piesējusi**"
+          - "būšu **piesējis**"
+          - "būšu **piesējusi**"
+      - id: second person singular
+        values:
+          - "esi **piesējis**"
+          - "esi **piesējusi**"
+          - "biji **piesējis**"
+          - "biji **piesējusi**"
+          - "būsi **piesējis**"
+          - "būsi **piesējusi**"
+      - id: third person singular
+        values:
+          - "ir **piesējis**"
+          - "ir **piesējusi**"
+          - "bija **piesējis**"
+          - "bija **piesējusi**"
+          - "būs **piesējis**"
+          - "būs **piesējusi**"
+      - id: first person plural
+        values:
+          - "esam **piesējuši**"
+          - "esam **piesējušas**"
+          - "bijām **piesējuši**"
+          - "bijām **piesējušas**"
+          - "būsim **piesējuši**"
+          - "būsim **piesējušas**"
+      - id: second person plural
+        values:
+          - "esat **piesējuši**"
+          - "esat **piesējušas**"
+          - "bijāt **piesējuši**"
+          - "bijāt **piesējušas**"
+          - "būsiet **piesējuši**, būsit **piesējuši**"
+          - "būsiet **piesējušas**, būsit **piesējušas**"
+      - id: third person plural
+        values:
+          - "ir **piesējuši**"
+          - "ir **piesējušas**"
+          - "bija **piesējuši**"
+          - "bija **piesējušas**"
+          - "būs **piesējuši**"
+          - "būs **piesējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**piesien**"
+      - id: first person plural
+        values:
+          - piesiesim
+      - id: second person plural
+        values:
+          - "**piesieniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **piesien**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**piesienot**"
+          - piesiešot
+      - id: second person, singular and plural
+        values:
+          - "**piesienot**"
+          - piesiešot
+      - id: third person, singular and plural
+        values:
+          - "**piesienot**"
+          - piesiešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piesējis**"
+          - "esot **piesējuši**"
+          - "esot **piesējusi**"
+          - "esot **piesējušas**"
+      - id: perfect future
+        values:
+          - "būšot **piesējis**"
+          - "būšot **piesējuši**"
+          - "būšot **piesējusi**"
+          - "būšot **piesējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - piesietu
+          - piesietu
+          - piesietu
+          - piesietu
+      - id: past
+        values:
+          - "būtu **piesējis**"
+          - "būtu **piesējuši**"
+          - "būtu **piesējusi**"
+          - "būtu **piesējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpiesien**"
+      - id: past
+        values:
+          - "bija **jāpiesien**"
+      - id: future
+        values:
+          - "būs **jāpiesien**"
+      - id: reported
+        values:
+          - "esot **jāpiesien**"
+      - id: conditional
+        values:
+          - "būtu **jāpiesien**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**piesienošs**"
+          - "**piesienoši**"
+          - "**piesienoša**"
+          - "**piesienošas**"
+      - id: partly declinable
+        values:
+          - piesiedams
+          - piesiedami
+          - piesiedama
+          - piesiedamas
+      - id: indeclinable -ot
+        values:
+          - "**piesienot**"
+          - "**piesienot**"
+          - "**piesienot**"
+          - "**piesienot**"
+      - id: indeclinable -am
+        values:
+          - "**piesienam**"
+          - "**piesienam**"
+          - "**piesienam**"
+          - "**piesienam**"
+      - id: past active
+        values:
+          - "**piesējis**"
+          - "**piesējuši**"
+          - "**piesējusi**"
+          - "**piesējušas**"
+      - id: present passive
+        values:
+          - "**piesienams**"
+          - "**piesienami**"
+          - "**piesienama**"
+          - "**piesienamas**"
+      - id: past passive
+        values:
+          - piesiets
+          - piesieti
+          - piesieta
+          - piesietas

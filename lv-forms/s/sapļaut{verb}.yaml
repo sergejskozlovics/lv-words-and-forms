@@ -1,0 +1,244 @@
+entry: sapļaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sapļauju**"
+          - "**sapļāvu**"
+          - sapļaušu
+      - id: second person singular
+        values:
+          - "**sapļauj**"
+          - "**sapļāvi**"
+          - sapļausi
+      - id: third person singular
+        values:
+          - "**sapļauj**"
+          - "**sapļāva**"
+          - sapļaus
+      - id: first person plural
+        values:
+          - "**sapļaujam**"
+          - "**sapļāvām**"
+          - sapļausim
+      - id: second person plural
+        values:
+          - "**sapļaujat**"
+          - "**sapļāvāt**"
+          - "sapļausiet, sapļausit"
+      - id: third person plural
+        values:
+          - "**sapļauj**"
+          - "**sapļāva**"
+          - sapļaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sapļāvis**"
+          - "esmu **sapļāvusi**"
+          - "biju **sapļāvis**"
+          - "biju **sapļāvusi**"
+          - "būšu **sapļāvis**"
+          - "būšu **sapļāvusi**"
+      - id: second person singular
+        values:
+          - "esi **sapļāvis**"
+          - "esi **sapļāvusi**"
+          - "biji **sapļāvis**"
+          - "biji **sapļāvusi**"
+          - "būsi **sapļāvis**"
+          - "būsi **sapļāvusi**"
+      - id: third person singular
+        values:
+          - "ir **sapļāvis**"
+          - "ir **sapļāvusi**"
+          - "bija **sapļāvis**"
+          - "bija **sapļāvusi**"
+          - "būs **sapļāvis**"
+          - "būs **sapļāvusi**"
+      - id: first person plural
+        values:
+          - "esam **sapļāvuši**"
+          - "esam **sapļāvušas**"
+          - "bijām **sapļāvuši**"
+          - "bijām **sapļāvušas**"
+          - "būsim **sapļāvuši**"
+          - "būsim **sapļāvušas**"
+      - id: second person plural
+        values:
+          - "esat **sapļāvuši**"
+          - "esat **sapļāvušas**"
+          - "bijāt **sapļāvuši**"
+          - "bijāt **sapļāvušas**"
+          - "būsiet **sapļāvuši**, būsit **sapļāvuši**"
+          - "būsiet **sapļāvušas**, būsit **sapļāvušas**"
+      - id: third person plural
+        values:
+          - "ir **sapļāvuši**"
+          - "ir **sapļāvušas**"
+          - "bija **sapļāvuši**"
+          - "bija **sapļāvušas**"
+          - "būs **sapļāvuši**"
+          - "būs **sapļāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sapļauj**"
+      - id: first person plural
+        values:
+          - "sapļausim, **sapļaujam**"
+      - id: second person plural
+        values:
+          - "**sapļaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sapļauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sapļaujot**"
+          - sapļaušot
+      - id: second person, singular and plural
+        values:
+          - "**sapļaujot**"
+          - sapļaušot
+      - id: third person, singular and plural
+        values:
+          - "**sapļaujot**"
+          - sapļaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sapļāvis**"
+          - "esot **sapļāvuši**"
+          - "esot **sapļāvusi**"
+          - "esot **sapļāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **sapļāvis**"
+          - "būšot **sapļāvuši**"
+          - "būšot **sapļāvusi**"
+          - "būšot **sapļāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sapļautu
+          - sapļautu
+          - sapļautu
+          - sapļautu
+      - id: past
+        values:
+          - "būtu **sapļāvis**"
+          - "būtu **sapļāvuši**"
+          - "būtu **sapļāvusi**"
+          - "būtu **sapļāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsapļauj**"
+      - id: past
+        values:
+          - "bija **jāsapļauj**"
+      - id: future
+        values:
+          - "būs **jāsapļauj**"
+      - id: reported
+        values:
+          - "esot **jāsapļauj**"
+      - id: conditional
+        values:
+          - "būtu **jāsapļauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sapļaujošs**"
+          - "**sapļaujoši**"
+          - "**sapļaujoša**"
+          - "**sapļaujošas**"
+      - id: partly declinable
+        values:
+          - sapļaudams
+          - sapļaudami
+          - sapļaudama
+          - sapļaudamas
+      - id: indeclinable -ot
+        values:
+          - "**sapļaujot**"
+          - "**sapļaujot**"
+          - "**sapļaujot**"
+          - "**sapļaujot**"
+      - id: indeclinable -am
+        values:
+          - "**sapļaujam**"
+          - "**sapļaujam**"
+          - "**sapļaujam**"
+          - "**sapļaujam**"
+      - id: past active
+        values:
+          - "**sapļāvis**"
+          - "**sapļāvuši**"
+          - "**sapļāvusi**"
+          - "**sapļāvušas**"
+      - id: present passive
+        values:
+          - "**sapļaujams**"
+          - "**sapļaujami**"
+          - "**sapļaujama**"
+          - "**sapļaujamas**"
+      - id: past passive
+        values:
+          - sapļauts
+          - sapļauti
+          - sapļauta
+          - sapļautas

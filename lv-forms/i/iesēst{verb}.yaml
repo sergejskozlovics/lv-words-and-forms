@@ -1,0 +1,244 @@
+entry: iesēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iesēstu
+          - "**iesēdu**"
+          - "**iesēdīšu**"
+      - id: second person singular
+        values:
+          - iesēsti
+          - "**iesēdi**"
+          - "**iesēdīsi**"
+      - id: third person singular
+        values:
+          - iesēst
+          - "**iesēda**"
+          - "**iesēdīs**"
+      - id: first person plural
+        values:
+          - iesēstam
+          - "**iesēdām**"
+          - "**iesēdīsim**"
+      - id: second person plural
+        values:
+          - iesēstat
+          - "**iesēdāt**"
+          - "**iesēdīsiet**, **iesēdīsit**"
+      - id: third person plural
+        values:
+          - iesēst
+          - "**iesēda**"
+          - "**iesēdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iesēdis**"
+          - "esmu **iesēdusi**"
+          - "biju **iesēdis**"
+          - "biju **iesēdusi**"
+          - "būšu **iesēdis**"
+          - "būšu **iesēdusi**"
+      - id: second person singular
+        values:
+          - "esi **iesēdis**"
+          - "esi **iesēdusi**"
+          - "biji **iesēdis**"
+          - "biji **iesēdusi**"
+          - "būsi **iesēdis**"
+          - "būsi **iesēdusi**"
+      - id: third person singular
+        values:
+          - "ir **iesēdis**"
+          - "ir **iesēdusi**"
+          - "bija **iesēdis**"
+          - "bija **iesēdusi**"
+          - "būs **iesēdis**"
+          - "būs **iesēdusi**"
+      - id: first person plural
+        values:
+          - "esam **iesēduši**"
+          - "esam **iesēdušas**"
+          - "bijām **iesēduši**"
+          - "bijām **iesēdušas**"
+          - "būsim **iesēduši**"
+          - "būsim **iesēdušas**"
+      - id: second person plural
+        values:
+          - "esat **iesēduši**"
+          - "esat **iesēdušas**"
+          - "bijāt **iesēduši**"
+          - "bijāt **iesēdušas**"
+          - "būsiet **iesēduši**, būsit **iesēduši**"
+          - "būsiet **iesēdušas**, būsit **iesēdušas**"
+      - id: third person plural
+        values:
+          - "ir **iesēduši**"
+          - "ir **iesēdušas**"
+          - "bija **iesēduši**"
+          - "bija **iesēdušas**"
+          - "būs **iesēduši**"
+          - "būs **iesēdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iesēsti
+      - id: first person plural
+        values:
+          - "**iesēdīsim**, iesēstam"
+      - id: second person plural
+        values:
+          - iesēstiet
+      - id: third person, singular and plural
+        values:
+          - lai iesēst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iesēstot
+          - "**iesēdīšot**"
+      - id: second person, singular and plural
+        values:
+          - iesēstot
+          - "**iesēdīšot**"
+      - id: third person, singular and plural
+        values:
+          - iesēstot
+          - "**iesēdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iesēdis**"
+          - "esot **iesēduši**"
+          - "esot **iesēdusi**"
+          - "esot **iesēdušas**"
+      - id: perfect future
+        values:
+          - "būšot **iesēdis**"
+          - "būšot **iesēduši**"
+          - "būšot **iesēdusi**"
+          - "būšot **iesēdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iesēstu
+          - iesēstu
+          - iesēstu
+          - iesēstu
+      - id: past
+        values:
+          - "būtu **iesēdis**"
+          - "būtu **iesēduši**"
+          - "būtu **iesēdusi**"
+          - "būtu **iesēdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiesēst
+      - id: past
+        values:
+          - bija jāiesēst
+      - id: future
+        values:
+          - būs jāiesēst
+      - id: reported
+        values:
+          - esot jāiesēst
+      - id: conditional
+        values:
+          - būtu jāiesēst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iesēstošs
+          - iesēstoši
+          - iesēstoša
+          - iesēstošas
+      - id: partly declinable
+        values:
+          - "**iesēzdams**"
+          - "**iesēzdami**"
+          - "**iesēzdama**"
+          - "**iesēzdamas**"
+      - id: indeclinable -ot
+        values:
+          - iesēstot
+          - iesēstot
+          - iesēstot
+          - iesēstot
+      - id: indeclinable -am
+        values:
+          - iesēstam
+          - iesēstam
+          - iesēstam
+          - iesēstam
+      - id: past active
+        values:
+          - "**iesēdis**"
+          - "**iesēduši**"
+          - "**iesēdusi**"
+          - "**iesēdušas**"
+      - id: present passive
+        values:
+          - iesēstams
+          - iesēstami
+          - iesēstama
+          - iesēstamas
+      - id: past passive
+        values:
+          - iesēsts
+          - iesēsti
+          - iesēsta
+          - iesēstas

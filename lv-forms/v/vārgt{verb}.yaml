@@ -1,0 +1,244 @@
+entry: vārgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vārgstu
+          - vārgu
+          - vārgšu
+      - id: second person singular
+        values:
+          - vārgsti
+          - vārgi
+          - vārgsi
+      - id: third person singular
+        values:
+          - vārgst
+          - vārga
+          - vārgs
+      - id: first person plural
+        values:
+          - vārgstam
+          - vārgām
+          - vārgsim
+      - id: second person plural
+        values:
+          - vārgstat
+          - vārgāt
+          - "vārgsiet, vārgsit"
+      - id: third person plural
+        values:
+          - vārgst
+          - vārga
+          - vārgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **vārdzis**"
+          - esmu vārgusi
+          - "biju **vārdzis**"
+          - biju vārgusi
+          - "būšu **vārdzis**"
+          - būšu vārgusi
+      - id: second person singular
+        values:
+          - "esi **vārdzis**"
+          - esi vārgusi
+          - "biji **vārdzis**"
+          - biji vārgusi
+          - "būsi **vārdzis**"
+          - būsi vārgusi
+      - id: third person singular
+        values:
+          - "ir **vārdzis**"
+          - ir vārgusi
+          - "bija **vārdzis**"
+          - bija vārgusi
+          - "būs **vārdzis**"
+          - būs vārgusi
+      - id: first person plural
+        values:
+          - esam vārguši
+          - esam vārgušas
+          - bijām vārguši
+          - bijām vārgušas
+          - būsim vārguši
+          - būsim vārgušas
+      - id: second person plural
+        values:
+          - esat vārguši
+          - esat vārgušas
+          - bijāt vārguši
+          - bijāt vārgušas
+          - "būsiet vārguši, būsit vārguši"
+          - "būsiet vārgušas, būsit vārgušas"
+      - id: third person plural
+        values:
+          - ir vārguši
+          - ir vārgušas
+          - bija vārguši
+          - bija vārgušas
+          - būs vārguši
+          - būs vārgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vārgsti
+      - id: first person plural
+        values:
+          - vārgsim
+      - id: second person plural
+        values:
+          - vārgstiet
+      - id: third person, singular and plural
+        values:
+          - lai vārgst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vārgstot
+          - vārgšot
+      - id: second person, singular and plural
+        values:
+          - vārgstot
+          - vārgšot
+      - id: third person, singular and plural
+        values:
+          - vārgstot
+          - vārgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **vārdzis**"
+          - esot vārguši
+          - esot vārgusi
+          - esot vārgušas
+      - id: perfect future
+        values:
+          - "būšot **vārdzis**"
+          - būšot vārguši
+          - būšot vārgusi
+          - būšot vārgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vārgtu
+          - vārgtu
+          - vārgtu
+          - vārgtu
+      - id: past
+        values:
+          - "būtu **vārdzis**"
+          - būtu vārguši
+          - būtu vārgusi
+          - būtu vārgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāvārgst
+      - id: past
+        values:
+          - bija jāvārgst
+      - id: future
+        values:
+          - būs jāvārgst
+      - id: reported
+        values:
+          - esot jāvārgst
+      - id: conditional
+        values:
+          - būtu jāvārgst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vārgstošs
+          - vārgstoši
+          - vārgstoša
+          - vārgstošas
+      - id: partly declinable
+        values:
+          - vārgdams
+          - vārgdami
+          - vārgdama
+          - vārgdamas
+      - id: indeclinable -ot
+        values:
+          - vārgstot
+          - vārgstot
+          - vārgstot
+          - vārgstot
+      - id: indeclinable -am
+        values:
+          - vārgstam
+          - vārgstam
+          - vārgstam
+          - vārgstam
+      - id: past active
+        values:
+          - "**vārdzis**"
+          - vārguši
+          - vārgusi
+          - vārgušas
+      - id: present passive
+        values:
+          - vārgstams
+          - vārgstami
+          - vārgstama
+          - vārgstamas
+      - id: past passive
+        values:
+          - vārgts
+          - vārgti
+          - vārgta
+          - vārgtas

@@ -1,0 +1,244 @@
+entry: noēst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noēdu**"
+          - "**noēdu**"
+          - "**noēdīšu**"
+      - id: second person singular
+        values:
+          - "**noēd**"
+          - "**noēdi**"
+          - "**noēdīsi**"
+      - id: third person singular
+        values:
+          - "**noēd**"
+          - "**noēda**"
+          - "**noēdīs**"
+      - id: first person plural
+        values:
+          - "**noēdam**"
+          - "**noēdām**"
+          - "**noēdīsim**"
+      - id: second person plural
+        values:
+          - "**noēdat**"
+          - "**noēdāt**"
+          - "**noēdīsiet**, **noēdīsit**"
+      - id: third person plural
+        values:
+          - "**noēd**"
+          - "**noēda**"
+          - "**noēdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noēdis**"
+          - "esmu **noēdusi**"
+          - "biju **noēdis**"
+          - "biju **noēdusi**"
+          - "būšu **noēdis**"
+          - "būšu **noēdusi**"
+      - id: second person singular
+        values:
+          - "esi **noēdis**"
+          - "esi **noēdusi**"
+          - "biji **noēdis**"
+          - "biji **noēdusi**"
+          - "būsi **noēdis**"
+          - "būsi **noēdusi**"
+      - id: third person singular
+        values:
+          - "ir **noēdis**"
+          - "ir **noēdusi**"
+          - "bija **noēdis**"
+          - "bija **noēdusi**"
+          - "būs **noēdis**"
+          - "būs **noēdusi**"
+      - id: first person plural
+        values:
+          - "esam **noēduši**"
+          - "esam **noēdušas**"
+          - "bijām **noēduši**"
+          - "bijām **noēdušas**"
+          - "būsim **noēduši**"
+          - "būsim **noēdušas**"
+      - id: second person plural
+        values:
+          - "esat **noēduši**"
+          - "esat **noēdušas**"
+          - "bijāt **noēduši**"
+          - "bijāt **noēdušas**"
+          - "būsiet **noēduši**, būsit **noēduši**"
+          - "būsiet **noēdušas**, būsit **noēdušas**"
+      - id: third person plural
+        values:
+          - "ir **noēduši**"
+          - "ir **noēdušas**"
+          - "bija **noēduši**"
+          - "bija **noēdušas**"
+          - "būs **noēduši**"
+          - "būs **noēdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noēd**"
+      - id: first person plural
+        values:
+          - "**noēdīsim**, **noēdam**"
+      - id: second person plural
+        values:
+          - "**noēdiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **noēd**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noēdot**"
+          - "**noēdīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**noēdot**"
+          - "**noēdīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**noēdot**"
+          - "**noēdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noēdis**"
+          - "esot **noēduši**"
+          - "esot **noēdusi**"
+          - "esot **noēdušas**"
+      - id: perfect future
+        values:
+          - "būšot **noēdis**"
+          - "būšot **noēduši**"
+          - "būšot **noēdusi**"
+          - "būšot **noēdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noēstu
+          - noēstu
+          - noēstu
+          - noēstu
+      - id: past
+        values:
+          - "būtu **noēdis**"
+          - "būtu **noēduši**"
+          - "būtu **noēdusi**"
+          - "būtu **noēdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoēd**"
+      - id: past
+        values:
+          - "bija **jānoēd**"
+      - id: future
+        values:
+          - "būs **jānoēd**"
+      - id: reported
+        values:
+          - "esot **jānoēd**"
+      - id: conditional
+        values:
+          - "būtu **jānoēd**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noēdošs**"
+          - "**noēdoši**"
+          - "**noēdoša**"
+          - "**noēdošas**"
+      - id: partly declinable
+        values:
+          - "**noēzdams**"
+          - "**noēzdami**"
+          - "**noēzdama**"
+          - "**noēzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**noēdot**"
+          - "**noēdot**"
+          - "**noēdot**"
+          - "**noēdot**"
+      - id: indeclinable -am
+        values:
+          - "**noēdam**"
+          - "**noēdam**"
+          - "**noēdam**"
+          - "**noēdam**"
+      - id: past active
+        values:
+          - "**noēdis**"
+          - "**noēduši**"
+          - "**noēdusi**"
+          - "**noēdušas**"
+      - id: present passive
+        values:
+          - "**noēdams**"
+          - "**noēdami**"
+          - "**noēdama**"
+          - "**noēdamas**"
+      - id: past passive
+        values:
+          - noēsts
+          - noēsti
+          - noēsta
+          - noēstas

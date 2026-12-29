@@ -1,0 +1,244 @@
+entry: pirkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pērku**"
+          - pirku
+          - pirkšu
+      - id: second person singular
+        values:
+          - "**pērc**"
+          - pirki
+          - pirksi
+      - id: third person singular
+        values:
+          - "**pērk**"
+          - pirka
+          - pirks
+      - id: first person plural
+        values:
+          - "**pērkam**"
+          - pirkām
+          - pirksim
+      - id: second person plural
+        values:
+          - "**pērkat**"
+          - pirkāt
+          - "pirksiet, pirksit"
+      - id: third person plural
+        values:
+          - "**pērk**"
+          - pirka
+          - pirks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pircis**"
+          - esmu pirkusi
+          - "biju **pircis**"
+          - biju pirkusi
+          - "būšu **pircis**"
+          - būšu pirkusi
+      - id: second person singular
+        values:
+          - "esi **pircis**"
+          - esi pirkusi
+          - "biji **pircis**"
+          - biji pirkusi
+          - "būsi **pircis**"
+          - būsi pirkusi
+      - id: third person singular
+        values:
+          - "ir **pircis**"
+          - ir pirkusi
+          - "bija **pircis**"
+          - bija pirkusi
+          - "būs **pircis**"
+          - būs pirkusi
+      - id: first person plural
+        values:
+          - esam pirkuši
+          - esam pirkušas
+          - bijām pirkuši
+          - bijām pirkušas
+          - būsim pirkuši
+          - būsim pirkušas
+      - id: second person plural
+        values:
+          - esat pirkuši
+          - esat pirkušas
+          - bijāt pirkuši
+          - bijāt pirkušas
+          - "būsiet pirkuši, būsit pirkuši"
+          - "būsiet pirkušas, būsit pirkušas"
+      - id: third person plural
+        values:
+          - ir pirkuši
+          - ir pirkušas
+          - bija pirkuši
+          - bija pirkušas
+          - būs pirkuši
+          - būs pirkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pērc**"
+      - id: first person plural
+        values:
+          - pirksim
+      - id: second person plural
+        values:
+          - "**pērciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pērk**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pērkot**"
+          - pirkšot
+      - id: second person, singular and plural
+        values:
+          - "**pērkot**"
+          - pirkšot
+      - id: third person, singular and plural
+        values:
+          - "**pērkot**"
+          - pirkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pircis**"
+          - esot pirkuši
+          - esot pirkusi
+          - esot pirkušas
+      - id: perfect future
+        values:
+          - "būšot **pircis**"
+          - būšot pirkuši
+          - būšot pirkusi
+          - būšot pirkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pirktu
+          - pirktu
+          - pirktu
+          - pirktu
+      - id: past
+        values:
+          - "būtu **pircis**"
+          - būtu pirkuši
+          - būtu pirkusi
+          - būtu pirkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpērk**"
+      - id: past
+        values:
+          - "bija **jāpērk**"
+      - id: future
+        values:
+          - "būs **jāpērk**"
+      - id: reported
+        values:
+          - "esot **jāpērk**"
+      - id: conditional
+        values:
+          - "būtu **jāpērk**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pērkošs**"
+          - "**pērkoši**"
+          - "**pērkoša**"
+          - "**pērkošas**"
+      - id: partly declinable
+        values:
+          - pirkdams
+          - pirkdami
+          - pirkdama
+          - pirkdamas
+      - id: indeclinable -ot
+        values:
+          - "**pērkot**"
+          - "**pērkot**"
+          - "**pērkot**"
+          - "**pērkot**"
+      - id: indeclinable -am
+        values:
+          - "**pērkam**"
+          - "**pērkam**"
+          - "**pērkam**"
+          - "**pērkam**"
+      - id: past active
+        values:
+          - "**pircis**"
+          - pirkuši
+          - pirkusi
+          - pirkušas
+      - id: present passive
+        values:
+          - "**pērkams**"
+          - "**pērkami**"
+          - "**pērkama**"
+          - "**pērkamas**"
+      - id: past passive
+        values:
+          - pirkts
+          - pirkti
+          - pirkta
+          - pirktas

@@ -1,0 +1,244 @@
+entry: sliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sleju**, slienu"
+          - "**slēju**"
+          - sliešu
+      - id: second person singular
+        values:
+          - "**slej**, slien"
+          - "**slēji**"
+          - sliesi
+      - id: third person singular
+        values:
+          - "**slej**, slien"
+          - "**slēja**"
+          - slies
+      - id: first person plural
+        values:
+          - "**slejam**, slienam"
+          - "**slējām**"
+          - sliesim
+      - id: second person plural
+        values:
+          - "**slejat**, slienat"
+          - "**slējāt**"
+          - "sliesiet, sliesit"
+      - id: third person plural
+        values:
+          - "**slej**, slien"
+          - "**slēja**"
+          - slies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **slējis**"
+          - "esmu **slējusi**"
+          - "biju **slējis**"
+          - "biju **slējusi**"
+          - "būšu **slējis**"
+          - "būšu **slējusi**"
+      - id: second person singular
+        values:
+          - "esi **slējis**"
+          - "esi **slējusi**"
+          - "biji **slējis**"
+          - "biji **slējusi**"
+          - "būsi **slējis**"
+          - "būsi **slējusi**"
+      - id: third person singular
+        values:
+          - "ir **slējis**"
+          - "ir **slējusi**"
+          - "bija **slējis**"
+          - "bija **slējusi**"
+          - "būs **slējis**"
+          - "būs **slējusi**"
+      - id: first person plural
+        values:
+          - "esam **slējuši**"
+          - "esam **slējušas**"
+          - "bijām **slējuši**"
+          - "bijām **slējušas**"
+          - "būsim **slējuši**"
+          - "būsim **slējušas**"
+      - id: second person plural
+        values:
+          - "esat **slējuši**"
+          - "esat **slējušas**"
+          - "bijāt **slējuši**"
+          - "bijāt **slējušas**"
+          - "būsiet **slējuši**, būsit **slējuši**"
+          - "būsiet **slējušas**, būsit **slējušas**"
+      - id: third person plural
+        values:
+          - "ir **slējuši**"
+          - "ir **slējušas**"
+          - "bija **slējuši**"
+          - "bija **slējušas**"
+          - "būs **slējuši**"
+          - "būs **slējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**slej**, slien"
+      - id: first person plural
+        values:
+          - sliesim
+      - id: second person plural
+        values:
+          - "**slejiet**, slieniet"
+      - id: third person, singular and plural
+        values:
+          - "lai **slej**, lai slien"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**slejot**, slienot"
+          - sliešot
+      - id: second person, singular and plural
+        values:
+          - "**slejot**, slienot"
+          - sliešot
+      - id: third person, singular and plural
+        values:
+          - "**slejot**, slienot"
+          - sliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **slējis**"
+          - "esot **slējuši**"
+          - "esot **slējusi**"
+          - "esot **slējušas**"
+      - id: perfect future
+        values:
+          - "būšot **slējis**"
+          - "būšot **slējuši**"
+          - "būšot **slējusi**"
+          - "būšot **slējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - slietu
+          - slietu
+          - slietu
+          - slietu
+      - id: past
+        values:
+          - "būtu **slējis**"
+          - "būtu **slējuši**"
+          - "būtu **slējusi**"
+          - "būtu **slējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāslej**, jāslien"
+      - id: past
+        values:
+          - "bija **jāslej**, bija jāslien"
+      - id: future
+        values:
+          - "būs **jāslej**, būs jāslien"
+      - id: reported
+        values:
+          - "esot **jāslej**, esot jāslien"
+      - id: conditional
+        values:
+          - "būtu **jāslej**, būtu jāslien"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**slejošs**, slienošs"
+          - "**slejoši**, slienoši"
+          - "**slejoša**, slienoša"
+          - "**slejošas**, slienošas"
+      - id: partly declinable
+        values:
+          - sliedams
+          - sliedami
+          - sliedama
+          - sliedamas
+      - id: indeclinable -ot
+        values:
+          - "**slejot**, slienot"
+          - "**slejot**, slienot"
+          - "**slejot**, slienot"
+          - "**slejot**, slienot"
+      - id: indeclinable -am
+        values:
+          - "**slejam**, slienam"
+          - "**slejam**, slienam"
+          - "**slejam**, slienam"
+          - "**slejam**, slienam"
+      - id: past active
+        values:
+          - "**slējis**"
+          - "**slējuši**"
+          - "**slējusi**"
+          - "**slējušas**"
+      - id: present passive
+        values:
+          - "**slejams**, slienams"
+          - "**slejami**, slienami"
+          - "**slejama**, slienama"
+          - "**slejamas**, slienamas"
+      - id: past passive
+        values:
+          - sliets
+          - slieti
+          - slieta
+          - slietas

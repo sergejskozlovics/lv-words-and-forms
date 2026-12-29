@@ -1,0 +1,244 @@
+entry: teikt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**teicu**"
+          - "**teicu**"
+          - teikšu
+      - id: second person singular
+        values:
+          - "**teic**"
+          - "**teici**"
+          - teiksi
+      - id: third person singular
+        values:
+          - "**teic**"
+          - "**teica**"
+          - teiks
+      - id: first person plural
+        values:
+          - "**teicam**"
+          - "**teicām**"
+          - teiksim
+      - id: second person plural
+        values:
+          - "**teicat**"
+          - "**teicāt**"
+          - "teiksiet, teiksit"
+      - id: third person plural
+        values:
+          - "**teic**"
+          - "**teica**"
+          - teiks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **teicis**"
+          - esmu teikusi
+          - "biju **teicis**"
+          - biju teikusi
+          - "būšu **teicis**"
+          - būšu teikusi
+      - id: second person singular
+        values:
+          - "esi **teicis**"
+          - esi teikusi
+          - "biji **teicis**"
+          - biji teikusi
+          - "būsi **teicis**"
+          - būsi teikusi
+      - id: third person singular
+        values:
+          - "ir **teicis**"
+          - ir teikusi
+          - "bija **teicis**"
+          - bija teikusi
+          - "būs **teicis**"
+          - būs teikusi
+      - id: first person plural
+        values:
+          - esam teikuši
+          - esam teikušas
+          - bijām teikuši
+          - bijām teikušas
+          - būsim teikuši
+          - būsim teikušas
+      - id: second person plural
+        values:
+          - esat teikuši
+          - esat teikušas
+          - bijāt teikuši
+          - bijāt teikušas
+          - "būsiet teikuši, būsit teikuši"
+          - "būsiet teikušas, būsit teikušas"
+      - id: third person plural
+        values:
+          - ir teikuši
+          - ir teikušas
+          - bija teikuši
+          - bija teikušas
+          - būs teikuši
+          - būs teikušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**teic**"
+      - id: first person plural
+        values:
+          - teiksim
+      - id: second person plural
+        values:
+          - "**teiciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **teic**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**teicot**"
+          - teikšot
+      - id: second person, singular and plural
+        values:
+          - "**teicot**"
+          - teikšot
+      - id: third person, singular and plural
+        values:
+          - "**teicot**"
+          - teikšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **teicis**"
+          - esot teikuši
+          - esot teikusi
+          - esot teikušas
+      - id: perfect future
+        values:
+          - "būšot **teicis**"
+          - būšot teikuši
+          - būšot teikusi
+          - būšot teikušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - teiktu
+          - teiktu
+          - teiktu
+          - teiktu
+      - id: past
+        values:
+          - "būtu **teicis**"
+          - būtu teikuši
+          - būtu teikusi
+          - būtu teikušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāteic**"
+      - id: past
+        values:
+          - "bija **jāteic**"
+      - id: future
+        values:
+          - "būs **jāteic**"
+      - id: reported
+        values:
+          - "esot **jāteic**"
+      - id: conditional
+        values:
+          - "būtu **jāteic**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**teicošs**"
+          - "**teicoši**"
+          - "**teicoša**"
+          - "**teicošas**"
+      - id: partly declinable
+        values:
+          - teikdams
+          - teikdami
+          - teikdama
+          - teikdamas
+      - id: indeclinable -ot
+        values:
+          - "**teicot**"
+          - "**teicot**"
+          - "**teicot**"
+          - "**teicot**"
+      - id: indeclinable -am
+        values:
+          - "**teicam**"
+          - "**teicam**"
+          - "**teicam**"
+          - "**teicam**"
+      - id: past active
+        values:
+          - "**teicis**"
+          - teikuši
+          - teikusi
+          - teikušas
+      - id: present passive
+        values:
+          - "**teicams**"
+          - "**teicami**"
+          - "**teicama**"
+          - "**teicamas**"
+      - id: past passive
+        values:
+          - teikts
+          - teikti
+          - teikta
+          - teiktas

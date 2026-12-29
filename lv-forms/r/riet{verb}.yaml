@@ -1,0 +1,244 @@
+entry: riet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**reju**"
+          - "**rēju**"
+          - riešu
+      - id: second person singular
+        values:
+          - "**rej**"
+          - "**rēji**"
+          - riesi
+      - id: third person singular
+        values:
+          - "**rej**"
+          - "**rēja**"
+          - ries
+      - id: first person plural
+        values:
+          - "**rejam**"
+          - "**rējām**"
+          - riesim
+      - id: second person plural
+        values:
+          - "**rejat**"
+          - "**rējāt**"
+          - "riesiet, riesit"
+      - id: third person plural
+        values:
+          - "**rej**"
+          - "**rēja**"
+          - ries
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **rējis**"
+          - "esmu **rējusi**"
+          - "biju **rējis**"
+          - "biju **rējusi**"
+          - "būšu **rējis**"
+          - "būšu **rējusi**"
+      - id: second person singular
+        values:
+          - "esi **rējis**"
+          - "esi **rējusi**"
+          - "biji **rējis**"
+          - "biji **rējusi**"
+          - "būsi **rējis**"
+          - "būsi **rējusi**"
+      - id: third person singular
+        values:
+          - "ir **rējis**"
+          - "ir **rējusi**"
+          - "bija **rējis**"
+          - "bija **rējusi**"
+          - "būs **rējis**"
+          - "būs **rējusi**"
+      - id: first person plural
+        values:
+          - "esam **rējuši**"
+          - "esam **rējušas**"
+          - "bijām **rējuši**"
+          - "bijām **rējušas**"
+          - "būsim **rējuši**"
+          - "būsim **rējušas**"
+      - id: second person plural
+        values:
+          - "esat **rējuši**"
+          - "esat **rējušas**"
+          - "bijāt **rējuši**"
+          - "bijāt **rējušas**"
+          - "būsiet **rējuši**, būsit **rējuši**"
+          - "būsiet **rējušas**, būsit **rējušas**"
+      - id: third person plural
+        values:
+          - "ir **rējuši**"
+          - "ir **rējušas**"
+          - "bija **rējuši**"
+          - "bija **rējušas**"
+          - "būs **rējuši**"
+          - "būs **rējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**rej**"
+      - id: first person plural
+        values:
+          - riesim
+      - id: second person plural
+        values:
+          - "**rejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **rej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**rejot**"
+          - riešot
+      - id: second person, singular and plural
+        values:
+          - "**rejot**"
+          - riešot
+      - id: third person, singular and plural
+        values:
+          - "**rejot**"
+          - riešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **rējis**"
+          - "esot **rējuši**"
+          - "esot **rējusi**"
+          - "esot **rējušas**"
+      - id: perfect future
+        values:
+          - "būšot **rējis**"
+          - "būšot **rējuši**"
+          - "būšot **rējusi**"
+          - "būšot **rējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - rietu
+          - rietu
+          - rietu
+          - rietu
+      - id: past
+        values:
+          - "būtu **rējis**"
+          - "būtu **rējuši**"
+          - "būtu **rējusi**"
+          - "būtu **rējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārej**"
+      - id: past
+        values:
+          - "bija **jārej**"
+      - id: future
+        values:
+          - "būs **jārej**"
+      - id: reported
+        values:
+          - "esot **jārej**"
+      - id: conditional
+        values:
+          - "būtu **jārej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**rejošs**"
+          - "**rejoši**"
+          - "**rejoša**"
+          - "**rejošas**"
+      - id: partly declinable
+        values:
+          - riedams
+          - riedami
+          - riedama
+          - riedamas
+      - id: indeclinable -ot
+        values:
+          - "**rejot**"
+          - "**rejot**"
+          - "**rejot**"
+          - "**rejot**"
+      - id: indeclinable -am
+        values:
+          - "**rejam**"
+          - "**rejam**"
+          - "**rejam**"
+          - "**rejam**"
+      - id: past active
+        values:
+          - "**rējis**"
+          - "**rējuši**"
+          - "**rējusi**"
+          - "**rējušas**"
+      - id: present passive
+        values:
+          - "**rejams**"
+          - "**rejami**"
+          - "**rejama**"
+          - "**rejamas**"
+      - id: past passive
+        values:
+          - riets
+          - rieti
+          - rieta
+          - rietas

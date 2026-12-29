@@ -1,0 +1,244 @@
+entry: šauties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**šaujos**"
+          - "**šāvos**"
+          - šaušos
+      - id: second person singular
+        values:
+          - "**šaujies**"
+          - "**šāvies**"
+          - šausies
+      - id: third person singular
+        values:
+          - "**šaujas**"
+          - "**šāvās**"
+          - šausies
+      - id: first person plural
+        values:
+          - "**šaujamies**"
+          - "**šāvāmies**"
+          - šausimies
+      - id: second person plural
+        values:
+          - "**šaujaties**"
+          - "**šāvāties**"
+          - "šausieties, šausities"
+      - id: third person plural
+        values:
+          - "**šaujas**"
+          - "**šāvās**"
+          - šausies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **šāvies**"
+          - "esmu **šāvusies**"
+          - "biju **šāvies**"
+          - "biju **šāvusies**"
+          - "būšu **šāvies**"
+          - "būšu **šāvusies**"
+      - id: second person singular
+        values:
+          - "esi **šāvies**"
+          - "esi **šāvusies**"
+          - "biji **šāvies**"
+          - "biji **šāvusies**"
+          - "būsi **šāvies**"
+          - "būsi **šāvusies**"
+      - id: third person singular
+        values:
+          - "ir **šāvies**"
+          - "ir **šāvusies**"
+          - "bija **šāvies**"
+          - "bija **šāvusies**"
+          - "būs **šāvies**"
+          - "būs **šāvusies**"
+      - id: first person plural
+        values:
+          - "esam **šāvušies**"
+          - "esam **šāvušās**"
+          - "bijām **šāvušies**"
+          - "bijām **šāvušās**"
+          - "būsim **šāvušies**"
+          - "būsim **šāvušās**"
+      - id: second person plural
+        values:
+          - "esat **šāvušies**"
+          - "esat **šāvušās**"
+          - "bijāt **šāvušies**"
+          - "bijāt **šāvušās**"
+          - "būsiet **šāvušies**, būsit **šāvušies**"
+          - "būsiet **šāvušās**, būsit **šāvušās**"
+      - id: third person plural
+        values:
+          - "ir **šāvušies**"
+          - "ir **šāvušās**"
+          - "bija **šāvušies**"
+          - "bija **šāvušās**"
+          - "būs **šāvušies**"
+          - "būs **šāvušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**šaujies**"
+      - id: first person plural
+        values:
+          - "šausimies, **šaujamies**"
+      - id: second person plural
+        values:
+          - "**šaujieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **šaujas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**šaujoties**"
+          - šaušoties
+      - id: second person, singular and plural
+        values:
+          - "**šaujoties**"
+          - šaušoties
+      - id: third person, singular and plural
+        values:
+          - "**šaujoties**"
+          - šaušoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **šāvies**"
+          - "esot **šāvušies**"
+          - "esot **šāvusies**"
+          - "esot **šāvušās**"
+      - id: perfect future
+        values:
+          - "būšot **šāvies**"
+          - "būšot **šāvušies**"
+          - "būšot **šāvusies**"
+          - "būšot **šāvušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - šautos
+          - šautos
+          - šautos
+          - šautos
+      - id: past
+        values:
+          - "būtu **šāvies**"
+          - "būtu **šāvušies**"
+          - "būtu **šāvusies**"
+          - "būtu **šāvušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāšaujas**"
+      - id: past
+        values:
+          - "bija **jāšaujas**"
+      - id: future
+        values:
+          - "būs **jāšaujas**"
+      - id: reported
+        values:
+          - "esot **jāšaujas**"
+      - id: conditional
+        values:
+          - "būtu **jāšaujas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**šaujošies**"
+          - "**šaujošies**"
+          - "**šaujošās**"
+          - "**šaujošās**"
+      - id: partly declinable
+        values:
+          - šaudamies
+          - šaudamies
+          - šaudamās
+          - šaudamās
+      - id: indeclinable -ot
+        values:
+          - "**šaujoties**"
+          - "**šaujoties**"
+          - "**šaujoties**"
+          - "**šaujoties**"
+      - id: indeclinable -am
+        values:
+          - "**šaujamies**"
+          - "**šaujamies**"
+          - "**šaujamies**"
+          - "**šaujamies**"
+      - id: past active
+        values:
+          - "**šāvies**"
+          - "**šāvušies**"
+          - "**šāvusies**"
+          - "**šāvušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

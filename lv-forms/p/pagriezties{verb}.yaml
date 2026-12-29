@@ -1,0 +1,244 @@
+entry: pagriezties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pagriežos**"
+          - pagriezos
+          - pagriezīšos
+      - id: second person singular
+        values:
+          - pagriezies
+          - pagriezies
+          - pagriezīsies
+      - id: third person singular
+        values:
+          - "**pagriežas**"
+          - pagriezās
+          - pagriezīsies
+      - id: first person plural
+        values:
+          - "**pagriežamies**"
+          - pagriezāmies
+          - pagriezīsimies
+      - id: second person plural
+        values:
+          - "**pagriežaties**"
+          - pagriezāties
+          - "pagriezīsieties, pagriezīsities"
+      - id: third person plural
+        values:
+          - "**pagriežas**"
+          - pagriezās
+          - pagriezīsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pagriezies
+          - esmu pagriezusies
+          - biju pagriezies
+          - biju pagriezusies
+          - būšu pagriezies
+          - būšu pagriezusies
+      - id: second person singular
+        values:
+          - esi pagriezies
+          - esi pagriezusies
+          - biji pagriezies
+          - biji pagriezusies
+          - būsi pagriezies
+          - būsi pagriezusies
+      - id: third person singular
+        values:
+          - ir pagriezies
+          - ir pagriezusies
+          - bija pagriezies
+          - bija pagriezusies
+          - būs pagriezies
+          - būs pagriezusies
+      - id: first person plural
+        values:
+          - esam pagriezušies
+          - esam pagriezušās
+          - bijām pagriezušies
+          - bijām pagriezušās
+          - būsim pagriezušies
+          - būsim pagriezušās
+      - id: second person plural
+        values:
+          - esat pagriezušies
+          - esat pagriezušās
+          - bijāt pagriezušies
+          - bijāt pagriezušās
+          - "būsiet pagriezušies, būsit pagriezušies"
+          - "būsiet pagriezušās, būsit pagriezušās"
+      - id: third person plural
+        values:
+          - ir pagriezušies
+          - ir pagriezušās
+          - bija pagriezušies
+          - bija pagriezušās
+          - būs pagriezušies
+          - būs pagriezušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pagriezies
+      - id: first person plural
+        values:
+          - "pagriezīsimies, **pagriežamies**"
+      - id: second person plural
+        values:
+          - pagriezieties
+      - id: third person, singular and plural
+        values:
+          - "lai **pagriežas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pagriežoties**"
+          - pagriezīšoties
+      - id: second person, singular and plural
+        values:
+          - "**pagriežoties**"
+          - pagriezīšoties
+      - id: third person, singular and plural
+        values:
+          - "**pagriežoties**"
+          - pagriezīšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pagriezies
+          - esot pagriezušies
+          - esot pagriezusies
+          - esot pagriezušās
+      - id: perfect future
+        values:
+          - būšot pagriezies
+          - būšot pagriezušies
+          - būšot pagriezusies
+          - būšot pagriezušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pagrieztos
+          - pagrieztos
+          - pagrieztos
+          - pagrieztos
+      - id: past
+        values:
+          - būtu pagriezies
+          - būtu pagriezušies
+          - būtu pagriezusies
+          - būtu pagriezušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpagriežas**"
+      - id: past
+        values:
+          - "bija **jāpagriežas**"
+      - id: future
+        values:
+          - "būs **jāpagriežas**"
+      - id: reported
+        values:
+          - "esot **jāpagriežas**"
+      - id: conditional
+        values:
+          - "būtu **jāpagriežas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pagriežošies**"
+          - "**pagriežošies**"
+          - "**pagriežošās**"
+          - "**pagriežošās**"
+      - id: partly declinable
+        values:
+          - pagriezdamies
+          - pagriezdamies
+          - pagriezdamās
+          - pagriezdamās
+      - id: indeclinable -ot
+        values:
+          - "**pagriežoties**"
+          - "**pagriežoties**"
+          - "**pagriežoties**"
+          - "**pagriežoties**"
+      - id: indeclinable -am
+        values:
+          - "**pagriežamies**"
+          - "**pagriežamies**"
+          - "**pagriežamies**"
+          - "**pagriežamies**"
+      - id: past active
+        values:
+          - pagriezies
+          - pagriezušies
+          - pagriezusies
+          - pagriezušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

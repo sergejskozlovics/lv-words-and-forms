@@ -1,0 +1,244 @@
+entry: spiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**spiežu**"
+          - "**spiedu**"
+          - "**spiedīšu**"
+      - id: second person singular
+        values:
+          - "**spied**"
+          - "**spiedi**"
+          - "**spiedīsi**"
+      - id: third person singular
+        values:
+          - "**spiež**"
+          - "**spieda**"
+          - "**spiedīs**"
+      - id: first person plural
+        values:
+          - "**spiežam**"
+          - "**spiedām**"
+          - "**spiedīsim**"
+      - id: second person plural
+        values:
+          - "**spiežat**"
+          - "**spiedāt**"
+          - "**spiedīsiet**, **spiedīsit**"
+      - id: third person plural
+        values:
+          - "**spiež**"
+          - "**spieda**"
+          - "**spiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **spiedis**"
+          - "esmu **spiedusi**"
+          - "biju **spiedis**"
+          - "biju **spiedusi**"
+          - "būšu **spiedis**"
+          - "būšu **spiedusi**"
+      - id: second person singular
+        values:
+          - "esi **spiedis**"
+          - "esi **spiedusi**"
+          - "biji **spiedis**"
+          - "biji **spiedusi**"
+          - "būsi **spiedis**"
+          - "būsi **spiedusi**"
+      - id: third person singular
+        values:
+          - "ir **spiedis**"
+          - "ir **spiedusi**"
+          - "bija **spiedis**"
+          - "bija **spiedusi**"
+          - "būs **spiedis**"
+          - "būs **spiedusi**"
+      - id: first person plural
+        values:
+          - "esam **spieduši**"
+          - "esam **spiedušas**"
+          - "bijām **spieduši**"
+          - "bijām **spiedušas**"
+          - "būsim **spieduši**"
+          - "būsim **spiedušas**"
+      - id: second person plural
+        values:
+          - "esat **spieduši**"
+          - "esat **spiedušas**"
+          - "bijāt **spieduši**"
+          - "bijāt **spiedušas**"
+          - "būsiet **spieduši**, būsit **spieduši**"
+          - "būsiet **spiedušas**, būsit **spiedušas**"
+      - id: third person plural
+        values:
+          - "ir **spieduši**"
+          - "ir **spiedušas**"
+          - "bija **spieduši**"
+          - "bija **spiedušas**"
+          - "būs **spieduši**"
+          - "būs **spiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**spied**"
+      - id: first person plural
+        values:
+          - "**spiedīsim**"
+      - id: second person plural
+        values:
+          - "**spiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **spiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**spiežot**"
+          - "**spiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**spiežot**"
+          - "**spiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**spiežot**"
+          - "**spiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **spiedis**"
+          - "esot **spieduši**"
+          - "esot **spiedusi**"
+          - "esot **spiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **spiedis**"
+          - "būšot **spieduši**"
+          - "būšot **spiedusi**"
+          - "būšot **spiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - spiestu
+          - spiestu
+          - spiestu
+          - spiestu
+      - id: past
+        values:
+          - "būtu **spiedis**"
+          - "būtu **spieduši**"
+          - "būtu **spiedusi**"
+          - "būtu **spiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāspiež**"
+      - id: past
+        values:
+          - "bija **jāspiež**"
+      - id: future
+        values:
+          - "būs **jāspiež**"
+      - id: reported
+        values:
+          - "esot **jāspiež**"
+      - id: conditional
+        values:
+          - "būtu **jāspiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**spiežošs**"
+          - "**spiežoši**"
+          - "**spiežoša**"
+          - "**spiežošas**"
+      - id: partly declinable
+        values:
+          - "**spiezdams**"
+          - "**spiezdami**"
+          - "**spiezdama**"
+          - "**spiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**spiežot**"
+          - "**spiežot**"
+          - "**spiežot**"
+          - "**spiežot**"
+      - id: indeclinable -am
+        values:
+          - "**spiežam**"
+          - "**spiežam**"
+          - "**spiežam**"
+          - "**spiežam**"
+      - id: past active
+        values:
+          - "**spiedis**"
+          - "**spieduši**"
+          - "**spiedusi**"
+          - "**spiedušas**"
+      - id: present passive
+        values:
+          - "**spiežams**"
+          - "**spiežami**"
+          - "**spiežama**"
+          - "**spiežamas**"
+      - id: past passive
+        values:
+          - spiests
+          - spiesti
+          - spiesta
+          - spiestas

@@ -1,0 +1,244 @@
+entry: dimt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - dimu
+          - dimu
+          - dimšu
+      - id: second person singular
+        values:
+          - dim
+          - dimi
+          - dimsi
+      - id: third person singular
+        values:
+          - dim
+          - dima
+          - dims
+      - id: first person plural
+        values:
+          - dimam
+          - dimām
+          - dimsim
+      - id: second person plural
+        values:
+          - dimat
+          - dimāt
+          - "dimsiet, dimsit"
+      - id: third person plural
+        values:
+          - dim
+          - dima
+          - dims
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu dimis
+          - esmu dimusi
+          - biju dimis
+          - biju dimusi
+          - būšu dimis
+          - būšu dimusi
+      - id: second person singular
+        values:
+          - esi dimis
+          - esi dimusi
+          - biji dimis
+          - biji dimusi
+          - būsi dimis
+          - būsi dimusi
+      - id: third person singular
+        values:
+          - ir dimis
+          - ir dimusi
+          - bija dimis
+          - bija dimusi
+          - būs dimis
+          - būs dimusi
+      - id: first person plural
+        values:
+          - esam dimuši
+          - esam dimušas
+          - bijām dimuši
+          - bijām dimušas
+          - būsim dimuši
+          - būsim dimušas
+      - id: second person plural
+        values:
+          - esat dimuši
+          - esat dimušas
+          - bijāt dimuši
+          - bijāt dimušas
+          - "būsiet dimuši, būsit dimuši"
+          - "būsiet dimušas, būsit dimušas"
+      - id: third person plural
+        values:
+          - ir dimuši
+          - ir dimušas
+          - bija dimuši
+          - bija dimušas
+          - būs dimuši
+          - būs dimušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - dim
+      - id: first person plural
+        values:
+          - "dimsim, dimam"
+      - id: second person plural
+        values:
+          - dimiet
+      - id: third person, singular and plural
+        values:
+          - lai dim
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - dimot
+          - dimšot
+      - id: second person, singular and plural
+        values:
+          - dimot
+          - dimšot
+      - id: third person, singular and plural
+        values:
+          - dimot
+          - dimšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot dimis
+          - esot dimuši
+          - esot dimusi
+          - esot dimušas
+      - id: perfect future
+        values:
+          - būšot dimis
+          - būšot dimuši
+          - būšot dimusi
+          - būšot dimušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dimtu
+          - dimtu
+          - dimtu
+          - dimtu
+      - id: past
+        values:
+          - būtu dimis
+          - būtu dimuši
+          - būtu dimusi
+          - būtu dimušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jādim
+      - id: past
+        values:
+          - bija jādim
+      - id: future
+        values:
+          - būs jādim
+      - id: reported
+        values:
+          - esot jādim
+      - id: conditional
+        values:
+          - būtu jādim
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dimošs
+          - dimoši
+          - dimoša
+          - dimošas
+      - id: partly declinable
+        values:
+          - dimdams
+          - dimdami
+          - dimdama
+          - dimdamas
+      - id: indeclinable -ot
+        values:
+          - dimot
+          - dimot
+          - dimot
+          - dimot
+      - id: indeclinable -am
+        values:
+          - dimam
+          - dimam
+          - dimam
+          - dimam
+      - id: past active
+        values:
+          - dimis
+          - dimuši
+          - dimusi
+          - dimušas
+      - id: present passive
+        values:
+          - dimams
+          - dimami
+          - dimama
+          - dimamas
+      - id: past passive
+        values:
+          - dimts
+          - dimti
+          - dimta
+          - dimtas

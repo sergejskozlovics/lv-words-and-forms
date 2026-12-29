@@ -1,0 +1,244 @@
+entry: dzert
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - dzeru
+          - "**dzēru**"
+          - dzeršu
+      - id: second person singular
+        values:
+          - dzer
+          - "**dzēri**"
+          - dzersi
+      - id: third person singular
+        values:
+          - dzer
+          - "**dzēra**"
+          - dzers
+      - id: first person plural
+        values:
+          - dzeram
+          - "**dzērām**"
+          - dzersim
+      - id: second person plural
+        values:
+          - dzerat
+          - "**dzērāt**"
+          - "dzersiet, dzersit"
+      - id: third person plural
+        values:
+          - dzer
+          - "**dzēra**"
+          - dzers
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **dzēris**"
+          - "esmu **dzērusi**"
+          - "biju **dzēris**"
+          - "biju **dzērusi**"
+          - "būšu **dzēris**"
+          - "būšu **dzērusi**"
+      - id: second person singular
+        values:
+          - "esi **dzēris**"
+          - "esi **dzērusi**"
+          - "biji **dzēris**"
+          - "biji **dzērusi**"
+          - "būsi **dzēris**"
+          - "būsi **dzērusi**"
+      - id: third person singular
+        values:
+          - "ir **dzēris**"
+          - "ir **dzērusi**"
+          - "bija **dzēris**"
+          - "bija **dzērusi**"
+          - "būs **dzēris**"
+          - "būs **dzērusi**"
+      - id: first person plural
+        values:
+          - "esam **dzēruši**"
+          - "esam **dzērušas**"
+          - "bijām **dzēruši**"
+          - "bijām **dzērušas**"
+          - "būsim **dzēruši**"
+          - "būsim **dzērušas**"
+      - id: second person plural
+        values:
+          - "esat **dzēruši**"
+          - "esat **dzērušas**"
+          - "bijāt **dzēruši**"
+          - "bijāt **dzērušas**"
+          - "būsiet **dzēruši**, būsit **dzēruši**"
+          - "būsiet **dzērušas**, būsit **dzērušas**"
+      - id: third person plural
+        values:
+          - "ir **dzēruši**"
+          - "ir **dzērušas**"
+          - "bija **dzēruši**"
+          - "bija **dzērušas**"
+          - "būs **dzēruši**"
+          - "būs **dzērušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - dzer
+      - id: first person plural
+        values:
+          - dzersim
+      - id: second person plural
+        values:
+          - dzeriet
+      - id: third person, singular and plural
+        values:
+          - lai dzer
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - dzerot
+          - dzeršot
+      - id: second person, singular and plural
+        values:
+          - dzerot
+          - dzeršot
+      - id: third person, singular and plural
+        values:
+          - dzerot
+          - dzeršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **dzēris**"
+          - "esot **dzēruši**"
+          - "esot **dzērusi**"
+          - "esot **dzērušas**"
+      - id: perfect future
+        values:
+          - "būšot **dzēris**"
+          - "būšot **dzēruši**"
+          - "būšot **dzērusi**"
+          - "būšot **dzērušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dzertu
+          - dzertu
+          - dzertu
+          - dzertu
+      - id: past
+        values:
+          - "būtu **dzēris**"
+          - "būtu **dzēruši**"
+          - "būtu **dzērusi**"
+          - "būtu **dzērušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jādzer
+      - id: past
+        values:
+          - bija jādzer
+      - id: future
+        values:
+          - būs jādzer
+      - id: reported
+        values:
+          - esot jādzer
+      - id: conditional
+        values:
+          - būtu jādzer
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dzerošs
+          - dzeroši
+          - dzeroša
+          - dzerošas
+      - id: partly declinable
+        values:
+          - dzerdams
+          - dzerdami
+          - dzerdama
+          - dzerdamas
+      - id: indeclinable -ot
+        values:
+          - dzerot
+          - dzerot
+          - dzerot
+          - dzerot
+      - id: indeclinable -am
+        values:
+          - dzeram
+          - dzeram
+          - dzeram
+          - dzeram
+      - id: past active
+        values:
+          - "**dzēris**"
+          - "**dzēruši**"
+          - "**dzērusi**"
+          - "**dzērušas**"
+      - id: present passive
+        values:
+          - dzerams
+          - dzerami
+          - dzerama
+          - dzeramas
+      - id: past passive
+        values:
+          - dzerts
+          - dzerti
+          - dzerta
+          - dzertas

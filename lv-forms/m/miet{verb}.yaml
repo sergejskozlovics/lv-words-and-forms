@@ -1,0 +1,244 @@
+entry: miet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**mienu**, **meju**"
+          - "**mēju**"
+          - miešu
+      - id: second person singular
+        values:
+          - "**mien**, **mej**"
+          - "**mēji**"
+          - miesi
+      - id: third person singular
+        values:
+          - "**mien**, **mej**"
+          - "**mēja**"
+          - mies
+      - id: first person plural
+        values:
+          - "**mienam**, **mejam**"
+          - "**mējām**"
+          - miesim
+      - id: second person plural
+        values:
+          - "**mienat**, **mejat**"
+          - "**mējāt**"
+          - "miesiet, miesit"
+      - id: third person plural
+        values:
+          - "**mien**, **mej**"
+          - "**mēja**"
+          - mies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **mējis**"
+          - "esmu **mējusi**"
+          - "biju **mējis**"
+          - "biju **mējusi**"
+          - "būšu **mējis**"
+          - "būšu **mējusi**"
+      - id: second person singular
+        values:
+          - "esi **mējis**"
+          - "esi **mējusi**"
+          - "biji **mējis**"
+          - "biji **mējusi**"
+          - "būsi **mējis**"
+          - "būsi **mējusi**"
+      - id: third person singular
+        values:
+          - "ir **mējis**"
+          - "ir **mējusi**"
+          - "bija **mējis**"
+          - "bija **mējusi**"
+          - "būs **mējis**"
+          - "būs **mējusi**"
+      - id: first person plural
+        values:
+          - "esam **mējuši**"
+          - "esam **mējušas**"
+          - "bijām **mējuši**"
+          - "bijām **mējušas**"
+          - "būsim **mējuši**"
+          - "būsim **mējušas**"
+      - id: second person plural
+        values:
+          - "esat **mējuši**"
+          - "esat **mējušas**"
+          - "bijāt **mējuši**"
+          - "bijāt **mējušas**"
+          - "būsiet **mējuši**, būsit **mējuši**"
+          - "būsiet **mējušas**, būsit **mējušas**"
+      - id: third person plural
+        values:
+          - "ir **mējuši**"
+          - "ir **mējušas**"
+          - "bija **mējuši**"
+          - "bija **mējušas**"
+          - "būs **mējuši**"
+          - "būs **mējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**mien**, **mej**"
+      - id: first person plural
+        values:
+          - "miesim, **mienam**, **mejam**"
+      - id: second person plural
+        values:
+          - "**mieniet**, **mejiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **mien**, lai **mej**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**mienot**, **mejot**"
+          - miešot
+      - id: second person, singular and plural
+        values:
+          - "**mienot**, **mejot**"
+          - miešot
+      - id: third person, singular and plural
+        values:
+          - "**mienot**, **mejot**"
+          - miešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **mējis**"
+          - "esot **mējuši**"
+          - "esot **mējusi**"
+          - "esot **mējušas**"
+      - id: perfect future
+        values:
+          - "būšot **mējis**"
+          - "būšot **mējuši**"
+          - "būšot **mējusi**"
+          - "būšot **mējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mietu
+          - mietu
+          - mietu
+          - mietu
+      - id: past
+        values:
+          - "būtu **mējis**"
+          - "būtu **mējuši**"
+          - "būtu **mējusi**"
+          - "būtu **mējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāmien**, **jāmej**"
+      - id: past
+        values:
+          - "bija **jāmien**, bija **jāmej**"
+      - id: future
+        values:
+          - "būs **jāmien**, būs **jāmej**"
+      - id: reported
+        values:
+          - "esot **jāmien**, esot **jāmej**"
+      - id: conditional
+        values:
+          - "būtu **jāmien**, būtu **jāmej**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**mienošs**, **mejošs**"
+          - "**mienoši**, **mejoši**"
+          - "**mienoša**, **mejoša**"
+          - "**mienošas**, **mejošas**"
+      - id: partly declinable
+        values:
+          - miedams
+          - miedami
+          - miedama
+          - miedamas
+      - id: indeclinable -ot
+        values:
+          - "**mienot**, **mejot**"
+          - "**mienot**, **mejot**"
+          - "**mienot**, **mejot**"
+          - "**mienot**, **mejot**"
+      - id: indeclinable -am
+        values:
+          - "**mienam**, **mejam**"
+          - "**mienam**, **mejam**"
+          - "**mienam**, **mejam**"
+          - "**mienam**, **mejam**"
+      - id: past active
+        values:
+          - "**mējis**"
+          - "**mējuši**"
+          - "**mējusi**"
+          - "**mējušas**"
+      - id: present passive
+        values:
+          - "**mienams**, **mejams**"
+          - "**mienami**, **mejami**"
+          - "**mienama**, **mejama**"
+          - "**mienamas**, **mejamas**"
+      - id: past passive
+        values:
+          - miets
+          - mieti
+          - mieta
+          - mietas

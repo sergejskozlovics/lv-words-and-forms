@@ -1,0 +1,244 @@
+entry: miglot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - migloju
+          - migloju
+          - miglošu
+      - id: second person singular
+        values:
+          - miglo
+          - migloji
+          - miglosi
+      - id: third person singular
+        values:
+          - miglo
+          - migloja
+          - miglos
+      - id: first person plural
+        values:
+          - miglojam
+          - miglojām
+          - miglosim
+      - id: second person plural
+        values:
+          - miglojat
+          - miglojāt
+          - "miglosiet, miglosit"
+      - id: third person plural
+        values:
+          - miglo
+          - migloja
+          - miglos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu miglojis
+          - esmu miglojusi
+          - biju miglojis
+          - biju miglojusi
+          - būšu miglojis
+          - būšu miglojusi
+      - id: second person singular
+        values:
+          - esi miglojis
+          - esi miglojusi
+          - biji miglojis
+          - biji miglojusi
+          - būsi miglojis
+          - būsi miglojusi
+      - id: third person singular
+        values:
+          - ir miglojis
+          - ir miglojusi
+          - bija miglojis
+          - bija miglojusi
+          - būs miglojis
+          - būs miglojusi
+      - id: first person plural
+        values:
+          - esam miglojuši
+          - esam miglojušas
+          - bijām miglojuši
+          - bijām miglojušas
+          - būsim miglojuši
+          - būsim miglojušas
+      - id: second person plural
+        values:
+          - esat miglojuši
+          - esat miglojušas
+          - bijāt miglojuši
+          - bijāt miglojušas
+          - "būsiet miglojuši, būsit miglojuši"
+          - "būsiet miglojušas, būsit miglojušas"
+      - id: third person plural
+        values:
+          - ir miglojuši
+          - ir miglojušas
+          - bija miglojuši
+          - bija miglojušas
+          - būs miglojuši
+          - būs miglojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - miglo
+      - id: first person plural
+        values:
+          - miglosim
+      - id: second person plural
+        values:
+          - miglojiet
+      - id: third person, singular and plural
+        values:
+          - lai miglo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - miglojot
+          - miglošot
+      - id: second person, singular and plural
+        values:
+          - miglojot
+          - miglošot
+      - id: third person, singular and plural
+        values:
+          - miglojot
+          - miglošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot miglojis
+          - esot miglojuši
+          - esot miglojusi
+          - esot miglojušas
+      - id: perfect future
+        values:
+          - būšot miglojis
+          - būšot miglojuši
+          - būšot miglojusi
+          - būšot miglojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - miglotu
+          - miglotu
+          - miglotu
+          - miglotu
+      - id: past
+        values:
+          - būtu miglojis
+          - būtu miglojuši
+          - būtu miglojusi
+          - būtu miglojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmiglo
+      - id: past
+        values:
+          - bija jāmiglo
+      - id: future
+        values:
+          - būs jāmiglo
+      - id: reported
+        values:
+          - esot jāmiglo
+      - id: conditional
+        values:
+          - būtu jāmiglo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - miglojošs
+          - miglojoši
+          - miglojoša
+          - miglojošas
+      - id: partly declinable
+        values:
+          - miglodams
+          - miglodami
+          - miglodama
+          - miglodamas
+      - id: indeclinable -ot
+        values:
+          - miglojot
+          - miglojot
+          - miglojot
+          - miglojot
+      - id: indeclinable -am
+        values:
+          - miglojam
+          - miglojam
+          - miglojam
+          - miglojam
+      - id: past active
+        values:
+          - miglojis
+          - miglojuši
+          - miglojusi
+          - miglojušas
+      - id: present passive
+        values:
+          - miglojams
+          - miglojami
+          - miglojama
+          - miglojamas
+      - id: past passive
+        values:
+          - miglots
+          - migloti
+          - miglota
+          - miglotas

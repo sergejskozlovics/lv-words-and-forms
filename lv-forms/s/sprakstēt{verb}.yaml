@@ -1,0 +1,244 @@
+entry: sprakstēt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sprakstu
+          - sprakstēju
+          - sprakstēšu
+      - id: second person singular
+        values:
+          - spraksti
+          - sprakstēji
+          - sprakstēsi
+      - id: third person singular
+        values:
+          - sprakst
+          - sprakstēja
+          - sprakstēs
+      - id: first person plural
+        values:
+          - sprakstam
+          - sprakstējām
+          - sprakstēsim
+      - id: second person plural
+        values:
+          - sprakstat
+          - sprakstējāt
+          - "sprakstēsiet, sprakstēsit"
+      - id: third person plural
+        values:
+          - sprakst
+          - sprakstēja
+          - sprakstēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu sprakstējis
+          - esmu sprakstējusi
+          - biju sprakstējis
+          - biju sprakstējusi
+          - būšu sprakstējis
+          - būšu sprakstējusi
+      - id: second person singular
+        values:
+          - esi sprakstējis
+          - esi sprakstējusi
+          - biji sprakstējis
+          - biji sprakstējusi
+          - būsi sprakstējis
+          - būsi sprakstējusi
+      - id: third person singular
+        values:
+          - ir sprakstējis
+          - ir sprakstējusi
+          - bija sprakstējis
+          - bija sprakstējusi
+          - būs sprakstējis
+          - būs sprakstējusi
+      - id: first person plural
+        values:
+          - esam sprakstējuši
+          - esam sprakstējušas
+          - bijām sprakstējuši
+          - bijām sprakstējušas
+          - būsim sprakstējuši
+          - būsim sprakstējušas
+      - id: second person plural
+        values:
+          - esat sprakstējuši
+          - esat sprakstējušas
+          - bijāt sprakstējuši
+          - bijāt sprakstējušas
+          - "būsiet sprakstējuši, būsit sprakstējuši"
+          - "būsiet sprakstējušas, būsit sprakstējušas"
+      - id: third person plural
+        values:
+          - ir sprakstējuši
+          - ir sprakstējušas
+          - bija sprakstējuši
+          - bija sprakstējušas
+          - būs sprakstējuši
+          - būs sprakstējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - spraksti
+      - id: first person plural
+        values:
+          - "sprakstēsim, sprakstam"
+      - id: second person plural
+        values:
+          - sprakstiet
+      - id: third person, singular and plural
+        values:
+          - lai sprakst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sprakstot
+          - sprakstēšot
+      - id: second person, singular and plural
+        values:
+          - sprakstot
+          - sprakstēšot
+      - id: third person, singular and plural
+        values:
+          - sprakstot
+          - sprakstēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot sprakstējis
+          - esot sprakstējuši
+          - esot sprakstējusi
+          - esot sprakstējušas
+      - id: perfect future
+        values:
+          - būšot sprakstējis
+          - būšot sprakstējuši
+          - būšot sprakstējusi
+          - būšot sprakstējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sprakstētu
+          - sprakstētu
+          - sprakstētu
+          - sprakstētu
+      - id: past
+        values:
+          - būtu sprakstējis
+          - būtu sprakstējuši
+          - būtu sprakstējusi
+          - būtu sprakstējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsprakst
+      - id: past
+        values:
+          - bija jāsprakst
+      - id: future
+        values:
+          - būs jāsprakst
+      - id: reported
+        values:
+          - esot jāsprakst
+      - id: conditional
+        values:
+          - būtu jāsprakst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sprakstošs
+          - sprakstoši
+          - sprakstoša
+          - sprakstošas
+      - id: partly declinable
+        values:
+          - sprakstēdams
+          - sprakstēdami
+          - sprakstēdama
+          - sprakstēdamas
+      - id: indeclinable -ot
+        values:
+          - sprakstot
+          - sprakstot
+          - sprakstot
+          - sprakstot
+      - id: indeclinable -am
+        values:
+          - sprakstam
+          - sprakstam
+          - sprakstam
+          - sprakstam
+      - id: past active
+        values:
+          - sprakstējis
+          - sprakstējuši
+          - sprakstējusi
+          - sprakstējušas
+      - id: present passive
+        values:
+          - sprakstams
+          - sprakstami
+          - sprakstama
+          - sprakstamas
+      - id: past passive
+        values:
+          - sprakstēts
+          - sprakstēti
+          - sprakstēta
+          - sprakstētas

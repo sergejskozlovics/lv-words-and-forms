@@ -1,0 +1,244 @@
+entry: iznirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - iznirstu
+          - izniru
+          - izniršu
+      - id: second person singular
+        values:
+          - iznirsti
+          - izniri
+          - iznirsi
+      - id: third person singular
+        values:
+          - iznirst
+          - iznira
+          - iznirs
+      - id: first person plural
+        values:
+          - iznirstam
+          - iznirām
+          - iznirsim
+      - id: second person plural
+        values:
+          - iznirstat
+          - iznirāt
+          - "iznirsiet, iznirsit"
+      - id: third person plural
+        values:
+          - iznirst
+          - iznira
+          - iznirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu izniris
+          - esmu iznirusi
+          - biju izniris
+          - biju iznirusi
+          - būšu izniris
+          - būšu iznirusi
+      - id: second person singular
+        values:
+          - esi izniris
+          - esi iznirusi
+          - biji izniris
+          - biji iznirusi
+          - būsi izniris
+          - būsi iznirusi
+      - id: third person singular
+        values:
+          - ir izniris
+          - ir iznirusi
+          - bija izniris
+          - bija iznirusi
+          - būs izniris
+          - būs iznirusi
+      - id: first person plural
+        values:
+          - esam izniruši
+          - esam iznirušas
+          - bijām izniruši
+          - bijām iznirušas
+          - būsim izniruši
+          - būsim iznirušas
+      - id: second person plural
+        values:
+          - esat izniruši
+          - esat iznirušas
+          - bijāt izniruši
+          - bijāt iznirušas
+          - "būsiet izniruši, būsit izniruši"
+          - "būsiet iznirušas, būsit iznirušas"
+      - id: third person plural
+        values:
+          - ir izniruši
+          - ir iznirušas
+          - bija izniruši
+          - bija iznirušas
+          - būs izniruši
+          - būs iznirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iznirsti
+      - id: first person plural
+        values:
+          - "iznirsim, iznirstam"
+      - id: second person plural
+        values:
+          - iznirstiet
+      - id: third person, singular and plural
+        values:
+          - lai iznirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iznirstot
+          - izniršot
+      - id: second person, singular and plural
+        values:
+          - iznirstot
+          - izniršot
+      - id: third person, singular and plural
+        values:
+          - iznirstot
+          - izniršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot izniris
+          - esot izniruši
+          - esot iznirusi
+          - esot iznirušas
+      - id: perfect future
+        values:
+          - būšot izniris
+          - būšot izniruši
+          - būšot iznirusi
+          - būšot iznirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iznirtu
+          - iznirtu
+          - iznirtu
+          - iznirtu
+      - id: past
+        values:
+          - būtu izniris
+          - būtu izniruši
+          - būtu iznirusi
+          - būtu iznirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiznirst
+      - id: past
+        values:
+          - bija jāiznirst
+      - id: future
+        values:
+          - būs jāiznirst
+      - id: reported
+        values:
+          - esot jāiznirst
+      - id: conditional
+        values:
+          - būtu jāiznirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iznirstošs
+          - iznirstoši
+          - iznirstoša
+          - iznirstošas
+      - id: partly declinable
+        values:
+          - iznirdams
+          - iznirdami
+          - iznirdama
+          - iznirdamas
+      - id: indeclinable -ot
+        values:
+          - iznirstot
+          - iznirstot
+          - iznirstot
+          - iznirstot
+      - id: indeclinable -am
+        values:
+          - iznirstam
+          - iznirstam
+          - iznirstam
+          - iznirstam
+      - id: past active
+        values:
+          - izniris
+          - izniruši
+          - iznirusi
+          - iznirušas
+      - id: present passive
+        values:
+          - iznirstams
+          - iznirstami
+          - iznirstama
+          - iznirstamas
+      - id: past passive
+        values:
+          - iznirts
+          - iznirti
+          - iznirta
+          - iznirtas

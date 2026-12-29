@@ -1,0 +1,244 @@
+entry: nolemt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nolemju
+          - "**nolēmu**"
+          - nolemšu
+      - id: second person singular
+        values:
+          - nolem
+          - "**nolēmi**"
+          - nolemsi
+      - id: third person singular
+        values:
+          - nolemj
+          - "**nolēma**"
+          - nolems
+      - id: first person plural
+        values:
+          - nolemjam
+          - "**nolēmām**"
+          - nolemsim
+      - id: second person plural
+        values:
+          - nolemjat
+          - "**nolēmāt**"
+          - "nolemsiet, nolemsit"
+      - id: third person plural
+        values:
+          - nolemj
+          - "**nolēma**"
+          - nolems
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nolēmis**"
+          - "esmu **nolēmusi**"
+          - "biju **nolēmis**"
+          - "biju **nolēmusi**"
+          - "būšu **nolēmis**"
+          - "būšu **nolēmusi**"
+      - id: second person singular
+        values:
+          - "esi **nolēmis**"
+          - "esi **nolēmusi**"
+          - "biji **nolēmis**"
+          - "biji **nolēmusi**"
+          - "būsi **nolēmis**"
+          - "būsi **nolēmusi**"
+      - id: third person singular
+        values:
+          - "ir **nolēmis**"
+          - "ir **nolēmusi**"
+          - "bija **nolēmis**"
+          - "bija **nolēmusi**"
+          - "būs **nolēmis**"
+          - "būs **nolēmusi**"
+      - id: first person plural
+        values:
+          - "esam **nolēmuši**"
+          - "esam **nolēmušas**"
+          - "bijām **nolēmuši**"
+          - "bijām **nolēmušas**"
+          - "būsim **nolēmuši**"
+          - "būsim **nolēmušas**"
+      - id: second person plural
+        values:
+          - "esat **nolēmuši**"
+          - "esat **nolēmušas**"
+          - "bijāt **nolēmuši**"
+          - "bijāt **nolēmušas**"
+          - "būsiet **nolēmuši**, būsit **nolēmuši**"
+          - "būsiet **nolēmušas**, būsit **nolēmušas**"
+      - id: third person plural
+        values:
+          - "ir **nolēmuši**"
+          - "ir **nolēmušas**"
+          - "bija **nolēmuši**"
+          - "bija **nolēmušas**"
+          - "būs **nolēmuši**"
+          - "būs **nolēmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nolem
+      - id: first person plural
+        values:
+          - nolemsim
+      - id: second person plural
+        values:
+          - nolemiet
+      - id: third person, singular and plural
+        values:
+          - lai nolemj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nolemjot
+          - nolemšot
+      - id: second person, singular and plural
+        values:
+          - nolemjot
+          - nolemšot
+      - id: third person, singular and plural
+        values:
+          - nolemjot
+          - nolemšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nolēmis**"
+          - "esot **nolēmuši**"
+          - "esot **nolēmusi**"
+          - "esot **nolēmušas**"
+      - id: perfect future
+        values:
+          - "būšot **nolēmis**"
+          - "būšot **nolēmuši**"
+          - "būšot **nolēmusi**"
+          - "būšot **nolēmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nolemtu
+          - nolemtu
+          - nolemtu
+          - nolemtu
+      - id: past
+        values:
+          - "būtu **nolēmis**"
+          - "būtu **nolēmuši**"
+          - "būtu **nolēmusi**"
+          - "būtu **nolēmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānolemj
+      - id: past
+        values:
+          - bija jānolemj
+      - id: future
+        values:
+          - būs jānolemj
+      - id: reported
+        values:
+          - esot jānolemj
+      - id: conditional
+        values:
+          - būtu jānolemj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nolemjošs
+          - nolemjoši
+          - nolemjoša
+          - nolemjošas
+      - id: partly declinable
+        values:
+          - nolemdams
+          - nolemdami
+          - nolemdama
+          - nolemdamas
+      - id: indeclinable -ot
+        values:
+          - nolemjot
+          - nolemjot
+          - nolemjot
+          - nolemjot
+      - id: indeclinable -am
+        values:
+          - nolemjam
+          - nolemjam
+          - nolemjam
+          - nolemjam
+      - id: past active
+        values:
+          - "**nolēmis**"
+          - "**nolēmuši**"
+          - "**nolēmusi**"
+          - "**nolēmušas**"
+      - id: present passive
+        values:
+          - nolemjams
+          - nolemjami
+          - nolemjama
+          - nolemjamas
+      - id: past passive
+        values:
+          - nolemts
+          - nolemti
+          - nolemta
+          - nolemtas

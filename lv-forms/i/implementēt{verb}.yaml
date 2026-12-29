@@ -1,0 +1,244 @@
+entry: implementēt
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - implementēju
+          - implementēju
+          - implementēšu
+      - id: second person singular
+        values:
+          - implementē
+          - implementēji
+          - implementēsi
+      - id: third person singular
+        values:
+          - implementē
+          - implementēja
+          - implementēs
+      - id: first person plural
+        values:
+          - implementējam
+          - implementējām
+          - implementēsim
+      - id: second person plural
+        values:
+          - implementējat
+          - implementējāt
+          - "implementēsiet, implementēsit"
+      - id: third person plural
+        values:
+          - implementē
+          - implementēja
+          - implementēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu implementējis
+          - esmu implementējusi
+          - biju implementējis
+          - biju implementējusi
+          - būšu implementējis
+          - būšu implementējusi
+      - id: second person singular
+        values:
+          - esi implementējis
+          - esi implementējusi
+          - biji implementējis
+          - biji implementējusi
+          - būsi implementējis
+          - būsi implementējusi
+      - id: third person singular
+        values:
+          - ir implementējis
+          - ir implementējusi
+          - bija implementējis
+          - bija implementējusi
+          - būs implementējis
+          - būs implementējusi
+      - id: first person plural
+        values:
+          - esam implementējuši
+          - esam implementējušas
+          - bijām implementējuši
+          - bijām implementējušas
+          - būsim implementējuši
+          - būsim implementējušas
+      - id: second person plural
+        values:
+          - esat implementējuši
+          - esat implementējušas
+          - bijāt implementējuši
+          - bijāt implementējušas
+          - "būsiet implementējuši, būsit implementējuši"
+          - "būsiet implementējušas, būsit implementējušas"
+      - id: third person plural
+        values:
+          - ir implementējuši
+          - ir implementējušas
+          - bija implementējuši
+          - bija implementējušas
+          - būs implementējuši
+          - būs implementējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - implementē
+      - id: first person plural
+        values:
+          - "implementēsim, implementējam"
+      - id: second person plural
+        values:
+          - implementējiet
+      - id: third person, singular and plural
+        values:
+          - lai implementē
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - implementējot
+          - implementēšot
+      - id: second person, singular and plural
+        values:
+          - implementējot
+          - implementēšot
+      - id: third person, singular and plural
+        values:
+          - implementējot
+          - implementēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot implementējis
+          - esot implementējuši
+          - esot implementējusi
+          - esot implementējušas
+      - id: perfect future
+        values:
+          - būšot implementējis
+          - būšot implementējuši
+          - būšot implementējusi
+          - būšot implementējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - implementētu
+          - implementētu
+          - implementētu
+          - implementētu
+      - id: past
+        values:
+          - būtu implementējis
+          - būtu implementējuši
+          - būtu implementējusi
+          - būtu implementējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāimplementē
+      - id: past
+        values:
+          - bija jāimplementē
+      - id: future
+        values:
+          - būs jāimplementē
+      - id: reported
+        values:
+          - esot jāimplementē
+      - id: conditional
+        values:
+          - būtu jāimplementē
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - implementējošs
+          - implementējoši
+          - implementējoša
+          - implementējošas
+      - id: partly declinable
+        values:
+          - implementēdams
+          - implementēdami
+          - implementēdama
+          - implementēdamas
+      - id: indeclinable -ot
+        values:
+          - implementējot
+          - implementējot
+          - implementējot
+          - implementējot
+      - id: indeclinable -am
+        values:
+          - implementējam
+          - implementējam
+          - implementējam
+          - implementējam
+      - id: past active
+        values:
+          - implementējis
+          - implementējuši
+          - implementējusi
+          - implementējušas
+      - id: present passive
+        values:
+          - implementējams
+          - implementējami
+          - implementējama
+          - implementējamas
+      - id: past passive
+        values:
+          - implementēts
+          - implementēti
+          - implementēta
+          - implementētas

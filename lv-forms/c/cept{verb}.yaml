@@ -1,0 +1,244 @@
+entry: cept
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "cepu, cepju"
+          - cepu
+          - cepšu
+      - id: second person singular
+        values:
+          - cep
+          - cepi
+          - cepsi
+      - id: third person singular
+        values:
+          - "cep, cepj"
+          - cepa
+          - ceps
+      - id: first person plural
+        values:
+          - "cepam, cepjam"
+          - cepām
+          - cepsim
+      - id: second person plural
+        values:
+          - "cepat, cepjat"
+          - cepāt
+          - "cepsiet, cepsit"
+      - id: third person plural
+        values:
+          - "cep, cepj"
+          - cepa
+          - ceps
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu cepis
+          - esmu cepusi
+          - biju cepis
+          - biju cepusi
+          - būšu cepis
+          - būšu cepusi
+      - id: second person singular
+        values:
+          - esi cepis
+          - esi cepusi
+          - biji cepis
+          - biji cepusi
+          - būsi cepis
+          - būsi cepusi
+      - id: third person singular
+        values:
+          - ir cepis
+          - ir cepusi
+          - bija cepis
+          - bija cepusi
+          - būs cepis
+          - būs cepusi
+      - id: first person plural
+        values:
+          - esam cepuši
+          - esam cepušas
+          - bijām cepuši
+          - bijām cepušas
+          - būsim cepuši
+          - būsim cepušas
+      - id: second person plural
+        values:
+          - esat cepuši
+          - esat cepušas
+          - bijāt cepuši
+          - bijāt cepušas
+          - "būsiet cepuši, būsit cepuši"
+          - "būsiet cepušas, būsit cepušas"
+      - id: third person plural
+        values:
+          - ir cepuši
+          - ir cepušas
+          - bija cepuši
+          - bija cepušas
+          - būs cepuši
+          - būs cepušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - cep
+      - id: first person plural
+        values:
+          - cepsim
+      - id: second person plural
+        values:
+          - cepiet
+      - id: third person, singular and plural
+        values:
+          - "lai cep, lai cepj"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "cepot, cepjot"
+          - cepšot
+      - id: second person, singular and plural
+        values:
+          - "cepot, cepjot"
+          - cepšot
+      - id: third person, singular and plural
+        values:
+          - "cepot, cepjot"
+          - cepšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot cepis
+          - esot cepuši
+          - esot cepusi
+          - esot cepušas
+      - id: perfect future
+        values:
+          - būšot cepis
+          - būšot cepuši
+          - būšot cepusi
+          - būšot cepušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ceptu
+          - ceptu
+          - ceptu
+          - ceptu
+      - id: past
+        values:
+          - būtu cepis
+          - būtu cepuši
+          - būtu cepusi
+          - būtu cepušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "jācep, jācepj"
+      - id: past
+        values:
+          - "bija jācep, bija jācepj"
+      - id: future
+        values:
+          - "būs jācep, būs jācepj"
+      - id: reported
+        values:
+          - "esot jācep, esot jācepj"
+      - id: conditional
+        values:
+          - "būtu jācep, būtu jācepj"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "cepošs, cepjošs"
+          - "cepoši, cepjoši"
+          - "cepoša, cepjoša"
+          - "cepošas, cepjošas"
+      - id: partly declinable
+        values:
+          - cepdams
+          - cepdami
+          - cepdama
+          - cepdamas
+      - id: indeclinable -ot
+        values:
+          - "cepot, cepjot"
+          - "cepot, cepjot"
+          - "cepot, cepjot"
+          - "cepot, cepjot"
+      - id: indeclinable -am
+        values:
+          - "cepam, cepjam"
+          - "cepam, cepjam"
+          - "cepam, cepjam"
+          - "cepam, cepjam"
+      - id: past active
+        values:
+          - cepis
+          - cepuši
+          - cepusi
+          - cepušas
+      - id: present passive
+        values:
+          - "cepams, cepjams"
+          - "cepami, cepjami"
+          - "cepama, cepjama"
+          - "cepamas, cepjamas"
+      - id: past passive
+        values:
+          - cepts
+          - cepti
+          - cepta
+          - ceptas

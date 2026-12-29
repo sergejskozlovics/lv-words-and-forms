@@ -1,0 +1,244 @@
+entry: izpaust
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izpaužu**"
+          - "**izpaudu**"
+          - "**izpaudīšu**"
+      - id: second person singular
+        values:
+          - "**izpaud**"
+          - "**izpaudi**"
+          - "**izpaudīsi**"
+      - id: third person singular
+        values:
+          - "**izpauž**"
+          - "**izpauda**"
+          - "**izpaudīs**"
+      - id: first person plural
+        values:
+          - "**izpaužam**"
+          - "**izpaudām**"
+          - "**izpaudīsim**"
+      - id: second person plural
+        values:
+          - "**izpaužat**"
+          - "**izpaudāt**"
+          - "**izpaudīsiet**, **izpaudīsit**"
+      - id: third person plural
+        values:
+          - "**izpauž**"
+          - "**izpauda**"
+          - "**izpaudīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izpaudis**"
+          - "esmu **izpaudusi**"
+          - "biju **izpaudis**"
+          - "biju **izpaudusi**"
+          - "būšu **izpaudis**"
+          - "būšu **izpaudusi**"
+      - id: second person singular
+        values:
+          - "esi **izpaudis**"
+          - "esi **izpaudusi**"
+          - "biji **izpaudis**"
+          - "biji **izpaudusi**"
+          - "būsi **izpaudis**"
+          - "būsi **izpaudusi**"
+      - id: third person singular
+        values:
+          - "ir **izpaudis**"
+          - "ir **izpaudusi**"
+          - "bija **izpaudis**"
+          - "bija **izpaudusi**"
+          - "būs **izpaudis**"
+          - "būs **izpaudusi**"
+      - id: first person plural
+        values:
+          - "esam **izpauduši**"
+          - "esam **izpaudušas**"
+          - "bijām **izpauduši**"
+          - "bijām **izpaudušas**"
+          - "būsim **izpauduši**"
+          - "būsim **izpaudušas**"
+      - id: second person plural
+        values:
+          - "esat **izpauduši**"
+          - "esat **izpaudušas**"
+          - "bijāt **izpauduši**"
+          - "bijāt **izpaudušas**"
+          - "būsiet **izpauduši**, būsit **izpauduši**"
+          - "būsiet **izpaudušas**, būsit **izpaudušas**"
+      - id: third person plural
+        values:
+          - "ir **izpauduši**"
+          - "ir **izpaudušas**"
+          - "bija **izpauduši**"
+          - "bija **izpaudušas**"
+          - "būs **izpauduši**"
+          - "būs **izpaudušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izpaud**"
+      - id: first person plural
+        values:
+          - "**izpaudīsim**"
+      - id: second person plural
+        values:
+          - "**izpaudiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izpauž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izpaužot**"
+          - "**izpaudīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**izpaužot**"
+          - "**izpaudīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**izpaužot**"
+          - "**izpaudīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izpaudis**"
+          - "esot **izpauduši**"
+          - "esot **izpaudusi**"
+          - "esot **izpaudušas**"
+      - id: perfect future
+        values:
+          - "būšot **izpaudis**"
+          - "būšot **izpauduši**"
+          - "būšot **izpaudusi**"
+          - "būšot **izpaudušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izpaustu
+          - izpaustu
+          - izpaustu
+          - izpaustu
+      - id: past
+        values:
+          - "būtu **izpaudis**"
+          - "būtu **izpauduši**"
+          - "būtu **izpaudusi**"
+          - "būtu **izpaudušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizpauž**"
+      - id: past
+        values:
+          - "bija **jāizpauž**"
+      - id: future
+        values:
+          - "būs **jāizpauž**"
+      - id: reported
+        values:
+          - "esot **jāizpauž**"
+      - id: conditional
+        values:
+          - "būtu **jāizpauž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izpaužošs**"
+          - "**izpaužoši**"
+          - "**izpaužoša**"
+          - "**izpaužošas**"
+      - id: partly declinable
+        values:
+          - "**izpauzdams**"
+          - "**izpauzdami**"
+          - "**izpauzdama**"
+          - "**izpauzdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**izpaužot**"
+          - "**izpaužot**"
+          - "**izpaužot**"
+          - "**izpaužot**"
+      - id: indeclinable -am
+        values:
+          - "**izpaužam**"
+          - "**izpaužam**"
+          - "**izpaužam**"
+          - "**izpaužam**"
+      - id: past active
+        values:
+          - "**izpaudis**"
+          - "**izpauduši**"
+          - "**izpaudusi**"
+          - "**izpaudušas**"
+      - id: present passive
+        values:
+          - "**izpaužams**"
+          - "**izpaužami**"
+          - "**izpaužama**"
+          - "**izpaužamas**"
+      - id: past passive
+        values:
+          - izpausts
+          - izpausti
+          - izpausta
+          - izpaustas

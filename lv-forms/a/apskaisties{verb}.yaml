@@ -1,0 +1,244 @@
+entry: apskaisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apskaišos**"
+          - "**apskaitos**"
+          - "**apskaitīšos**"
+      - id: second person singular
+        values:
+          - "**apskaities**"
+          - "**apskaities**"
+          - "**apskaitīsies**"
+      - id: third person singular
+        values:
+          - "**apskaišas**"
+          - "**apskaitās**"
+          - "**apskaitīsies**"
+      - id: first person plural
+        values:
+          - "**apskaišamies**"
+          - "**apskaitāmies**"
+          - "**apskaitīsimies**"
+      - id: second person plural
+        values:
+          - "**apskaišaties**"
+          - "**apskaitāties**"
+          - "**apskaitīsieties**, **apskaitīsities**"
+      - id: third person plural
+        values:
+          - "**apskaišas**"
+          - "**apskaitās**"
+          - "**apskaitīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apskaities**"
+          - "esmu **apskaitusies**"
+          - "biju **apskaities**"
+          - "biju **apskaitusies**"
+          - "būšu **apskaities**"
+          - "būšu **apskaitusies**"
+      - id: second person singular
+        values:
+          - "esi **apskaities**"
+          - "esi **apskaitusies**"
+          - "biji **apskaities**"
+          - "biji **apskaitusies**"
+          - "būsi **apskaities**"
+          - "būsi **apskaitusies**"
+      - id: third person singular
+        values:
+          - "ir **apskaities**"
+          - "ir **apskaitusies**"
+          - "bija **apskaities**"
+          - "bija **apskaitusies**"
+          - "būs **apskaities**"
+          - "būs **apskaitusies**"
+      - id: first person plural
+        values:
+          - "esam **apskaitušies**"
+          - "esam **apskaitušās**"
+          - "bijām **apskaitušies**"
+          - "bijām **apskaitušās**"
+          - "būsim **apskaitušies**"
+          - "būsim **apskaitušās**"
+      - id: second person plural
+        values:
+          - "esat **apskaitušies**"
+          - "esat **apskaitušās**"
+          - "bijāt **apskaitušies**"
+          - "bijāt **apskaitušās**"
+          - "būsiet **apskaitušies**, būsit **apskaitušies**"
+          - "būsiet **apskaitušās**, būsit **apskaitušās**"
+      - id: third person plural
+        values:
+          - "ir **apskaitušies**"
+          - "ir **apskaitušās**"
+          - "bija **apskaitušies**"
+          - "bija **apskaitušās**"
+          - "būs **apskaitušies**"
+          - "būs **apskaitušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apskaities**"
+      - id: first person plural
+        values:
+          - "**apskaitīsimies**, **apskaišamies**"
+      - id: second person plural
+        values:
+          - "**apskaitieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apskaišas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apskaišoties**"
+          - "**apskaitīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**apskaišoties**"
+          - "**apskaitīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**apskaišoties**"
+          - "**apskaitīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apskaities**"
+          - "esot **apskaitušies**"
+          - "esot **apskaitusies**"
+          - "esot **apskaitušās**"
+      - id: perfect future
+        values:
+          - "būšot **apskaities**"
+          - "būšot **apskaitušies**"
+          - "būšot **apskaitusies**"
+          - "būšot **apskaitušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apskaistos
+          - apskaistos
+          - apskaistos
+          - apskaistos
+      - id: past
+        values:
+          - "būtu **apskaities**"
+          - "būtu **apskaitušies**"
+          - "būtu **apskaitusies**"
+          - "būtu **apskaitušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapskaišas**"
+      - id: past
+        values:
+          - "bija **jāapskaišas**"
+      - id: future
+        values:
+          - "būs **jāapskaišas**"
+      - id: reported
+        values:
+          - "esot **jāapskaišas**"
+      - id: conditional
+        values:
+          - "būtu **jāapskaišas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - apskaistošies
+          - apskaistošies
+          - apskaistošās
+          - apskaistošās
+      - id: partly declinable
+        values:
+          - "**apskaizdamies**"
+          - "**apskaizdamies**"
+          - "**apskaizdamās**"
+          - "**apskaizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**apskaišoties**"
+          - "**apskaišoties**"
+          - "**apskaišoties**"
+          - "**apskaišoties**"
+      - id: indeclinable -am
+        values:
+          - "**apskaišamies**"
+          - "**apskaišamies**"
+          - "**apskaišamies**"
+          - "**apskaišamies**"
+      - id: past active
+        values:
+          - "**apskaities**"
+          - "**apskaitušies**"
+          - "**apskaitusies**"
+          - "**apskaitušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

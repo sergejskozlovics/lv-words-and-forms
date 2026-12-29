@@ -1,0 +1,244 @@
+entry: testot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - testoju
+          - testoju
+          - testošu
+      - id: second person singular
+        values:
+          - testo
+          - testoji
+          - testosi
+      - id: third person singular
+        values:
+          - testo
+          - testoja
+          - testos
+      - id: first person plural
+        values:
+          - testojam
+          - testojām
+          - testosim
+      - id: second person plural
+        values:
+          - testojat
+          - testojāt
+          - "testosiet, testosit"
+      - id: third person plural
+        values:
+          - testo
+          - testoja
+          - testos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu testojis
+          - esmu testojusi
+          - biju testojis
+          - biju testojusi
+          - būšu testojis
+          - būšu testojusi
+      - id: second person singular
+        values:
+          - esi testojis
+          - esi testojusi
+          - biji testojis
+          - biji testojusi
+          - būsi testojis
+          - būsi testojusi
+      - id: third person singular
+        values:
+          - ir testojis
+          - ir testojusi
+          - bija testojis
+          - bija testojusi
+          - būs testojis
+          - būs testojusi
+      - id: first person plural
+        values:
+          - esam testojuši
+          - esam testojušas
+          - bijām testojuši
+          - bijām testojušas
+          - būsim testojuši
+          - būsim testojušas
+      - id: second person plural
+        values:
+          - esat testojuši
+          - esat testojušas
+          - bijāt testojuši
+          - bijāt testojušas
+          - "būsiet testojuši, būsit testojuši"
+          - "būsiet testojušas, būsit testojušas"
+      - id: third person plural
+        values:
+          - ir testojuši
+          - ir testojušas
+          - bija testojuši
+          - bija testojušas
+          - būs testojuši
+          - būs testojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - testo
+      - id: first person plural
+        values:
+          - "testosim, testojam"
+      - id: second person plural
+        values:
+          - testojiet
+      - id: third person, singular and plural
+        values:
+          - lai testo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - testojot
+          - testošot
+      - id: second person, singular and plural
+        values:
+          - testojot
+          - testošot
+      - id: third person, singular and plural
+        values:
+          - testojot
+          - testošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot testojis
+          - esot testojuši
+          - esot testojusi
+          - esot testojušas
+      - id: perfect future
+        values:
+          - būšot testojis
+          - būšot testojuši
+          - būšot testojusi
+          - būšot testojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - testotu
+          - testotu
+          - testotu
+          - testotu
+      - id: past
+        values:
+          - būtu testojis
+          - būtu testojuši
+          - būtu testojusi
+          - būtu testojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jātesto
+      - id: past
+        values:
+          - bija jātesto
+      - id: future
+        values:
+          - būs jātesto
+      - id: reported
+        values:
+          - esot jātesto
+      - id: conditional
+        values:
+          - būtu jātesto
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - testojošs
+          - testojoši
+          - testojoša
+          - testojošas
+      - id: partly declinable
+        values:
+          - testodams
+          - testodami
+          - testodama
+          - testodamas
+      - id: indeclinable -ot
+        values:
+          - testojot
+          - testojot
+          - testojot
+          - testojot
+      - id: indeclinable -am
+        values:
+          - testojam
+          - testojam
+          - testojam
+          - testojam
+      - id: past active
+        values:
+          - testojis
+          - testojuši
+          - testojusi
+          - testojušas
+      - id: present passive
+        values:
+          - testojams
+          - testojami
+          - testojama
+          - testojamas
+      - id: past passive
+        values:
+          - testots
+          - testoti
+          - testota
+          - testotas

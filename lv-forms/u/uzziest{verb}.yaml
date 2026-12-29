@@ -1,0 +1,244 @@
+entry: uzziest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**uzziežu**"
+          - "**uzziedu**"
+          - "**uzziedīšu**"
+      - id: second person singular
+        values:
+          - "**uzzied**"
+          - "**uzziedi**"
+          - "**uzziedīsi**"
+      - id: third person singular
+        values:
+          - "**uzziež**"
+          - "**uzzieda**"
+          - "**uzziedīs**"
+      - id: first person plural
+        values:
+          - "**uzziežam**"
+          - "**uzziedām**"
+          - "**uzziedīsim**"
+      - id: second person plural
+        values:
+          - "**uzziežat**"
+          - "**uzziedāt**"
+          - "**uzziedīsiet**, **uzziedīsit**"
+      - id: third person plural
+        values:
+          - "**uzziež**"
+          - "**uzzieda**"
+          - "**uzziedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **uzziedis**"
+          - "esmu **uzziedusi**"
+          - "biju **uzziedis**"
+          - "biju **uzziedusi**"
+          - "būšu **uzziedis**"
+          - "būšu **uzziedusi**"
+      - id: second person singular
+        values:
+          - "esi **uzziedis**"
+          - "esi **uzziedusi**"
+          - "biji **uzziedis**"
+          - "biji **uzziedusi**"
+          - "būsi **uzziedis**"
+          - "būsi **uzziedusi**"
+      - id: third person singular
+        values:
+          - "ir **uzziedis**"
+          - "ir **uzziedusi**"
+          - "bija **uzziedis**"
+          - "bija **uzziedusi**"
+          - "būs **uzziedis**"
+          - "būs **uzziedusi**"
+      - id: first person plural
+        values:
+          - "esam **uzzieduši**"
+          - "esam **uzziedušas**"
+          - "bijām **uzzieduši**"
+          - "bijām **uzziedušas**"
+          - "būsim **uzzieduši**"
+          - "būsim **uzziedušas**"
+      - id: second person plural
+        values:
+          - "esat **uzzieduši**"
+          - "esat **uzziedušas**"
+          - "bijāt **uzzieduši**"
+          - "bijāt **uzziedušas**"
+          - "būsiet **uzzieduši**, būsit **uzzieduši**"
+          - "būsiet **uzziedušas**, būsit **uzziedušas**"
+      - id: third person plural
+        values:
+          - "ir **uzzieduši**"
+          - "ir **uzziedušas**"
+          - "bija **uzzieduši**"
+          - "bija **uzziedušas**"
+          - "būs **uzzieduši**"
+          - "būs **uzziedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**uzzied**"
+      - id: first person plural
+        values:
+          - "**uzziedīsim**"
+      - id: second person plural
+        values:
+          - "**uzziediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **uzziež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**uzziežot**"
+          - "**uzziedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**uzziežot**"
+          - "**uzziedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**uzziežot**"
+          - "**uzziedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **uzziedis**"
+          - "esot **uzzieduši**"
+          - "esot **uzziedusi**"
+          - "esot **uzziedušas**"
+      - id: perfect future
+        values:
+          - "būšot **uzziedis**"
+          - "būšot **uzzieduši**"
+          - "būšot **uzziedusi**"
+          - "būšot **uzziedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uzziestu
+          - uzziestu
+          - uzziestu
+          - uzziestu
+      - id: past
+        values:
+          - "būtu **uzziedis**"
+          - "būtu **uzzieduši**"
+          - "būtu **uzziedusi**"
+          - "būtu **uzziedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāuzziež**"
+      - id: past
+        values:
+          - "bija **jāuzziež**"
+      - id: future
+        values:
+          - "būs **jāuzziež**"
+      - id: reported
+        values:
+          - "esot **jāuzziež**"
+      - id: conditional
+        values:
+          - "būtu **jāuzziež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**uzziežošs**"
+          - "**uzziežoši**"
+          - "**uzziežoša**"
+          - "**uzziežošas**"
+      - id: partly declinable
+        values:
+          - "**uzziezdams**"
+          - "**uzziezdami**"
+          - "**uzziezdama**"
+          - "**uzziezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**uzziežot**"
+          - "**uzziežot**"
+          - "**uzziežot**"
+          - "**uzziežot**"
+      - id: indeclinable -am
+        values:
+          - "**uzziežam**"
+          - "**uzziežam**"
+          - "**uzziežam**"
+          - "**uzziežam**"
+      - id: past active
+        values:
+          - "**uzziedis**"
+          - "**uzzieduši**"
+          - "**uzziedusi**"
+          - "**uzziedušas**"
+      - id: present passive
+        values:
+          - "**uzziežams**"
+          - "**uzziežami**"
+          - "**uzziežama**"
+          - "**uzziežamas**"
+      - id: past passive
+        values:
+          - uzziests
+          - uzziesti
+          - uzziesta
+          - uzziestas

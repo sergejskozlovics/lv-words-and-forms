@@ -1,0 +1,244 @@
+entry: ietīt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ietinu**"
+          - "**ietinu**"
+          - ietīšu
+      - id: second person singular
+        values:
+          - "**ietin**"
+          - "**ietini**"
+          - ietīsi
+      - id: third person singular
+        values:
+          - "**ietin**"
+          - "**ietina**"
+          - ietīs
+      - id: first person plural
+        values:
+          - "**ietinam**"
+          - "**ietinām**"
+          - ietīsim
+      - id: second person plural
+        values:
+          - "**ietinat**"
+          - "**ietināt**"
+          - "ietīsiet, ietīsit"
+      - id: third person plural
+        values:
+          - "**ietin**"
+          - "**ietina**"
+          - ietīs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ietinis**"
+          - "esmu **ietinusi**"
+          - "biju **ietinis**"
+          - "biju **ietinusi**"
+          - "būšu **ietinis**"
+          - "būšu **ietinusi**"
+      - id: second person singular
+        values:
+          - "esi **ietinis**"
+          - "esi **ietinusi**"
+          - "biji **ietinis**"
+          - "biji **ietinusi**"
+          - "būsi **ietinis**"
+          - "būsi **ietinusi**"
+      - id: third person singular
+        values:
+          - "ir **ietinis**"
+          - "ir **ietinusi**"
+          - "bija **ietinis**"
+          - "bija **ietinusi**"
+          - "būs **ietinis**"
+          - "būs **ietinusi**"
+      - id: first person plural
+        values:
+          - "esam **ietinuši**"
+          - "esam **ietinušas**"
+          - "bijām **ietinuši**"
+          - "bijām **ietinušas**"
+          - "būsim **ietinuši**"
+          - "būsim **ietinušas**"
+      - id: second person plural
+        values:
+          - "esat **ietinuši**"
+          - "esat **ietinušas**"
+          - "bijāt **ietinuši**"
+          - "bijāt **ietinušas**"
+          - "būsiet **ietinuši**, būsit **ietinuši**"
+          - "būsiet **ietinušas**, būsit **ietinušas**"
+      - id: third person plural
+        values:
+          - "ir **ietinuši**"
+          - "ir **ietinušas**"
+          - "bija **ietinuši**"
+          - "bija **ietinušas**"
+          - "būs **ietinuši**"
+          - "būs **ietinušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**ietin**"
+      - id: first person plural
+        values:
+          - ietīsim
+      - id: second person plural
+        values:
+          - "**ietiniet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **ietin**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ietinot**"
+          - ietīšot
+      - id: second person, singular and plural
+        values:
+          - "**ietinot**"
+          - ietīšot
+      - id: third person, singular and plural
+        values:
+          - "**ietinot**"
+          - ietīšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ietinis**"
+          - "esot **ietinuši**"
+          - "esot **ietinusi**"
+          - "esot **ietinušas**"
+      - id: perfect future
+        values:
+          - "būšot **ietinis**"
+          - "būšot **ietinuši**"
+          - "būšot **ietinusi**"
+          - "būšot **ietinušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ietītu
+          - ietītu
+          - ietītu
+          - ietītu
+      - id: past
+        values:
+          - "būtu **ietinis**"
+          - "būtu **ietinuši**"
+          - "būtu **ietinusi**"
+          - "būtu **ietinušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāietin**"
+      - id: past
+        values:
+          - "bija **jāietin**"
+      - id: future
+        values:
+          - "būs **jāietin**"
+      - id: reported
+        values:
+          - "esot **jāietin**"
+      - id: conditional
+        values:
+          - "būtu **jāietin**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ietinošs**"
+          - "**ietinoši**"
+          - "**ietinoša**"
+          - "**ietinošas**"
+      - id: partly declinable
+        values:
+          - ietīdams
+          - ietīdami
+          - ietīdama
+          - ietīdamas
+      - id: indeclinable -ot
+        values:
+          - "**ietinot**"
+          - "**ietinot**"
+          - "**ietinot**"
+          - "**ietinot**"
+      - id: indeclinable -am
+        values:
+          - "**ietinam**"
+          - "**ietinam**"
+          - "**ietinam**"
+          - "**ietinam**"
+      - id: past active
+        values:
+          - "**ietinis**"
+          - "**ietinuši**"
+          - "**ietinusi**"
+          - "**ietinušas**"
+      - id: present passive
+        values:
+          - "**ietinams**"
+          - "**ietinami**"
+          - "**ietinama**"
+          - "**ietinamas**"
+      - id: past passive
+        values:
+          - ietīts
+          - ietīti
+          - ietīta
+          - ietītas

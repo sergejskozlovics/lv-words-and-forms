@@ -1,0 +1,244 @@
+entry: robot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - roboju
+          - roboju
+          - robošu
+      - id: second person singular
+        values:
+          - robo
+          - roboji
+          - robosi
+      - id: third person singular
+        values:
+          - robo
+          - roboja
+          - robos
+      - id: first person plural
+        values:
+          - robojam
+          - robojām
+          - robosim
+      - id: second person plural
+        values:
+          - robojat
+          - robojāt
+          - "robosiet, robosit"
+      - id: third person plural
+        values:
+          - robo
+          - roboja
+          - robos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu robojis
+          - esmu robojusi
+          - biju robojis
+          - biju robojusi
+          - būšu robojis
+          - būšu robojusi
+      - id: second person singular
+        values:
+          - esi robojis
+          - esi robojusi
+          - biji robojis
+          - biji robojusi
+          - būsi robojis
+          - būsi robojusi
+      - id: third person singular
+        values:
+          - ir robojis
+          - ir robojusi
+          - bija robojis
+          - bija robojusi
+          - būs robojis
+          - būs robojusi
+      - id: first person plural
+        values:
+          - esam robojuši
+          - esam robojušas
+          - bijām robojuši
+          - bijām robojušas
+          - būsim robojuši
+          - būsim robojušas
+      - id: second person plural
+        values:
+          - esat robojuši
+          - esat robojušas
+          - bijāt robojuši
+          - bijāt robojušas
+          - "būsiet robojuši, būsit robojuši"
+          - "būsiet robojušas, būsit robojušas"
+      - id: third person plural
+        values:
+          - ir robojuši
+          - ir robojušas
+          - bija robojuši
+          - bija robojušas
+          - būs robojuši
+          - būs robojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - robo
+      - id: first person plural
+        values:
+          - robosim
+      - id: second person plural
+        values:
+          - robojiet
+      - id: third person, singular and plural
+        values:
+          - lai robo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - robojot
+          - robošot
+      - id: second person, singular and plural
+        values:
+          - robojot
+          - robošot
+      - id: third person, singular and plural
+        values:
+          - robojot
+          - robošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot robojis
+          - esot robojuši
+          - esot robojusi
+          - esot robojušas
+      - id: perfect future
+        values:
+          - būšot robojis
+          - būšot robojuši
+          - būšot robojusi
+          - būšot robojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - robotu
+          - robotu
+          - robotu
+          - robotu
+      - id: past
+        values:
+          - būtu robojis
+          - būtu robojuši
+          - būtu robojusi
+          - būtu robojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jārobo
+      - id: past
+        values:
+          - bija jārobo
+      - id: future
+        values:
+          - būs jārobo
+      - id: reported
+        values:
+          - esot jārobo
+      - id: conditional
+        values:
+          - būtu jārobo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - robojošs
+          - robojoši
+          - robojoša
+          - robojošas
+      - id: partly declinable
+        values:
+          - robodams
+          - robodami
+          - robodama
+          - robodamas
+      - id: indeclinable -ot
+        values:
+          - robojot
+          - robojot
+          - robojot
+          - robojot
+      - id: indeclinable -am
+        values:
+          - robojam
+          - robojam
+          - robojam
+          - robojam
+      - id: past active
+        values:
+          - robojis
+          - robojuši
+          - robojusi
+          - robojušas
+      - id: present passive
+        values:
+          - robojams
+          - robojami
+          - robojama
+          - robojamas
+      - id: past passive
+        values:
+          - robots
+          - roboti
+          - robota
+          - robotas

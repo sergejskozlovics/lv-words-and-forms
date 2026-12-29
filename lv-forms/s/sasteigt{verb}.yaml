@@ -1,0 +1,244 @@
+entry: sasteigt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sasteidzu**"
+          - "**sasteidzu**"
+          - sasteigšu
+      - id: second person singular
+        values:
+          - "**sasteidz**"
+          - "**sasteidzi**"
+          - sasteigsi
+      - id: third person singular
+        values:
+          - "**sasteidz**"
+          - "**sasteidza**"
+          - sasteigs
+      - id: first person plural
+        values:
+          - "**sasteidzam**"
+          - "**sasteidzām**"
+          - sasteigsim
+      - id: second person plural
+        values:
+          - "**sasteidzat**"
+          - "**sasteidzāt**"
+          - "sasteigsiet, sasteigsit"
+      - id: third person plural
+        values:
+          - "**sasteidz**"
+          - "**sasteidza**"
+          - sasteigs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sasteidzis**"
+          - esmu sasteigusi
+          - "biju **sasteidzis**"
+          - biju sasteigusi
+          - "būšu **sasteidzis**"
+          - būšu sasteigusi
+      - id: second person singular
+        values:
+          - "esi **sasteidzis**"
+          - esi sasteigusi
+          - "biji **sasteidzis**"
+          - biji sasteigusi
+          - "būsi **sasteidzis**"
+          - būsi sasteigusi
+      - id: third person singular
+        values:
+          - "ir **sasteidzis**"
+          - ir sasteigusi
+          - "bija **sasteidzis**"
+          - bija sasteigusi
+          - "būs **sasteidzis**"
+          - būs sasteigusi
+      - id: first person plural
+        values:
+          - esam sasteiguši
+          - esam sasteigušas
+          - bijām sasteiguši
+          - bijām sasteigušas
+          - būsim sasteiguši
+          - būsim sasteigušas
+      - id: second person plural
+        values:
+          - esat sasteiguši
+          - esat sasteigušas
+          - bijāt sasteiguši
+          - bijāt sasteigušas
+          - "būsiet sasteiguši, būsit sasteiguši"
+          - "būsiet sasteigušas, būsit sasteigušas"
+      - id: third person plural
+        values:
+          - ir sasteiguši
+          - ir sasteigušas
+          - bija sasteiguši
+          - bija sasteigušas
+          - būs sasteiguši
+          - būs sasteigušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sasteidz**"
+      - id: first person plural
+        values:
+          - "sasteigsim, **sasteidzam**"
+      - id: second person plural
+        values:
+          - "**sasteidziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sasteidz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sasteidzot**"
+          - sasteigšot
+      - id: second person, singular and plural
+        values:
+          - "**sasteidzot**"
+          - sasteigšot
+      - id: third person, singular and plural
+        values:
+          - "**sasteidzot**"
+          - sasteigšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sasteidzis**"
+          - esot sasteiguši
+          - esot sasteigusi
+          - esot sasteigušas
+      - id: perfect future
+        values:
+          - "būšot **sasteidzis**"
+          - būšot sasteiguši
+          - būšot sasteigusi
+          - būšot sasteigušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sasteigtu
+          - sasteigtu
+          - sasteigtu
+          - sasteigtu
+      - id: past
+        values:
+          - "būtu **sasteidzis**"
+          - būtu sasteiguši
+          - būtu sasteigusi
+          - būtu sasteigušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsasteidz**"
+      - id: past
+        values:
+          - "bija **jāsasteidz**"
+      - id: future
+        values:
+          - "būs **jāsasteidz**"
+      - id: reported
+        values:
+          - "esot **jāsasteidz**"
+      - id: conditional
+        values:
+          - "būtu **jāsasteidz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sasteidzošs**"
+          - "**sasteidzoši**"
+          - "**sasteidzoša**"
+          - "**sasteidzošas**"
+      - id: partly declinable
+        values:
+          - sasteigdams
+          - sasteigdami
+          - sasteigdama
+          - sasteigdamas
+      - id: indeclinable -ot
+        values:
+          - "**sasteidzot**"
+          - "**sasteidzot**"
+          - "**sasteidzot**"
+          - "**sasteidzot**"
+      - id: indeclinable -am
+        values:
+          - "**sasteidzam**"
+          - "**sasteidzam**"
+          - "**sasteidzam**"
+          - "**sasteidzam**"
+      - id: past active
+        values:
+          - "**sasteidzis**"
+          - sasteiguši
+          - sasteigusi
+          - sasteigušas
+      - id: present passive
+        values:
+          - "**sasteidzams**"
+          - "**sasteidzami**"
+          - "**sasteidzama**"
+          - "**sasteidzamas**"
+      - id: past passive
+        values:
+          - sasteigts
+          - sasteigti
+          - sasteigta
+          - sasteigtas

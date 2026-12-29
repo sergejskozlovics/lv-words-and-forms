@@ -1,0 +1,244 @@
+entry: art
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - aru
+          - aru
+          - aršu
+      - id: second person singular
+        values:
+          - ar
+          - ari
+          - arsi
+      - id: third person singular
+        values:
+          - ar
+          - ara
+          - ars
+      - id: first person plural
+        values:
+          - aram
+          - arām
+          - arsim
+      - id: second person plural
+        values:
+          - arat
+          - arāt
+          - "arsiet, arsit"
+      - id: third person plural
+        values:
+          - ar
+          - ara
+          - ars
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu aris
+          - esmu arusi
+          - biju aris
+          - biju arusi
+          - būšu aris
+          - būšu arusi
+      - id: second person singular
+        values:
+          - esi aris
+          - esi arusi
+          - biji aris
+          - biji arusi
+          - būsi aris
+          - būsi arusi
+      - id: third person singular
+        values:
+          - ir aris
+          - ir arusi
+          - bija aris
+          - bija arusi
+          - būs aris
+          - būs arusi
+      - id: first person plural
+        values:
+          - esam aruši
+          - esam arušas
+          - bijām aruši
+          - bijām arušas
+          - būsim aruši
+          - būsim arušas
+      - id: second person plural
+        values:
+          - esat aruši
+          - esat arušas
+          - bijāt aruši
+          - bijāt arušas
+          - "būsiet aruši, būsit aruši"
+          - "būsiet arušas, būsit arušas"
+      - id: third person plural
+        values:
+          - ir aruši
+          - ir arušas
+          - bija aruši
+          - bija arušas
+          - būs aruši
+          - būs arušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ar
+      - id: first person plural
+        values:
+          - arsim
+      - id: second person plural
+        values:
+          - ariet
+      - id: third person, singular and plural
+        values:
+          - lai ar
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - arot
+          - aršot
+      - id: second person, singular and plural
+        values:
+          - arot
+          - aršot
+      - id: third person, singular and plural
+        values:
+          - arot
+          - aršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot aris
+          - esot aruši
+          - esot arusi
+          - esot arušas
+      - id: perfect future
+        values:
+          - būšot aris
+          - būšot aruši
+          - būšot arusi
+          - būšot arušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - artu
+          - artu
+          - artu
+          - artu
+      - id: past
+        values:
+          - būtu aris
+          - būtu aruši
+          - būtu arusi
+          - būtu arušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāar
+      - id: past
+        values:
+          - bija jāar
+      - id: future
+        values:
+          - būs jāar
+      - id: reported
+        values:
+          - esot jāar
+      - id: conditional
+        values:
+          - būtu jāar
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - arošs
+          - aroši
+          - aroša
+          - arošas
+      - id: partly declinable
+        values:
+          - ardams
+          - ardami
+          - ardama
+          - ardamas
+      - id: indeclinable -ot
+        values:
+          - arot
+          - arot
+          - arot
+          - arot
+      - id: indeclinable -am
+        values:
+          - aram
+          - aram
+          - aram
+          - aram
+      - id: past active
+        values:
+          - aris
+          - aruši
+          - arusi
+          - arušas
+      - id: present passive
+        values:
+          - arams
+          - arami
+          - arama
+          - aramas
+      - id: past passive
+        values:
+          - arts
+          - arti
+          - arta
+          - artas

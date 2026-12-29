@@ -1,0 +1,244 @@
+entry: celties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**ceļos**"
+          - "**cēlos**"
+          - celšos
+      - id: second person singular
+        values:
+          - celies
+          - "**cēlies**"
+          - celsies
+      - id: third person singular
+        values:
+          - "**ceļas**"
+          - "**cēlās**"
+          - celsies
+      - id: first person plural
+        values:
+          - "**ceļamies**"
+          - "**cēlāmies**"
+          - celsimies
+      - id: second person plural
+        values:
+          - "**ceļaties**"
+          - "**cēlāties**"
+          - "celsieties, celsities"
+      - id: third person plural
+        values:
+          - "**ceļas**"
+          - "**cēlās**"
+          - celsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **cēlies**"
+          - "esmu **cēlusies**"
+          - "biju **cēlies**"
+          - "biju **cēlusies**"
+          - "būšu **cēlies**"
+          - "būšu **cēlusies**"
+      - id: second person singular
+        values:
+          - "esi **cēlies**"
+          - "esi **cēlusies**"
+          - "biji **cēlies**"
+          - "biji **cēlusies**"
+          - "būsi **cēlies**"
+          - "būsi **cēlusies**"
+      - id: third person singular
+        values:
+          - "ir **cēlies**"
+          - "ir **cēlusies**"
+          - "bija **cēlies**"
+          - "bija **cēlusies**"
+          - "būs **cēlies**"
+          - "būs **cēlusies**"
+      - id: first person plural
+        values:
+          - "esam **cēlušies**"
+          - "esam **cēlušās**"
+          - "bijām **cēlušies**"
+          - "bijām **cēlušās**"
+          - "būsim **cēlušies**"
+          - "būsim **cēlušās**"
+      - id: second person plural
+        values:
+          - "esat **cēlušies**"
+          - "esat **cēlušās**"
+          - "bijāt **cēlušies**"
+          - "bijāt **cēlušās**"
+          - "būsiet **cēlušies**, būsit **cēlušies**"
+          - "būsiet **cēlušās**, būsit **cēlušās**"
+      - id: third person plural
+        values:
+          - "ir **cēlušies**"
+          - "ir **cēlušās**"
+          - "bija **cēlušies**"
+          - "bija **cēlušās**"
+          - "būs **cēlušies**"
+          - "būs **cēlušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - celies
+      - id: first person plural
+        values:
+          - celsimies
+      - id: second person plural
+        values:
+          - celieties
+      - id: third person, singular and plural
+        values:
+          - "lai **ceļas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**ceļoties**"
+          - celšoties
+      - id: second person, singular and plural
+        values:
+          - "**ceļoties**"
+          - celšoties
+      - id: third person, singular and plural
+        values:
+          - "**ceļoties**"
+          - celšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **cēlies**"
+          - "esot **cēlušies**"
+          - "esot **cēlusies**"
+          - "esot **cēlušās**"
+      - id: perfect future
+        values:
+          - "būšot **cēlies**"
+          - "būšot **cēlušies**"
+          - "būšot **cēlusies**"
+          - "būšot **cēlušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - celtos
+          - celtos
+          - celtos
+          - celtos
+      - id: past
+        values:
+          - "būtu **cēlies**"
+          - "būtu **cēlušies**"
+          - "būtu **cēlusies**"
+          - "būtu **cēlušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāceļas**"
+      - id: past
+        values:
+          - "bija **jāceļas**"
+      - id: future
+        values:
+          - "būs **jāceļas**"
+      - id: reported
+        values:
+          - "esot **jāceļas**"
+      - id: conditional
+        values:
+          - "būtu **jāceļas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**ceļošies**"
+          - "**ceļošies**"
+          - "**ceļošās**"
+          - "**ceļošās**"
+      - id: partly declinable
+        values:
+          - celdamies
+          - celdamies
+          - celdamās
+          - celdamās
+      - id: indeclinable -ot
+        values:
+          - "**ceļoties**"
+          - "**ceļoties**"
+          - "**ceļoties**"
+          - "**ceļoties**"
+      - id: indeclinable -am
+        values:
+          - "**ceļamies**"
+          - "**ceļamies**"
+          - "**ceļamies**"
+          - "**ceļamies**"
+      - id: past active
+        values:
+          - "**cēlies**"
+          - "**cēlušies**"
+          - "**cēlusies**"
+          - "**cēlušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

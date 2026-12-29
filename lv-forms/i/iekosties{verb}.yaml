@@ -1,0 +1,244 @@
+entry: iekosties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iekožos**"
+          - "**iekodos**"
+          - "**iekodīšos**"
+      - id: second person singular
+        values:
+          - "**iekodies**"
+          - "**iekodies**"
+          - "**iekodīsies**"
+      - id: third person singular
+        values:
+          - "**iekožas**"
+          - "**iekodās**"
+          - "**iekodīsies**"
+      - id: first person plural
+        values:
+          - "**iekožamies**"
+          - "**iekodāmies**"
+          - "**iekodīsimies**"
+      - id: second person plural
+        values:
+          - "**iekožaties**"
+          - "**iekodāties**"
+          - "**iekodīsieties**, **iekodīsities**"
+      - id: third person plural
+        values:
+          - "**iekožas**"
+          - "**iekodās**"
+          - "**iekodīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iekodies**"
+          - "esmu **iekodusies**"
+          - "biju **iekodies**"
+          - "biju **iekodusies**"
+          - "būšu **iekodies**"
+          - "būšu **iekodusies**"
+      - id: second person singular
+        values:
+          - "esi **iekodies**"
+          - "esi **iekodusies**"
+          - "biji **iekodies**"
+          - "biji **iekodusies**"
+          - "būsi **iekodies**"
+          - "būsi **iekodusies**"
+      - id: third person singular
+        values:
+          - "ir **iekodies**"
+          - "ir **iekodusies**"
+          - "bija **iekodies**"
+          - "bija **iekodusies**"
+          - "būs **iekodies**"
+          - "būs **iekodusies**"
+      - id: first person plural
+        values:
+          - "esam **iekodušies**"
+          - "esam **iekodušās**"
+          - "bijām **iekodušies**"
+          - "bijām **iekodušās**"
+          - "būsim **iekodušies**"
+          - "būsim **iekodušās**"
+      - id: second person plural
+        values:
+          - "esat **iekodušies**"
+          - "esat **iekodušās**"
+          - "bijāt **iekodušies**"
+          - "bijāt **iekodušās**"
+          - "būsiet **iekodušies**, būsit **iekodušies**"
+          - "būsiet **iekodušās**, būsit **iekodušās**"
+      - id: third person plural
+        values:
+          - "ir **iekodušies**"
+          - "ir **iekodušās**"
+          - "bija **iekodušies**"
+          - "bija **iekodušās**"
+          - "būs **iekodušies**"
+          - "būs **iekodušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iekodies**"
+      - id: first person plural
+        values:
+          - "**iekodīsimies**, **iekožamies**"
+      - id: second person plural
+        values:
+          - "**iekodieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iekožas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iekožoties**"
+          - "**iekodīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**iekožoties**"
+          - "**iekodīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**iekožoties**"
+          - "**iekodīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iekodies**"
+          - "esot **iekodušies**"
+          - "esot **iekodusies**"
+          - "esot **iekodušās**"
+      - id: perfect future
+        values:
+          - "būšot **iekodies**"
+          - "būšot **iekodušies**"
+          - "būšot **iekodusies**"
+          - "būšot **iekodušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iekostos
+          - iekostos
+          - iekostos
+          - iekostos
+      - id: past
+        values:
+          - "būtu **iekodies**"
+          - "būtu **iekodušies**"
+          - "būtu **iekodusies**"
+          - "būtu **iekodušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiekožas**"
+      - id: past
+        values:
+          - "bija **jāiekožas**"
+      - id: future
+        values:
+          - "būs **jāiekožas**"
+      - id: reported
+        values:
+          - "esot **jāiekožas**"
+      - id: conditional
+        values:
+          - "būtu **jāiekožas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iekožošies**"
+          - "**iekožošies**"
+          - "**iekožošās**"
+          - "**iekožošās**"
+      - id: partly declinable
+        values:
+          - "**iekozdamies**"
+          - "**iekozdamies**"
+          - "**iekozdamās**"
+          - "**iekozdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**iekožoties**"
+          - "**iekožoties**"
+          - "**iekožoties**"
+          - "**iekožoties**"
+      - id: indeclinable -am
+        values:
+          - "**iekožamies**"
+          - "**iekožamies**"
+          - "**iekožamies**"
+          - "**iekožamies**"
+      - id: past active
+        values:
+          - "**iekodies**"
+          - "**iekodušies**"
+          - "**iekodusies**"
+          - "**iekodušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

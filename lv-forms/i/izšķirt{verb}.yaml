@@ -1,0 +1,244 @@
+entry: izšķirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - izšķiru
+          - "**izšķīru**"
+          - izšķiršu
+      - id: second person singular
+        values:
+          - izšķir
+          - "**izšķīri**"
+          - izšķirsi
+      - id: third person singular
+        values:
+          - izšķir
+          - "**izšķīra**"
+          - izšķirs
+      - id: first person plural
+        values:
+          - izšķiram
+          - "**izšķīrām**"
+          - izšķirsim
+      - id: second person plural
+        values:
+          - izšķirat
+          - "**izšķīrāt**"
+          - "izšķirsiet, izšķirsit"
+      - id: third person plural
+        values:
+          - izšķir
+          - "**izšķīra**"
+          - izšķirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izšķīris**"
+          - "esmu **izšķīrusi**"
+          - "biju **izšķīris**"
+          - "biju **izšķīrusi**"
+          - "būšu **izšķīris**"
+          - "būšu **izšķīrusi**"
+      - id: second person singular
+        values:
+          - "esi **izšķīris**"
+          - "esi **izšķīrusi**"
+          - "biji **izšķīris**"
+          - "biji **izšķīrusi**"
+          - "būsi **izšķīris**"
+          - "būsi **izšķīrusi**"
+      - id: third person singular
+        values:
+          - "ir **izšķīris**"
+          - "ir **izšķīrusi**"
+          - "bija **izšķīris**"
+          - "bija **izšķīrusi**"
+          - "būs **izšķīris**"
+          - "būs **izšķīrusi**"
+      - id: first person plural
+        values:
+          - "esam **izšķīruši**"
+          - "esam **izšķīrušas**"
+          - "bijām **izšķīruši**"
+          - "bijām **izšķīrušas**"
+          - "būsim **izšķīruši**"
+          - "būsim **izšķīrušas**"
+      - id: second person plural
+        values:
+          - "esat **izšķīruši**"
+          - "esat **izšķīrušas**"
+          - "bijāt **izšķīruši**"
+          - "bijāt **izšķīrušas**"
+          - "būsiet **izšķīruši**, būsit **izšķīruši**"
+          - "būsiet **izšķīrušas**, būsit **izšķīrušas**"
+      - id: third person plural
+        values:
+          - "ir **izšķīruši**"
+          - "ir **izšķīrušas**"
+          - "bija **izšķīruši**"
+          - "bija **izšķīrušas**"
+          - "būs **izšķīruši**"
+          - "būs **izšķīrušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - izšķir
+      - id: first person plural
+        values:
+          - izšķirsim
+      - id: second person plural
+        values:
+          - izšķiriet
+      - id: third person, singular and plural
+        values:
+          - lai izšķir
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - izšķirot
+          - izšķiršot
+      - id: second person, singular and plural
+        values:
+          - izšķirot
+          - izšķiršot
+      - id: third person, singular and plural
+        values:
+          - izšķirot
+          - izšķiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izšķīris**"
+          - "esot **izšķīruši**"
+          - "esot **izšķīrusi**"
+          - "esot **izšķīrušas**"
+      - id: perfect future
+        values:
+          - "būšot **izšķīris**"
+          - "būšot **izšķīruši**"
+          - "būšot **izšķīrusi**"
+          - "būšot **izšķīrušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izšķirtu
+          - izšķirtu
+          - izšķirtu
+          - izšķirtu
+      - id: past
+        values:
+          - "būtu **izšķīris**"
+          - "būtu **izšķīruši**"
+          - "būtu **izšķīrusi**"
+          - "būtu **izšķīrušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāizšķir
+      - id: past
+        values:
+          - bija jāizšķir
+      - id: future
+        values:
+          - būs jāizšķir
+      - id: reported
+        values:
+          - esot jāizšķir
+      - id: conditional
+        values:
+          - būtu jāizšķir
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - izšķirošs
+          - izšķiroši
+          - izšķiroša
+          - izšķirošas
+      - id: partly declinable
+        values:
+          - izšķirdams
+          - izšķirdami
+          - izšķirdama
+          - izšķirdamas
+      - id: indeclinable -ot
+        values:
+          - izšķirot
+          - izšķirot
+          - izšķirot
+          - izšķirot
+      - id: indeclinable -am
+        values:
+          - izšķiram
+          - izšķiram
+          - izšķiram
+          - izšķiram
+      - id: past active
+        values:
+          - "**izšķīris**"
+          - "**izšķīruši**"
+          - "**izšķīrusi**"
+          - "**izšķīrušas**"
+      - id: present passive
+        values:
+          - izšķirams
+          - izšķirami
+          - izšķirama
+          - izšķiramas
+      - id: past passive
+        values:
+          - izšķirts
+          - izšķirti
+          - izšķirta
+          - izšķirtas

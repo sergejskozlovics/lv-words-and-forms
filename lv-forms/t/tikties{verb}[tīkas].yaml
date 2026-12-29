@@ -1,0 +1,245 @@
+entry: tikties
+part-of-speech: verb
+conjugation: 1
+variant: tīkas
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**tīkos**"
+          - tikos
+          - tikšos
+      - id: second person singular
+        values:
+          - "**tīcies**"
+          - tikies
+          - tiksies
+      - id: third person singular
+        values:
+          - "**tīkas**"
+          - tikās
+          - tiksies
+      - id: first person plural
+        values:
+          - "**tīkamies**"
+          - tikāmies
+          - tiksimies
+      - id: second person plural
+        values:
+          - "**tīkaties**"
+          - tikāties
+          - "tiksieties, tiksities"
+      - id: third person plural
+        values:
+          - "**tīkas**"
+          - tikās
+          - tiksies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **ticies**"
+          - esmu tikusies
+          - "biju **ticies**"
+          - biju tikusies
+          - "būšu **ticies**"
+          - būšu tikusies
+      - id: second person singular
+        values:
+          - "esi **ticies**"
+          - esi tikusies
+          - "biji **ticies**"
+          - biji tikusies
+          - "būsi **ticies**"
+          - būsi tikusies
+      - id: third person singular
+        values:
+          - "ir **ticies**"
+          - ir tikusies
+          - "bija **ticies**"
+          - bija tikusies
+          - "būs **ticies**"
+          - būs tikusies
+      - id: first person plural
+        values:
+          - esam tikušies
+          - esam tikušās
+          - bijām tikušies
+          - bijām tikušās
+          - būsim tikušies
+          - būsim tikušās
+      - id: second person plural
+        values:
+          - esat tikušies
+          - esat tikušās
+          - bijāt tikušies
+          - bijāt tikušās
+          - "būsiet tikušies, būsit tikušies"
+          - "būsiet tikušās, būsit tikušās"
+      - id: third person plural
+        values:
+          - ir tikušies
+          - ir tikušās
+          - bija tikušies
+          - bija tikušās
+          - būs tikušies
+          - būs tikušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**tīcies**"
+      - id: first person plural
+        values:
+          - "tiksimies, **tīkamies**"
+      - id: second person plural
+        values:
+          - "**tīcieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **tīkas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**tīkoties**"
+          - tikšoties
+      - id: second person, singular and plural
+        values:
+          - "**tīkoties**"
+          - tikšoties
+      - id: third person, singular and plural
+        values:
+          - "**tīkoties**"
+          - tikšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **ticies**"
+          - esot tikušies
+          - esot tikusies
+          - esot tikušās
+      - id: perfect future
+        values:
+          - "būšot **ticies**"
+          - būšot tikušies
+          - būšot tikusies
+          - būšot tikušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - tiktos
+          - tiktos
+          - tiktos
+          - tiktos
+      - id: past
+        values:
+          - "būtu **ticies**"
+          - būtu tikušies
+          - būtu tikusies
+          - būtu tikušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jātīkas**"
+      - id: past
+        values:
+          - "bija **jātīkas**"
+      - id: future
+        values:
+          - "būs **jātīkas**"
+      - id: reported
+        values:
+          - "esot **jātīkas**"
+      - id: conditional
+        values:
+          - "būtu **jātīkas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**tīkošies**"
+          - "**tīkošies**"
+          - "**tīkošās**"
+          - "**tīkošās**"
+      - id: partly declinable
+        values:
+          - tikdamies
+          - tikdamies
+          - tikdamās
+          - tikdamās
+      - id: indeclinable -ot
+        values:
+          - "**tīkoties**"
+          - "**tīkoties**"
+          - "**tīkoties**"
+          - "**tīkoties**"
+      - id: indeclinable -am
+        values:
+          - "**tīkamies**"
+          - "**tīkamies**"
+          - "**tīkamies**"
+          - "**tīkamies**"
+      - id: past active
+        values:
+          - "**ticies**"
+          - tikušies
+          - tikusies
+          - tikušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

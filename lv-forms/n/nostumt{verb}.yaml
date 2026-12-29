@@ -1,0 +1,244 @@
+entry: nostumt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nostumju
+          - "**nostūmu**"
+          - nostumšu
+      - id: second person singular
+        values:
+          - nostum
+          - "**nostūmi**"
+          - nostumsi
+      - id: third person singular
+        values:
+          - nostumj
+          - "**nostūma**"
+          - nostums
+      - id: first person plural
+        values:
+          - nostumjam
+          - "**nostūmām**"
+          - nostumsim
+      - id: second person plural
+        values:
+          - nostumjat
+          - "**nostūmāt**"
+          - "nostumsiet, nostumsit"
+      - id: third person plural
+        values:
+          - nostumj
+          - "**nostūma**"
+          - nostums
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **nostūmis**"
+          - "esmu **nostūmusi**"
+          - "biju **nostūmis**"
+          - "biju **nostūmusi**"
+          - "būšu **nostūmis**"
+          - "būšu **nostūmusi**"
+      - id: second person singular
+        values:
+          - "esi **nostūmis**"
+          - "esi **nostūmusi**"
+          - "biji **nostūmis**"
+          - "biji **nostūmusi**"
+          - "būsi **nostūmis**"
+          - "būsi **nostūmusi**"
+      - id: third person singular
+        values:
+          - "ir **nostūmis**"
+          - "ir **nostūmusi**"
+          - "bija **nostūmis**"
+          - "bija **nostūmusi**"
+          - "būs **nostūmis**"
+          - "būs **nostūmusi**"
+      - id: first person plural
+        values:
+          - "esam **nostūmuši**"
+          - "esam **nostūmušas**"
+          - "bijām **nostūmuši**"
+          - "bijām **nostūmušas**"
+          - "būsim **nostūmuši**"
+          - "būsim **nostūmušas**"
+      - id: second person plural
+        values:
+          - "esat **nostūmuši**"
+          - "esat **nostūmušas**"
+          - "bijāt **nostūmuši**"
+          - "bijāt **nostūmušas**"
+          - "būsiet **nostūmuši**, būsit **nostūmuši**"
+          - "būsiet **nostūmušas**, būsit **nostūmušas**"
+      - id: third person plural
+        values:
+          - "ir **nostūmuši**"
+          - "ir **nostūmušas**"
+          - "bija **nostūmuši**"
+          - "bija **nostūmušas**"
+          - "būs **nostūmuši**"
+          - "būs **nostūmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nostum
+      - id: first person plural
+        values:
+          - "nostumsim, nostumjam"
+      - id: second person plural
+        values:
+          - nostumiet
+      - id: third person, singular and plural
+        values:
+          - lai nostumj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nostumjot
+          - nostumšot
+      - id: second person, singular and plural
+        values:
+          - nostumjot
+          - nostumšot
+      - id: third person, singular and plural
+        values:
+          - nostumjot
+          - nostumšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **nostūmis**"
+          - "esot **nostūmuši**"
+          - "esot **nostūmusi**"
+          - "esot **nostūmušas**"
+      - id: perfect future
+        values:
+          - "būšot **nostūmis**"
+          - "būšot **nostūmuši**"
+          - "būšot **nostūmusi**"
+          - "būšot **nostūmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nostumtu
+          - nostumtu
+          - nostumtu
+          - nostumtu
+      - id: past
+        values:
+          - "būtu **nostūmis**"
+          - "būtu **nostūmuši**"
+          - "būtu **nostūmusi**"
+          - "būtu **nostūmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānostumj
+      - id: past
+        values:
+          - bija jānostumj
+      - id: future
+        values:
+          - būs jānostumj
+      - id: reported
+        values:
+          - esot jānostumj
+      - id: conditional
+        values:
+          - būtu jānostumj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nostumjošs
+          - nostumjoši
+          - nostumjoša
+          - nostumjošas
+      - id: partly declinable
+        values:
+          - nostumdams
+          - nostumdami
+          - nostumdama
+          - nostumdamas
+      - id: indeclinable -ot
+        values:
+          - nostumjot
+          - nostumjot
+          - nostumjot
+          - nostumjot
+      - id: indeclinable -am
+        values:
+          - nostumjam
+          - nostumjam
+          - nostumjam
+          - nostumjam
+      - id: past active
+        values:
+          - "**nostūmis**"
+          - "**nostūmuši**"
+          - "**nostūmusi**"
+          - "**nostūmušas**"
+      - id: present passive
+        values:
+          - nostumjams
+          - nostumjami
+          - nostumjama
+          - nostumjamas
+      - id: past passive
+        values:
+          - nostumts
+          - nostumti
+          - nostumta
+          - nostumtas

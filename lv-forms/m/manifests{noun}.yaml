@@ -1,0 +1,39 @@
+entry: manifests
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - manifests
+          - manifesti
+      - id: genitive
+        values:
+          - manifesta
+          - manifestu
+      - id: dative
+        values:
+          - manifestam
+          - manifestiem
+      - id: accusative
+        values:
+          - manifestu
+          - manifestus
+      - id: instrumental
+        values:
+          - ar manifestu
+          - ar manifestiem
+      - id: locative
+        values:
+          - manifestā
+          - manifestos
+      - id: vocative
+        values:
+          - "manifests, manifest"
+          - manifesti

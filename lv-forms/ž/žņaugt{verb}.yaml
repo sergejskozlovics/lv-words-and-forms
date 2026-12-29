@@ -1,0 +1,244 @@
+entry: žņaugt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**žņaudzu**"
+          - "**žņaudzu**"
+          - žņaugšu
+      - id: second person singular
+        values:
+          - "**žņaudz**"
+          - "**žņaudzi**"
+          - žņaugsi
+      - id: third person singular
+        values:
+          - "**žņaudz**"
+          - "**žņaudza**"
+          - žņaugs
+      - id: first person plural
+        values:
+          - "**žņaudzam**"
+          - "**žņaudzām**"
+          - žņaugsim
+      - id: second person plural
+        values:
+          - "**žņaudzat**"
+          - "**žņaudzāt**"
+          - "žņaugsiet, žņaugsit"
+      - id: third person plural
+        values:
+          - "**žņaudz**"
+          - "**žņaudza**"
+          - žņaugs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **žņaudzis**"
+          - esmu žņaugusi
+          - "biju **žņaudzis**"
+          - biju žņaugusi
+          - "būšu **žņaudzis**"
+          - būšu žņaugusi
+      - id: second person singular
+        values:
+          - "esi **žņaudzis**"
+          - esi žņaugusi
+          - "biji **žņaudzis**"
+          - biji žņaugusi
+          - "būsi **žņaudzis**"
+          - būsi žņaugusi
+      - id: third person singular
+        values:
+          - "ir **žņaudzis**"
+          - ir žņaugusi
+          - "bija **žņaudzis**"
+          - bija žņaugusi
+          - "būs **žņaudzis**"
+          - būs žņaugusi
+      - id: first person plural
+        values:
+          - esam žņauguši
+          - esam žņaugušas
+          - bijām žņauguši
+          - bijām žņaugušas
+          - būsim žņauguši
+          - būsim žņaugušas
+      - id: second person plural
+        values:
+          - esat žņauguši
+          - esat žņaugušas
+          - bijāt žņauguši
+          - bijāt žņaugušas
+          - "būsiet žņauguši, būsit žņauguši"
+          - "būsiet žņaugušas, būsit žņaugušas"
+      - id: third person plural
+        values:
+          - ir žņauguši
+          - ir žņaugušas
+          - bija žņauguši
+          - bija žņaugušas
+          - būs žņauguši
+          - būs žņaugušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**žņaudz**"
+      - id: first person plural
+        values:
+          - žņaugsim
+      - id: second person plural
+        values:
+          - "**žņaudziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **žņaudz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**žņaudzot**"
+          - žņaugšot
+      - id: second person, singular and plural
+        values:
+          - "**žņaudzot**"
+          - žņaugšot
+      - id: third person, singular and plural
+        values:
+          - "**žņaudzot**"
+          - žņaugšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **žņaudzis**"
+          - esot žņauguši
+          - esot žņaugusi
+          - esot žņaugušas
+      - id: perfect future
+        values:
+          - "būšot **žņaudzis**"
+          - būšot žņauguši
+          - būšot žņaugusi
+          - būšot žņaugušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - žņaugtu
+          - žņaugtu
+          - žņaugtu
+          - žņaugtu
+      - id: past
+        values:
+          - "būtu **žņaudzis**"
+          - būtu žņauguši
+          - būtu žņaugusi
+          - būtu žņaugušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāžņaudz**"
+      - id: past
+        values:
+          - "bija **jāžņaudz**"
+      - id: future
+        values:
+          - "būs **jāžņaudz**"
+      - id: reported
+        values:
+          - "esot **jāžņaudz**"
+      - id: conditional
+        values:
+          - "būtu **jāžņaudz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**žņaudzošs**"
+          - "**žņaudzoši**"
+          - "**žņaudzoša**"
+          - "**žņaudzošas**"
+      - id: partly declinable
+        values:
+          - žņaugdams
+          - žņaugdami
+          - žņaugdama
+          - žņaugdamas
+      - id: indeclinable -ot
+        values:
+          - "**žņaudzot**"
+          - "**žņaudzot**"
+          - "**žņaudzot**"
+          - "**žņaudzot**"
+      - id: indeclinable -am
+        values:
+          - "**žņaudzam**"
+          - "**žņaudzam**"
+          - "**žņaudzam**"
+          - "**žņaudzam**"
+      - id: past active
+        values:
+          - "**žņaudzis**"
+          - žņauguši
+          - žņaugusi
+          - žņaugušas
+      - id: present passive
+        values:
+          - "**žņaudzams**"
+          - "**žņaudzami**"
+          - "**žņaudzama**"
+          - "**žņaudzamas**"
+      - id: past passive
+        values:
+          - žņaugts
+          - žņaugti
+          - žņaugta
+          - žņaugtas

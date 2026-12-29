@@ -1,0 +1,244 @@
+entry: apskaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apskauju**"
+          - "**apskāvu**"
+          - apskaušu
+      - id: second person singular
+        values:
+          - "**apskauj**"
+          - "**apskāvi**"
+          - apskausi
+      - id: third person singular
+        values:
+          - "**apskauj**"
+          - "**apskāva**"
+          - apskaus
+      - id: first person plural
+        values:
+          - "**apskaujam**"
+          - "**apskāvām**"
+          - apskausim
+      - id: second person plural
+        values:
+          - "**apskaujat**"
+          - "**apskāvāt**"
+          - "apskausiet, apskausit"
+      - id: third person plural
+        values:
+          - "**apskauj**"
+          - "**apskāva**"
+          - apskaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apskāvis**"
+          - "esmu **apskāvusi**"
+          - "biju **apskāvis**"
+          - "biju **apskāvusi**"
+          - "būšu **apskāvis**"
+          - "būšu **apskāvusi**"
+      - id: second person singular
+        values:
+          - "esi **apskāvis**"
+          - "esi **apskāvusi**"
+          - "biji **apskāvis**"
+          - "biji **apskāvusi**"
+          - "būsi **apskāvis**"
+          - "būsi **apskāvusi**"
+      - id: third person singular
+        values:
+          - "ir **apskāvis**"
+          - "ir **apskāvusi**"
+          - "bija **apskāvis**"
+          - "bija **apskāvusi**"
+          - "būs **apskāvis**"
+          - "būs **apskāvusi**"
+      - id: first person plural
+        values:
+          - "esam **apskāvuši**"
+          - "esam **apskāvušas**"
+          - "bijām **apskāvuši**"
+          - "bijām **apskāvušas**"
+          - "būsim **apskāvuši**"
+          - "būsim **apskāvušas**"
+      - id: second person plural
+        values:
+          - "esat **apskāvuši**"
+          - "esat **apskāvušas**"
+          - "bijāt **apskāvuši**"
+          - "bijāt **apskāvušas**"
+          - "būsiet **apskāvuši**, būsit **apskāvuši**"
+          - "būsiet **apskāvušas**, būsit **apskāvušas**"
+      - id: third person plural
+        values:
+          - "ir **apskāvuši**"
+          - "ir **apskāvušas**"
+          - "bija **apskāvuši**"
+          - "bija **apskāvušas**"
+          - "būs **apskāvuši**"
+          - "būs **apskāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apskauj**"
+      - id: first person plural
+        values:
+          - apskausim
+      - id: second person plural
+        values:
+          - "**apskaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apskauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apskaujot**"
+          - apskaušot
+      - id: second person, singular and plural
+        values:
+          - "**apskaujot**"
+          - apskaušot
+      - id: third person, singular and plural
+        values:
+          - "**apskaujot**"
+          - apskaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apskāvis**"
+          - "esot **apskāvuši**"
+          - "esot **apskāvusi**"
+          - "esot **apskāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **apskāvis**"
+          - "būšot **apskāvuši**"
+          - "būšot **apskāvusi**"
+          - "būšot **apskāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apskautu
+          - apskautu
+          - apskautu
+          - apskautu
+      - id: past
+        values:
+          - "būtu **apskāvis**"
+          - "būtu **apskāvuši**"
+          - "būtu **apskāvusi**"
+          - "būtu **apskāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapskauj**"
+      - id: past
+        values:
+          - "bija **jāapskauj**"
+      - id: future
+        values:
+          - "būs **jāapskauj**"
+      - id: reported
+        values:
+          - "esot **jāapskauj**"
+      - id: conditional
+        values:
+          - "būtu **jāapskauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apskaujošs**"
+          - "**apskaujoši**"
+          - "**apskaujoša**"
+          - "**apskaujošas**"
+      - id: partly declinable
+        values:
+          - apskaudams
+          - apskaudami
+          - apskaudama
+          - apskaudamas
+      - id: indeclinable -ot
+        values:
+          - "**apskaujot**"
+          - "**apskaujot**"
+          - "**apskaujot**"
+          - "**apskaujot**"
+      - id: indeclinable -am
+        values:
+          - "**apskaujam**"
+          - "**apskaujam**"
+          - "**apskaujam**"
+          - "**apskaujam**"
+      - id: past active
+        values:
+          - "**apskāvis**"
+          - "**apskāvuši**"
+          - "**apskāvusi**"
+          - "**apskāvušas**"
+      - id: present passive
+        values:
+          - "**apskaujams**"
+          - "**apskaujami**"
+          - "**apskaujama**"
+          - "**apskaujamas**"
+      - id: past passive
+        values:
+          - apskauts
+          - apskauti
+          - apskauta
+          - apskautas

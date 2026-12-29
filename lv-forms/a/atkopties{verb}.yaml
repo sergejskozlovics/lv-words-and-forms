@@ -1,0 +1,244 @@
+entry: atkopties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atkopjos
+          - atkopos
+          - atkopšos
+      - id: second person singular
+        values:
+          - atkopies
+          - atkopies
+          - atkopsies
+      - id: third person singular
+        values:
+          - atkopjas
+          - atkopās
+          - atkopsies
+      - id: first person plural
+        values:
+          - atkopjamies
+          - atkopāmies
+          - atkopsimies
+      - id: second person plural
+        values:
+          - atkopjaties
+          - atkopāties
+          - "atkopsieties, atkopsities"
+      - id: third person plural
+        values:
+          - atkopjas
+          - atkopās
+          - atkopsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu atkopies
+          - esmu atkopusies
+          - biju atkopies
+          - biju atkopusies
+          - būšu atkopies
+          - būšu atkopusies
+      - id: second person singular
+        values:
+          - esi atkopies
+          - esi atkopusies
+          - biji atkopies
+          - biji atkopusies
+          - būsi atkopies
+          - būsi atkopusies
+      - id: third person singular
+        values:
+          - ir atkopies
+          - ir atkopusies
+          - bija atkopies
+          - bija atkopusies
+          - būs atkopies
+          - būs atkopusies
+      - id: first person plural
+        values:
+          - esam atkopušies
+          - esam atkopušās
+          - bijām atkopušies
+          - bijām atkopušās
+          - būsim atkopušies
+          - būsim atkopušās
+      - id: second person plural
+        values:
+          - esat atkopušies
+          - esat atkopušās
+          - bijāt atkopušies
+          - bijāt atkopušās
+          - "būsiet atkopušies, būsit atkopušies"
+          - "būsiet atkopušās, būsit atkopušās"
+      - id: third person plural
+        values:
+          - ir atkopušies
+          - ir atkopušās
+          - bija atkopušies
+          - bija atkopušās
+          - būs atkopušies
+          - būs atkopušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atkopies
+      - id: first person plural
+        values:
+          - "atkopsimies, atkopjamies"
+      - id: second person plural
+        values:
+          - atkopieties
+      - id: third person, singular and plural
+        values:
+          - lai atkopjas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atkopjoties
+          - atkopšoties
+      - id: second person, singular and plural
+        values:
+          - atkopjoties
+          - atkopšoties
+      - id: third person, singular and plural
+        values:
+          - atkopjoties
+          - atkopšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot atkopies
+          - esot atkopušies
+          - esot atkopusies
+          - esot atkopušās
+      - id: perfect future
+        values:
+          - būšot atkopies
+          - būšot atkopušies
+          - būšot atkopusies
+          - būšot atkopušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atkoptos
+          - atkoptos
+          - atkoptos
+          - atkoptos
+      - id: past
+        values:
+          - būtu atkopies
+          - būtu atkopušies
+          - būtu atkopusies
+          - būtu atkopušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatkopjas
+      - id: past
+        values:
+          - bija jāatkopjas
+      - id: future
+        values:
+          - būs jāatkopjas
+      - id: reported
+        values:
+          - esot jāatkopjas
+      - id: conditional
+        values:
+          - būtu jāatkopjas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atkopjošies
+          - atkopjošies
+          - atkopjošās
+          - atkopjošās
+      - id: partly declinable
+        values:
+          - atkopdamies
+          - atkopdamies
+          - atkopdamās
+          - atkopdamās
+      - id: indeclinable -ot
+        values:
+          - atkopjoties
+          - atkopjoties
+          - atkopjoties
+          - atkopjoties
+      - id: indeclinable -am
+        values:
+          - atkopjamies
+          - atkopjamies
+          - atkopjamies
+          - atkopjamies
+      - id: past active
+        values:
+          - atkopies
+          - atkopušies
+          - atkopusies
+          - atkopušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

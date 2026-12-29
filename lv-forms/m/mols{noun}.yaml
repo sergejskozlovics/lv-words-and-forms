@@ -1,0 +1,75 @@
+entry: mols
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - mols
+          - moli
+      - id: genitive
+        values:
+          - mola
+          - molu
+      - id: dative
+        values:
+          - molam
+          - moliem
+      - id: accusative
+        values:
+          - molu
+          - molus
+      - id: instrumental
+        values:
+          - ar molu
+          - ar moliem
+      - id: locative
+        values:
+          - molā
+          - molos
+      - id: vocative
+        values:
+          - "mols, mol"
+          - moli
+  - type: diminutive forms
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - moliņš
+          - moliņi
+      - id: genitive
+        values:
+          - moliņa
+          - moliņu
+      - id: dative
+        values:
+          - moliņam
+          - moliņiem
+      - id: accusative
+        values:
+          - moliņu
+          - moliņus
+      - id: instrumental
+        values:
+          - ar moliņu
+          - ar moliņiem
+      - id: locative
+        values:
+          - moliņā
+          - moliņos
+      - id: vocative
+        values:
+          - moliņ
+          - moliņi

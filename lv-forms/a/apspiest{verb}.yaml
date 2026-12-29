@@ -1,0 +1,244 @@
+entry: apspiest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**apspiežu**"
+          - "**apspiedu**"
+          - "**apspiedīšu**"
+      - id: second person singular
+        values:
+          - "**apspied**"
+          - "**apspiedi**"
+          - "**apspiedīsi**"
+      - id: third person singular
+        values:
+          - "**apspiež**"
+          - "**apspieda**"
+          - "**apspiedīs**"
+      - id: first person plural
+        values:
+          - "**apspiežam**"
+          - "**apspiedām**"
+          - "**apspiedīsim**"
+      - id: second person plural
+        values:
+          - "**apspiežat**"
+          - "**apspiedāt**"
+          - "**apspiedīsiet**, **apspiedīsit**"
+      - id: third person plural
+        values:
+          - "**apspiež**"
+          - "**apspieda**"
+          - "**apspiedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **apspiedis**"
+          - "esmu **apspiedusi**"
+          - "biju **apspiedis**"
+          - "biju **apspiedusi**"
+          - "būšu **apspiedis**"
+          - "būšu **apspiedusi**"
+      - id: second person singular
+        values:
+          - "esi **apspiedis**"
+          - "esi **apspiedusi**"
+          - "biji **apspiedis**"
+          - "biji **apspiedusi**"
+          - "būsi **apspiedis**"
+          - "būsi **apspiedusi**"
+      - id: third person singular
+        values:
+          - "ir **apspiedis**"
+          - "ir **apspiedusi**"
+          - "bija **apspiedis**"
+          - "bija **apspiedusi**"
+          - "būs **apspiedis**"
+          - "būs **apspiedusi**"
+      - id: first person plural
+        values:
+          - "esam **apspieduši**"
+          - "esam **apspiedušas**"
+          - "bijām **apspieduši**"
+          - "bijām **apspiedušas**"
+          - "būsim **apspieduši**"
+          - "būsim **apspiedušas**"
+      - id: second person plural
+        values:
+          - "esat **apspieduši**"
+          - "esat **apspiedušas**"
+          - "bijāt **apspieduši**"
+          - "bijāt **apspiedušas**"
+          - "būsiet **apspieduši**, būsit **apspieduši**"
+          - "būsiet **apspiedušas**, būsit **apspiedušas**"
+      - id: third person plural
+        values:
+          - "ir **apspieduši**"
+          - "ir **apspiedušas**"
+          - "bija **apspieduši**"
+          - "bija **apspiedušas**"
+          - "būs **apspieduši**"
+          - "būs **apspiedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**apspied**"
+      - id: first person plural
+        values:
+          - "**apspiedīsim**"
+      - id: second person plural
+        values:
+          - "**apspiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **apspiež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**apspiežot**"
+          - "**apspiedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**apspiežot**"
+          - "**apspiedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**apspiežot**"
+          - "**apspiedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **apspiedis**"
+          - "esot **apspieduši**"
+          - "esot **apspiedusi**"
+          - "esot **apspiedušas**"
+      - id: perfect future
+        values:
+          - "būšot **apspiedis**"
+          - "būšot **apspieduši**"
+          - "būšot **apspiedusi**"
+          - "būšot **apspiedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - apspiestu
+          - apspiestu
+          - apspiestu
+          - apspiestu
+      - id: past
+        values:
+          - "būtu **apspiedis**"
+          - "būtu **apspieduši**"
+          - "būtu **apspiedusi**"
+          - "būtu **apspiedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāapspiež**"
+      - id: past
+        values:
+          - "bija **jāapspiež**"
+      - id: future
+        values:
+          - "būs **jāapspiež**"
+      - id: reported
+        values:
+          - "esot **jāapspiež**"
+      - id: conditional
+        values:
+          - "būtu **jāapspiež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**apspiežošs**"
+          - "**apspiežoši**"
+          - "**apspiežoša**"
+          - "**apspiežošas**"
+      - id: partly declinable
+        values:
+          - "**apspiezdams**"
+          - "**apspiezdami**"
+          - "**apspiezdama**"
+          - "**apspiezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**apspiežot**"
+          - "**apspiežot**"
+          - "**apspiežot**"
+          - "**apspiežot**"
+      - id: indeclinable -am
+        values:
+          - "**apspiežam**"
+          - "**apspiežam**"
+          - "**apspiežam**"
+          - "**apspiežam**"
+      - id: past active
+        values:
+          - "**apspiedis**"
+          - "**apspieduši**"
+          - "**apspiedusi**"
+          - "**apspiedušas**"
+      - id: present passive
+        values:
+          - "**apspiežams**"
+          - "**apspiežami**"
+          - "**apspiežama**"
+          - "**apspiežamas**"
+      - id: past passive
+        values:
+          - apspiests
+          - apspiesti
+          - apspiesta
+          - apspiestas

@@ -1,0 +1,364 @@
+entry: melnēt
+part-of-speech: verb
+conjugation: "2,3"
+tables:
+  - type: indicative mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - melnēju
+          - melnēju
+          - melnēšu
+      - id: second person singular
+        values:
+          - melnē
+          - melnēji
+          - melnēsi
+      - id: third person singular
+        values:
+          - melnē
+          - melnēja
+          - melnēs
+      - id: first person plural
+        values:
+          - melnējam
+          - melnējām
+          - melnēsim
+      - id: second person plural
+        values:
+          - melnējat
+          - melnējāt
+          - "melnēsiet, melnēsit"
+      - id: third person plural
+        values:
+          - melnē
+          - melnēja
+          - melnēs
+  - type: indicative mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - melnu
+          - melnēju
+          - melnēšu
+      - id: second person singular
+        values:
+          - melni
+          - melnēji
+          - melnēsi
+      - id: third person singular
+        values:
+          - meln
+          - melnēja
+          - melnēs
+      - id: first person plural
+        values:
+          - melnam
+          - melnējām
+          - melnēsim
+      - id: second person plural
+        values:
+          - melnat
+          - melnējāt
+          - "melnēsiet, melnēsit"
+      - id: third person plural
+        values:
+          - meln
+          - melnēja
+          - melnēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu melnējis
+          - esmu melnējusi
+          - biju melnējis
+          - biju melnējusi
+          - būšu melnējis
+          - būšu melnējusi
+      - id: second person singular
+        values:
+          - esi melnējis
+          - esi melnējusi
+          - biji melnējis
+          - biji melnējusi
+          - būsi melnējis
+          - būsi melnējusi
+      - id: third person singular
+        values:
+          - ir melnējis
+          - ir melnējusi
+          - bija melnējis
+          - bija melnējusi
+          - būs melnējis
+          - būs melnējusi
+      - id: first person plural
+        values:
+          - esam melnējuši
+          - esam melnējušas
+          - bijām melnējuši
+          - bijām melnējušas
+          - būsim melnējuši
+          - būsim melnējušas
+      - id: second person plural
+        values:
+          - esat melnējuši
+          - esat melnējušas
+          - bijāt melnējuši
+          - bijāt melnējušas
+          - "būsiet melnējuši, būsit melnējuši"
+          - "būsiet melnējušas, būsit melnējušas"
+      - id: third person plural
+        values:
+          - ir melnējuši
+          - ir melnējušas
+          - bija melnējuši
+          - bija melnējušas
+          - būs melnējuši
+          - būs melnējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: second person singular
+        values:
+          - melnē
+          - melni
+      - id: first person plural
+        values:
+          - "melnēsim, melnējam"
+          - "melnēsim, melnam"
+      - id: second person plural
+        values:
+          - melnējiet
+          - melniet
+      - id: third person, singular and plural
+        values:
+          - lai melnē
+          - lai meln
+  - type: reported mood
+    conjugation: 2
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - melnējot
+          - melnēšot
+      - id: second person, singular and plural
+        values:
+          - melnējot
+          - melnēšot
+      - id: third person, singular and plural
+        values:
+          - melnējot
+          - melnēšot
+  - type: reported mood
+    conjugation: 3
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - melnot
+          - melnēšot
+      - id: second person, singular and plural
+        values:
+          - melnot
+          - melnēšot
+      - id: third person, singular and plural
+        values:
+          - melnot
+          - melnēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot melnējis
+          - esot melnējuši
+          - esot melnējusi
+          - esot melnējušas
+      - id: perfect future
+        values:
+          - būšot melnējis
+          - būšot melnējuši
+          - būšot melnējusi
+          - būšot melnējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - melnētu
+          - melnētu
+          - melnētu
+          - melnētu
+      - id: past
+        values:
+          - būtu melnējis
+          - būtu melnējuši
+          - būtu melnējusi
+          - būtu melnējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - second conjugation
+          - third conjugation
+      - id: present
+        values:
+          - jāmelnē
+          - jāmeln
+      - id: past
+        values:
+          - bija jāmelnē
+          - bija jāmeln
+      - id: future
+        values:
+          - būs jāmelnē
+          - būs jāmeln
+      - id: reported
+        values:
+          - esot jāmelnē
+          - esot jāmeln
+      - id: conditional
+        values:
+          - būtu jāmelnē
+          - būtu jāmeln
+  - type: participles (2nd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - melnējošs
+          - melnējoši
+          - melnējoša
+          - melnējošas
+      - id: partly declinable
+        values:
+          - melnēdams
+          - melnēdami
+          - melnēdama
+          - melnēdamas
+      - id: indeclinable -ot
+        values:
+          - melnējot
+          - melnējot
+          - melnējot
+          - melnējot
+      - id: indeclinable -am
+        values:
+          - melnējam
+          - melnējam
+          - melnējam
+          - melnējam
+      - id: past active
+        values:
+          - melnējis
+          - melnējuši
+          - melnējusi
+          - melnējušas
+      - id: present passive
+        values:
+          - melnējams
+          - melnējami
+          - melnējama
+          - melnējamas
+      - id: past passive
+        values:
+          - melnēts
+          - melnēti
+          - melnēta
+          - melnētas
+  - type: participles (3rd conjugation)
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - melnošs
+          - melnoši
+          - melnoša
+          - melnošas
+      - id: partly declinable
+        values:
+          - melnēdams
+          - melnēdami
+          - melnēdama
+          - melnēdamas
+      - id: indeclinable -ot
+        values:
+          - melnot
+          - melnot
+          - melnot
+          - melnot
+      - id: indeclinable -am
+        values:
+          - melnam
+          - melnam
+          - melnam
+          - melnam
+      - id: past active
+        values:
+          - melnējis
+          - melnējuši
+          - melnējusi
+          - melnējušas
+      - id: present passive
+        values:
+          - melnams
+          - melnami
+          - melnama
+          - melnamas
+      - id: past passive
+        values:
+          - melnēts
+          - melnēti
+          - melnēta
+          - melnētas

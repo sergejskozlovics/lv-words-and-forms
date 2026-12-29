@@ -1,0 +1,244 @@
+entry: melot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - meloju
+          - meloju
+          - melošu
+      - id: second person singular
+        values:
+          - melo
+          - meloji
+          - melosi
+      - id: third person singular
+        values:
+          - melo
+          - meloja
+          - melos
+      - id: first person plural
+        values:
+          - melojam
+          - melojām
+          - melosim
+      - id: second person plural
+        values:
+          - melojat
+          - melojāt
+          - "melosiet, melosit"
+      - id: third person plural
+        values:
+          - melo
+          - meloja
+          - melos
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu melojis
+          - esmu melojusi
+          - biju melojis
+          - biju melojusi
+          - būšu melojis
+          - būšu melojusi
+      - id: second person singular
+        values:
+          - esi melojis
+          - esi melojusi
+          - biji melojis
+          - biji melojusi
+          - būsi melojis
+          - būsi melojusi
+      - id: third person singular
+        values:
+          - ir melojis
+          - ir melojusi
+          - bija melojis
+          - bija melojusi
+          - būs melojis
+          - būs melojusi
+      - id: first person plural
+        values:
+          - esam melojuši
+          - esam melojušas
+          - bijām melojuši
+          - bijām melojušas
+          - būsim melojuši
+          - būsim melojušas
+      - id: second person plural
+        values:
+          - esat melojuši
+          - esat melojušas
+          - bijāt melojuši
+          - bijāt melojušas
+          - "būsiet melojuši, būsit melojuši"
+          - "būsiet melojušas, būsit melojušas"
+      - id: third person plural
+        values:
+          - ir melojuši
+          - ir melojušas
+          - bija melojuši
+          - bija melojušas
+          - būs melojuši
+          - būs melojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - melo
+      - id: first person plural
+        values:
+          - melosim
+      - id: second person plural
+        values:
+          - melojiet
+      - id: third person, singular and plural
+        values:
+          - lai melo
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - melojot
+          - melošot
+      - id: second person, singular and plural
+        values:
+          - melojot
+          - melošot
+      - id: third person, singular and plural
+        values:
+          - melojot
+          - melošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot melojis
+          - esot melojuši
+          - esot melojusi
+          - esot melojušas
+      - id: perfect future
+        values:
+          - būšot melojis
+          - būšot melojuši
+          - būšot melojusi
+          - būšot melojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - melotu
+          - melotu
+          - melotu
+          - melotu
+      - id: past
+        values:
+          - būtu melojis
+          - būtu melojuši
+          - būtu melojusi
+          - būtu melojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmelo
+      - id: past
+        values:
+          - bija jāmelo
+      - id: future
+        values:
+          - būs jāmelo
+      - id: reported
+        values:
+          - esot jāmelo
+      - id: conditional
+        values:
+          - būtu jāmelo
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - melojošs
+          - melojoši
+          - melojoša
+          - melojošas
+      - id: partly declinable
+        values:
+          - melodams
+          - melodami
+          - melodama
+          - melodamas
+      - id: indeclinable -ot
+        values:
+          - melojot
+          - melojot
+          - melojot
+          - melojot
+      - id: indeclinable -am
+        values:
+          - melojam
+          - melojam
+          - melojam
+          - melojam
+      - id: past active
+        values:
+          - melojis
+          - melojuši
+          - melojusi
+          - melojušas
+      - id: present passive
+        values:
+          - melojams
+          - melojami
+          - melojama
+          - melojamas
+      - id: past passive
+        values:
+          - melots
+          - meloti
+          - melota
+          - melotas

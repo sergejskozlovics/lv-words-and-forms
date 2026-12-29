@@ -1,0 +1,244 @@
+entry: atmirt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atmirstu
+          - atmiru
+          - atmiršu
+      - id: second person singular
+        values:
+          - atmirsti
+          - atmiri
+          - atmirsi
+      - id: third person singular
+        values:
+          - atmirst
+          - atmira
+          - atmirs
+      - id: first person plural
+        values:
+          - atmirstam
+          - atmirām
+          - atmirsim
+      - id: second person plural
+        values:
+          - atmirstat
+          - atmirāt
+          - "atmirsiet, atmirsit"
+      - id: third person plural
+        values:
+          - atmirst
+          - atmira
+          - atmirs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu atmiris
+          - esmu atmirusi
+          - biju atmiris
+          - biju atmirusi
+          - būšu atmiris
+          - būšu atmirusi
+      - id: second person singular
+        values:
+          - esi atmiris
+          - esi atmirusi
+          - biji atmiris
+          - biji atmirusi
+          - būsi atmiris
+          - būsi atmirusi
+      - id: third person singular
+        values:
+          - ir atmiris
+          - ir atmirusi
+          - bija atmiris
+          - bija atmirusi
+          - būs atmiris
+          - būs atmirusi
+      - id: first person plural
+        values:
+          - esam atmiruši
+          - esam atmirušas
+          - bijām atmiruši
+          - bijām atmirušas
+          - būsim atmiruši
+          - būsim atmirušas
+      - id: second person plural
+        values:
+          - esat atmiruši
+          - esat atmirušas
+          - bijāt atmiruši
+          - bijāt atmirušas
+          - "būsiet atmiruši, būsit atmiruši"
+          - "būsiet atmirušas, būsit atmirušas"
+      - id: third person plural
+        values:
+          - ir atmiruši
+          - ir atmirušas
+          - bija atmiruši
+          - bija atmirušas
+          - būs atmiruši
+          - būs atmirušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atmirsti
+      - id: first person plural
+        values:
+          - atmirsim
+      - id: second person plural
+        values:
+          - atmirstiet
+      - id: third person, singular and plural
+        values:
+          - lai atmirst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atmirstot
+          - atmiršot
+      - id: second person, singular and plural
+        values:
+          - atmirstot
+          - atmiršot
+      - id: third person, singular and plural
+        values:
+          - atmirstot
+          - atmiršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot atmiris
+          - esot atmiruši
+          - esot atmirusi
+          - esot atmirušas
+      - id: perfect future
+        values:
+          - būšot atmiris
+          - būšot atmiruši
+          - būšot atmirusi
+          - būšot atmirušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atmirtu
+          - atmirtu
+          - atmirtu
+          - atmirtu
+      - id: past
+        values:
+          - būtu atmiris
+          - būtu atmiruši
+          - būtu atmirusi
+          - būtu atmirušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatmirst
+      - id: past
+        values:
+          - bija jāatmirst
+      - id: future
+        values:
+          - būs jāatmirst
+      - id: reported
+        values:
+          - esot jāatmirst
+      - id: conditional
+        values:
+          - būtu jāatmirst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atmirstošs
+          - atmirstoši
+          - atmirstoša
+          - atmirstošas
+      - id: partly declinable
+        values:
+          - atmirdams
+          - atmirdami
+          - atmirdama
+          - atmirdamas
+      - id: indeclinable -ot
+        values:
+          - atmirstot
+          - atmirstot
+          - atmirstot
+          - atmirstot
+      - id: indeclinable -am
+        values:
+          - atmirstam
+          - atmirstam
+          - atmirstam
+          - atmirstam
+      - id: past active
+        values:
+          - atmiris
+          - atmiruši
+          - atmirusi
+          - atmirušas
+      - id: present passive
+        values:
+          - atmirstams
+          - atmirstami
+          - atmirstama
+          - atmirstamas
+      - id: past passive
+        values:
+          - atmirts
+          - atmirti
+          - atmirta
+          - atmirtas

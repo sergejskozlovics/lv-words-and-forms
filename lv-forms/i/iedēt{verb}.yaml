@@ -1,0 +1,244 @@
+entry: iedēt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iedēju**"
+          - "**iedēju**"
+          - iedēšu
+      - id: second person singular
+        values:
+          - "**iedēj**"
+          - "**iedēji**"
+          - iedēsi
+      - id: third person singular
+        values:
+          - "**iedēj**"
+          - "**iedēja**"
+          - iedēs
+      - id: first person plural
+        values:
+          - "**iedējam**"
+          - "**iedējām**"
+          - iedēsim
+      - id: second person plural
+        values:
+          - "**iedējat**"
+          - "**iedējāt**"
+          - "iedēsiet, iedēsit"
+      - id: third person plural
+        values:
+          - "**iedēj**"
+          - "**iedēja**"
+          - iedēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iedējis**"
+          - "esmu **iedējusi**"
+          - "biju **iedējis**"
+          - "biju **iedējusi**"
+          - "būšu **iedējis**"
+          - "būšu **iedējusi**"
+      - id: second person singular
+        values:
+          - "esi **iedējis**"
+          - "esi **iedējusi**"
+          - "biji **iedējis**"
+          - "biji **iedējusi**"
+          - "būsi **iedējis**"
+          - "būsi **iedējusi**"
+      - id: third person singular
+        values:
+          - "ir **iedējis**"
+          - "ir **iedējusi**"
+          - "bija **iedējis**"
+          - "bija **iedējusi**"
+          - "būs **iedējis**"
+          - "būs **iedējusi**"
+      - id: first person plural
+        values:
+          - "esam **iedējuši**"
+          - "esam **iedējušas**"
+          - "bijām **iedējuši**"
+          - "bijām **iedējušas**"
+          - "būsim **iedējuši**"
+          - "būsim **iedējušas**"
+      - id: second person plural
+        values:
+          - "esat **iedējuši**"
+          - "esat **iedējušas**"
+          - "bijāt **iedējuši**"
+          - "bijāt **iedējušas**"
+          - "būsiet **iedējuši**, būsit **iedējuši**"
+          - "būsiet **iedējušas**, būsit **iedējušas**"
+      - id: third person plural
+        values:
+          - "ir **iedējuši**"
+          - "ir **iedējušas**"
+          - "bija **iedējuši**"
+          - "bija **iedējušas**"
+          - "būs **iedējuši**"
+          - "būs **iedējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iedēj**"
+      - id: first person plural
+        values:
+          - "iedēsim, **iedējam**"
+      - id: second person plural
+        values:
+          - "**iedējiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iedēj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iedējot**"
+          - iedēšot
+      - id: second person, singular and plural
+        values:
+          - "**iedējot**"
+          - iedēšot
+      - id: third person, singular and plural
+        values:
+          - "**iedējot**"
+          - iedēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iedējis**"
+          - "esot **iedējuši**"
+          - "esot **iedējusi**"
+          - "esot **iedējušas**"
+      - id: perfect future
+        values:
+          - "būšot **iedējis**"
+          - "būšot **iedējuši**"
+          - "būšot **iedējusi**"
+          - "būšot **iedējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iedētu
+          - iedētu
+          - iedētu
+          - iedētu
+      - id: past
+        values:
+          - "būtu **iedējis**"
+          - "būtu **iedējuši**"
+          - "būtu **iedējusi**"
+          - "būtu **iedējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiedēj**"
+      - id: past
+        values:
+          - "bija **jāiedēj**"
+      - id: future
+        values:
+          - "būs **jāiedēj**"
+      - id: reported
+        values:
+          - "esot **jāiedēj**"
+      - id: conditional
+        values:
+          - "būtu **jāiedēj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iedējošs**"
+          - "**iedējoši**"
+          - "**iedējoša**"
+          - "**iedējošas**"
+      - id: partly declinable
+        values:
+          - iedēdams
+          - iedēdami
+          - iedēdama
+          - iedēdamas
+      - id: indeclinable -ot
+        values:
+          - "**iedējot**"
+          - "**iedējot**"
+          - "**iedējot**"
+          - "**iedējot**"
+      - id: indeclinable -am
+        values:
+          - "**iedējam**"
+          - "**iedējam**"
+          - "**iedējam**"
+          - "**iedējam**"
+      - id: past active
+        values:
+          - "**iedējis**"
+          - "**iedējuši**"
+          - "**iedējusi**"
+          - "**iedējušas**"
+      - id: present passive
+        values:
+          - "**iedējams**"
+          - "**iedējami**"
+          - "**iedējama**"
+          - "**iedējamas**"
+      - id: past passive
+        values:
+          - iedēts
+          - iedēti
+          - iedēta
+          - iedētas

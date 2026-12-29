@@ -1,0 +1,244 @@
+entry: samest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sametu**"
+          - "**sametu**"
+          - "**sametīšu**"
+      - id: second person singular
+        values:
+          - "**samet**"
+          - "**sameti**"
+          - "**sametīsi**"
+      - id: third person singular
+        values:
+          - "**samet**"
+          - "**sameta**"
+          - "**sametīs**"
+      - id: first person plural
+        values:
+          - "**sametam**"
+          - "**sametām**"
+          - "**sametīsim**"
+      - id: second person plural
+        values:
+          - "**sametat**"
+          - "**sametāt**"
+          - "**sametīsiet**, **sametīsit**"
+      - id: third person plural
+        values:
+          - "**samet**"
+          - "**sameta**"
+          - "**sametīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sametis**"
+          - "esmu **sametusi**"
+          - "biju **sametis**"
+          - "biju **sametusi**"
+          - "būšu **sametis**"
+          - "būšu **sametusi**"
+      - id: second person singular
+        values:
+          - "esi **sametis**"
+          - "esi **sametusi**"
+          - "biji **sametis**"
+          - "biji **sametusi**"
+          - "būsi **sametis**"
+          - "būsi **sametusi**"
+      - id: third person singular
+        values:
+          - "ir **sametis**"
+          - "ir **sametusi**"
+          - "bija **sametis**"
+          - "bija **sametusi**"
+          - "būs **sametis**"
+          - "būs **sametusi**"
+      - id: first person plural
+        values:
+          - "esam **sametuši**"
+          - "esam **sametušas**"
+          - "bijām **sametuši**"
+          - "bijām **sametušas**"
+          - "būsim **sametuši**"
+          - "būsim **sametušas**"
+      - id: second person plural
+        values:
+          - "esat **sametuši**"
+          - "esat **sametušas**"
+          - "bijāt **sametuši**"
+          - "bijāt **sametušas**"
+          - "būsiet **sametuši**, būsit **sametuši**"
+          - "būsiet **sametušas**, būsit **sametušas**"
+      - id: third person plural
+        values:
+          - "ir **sametuši**"
+          - "ir **sametušas**"
+          - "bija **sametuši**"
+          - "bija **sametušas**"
+          - "būs **sametuši**"
+          - "būs **sametušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**samet**"
+      - id: first person plural
+        values:
+          - "**sametīsim**"
+      - id: second person plural
+        values:
+          - "**sametiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **samet**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sametot**"
+          - "**sametīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sametot**"
+          - "**sametīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sametot**"
+          - "**sametīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sametis**"
+          - "esot **sametuši**"
+          - "esot **sametusi**"
+          - "esot **sametušas**"
+      - id: perfect future
+        values:
+          - "būšot **sametis**"
+          - "būšot **sametuši**"
+          - "būšot **sametusi**"
+          - "būšot **sametušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - samestu
+          - samestu
+          - samestu
+          - samestu
+      - id: past
+        values:
+          - "būtu **sametis**"
+          - "būtu **sametuši**"
+          - "būtu **sametusi**"
+          - "būtu **sametušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsamet**"
+      - id: past
+        values:
+          - "bija **jāsamet**"
+      - id: future
+        values:
+          - "būs **jāsamet**"
+      - id: reported
+        values:
+          - "esot **jāsamet**"
+      - id: conditional
+        values:
+          - "būtu **jāsamet**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sametošs**"
+          - "**sametoši**"
+          - "**sametoša**"
+          - "**sametošas**"
+      - id: partly declinable
+        values:
+          - "**samezdams**"
+          - "**samezdami**"
+          - "**samezdama**"
+          - "**samezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sametot**"
+          - "**sametot**"
+          - "**sametot**"
+          - "**sametot**"
+      - id: indeclinable -am
+        values:
+          - "**sametam**"
+          - "**sametam**"
+          - "**sametam**"
+          - "**sametam**"
+      - id: past active
+        values:
+          - "**sametis**"
+          - "**sametuši**"
+          - "**sametusi**"
+          - "**sametušas**"
+      - id: present passive
+        values:
+          - "**sametams**"
+          - "**sametami**"
+          - "**sametama**"
+          - "**sametamas**"
+      - id: past passive
+        values:
+          - samests
+          - samesti
+          - samesta
+          - samestas

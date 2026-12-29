@@ -1,0 +1,244 @@
+entry: noģist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**noģiedu**"
+          - "**noģidu**"
+          - "**noģidīšu**"
+      - id: second person singular
+        values:
+          - "**noģied**"
+          - "**noģidi**"
+          - "**noģidīsi**"
+      - id: third person singular
+        values:
+          - "**noģied**"
+          - "**noģida**"
+          - "**noģidīs**"
+      - id: first person plural
+        values:
+          - "**noģiedam**"
+          - "**noģidām**"
+          - "**noģidīsim**"
+      - id: second person plural
+        values:
+          - "**noģiedat**"
+          - "**noģidāt**"
+          - "**noģidīsiet**, **noģidīsit**"
+      - id: third person plural
+        values:
+          - "**noģied**"
+          - "**noģida**"
+          - "**noģidīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **noģidis**"
+          - "esmu **noģidusi**"
+          - "biju **noģidis**"
+          - "biju **noģidusi**"
+          - "būšu **noģidis**"
+          - "būšu **noģidusi**"
+      - id: second person singular
+        values:
+          - "esi **noģidis**"
+          - "esi **noģidusi**"
+          - "biji **noģidis**"
+          - "biji **noģidusi**"
+          - "būsi **noģidis**"
+          - "būsi **noģidusi**"
+      - id: third person singular
+        values:
+          - "ir **noģidis**"
+          - "ir **noģidusi**"
+          - "bija **noģidis**"
+          - "bija **noģidusi**"
+          - "būs **noģidis**"
+          - "būs **noģidusi**"
+      - id: first person plural
+        values:
+          - "esam **noģiduši**"
+          - "esam **noģidušas**"
+          - "bijām **noģiduši**"
+          - "bijām **noģidušas**"
+          - "būsim **noģiduši**"
+          - "būsim **noģidušas**"
+      - id: second person plural
+        values:
+          - "esat **noģiduši**"
+          - "esat **noģidušas**"
+          - "bijāt **noģiduši**"
+          - "bijāt **noģidušas**"
+          - "būsiet **noģiduši**, būsit **noģiduši**"
+          - "būsiet **noģidušas**, būsit **noģidušas**"
+      - id: third person plural
+        values:
+          - "ir **noģiduši**"
+          - "ir **noģidušas**"
+          - "bija **noģiduši**"
+          - "bija **noģidušas**"
+          - "būs **noģiduši**"
+          - "būs **noģidušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**noģied**"
+      - id: first person plural
+        values:
+          - "**noģidīsim**, **noģiedam**"
+      - id: second person plural
+        values:
+          - "**noģiediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **noģied**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**noģiedot**"
+          - "**noģidīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**noģiedot**"
+          - "**noģidīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**noģiedot**"
+          - "**noģidīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **noģidis**"
+          - "esot **noģiduši**"
+          - "esot **noģidusi**"
+          - "esot **noģidušas**"
+      - id: perfect future
+        values:
+          - "būšot **noģidis**"
+          - "būšot **noģiduši**"
+          - "būšot **noģidusi**"
+          - "būšot **noģidušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - noģistu
+          - noģistu
+          - noģistu
+          - noģistu
+      - id: past
+        values:
+          - "būtu **noģidis**"
+          - "būtu **noģiduši**"
+          - "būtu **noģidusi**"
+          - "būtu **noģidušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jānoģied**"
+      - id: past
+        values:
+          - "bija **jānoģied**"
+      - id: future
+        values:
+          - "būs **jānoģied**"
+      - id: reported
+        values:
+          - "esot **jānoģied**"
+      - id: conditional
+        values:
+          - "būtu **jānoģied**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**noģiedošs**"
+          - "**noģiedoši**"
+          - "**noģiedoša**"
+          - "**noģiedošas**"
+      - id: partly declinable
+        values:
+          - "**noģizdams**"
+          - "**noģizdami**"
+          - "**noģizdama**"
+          - "**noģizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**noģiedot**"
+          - "**noģiedot**"
+          - "**noģiedot**"
+          - "**noģiedot**"
+      - id: indeclinable -am
+        values:
+          - "**noģiedam**"
+          - "**noģiedam**"
+          - "**noģiedam**"
+          - "**noģiedam**"
+      - id: past active
+        values:
+          - "**noģidis**"
+          - "**noģiduši**"
+          - "**noģidusi**"
+          - "**noģidušas**"
+      - id: present passive
+        values:
+          - "**noģiedams**"
+          - "**noģiedami**"
+          - "**noģiedama**"
+          - "**noģiedamas**"
+      - id: past passive
+        values:
+          - noģists
+          - noģisti
+          - noģista
+          - noģistas

@@ -1,0 +1,244 @@
+entry: atraut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atrauju**"
+          - "**atrāvu**"
+          - atraušu
+      - id: second person singular
+        values:
+          - "**atrauj**"
+          - "**atrāvi**"
+          - atrausi
+      - id: third person singular
+        values:
+          - "**atrauj**"
+          - "**atrāva**"
+          - atraus
+      - id: first person plural
+        values:
+          - "**atraujam**"
+          - "**atrāvām**"
+          - atrausim
+      - id: second person plural
+        values:
+          - "**atraujat**"
+          - "**atrāvāt**"
+          - "atrausiet, atrausit"
+      - id: third person plural
+        values:
+          - "**atrauj**"
+          - "**atrāva**"
+          - atraus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atrāvis**"
+          - "esmu **atrāvusi**"
+          - "biju **atrāvis**"
+          - "biju **atrāvusi**"
+          - "būšu **atrāvis**"
+          - "būšu **atrāvusi**"
+      - id: second person singular
+        values:
+          - "esi **atrāvis**"
+          - "esi **atrāvusi**"
+          - "biji **atrāvis**"
+          - "biji **atrāvusi**"
+          - "būsi **atrāvis**"
+          - "būsi **atrāvusi**"
+      - id: third person singular
+        values:
+          - "ir **atrāvis**"
+          - "ir **atrāvusi**"
+          - "bija **atrāvis**"
+          - "bija **atrāvusi**"
+          - "būs **atrāvis**"
+          - "būs **atrāvusi**"
+      - id: first person plural
+        values:
+          - "esam **atrāvuši**"
+          - "esam **atrāvušas**"
+          - "bijām **atrāvuši**"
+          - "bijām **atrāvušas**"
+          - "būsim **atrāvuši**"
+          - "būsim **atrāvušas**"
+      - id: second person plural
+        values:
+          - "esat **atrāvuši**"
+          - "esat **atrāvušas**"
+          - "bijāt **atrāvuši**"
+          - "bijāt **atrāvušas**"
+          - "būsiet **atrāvuši**, būsit **atrāvuši**"
+          - "būsiet **atrāvušas**, būsit **atrāvušas**"
+      - id: third person plural
+        values:
+          - "ir **atrāvuši**"
+          - "ir **atrāvušas**"
+          - "bija **atrāvuši**"
+          - "bija **atrāvušas**"
+          - "būs **atrāvuši**"
+          - "būs **atrāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atrauj**"
+      - id: first person plural
+        values:
+          - atrausim
+      - id: second person plural
+        values:
+          - "**atraujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atrauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atraujot**"
+          - atraušot
+      - id: second person, singular and plural
+        values:
+          - "**atraujot**"
+          - atraušot
+      - id: third person, singular and plural
+        values:
+          - "**atraujot**"
+          - atraušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atrāvis**"
+          - "esot **atrāvuši**"
+          - "esot **atrāvusi**"
+          - "esot **atrāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **atrāvis**"
+          - "būšot **atrāvuši**"
+          - "būšot **atrāvusi**"
+          - "būšot **atrāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atrautu
+          - atrautu
+          - atrautu
+          - atrautu
+      - id: past
+        values:
+          - "būtu **atrāvis**"
+          - "būtu **atrāvuši**"
+          - "būtu **atrāvusi**"
+          - "būtu **atrāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatrauj**"
+      - id: past
+        values:
+          - "bija **jāatrauj**"
+      - id: future
+        values:
+          - "būs **jāatrauj**"
+      - id: reported
+        values:
+          - "esot **jāatrauj**"
+      - id: conditional
+        values:
+          - "būtu **jāatrauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atraujošs**"
+          - "**atraujoši**"
+          - "**atraujoša**"
+          - "**atraujošas**"
+      - id: partly declinable
+        values:
+          - atraudams
+          - atraudami
+          - atraudama
+          - atraudamas
+      - id: indeclinable -ot
+        values:
+          - "**atraujot**"
+          - "**atraujot**"
+          - "**atraujot**"
+          - "**atraujot**"
+      - id: indeclinable -am
+        values:
+          - "**atraujam**"
+          - "**atraujam**"
+          - "**atraujam**"
+          - "**atraujam**"
+      - id: past active
+        values:
+          - "**atrāvis**"
+          - "**atrāvuši**"
+          - "**atrāvusi**"
+          - "**atrāvušas**"
+      - id: present passive
+        values:
+          - "**atraujams**"
+          - "**atraujami**"
+          - "**atraujama**"
+          - "**atraujamas**"
+      - id: past passive
+        values:
+          - atrauts
+          - atrauti
+          - atrauta
+          - atrautas

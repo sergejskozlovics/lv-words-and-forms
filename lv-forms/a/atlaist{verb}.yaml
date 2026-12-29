@@ -1,0 +1,244 @@
+entry: atlaist
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**atlaižu**"
+          - "**atlaidu**"
+          - "**atlaidīšu**"
+      - id: second person singular
+        values:
+          - "**atlaid**"
+          - "**atlaidi**"
+          - "**atlaidīsi**"
+      - id: third person singular
+        values:
+          - "**atlaiž**"
+          - "**atlaida**"
+          - "**atlaidīs**"
+      - id: first person plural
+        values:
+          - "**atlaižam**"
+          - "**atlaidām**"
+          - "**atlaidīsim**"
+      - id: second person plural
+        values:
+          - "**atlaižat**"
+          - "**atlaidāt**"
+          - "**atlaidīsiet**, **atlaidīsit**"
+      - id: third person plural
+        values:
+          - "**atlaiž**"
+          - "**atlaida**"
+          - "**atlaidīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atlaidis**"
+          - "esmu **atlaidusi**"
+          - "biju **atlaidis**"
+          - "biju **atlaidusi**"
+          - "būšu **atlaidis**"
+          - "būšu **atlaidusi**"
+      - id: second person singular
+        values:
+          - "esi **atlaidis**"
+          - "esi **atlaidusi**"
+          - "biji **atlaidis**"
+          - "biji **atlaidusi**"
+          - "būsi **atlaidis**"
+          - "būsi **atlaidusi**"
+      - id: third person singular
+        values:
+          - "ir **atlaidis**"
+          - "ir **atlaidusi**"
+          - "bija **atlaidis**"
+          - "bija **atlaidusi**"
+          - "būs **atlaidis**"
+          - "būs **atlaidusi**"
+      - id: first person plural
+        values:
+          - "esam **atlaiduši**"
+          - "esam **atlaidušas**"
+          - "bijām **atlaiduši**"
+          - "bijām **atlaidušas**"
+          - "būsim **atlaiduši**"
+          - "būsim **atlaidušas**"
+      - id: second person plural
+        values:
+          - "esat **atlaiduši**"
+          - "esat **atlaidušas**"
+          - "bijāt **atlaiduši**"
+          - "bijāt **atlaidušas**"
+          - "būsiet **atlaiduši**, būsit **atlaiduši**"
+          - "būsiet **atlaidušas**, būsit **atlaidušas**"
+      - id: third person plural
+        values:
+          - "ir **atlaiduši**"
+          - "ir **atlaidušas**"
+          - "bija **atlaiduši**"
+          - "bija **atlaidušas**"
+          - "būs **atlaiduši**"
+          - "būs **atlaidušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**atlaid**"
+      - id: first person plural
+        values:
+          - "**atlaidīsim**"
+      - id: second person plural
+        values:
+          - "**atlaidiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **atlaiž**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**atlaižot**"
+          - "**atlaidīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**atlaižot**"
+          - "**atlaidīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**atlaižot**"
+          - "**atlaidīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atlaidis**"
+          - "esot **atlaiduši**"
+          - "esot **atlaidusi**"
+          - "esot **atlaidušas**"
+      - id: perfect future
+        values:
+          - "būšot **atlaidis**"
+          - "būšot **atlaiduši**"
+          - "būšot **atlaidusi**"
+          - "būšot **atlaidušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atlaistu
+          - atlaistu
+          - atlaistu
+          - atlaistu
+      - id: past
+        values:
+          - "būtu **atlaidis**"
+          - "būtu **atlaiduši**"
+          - "būtu **atlaidusi**"
+          - "būtu **atlaidušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāatlaiž**"
+      - id: past
+        values:
+          - "bija **jāatlaiž**"
+      - id: future
+        values:
+          - "būs **jāatlaiž**"
+      - id: reported
+        values:
+          - "esot **jāatlaiž**"
+      - id: conditional
+        values:
+          - "būtu **jāatlaiž**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**atlaižošs**"
+          - "**atlaižoši**"
+          - "**atlaižoša**"
+          - "**atlaižošas**"
+      - id: partly declinable
+        values:
+          - "**atlaizdams**"
+          - "**atlaizdami**"
+          - "**atlaizdama**"
+          - "**atlaizdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**atlaižot**"
+          - "**atlaižot**"
+          - "**atlaižot**"
+          - "**atlaižot**"
+      - id: indeclinable -am
+        values:
+          - "**atlaižam**"
+          - "**atlaižam**"
+          - "**atlaižam**"
+          - "**atlaižam**"
+      - id: past active
+        values:
+          - "**atlaidis**"
+          - "**atlaiduši**"
+          - "**atlaidusi**"
+          - "**atlaidušas**"
+      - id: present passive
+        values:
+          - "**atlaižams**"
+          - "**atlaižami**"
+          - "**atlaižama**"
+          - "**atlaižamas**"
+      - id: past passive
+        values:
+          - atlaists
+          - atlaisti
+          - atlaista
+          - atlaistas

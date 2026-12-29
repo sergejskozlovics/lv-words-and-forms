@@ -1,0 +1,244 @@
+entry: nogurt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - nogurstu
+          - noguru
+          - noguršu
+      - id: second person singular
+        values:
+          - nogursti
+          - noguri
+          - nogursi
+      - id: third person singular
+        values:
+          - nogurst
+          - nogura
+          - nogurs
+      - id: first person plural
+        values:
+          - nogurstam
+          - nogurām
+          - nogursim
+      - id: second person plural
+        values:
+          - nogurstat
+          - nogurāt
+          - "nogursiet, nogursit"
+      - id: third person plural
+        values:
+          - nogurst
+          - nogura
+          - nogurs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu noguris
+          - esmu nogurusi
+          - biju noguris
+          - biju nogurusi
+          - būšu noguris
+          - būšu nogurusi
+      - id: second person singular
+        values:
+          - esi noguris
+          - esi nogurusi
+          - biji noguris
+          - biji nogurusi
+          - būsi noguris
+          - būsi nogurusi
+      - id: third person singular
+        values:
+          - ir noguris
+          - ir nogurusi
+          - bija noguris
+          - bija nogurusi
+          - būs noguris
+          - būs nogurusi
+      - id: first person plural
+        values:
+          - esam noguruši
+          - esam nogurušas
+          - bijām noguruši
+          - bijām nogurušas
+          - būsim noguruši
+          - būsim nogurušas
+      - id: second person plural
+        values:
+          - esat noguruši
+          - esat nogurušas
+          - bijāt noguruši
+          - bijāt nogurušas
+          - "būsiet noguruši, būsit noguruši"
+          - "būsiet nogurušas, būsit nogurušas"
+      - id: third person plural
+        values:
+          - ir noguruši
+          - ir nogurušas
+          - bija noguruši
+          - bija nogurušas
+          - būs noguruši
+          - būs nogurušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - nogursti
+      - id: first person plural
+        values:
+          - nogursim
+      - id: second person plural
+        values:
+          - nogurstiet
+      - id: third person, singular and plural
+        values:
+          - lai nogurst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - nogurstot
+          - noguršot
+      - id: second person, singular and plural
+        values:
+          - nogurstot
+          - noguršot
+      - id: third person, singular and plural
+        values:
+          - nogurstot
+          - noguršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot noguris
+          - esot noguruši
+          - esot nogurusi
+          - esot nogurušas
+      - id: perfect future
+        values:
+          - būšot noguris
+          - būšot noguruši
+          - būšot nogurusi
+          - būšot nogurušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - nogurtu
+          - nogurtu
+          - nogurtu
+          - nogurtu
+      - id: past
+        values:
+          - būtu noguris
+          - būtu noguruši
+          - būtu nogurusi
+          - būtu nogurušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jānogurst
+      - id: past
+        values:
+          - bija jānogurst
+      - id: future
+        values:
+          - būs jānogurst
+      - id: reported
+        values:
+          - esot jānogurst
+      - id: conditional
+        values:
+          - būtu jānogurst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - nogurstošs
+          - nogurstoši
+          - nogurstoša
+          - nogurstošas
+      - id: partly declinable
+        values:
+          - nogurdams
+          - nogurdami
+          - nogurdama
+          - nogurdamas
+      - id: indeclinable -ot
+        values:
+          - nogurstot
+          - nogurstot
+          - nogurstot
+          - nogurstot
+      - id: indeclinable -am
+        values:
+          - nogurstam
+          - nogurstam
+          - nogurstam
+          - nogurstam
+      - id: past active
+        values:
+          - noguris
+          - noguruši
+          - nogurusi
+          - nogurušas
+      - id: present passive
+        values:
+          - nogurstams
+          - nogurstami
+          - nogurstama
+          - nogurstamas
+      - id: past passive
+        values:
+          - nogurts
+          - nogurti
+          - nogurta
+          - nogurtas

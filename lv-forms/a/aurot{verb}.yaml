@@ -1,0 +1,244 @@
+entry: aurot
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - auroju
+          - auroju
+          - aurošu
+      - id: second person singular
+        values:
+          - auro
+          - auroji
+          - aurosi
+      - id: third person singular
+        values:
+          - auro
+          - auroja
+          - auros
+      - id: first person plural
+        values:
+          - aurojam
+          - aurojām
+          - aurosim
+      - id: second person plural
+        values:
+          - aurojat
+          - aurojāt
+          - "aurosiet, aurosit"
+      - id: third person plural
+        values:
+          - auro
+          - auroja
+          - auros
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu aurojis
+          - esmu aurojusi
+          - biju aurojis
+          - biju aurojusi
+          - būšu aurojis
+          - būšu aurojusi
+      - id: second person singular
+        values:
+          - esi aurojis
+          - esi aurojusi
+          - biji aurojis
+          - biji aurojusi
+          - būsi aurojis
+          - būsi aurojusi
+      - id: third person singular
+        values:
+          - ir aurojis
+          - ir aurojusi
+          - bija aurojis
+          - bija aurojusi
+          - būs aurojis
+          - būs aurojusi
+      - id: first person plural
+        values:
+          - esam aurojuši
+          - esam aurojušas
+          - bijām aurojuši
+          - bijām aurojušas
+          - būsim aurojuši
+          - būsim aurojušas
+      - id: second person plural
+        values:
+          - esat aurojuši
+          - esat aurojušas
+          - bijāt aurojuši
+          - bijāt aurojušas
+          - "būsiet aurojuši, būsit aurojuši"
+          - "būsiet aurojušas, būsit aurojušas"
+      - id: third person plural
+        values:
+          - ir aurojuši
+          - ir aurojušas
+          - bija aurojuši
+          - bija aurojušas
+          - būs aurojuši
+          - būs aurojušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - auro
+      - id: first person plural
+        values:
+          - aurosim
+      - id: second person plural
+        values:
+          - aurojiet
+      - id: third person, singular and plural
+        values:
+          - lai auro
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - aurojot
+          - aurošot
+      - id: second person, singular and plural
+        values:
+          - aurojot
+          - aurošot
+      - id: third person, singular and plural
+        values:
+          - aurojot
+          - aurošot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot aurojis
+          - esot aurojuši
+          - esot aurojusi
+          - esot aurojušas
+      - id: perfect future
+        values:
+          - būšot aurojis
+          - būšot aurojuši
+          - būšot aurojusi
+          - būšot aurojušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - aurotu
+          - aurotu
+          - aurotu
+          - aurotu
+      - id: past
+        values:
+          - būtu aurojis
+          - būtu aurojuši
+          - būtu aurojusi
+          - būtu aurojušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāauro
+      - id: past
+        values:
+          - bija jāauro
+      - id: future
+        values:
+          - būs jāauro
+      - id: reported
+        values:
+          - esot jāauro
+      - id: conditional
+        values:
+          - būtu jāauro
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - aurojošs
+          - aurojoši
+          - aurojoša
+          - aurojošas
+      - id: partly declinable
+        values:
+          - aurodams
+          - aurodami
+          - aurodama
+          - aurodamas
+      - id: indeclinable -ot
+        values:
+          - aurojot
+          - aurojot
+          - aurojot
+          - aurojot
+      - id: indeclinable -am
+        values:
+          - aurojam
+          - aurojam
+          - aurojam
+          - aurojam
+      - id: past active
+        values:
+          - aurojis
+          - aurojuši
+          - aurojusi
+          - aurojušas
+      - id: present passive
+        values:
+          - aurojams
+          - aurojami
+          - aurojama
+          - aurojamas
+      - id: past passive
+        values:
+          - aurots
+          - auroti
+          - aurota
+          - aurotas

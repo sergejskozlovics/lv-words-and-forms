@@ -1,0 +1,244 @@
+entry: pūt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pūstu
+          - "**puvu**"
+          - pūšu
+      - id: second person singular
+        values:
+          - pūsti
+          - "**puvi**"
+          - pūsi
+      - id: third person singular
+        values:
+          - pūst
+          - "**puva**"
+          - pūs
+      - id: first person plural
+        values:
+          - pūstam
+          - "**puvām**"
+          - pūsim
+      - id: second person plural
+        values:
+          - pūstat
+          - "**puvāt**"
+          - "pūsiet, pūsit"
+      - id: third person plural
+        values:
+          - pūst
+          - "**puva**"
+          - pūs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **puvis**"
+          - "esmu **puvusi**"
+          - "biju **puvis**"
+          - "biju **puvusi**"
+          - "būšu **puvis**"
+          - "būšu **puvusi**"
+      - id: second person singular
+        values:
+          - "esi **puvis**"
+          - "esi **puvusi**"
+          - "biji **puvis**"
+          - "biji **puvusi**"
+          - "būsi **puvis**"
+          - "būsi **puvusi**"
+      - id: third person singular
+        values:
+          - "ir **puvis**"
+          - "ir **puvusi**"
+          - "bija **puvis**"
+          - "bija **puvusi**"
+          - "būs **puvis**"
+          - "būs **puvusi**"
+      - id: first person plural
+        values:
+          - "esam **puvuši**"
+          - "esam **puvušas**"
+          - "bijām **puvuši**"
+          - "bijām **puvušas**"
+          - "būsim **puvuši**"
+          - "būsim **puvušas**"
+      - id: second person plural
+        values:
+          - "esat **puvuši**"
+          - "esat **puvušas**"
+          - "bijāt **puvuši**"
+          - "bijāt **puvušas**"
+          - "būsiet **puvuši**, būsit **puvuši**"
+          - "būsiet **puvušas**, būsit **puvušas**"
+      - id: third person plural
+        values:
+          - "ir **puvuši**"
+          - "ir **puvušas**"
+          - "bija **puvuši**"
+          - "bija **puvušas**"
+          - "būs **puvuši**"
+          - "būs **puvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pūsti
+      - id: first person plural
+        values:
+          - pūsim
+      - id: second person plural
+        values:
+          - pūstiet
+      - id: third person, singular and plural
+        values:
+          - lai pūst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pūstot
+          - pūšot
+      - id: second person, singular and plural
+        values:
+          - pūstot
+          - pūšot
+      - id: third person, singular and plural
+        values:
+          - pūstot
+          - pūšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **puvis**"
+          - "esot **puvuši**"
+          - "esot **puvusi**"
+          - "esot **puvušas**"
+      - id: perfect future
+        values:
+          - "būšot **puvis**"
+          - "būšot **puvuši**"
+          - "būšot **puvusi**"
+          - "būšot **puvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pūtu
+          - pūtu
+          - pūtu
+          - pūtu
+      - id: past
+        values:
+          - "būtu **puvis**"
+          - "būtu **puvuši**"
+          - "būtu **puvusi**"
+          - "būtu **puvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpūst
+      - id: past
+        values:
+          - bija jāpūst
+      - id: future
+        values:
+          - būs jāpūst
+      - id: reported
+        values:
+          - esot jāpūst
+      - id: conditional
+        values:
+          - būtu jāpūst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pūstošs
+          - pūstoši
+          - pūstoša
+          - pūstošas
+      - id: partly declinable
+        values:
+          - pūdams
+          - pūdami
+          - pūdama
+          - pūdamas
+      - id: indeclinable -ot
+        values:
+          - pūstot
+          - pūstot
+          - pūstot
+          - pūstot
+      - id: indeclinable -am
+        values:
+          - pūstam
+          - pūstam
+          - pūstam
+          - pūstam
+      - id: past active
+        values:
+          - "**puvis**"
+          - "**puvuši**"
+          - "**puvusi**"
+          - "**puvušas**"
+      - id: present passive
+        values:
+          - pūstams
+          - pūstami
+          - pūstama
+          - pūstamas
+      - id: past passive
+        values:
+          - pūts
+          - pūti
+          - pūta
+          - pūtas

@@ -1,0 +1,244 @@
+entry: smakt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**smoku**"
+          - smaku
+          - smakšu
+      - id: second person singular
+        values:
+          - "**smoc**"
+          - smaki
+          - smaksi
+      - id: third person singular
+        values:
+          - "**smok**"
+          - smaka
+          - smaks
+      - id: first person plural
+        values:
+          - "**smokam**"
+          - smakām
+          - smaksim
+      - id: second person plural
+        values:
+          - "**smokat**"
+          - smakāt
+          - "smaksiet, smaksit"
+      - id: third person plural
+        values:
+          - "**smok**"
+          - smaka
+          - smaks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **smacis**"
+          - esmu smakusi
+          - "biju **smacis**"
+          - biju smakusi
+          - "būšu **smacis**"
+          - būšu smakusi
+      - id: second person singular
+        values:
+          - "esi **smacis**"
+          - esi smakusi
+          - "biji **smacis**"
+          - biji smakusi
+          - "būsi **smacis**"
+          - būsi smakusi
+      - id: third person singular
+        values:
+          - "ir **smacis**"
+          - ir smakusi
+          - "bija **smacis**"
+          - bija smakusi
+          - "būs **smacis**"
+          - būs smakusi
+      - id: first person plural
+        values:
+          - esam smakuši
+          - esam smakušas
+          - bijām smakuši
+          - bijām smakušas
+          - būsim smakuši
+          - būsim smakušas
+      - id: second person plural
+        values:
+          - esat smakuši
+          - esat smakušas
+          - bijāt smakuši
+          - bijāt smakušas
+          - "būsiet smakuši, būsit smakuši"
+          - "būsiet smakušas, būsit smakušas"
+      - id: third person plural
+        values:
+          - ir smakuši
+          - ir smakušas
+          - bija smakuši
+          - bija smakušas
+          - būs smakuši
+          - būs smakušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**smoc**"
+      - id: first person plural
+        values:
+          - smaksim
+      - id: second person plural
+        values:
+          - "**smociet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **smok**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**smokot**"
+          - smakšot
+      - id: second person, singular and plural
+        values:
+          - "**smokot**"
+          - smakšot
+      - id: third person, singular and plural
+        values:
+          - "**smokot**"
+          - smakšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **smacis**"
+          - esot smakuši
+          - esot smakusi
+          - esot smakušas
+      - id: perfect future
+        values:
+          - "būšot **smacis**"
+          - būšot smakuši
+          - būšot smakusi
+          - būšot smakušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - smaktu
+          - smaktu
+          - smaktu
+          - smaktu
+      - id: past
+        values:
+          - "būtu **smacis**"
+          - būtu smakuši
+          - būtu smakusi
+          - būtu smakušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsmok**"
+      - id: past
+        values:
+          - "bija **jāsmok**"
+      - id: future
+        values:
+          - "būs **jāsmok**"
+      - id: reported
+        values:
+          - "esot **jāsmok**"
+      - id: conditional
+        values:
+          - "būtu **jāsmok**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**smokošs**"
+          - "**smokoši**"
+          - "**smokoša**"
+          - "**smokošas**"
+      - id: partly declinable
+        values:
+          - smakdams
+          - smakdami
+          - smakdama
+          - smakdamas
+      - id: indeclinable -ot
+        values:
+          - "**smokot**"
+          - "**smokot**"
+          - "**smokot**"
+          - "**smokot**"
+      - id: indeclinable -am
+        values:
+          - "**smokam**"
+          - "**smokam**"
+          - "**smokam**"
+          - "**smokam**"
+      - id: past active
+        values:
+          - "**smacis**"
+          - smakuši
+          - smakusi
+          - smakušas
+      - id: present passive
+        values:
+          - "**smokams**"
+          - "**smokami**"
+          - "**smokama**"
+          - "**smokamas**"
+      - id: past passive
+        values:
+          - smakts
+          - smakti
+          - smakta
+          - smaktas

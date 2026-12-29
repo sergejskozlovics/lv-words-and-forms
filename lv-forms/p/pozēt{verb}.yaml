@@ -1,0 +1,244 @@
+entry: pozēt
+part-of-speech: verb
+conjugation: 2
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pozēju
+          - pozēju
+          - pozēšu
+      - id: second person singular
+        values:
+          - pozē
+          - pozēji
+          - pozēsi
+      - id: third person singular
+        values:
+          - pozē
+          - pozēja
+          - pozēs
+      - id: first person plural
+        values:
+          - pozējam
+          - pozējām
+          - pozēsim
+      - id: second person plural
+        values:
+          - pozējat
+          - pozējāt
+          - "pozēsiet, pozēsit"
+      - id: third person plural
+        values:
+          - pozē
+          - pozēja
+          - pozēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu pozējis
+          - esmu pozējusi
+          - biju pozējis
+          - biju pozējusi
+          - būšu pozējis
+          - būšu pozējusi
+      - id: second person singular
+        values:
+          - esi pozējis
+          - esi pozējusi
+          - biji pozējis
+          - biji pozējusi
+          - būsi pozējis
+          - būsi pozējusi
+      - id: third person singular
+        values:
+          - ir pozējis
+          - ir pozējusi
+          - bija pozējis
+          - bija pozējusi
+          - būs pozējis
+          - būs pozējusi
+      - id: first person plural
+        values:
+          - esam pozējuši
+          - esam pozējušas
+          - bijām pozējuši
+          - bijām pozējušas
+          - būsim pozējuši
+          - būsim pozējušas
+      - id: second person plural
+        values:
+          - esat pozējuši
+          - esat pozējušas
+          - bijāt pozējuši
+          - bijāt pozējušas
+          - "būsiet pozējuši, būsit pozējuši"
+          - "būsiet pozējušas, būsit pozējušas"
+      - id: third person plural
+        values:
+          - ir pozējuši
+          - ir pozējušas
+          - bija pozējuši
+          - bija pozējušas
+          - būs pozējuši
+          - būs pozējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pozē
+      - id: first person plural
+        values:
+          - pozēsim
+      - id: second person plural
+        values:
+          - pozējiet
+      - id: third person, singular and plural
+        values:
+          - lai pozē
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - pozējot
+          - pozēšot
+      - id: second person, singular and plural
+        values:
+          - pozējot
+          - pozēšot
+      - id: third person, singular and plural
+        values:
+          - pozējot
+          - pozēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot pozējis
+          - esot pozējuši
+          - esot pozējusi
+          - esot pozējušas
+      - id: perfect future
+        values:
+          - būšot pozējis
+          - būšot pozējuši
+          - būšot pozējusi
+          - būšot pozējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pozētu
+          - pozētu
+          - pozētu
+          - pozētu
+      - id: past
+        values:
+          - būtu pozējis
+          - būtu pozējuši
+          - būtu pozējusi
+          - būtu pozējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāpozē
+      - id: past
+        values:
+          - bija jāpozē
+      - id: future
+        values:
+          - būs jāpozē
+      - id: reported
+        values:
+          - esot jāpozē
+      - id: conditional
+        values:
+          - būtu jāpozē
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pozējošs
+          - pozējoši
+          - pozējoša
+          - pozējošas
+      - id: partly declinable
+        values:
+          - pozēdams
+          - pozēdami
+          - pozēdama
+          - pozēdamas
+      - id: indeclinable -ot
+        values:
+          - pozējot
+          - pozējot
+          - pozējot
+          - pozējot
+      - id: indeclinable -am
+        values:
+          - pozējam
+          - pozējam
+          - pozējam
+          - pozējam
+      - id: past active
+        values:
+          - pozējis
+          - pozējuši
+          - pozējusi
+          - pozējušas
+      - id: present passive
+        values:
+          - pozējams
+          - pozējami
+          - pozējama
+          - pozējamas
+      - id: past passive
+        values:
+          - pozēts
+          - pozēti
+          - pozēta
+          - pozētas

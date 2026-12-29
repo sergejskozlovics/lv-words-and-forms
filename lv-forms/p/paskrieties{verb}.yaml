@@ -1,0 +1,244 @@
+entry: paskrieties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**paskrienos**, **paskrejos**"
+          - "**paskrējos**"
+          - paskriešos
+      - id: second person singular
+        values:
+          - "**paskrienies**, **paskrejies**"
+          - "**paskrējies**"
+          - paskriesies
+      - id: third person singular
+        values:
+          - "**paskrienas**, **paskrejas**"
+          - "**paskrējās**"
+          - paskriesies
+      - id: first person plural
+        values:
+          - "**paskrienamies**, **paskrejamies**"
+          - "**paskrējāmies**"
+          - paskriesimies
+      - id: second person plural
+        values:
+          - "**paskrienaties**, **paskrejaties**"
+          - "**paskrējāties**"
+          - "paskriesieties, paskriesities"
+      - id: third person plural
+        values:
+          - "**paskrienas**, **paskrejas**"
+          - "**paskrējās**"
+          - paskriesies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **paskrējies**"
+          - "esmu **paskrējusies**"
+          - "biju **paskrējies**"
+          - "biju **paskrējusies**"
+          - "būšu **paskrējies**"
+          - "būšu **paskrējusies**"
+      - id: second person singular
+        values:
+          - "esi **paskrējies**"
+          - "esi **paskrējusies**"
+          - "biji **paskrējies**"
+          - "biji **paskrējusies**"
+          - "būsi **paskrējies**"
+          - "būsi **paskrējusies**"
+      - id: third person singular
+        values:
+          - "ir **paskrējies**"
+          - "ir **paskrējusies**"
+          - "bija **paskrējies**"
+          - "bija **paskrējusies**"
+          - "būs **paskrējies**"
+          - "būs **paskrējusies**"
+      - id: first person plural
+        values:
+          - "esam **paskrējušies**"
+          - "esam **paskrējušās**"
+          - "bijām **paskrējušies**"
+          - "bijām **paskrējušās**"
+          - "būsim **paskrējušies**"
+          - "būsim **paskrējušās**"
+      - id: second person plural
+        values:
+          - "esat **paskrējušies**"
+          - "esat **paskrējušās**"
+          - "bijāt **paskrējušies**"
+          - "bijāt **paskrējušās**"
+          - "būsiet **paskrējušies**, būsit **paskrējušies**"
+          - "būsiet **paskrējušās**, būsit **paskrējušās**"
+      - id: third person plural
+        values:
+          - "ir **paskrējušies**"
+          - "ir **paskrējušās**"
+          - "bija **paskrējušies**"
+          - "bija **paskrējušās**"
+          - "būs **paskrējušies**"
+          - "būs **paskrējušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**paskrienies**, **paskrejies**"
+      - id: first person plural
+        values:
+          - paskriesimies
+      - id: second person plural
+        values:
+          - "**paskrienieties**, **paskrejieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **paskrienas**, lai **paskrejas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**paskrienoties**, **paskrejoties**"
+          - paskriešoties
+      - id: second person, singular and plural
+        values:
+          - "**paskrienoties**, **paskrejoties**"
+          - paskriešoties
+      - id: third person, singular and plural
+        values:
+          - "**paskrienoties**, **paskrejoties**"
+          - paskriešoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **paskrējies**"
+          - "esot **paskrējušies**"
+          - "esot **paskrējusies**"
+          - "esot **paskrējušās**"
+      - id: perfect future
+        values:
+          - "būšot **paskrējies**"
+          - "būšot **paskrējušies**"
+          - "būšot **paskrējusies**"
+          - "būšot **paskrējušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paskrietos
+          - paskrietos
+          - paskrietos
+          - paskrietos
+      - id: past
+        values:
+          - "būtu **paskrējies**"
+          - "būtu **paskrējušies**"
+          - "būtu **paskrējusies**"
+          - "būtu **paskrējušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpaskrienas**, **jāpaskrejas**"
+      - id: past
+        values:
+          - "bija **jāpaskrienas**, bija **jāpaskrejas**"
+      - id: future
+        values:
+          - "būs **jāpaskrienas**, būs **jāpaskrejas**"
+      - id: reported
+        values:
+          - "esot **jāpaskrienas**, esot **jāpaskrejas**"
+      - id: conditional
+        values:
+          - "būtu **jāpaskrienas**, būtu **jāpaskrejas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**paskrienošies**"
+          - "**paskrienošies**"
+          - "**paskrienošās**"
+          - "**paskrienošās**"
+      - id: partly declinable
+        values:
+          - paskriedamies
+          - paskriedamies
+          - paskriedamās
+          - paskriedamās
+      - id: indeclinable -ot
+        values:
+          - "**paskrienoties**, **paskrejoties**"
+          - "**paskrienoties**, **paskrejoties**"
+          - "**paskrienoties**, **paskrejoties**"
+          - "**paskrienoties**, **paskrejoties**"
+      - id: indeclinable -am
+        values:
+          - "**paskrienamies**, **paskrejamies**"
+          - "**paskrienamies**, **paskrejamies**"
+          - "**paskrienamies**, **paskrejamies**"
+          - "**paskrienamies**, **paskrejamies**"
+      - id: past active
+        values:
+          - "**paskrējies**"
+          - "**paskrējušies**"
+          - "**paskrējusies**"
+          - "**paskrējušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

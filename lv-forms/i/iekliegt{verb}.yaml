@@ -1,0 +1,244 @@
+entry: iekliegt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**iekliedzu**"
+          - "**iekliedzu**"
+          - iekliegšu
+      - id: second person singular
+        values:
+          - "**iekliedz**"
+          - "**iekliedzi**"
+          - iekliegsi
+      - id: third person singular
+        values:
+          - "**iekliedz**"
+          - "**iekliedza**"
+          - iekliegs
+      - id: first person plural
+        values:
+          - "**iekliedzam**"
+          - "**iekliedzām**"
+          - iekliegsim
+      - id: second person plural
+        values:
+          - "**iekliedzat**"
+          - "**iekliedzāt**"
+          - "iekliegsiet, iekliegsit"
+      - id: third person plural
+        values:
+          - "**iekliedz**"
+          - "**iekliedza**"
+          - iekliegs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iekliedzis**"
+          - esmu iekliegusi
+          - "biju **iekliedzis**"
+          - biju iekliegusi
+          - "būšu **iekliedzis**"
+          - būšu iekliegusi
+      - id: second person singular
+        values:
+          - "esi **iekliedzis**"
+          - esi iekliegusi
+          - "biji **iekliedzis**"
+          - biji iekliegusi
+          - "būsi **iekliedzis**"
+          - būsi iekliegusi
+      - id: third person singular
+        values:
+          - "ir **iekliedzis**"
+          - ir iekliegusi
+          - "bija **iekliedzis**"
+          - bija iekliegusi
+          - "būs **iekliedzis**"
+          - būs iekliegusi
+      - id: first person plural
+        values:
+          - esam ieklieguši
+          - esam iekliegušas
+          - bijām ieklieguši
+          - bijām iekliegušas
+          - būsim ieklieguši
+          - būsim iekliegušas
+      - id: second person plural
+        values:
+          - esat ieklieguši
+          - esat iekliegušas
+          - bijāt ieklieguši
+          - bijāt iekliegušas
+          - "būsiet ieklieguši, būsit ieklieguši"
+          - "būsiet iekliegušas, būsit iekliegušas"
+      - id: third person plural
+        values:
+          - ir ieklieguši
+          - ir iekliegušas
+          - bija ieklieguši
+          - bija iekliegušas
+          - būs ieklieguši
+          - būs iekliegušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**iekliedz**"
+      - id: first person plural
+        values:
+          - iekliegsim
+      - id: second person plural
+        values:
+          - "**iekliedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **iekliedz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**iekliedzot**"
+          - iekliegšot
+      - id: second person, singular and plural
+        values:
+          - "**iekliedzot**"
+          - iekliegšot
+      - id: third person, singular and plural
+        values:
+          - "**iekliedzot**"
+          - iekliegšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iekliedzis**"
+          - esot ieklieguši
+          - esot iekliegusi
+          - esot iekliegušas
+      - id: perfect future
+        values:
+          - "būšot **iekliedzis**"
+          - būšot ieklieguši
+          - būšot iekliegusi
+          - būšot iekliegušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iekliegtu
+          - iekliegtu
+          - iekliegtu
+          - iekliegtu
+      - id: past
+        values:
+          - "būtu **iekliedzis**"
+          - būtu ieklieguši
+          - būtu iekliegusi
+          - būtu iekliegušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāiekliedz**"
+      - id: past
+        values:
+          - "bija **jāiekliedz**"
+      - id: future
+        values:
+          - "būs **jāiekliedz**"
+      - id: reported
+        values:
+          - "esot **jāiekliedz**"
+      - id: conditional
+        values:
+          - "būtu **jāiekliedz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**iekliedzošs**"
+          - "**iekliedzoši**"
+          - "**iekliedzoša**"
+          - "**iekliedzošas**"
+      - id: partly declinable
+        values:
+          - iekliegdams
+          - iekliegdami
+          - iekliegdama
+          - iekliegdamas
+      - id: indeclinable -ot
+        values:
+          - "**iekliedzot**"
+          - "**iekliedzot**"
+          - "**iekliedzot**"
+          - "**iekliedzot**"
+      - id: indeclinable -am
+        values:
+          - "**iekliedzam**"
+          - "**iekliedzam**"
+          - "**iekliedzam**"
+          - "**iekliedzam**"
+      - id: past active
+        values:
+          - "**iekliedzis**"
+          - ieklieguši
+          - iekliegusi
+          - iekliegušas
+      - id: present passive
+        values:
+          - "**iekliedzams**"
+          - "**iekliedzami**"
+          - "**iekliedzama**"
+          - "**iekliedzamas**"
+      - id: past passive
+        values:
+          - iekliegts
+          - iekliegti
+          - iekliegta
+          - iekliegtas

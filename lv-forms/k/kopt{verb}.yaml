@@ -1,0 +1,244 @@
+entry: kopt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kopju
+          - kopu
+          - kopšu
+      - id: second person singular
+        values:
+          - kop
+          - kopi
+          - kopsi
+      - id: third person singular
+        values:
+          - kopj
+          - kopa
+          - kops
+      - id: first person plural
+        values:
+          - kopjam
+          - kopām
+          - kopsim
+      - id: second person plural
+        values:
+          - kopjat
+          - kopāt
+          - "kopsiet, kopsit"
+      - id: third person plural
+        values:
+          - kopj
+          - kopa
+          - kops
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu kopis
+          - esmu kopusi
+          - biju kopis
+          - biju kopusi
+          - būšu kopis
+          - būšu kopusi
+      - id: second person singular
+        values:
+          - esi kopis
+          - esi kopusi
+          - biji kopis
+          - biji kopusi
+          - būsi kopis
+          - būsi kopusi
+      - id: third person singular
+        values:
+          - ir kopis
+          - ir kopusi
+          - bija kopis
+          - bija kopusi
+          - būs kopis
+          - būs kopusi
+      - id: first person plural
+        values:
+          - esam kopuši
+          - esam kopušas
+          - bijām kopuši
+          - bijām kopušas
+          - būsim kopuši
+          - būsim kopušas
+      - id: second person plural
+        values:
+          - esat kopuši
+          - esat kopušas
+          - bijāt kopuši
+          - bijāt kopušas
+          - "būsiet kopuši, būsit kopuši"
+          - "būsiet kopušas, būsit kopušas"
+      - id: third person plural
+        values:
+          - ir kopuši
+          - ir kopušas
+          - bija kopuši
+          - bija kopušas
+          - būs kopuši
+          - būs kopušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kop
+      - id: first person plural
+        values:
+          - kopsim
+      - id: second person plural
+        values:
+          - kopiet
+      - id: third person, singular and plural
+        values:
+          - lai kopj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - kopjot
+          - kopšot
+      - id: second person, singular and plural
+        values:
+          - kopjot
+          - kopšot
+      - id: third person, singular and plural
+        values:
+          - kopjot
+          - kopšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot kopis
+          - esot kopuši
+          - esot kopusi
+          - esot kopušas
+      - id: perfect future
+        values:
+          - būšot kopis
+          - būšot kopuši
+          - būšot kopusi
+          - būšot kopušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - koptu
+          - koptu
+          - koptu
+          - koptu
+      - id: past
+        values:
+          - būtu kopis
+          - būtu kopuši
+          - būtu kopusi
+          - būtu kopušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jākopj
+      - id: past
+        values:
+          - bija jākopj
+      - id: future
+        values:
+          - būs jākopj
+      - id: reported
+        values:
+          - esot jākopj
+      - id: conditional
+        values:
+          - būtu jākopj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kopjošs
+          - kopjoši
+          - kopjoša
+          - kopjošas
+      - id: partly declinable
+        values:
+          - kopdams
+          - kopdami
+          - kopdama
+          - kopdamas
+      - id: indeclinable -ot
+        values:
+          - kopjot
+          - kopjot
+          - kopjot
+          - kopjot
+      - id: indeclinable -am
+        values:
+          - kopjam
+          - kopjam
+          - kopjam
+          - kopjam
+      - id: past active
+        values:
+          - kopis
+          - kopuši
+          - kopusi
+          - kopušas
+      - id: present passive
+        values:
+          - kopjams
+          - kopjami
+          - kopjama
+          - kopjamas
+      - id: past passive
+        values:
+          - kopts
+          - kopti
+          - kopta
+          - koptas

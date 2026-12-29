@@ -1,0 +1,244 @@
+entry: atsilt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atsilstu
+          - atsilu
+          - atsilšu
+      - id: second person singular
+        values:
+          - atsilsti
+          - atsili
+          - atsilsi
+      - id: third person singular
+        values:
+          - atsilst
+          - atsila
+          - atsils
+      - id: first person plural
+        values:
+          - atsilstam
+          - atsilām
+          - atsilsim
+      - id: second person plural
+        values:
+          - atsilstat
+          - atsilāt
+          - "atsilsiet, atsilsit"
+      - id: third person plural
+        values:
+          - atsilst
+          - atsila
+          - atsils
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu atsilis
+          - esmu atsilusi
+          - biju atsilis
+          - biju atsilusi
+          - būšu atsilis
+          - būšu atsilusi
+      - id: second person singular
+        values:
+          - esi atsilis
+          - esi atsilusi
+          - biji atsilis
+          - biji atsilusi
+          - būsi atsilis
+          - būsi atsilusi
+      - id: third person singular
+        values:
+          - ir atsilis
+          - ir atsilusi
+          - bija atsilis
+          - bija atsilusi
+          - būs atsilis
+          - būs atsilusi
+      - id: first person plural
+        values:
+          - esam atsiluši
+          - esam atsilušas
+          - bijām atsiluši
+          - bijām atsilušas
+          - būsim atsiluši
+          - būsim atsilušas
+      - id: second person plural
+        values:
+          - esat atsiluši
+          - esat atsilušas
+          - bijāt atsiluši
+          - bijāt atsilušas
+          - "būsiet atsiluši, būsit atsiluši"
+          - "būsiet atsilušas, būsit atsilušas"
+      - id: third person plural
+        values:
+          - ir atsiluši
+          - ir atsilušas
+          - bija atsiluši
+          - bija atsilušas
+          - būs atsiluši
+          - būs atsilušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atsilsti
+      - id: first person plural
+        values:
+          - atsilsim
+      - id: second person plural
+        values:
+          - atsilstiet
+      - id: third person, singular and plural
+        values:
+          - lai atsilst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atsilstot
+          - atsilšot
+      - id: second person, singular and plural
+        values:
+          - atsilstot
+          - atsilšot
+      - id: third person, singular and plural
+        values:
+          - atsilstot
+          - atsilšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot atsilis
+          - esot atsiluši
+          - esot atsilusi
+          - esot atsilušas
+      - id: perfect future
+        values:
+          - būšot atsilis
+          - būšot atsiluši
+          - būšot atsilusi
+          - būšot atsilušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atsiltu
+          - atsiltu
+          - atsiltu
+          - atsiltu
+      - id: past
+        values:
+          - būtu atsilis
+          - būtu atsiluši
+          - būtu atsilusi
+          - būtu atsilušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatsilst
+      - id: past
+        values:
+          - bija jāatsilst
+      - id: future
+        values:
+          - būs jāatsilst
+      - id: reported
+        values:
+          - esot jāatsilst
+      - id: conditional
+        values:
+          - būtu jāatsilst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atsilstošs
+          - atsilstoši
+          - atsilstoša
+          - atsilstošas
+      - id: partly declinable
+        values:
+          - atsildams
+          - atsildami
+          - atsildama
+          - atsildamas
+      - id: indeclinable -ot
+        values:
+          - atsilstot
+          - atsilstot
+          - atsilstot
+          - atsilstot
+      - id: indeclinable -am
+        values:
+          - atsilstam
+          - atsilstam
+          - atsilstam
+          - atsilstam
+      - id: past active
+        values:
+          - atsilis
+          - atsiluši
+          - atsilusi
+          - atsilušas
+      - id: present passive
+        values:
+          - atsilstams
+          - atsilstami
+          - atsilstama
+          - atsilstamas
+      - id: past passive
+        values:
+          - atsilts
+          - atsilti
+          - atsilta
+          - atsiltas

@@ -1,0 +1,244 @@
+entry: svīst
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - svīstu
+          - "**svīdu**"
+          - "**svīdīšu**"
+      - id: second person singular
+        values:
+          - svīsti
+          - "**svīdi**"
+          - "**svīdīsi**"
+      - id: third person singular
+        values:
+          - svīst
+          - "**svīda**"
+          - "**svīdīs**"
+      - id: first person plural
+        values:
+          - svīstam
+          - "**svīdām**"
+          - "**svīdīsim**"
+      - id: second person plural
+        values:
+          - svīstat
+          - "**svīdāt**"
+          - "**svīdīsiet**, **svīdīsit**"
+      - id: third person plural
+        values:
+          - svīst
+          - "**svīda**"
+          - "**svīdīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **svīdis**"
+          - "esmu **svīdusi**"
+          - "biju **svīdis**"
+          - "biju **svīdusi**"
+          - "būšu **svīdis**"
+          - "būšu **svīdusi**"
+      - id: second person singular
+        values:
+          - "esi **svīdis**"
+          - "esi **svīdusi**"
+          - "biji **svīdis**"
+          - "biji **svīdusi**"
+          - "būsi **svīdis**"
+          - "būsi **svīdusi**"
+      - id: third person singular
+        values:
+          - "ir **svīdis**"
+          - "ir **svīdusi**"
+          - "bija **svīdis**"
+          - "bija **svīdusi**"
+          - "būs **svīdis**"
+          - "būs **svīdusi**"
+      - id: first person plural
+        values:
+          - "esam **svīduši**"
+          - "esam **svīdušas**"
+          - "bijām **svīduši**"
+          - "bijām **svīdušas**"
+          - "būsim **svīduši**"
+          - "būsim **svīdušas**"
+      - id: second person plural
+        values:
+          - "esat **svīduši**"
+          - "esat **svīdušas**"
+          - "bijāt **svīduši**"
+          - "bijāt **svīdušas**"
+          - "būsiet **svīduši**, būsit **svīduši**"
+          - "būsiet **svīdušas**, būsit **svīdušas**"
+      - id: third person plural
+        values:
+          - "ir **svīduši**"
+          - "ir **svīdušas**"
+          - "bija **svīduši**"
+          - "bija **svīdušas**"
+          - "būs **svīduši**"
+          - "būs **svīdušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - svīsti
+      - id: first person plural
+        values:
+          - "**svīdīsim**"
+      - id: second person plural
+        values:
+          - svīstiet
+      - id: third person, singular and plural
+        values:
+          - lai svīst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - svīstot
+          - "**svīdīšot**"
+      - id: second person, singular and plural
+        values:
+          - svīstot
+          - "**svīdīšot**"
+      - id: third person, singular and plural
+        values:
+          - svīstot
+          - "**svīdīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **svīdis**"
+          - "esot **svīduši**"
+          - "esot **svīdusi**"
+          - "esot **svīdušas**"
+      - id: perfect future
+        values:
+          - "būšot **svīdis**"
+          - "būšot **svīduši**"
+          - "būšot **svīdusi**"
+          - "būšot **svīdušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - svīstu
+          - svīstu
+          - svīstu
+          - svīstu
+      - id: past
+        values:
+          - "būtu **svīdis**"
+          - "būtu **svīduši**"
+          - "būtu **svīdusi**"
+          - "būtu **svīdušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsvīst
+      - id: past
+        values:
+          - bija jāsvīst
+      - id: future
+        values:
+          - būs jāsvīst
+      - id: reported
+        values:
+          - esot jāsvīst
+      - id: conditional
+        values:
+          - būtu jāsvīst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - svīstošs
+          - svīstoši
+          - svīstoša
+          - svīstošas
+      - id: partly declinable
+        values:
+          - "**svīzdams**"
+          - "**svīzdami**"
+          - "**svīzdama**"
+          - "**svīzdamas**"
+      - id: indeclinable -ot
+        values:
+          - svīstot
+          - svīstot
+          - svīstot
+          - svīstot
+      - id: indeclinable -am
+        values:
+          - svīstam
+          - svīstam
+          - svīstam
+          - svīstam
+      - id: past active
+        values:
+          - "**svīdis**"
+          - "**svīduši**"
+          - "**svīdusi**"
+          - "**svīdušas**"
+      - id: present passive
+        values:
+          - svīstams
+          - svīstami
+          - svīstama
+          - svīstamas
+      - id: past passive
+        values:
+          - svīsts
+          - svīsti
+          - svīsta
+          - svīstas

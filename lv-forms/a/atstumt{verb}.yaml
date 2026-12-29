@@ -1,0 +1,244 @@
+entry: atstumt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - atstumju
+          - "**atstūmu**"
+          - atstumšu
+      - id: second person singular
+        values:
+          - atstum
+          - "**atstūmi**"
+          - atstumsi
+      - id: third person singular
+        values:
+          - atstumj
+          - "**atstūma**"
+          - atstums
+      - id: first person plural
+        values:
+          - atstumjam
+          - "**atstūmām**"
+          - atstumsim
+      - id: second person plural
+        values:
+          - atstumjat
+          - "**atstūmāt**"
+          - "atstumsiet, atstumsit"
+      - id: third person plural
+        values:
+          - atstumj
+          - "**atstūma**"
+          - atstums
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **atstūmis**"
+          - "esmu **atstūmusi**"
+          - "biju **atstūmis**"
+          - "biju **atstūmusi**"
+          - "būšu **atstūmis**"
+          - "būšu **atstūmusi**"
+      - id: second person singular
+        values:
+          - "esi **atstūmis**"
+          - "esi **atstūmusi**"
+          - "biji **atstūmis**"
+          - "biji **atstūmusi**"
+          - "būsi **atstūmis**"
+          - "būsi **atstūmusi**"
+      - id: third person singular
+        values:
+          - "ir **atstūmis**"
+          - "ir **atstūmusi**"
+          - "bija **atstūmis**"
+          - "bija **atstūmusi**"
+          - "būs **atstūmis**"
+          - "būs **atstūmusi**"
+      - id: first person plural
+        values:
+          - "esam **atstūmuši**"
+          - "esam **atstūmušas**"
+          - "bijām **atstūmuši**"
+          - "bijām **atstūmušas**"
+          - "būsim **atstūmuši**"
+          - "būsim **atstūmušas**"
+      - id: second person plural
+        values:
+          - "esat **atstūmuši**"
+          - "esat **atstūmušas**"
+          - "bijāt **atstūmuši**"
+          - "bijāt **atstūmušas**"
+          - "būsiet **atstūmuši**, būsit **atstūmuši**"
+          - "būsiet **atstūmušas**, būsit **atstūmušas**"
+      - id: third person plural
+        values:
+          - "ir **atstūmuši**"
+          - "ir **atstūmušas**"
+          - "bija **atstūmuši**"
+          - "bija **atstūmušas**"
+          - "būs **atstūmuši**"
+          - "būs **atstūmušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - atstum
+      - id: first person plural
+        values:
+          - atstumsim
+      - id: second person plural
+        values:
+          - atstumiet
+      - id: third person, singular and plural
+        values:
+          - lai atstumj
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - atstumjot
+          - atstumšot
+      - id: second person, singular and plural
+        values:
+          - atstumjot
+          - atstumšot
+      - id: third person, singular and plural
+        values:
+          - atstumjot
+          - atstumšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **atstūmis**"
+          - "esot **atstūmuši**"
+          - "esot **atstūmusi**"
+          - "esot **atstūmušas**"
+      - id: perfect future
+        values:
+          - "būšot **atstūmis**"
+          - "būšot **atstūmuši**"
+          - "būšot **atstūmusi**"
+          - "būšot **atstūmušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - atstumtu
+          - atstumtu
+          - atstumtu
+          - atstumtu
+      - id: past
+        values:
+          - "būtu **atstūmis**"
+          - "būtu **atstūmuši**"
+          - "būtu **atstūmusi**"
+          - "būtu **atstūmušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāatstumj
+      - id: past
+        values:
+          - bija jāatstumj
+      - id: future
+        values:
+          - būs jāatstumj
+      - id: reported
+        values:
+          - esot jāatstumj
+      - id: conditional
+        values:
+          - būtu jāatstumj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - atstumjošs
+          - atstumjoši
+          - atstumjoša
+          - atstumjošas
+      - id: partly declinable
+        values:
+          - atstumdams
+          - atstumdami
+          - atstumdama
+          - atstumdamas
+      - id: indeclinable -ot
+        values:
+          - atstumjot
+          - atstumjot
+          - atstumjot
+          - atstumjot
+      - id: indeclinable -am
+        values:
+          - atstumjam
+          - atstumjam
+          - atstumjam
+          - atstumjam
+      - id: past active
+        values:
+          - "**atstūmis**"
+          - "**atstūmuši**"
+          - "**atstūmusi**"
+          - "**atstūmušas**"
+      - id: present passive
+        values:
+          - atstumjams
+          - atstumjami
+          - atstumjama
+          - atstumjamas
+      - id: past passive
+        values:
+          - atstumts
+          - atstumti
+          - atstumta
+          - atstumtas

@@ -1,0 +1,244 @@
+entry: izkaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izkauju**"
+          - "**izkāvu**"
+          - izkaušu
+      - id: second person singular
+        values:
+          - "**izkauj**"
+          - "**izkāvi**"
+          - izkausi
+      - id: third person singular
+        values:
+          - "**izkauj**"
+          - "**izkāva**"
+          - izkaus
+      - id: first person plural
+        values:
+          - "**izkaujam**"
+          - "**izkāvām**"
+          - izkausim
+      - id: second person plural
+        values:
+          - "**izkaujat**"
+          - "**izkāvāt**"
+          - "izkausiet, izkausit"
+      - id: third person plural
+        values:
+          - "**izkauj**"
+          - "**izkāva**"
+          - izkaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izkāvis**"
+          - "esmu **izkāvusi**"
+          - "biju **izkāvis**"
+          - "biju **izkāvusi**"
+          - "būšu **izkāvis**"
+          - "būšu **izkāvusi**"
+      - id: second person singular
+        values:
+          - "esi **izkāvis**"
+          - "esi **izkāvusi**"
+          - "biji **izkāvis**"
+          - "biji **izkāvusi**"
+          - "būsi **izkāvis**"
+          - "būsi **izkāvusi**"
+      - id: third person singular
+        values:
+          - "ir **izkāvis**"
+          - "ir **izkāvusi**"
+          - "bija **izkāvis**"
+          - "bija **izkāvusi**"
+          - "būs **izkāvis**"
+          - "būs **izkāvusi**"
+      - id: first person plural
+        values:
+          - "esam **izkāvuši**"
+          - "esam **izkāvušas**"
+          - "bijām **izkāvuši**"
+          - "bijām **izkāvušas**"
+          - "būsim **izkāvuši**"
+          - "būsim **izkāvušas**"
+      - id: second person plural
+        values:
+          - "esat **izkāvuši**"
+          - "esat **izkāvušas**"
+          - "bijāt **izkāvuši**"
+          - "bijāt **izkāvušas**"
+          - "būsiet **izkāvuši**, būsit **izkāvuši**"
+          - "būsiet **izkāvušas**, būsit **izkāvušas**"
+      - id: third person plural
+        values:
+          - "ir **izkāvuši**"
+          - "ir **izkāvušas**"
+          - "bija **izkāvuši**"
+          - "bija **izkāvušas**"
+          - "būs **izkāvuši**"
+          - "būs **izkāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izkauj**"
+      - id: first person plural
+        values:
+          - izkausim
+      - id: second person plural
+        values:
+          - "**izkaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **izkauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izkaujot**"
+          - izkaušot
+      - id: second person, singular and plural
+        values:
+          - "**izkaujot**"
+          - izkaušot
+      - id: third person, singular and plural
+        values:
+          - "**izkaujot**"
+          - izkaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izkāvis**"
+          - "esot **izkāvuši**"
+          - "esot **izkāvusi**"
+          - "esot **izkāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **izkāvis**"
+          - "būšot **izkāvuši**"
+          - "būšot **izkāvusi**"
+          - "būšot **izkāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izkautu
+          - izkautu
+          - izkautu
+          - izkautu
+      - id: past
+        values:
+          - "būtu **izkāvis**"
+          - "būtu **izkāvuši**"
+          - "būtu **izkāvusi**"
+          - "būtu **izkāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizkauj**"
+      - id: past
+        values:
+          - "bija **jāizkauj**"
+      - id: future
+        values:
+          - "būs **jāizkauj**"
+      - id: reported
+        values:
+          - "esot **jāizkauj**"
+      - id: conditional
+        values:
+          - "būtu **jāizkauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izkaujošs**"
+          - "**izkaujoši**"
+          - "**izkaujoša**"
+          - "**izkaujošas**"
+      - id: partly declinable
+        values:
+          - izkaudams
+          - izkaudami
+          - izkaudama
+          - izkaudamas
+      - id: indeclinable -ot
+        values:
+          - "**izkaujot**"
+          - "**izkaujot**"
+          - "**izkaujot**"
+          - "**izkaujot**"
+      - id: indeclinable -am
+        values:
+          - "**izkaujam**"
+          - "**izkaujam**"
+          - "**izkaujam**"
+          - "**izkaujam**"
+      - id: past active
+        values:
+          - "**izkāvis**"
+          - "**izkāvuši**"
+          - "**izkāvusi**"
+          - "**izkāvušas**"
+      - id: present passive
+        values:
+          - "**izkaujams**"
+          - "**izkaujami**"
+          - "**izkaujama**"
+          - "**izkaujamas**"
+      - id: past passive
+        values:
+          - izkauts
+          - izkauti
+          - izkauta
+          - izkautas

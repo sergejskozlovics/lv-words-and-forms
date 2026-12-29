@@ -1,0 +1,244 @@
+entry: raut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**rauju**"
+          - "**rāvu**"
+          - raušu
+      - id: second person singular
+        values:
+          - "**rauj**"
+          - "**rāvi**"
+          - rausi
+      - id: third person singular
+        values:
+          - "**rauj**"
+          - "**rāva**"
+          - raus
+      - id: first person plural
+        values:
+          - "**raujam**"
+          - "**rāvām**"
+          - rausim
+      - id: second person plural
+        values:
+          - "**raujat**"
+          - "**rāvāt**"
+          - "rausiet, rausit"
+      - id: third person plural
+        values:
+          - "**rauj**"
+          - "**rāva**"
+          - raus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **rāvis**"
+          - "esmu **rāvusi**"
+          - "biju **rāvis**"
+          - "biju **rāvusi**"
+          - "būšu **rāvis**"
+          - "būšu **rāvusi**"
+      - id: second person singular
+        values:
+          - "esi **rāvis**"
+          - "esi **rāvusi**"
+          - "biji **rāvis**"
+          - "biji **rāvusi**"
+          - "būsi **rāvis**"
+          - "būsi **rāvusi**"
+      - id: third person singular
+        values:
+          - "ir **rāvis**"
+          - "ir **rāvusi**"
+          - "bija **rāvis**"
+          - "bija **rāvusi**"
+          - "būs **rāvis**"
+          - "būs **rāvusi**"
+      - id: first person plural
+        values:
+          - "esam **rāvuši**"
+          - "esam **rāvušas**"
+          - "bijām **rāvuši**"
+          - "bijām **rāvušas**"
+          - "būsim **rāvuši**"
+          - "būsim **rāvušas**"
+      - id: second person plural
+        values:
+          - "esat **rāvuši**"
+          - "esat **rāvušas**"
+          - "bijāt **rāvuši**"
+          - "bijāt **rāvušas**"
+          - "būsiet **rāvuši**, būsit **rāvuši**"
+          - "būsiet **rāvušas**, būsit **rāvušas**"
+      - id: third person plural
+        values:
+          - "ir **rāvuši**"
+          - "ir **rāvušas**"
+          - "bija **rāvuši**"
+          - "bija **rāvušas**"
+          - "būs **rāvuši**"
+          - "būs **rāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**rauj**"
+      - id: first person plural
+        values:
+          - rausim
+      - id: second person plural
+        values:
+          - "**raujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **rauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**raujot**"
+          - raušot
+      - id: second person, singular and plural
+        values:
+          - "**raujot**"
+          - raušot
+      - id: third person, singular and plural
+        values:
+          - "**raujot**"
+          - raušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **rāvis**"
+          - "esot **rāvuši**"
+          - "esot **rāvusi**"
+          - "esot **rāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **rāvis**"
+          - "būšot **rāvuši**"
+          - "būšot **rāvusi**"
+          - "būšot **rāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - rautu
+          - rautu
+          - rautu
+          - rautu
+      - id: past
+        values:
+          - "būtu **rāvis**"
+          - "būtu **rāvuši**"
+          - "būtu **rāvusi**"
+          - "būtu **rāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jārauj**"
+      - id: past
+        values:
+          - "bija **jārauj**"
+      - id: future
+        values:
+          - "būs **jārauj**"
+      - id: reported
+        values:
+          - "esot **jārauj**"
+      - id: conditional
+        values:
+          - "būtu **jārauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**raujošs**"
+          - "**raujoši**"
+          - "**raujoša**"
+          - "**raujošas**"
+      - id: partly declinable
+        values:
+          - raudams
+          - raudami
+          - raudama
+          - raudamas
+      - id: indeclinable -ot
+        values:
+          - "**raujot**"
+          - "**raujot**"
+          - "**raujot**"
+          - "**raujot**"
+      - id: indeclinable -am
+        values:
+          - "**raujam**"
+          - "**raujam**"
+          - "**raujam**"
+          - "**raujam**"
+      - id: past active
+        values:
+          - "**rāvis**"
+          - "**rāvuši**"
+          - "**rāvusi**"
+          - "**rāvušas**"
+      - id: present passive
+        values:
+          - "**raujams**"
+          - "**raujami**"
+          - "**raujama**"
+          - "**raujamas**"
+      - id: past passive
+        values:
+          - rauts
+          - rauti
+          - rauta
+          - rautas

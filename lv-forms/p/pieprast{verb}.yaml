@@ -1,0 +1,244 @@
+entry: pieprast
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pieprotu**"
+          - "**piepratu**"
+          - "**piepratīšu**"
+      - id: second person singular
+        values:
+          - "**pieproti**"
+          - "**pieprati**"
+          - "**piepratīsi**"
+      - id: third person singular
+        values:
+          - "**pieprot**"
+          - "**pieprata**"
+          - "**piepratīs**"
+      - id: first person plural
+        values:
+          - "**pieprotam**"
+          - "**piepratām**"
+          - "**piepratīsim**"
+      - id: second person plural
+        values:
+          - "**pieprotat**"
+          - "**piepratāt**"
+          - "**piepratīsiet**, **piepratīsit**"
+      - id: third person plural
+        values:
+          - "**pieprot**"
+          - "**pieprata**"
+          - "**piepratīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **piepratis**"
+          - "esmu **piepratusi**"
+          - "biju **piepratis**"
+          - "biju **piepratusi**"
+          - "būšu **piepratis**"
+          - "būšu **piepratusi**"
+      - id: second person singular
+        values:
+          - "esi **piepratis**"
+          - "esi **piepratusi**"
+          - "biji **piepratis**"
+          - "biji **piepratusi**"
+          - "būsi **piepratis**"
+          - "būsi **piepratusi**"
+      - id: third person singular
+        values:
+          - "ir **piepratis**"
+          - "ir **piepratusi**"
+          - "bija **piepratis**"
+          - "bija **piepratusi**"
+          - "būs **piepratis**"
+          - "būs **piepratusi**"
+      - id: first person plural
+        values:
+          - "esam **piepratuši**"
+          - "esam **piepratušas**"
+          - "bijām **piepratuši**"
+          - "bijām **piepratušas**"
+          - "būsim **piepratuši**"
+          - "būsim **piepratušas**"
+      - id: second person plural
+        values:
+          - "esat **piepratuši**"
+          - "esat **piepratušas**"
+          - "bijāt **piepratuši**"
+          - "bijāt **piepratušas**"
+          - "būsiet **piepratuši**, būsit **piepratuši**"
+          - "būsiet **piepratušas**, būsit **piepratušas**"
+      - id: third person plural
+        values:
+          - "ir **piepratuši**"
+          - "ir **piepratušas**"
+          - "bija **piepratuši**"
+          - "bija **piepratušas**"
+          - "būs **piepratuši**"
+          - "būs **piepratušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pieproti**"
+      - id: first person plural
+        values:
+          - "**piepratīsim**, **pieprotam**"
+      - id: second person plural
+        values:
+          - "**pieprotiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pieprot**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pieprotot**"
+          - "**piepratīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**pieprotot**"
+          - "**piepratīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**pieprotot**"
+          - "**piepratīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **piepratis**"
+          - "esot **piepratuši**"
+          - "esot **piepratusi**"
+          - "esot **piepratušas**"
+      - id: perfect future
+        values:
+          - "būšot **piepratis**"
+          - "būšot **piepratuši**"
+          - "būšot **piepratusi**"
+          - "būšot **piepratušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pieprastu
+          - pieprastu
+          - pieprastu
+          - pieprastu
+      - id: past
+        values:
+          - "būtu **piepratis**"
+          - "būtu **piepratuši**"
+          - "būtu **piepratusi**"
+          - "būtu **piepratušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpieprot**"
+      - id: past
+        values:
+          - "bija **jāpieprot**"
+      - id: future
+        values:
+          - "būs **jāpieprot**"
+      - id: reported
+        values:
+          - "esot **jāpieprot**"
+      - id: conditional
+        values:
+          - "būtu **jāpieprot**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pieprotošs**"
+          - "**pieprotoši**"
+          - "**pieprotoša**"
+          - "**pieprotošas**"
+      - id: partly declinable
+        values:
+          - "**pieprazdams**"
+          - "**pieprazdami**"
+          - "**pieprazdama**"
+          - "**pieprazdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**pieprotot**"
+          - "**pieprotot**"
+          - "**pieprotot**"
+          - "**pieprotot**"
+      - id: indeclinable -am
+        values:
+          - "**pieprotam**"
+          - "**pieprotam**"
+          - "**pieprotam**"
+          - "**pieprotam**"
+      - id: past active
+        values:
+          - "**piepratis**"
+          - "**piepratuši**"
+          - "**piepratusi**"
+          - "**piepratušas**"
+      - id: present passive
+        values:
+          - "**pieprotams**"
+          - "**pieprotami**"
+          - "**pieprotama**"
+          - "**pieprotamas**"
+      - id: past passive
+        values:
+          - pieprasts
+          - pieprasti
+          - pieprasta
+          - pieprastas

@@ -1,0 +1,244 @@
+entry: slēgties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**slēdzos**"
+          - "**slēdzos**"
+          - slēgšos
+      - id: second person singular
+        values:
+          - "**slēdzies**"
+          - "**slēdzies**"
+          - slēgsies
+      - id: third person singular
+        values:
+          - "**slēdzas**"
+          - "**slēdzās**"
+          - slēgsies
+      - id: first person plural
+        values:
+          - "**slēdzamies**"
+          - "**slēdzāmies**"
+          - slēgsimies
+      - id: second person plural
+        values:
+          - "**slēdzaties**"
+          - "**slēdzāties**"
+          - "slēgsieties, slēgsities"
+      - id: third person plural
+        values:
+          - "**slēdzas**"
+          - "**slēdzās**"
+          - slēgsies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **slēdzies**"
+          - esmu slēgusies
+          - "biju **slēdzies**"
+          - biju slēgusies
+          - "būšu **slēdzies**"
+          - būšu slēgusies
+      - id: second person singular
+        values:
+          - "esi **slēdzies**"
+          - esi slēgusies
+          - "biji **slēdzies**"
+          - biji slēgusies
+          - "būsi **slēdzies**"
+          - būsi slēgusies
+      - id: third person singular
+        values:
+          - "ir **slēdzies**"
+          - ir slēgusies
+          - "bija **slēdzies**"
+          - bija slēgusies
+          - "būs **slēdzies**"
+          - būs slēgusies
+      - id: first person plural
+        values:
+          - esam slēgušies
+          - esam slēgušās
+          - bijām slēgušies
+          - bijām slēgušās
+          - būsim slēgušies
+          - būsim slēgušās
+      - id: second person plural
+        values:
+          - esat slēgušies
+          - esat slēgušās
+          - bijāt slēgušies
+          - bijāt slēgušās
+          - "būsiet slēgušies, būsit slēgušies"
+          - "būsiet slēgušās, būsit slēgušās"
+      - id: third person plural
+        values:
+          - ir slēgušies
+          - ir slēgušās
+          - bija slēgušies
+          - bija slēgušās
+          - būs slēgušies
+          - būs slēgušās
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**slēdzies**"
+      - id: first person plural
+        values:
+          - slēgsimies
+      - id: second person plural
+        values:
+          - "**slēdzieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **slēdzas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**slēdzoties**"
+          - slēgšoties
+      - id: second person, singular and plural
+        values:
+          - "**slēdzoties**"
+          - slēgšoties
+      - id: third person, singular and plural
+        values:
+          - "**slēdzoties**"
+          - slēgšoties
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **slēdzies**"
+          - esot slēgušies
+          - esot slēgusies
+          - esot slēgušās
+      - id: perfect future
+        values:
+          - "būšot **slēdzies**"
+          - būšot slēgušies
+          - būšot slēgusies
+          - būšot slēgušās
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - slēgtos
+          - slēgtos
+          - slēgtos
+          - slēgtos
+      - id: past
+        values:
+          - "būtu **slēdzies**"
+          - būtu slēgušies
+          - būtu slēgusies
+          - būtu slēgušās
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāslēdzas**"
+      - id: past
+        values:
+          - "bija **jāslēdzas**"
+      - id: future
+        values:
+          - "būs **jāslēdzas**"
+      - id: reported
+        values:
+          - "esot **jāslēdzas**"
+      - id: conditional
+        values:
+          - "būtu **jāslēdzas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**slēdzošies**"
+          - "**slēdzošies**"
+          - "**slēdzošās**"
+          - "**slēdzošās**"
+      - id: partly declinable
+        values:
+          - slēgdamies
+          - slēgdamies
+          - slēgdamās
+          - slēgdamās
+      - id: indeclinable -ot
+        values:
+          - "**slēdzoties**"
+          - "**slēdzoties**"
+          - "**slēdzoties**"
+          - "**slēdzoties**"
+      - id: indeclinable -am
+        values:
+          - "**slēdzamies**"
+          - "**slēdzamies**"
+          - "**slēdzamies**"
+          - "**slēdzamies**"
+      - id: past active
+        values:
+          - "**slēdzies**"
+          - slēgušies
+          - slēgusies
+          - slēgušās
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

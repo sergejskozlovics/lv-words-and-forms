@@ -1,0 +1,244 @@
+entry: sarkt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sarkstu
+          - sarku
+          - sarkšu
+      - id: second person singular
+        values:
+          - sarksti
+          - sarki
+          - sarksi
+      - id: third person singular
+        values:
+          - sarkst
+          - sarka
+          - sarks
+      - id: first person plural
+        values:
+          - sarkstam
+          - sarkām
+          - sarksim
+      - id: second person plural
+        values:
+          - sarkstat
+          - sarkāt
+          - "sarksiet, sarksit"
+      - id: third person plural
+        values:
+          - sarkst
+          - sarka
+          - sarks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sarcis**"
+          - esmu sarkusi
+          - "biju **sarcis**"
+          - biju sarkusi
+          - "būšu **sarcis**"
+          - būšu sarkusi
+      - id: second person singular
+        values:
+          - "esi **sarcis**"
+          - esi sarkusi
+          - "biji **sarcis**"
+          - biji sarkusi
+          - "būsi **sarcis**"
+          - būsi sarkusi
+      - id: third person singular
+        values:
+          - "ir **sarcis**"
+          - ir sarkusi
+          - "bija **sarcis**"
+          - bija sarkusi
+          - "būs **sarcis**"
+          - būs sarkusi
+      - id: first person plural
+        values:
+          - esam sarkuši
+          - esam sarkušas
+          - bijām sarkuši
+          - bijām sarkušas
+          - būsim sarkuši
+          - būsim sarkušas
+      - id: second person plural
+        values:
+          - esat sarkuši
+          - esat sarkušas
+          - bijāt sarkuši
+          - bijāt sarkušas
+          - "būsiet sarkuši, būsit sarkuši"
+          - "būsiet sarkušas, būsit sarkušas"
+      - id: third person plural
+        values:
+          - ir sarkuši
+          - ir sarkušas
+          - bija sarkuši
+          - bija sarkušas
+          - būs sarkuši
+          - būs sarkušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sarksti
+      - id: first person plural
+        values:
+          - sarksim
+      - id: second person plural
+        values:
+          - sarkstiet
+      - id: third person, singular and plural
+        values:
+          - lai sarkst
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - sarkstot
+          - sarkšot
+      - id: second person, singular and plural
+        values:
+          - sarkstot
+          - sarkšot
+      - id: third person, singular and plural
+        values:
+          - sarkstot
+          - sarkšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sarcis**"
+          - esot sarkuši
+          - esot sarkusi
+          - esot sarkušas
+      - id: perfect future
+        values:
+          - "būšot **sarcis**"
+          - būšot sarkuši
+          - būšot sarkusi
+          - būšot sarkušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sarktu
+          - sarktu
+          - sarktu
+          - sarktu
+      - id: past
+        values:
+          - "būtu **sarcis**"
+          - būtu sarkuši
+          - būtu sarkusi
+          - būtu sarkušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāsarkst
+      - id: past
+        values:
+          - bija jāsarkst
+      - id: future
+        values:
+          - būs jāsarkst
+      - id: reported
+        values:
+          - esot jāsarkst
+      - id: conditional
+        values:
+          - būtu jāsarkst
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sarkstošs
+          - sarkstoši
+          - sarkstoša
+          - sarkstošas
+      - id: partly declinable
+        values:
+          - sarkdams
+          - sarkdami
+          - sarkdama
+          - sarkdamas
+      - id: indeclinable -ot
+        values:
+          - sarkstot
+          - sarkstot
+          - sarkstot
+          - sarkstot
+      - id: indeclinable -am
+        values:
+          - sarkstam
+          - sarkstam
+          - sarkstam
+          - sarkstam
+      - id: past active
+        values:
+          - "**sarcis**"
+          - sarkuši
+          - sarkusi
+          - sarkušas
+      - id: present passive
+        values:
+          - sarkstams
+          - sarkstami
+          - sarkstama
+          - sarkstamas
+      - id: past passive
+        values:
+          - sarkts
+          - sarkti
+          - sarkta
+          - sarktas

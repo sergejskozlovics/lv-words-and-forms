@@ -1,0 +1,244 @@
+entry: saslēgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**saslēdzu**"
+          - "**saslēdzu**"
+          - saslēgšu
+      - id: second person singular
+        values:
+          - "**saslēdz**"
+          - "**saslēdzi**"
+          - saslēgsi
+      - id: third person singular
+        values:
+          - "**saslēdz**"
+          - "**saslēdza**"
+          - saslēgs
+      - id: first person plural
+        values:
+          - "**saslēdzam**"
+          - "**saslēdzām**"
+          - saslēgsim
+      - id: second person plural
+        values:
+          - "**saslēdzat**"
+          - "**saslēdzāt**"
+          - "saslēgsiet, saslēgsit"
+      - id: third person plural
+        values:
+          - "**saslēdz**"
+          - "**saslēdza**"
+          - saslēgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **saslēdzis**"
+          - esmu saslēgusi
+          - "biju **saslēdzis**"
+          - biju saslēgusi
+          - "būšu **saslēdzis**"
+          - būšu saslēgusi
+      - id: second person singular
+        values:
+          - "esi **saslēdzis**"
+          - esi saslēgusi
+          - "biji **saslēdzis**"
+          - biji saslēgusi
+          - "būsi **saslēdzis**"
+          - būsi saslēgusi
+      - id: third person singular
+        values:
+          - "ir **saslēdzis**"
+          - ir saslēgusi
+          - "bija **saslēdzis**"
+          - bija saslēgusi
+          - "būs **saslēdzis**"
+          - būs saslēgusi
+      - id: first person plural
+        values:
+          - esam saslēguši
+          - esam saslēgušas
+          - bijām saslēguši
+          - bijām saslēgušas
+          - būsim saslēguši
+          - būsim saslēgušas
+      - id: second person plural
+        values:
+          - esat saslēguši
+          - esat saslēgušas
+          - bijāt saslēguši
+          - bijāt saslēgušas
+          - "būsiet saslēguši, būsit saslēguši"
+          - "būsiet saslēgušas, būsit saslēgušas"
+      - id: third person plural
+        values:
+          - ir saslēguši
+          - ir saslēgušas
+          - bija saslēguši
+          - bija saslēgušas
+          - būs saslēguši
+          - būs saslēgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**saslēdz**"
+      - id: first person plural
+        values:
+          - saslēgsim
+      - id: second person plural
+        values:
+          - "**saslēdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **saslēdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**saslēdzot**"
+          - saslēgšot
+      - id: second person, singular and plural
+        values:
+          - "**saslēdzot**"
+          - saslēgšot
+      - id: third person, singular and plural
+        values:
+          - "**saslēdzot**"
+          - saslēgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **saslēdzis**"
+          - esot saslēguši
+          - esot saslēgusi
+          - esot saslēgušas
+      - id: perfect future
+        values:
+          - "būšot **saslēdzis**"
+          - būšot saslēguši
+          - būšot saslēgusi
+          - būšot saslēgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saslēgtu
+          - saslēgtu
+          - saslēgtu
+          - saslēgtu
+      - id: past
+        values:
+          - "būtu **saslēdzis**"
+          - būtu saslēguši
+          - būtu saslēgusi
+          - būtu saslēgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsaslēdz**"
+      - id: past
+        values:
+          - "bija **jāsaslēdz**"
+      - id: future
+        values:
+          - "būs **jāsaslēdz**"
+      - id: reported
+        values:
+          - "esot **jāsaslēdz**"
+      - id: conditional
+        values:
+          - "būtu **jāsaslēdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**saslēdzošs**"
+          - "**saslēdzoši**"
+          - "**saslēdzoša**"
+          - "**saslēdzošas**"
+      - id: partly declinable
+        values:
+          - saslēgdams
+          - saslēgdami
+          - saslēgdama
+          - saslēgdamas
+      - id: indeclinable -ot
+        values:
+          - "**saslēdzot**"
+          - "**saslēdzot**"
+          - "**saslēdzot**"
+          - "**saslēdzot**"
+      - id: indeclinable -am
+        values:
+          - "**saslēdzam**"
+          - "**saslēdzam**"
+          - "**saslēdzam**"
+          - "**saslēdzam**"
+      - id: past active
+        values:
+          - "**saslēdzis**"
+          - saslēguši
+          - saslēgusi
+          - saslēgušas
+      - id: present passive
+        values:
+          - "**saslēdzams**"
+          - "**saslēdzami**"
+          - "**saslēdzama**"
+          - "**saslēdzamas**"
+      - id: past passive
+        values:
+          - saslēgts
+          - saslēgti
+          - saslēgta
+          - saslēgtas

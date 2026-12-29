@@ -1,0 +1,244 @@
+entry: mosties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mostos
+          - "**modos**"
+          - "**modīšos**"
+      - id: second person singular
+        values:
+          - mosties
+          - "**modies**"
+          - "**modīsies**"
+      - id: third person singular
+        values:
+          - mostas
+          - "**modās**"
+          - "**modīsies**"
+      - id: first person plural
+        values:
+          - mostamies
+          - "**modāmies**"
+          - "**modīsimies**"
+      - id: second person plural
+        values:
+          - mostaties
+          - "**modāties**"
+          - "**modīsieties**, **modīsities**"
+      - id: third person plural
+        values:
+          - mostas
+          - "**modās**"
+          - "**modīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **modies**"
+          - "esmu **modusies**"
+          - "biju **modies**"
+          - "biju **modusies**"
+          - "būšu **modies**"
+          - "būšu **modusies**"
+      - id: second person singular
+        values:
+          - "esi **modies**"
+          - "esi **modusies**"
+          - "biji **modies**"
+          - "biji **modusies**"
+          - "būsi **modies**"
+          - "būsi **modusies**"
+      - id: third person singular
+        values:
+          - "ir **modies**"
+          - "ir **modusies**"
+          - "bija **modies**"
+          - "bija **modusies**"
+          - "būs **modies**"
+          - "būs **modusies**"
+      - id: first person plural
+        values:
+          - "esam **modušies**"
+          - "esam **modušās**"
+          - "bijām **modušies**"
+          - "bijām **modušās**"
+          - "būsim **modušies**"
+          - "būsim **modušās**"
+      - id: second person plural
+        values:
+          - "esat **modušies**"
+          - "esat **modušās**"
+          - "bijāt **modušies**"
+          - "bijāt **modušās**"
+          - "būsiet **modušies**, būsit **modušies**"
+          - "būsiet **modušās**, būsit **modušās**"
+      - id: third person plural
+        values:
+          - "ir **modušies**"
+          - "ir **modušās**"
+          - "bija **modušies**"
+          - "bija **modušās**"
+          - "būs **modušies**"
+          - "būs **modušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mosties
+      - id: first person plural
+        values:
+          - "**modīsimies**, mostamies"
+      - id: second person plural
+        values:
+          - mostieties
+      - id: third person, singular and plural
+        values:
+          - lai mostas
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - mostoties
+          - "**modīšoties**"
+      - id: second person, singular and plural
+        values:
+          - mostoties
+          - "**modīšoties**"
+      - id: third person, singular and plural
+        values:
+          - mostoties
+          - "**modīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **modies**"
+          - "esot **modušies**"
+          - "esot **modusies**"
+          - "esot **modušās**"
+      - id: perfect future
+        values:
+          - "būšot **modies**"
+          - "būšot **modušies**"
+          - "būšot **modusies**"
+          - "būšot **modušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mostos
+          - mostos
+          - mostos
+          - mostos
+      - id: past
+        values:
+          - "būtu **modies**"
+          - "būtu **modušies**"
+          - "būtu **modusies**"
+          - "būtu **modušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāmostas
+      - id: past
+        values:
+          - bija jāmostas
+      - id: future
+        values:
+          - būs jāmostas
+      - id: reported
+        values:
+          - esot jāmostas
+      - id: conditional
+        values:
+          - būtu jāmostas
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mostošies
+          - mostošies
+          - mostošās
+          - mostošās
+      - id: partly declinable
+        values:
+          - "**mozdamies**"
+          - "**mozdamies**"
+          - "**mozdamās**"
+          - "**mozdamās**"
+      - id: indeclinable -ot
+        values:
+          - mostoties
+          - mostoties
+          - mostoties
+          - mostoties
+      - id: indeclinable -am
+        values:
+          - mostamies
+          - mostamies
+          - mostamies
+          - mostamies
+      - id: past active
+        values:
+          - "**modies**"
+          - "**modušies**"
+          - "**modusies**"
+          - "**modušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

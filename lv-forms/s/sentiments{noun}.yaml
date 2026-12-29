@@ -1,0 +1,39 @@
+entry: sentiments
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - sentiments
+          - sentimenti
+      - id: genitive
+        values:
+          - sentimenta
+          - sentimentu
+      - id: dative
+        values:
+          - sentimentam
+          - sentimentiem
+      - id: accusative
+        values:
+          - sentimentu
+          - sentimentus
+      - id: instrumental
+        values:
+          - ar sentimentu
+          - ar sentimentiem
+      - id: locative
+        values:
+          - sentimentā
+          - sentimentos
+      - id: vocative
+        values:
+          - "sentiments, sentiment"
+          - sentimenti

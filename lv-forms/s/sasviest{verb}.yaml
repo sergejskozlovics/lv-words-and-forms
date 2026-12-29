@@ -1,0 +1,244 @@
+entry: sasviest
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sasviežu**"
+          - "**sasviedu**"
+          - "**sasviedīšu**"
+      - id: second person singular
+        values:
+          - "**sasvied**"
+          - "**sasviedi**"
+          - "**sasviedīsi**"
+      - id: third person singular
+        values:
+          - "**sasviež**"
+          - "**sasvieda**"
+          - "**sasviedīs**"
+      - id: first person plural
+        values:
+          - "**sasviežam**"
+          - "**sasviedām**"
+          - "**sasviedīsim**"
+      - id: second person plural
+        values:
+          - "**sasviežat**"
+          - "**sasviedāt**"
+          - "**sasviedīsiet**, **sasviedīsit**"
+      - id: third person plural
+        values:
+          - "**sasviež**"
+          - "**sasvieda**"
+          - "**sasviedīs**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sasviedis**"
+          - "esmu **sasviedusi**"
+          - "biju **sasviedis**"
+          - "biju **sasviedusi**"
+          - "būšu **sasviedis**"
+          - "būšu **sasviedusi**"
+      - id: second person singular
+        values:
+          - "esi **sasviedis**"
+          - "esi **sasviedusi**"
+          - "biji **sasviedis**"
+          - "biji **sasviedusi**"
+          - "būsi **sasviedis**"
+          - "būsi **sasviedusi**"
+      - id: third person singular
+        values:
+          - "ir **sasviedis**"
+          - "ir **sasviedusi**"
+          - "bija **sasviedis**"
+          - "bija **sasviedusi**"
+          - "būs **sasviedis**"
+          - "būs **sasviedusi**"
+      - id: first person plural
+        values:
+          - "esam **sasvieduši**"
+          - "esam **sasviedušas**"
+          - "bijām **sasvieduši**"
+          - "bijām **sasviedušas**"
+          - "būsim **sasvieduši**"
+          - "būsim **sasviedušas**"
+      - id: second person plural
+        values:
+          - "esat **sasvieduši**"
+          - "esat **sasviedušas**"
+          - "bijāt **sasvieduši**"
+          - "bijāt **sasviedušas**"
+          - "būsiet **sasvieduši**, būsit **sasvieduši**"
+          - "būsiet **sasviedušas**, būsit **sasviedušas**"
+      - id: third person plural
+        values:
+          - "ir **sasvieduši**"
+          - "ir **sasviedušas**"
+          - "bija **sasvieduši**"
+          - "bija **sasviedušas**"
+          - "būs **sasvieduši**"
+          - "būs **sasviedušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**sasvied**"
+      - id: first person plural
+        values:
+          - "**sasviedīsim**"
+      - id: second person plural
+        values:
+          - "**sasviediet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **sasviež**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**sasviežot**"
+          - "**sasviedīšot**"
+      - id: second person, singular and plural
+        values:
+          - "**sasviežot**"
+          - "**sasviedīšot**"
+      - id: third person, singular and plural
+        values:
+          - "**sasviežot**"
+          - "**sasviedīšot**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sasviedis**"
+          - "esot **sasvieduši**"
+          - "esot **sasviedusi**"
+          - "esot **sasviedušas**"
+      - id: perfect future
+        values:
+          - "būšot **sasviedis**"
+          - "būšot **sasvieduši**"
+          - "būšot **sasviedusi**"
+          - "būšot **sasviedušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sasviestu
+          - sasviestu
+          - sasviestu
+          - sasviestu
+      - id: past
+        values:
+          - "būtu **sasviedis**"
+          - "būtu **sasvieduši**"
+          - "būtu **sasviedusi**"
+          - "būtu **sasviedušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsasviež**"
+      - id: past
+        values:
+          - "bija **jāsasviež**"
+      - id: future
+        values:
+          - "būs **jāsasviež**"
+      - id: reported
+        values:
+          - "esot **jāsasviež**"
+      - id: conditional
+        values:
+          - "būtu **jāsasviež**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**sasviežošs**"
+          - "**sasviežoši**"
+          - "**sasviežoša**"
+          - "**sasviežošas**"
+      - id: partly declinable
+        values:
+          - "**sasviezdams**"
+          - "**sasviezdami**"
+          - "**sasviezdama**"
+          - "**sasviezdamas**"
+      - id: indeclinable -ot
+        values:
+          - "**sasviežot**"
+          - "**sasviežot**"
+          - "**sasviežot**"
+          - "**sasviežot**"
+      - id: indeclinable -am
+        values:
+          - "**sasviežam**"
+          - "**sasviežam**"
+          - "**sasviežam**"
+          - "**sasviežam**"
+      - id: past active
+        values:
+          - "**sasviedis**"
+          - "**sasvieduši**"
+          - "**sasviedusi**"
+          - "**sasviedušas**"
+      - id: present passive
+        values:
+          - "**sasviežams**"
+          - "**sasviežami**"
+          - "**sasviežama**"
+          - "**sasviežamas**"
+      - id: past passive
+        values:
+          - sasviests
+          - sasviesti
+          - sasviesta
+          - sasviestas

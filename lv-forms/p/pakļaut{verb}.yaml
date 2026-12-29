@@ -1,0 +1,244 @@
+entry: pakļaut
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**pakļauju**"
+          - "**pakļāvu**"
+          - pakļaušu
+      - id: second person singular
+        values:
+          - "**pakļauj**"
+          - "**pakļāvi**"
+          - pakļausi
+      - id: third person singular
+        values:
+          - "**pakļauj**"
+          - "**pakļāva**"
+          - pakļaus
+      - id: first person plural
+        values:
+          - "**pakļaujam**"
+          - "**pakļāvām**"
+          - pakļausim
+      - id: second person plural
+        values:
+          - "**pakļaujat**"
+          - "**pakļāvāt**"
+          - "pakļausiet, pakļausit"
+      - id: third person plural
+        values:
+          - "**pakļauj**"
+          - "**pakļāva**"
+          - pakļaus
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **pakļāvis**"
+          - "esmu **pakļāvusi**"
+          - "biju **pakļāvis**"
+          - "biju **pakļāvusi**"
+          - "būšu **pakļāvis**"
+          - "būšu **pakļāvusi**"
+      - id: second person singular
+        values:
+          - "esi **pakļāvis**"
+          - "esi **pakļāvusi**"
+          - "biji **pakļāvis**"
+          - "biji **pakļāvusi**"
+          - "būsi **pakļāvis**"
+          - "būsi **pakļāvusi**"
+      - id: third person singular
+        values:
+          - "ir **pakļāvis**"
+          - "ir **pakļāvusi**"
+          - "bija **pakļāvis**"
+          - "bija **pakļāvusi**"
+          - "būs **pakļāvis**"
+          - "būs **pakļāvusi**"
+      - id: first person plural
+        values:
+          - "esam **pakļāvuši**"
+          - "esam **pakļāvušas**"
+          - "bijām **pakļāvuši**"
+          - "bijām **pakļāvušas**"
+          - "būsim **pakļāvuši**"
+          - "būsim **pakļāvušas**"
+      - id: second person plural
+        values:
+          - "esat **pakļāvuši**"
+          - "esat **pakļāvušas**"
+          - "bijāt **pakļāvuši**"
+          - "bijāt **pakļāvušas**"
+          - "būsiet **pakļāvuši**, būsit **pakļāvuši**"
+          - "būsiet **pakļāvušas**, būsit **pakļāvušas**"
+      - id: third person plural
+        values:
+          - "ir **pakļāvuši**"
+          - "ir **pakļāvušas**"
+          - "bija **pakļāvuši**"
+          - "bija **pakļāvušas**"
+          - "būs **pakļāvuši**"
+          - "būs **pakļāvušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**pakļauj**"
+      - id: first person plural
+        values:
+          - pakļausim
+      - id: second person plural
+        values:
+          - "**pakļaujiet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **pakļauj**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**pakļaujot**"
+          - pakļaušot
+      - id: second person, singular and plural
+        values:
+          - "**pakļaujot**"
+          - pakļaušot
+      - id: third person, singular and plural
+        values:
+          - "**pakļaujot**"
+          - pakļaušot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **pakļāvis**"
+          - "esot **pakļāvuši**"
+          - "esot **pakļāvusi**"
+          - "esot **pakļāvušas**"
+      - id: perfect future
+        values:
+          - "būšot **pakļāvis**"
+          - "būšot **pakļāvuši**"
+          - "būšot **pakļāvusi**"
+          - "būšot **pakļāvušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pakļautu
+          - pakļautu
+          - pakļautu
+          - pakļautu
+      - id: past
+        values:
+          - "būtu **pakļāvis**"
+          - "būtu **pakļāvuši**"
+          - "būtu **pakļāvusi**"
+          - "būtu **pakļāvušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāpakļauj**"
+      - id: past
+        values:
+          - "bija **jāpakļauj**"
+      - id: future
+        values:
+          - "būs **jāpakļauj**"
+      - id: reported
+        values:
+          - "esot **jāpakļauj**"
+      - id: conditional
+        values:
+          - "būtu **jāpakļauj**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**pakļaujošs**"
+          - "**pakļaujoši**"
+          - "**pakļaujoša**"
+          - "**pakļaujošas**"
+      - id: partly declinable
+        values:
+          - pakļaudams
+          - pakļaudami
+          - pakļaudama
+          - pakļaudamas
+      - id: indeclinable -ot
+        values:
+          - "**pakļaujot**"
+          - "**pakļaujot**"
+          - "**pakļaujot**"
+          - "**pakļaujot**"
+      - id: indeclinable -am
+        values:
+          - "**pakļaujam**"
+          - "**pakļaujam**"
+          - "**pakļaujam**"
+          - "**pakļaujam**"
+      - id: past active
+        values:
+          - "**pakļāvis**"
+          - "**pakļāvuši**"
+          - "**pakļāvusi**"
+          - "**pakļāvušas**"
+      - id: present passive
+        values:
+          - "**pakļaujams**"
+          - "**pakļaujami**"
+          - "**pakļaujama**"
+          - "**pakļaujamas**"
+      - id: past passive
+        values:
+          - pakļauts
+          - pakļauti
+          - pakļauta
+          - pakļautas

@@ -1,0 +1,244 @@
+entry: iedurt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ieduru
+          - "**iedūru**"
+          - ieduršu
+      - id: second person singular
+        values:
+          - iedur
+          - "**iedūri**"
+          - iedursi
+      - id: third person singular
+        values:
+          - iedur
+          - "**iedūra**"
+          - iedurs
+      - id: first person plural
+        values:
+          - ieduram
+          - "**iedūrām**"
+          - iedursim
+      - id: second person plural
+        values:
+          - iedurat
+          - "**iedūrāt**"
+          - "iedursiet, iedursit"
+      - id: third person plural
+        values:
+          - iedur
+          - "**iedūra**"
+          - iedurs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **iedūris**"
+          - "esmu **iedūrusi**"
+          - "biju **iedūris**"
+          - "biju **iedūrusi**"
+          - "būšu **iedūris**"
+          - "būšu **iedūrusi**"
+      - id: second person singular
+        values:
+          - "esi **iedūris**"
+          - "esi **iedūrusi**"
+          - "biji **iedūris**"
+          - "biji **iedūrusi**"
+          - "būsi **iedūris**"
+          - "būsi **iedūrusi**"
+      - id: third person singular
+        values:
+          - "ir **iedūris**"
+          - "ir **iedūrusi**"
+          - "bija **iedūris**"
+          - "bija **iedūrusi**"
+          - "būs **iedūris**"
+          - "būs **iedūrusi**"
+      - id: first person plural
+        values:
+          - "esam **iedūruši**"
+          - "esam **iedūrušas**"
+          - "bijām **iedūruši**"
+          - "bijām **iedūrušas**"
+          - "būsim **iedūruši**"
+          - "būsim **iedūrušas**"
+      - id: second person plural
+        values:
+          - "esat **iedūruši**"
+          - "esat **iedūrušas**"
+          - "bijāt **iedūruši**"
+          - "bijāt **iedūrušas**"
+          - "būsiet **iedūruši**, būsit **iedūruši**"
+          - "būsiet **iedūrušas**, būsit **iedūrušas**"
+      - id: third person plural
+        values:
+          - "ir **iedūruši**"
+          - "ir **iedūrušas**"
+          - "bija **iedūruši**"
+          - "bija **iedūrušas**"
+          - "būs **iedūruši**"
+          - "būs **iedūrušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - iedur
+      - id: first person plural
+        values:
+          - iedursim
+      - id: second person plural
+        values:
+          - ieduriet
+      - id: third person, singular and plural
+        values:
+          - lai iedur
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - iedurot
+          - ieduršot
+      - id: second person, singular and plural
+        values:
+          - iedurot
+          - ieduršot
+      - id: third person, singular and plural
+        values:
+          - iedurot
+          - ieduršot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **iedūris**"
+          - "esot **iedūruši**"
+          - "esot **iedūrusi**"
+          - "esot **iedūrušas**"
+      - id: perfect future
+        values:
+          - "būšot **iedūris**"
+          - "būšot **iedūruši**"
+          - "būšot **iedūrusi**"
+          - "būšot **iedūrušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - iedurtu
+          - iedurtu
+          - iedurtu
+          - iedurtu
+      - id: past
+        values:
+          - "būtu **iedūris**"
+          - "būtu **iedūruši**"
+          - "būtu **iedūrusi**"
+          - "būtu **iedūrušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāiedur
+      - id: past
+        values:
+          - bija jāiedur
+      - id: future
+        values:
+          - būs jāiedur
+      - id: reported
+        values:
+          - esot jāiedur
+      - id: conditional
+        values:
+          - būtu jāiedur
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - iedurošs
+          - ieduroši
+          - ieduroša
+          - iedurošas
+      - id: partly declinable
+        values:
+          - iedurdams
+          - iedurdami
+          - iedurdama
+          - iedurdamas
+      - id: indeclinable -ot
+        values:
+          - iedurot
+          - iedurot
+          - iedurot
+          - iedurot
+      - id: indeclinable -am
+        values:
+          - ieduram
+          - ieduram
+          - ieduram
+          - ieduram
+      - id: past active
+        values:
+          - "**iedūris**"
+          - "**iedūruši**"
+          - "**iedūrusi**"
+          - "**iedūrušas**"
+      - id: present passive
+        values:
+          - iedurams
+          - iedurami
+          - iedurama
+          - ieduramas
+      - id: past passive
+        values:
+          - iedurts
+          - iedurti
+          - iedurta
+          - iedurtas

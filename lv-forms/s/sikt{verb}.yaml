@@ -1,0 +1,244 @@
+entry: sikt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**sieku**"
+          - siku
+          - sikšu
+      - id: second person singular
+        values:
+          - "**siec**"
+          - siki
+          - siksi
+      - id: third person singular
+        values:
+          - "**siek**"
+          - sika
+          - siks
+      - id: first person plural
+        values:
+          - "**siekam**"
+          - sikām
+          - siksim
+      - id: second person plural
+        values:
+          - "**siekat**"
+          - sikāt
+          - "siksiet, siksit"
+      - id: third person plural
+        values:
+          - "**siek**"
+          - sika
+          - siks
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **sicis**"
+          - esmu sikusi
+          - "biju **sicis**"
+          - biju sikusi
+          - "būšu **sicis**"
+          - būšu sikusi
+      - id: second person singular
+        values:
+          - "esi **sicis**"
+          - esi sikusi
+          - "biji **sicis**"
+          - biji sikusi
+          - "būsi **sicis**"
+          - būsi sikusi
+      - id: third person singular
+        values:
+          - "ir **sicis**"
+          - ir sikusi
+          - "bija **sicis**"
+          - bija sikusi
+          - "būs **sicis**"
+          - būs sikusi
+      - id: first person plural
+        values:
+          - esam sikuši
+          - esam sikušas
+          - bijām sikuši
+          - bijām sikušas
+          - būsim sikuši
+          - būsim sikušas
+      - id: second person plural
+        values:
+          - esat sikuši
+          - esat sikušas
+          - bijāt sikuši
+          - bijāt sikušas
+          - "būsiet sikuši, būsit sikuši"
+          - "būsiet sikušas, būsit sikušas"
+      - id: third person plural
+        values:
+          - ir sikuši
+          - ir sikušas
+          - bija sikuši
+          - bija sikušas
+          - būs sikuši
+          - būs sikušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**siec**"
+      - id: first person plural
+        values:
+          - "siksim, **siekam**"
+      - id: second person plural
+        values:
+          - "**sieciet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **siek**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**siekot**"
+          - sikšot
+      - id: second person, singular and plural
+        values:
+          - "**siekot**"
+          - sikšot
+      - id: third person, singular and plural
+        values:
+          - "**siekot**"
+          - sikšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **sicis**"
+          - esot sikuši
+          - esot sikusi
+          - esot sikušas
+      - id: perfect future
+        values:
+          - "būšot **sicis**"
+          - būšot sikuši
+          - būšot sikusi
+          - būšot sikušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - siktu
+          - siktu
+          - siktu
+          - siktu
+      - id: past
+        values:
+          - "būtu **sicis**"
+          - būtu sikuši
+          - būtu sikusi
+          - būtu sikušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāsiek**"
+      - id: past
+        values:
+          - "bija **jāsiek**"
+      - id: future
+        values:
+          - "būs **jāsiek**"
+      - id: reported
+        values:
+          - "esot **jāsiek**"
+      - id: conditional
+        values:
+          - "būtu **jāsiek**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**siekošs**"
+          - "**siekoši**"
+          - "**siekoša**"
+          - "**siekošas**"
+      - id: partly declinable
+        values:
+          - sikdams
+          - sikdami
+          - sikdama
+          - sikdamas
+      - id: indeclinable -ot
+        values:
+          - "**siekot**"
+          - "**siekot**"
+          - "**siekot**"
+          - "**siekot**"
+      - id: indeclinable -am
+        values:
+          - "**siekam**"
+          - "**siekam**"
+          - "**siekam**"
+          - "**siekam**"
+      - id: past active
+        values:
+          - "**sicis**"
+          - sikuši
+          - sikusi
+          - sikušas
+      - id: present passive
+        values:
+          - "**siekams**"
+          - "**siekami**"
+          - "**siekama**"
+          - "**siekamas**"
+      - id: past passive
+        values:
+          - sikts
+          - sikti
+          - sikta
+          - siktas

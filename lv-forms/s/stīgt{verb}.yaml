@@ -1,0 +1,244 @@
+entry: stīgt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "stīgstu, **stīdzu**"
+          - "stīgu, **stīdzu**"
+          - stīgšu
+      - id: second person singular
+        values:
+          - "stīgsti, **stīdz**"
+          - "stīgi, **stīdzi**"
+          - stīgsi
+      - id: third person singular
+        values:
+          - "stīgst, **stīdz**"
+          - "stīga, **stīdza**"
+          - stīgs
+      - id: first person plural
+        values:
+          - "stīgstam, **stīdzam**"
+          - "stīgām, **stīdzām**"
+          - stīgsim
+      - id: second person plural
+        values:
+          - "stīgstat, **stīdzat**"
+          - "stīgāt, **stīdzāt**"
+          - "stīgsiet, stīgsit"
+      - id: third person plural
+        values:
+          - "stīgst, **stīdz**"
+          - "stīga, **stīdza**"
+          - stīgs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **stīdzis**"
+          - esmu stīgusi
+          - "biju **stīdzis**"
+          - biju stīgusi
+          - "būšu **stīdzis**"
+          - būšu stīgusi
+      - id: second person singular
+        values:
+          - "esi **stīdzis**"
+          - esi stīgusi
+          - "biji **stīdzis**"
+          - biji stīgusi
+          - "būsi **stīdzis**"
+          - būsi stīgusi
+      - id: third person singular
+        values:
+          - "ir **stīdzis**"
+          - ir stīgusi
+          - "bija **stīdzis**"
+          - bija stīgusi
+          - "būs **stīdzis**"
+          - būs stīgusi
+      - id: first person plural
+        values:
+          - esam stīguši
+          - esam stīgušas
+          - bijām stīguši
+          - bijām stīgušas
+          - būsim stīguši
+          - būsim stīgušas
+      - id: second person plural
+        values:
+          - esat stīguši
+          - esat stīgušas
+          - bijāt stīguši
+          - bijāt stīgušas
+          - "būsiet stīguši, būsit stīguši"
+          - "būsiet stīgušas, būsit stīgušas"
+      - id: third person plural
+        values:
+          - ir stīguši
+          - ir stīgušas
+          - bija stīguši
+          - bija stīgušas
+          - būs stīguši
+          - būs stīgušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "stīgsti, **stīdz**"
+      - id: first person plural
+        values:
+          - "stīgsim, stīgstam, **stīdzam**"
+      - id: second person plural
+        values:
+          - "stīgstiet, **stīdziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai stīgst, lai **stīdz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "stīgstot, **stīdzot**"
+          - stīgšot
+      - id: second person, singular and plural
+        values:
+          - "stīgstot, **stīdzot**"
+          - stīgšot
+      - id: third person, singular and plural
+        values:
+          - "stīgstot, **stīdzot**"
+          - stīgšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **stīdzis**"
+          - esot stīguši
+          - esot stīgusi
+          - esot stīgušas
+      - id: perfect future
+        values:
+          - "būšot **stīdzis**"
+          - būšot stīguši
+          - būšot stīgusi
+          - būšot stīgušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - stīgtu
+          - stīgtu
+          - stīgtu
+          - stīgtu
+      - id: past
+        values:
+          - "būtu **stīdzis**"
+          - būtu stīguši
+          - būtu stīgusi
+          - būtu stīgušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "jāstīgst, **jāstīdz**"
+      - id: past
+        values:
+          - "bija jāstīgst, bija **jāstīdz**"
+      - id: future
+        values:
+          - "būs jāstīgst, būs **jāstīdz**"
+      - id: reported
+        values:
+          - "esot jāstīgst, esot **jāstīdz**"
+      - id: conditional
+        values:
+          - "būtu jāstīgst, būtu **jāstīdz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "stīgstošs, **stīdzošs**"
+          - "stīgstoši, **stīdzoši**"
+          - "stīgstoša, **stīdzoša**"
+          - "stīgstošas, **stīdzošas**"
+      - id: partly declinable
+        values:
+          - stīgdams
+          - stīgdami
+          - stīgdama
+          - stīgdamas
+      - id: indeclinable -ot
+        values:
+          - "stīgstot, **stīdzot**"
+          - "stīgstot, **stīdzot**"
+          - "stīgstot, **stīdzot**"
+          - "stīgstot, **stīdzot**"
+      - id: indeclinable -am
+        values:
+          - "stīgstam, **stīdzam**"
+          - "stīgstam, **stīdzam**"
+          - "stīgstam, **stīdzam**"
+          - "stīgstam, **stīdzam**"
+      - id: past active
+        values:
+          - "**stīdzis**"
+          - stīguši
+          - stīgusi
+          - stīgušas
+      - id: present passive
+        values:
+          - "stīgstams, **stīdzams**"
+          - "stīgstami, **stīdzami**"
+          - "stīgstama, **stīdzama**"
+          - "stīgstamas, **stīdzamas**"
+      - id: past passive
+        values:
+          - stīgts
+          - stīgti
+          - stīgta
+          - stīgtas

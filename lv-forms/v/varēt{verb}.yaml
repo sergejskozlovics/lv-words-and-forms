@@ -1,0 +1,244 @@
+entry: varēt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - varu
+          - varēju
+          - varēšu
+      - id: second person singular
+        values:
+          - vari
+          - varēji
+          - varēsi
+      - id: third person singular
+        values:
+          - var
+          - varēja
+          - varēs
+      - id: first person plural
+        values:
+          - varam
+          - varējām
+          - varēsim
+      - id: second person plural
+        values:
+          - varat
+          - varējāt
+          - "varēsiet, varēsit"
+      - id: third person plural
+        values:
+          - var
+          - varēja
+          - varēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu varējis
+          - esmu varējusi
+          - biju varējis
+          - biju varējusi
+          - būšu varējis
+          - būšu varējusi
+      - id: second person singular
+        values:
+          - esi varējis
+          - esi varējusi
+          - biji varējis
+          - biji varējusi
+          - būsi varējis
+          - būsi varējusi
+      - id: third person singular
+        values:
+          - ir varējis
+          - ir varējusi
+          - bija varējis
+          - bija varējusi
+          - būs varējis
+          - būs varējusi
+      - id: first person plural
+        values:
+          - esam varējuši
+          - esam varējušas
+          - bijām varējuši
+          - bijām varējušas
+          - būsim varējuši
+          - būsim varējušas
+      - id: second person plural
+        values:
+          - esat varējuši
+          - esat varējušas
+          - bijāt varējuši
+          - bijāt varējušas
+          - "būsiet varējuši, būsit varējuši"
+          - "būsiet varējušas, būsit varējušas"
+      - id: third person plural
+        values:
+          - ir varējuši
+          - ir varējušas
+          - bija varējuši
+          - bija varējušas
+          - būs varējuši
+          - būs varējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vari
+      - id: first person plural
+        values:
+          - varēsim
+      - id: second person plural
+        values:
+          - variet
+      - id: third person, singular and plural
+        values:
+          - lai var
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - varot
+          - varēšot
+      - id: second person, singular and plural
+        values:
+          - varot
+          - varēšot
+      - id: third person, singular and plural
+        values:
+          - varot
+          - varēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot varējis
+          - esot varējuši
+          - esot varējusi
+          - esot varējušas
+      - id: perfect future
+        values:
+          - būšot varējis
+          - būšot varējuši
+          - būšot varējusi
+          - būšot varējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - varētu
+          - varētu
+          - varētu
+          - varētu
+      - id: past
+        values:
+          - būtu varējis
+          - būtu varējuši
+          - būtu varējusi
+          - būtu varējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāvar
+      - id: past
+        values:
+          - bija jāvar
+      - id: future
+        values:
+          - būs jāvar
+      - id: reported
+        values:
+          - esot jāvar
+      - id: conditional
+        values:
+          - būtu jāvar
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - varošs
+          - varoši
+          - varoša
+          - varošas
+      - id: partly declinable
+        values:
+          - varēdams
+          - varēdami
+          - varēdama
+          - varēdamas
+      - id: indeclinable -ot
+        values:
+          - varot
+          - varot
+          - varot
+          - varot
+      - id: indeclinable -am
+        values:
+          - varam
+          - varam
+          - varam
+          - varam
+      - id: past active
+        values:
+          - varējis
+          - varējuši
+          - varējusi
+          - varējušas
+      - id: present passive
+        values:
+          - varams
+          - varami
+          - varama
+          - varamas
+      - id: past passive
+        values:
+          - varēts
+          - varēti
+          - varēta
+          - varētas

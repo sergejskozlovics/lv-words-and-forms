@@ -1,0 +1,244 @@
+entry: liegt
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**liedzu**"
+          - "**liedzu**"
+          - liegšu
+      - id: second person singular
+        values:
+          - "**liedz**"
+          - "**liedzi**"
+          - liegsi
+      - id: third person singular
+        values:
+          - "**liedz**"
+          - "**liedza**"
+          - liegs
+      - id: first person plural
+        values:
+          - "**liedzam**"
+          - "**liedzām**"
+          - liegsim
+      - id: second person plural
+        values:
+          - "**liedzat**"
+          - "**liedzāt**"
+          - "liegsiet, liegsit"
+      - id: third person plural
+        values:
+          - "**liedz**"
+          - "**liedza**"
+          - liegs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **liedzis**"
+          - esmu liegusi
+          - "biju **liedzis**"
+          - biju liegusi
+          - "būšu **liedzis**"
+          - būšu liegusi
+      - id: second person singular
+        values:
+          - "esi **liedzis**"
+          - esi liegusi
+          - "biji **liedzis**"
+          - biji liegusi
+          - "būsi **liedzis**"
+          - būsi liegusi
+      - id: third person singular
+        values:
+          - "ir **liedzis**"
+          - ir liegusi
+          - "bija **liedzis**"
+          - bija liegusi
+          - "būs **liedzis**"
+          - būs liegusi
+      - id: first person plural
+        values:
+          - esam lieguši
+          - esam liegušas
+          - bijām lieguši
+          - bijām liegušas
+          - būsim lieguši
+          - būsim liegušas
+      - id: second person plural
+        values:
+          - esat lieguši
+          - esat liegušas
+          - bijāt lieguši
+          - bijāt liegušas
+          - "būsiet lieguši, būsit lieguši"
+          - "būsiet liegušas, būsit liegušas"
+      - id: third person plural
+        values:
+          - ir lieguši
+          - ir liegušas
+          - bija lieguši
+          - bija liegušas
+          - būs lieguši
+          - būs liegušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**liedz**"
+      - id: first person plural
+        values:
+          - liegsim
+      - id: second person plural
+        values:
+          - "**liedziet**"
+      - id: third person, singular and plural
+        values:
+          - "lai **liedz**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**liedzot**"
+          - liegšot
+      - id: second person, singular and plural
+        values:
+          - "**liedzot**"
+          - liegšot
+      - id: third person, singular and plural
+        values:
+          - "**liedzot**"
+          - liegšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **liedzis**"
+          - esot lieguši
+          - esot liegusi
+          - esot liegušas
+      - id: perfect future
+        values:
+          - "būšot **liedzis**"
+          - būšot lieguši
+          - būšot liegusi
+          - būšot liegušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - liegtu
+          - liegtu
+          - liegtu
+          - liegtu
+      - id: past
+        values:
+          - "būtu **liedzis**"
+          - būtu lieguši
+          - būtu liegusi
+          - būtu liegušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāliedz**"
+      - id: past
+        values:
+          - "bija **jāliedz**"
+      - id: future
+        values:
+          - "būs **jāliedz**"
+      - id: reported
+        values:
+          - "esot **jāliedz**"
+      - id: conditional
+        values:
+          - "būtu **jāliedz**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**liedzošs**"
+          - "**liedzoši**"
+          - "**liedzoša**"
+          - "**liedzošas**"
+      - id: partly declinable
+        values:
+          - liegdams
+          - liegdami
+          - liegdama
+          - liegdamas
+      - id: indeclinable -ot
+        values:
+          - "**liedzot**"
+          - "**liedzot**"
+          - "**liedzot**"
+          - "**liedzot**"
+      - id: indeclinable -am
+        values:
+          - "**liedzam**"
+          - "**liedzam**"
+          - "**liedzam**"
+          - "**liedzam**"
+      - id: past active
+        values:
+          - "**liedzis**"
+          - lieguši
+          - liegusi
+          - liegušas
+      - id: present passive
+        values:
+          - "**liedzams**"
+          - "**liedzami**"
+          - "**liedzama**"
+          - "**liedzamas**"
+      - id: past passive
+        values:
+          - liegts
+          - liegti
+          - liegta
+          - liegtas

@@ -1,0 +1,244 @@
+entry: laisties
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**laižos**"
+          - "**laidos**"
+          - "**laidīšos**"
+      - id: second person singular
+        values:
+          - "**laidies**"
+          - "**laidies**"
+          - "**laidīsies**"
+      - id: third person singular
+        values:
+          - "**laižas**"
+          - "**laidās**"
+          - "**laidīsies**"
+      - id: first person plural
+        values:
+          - "**laižamies**"
+          - "**laidāmies**"
+          - "**laidīsimies**"
+      - id: second person plural
+        values:
+          - "**laižaties**"
+          - "**laidāties**"
+          - "**laidīsieties**, **laidīsities**"
+      - id: third person plural
+        values:
+          - "**laižas**"
+          - "**laidās**"
+          - "**laidīsies**"
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **laidies**"
+          - "esmu **laidusies**"
+          - "biju **laidies**"
+          - "biju **laidusies**"
+          - "būšu **laidies**"
+          - "būšu **laidusies**"
+      - id: second person singular
+        values:
+          - "esi **laidies**"
+          - "esi **laidusies**"
+          - "biji **laidies**"
+          - "biji **laidusies**"
+          - "būsi **laidies**"
+          - "būsi **laidusies**"
+      - id: third person singular
+        values:
+          - "ir **laidies**"
+          - "ir **laidusies**"
+          - "bija **laidies**"
+          - "bija **laidusies**"
+          - "būs **laidies**"
+          - "būs **laidusies**"
+      - id: first person plural
+        values:
+          - "esam **laidušies**"
+          - "esam **laidušās**"
+          - "bijām **laidušies**"
+          - "bijām **laidušās**"
+          - "būsim **laidušies**"
+          - "būsim **laidušās**"
+      - id: second person plural
+        values:
+          - "esat **laidušies**"
+          - "esat **laidušās**"
+          - "bijāt **laidušies**"
+          - "bijāt **laidušās**"
+          - "būsiet **laidušies**, būsit **laidušies**"
+          - "būsiet **laidušās**, būsit **laidušās**"
+      - id: third person plural
+        values:
+          - "ir **laidušies**"
+          - "ir **laidušās**"
+          - "bija **laidušies**"
+          - "bija **laidušās**"
+          - "būs **laidušies**"
+          - "būs **laidušās**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**laidies**"
+      - id: first person plural
+        values:
+          - "**laidīsimies**, **laižamies**"
+      - id: second person plural
+        values:
+          - "**laidieties**"
+      - id: third person, singular and plural
+        values:
+          - "lai **laižas**"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**laižoties**"
+          - "**laidīšoties**"
+      - id: second person, singular and plural
+        values:
+          - "**laižoties**"
+          - "**laidīšoties**"
+      - id: third person, singular and plural
+        values:
+          - "**laižoties**"
+          - "**laidīšoties**"
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **laidies**"
+          - "esot **laidušies**"
+          - "esot **laidusies**"
+          - "esot **laidušās**"
+      - id: perfect future
+        values:
+          - "būšot **laidies**"
+          - "būšot **laidušies**"
+          - "būšot **laidusies**"
+          - "būšot **laidušās**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - laistos
+          - laistos
+          - laistos
+          - laistos
+      - id: past
+        values:
+          - "būtu **laidies**"
+          - "būtu **laidušies**"
+          - "būtu **laidusies**"
+          - "būtu **laidušās**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jālaižas**"
+      - id: past
+        values:
+          - "bija **jālaižas**"
+      - id: future
+        values:
+          - "būs **jālaižas**"
+      - id: reported
+        values:
+          - "esot **jālaižas**"
+      - id: conditional
+        values:
+          - "būtu **jālaižas**"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**laižošies**"
+          - "**laižošies**"
+          - "**laižošās**"
+          - "**laižošās**"
+      - id: partly declinable
+        values:
+          - "**laizdamies**"
+          - "**laizdamies**"
+          - "**laizdamās**"
+          - "**laizdamās**"
+      - id: indeclinable -ot
+        values:
+          - "**laižoties**"
+          - "**laižoties**"
+          - "**laižoties**"
+          - "**laižoties**"
+      - id: indeclinable -am
+        values:
+          - "**laižamies**"
+          - "**laižamies**"
+          - "**laižamies**"
+          - "**laižamies**"
+      - id: past active
+        values:
+          - "**laidies**"
+          - "**laidušies**"
+          - "**laidusies**"
+          - "**laidušās**"
+      - id: present passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"
+      - id: past passive
+        values:
+          - "-"
+          - "-"
+          - "-"
+          - "-"

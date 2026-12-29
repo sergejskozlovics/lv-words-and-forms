@@ -1,0 +1,244 @@
+entry: vajadzēt
+part-of-speech: verb
+conjugation: 3
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vajadzu
+          - vajadzēju
+          - vajadzēšu
+      - id: second person singular
+        values:
+          - vajadzi
+          - vajadzēji
+          - vajadzēsi
+      - id: third person singular
+        values:
+          - vajag
+          - vajadzēja
+          - vajadzēs
+      - id: first person plural
+        values:
+          - vajadzam
+          - vajadzējām
+          - vajadzēsim
+      - id: second person plural
+        values:
+          - vajadzat
+          - vajadzējāt
+          - "vajadzēsiet, vajadzēsit"
+      - id: third person plural
+        values:
+          - vajag
+          - vajadzēja
+          - vajadzēs
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - esmu vajadzējis
+          - esmu vajadzējusi
+          - biju vajadzējis
+          - biju vajadzējusi
+          - būšu vajadzējis
+          - būšu vajadzējusi
+      - id: second person singular
+        values:
+          - esi vajadzējis
+          - esi vajadzējusi
+          - biji vajadzējis
+          - biji vajadzējusi
+          - būsi vajadzējis
+          - būsi vajadzējusi
+      - id: third person singular
+        values:
+          - ir vajadzējis
+          - ir vajadzējusi
+          - bija vajadzējis
+          - bija vajadzējusi
+          - būs vajadzējis
+          - būs vajadzējusi
+      - id: first person plural
+        values:
+          - esam vajadzējuši
+          - esam vajadzējušas
+          - bijām vajadzējuši
+          - bijām vajadzējušas
+          - būsim vajadzējuši
+          - būsim vajadzējušas
+      - id: second person plural
+        values:
+          - esat vajadzējuši
+          - esat vajadzējušas
+          - bijāt vajadzējuši
+          - bijāt vajadzējušas
+          - "būsiet vajadzējuši, būsit vajadzējuši"
+          - "būsiet vajadzējušas, būsit vajadzējušas"
+      - id: third person plural
+        values:
+          - ir vajadzējuši
+          - ir vajadzējušas
+          - bija vajadzējuši
+          - bija vajadzējušas
+          - būs vajadzējuši
+          - būs vajadzējušas
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vajadzi
+      - id: first person plural
+        values:
+          - "vajadzēsim, vajadzam"
+      - id: second person plural
+        values:
+          - vajadziet
+      - id: third person, singular and plural
+        values:
+          - lai vajag
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - vajagot
+          - vajadzēšot
+      - id: second person, singular and plural
+        values:
+          - vajagot
+          - vajadzēšot
+      - id: third person, singular and plural
+        values:
+          - vajagot
+          - vajadzēšot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - esot vajadzējis
+          - esot vajadzējuši
+          - esot vajadzējusi
+          - esot vajadzējušas
+      - id: perfect future
+        values:
+          - būšot vajadzējis
+          - būšot vajadzējuši
+          - būšot vajadzējusi
+          - būšot vajadzējušas
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vajadzētu
+          - vajadzētu
+          - vajadzētu
+          - vajadzētu
+      - id: past
+        values:
+          - būtu vajadzējis
+          - būtu vajadzējuši
+          - būtu vajadzējusi
+          - būtu vajadzējušas
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - jāvajadz
+      - id: past
+        values:
+          - bija jāvajadz
+      - id: future
+        values:
+          - būs jāvajadz
+      - id: reported
+        values:
+          - esot jāvajadz
+      - id: conditional
+        values:
+          - būtu jāvajadz
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vajagošs
+          - vajagoši
+          - vajagoša
+          - vajagošas
+      - id: partly declinable
+        values:
+          - vajadzēdams
+          - vajadzēdami
+          - vajadzēdama
+          - vajadzēdamas
+      - id: indeclinable -ot
+        values:
+          - vajagot
+          - vajagot
+          - vajagot
+          - vajagot
+      - id: indeclinable -am
+        values:
+          - vajagam
+          - vajagam
+          - vajagam
+          - vajagam
+      - id: past active
+        values:
+          - vajadzējis
+          - vajadzējuši
+          - vajadzējusi
+          - vajadzējušas
+      - id: present passive
+        values:
+          - vajagams
+          - vajagami
+          - vajagama
+          - vajagamas
+      - id: past passive
+        values:
+          - vajadzēts
+          - vajadzēti
+          - vajadzēta
+          - vajadzētas

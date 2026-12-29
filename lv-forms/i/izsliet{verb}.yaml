@@ -1,0 +1,244 @@
+entry: izsliet
+part-of-speech: verb
+conjugation: 1
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - "**izsleju**, izslienu"
+          - "**izslēju**"
+          - izsliešu
+      - id: second person singular
+        values:
+          - "**izslej**, izslien"
+          - "**izslēji**"
+          - izsliesi
+      - id: third person singular
+        values:
+          - "**izslej**, izslien"
+          - "**izslēja**"
+          - izslies
+      - id: first person plural
+        values:
+          - "**izslejam**, izslienam"
+          - "**izslējām**"
+          - izsliesim
+      - id: second person plural
+        values:
+          - "**izslejat**, izslienat"
+          - "**izslējāt**"
+          - "izsliesiet, izsliesit"
+      - id: third person plural
+        values:
+          - "**izslej**, izslien"
+          - "**izslēja**"
+          - izslies
+  - type: "indicative mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - "present perfect, masculine"
+          - "present perfect, feminine"
+          - "past perfect, masculine"
+          - "past perfect, feminine"
+          - "future perfect, masculine"
+          - "future perfect, feminine"
+      - id: first person singular
+        values:
+          - "esmu **izslējis**"
+          - "esmu **izslējusi**"
+          - "biju **izslējis**"
+          - "biju **izslējusi**"
+          - "būšu **izslējis**"
+          - "būšu **izslējusi**"
+      - id: second person singular
+        values:
+          - "esi **izslējis**"
+          - "esi **izslējusi**"
+          - "biji **izslējis**"
+          - "biji **izslējusi**"
+          - "būsi **izslējis**"
+          - "būsi **izslējusi**"
+      - id: third person singular
+        values:
+          - "ir **izslējis**"
+          - "ir **izslējusi**"
+          - "bija **izslējis**"
+          - "bija **izslējusi**"
+          - "būs **izslējis**"
+          - "būs **izslējusi**"
+      - id: first person plural
+        values:
+          - "esam **izslējuši**"
+          - "esam **izslējušas**"
+          - "bijām **izslējuši**"
+          - "bijām **izslējušas**"
+          - "būsim **izslējuši**"
+          - "būsim **izslējušas**"
+      - id: second person plural
+        values:
+          - "esat **izslējuši**"
+          - "esat **izslējušas**"
+          - "bijāt **izslējuši**"
+          - "bijāt **izslējušas**"
+          - "būsiet **izslējuši**, būsit **izslējuši**"
+          - "būsiet **izslējušas**, būsit **izslējušas**"
+      - id: third person plural
+        values:
+          - "ir **izslējuši**"
+          - "ir **izslējušas**"
+          - "bija **izslējuši**"
+          - "bija **izslējušas**"
+          - "būs **izslējuši**"
+          - "būs **izslējušas**"
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - "**izslej**, izslien"
+      - id: first person plural
+        values:
+          - izsliesim
+      - id: second person plural
+        values:
+          - "**izslejiet**, izslieniet"
+      - id: third person, singular and plural
+        values:
+          - "lai **izslej**, lai izslien"
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - present
+          - future
+      - id: first person, singular and plural
+        values:
+          - "**izslejot**, izslienot"
+          - izsliešot
+      - id: second person, singular and plural
+        values:
+          - "**izslejot**, izslienot"
+          - izsliešot
+      - id: third person, singular and plural
+        values:
+          - "**izslejot**, izslienot"
+          - izsliešot
+  - type: "reported mood, perfect tenses"
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: perfect present
+        values:
+          - "esot **izslējis**"
+          - "esot **izslējuši**"
+          - "esot **izslējusi**"
+          - "esot **izslējušas**"
+      - id: perfect future
+        values:
+          - "būšot **izslējis**"
+          - "būšot **izslējuši**"
+          - "būšot **izslējusi**"
+          - "būšot **izslējušas**"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - izslietu
+          - izslietu
+          - izslietu
+          - izslietu
+      - id: past
+        values:
+          - "būtu **izslējis**"
+          - "būtu **izslējuši**"
+          - "būtu **izslējusi**"
+          - "būtu **izslējušas**"
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - "**jāizslej**, jāizslien"
+      - id: past
+        values:
+          - "bija **jāizslej**, bija jāizslien"
+      - id: future
+        values:
+          - "būs **jāizslej**, būs jāizslien"
+      - id: reported
+        values:
+          - "esot **jāizslej**, esot jāizslien"
+      - id: conditional
+        values:
+          - "būtu **jāizslej**, būtu jāizslien"
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - "**izslejošs**, izslienošs"
+          - "**izslejoši**, izslienoši"
+          - "**izslejoša**, izslienoša"
+          - "**izslejošas**, izslienošas"
+      - id: partly declinable
+        values:
+          - izsliedams
+          - izsliedami
+          - izsliedama
+          - izsliedamas
+      - id: indeclinable -ot
+        values:
+          - "**izslejot**, izslienot"
+          - "**izslejot**, izslienot"
+          - "**izslejot**, izslienot"
+          - "**izslejot**, izslienot"
+      - id: indeclinable -am
+        values:
+          - "**izslejam**, izslienam"
+          - "**izslejam**, izslienam"
+          - "**izslejam**, izslienam"
+          - "**izslejam**, izslienam"
+      - id: past active
+        values:
+          - "**izslējis**"
+          - "**izslējuši**"
+          - "**izslējusi**"
+          - "**izslējušas**"
+      - id: present passive
+        values:
+          - "**izslejams**, izslienams"
+          - "**izslejami**, izslienami"
+          - "**izslejama**, izslienama"
+          - "**izslejamas**, izslienamas"
+      - id: past passive
+        values:
+          - izsliets
+          - izslieti
+          - izslieta
+          - izslietas
