@@ -15,6 +15,26 @@ Short guide for people: [inflections-format-for-people.md](inflections-format-fo
 2. **Each entry or meaning names exactly one file** (`inflections:`): `lv-forms/<first letter>/word{part-of-speech}[hint].yaml`, with literal braces: `acs{noun}.yaml`, `kaut{verb}.yaml`, `pa labi{phrase}.yaml`. Senses that inflect alike name the same file; senses that inflect differently have a file each.
 3. Every part of speech gets a file, including indeclinable ones.
 
+## One file per meaning
+
+A `lv-words/` entry names **at most one** forms file. If you want to add a second one, the word most likely has
+different meanings that are inflected differently. Do not put a list into `inflections`: split the word into
+`word[1]`, `word[2]` ([04-split-merge-meanings.md](04-split-merge-meanings.md)) and give each its own file.
+
+`vēlēt` has two meanings, and they conjugate differently:
+
+| entry | meaning | conjugation | `inflections` |
+|---|---|---|---|
+| `lv-words/v/vēlēt[1].yaml` | to wish (someone something) | 3 | `"vēlēt{verb}[vēl].yaml"` |
+| `lv-words/v/vēlēt[2].yaml` | to vote | 2 | `"vēlēt{verb}[vēlē].yaml"` |
+
+**File names.** Forms files of words spelled alike share `word{part-of-speech}`, so add a distinguishing hint in
+square brackets: `word{part-of-speech}[hint].yaml`, and write the same hint in the file as `variant: hint`.
+The hint is a short piece of a form that differs (`[vēl]` and `[vēlē]`, `[aust]` and `[auž]`, `[baļļu]`), or the
+root (`[iet]`, `[riet]`). The number in `word[1]` is **not** used here: it belongs to the meaning, and several
+meanings may share one forms file. When a second variant appears, rename the existing `word{pos}.yaml` to carry
+its hint too, and update every `inflections:` line that named it.
+
 ## 2. File format
 
 Keys in this order: `entry`, `part-of-speech`, then `conjugation` (verbs), `variant`, `tags`, `tables`. `gender` and `declension` belong to each table, not to the file (only a `substantivized adjective` may have a root `declension`).

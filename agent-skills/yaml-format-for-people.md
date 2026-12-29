@@ -26,9 +26,44 @@ examples:
   - lv: "Mēs sagādājām malku ziemai."
     en: "We stocked up on firewood for the winter."
     ru: "Мы заготовили дрова на зиму."
+collocations:
+  - {lv: "malkas šķūnis", en: "woodshed", ru: "дровяной сарай"}
+inflections: "malka{noun}.yaml"
 ```
-Always keep the quotes around text. Order of lines: entry, part_of_speech, extra_info, base_form, gender, declension (verbs: conjugation), next_word_hint, tags, usage, description, en, ru, the other languages, examples, collocations, idioms, see, see_also, inflections.
+Always keep the quotes around text. Write the lines in the order of the table below.
 Real entries also give `lt et uk be de fr pl sv` in `description`, `examples` and `collocations`, and as lists after `ru` (`ltg` as a list only).
+
+## All fields
+In the order they are written. Only `entry` and `part_of_speech` are in every file; most words also have
+`description`, translations, examples, collocations and `inflections`.
+
+| field | what to write | when |
+|---|---|---|
+| `entry` | the word itself, as in the file name | always |
+| `sense` | number of the meaning, the same as `[N]` in the file name | word with several meanings |
+| `gloss` | a few English words telling the meaning apart, e.g. "a (glass) jar" | optional, with `sense` |
+| `part_of_speech` | noun, verb, adjective … (list below) | always |
+| `extra_info` | a remark shown with the part of speech, in `lv`, `en`, `ru`, e.g. "indeclinable noun", "do not confuse with auskari" | when the reader should know it |
+| `base_form` | the dictionary word this entry is a form of | rare, with tag `homonym` |
+| `proper_noun` | `true` | names of people and places, surnames, titles |
+| `gender` | masculine, feminine or common | nouns |
+| `declension` | 1–6 | nouns |
+| `conjugation` | 1, 2, 3, irregular, or two such as `2,3` | verbs |
+| `next_word_hint` | the case question for the next word, e.g. "ko?" | only where it is not obvious |
+| `tags` | labels from a fixed list (below) | when one applies |
+| `usage` | one register or subject, e.g. "botany" | when it applies |
+| `description` | one sentence saying what the word means | every word |
+| `en`, `ru`, `lt`, `et`, `ltg`, `uk`, `be`, `de`, `fr`, `pl`, `sv` | lists of translations | what can be translated |
+| `examples` | whole sentences with the word, each with translations | 1–2 |
+| `collocations` | common word groups, each with translations | where useful |
+| `idioms` | set expressions and proverbs, each with the matching expression | where there are any |
+| `see` | the word to look at instead (this one is only another form or spelling of it) | variants and discouraged forms |
+| `see_also` | related words | where useful |
+| `references` | web addresses that settle a question about the word | rare |
+| `inflections` | at most one file in `lv-forms/<first letter>/` with this word's forms, e.g. "malka{noun}.yaml". Meanings that inflect differently are separate word files, such as `vēlēt[1]` and `vēlēt[2]` ([more](inflections-format-for-people.md#meanings-that-inflect-differently)) | every word |
+
+In `description`, `examples`, `collocations` and `idioms`, each text is given under its language code:
+`lv`, `en`, `ru` always, then `lt et uk be de fr pl sv`.
 
 ## Fields in short
 * `part_of_speech`: noun, verb, adjective, adverb, interjection, numeral, participle, substantivized adjective, nominalized adjective, attributive noun, attributive genitive, other, pronoun, particle, conjunction, preposition, phrase.
@@ -36,7 +71,7 @@ Real entries also give `lt et uk be de fr pl sv` in `description`, `examples` an
 * `base_form` (optional): the dictionary form this entry is an inflected form of, e.g. `base_form: "raudzīt"` for *raugi* "look!" and `base_form: "raugs"` for *raugi* "yeast" (plural). The target must exist as an entry. Use it together with the tag `homonym`.
 * `en`, `ru`, `lt`, `et`, `ltg`, `uk`, `be`, `de`, `fr`, `pl`, `sv`: lists of translations, best first.
 * `extra_info`: a remark in `lv`, `en`, `ru`, e.g. "do not confuse with auskari".
-* `tags`: `sk`, `plural-only`, `singular-only`, `common-gender`, `proscribed` (discouraged form), `vulgar`, `rude`, `indeclinable` (the word does not decline), `TODO` (entry needs further work), `homonym` (the headword is also a form of another word; the senses are different words), `compound` (a Latvian compound word, e.g. `vārdkopa`; not for international, classical Greek/Latin words such as `termodinamika` or `antivīruss`), `ai`, `unsure`.
+* `tags`: `sk`, `plural-only`, `singular-only`, `common-gender`, `proscribed` (discouraged form), `vulgar`, `rude`, `indeclinable` (the word does not decline), `TODO` (entry needs further work), `homonym` (the headword is also a form of another word; the senses are different words), `compound` (saliktenis: a single word made of two or more words, e.g. `zirgābols`, `pirmdiena`; not for international, classical Greek/Latin words such as `termodinamika` or `antivīruss`), `ai`, `unsure`.
 * `usage` (register or subject): one English key from [usage-types.yaml](usage-types.yaml), e.g. `usage: "botany"`. That file holds the translations of every key; entries do not repeat them.
   Common keys: `colloquial`, `slang`, `archaic`, `regional`, `figurative`, `given name`, `surname`, `geography`, `medicine`, `tech`, `botany`, `zoology`, `chemistry`, `math`.
   ```yaml

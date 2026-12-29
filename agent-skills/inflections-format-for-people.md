@@ -13,6 +13,21 @@ Different words spelled alike have one file each, with a hint in brackets and a 
 
 Examples: `lv-forms/a/acs{noun}.yaml`, `lv-forms/k/kaut{verb}.yaml`, `lv-forms/k/kaut{particle}.yaml`.
 
+## Meanings that inflect differently
+
+A word entry names at most one forms file. If one word seems to need two, it has two meanings that are inflected
+differently: make two entries, each with its own file. For example,
+
+`vēlēt` has two meanings, and they conjugate differently:
+
+| entry | meaning | conjugation | `inflections` |
+|---|---|---|---|
+| `lv-words/v/vēlēt[1].yaml` | to wish (someone something) | 3 | `"vēlēt{verb}[vēl].yaml"` |
+| `lv-words/v/vēlēt[2].yaml` | to vote | 2 | `"vēlēt{verb}[vēlē].yaml"` |
+
+The part in square brackets tells the files apart: a short piece of a form that differs, repeated inside the file
+as `variant:`. It is not the meaning's number.
+
 ## What a file contains
 
 | key | meaning | when |
