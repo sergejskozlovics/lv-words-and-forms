@@ -2,20 +2,18 @@
 
 The data of the dictionary [Vārdnīca.eu](https://vardnica.eu).
 
-## ☕ Support this work
-
-I have spent a lot of my personal time and effort building these datasets. Yes, AI helped a lot, but
-a lot of my personal knowledge of Latvian has been invested into this project. If the data are useful
-to you, you are welcome to buy me a coffee. Thank you!
-
-<a href="https://buymeacoffee.com/sergejs"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
-
-Disclaimer: the data may be incorrect! 
+The two main directories are:
 
 - `lv-words/` — one YAML file for each sense of a word. Source: Sergejs' prompts, AI, Sergejs' knowledge, and Sergejs' hard work to define word senses, fix inflections, etc.
   Licence: public domain, [CC0 1.0](lv-words/LICENSE). CC0 does not require
   attribution, but a mention of Sergejs' work is appreciated.
 - `lv-forms/` — inflection tables. Licence: [CC BY-SA 4.0](lv-forms/LICENSE). Sources: [lv-forms/NOTICE.md](lv-forms/NOTICE.md).
+
+> **DISCLAIMER:** Although I have tried my best to fix the entries, the data may be incorrect! Sergejs strongly believes that the data does not violate copyrights.
+>
+> To inform me about any issues, please open one in [GitHub Issues](https://github.com/sergejskozlovics/lv-words-and-forms/issues), or use “Suggest correction” or “Suggest a word or translation” at [vardnica.eu](https://vardnica.eu).
+>
+> Use the data at your own risk! Consult a native speaker of the source or target language, as well as other sources.
 
 ## Languages
 
@@ -52,3 +50,14 @@ The scripts are:
 ./release.js --dry-run   # makes it, sends nothing
 ```
 Node.js 22.13 or newer is required.
+
+## ☕ Support this work
+
+I am a computer scientist with a genuine and deep interest in the Latvian language.
+
+I have spent a lot of my personal time and effort building and maintaining this dictionary and the underlying datasets. Yes, AI helped a lot, but a lot of my personal knowledge of Latvian has also been invested in this project. Besides, I pay for the hosting and the domain, and I use my personal resources to deploy and maintain the datasets and to develop the web page.
+
+If you find this project useful and wish to support it, you are welcome to "buy me a coffee". Thank you!
+
+<a href="https://buymeacoffee.com/sergejs"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
+
