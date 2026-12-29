@@ -12,7 +12,7 @@
  */
 import { execFileSync, spawn, spawnSync } from 'node:child_process';
 import { once } from 'node:events';
-import { existsSync, mkdtempSync, rmSync, statSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -99,17 +99,32 @@ const two = (number) => String(number).padStart(2, '0');
 const version = (d) =>
   `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}_${two(d.getHours())}-${two(d.getMinutes())}-${two(d.getSeconds())}`;
 
+/** What README.md says from "Support this work" up to "Releases", for the page of the release. */
+function about(repo, commit) {
+  const section = readFileSync(join(here, 'README.md'), 'utf8').match(/^## [^\n]*Support this work[\s\S]*?(?=^## )/m)?.[0];
+  if (!section) throw new Error('README.md has no "Support this work" section followed by another');
+  // a relative link would lead nowhere from the page of a release
+  return section.trim().replace(/\]\((?!https?:|#)/g, `](https://github.com/${repo}/blob/${commit}/`);
+}
+
+const notes = (repo, commit) =>
+  `${NAME} made from lv-words and lv-forms of commit ${commit.slice(0, 9)}.\n\n` +
+  `${about(repo, commit)}\n\n` +
+  'Many inflected forms are from Tēzaurs.lv (CC BY-SA 4.0); see lv-forms/NOTICE.md. ' +
+  'Who shares this file must credit the source and use the same licence.';
+
 async function main() {
   const repo = repository();
   const commit = dryRun ? git('rev-parse', 'HEAD') : checkCommitted();
   const key = dryRun ? '' : token();
   const tag = version(new Date());
+  const body = notes(repo, commit); // before the long build, so that a fault in README.md shows at once
   const folder = mkdtempSync(join(tmpdir(), 'dictionary-'));
   try {
     const file = join(folder, NAME);
     build(file);
     const size = `${Math.round(statSync(file).size / 1e6)} MB`;
-    if (dryRun) return console.log(`\ndry run: ${NAME} (${size}) would be released as ${tag} on ${repo}`);
+    if (dryRun) return console.log(`\n${body}\n\ndry run: ${NAME} (${size}) would be released as ${tag} on ${repo}`);
 
     // a draft until the file is there, so that "latest" never points at a release without it
     const release = await github(key, 'POST', `/repos/${repo}/releases`, {
@@ -117,10 +132,7 @@ async function main() {
       target_commitish: commit,
       name: tag,
       draft: true,
-      body:
-        `${NAME} made from lv-words and lv-forms of commit ${commit.slice(0, 9)}.\n\n` +
-        'Many inflected forms are from Tēzaurs.lv (CC BY-SA 4.0); see lv-forms/NOTICE.md. ' +
-        'Who shares this file must credit the source and use the same licence.',
+      body,
     });
     try {
       console.log(`uploading ${NAME} (${size}) ...`);
