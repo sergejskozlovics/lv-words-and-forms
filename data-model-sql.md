@@ -144,6 +144,13 @@ classDiagram
   `{ "form", "of", "table", "row", "column" }`, says that the headword `form` is in that cell of the
   forms table of the headword `of`, with the ids used in `lv-forms`; `row` is left out where all rows
   of a table are alike (the reported mood).
+- **Languages** are not listed anywhere. The import script takes `lv` and the names under which
+  translations and texts are written in the files (`en:`, and the keys of `description`, `extra_info`,
+  `examples`, `collocations`, `idioms`). A reader takes `lv` and the distinct `language` values of
+  `TranslationText` and `Mention`.
+- **Text keys** (`exact_word`, `search_word`, `search_text`) are part of the model: a reader makes
+  the same keys from what is typed (`tools/db/normalize.js`, `fold.js`). Changing how they are made
+  is a change of the model, so `MODEL_VERSION` is incremented.
 - **Vulgar words** are those with a tag whose `value` is `vulgar` or `rude`. The import script copies this
   into `WordEntry.is_vulgar` and into `Mention.is_vulgar` of the word's texts.
   `TranslationText.all_senses_vulgar` is 1 only if every word with this text in this language is vulgar.
@@ -205,14 +212,6 @@ INSERT INTO MentionFullSearch(rowid, search_text, tags)
 - **Words that mention a text** (whole words): `MentionFullSearch MATCH 'search_text : "maja" AND tags : ("llv")'`.
 - **Words that contain a text** (`searchWords`, when nothing else matches):
   `search_word LIKE '%…%'` reads the whole table. It happens only after Enter.
-
-## In PocketBase
-
-The import changes what PocketBase cannot have; see `tools/db/pocketbase.js`. Index I4 covers all
-rows there, and the import makes `MentionFullSearch` with `tools/db/mention_search.sql`. That table
-has the same `search_text`, `tags` and `prefix`, but stores its text, and has a column `mention_id`
-in place of the shared rowid; triggers keep it current. Hint queries go to `POST /api/sql`, many in
-one request.
 
 ## The SQLite file
 

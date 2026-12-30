@@ -17,6 +17,7 @@ form generator) and `potential-words/` stay there, and the tools were written fo
 | [04-split-merge-meanings.md](04-split-merge-meanings.md) | split `word` into `word[1]`, `word[2]`…, or merge back |
 | [05-bulk-and-grammar.md](05-bulk-and-grammar.md) | process word lists in bulk; conjugation and declension rules |
 | [06-inflections.md](06-inflections.md) | generate and check the inflection tables in `lv-forms/` |
+| [07-database-model.md](07-database-model.md) | change the database structure, and what then changes in `vardnica.eu` |
 
 Format specifications: [yaml-format-for-agents.md](yaml-format-for-agents.md) (exact),
 [yaml-format-for-people.md](../yaml-format-for-people.md) (short);
@@ -47,7 +48,8 @@ Tags: `common-gender compound plural-only singular-only ai unsure sk proscribed 
 7. Proscribed words (`proscribed`) must have `see` pointing to the recommended word; create that word if it is missing.
 8. `see` / `see_also` must point to existing entries; remove references to excluded or non-existent words.
 9. Do not write both `@word` and `!word` for the same word in one bulk batch.
-10. The file system is case-insensitive on macOS; `Name` and `name` cannot coexist except as `Name[proper]`.
+10. The database structure is defined in this repository; a change of it also needs changes in `vardnica.eu`, see [07-database-model.md](07-database-model.md).
+11. The file system is case-insensitive on macOS; `Name` and `name` cannot coexist except as `Name[proper]`.
 
 ## Tools
 

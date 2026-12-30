@@ -1,6 +1,6 @@
 /**
  * Turns the YAML files of lv-words and lv-forms into the rows of the data model in
- * ../../data-model-sql.md. Both databases are filled from here.
+ * ../../data-model-sql.md.
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -8,9 +8,38 @@ import { parse } from 'yaml';
 import { formValues, withoutAuxiliary } from './form_values.js';
 import { exactKey, isVulgar, searchKey, spaced } from './normalize.js';
 import { fold } from './fold.js';
-import { CENTRAL, LANGUAGES } from './languages.js';
 
 const PHRASES = ['examples', 'collocations', 'idioms'];
+
+/** The centre of the dictionary; lv-words and lv-forms are named after it. */
+const CENTRAL = 'lv';
+
+/** A translation attribute, "en", "ltg": a language code with a list of words. */
+const isTranslation = (key, value) => /^[a-z]{2,3}$/.test(key) && key !== 'see' && Array.isArray(value);
+
+/**
+ * The languages of the words: lv, the names of the translation attributes, and the names under which
+ * texts of different languages are written in `description`, `extra_info`, `examples`,
+ * `collocations` and `idioms`. Their order is that of the attributes in the files.
+ */
+function languagesOf(sources) {
+  const found = new Set([CENTRAL]);
+  for (const { data } of sources) {
+    for (const [key, value] of Object.entries(data)) if (isTranslation(key, value)) found.add(key);
+    const maps = [data.description, data.extra_info, ...PHRASES.flatMap((kind) => list(data[kind]))];
+    for (const map of maps) for (const code of Object.keys(map ?? {})) found.add(code);
+  }
+  const order = [CENTRAL];
+  for (const { data } of sources) {
+    let next = 1;
+    for (const key of Object.keys(data)) {
+      if (key === CENTRAL || !found.has(key)) continue;
+      if (!order.includes(key)) order.splice(next, 0, key);
+      next = order.indexOf(key) + 1;
+    }
+  }
+  return [...new Set([...order, ...found])]; // also those that only texts have
+}
 
 /**
  * The version of the data model, kept in the one row of ModelVersion. Increment it whenever the data
@@ -210,12 +239,14 @@ export function readData(wordsDir, formsDir) {
   });
   findSimilar(sources, words, formFiles);
 
+  const languages = languagesOf(sources);
+
   const namesOf = (data, language) => (language === CENTRAL ? [data.entry] : list(data[language])).map(String);
 
   /** "language|text" -> whether every word with this text is vulgar. */
   const allVulgar = new Map();
   for (const { data, vulgar } of sources) {
-    for (const language of LANGUAGES) {
+    for (const language of languages) {
       for (const text of namesOf(data, language)) {
         const key = `${language}|${text}`;
         allVulgar.set(key, vulgar && (allVulgar.get(key) ?? true));
@@ -225,7 +256,7 @@ export function readData(wordsDir, formsDir) {
 
   function* translations() {
     for (const { id, data } of sources) {
-      for (const language of LANGUAGES) {
+      for (const language of languages) {
         for (const [position, text] of namesOf(data, language).entries()) {
           yield {
             word_id: id,
@@ -267,7 +298,7 @@ export function readData(wordsDir, formsDir) {
       }
       for (const kind of PHRASES) {
         for (const [position, phrase] of list(data[kind]).entries()) {
-          for (const language of LANGUAGES) {
+          for (const language of languages) {
             if (phrase[language]) yield row(language, kind, position, phrase[language]);
           }
         }
