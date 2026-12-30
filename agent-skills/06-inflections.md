@@ -138,6 +138,11 @@ Do not guess. Report to the owner when forms cannot be made for a word, when `de
 
 Forms may be checked against published sources, within their licences.
 
+**Tēzaurs:** check **only inflections**, and only against its public archive,
+<https://repository.clarin.lv/repository/xmlui/handle/20.500.12574/162> (CC BY-SA 4.0; word forms are in the
+`…_wordforms_tei.xml.zip` file of the current edition). Do not use the tezaurs.lv pages or API. Download the
+archive outside this repository and do not commit it.
+
 Traps found so far:
 * `-ējs` adjectives have no `-aj-` in definite forms: `mūsējam`, `mūsējā` (not `mūsējajam`, `mūsējajā`).
 * 5th declension genitive plural: `bende → benžu`.
