@@ -26,7 +26,7 @@ When to merge: the `[N]` files are really one meaning, or only one meaning remai
 2. Read the existing yaml; assign each translation, example, collocation and idiom to the meaning it belongs to. Do not lose information; if a part fits neither, keep it with the closest meaning or drop it only if wrong.
 3. Write the new files in canonical order (`python3 agent-skills/dict_tools.py format FILE` normalises). Tag `sk` when done at the owner's request.
 4. Cross-link the meanings: each file's `see_also` lists the sibling(s) (`"burka[2]"`) – also keep outward links (`see_also` to other words).
-5. **Retarget inbound references**: every `see`/`see_also` that said `WORD` must now say `WORD[N]` for the right meaning (`find_refs.py` output). Ambiguous plain targets are a checker ERROR.
+5. **Retarget inbound references**: every `see`/`see_also`/`confused_with` that said `WORD` must now say `WORD[N]` for the right meaning (`find_refs.py` output). Ambiguous plain targets are a checker ERROR.
 6. Delete the plain file; set `inflections` in each sense and split the forms file if needed.
 7. `python3 agent-skills/check_dictionary.py`.
 

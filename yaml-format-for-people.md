@@ -43,7 +43,7 @@ In the order they are written. Only `entry` and `part_of_speech` are in every fi
 | `sense` | number of the meaning, the same as `[N]` in the file name | word with several meanings |
 | `gloss` | a few English words telling the meaning apart, e.g. "a (glass) jar" | optional, with `sense` |
 | `part_of_speech` | noun, verb, adjective … (list below) | always |
-| `extra_info` | a remark shown with the part of speech, in `lv`, `en`, `ru`, e.g. "indeclinable noun", "do not confuse with auskari" | when the reader should know it |
+| `extra_info` | a remark shown with the part of speech, in `lv`, `en`, `ru`, e.g. "indeclinable noun", "plural of aizkars" | when the reader should know it |
 | `base_form` | the dictionary word this entry is a form of | rare, with tag `homonym` |
 | `proper_noun` | `true` | names of people and places, surnames, titles |
 | `gender` | masculine, feminine or common | nouns |
@@ -59,6 +59,7 @@ In the order they are written. Only `entry` and `part_of_speech` are in every fi
 | `idioms` | set expressions and proverbs, each with the matching expression | where there are any |
 | `see` | the word to look at instead (this one is only another form or spelling of it) | variants and discouraged forms |
 | `see_also` | related words | where useful |
+| `confused_with` | entries often mistaken for this one, written as in `see`, e.g. `aizkars` in `auskars` | where useful |
 | `references` | web addresses that settle a question about the word | rare |
 | `inflections` | at most one file in `lv-forms/<first letter>/` with this word's forms, e.g. "malka{noun}.yaml". Meanings that inflect differently are separate word files, such as `vēlēt[1]` and `vēlēt[2]` ([more](agent-skills/inflections-format-for-people.md#meanings-that-inflect-differently)) | every word |
 
@@ -70,7 +71,7 @@ In `description`, `examples`, `collocations` and `idioms`, each text is given un
 * Nouns: `gender` = masculine / feminine / common (common = kopdzimtes, e.g. *barista*; then add tag `common-gender`) and `declension` 1–6 (1 -s/-š, 2 -is, 3 -us, 4 -a, 5 -e, 6 fem. -s). Verbs: `conjugation` 1, 2, 3 or irregular (1 = one-syllable root such as *nest*; 2 = *runāt*, *dzīvot*, *meklēt*; 3 = *lasīt*, *sēdēt*, *zināt*, all *-ināt*; *būt, iet, dot* = irregular). Adjectives: neither.
 * `base_form` (optional): the dictionary form this entry is an inflected form of, e.g. `base_form: "raudzīt"` for *raugi* "look!" and `base_form: "raugs"` for *raugi* "yeast" (plural). The target must exist as an entry. Use it together with the tag `homonym`.
 * `en`, `ru`, `lt`, `et`, `ltg`, `uk`, `be`, `de`, `fr`, `pl`, `sv`: lists of translations, best first.
-* `extra_info`: a remark in `lv`, `en`, `ru`, e.g. "do not confuse with auskari".
+* `extra_info`: a remark in `lv`, `en`, `ru`, e.g. "plural of aizkars".
 * `tags`: `sk`, `plural-only`, `singular-only`, `common-gender`, `proscribed` (discouraged form), `vulgar`, `rude`, `indeclinable` (the word does not decline), `TODO` (entry needs further work), `homonym` (the headword is also a form of another word; the senses are different words), `compound` (saliktenis: a single word made of two or more words, e.g. `zirgābols`, `pirmdiena`; not for international, classical Greek/Latin words such as `termodinamika` or `antivīruss`), `ai`, `unsure`.
 * `usage` (register or subject): one English key from [usage-types.yaml](agent-skills/usage-types.yaml), e.g. `usage: "botany"`. That file holds the translations of every key; entries do not repeat them.
   Common keys: `colloquial`, `slang`, `archaic`, `regional`, `figurative`, `given name`, `surname`, `geography`, `medicine`, `tech`, `botany`, `zoology`, `chemistry`, `math`.

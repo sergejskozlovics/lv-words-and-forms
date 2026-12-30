@@ -9,7 +9,7 @@ Run `check_dictionary.py` afterwards.
 import os, sys, glob, re, unicodedata, yaml
 ORDER = ['entry','sense','gloss','part_of_speech','extra_info','base_form','proper_noun','gender',
          'declension','conjugation','next_word_hint','tags','usage','description','en','ru','lt','et','ltg','uk','be','de','fr','pl','sv','examples',
-         'collocations','idioms','see','see_also','references','inflections']
+         'collocations','idioms','see','see_also','confused_with','references','inflections']
 BLOCK = ['lv', 'en', 'ru', 'lt', 'et', 'ltg', 'uk', 'be', 'de', 'fr', 'pl', 'sv']   # languages inside description, examples ...
 A = 'aābcčdeēfgģhiījkķlļmnņoprsštuūvzž'
 key = lambda w: [A.index(c) if c in A else 99 for c in w.lower()]
@@ -35,7 +35,7 @@ def dump(x):
     for k in ORDER[1:]:
         if k not in x: continue
         v = x[k]
-        if k in ('en', 'ru', 'lt', 'et', 'ltg', 'uk', 'be', 'de', 'fr', 'pl', 'sv', 'see', 'see_also', 'references', 'tags'):
+        if k in ('en', 'ru', 'lt', 'et', 'ltg', 'uk', 'be', 'de', 'fr', 'pl', 'sv', 'see', 'see_also', 'confused_with', 'references', 'tags'):
             if v: out.append(f"{k}:\n" + ''.join(f"  - {q(i)}\n" for i in v))
         elif k in ('collocations', 'idioms'):
             out.append(f"{k}:\n" + ''.join('  - {' + ', '.join(f'{l}: {q(s)}' for l, s in pairs(i)) + '}\n' for i in v))
@@ -63,7 +63,7 @@ def cmd_clean_refs():
     n = 0
     for st, p, d in found:
         ch = False
-        for k in ('see', 'see_also'):
+        for k in ('see', 'see_also', 'confused_with'):
             if d.get(k):
                 nv = [x for x in d[k] if target(x) in existing]
                 if nv != d[k]:

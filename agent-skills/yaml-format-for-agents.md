@@ -24,7 +24,7 @@ Short guide for human contributors: [yaml-format-for-people.md](../yaml-format-f
 * There is **no index file**. A rejected or removed word is moved out of this repository (to `../lv-pub-dict/_TODO-words/`).
 
 ## 2. Top-level keys (this order)
-`entry, sense, gloss, part_of_speech, extra_info, base_form, proper_noun, gender, declension, conjugation, next_word_hint, tags, usage, description, en, ru, lt, et, ltg, uk, be, de, fr, pl, sv, examples, collocations, idioms, see, see_also, references, inflections`
+`entry, sense, gloss, part_of_speech, extra_info, base_form, proper_noun, gender, declension, conjugation, next_word_hint, tags, usage, description, en, ru, lt, et, ltg, uk, be, de, fr, pl, sv, examples, collocations, idioms, see, see_also, confused_with, references, inflections`
 
 | key | type | rules |
 |---|---|---|
@@ -32,7 +32,7 @@ Short guide for human contributors: [yaml-format-for-people.md](../yaml-format-f
 | `sense` | integer | only in `[N]` files; equals N. |
 | `gloss` | string | optional, only with `sense`: a short English gloss distinguishing the meanings (`"a (glass) jar"`). |
 | `part_of_speech` | enum | `noun verb adjective adverb interjection numeral participle pronoun particle conjunction preposition phrase`, plus the two-word values `substantivized adjective` `nominalized adjective` `attributive noun` `attributive genitive` and `other` (words that fit no class, e.g. `info`, `plus`, `mīnus`; no gender or declension) |
-| `extra_info` | `{lv,en,ru}` | free remark shown with the part of speech (not needed for `substantivized adjective`): indeclinable, participle form, plural-only, irregular, "2nd conjugation only", "do not confuse with …". |
+| `extra_info` | `{lv,en,ru}` | free remark shown with the part of speech (not needed for `substantivized adjective`): indeclinable, participle form, plural-only, irregular, "2nd conjugation only". Words often mistaken for this one go to `confused_with`, not here. |
 | `base_form` | string | optional: the dictionary form this entry is an inflected form of (e.g. `raugi[1]` → `raudzīt`, `raugi[2]` → `raugs`); must be an existing entry. Used mainly with tag `homonym`. |
 | `proper_noun` | `true` | names of people, places, surnames, titles of works; the file name and `entry` keep the capital letter. Omit otherwise. |
 | `gender` | enum | `masculine`, `feminine`, `common` (kopdzimtes; always together with tag `common-gender`). Nouns only; omit for adjectives, verbs, indeclinables. |
@@ -48,6 +48,7 @@ Short guide for human contributors: [yaml-format-for-people.md](../yaml-format-f
 | `collocations` | list of text blocks | typical word groups in which the headword occurs. |
 | `idioms` | list of text blocks | fixed expressions and proverbs; give the equivalent idiom, not a word-for-word translation, where there is one. |
 | `see` | list of stems | **the same word**: spelling variant, discouraged/proscribed form, inflected or plural/feminine form pointing at the main entry. |
+| `confused_with` | list of stems | entries that are **often mistaken** for this one (similar spelling or sound), written as in `see`: `confused_with: ["aizkars"]`, `["pluss[1]"]`. Targets must exist. Do not write "do not confuse with …" in `extra_info`. |
 | `references` | list of URLs | sources that settle a question about the entry. A verb with a reference for its conjugation keeps it, whatever other dictionaries say. |
 | `inflections` | string | **at most one** file name in `lv-forms/<first letter>/`, without the path, such as `"vēlēt{verb}[vēlē].yaml"`; never a list. Every word should have one. Wanting a second file means the word has meanings that inflect differently: split it into senses (see [06-inflections.md](06-inflections.md#one-file-per-meaning)). Several senses may name the same file. |
 | `see_also` | list of stems | **related words**: synonyms, antonyms, word family, other meanings of the same word, back references. |

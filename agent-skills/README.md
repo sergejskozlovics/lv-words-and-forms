@@ -26,14 +26,14 @@ inflection files: [inflections-format-for-people.md](inflections-format-for-peop
 
 Key order: `entry, sense, gloss, part_of_speech, extra_info, base_form, proper_noun, gender,
 declension, conjugation, next_word_hint, tags, usage, description, en, ru, lt, et, ltg, uk, be, de, fr, pl, sv, examples,
-collocations, idioms, see, see_also, references, inflections`.
+collocations, idioms, see, see_also, confused_with, references, inflections`.
 
 Tags: `common-gender compound plural-only singular-only ai unsure sk proscribed vulgar rude homonym TODO indeclinable`.
 `extra_info` (was `part_of_speech_ex`) is always an `{lv, en, ru}` mapping, never a plain string and never empty.
 
 ## Standing rules
 
-1. After a change to the data, a new database is published with `./release.js` (commit and push first).
+1. After a change to the data, a new database is published with `tools/release.js` (commit and push first).
 2. Every entry has `description`, and translations in `en`, `ru` and, where you are sure, the other languages
    (pointer entries that only have `see` may omit them). Every entry names exactly one forms file in `inflections`;
    a word that conjugates or declines in two ways is split into senses.

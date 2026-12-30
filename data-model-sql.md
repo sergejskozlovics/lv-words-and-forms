@@ -15,6 +15,12 @@ How the keys are indexed:
 classDiagram
     direction LR
 
+    class ModelVersion {
+        <<singleton>>
+        id : INTEGER PK, rowid, always 1
+        value : INTEGER
+    }
+
     class WordEntry {
         id : TEXT PK, index automatic
         part_of_speech : TEXT
@@ -29,6 +35,7 @@ classDiagram
         see_also : TEXT ?, JSON array of EntryReference.id
         position : INTEGER
         is_vulgar : INTEGER, 0 or 1
+        similar : TEXT ?, JSON array of objects, see Rules
     }
 
     class TranslationText {
@@ -101,6 +108,9 @@ classDiagram
 
 ## Rules
 
+- **`ModelVersion` has exactly one row**, whose `value` is the version of this data model. Whenever the
+  model changes, increment `MODEL_VERSION` in `tools/db/rows.js`. The names of the released files end
+  with it: `dictionary_m3.sqlite`.
 - **Arrows** point from the table that holds a key to the table that the key refers to.
 - **Languages are codes** of 2–3 letters in the `language` columns, such as `lv`, `en`, `ltg`.
 - **Latvian is a language like the others.** The headword is the `TranslationText` row with
@@ -118,7 +128,7 @@ classDiagram
 - **A form leads to words** through `Mention.inflection_id` → `WordEntry.inflection_id`, so
   forms are not repeated for each sense that shares a table.
 - **The import script computes what SQLite cannot**, with the functions in
-  `server/dictionary/normalize.js`: the keys without diacritics, and `WordEntry.position` (Latvian
+  `tools/db/normalize.js`: the keys without diacritics, and `WordEntry.position` (Latvian
   alphabetical order).
 - **Tags are referenced directly:** `WordEntry.tag_ids` holds the integer ids, such as `[1,7]`, and
   `Tag.value` the text, such as `rude`.
@@ -127,6 +137,13 @@ classDiagram
 - **`see` and `see_also`** are two lists of `EntryReference` ids in `WordEntry`, in the order they are
   shown. `EntryReference.target_id` is the word referred to. SQLite cannot check the ids in the lists,
   so the import script has to.
+- **`similar`** lists the words shown as "Did you mean?": those of `confused_with` and those spelled
+  differently where a form of one is the headword of the other (*malka* is a form of *malks*), both
+  ways. Other meanings of the same headword are left out. The import script computes it. Each item
+  is `{ "id": WordEntry.id, "confused": true ?, "forms": [ … ] ? }`; an item of `forms`,
+  `{ "form", "of", "table", "row", "column" }`, says that the headword `form` is in that cell of the
+  forms table of the headword `of`, with the ids used in `lv-forms`; `row` is left out where all rows
+  of a table are alike (the reported mood).
 - **Vulgar words** are those with a tag whose `value` is `vulgar` or `rude`. The import script copies this
   into `WordEntry.is_vulgar` and into `Mention.is_vulgar` of the word's texts.
   `TranslationText.all_senses_vulgar` is 1 only if every word with this text in this language is vulgar.
@@ -191,15 +208,15 @@ INSERT INTO MentionFullSearch(rowid, search_text, tags)
 
 ## In PocketBase
 
-The import changes what PocketBase cannot have; see `scripts/db/pocketbase.js`. Index I4 covers all
-rows there, and the import makes `MentionFullSearch` with `pocketbase/mention_search.sql`. That table
+The import changes what PocketBase cannot have; see `tools/db/pocketbase.js`. Index I4 covers all
+rows there, and the import makes `MentionFullSearch` with `tools/db/mention_search.sql`. That table
 has the same `search_text`, `tags` and `prefix`, but stores its text, and has a column `mention_id`
 in place of the shared rowid; triggers keep it current. Hint queries go to `POST /api/sql`, many in
 one request.
 
 ## The SQLite file
 
-`scripts/import-db.js ... --sqlite <file>` makes it; `release.js` of the data repository publishes it
+`tools/db/import-db.js ... --sqlite <file>` makes it; `release.js` of the data repository publishes it
 as a GitHub release, and the server downloads it from the URL in `dictionary.file`. A file made
 before the `tags` column was added is still read, with slower hints.
 

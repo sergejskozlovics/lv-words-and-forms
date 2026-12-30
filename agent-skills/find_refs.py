@@ -18,7 +18,7 @@ for folder in ('lv-words', 'excluded-words'):
 print('--- inbound see / see_also:')
 for p in sorted(glob.glob(os.path.join(root, 'lv-words', '*', '*.yaml'))):
     d = yaml.safe_load(open(p, encoding='utf-8')) or {}
-    for k in ('see', 'see_also'):
+    for k in ('see', 'see_also', 'confused_with'):
         for x in d.get(k) or []:
             t = N(re.sub(r'\s*\([^)]*\)', '', str(x))).strip()
             if t == word or re.sub(r'\[[^\]]*\]$', '', t) == base and ('[' not in word):

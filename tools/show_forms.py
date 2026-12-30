@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+
 """Show an lv-forms/ yaml file as HTML tables in the default browser.
 
 usage: python3 tools/show_forms.py FILE.yaml [--lang lv]

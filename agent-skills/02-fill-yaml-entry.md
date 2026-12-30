@@ -30,7 +30,7 @@ Read [README.md](README.md) for the schema and key order. Verify the word first 
 * **idioms** – fixed expressions or proverbs with the equivalent idiom (not a literal translation) in en and ru when one exists.
 * **see** – variant or replacement pointers: proscribed forms (`apetelīgs` → `apetītelīgs`), spelling variants, plural/feminine forms pointing to the base (`abas` → `abi`). Pure pointer entries may have no `en`/`ru` but still need `part_of_speech`.
 * **see_also** – related words; for multi-meaning targets use `word[N]`; add back references.
-* **extra_info** – use for warnings (`"do not confuse with 'hiroskops'"`), indeclinability, participle status, plural-only/feminine-form remarks, irregular declension, or "2nd conjugation only".
+* **extra_info** – use for indeclinability, participle status, plural-only/feminine-form remarks, irregular declension, or "2nd conjugation only". For words often mistaken for this one, use `confused_with` (entry IDs, as in `see`).
 
 ## Templates
 Noun

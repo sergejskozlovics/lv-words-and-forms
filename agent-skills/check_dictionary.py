@@ -17,7 +17,7 @@ N = lambda s: unicodedata.normalize('NFC', str(s))
 
 ORDER = ['entry','sense','gloss','part_of_speech','extra_info','base_form','proper_noun','gender',
          'declension','conjugation','next_word_hint','tags','usage','description','en','ru','lt','et','ltg','uk','be','de','fr','pl','sv','examples',
-         'collocations','idioms','see','see_also','references','inflections']
+         'collocations','idioms','see','see_also','confused_with','references','inflections']
 POS = {'noun','verb','adjective','adverb','interjection','numeral','participle','substantivized adjective','nominalized adjective','attributive noun','attributive genitive','other','pronoun','particle',
        'conjunction','preposition','phrase'}
 TAGS = {'common-gender','plural-only','singular-only','ai','unsure','sk','proscribed','vulgar','rude','compound','homonym','TODO','indeclinable'}
@@ -142,7 +142,7 @@ for k, v in low.items():
 # ---------- see / see_also
 inbound = collections.defaultdict(set)
 for stem, d in data.items():
-    for k in ('see', 'see_also'):
+    for k in ('see', 'see_also', 'confused_with'):
         v = d.get(k)
         if v is None: continue
         if not isinstance(v, list): say('ERROR', stem, f'{k} must be a list'); continue
