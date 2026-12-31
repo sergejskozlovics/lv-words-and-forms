@@ -26,6 +26,7 @@ import { join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+import { dataRevision } from './db/rows.js';
 import { writeDiff } from './db-diff.js';
 
 const tools = fileURLToPath(new URL('.', import.meta.url));
@@ -104,16 +105,11 @@ async function upload(key, url, file) {
   if (status !== 0) throw new Error(`the upload failed: ${answer.slice(0, 300)}`);
 }
 
-function build(file) {
+function build(file, revision) {
   const script = join(tools, 'db', 'import-db.js');
-  const args = [script, join(root, 'lv-words'), join(root, 'lv-forms'), '--sqlite', file, '--yes'];
+  const args = [script, join(root, 'lv-words'), join(root, 'lv-forms'), '--sqlite', file, '--revision', revision, '--yes'];
   if (spawnSync(process.execPath, args, { stdio: 'inherit' }).status !== 0) throw new Error('the database was not made');
 }
-
-const two = (number) => String(number).padStart(2, '0');
-/** "2026-12-29_04-15", local time. */
-const version = (d) =>
-  `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}_${two(d.getHours())}-${two(d.getMinutes())}`;
 
 /** The name of the released database; "m" is the version of the data model. */
 const databaseName = (model) => `dictionary_m${model}.sqlite`;
@@ -121,7 +117,7 @@ const databaseName = (model) => `dictionary_m${model}.sqlite`;
 function modelVersion(file) {
   const db = new DatabaseSync(file, { readOnly: true });
   try {
-    return db.prepare('SELECT value FROM ModelVersion').get().value;
+    return db.prepare('SELECT model_version FROM ModelVersion').get().model_version;
   } finally {
     db.close();
   }
@@ -174,7 +170,7 @@ async function main() {
   const repo = repository();
   const commit = dryRun ? git('rev-parse', 'HEAD') : checkCommitted();
   const key = dryRun ? '' : token();
-  const tag = version(new Date());
+  const tag = dataRevision(); // the name of the release and the revision of the data
   const previous = previousRelease();
   if (previous?.version === tag) throw new Error(`there already is a release ${tag}; wait a minute`);
   if (what === 'diff' && !previous) throw new Error(`there is no previous database in ${kept}, so there is no diff to release`);
@@ -182,7 +178,7 @@ async function main() {
   const folder = mkdtempSync(join(tmpdir(), 'dictionary-'));
   try {
     const file = join(folder, 'dictionary.sqlite');
-    build(file);
+    build(file, tag);
     const model = modelVersion(file);
     const NAME = databaseName(model);
     // a diff changes rows only, so there is none between two versions of the data model

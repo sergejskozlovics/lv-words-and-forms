@@ -18,7 +18,8 @@ classDiagram
     class ModelVersion {
         <<singleton>>
         id : INTEGER PK, rowid, always 1
-        value : INTEGER
+        model_version : INTEGER
+        data_revision : TEXT
     }
 
     class WordEntry {
@@ -108,9 +109,11 @@ classDiagram
 
 ## Rules
 
-- **`ModelVersion` has exactly one row**, whose `value` is the version of this data model. Whenever the
-  model changes, increment `MODEL_VERSION` in `tools/db/rows.js`. The names of the released files end
-  with it: `dictionary_m3.sqlite`.
+- **`ModelVersion` has exactly one row**. `model_version` is the version of this data model: whenever
+  the model changes, increment `MODEL_VERSION` in `tools/db/rows.js`. The names of the released files
+  end with it: `dictionary_m4.sqlite`.
+- **`ModelVersion.data_revision`** says which data the file has, as `2026-12-29_04-15`: the name of the
+  release, or the time of a local import. A diff changes it from its `<from>` to its `<to>`.
 - **Arrows** point from the table that holds a key to the table that the key refers to.
 - **Languages are codes** of 2–3 letters in the `language` columns, such as `lv`, `en`, `ltg`.
 - **Latvian is a language like the others.** The headword is the `TranslationText` row with

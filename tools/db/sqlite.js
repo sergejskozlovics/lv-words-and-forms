@@ -7,7 +7,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { formMention, MODEL_VERSION } from './rows.js';
 
 const SCHEMA = `
-CREATE TABLE ModelVersion (id INTEGER PRIMARY KEY CHECK (id = 1), value INTEGER NOT NULL);
+CREATE TABLE ModelVersion (id INTEGER PRIMARY KEY CHECK (id = 1), model_version INTEGER NOT NULL, data_revision TEXT NOT NULL);
 CREATE TABLE InflectionData (id TEXT NOT NULL PRIMARY KEY, json TEXT NOT NULL);
 CREATE TABLE Tag (id INTEGER PRIMARY KEY, value TEXT NOT NULL UNIQUE);
 CREATE TABLE WordEntry (
@@ -70,7 +70,7 @@ export function existingTables(file) {
 
 const cell = (value) => (Array.isArray(value) ? JSON.stringify(value) : (value ?? null));
 
-export function writeSqlite(file, data, log = () => {}) {
+export function writeSqlite(file, data, revision, log = () => {}) {
   checkTarget(file);
   const building = `${file}.importing`;
   rmSync(building, { force: true });
@@ -93,7 +93,7 @@ export function writeSqlite(file, data, log = () => {}) {
       counts[table] = (counts[table] ?? 0) + 1;
     };
 
-    insert('ModelVersion', { id: 1, value: MODEL_VERSION });
+    insert('ModelVersion', { id: 1, model_version: MODEL_VERSION, data_revision: revision });
     log('words ...');
     for (const tag of data.tags) insert('Tag', tag);
     for (const word of data.words) insert('WordEntry', word);

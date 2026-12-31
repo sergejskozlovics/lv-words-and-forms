@@ -36,15 +36,15 @@ To write or correct an entry by hand, see the short guide: [yaml-format-for-peop
 The release is a database file in the SQLite format. The version is the date and time (to the minute). `m3` at the end of a file name is
 the version of the data model ([data-model-sql.md](data-model-sql.md)).
 
-A release may also (or only) have `dictionary_<previous>_to_<new>_m3.sql`, the changes since the revision before it. To update the
-previous `dictionary_m3.sqlite`:
+A release may also (or only) have `dictionary_<previous>_to_<new>_m4.sql`, the changes since the revision before it. To update the
+previous `dictionary_m4.sqlite`:
 
 ```sh
-sqlite3 -bail dictionary_m3.sqlite < dictionary_<previous>_to_<new>_m3.sql
+sqlite3 -bail dictionary_m4.sqlite < dictionary_<previous>_to_<new>_m4.sql
 ```
 
 The latest/newest file is always at
-`https://github.com/sergejskozlovics/lv-words-and-forms/releases/latest/download/dictionary_m3.sqlite`.
+`https://github.com/sergejskozlovics/lv-words-and-forms/releases/latest/download/dictionary_m4.sqlite`.
 
 ## Releasing the database
 
@@ -55,7 +55,7 @@ However, you may use pull requests to offer changes to data (or, you may use the
 The scripts are:
 
 ```sh
-tools/release.js             # makes dictionary_m3.sqlite and publishes it as a GitHub release
+tools/release.js             # makes dictionary_m4.sqlite and publishes it as a GitHub release
 tools/release.js --dry-run   # makes it, sends nothing
 tools/release.js --release=db     # publishes only the database
 tools/release.js --release=diff   # publishes only the diff (the "latest" link stays at the last database)

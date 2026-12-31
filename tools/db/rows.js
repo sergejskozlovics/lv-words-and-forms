@@ -46,7 +46,12 @@ function languagesOf(sources) {
  * model changes (tables, columns, indexes or what a column means); release.js of the data repository
  * puts it into the names of the released files.
  */
-export const MODEL_VERSION = 3;
+export const MODEL_VERSION = 4;
+
+const two = (number) => String(number).padStart(2, '0');
+/** The revision of the data (ModelVersion.data_revision) made at a time: "2026-12-29_04-15", local time. */
+export const dataRevision = (d = new Date()) =>
+  `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}_${two(d.getHours())}-${two(d.getMinutes())}`;
 
 /** name in NFC without ".yaml" or with it -> path, of every .yaml file below a folder. */
 function yamlFiles(folder, files = new Map()) {

@@ -2,17 +2,18 @@
  * Stores lv-words and lv-forms in a SQLite file with the model of ../../data-model-sql.md. An existing
  * file is replaced as a whole.
  *
- *   node tools/db/import-db.js <lv-words> <lv-forms> [--sqlite <file>] [--yes]
+ *   node tools/db/import-db.js <lv-words> <lv-forms> [--sqlite <file>] [--revision <text>] [--yes]
  *
+ * --revision is stored as ModelVersion.data_revision; by default it is the time of the import.
  * The file is asked for if it is not given. --yes does not ask before removing tables.
  */
 import { statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { createInterface } from 'node:readline';
 import { parseArgs } from 'node:util';
-import { readData } from './rows.js';
+import { dataRevision, readData } from './rows.js';
 
-const USAGE = 'Usage: node tools/db/import-db.js <lv-words> <lv-forms> [--sqlite <file>] [--yes]';
+const USAGE = 'Usage: node tools/db/import-db.js <lv-words> <lv-forms> [--sqlite <file>] [--revision <text>] [--yes]';
 
 /** One line typed by the user. */
 function ask(question) {
@@ -38,6 +39,7 @@ async function main() {
     allowPositionals: true,
     options: {
       sqlite: { type: 'string' },
+      revision: { type: 'string' },
       yes: { type: 'boolean', default: false },
     },
   });
@@ -63,7 +65,7 @@ async function main() {
   const file = resolve(sqlite);
   const tables = existingTables(file).filter((name) => !name.startsWith('MentionFullSearch_') && !name.startsWith('sqlite_'));
   await confirm(file, tables, values.yes);
-  const counts = writeSqlite(file, read(), log);
+  const counts = writeSqlite(file, read(), values.revision || dataRevision(), log);
   log(`\nwritten ${file}`);
 
   for (const [table, count] of Object.entries(counts)) log(`  ${table}: ${count}`);
