@@ -1,0 +1,39 @@
+entry: koza
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - koza
+          - "kozys, kozas"
+      - id: genitive
+        values:
+          - "kozys, kozas"
+          - kozu
+      - id: dative
+        values:
+          - kozai
+          - kozom
+      - id: accusative
+        values:
+          - kozu
+          - "kozys, kozas"
+      - id: locative
+        values:
+          - kozā
+          - kozuos
+      - id: vocative
+        values:
+          - koz
+          - kozys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

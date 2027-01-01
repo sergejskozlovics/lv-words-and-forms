@@ -1,0 +1,159 @@
+entry: vieteit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vieteju
+          - vieteju
+          - vieteišu
+      - id: second person singular
+        values:
+          - vietej
+          - vieteji
+          - vieteisi
+      - id: third person singular
+        values:
+          - vietej
+          - vieteja
+          - vieteis
+      - id: first person plural
+        values:
+          - vietejam
+          - vietejom
+          - vieteisim
+      - id: second person plural
+        values:
+          - vietejat
+          - vietejot
+          - vieteisit
+      - id: third person plural
+        values:
+          - vietej
+          - vieteja
+          - vieteis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vietej
+      - id: second person plural
+        values:
+          - vietejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vietejūt
+          - vietejs
+          - "vietejūts, vietejūši"
+          - vietejūte
+          - "vietejūts, vietejūšys"
+      - id: future
+        values:
+          - vieteišūt
+          - vieteiškys
+          - "vieteiškūts, vieteiškūši"
+          - vieteiškūte
+          - "vieteiškūts, vieteiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - vieteitum
+      - id: second person singular
+        values:
+          - vieteitim
+      - id: third person singular
+        values:
+          - vieteitu
+      - id: first person plural
+        values:
+          - vieteitumem
+      - id: second person plural
+        values:
+          - vieteitumet
+      - id: third person plural
+        values:
+          - vieteitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juovietej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vietejūšs
+          - vietejūši
+          - vietejūša
+          - "vietejūšys, vietejūšas"
+      - id: partly declinable
+        values:
+          - vieteidams
+          - vieteidami
+          - vieteidama
+          - vieteidamys
+      - id: past active
+        values:
+          - vietejs
+          - vietejuši
+          - vietejuse
+          - "vietejušys, vietejušas"
+      - id: present passive
+        values:
+          - vietejams
+          - vietejami
+          - vietejama
+          - "vietejamys, vietejamas"
+      - id: past passive
+        values:
+          - vieteits
+          - vieteiti
+          - vieteita
+          - "vieteitys, vieteitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - vieteit
+      - id: supine
+        values:
+          - vieteitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

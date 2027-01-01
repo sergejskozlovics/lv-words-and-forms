@@ -1,0 +1,39 @@
+entry: kofeja
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - kofeja
+          - "kofejis, kofejas"
+      - id: genitive
+        values:
+          - "kofejis, kofejas"
+          - kofeju
+      - id: dative
+        values:
+          - kofejai
+          - kofejom
+      - id: accusative
+        values:
+          - kofeju
+          - "kofejis, kofejas"
+      - id: locative
+        values:
+          - kofejā
+          - kofejuos
+      - id: vocative
+        values:
+          - kofeja
+          - kofejis
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

@@ -1,0 +1,159 @@
+entry: baruot
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - baroju
+          - "baruoju, barovu"
+          - baruošu
+      - id: second person singular
+        values:
+          - baroj
+          - "baruoji, barovi"
+          - baruosi
+      - id: third person singular
+        values:
+          - baroj
+          - "baruoja, barova"
+          - baruos
+      - id: first person plural
+        values:
+          - barojam
+          - "baruojom, barovom"
+          - baruosim
+      - id: second person plural
+        values:
+          - barojat
+          - "baruojot, barovot"
+          - baruosit
+      - id: third person plural
+        values:
+          - baroj
+          - "baruoja, barova"
+          - baruos
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - baroj
+      - id: second person plural
+        values:
+          - barojit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - barojūt
+          - barojs
+          - "barojūts, barojūši"
+          - barojūte
+          - "barojūts, barojūšys"
+      - id: future
+        values:
+          - baruošūt
+          - baruoškys
+          - "baruoškūts, baruoškūši"
+          - baruoškūte
+          - "baruoškūts, baruoškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - baruotum
+      - id: second person singular
+        values:
+          - baruotim
+      - id: third person singular
+        values:
+          - baruotu
+      - id: first person plural
+        values:
+          - baruotumem
+      - id: second person plural
+        values:
+          - baruotumet
+      - id: third person plural
+        values:
+          - baruotu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juobaroj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - barojūšs
+          - barojūši
+          - barojūša
+          - "barojūšys, barojūšas"
+      - id: partly declinable
+        values:
+          - baruodams
+          - baruodami
+          - baruodama
+          - baruodamys
+      - id: past active
+        values:
+          - baruojs
+          - baruojuši
+          - baruojuse
+          - "baruojušys, baruojušas"
+      - id: present passive
+        values:
+          - barojams
+          - barojami
+          - barojama
+          - "barojamys, barojamas"
+      - id: past passive
+        values:
+          - baruots
+          - baruoti
+          - baruota
+          - "baruotys, baruotas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - baruot
+      - id: supine
+        values:
+          - baruotu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

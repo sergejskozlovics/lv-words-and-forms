@@ -1,0 +1,159 @@
+entry: sapucēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sapuceju
+          - sapucieju
+          - sapuciešu
+      - id: second person singular
+        values:
+          - sapucej
+          - sapucieji
+          - sapuciesi
+      - id: third person singular
+        values:
+          - sapucej
+          - sapucēja
+          - sapucēs
+      - id: first person plural
+        values:
+          - sapucejam
+          - sapuciejom
+          - sapucēsim
+      - id: second person plural
+        values:
+          - sapucejat
+          - sapuciejot
+          - sapucēsit
+      - id: third person plural
+        values:
+          - sapucej
+          - sapucēja
+          - sapucēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sapucej
+      - id: second person plural
+        values:
+          - sapucejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sapucejūt
+          - sapucejs
+          - "sapucejūts, sapucejūši"
+          - sapucejūte
+          - "sapucejūts, sapucejūšys"
+      - id: future
+        values:
+          - sapuciešūt
+          - sapucieškys
+          - "sapucieškūts, sapucieškūši"
+          - sapucieškūte
+          - "sapucieškūts, sapucieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - sapucātum
+      - id: second person singular
+        values:
+          - sapucētim
+      - id: third person singular
+        values:
+          - sapucātu
+      - id: first person plural
+        values:
+          - sapucātumem
+      - id: second person plural
+        values:
+          - sapucātumet
+      - id: third person plural
+        values:
+          - sapucātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juosapucej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sapucejūšs
+          - sapucejūši
+          - sapucejūša
+          - "sapucejūšys, sapucejūšas"
+      - id: partly declinable
+        values:
+          - sapucādams
+          - sapucādami
+          - sapucādama
+          - sapucādamys
+      - id: past active
+        values:
+          - sapuciejs
+          - sapuciejuši
+          - sapuciejuse
+          - "sapuciejušys, sapuciejušas"
+      - id: present passive
+        values:
+          - sapucejams
+          - sapucejami
+          - sapucejama
+          - "sapucejamys, sapucejamas"
+      - id: past passive
+        values:
+          - sapucāts
+          - sapucāti
+          - sapucāta
+          - "sapucātys, sapucātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - sapucēt
+      - id: supine
+        values:
+          - sapucātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

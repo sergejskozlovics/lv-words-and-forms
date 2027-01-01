@@ -1,0 +1,159 @@
+entry: vuodēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vuodeju
+          - vuodieju
+          - vuodiešu
+      - id: second person singular
+        values:
+          - vuodej
+          - vuodieji
+          - vuodiesi
+      - id: third person singular
+        values:
+          - vuodej
+          - vuodēja
+          - vuodēs
+      - id: first person plural
+        values:
+          - vuodejam
+          - vuodiejom
+          - vuodēsim
+      - id: second person plural
+        values:
+          - vuodejat
+          - vuodiejot
+          - vuodēsit
+      - id: third person plural
+        values:
+          - vuodej
+          - vuodēja
+          - vuodēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vuodej
+      - id: second person plural
+        values:
+          - vuodejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vuodejūt
+          - vuodejs
+          - "vuodejūts, vuodejūši"
+          - vuodejūte
+          - "vuodejūts, vuodejūšys"
+      - id: future
+        values:
+          - vuodiešūt
+          - vuodieškys
+          - "vuodieškūts, vuodieškūši"
+          - vuodieškūte
+          - "vuodieškūts, vuodieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - vuodātum
+      - id: second person singular
+        values:
+          - vuodētim
+      - id: third person singular
+        values:
+          - vuodātu
+      - id: first person plural
+        values:
+          - vuodātumem
+      - id: second person plural
+        values:
+          - vuodātumet
+      - id: third person plural
+        values:
+          - vuodātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juovuodej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vuodejūšs
+          - vuodejūši
+          - vuodejūša
+          - "vuodejūšys, vuodejūšas"
+      - id: partly declinable
+        values:
+          - vuodādams
+          - vuodādami
+          - vuodādama
+          - vuodādamys
+      - id: past active
+        values:
+          - vuodiejs
+          - vuodiejuši
+          - vuodiejuse
+          - "vuodiejušys, vuodiejušas"
+      - id: present passive
+        values:
+          - vuodejams
+          - vuodejami
+          - vuodejama
+          - "vuodejamys, vuodejamas"
+      - id: past passive
+        values:
+          - vuodāts
+          - vuodāti
+          - vuodāta
+          - "vuodātys, vuodātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - vuodēt
+      - id: supine
+        values:
+          - vuodātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

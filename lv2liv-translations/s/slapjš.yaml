@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   kažži = "wet" in Wiktionary
+#   kažži: together in 20 sentence pairs of liv4ever, score 0.86
+#   vežži = "wet" in Wiktionary
+entry: "slapjš"
+liv:
+  - "kažži"
+  - "vežži"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/ka%C5%BE%C5%BEi#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kažži"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/ve%C5%BE%C5%BEi#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["vežži"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["kažži"]

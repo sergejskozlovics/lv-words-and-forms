@@ -1,0 +1,159 @@
+entry: doktereit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - doktereju
+          - doktereju
+          - doktereišu
+      - id: second person singular
+        values:
+          - dokterej
+          - doktereji
+          - doktereisi
+      - id: third person singular
+        values:
+          - dokterej
+          - doktereja
+          - doktereis
+      - id: first person plural
+        values:
+          - dokterejam
+          - dokterejom
+          - doktereisim
+      - id: second person plural
+        values:
+          - dokterejat
+          - dokterejot
+          - doktereisit
+      - id: third person plural
+        values:
+          - dokterej
+          - doktereja
+          - doktereis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - dokterej
+      - id: second person plural
+        values:
+          - dokterejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dokterejūt
+          - dokterejs
+          - "dokterejūts, dokterejūši"
+          - dokterejūte
+          - "dokterejūts, dokterejūšys"
+      - id: future
+        values:
+          - doktereišūt
+          - doktereiškys
+          - "doktereiškūts, doktereiškūši"
+          - doktereiškūte
+          - "doktereiškūts, doktereiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - doktereitum
+      - id: second person singular
+        values:
+          - doktereitim
+      - id: third person singular
+        values:
+          - doktereitu
+      - id: first person plural
+        values:
+          - doktereitumem
+      - id: second person plural
+        values:
+          - doktereitumet
+      - id: third person plural
+        values:
+          - doktereitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juodokterej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dokterejūšs
+          - dokterejūši
+          - dokterejūša
+          - "dokterejūšys, dokterejūšas"
+      - id: partly declinable
+        values:
+          - doktereidams
+          - doktereidami
+          - doktereidama
+          - doktereidamys
+      - id: past active
+        values:
+          - dokterejs
+          - dokterejuši
+          - dokterejuse
+          - "dokterejušys, dokterejušas"
+      - id: present passive
+        values:
+          - dokterejams
+          - dokterejami
+          - dokterejama
+          - "dokterejamys, dokterejamas"
+      - id: past passive
+        values:
+          - doktereits
+          - doktereiti
+          - doktereita
+          - "doktereitys, doktereitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - doktereit
+      - id: supine
+        values:
+          - doktereitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

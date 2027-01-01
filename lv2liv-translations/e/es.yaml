@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   ma = "i" in Wiktionary
+#   ma: together in 562 sentence pairs of liv4ever, score 1.00
+#   minā = "i" in Wiktionary
+entry: "es"
+liv:
+  - "ma"
+  - "minā"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/ma#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["ma"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/min%C4%81#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["minā"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["ma"]

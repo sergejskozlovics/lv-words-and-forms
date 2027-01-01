@@ -49,6 +49,8 @@ part-of-speech: other
 tags: [undeclinable]
 ```
 
+**Where the forms are from.** The `sources` key of a file names them, each with `name`, `url` (if any) and `licence`. In inflection files `for` is not needed: list only the `sources`. `sources:` obliges: credit each source and comply with its licence. `references:` (in `lv-words/`) is only a pointer to a page, with no obligation to cite or to follow a licence. Details: [`sources:` and `references:`](yaml-format-for-agents.md#sources-and-references).
+
 ## How a table is written
 
 A table has a `type` (its name) and `rows`. The first row is always `head`: it names the columns.
@@ -115,9 +117,30 @@ tables:
 
 Case rows come in this order: nominative, genitive, dative, accusative, instrumental, locative, vocative.
 
+## Latgalian and Livonian
+
+`ltg-forms/` and `liv-forms/` have the same format. They are made by `tools/make_forms.py` from dictionary data
+(see the `NOTICE.md` of each folder), so a correction made by hand in them is lost on the next run.
+
+These names are specific to the two languages; Latvian files do not use them:
+
+| name | kind | Latgalian | Livonian |
+|---|---|---|---|
+| `non-finite forms` | table | yes | yes |
+| `jussive mood` | table | | yes |
+| `partitive`, `illative`, `inessive`, `elative` | case rows | | yes |
+| `allative`, `adessive`, `ablative` | case rows (only some words) | | yes |
+| `infinitive`, `supine` | rows of `non-finite forms` | yes | yes |
+| `abessive supine`, `gerund`, `active participle`, `passive participle` | rows of `non-finite forms` | | yes |
+| `indeclinable` | column of `reported mood` | yes | |
+
+Livonian case rows come in this order: nominative, genitive, partitive, dative, instrumental, illative, inessive,
+elative, allative, adessive, ablative. Latgalian ones: nominative, genitive, dative, accusative, locative,
+vocative.
+
 ## Names in other languages
 
-Files use English names only (`base table`, `dative`, `present`). Their translations into
+Files of all three languages use English names only (`base table`, `dative`, `present`). Their translations into
 `lv en ru lt et ltg uk be de fr pl sv` are in [inflection-types.yaml](inflection-types.yaml), looked up by the English name:
 
 ```yaml

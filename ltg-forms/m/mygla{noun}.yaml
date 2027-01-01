@@ -1,0 +1,39 @@
+entry: mygla
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - mygla
+          - "myglys, myglas"
+      - id: genitive
+        values:
+          - "myglys, myglas"
+          - myglu
+      - id: dative
+        values:
+          - myglai
+          - myglom
+      - id: accusative
+        values:
+          - myglu
+          - "myglys, myglas"
+      - id: locative
+        values:
+          - myglā
+          - mygluos
+      - id: vocative
+        values:
+          - mygl
+          - myglys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

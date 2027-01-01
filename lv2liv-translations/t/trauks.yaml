@@ -1,0 +1,33 @@
+# not checked by a person; see README.md
+#   rīst = "dish" in Wiktionary
+#   rīst: together in 26 sentence pairs of liv4ever, score 0.96
+#   kouš = "dish" in Wiktionary
+#   sīemnāiga = "dish" in Wiktionary
+#   tarīļ = "dish" in Wiktionary
+entry: "trauks"
+liv:
+  - "rīst"
+  - "kouš"
+  - "sīemnāiga"
+  - "tarīļ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/r%C4%ABst#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["rīst"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/kou%C5%A1#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kouš"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/s%C4%ABemn%C4%81iga#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["sīemnāiga"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/tar%C4%AB%C4%BC#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["tarīļ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["rīst"]

@@ -1,0 +1,159 @@
+entry: velēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - veleju
+          - velieju
+          - veliešu
+      - id: second person singular
+        values:
+          - velej
+          - velieji
+          - veliesi
+      - id: third person singular
+        values:
+          - velej
+          - velēja
+          - velēs
+      - id: first person plural
+        values:
+          - velejam
+          - veliejom
+          - velēsim
+      - id: second person plural
+        values:
+          - velejat
+          - veliejot
+          - velēsit
+      - id: third person plural
+        values:
+          - velej
+          - velēja
+          - velēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - velej
+      - id: second person plural
+        values:
+          - velejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - velejūt
+          - velejs
+          - "velejūts, velejūši"
+          - velejūte
+          - "velejūts, velejūšys"
+      - id: future
+        values:
+          - veliešūt
+          - velieškys
+          - "velieškūts, velieškūši"
+          - velieškūte
+          - "velieškūts, velieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - velātum
+      - id: second person singular
+        values:
+          - velētim
+      - id: third person singular
+        values:
+          - velātu
+      - id: first person plural
+        values:
+          - velātumem
+      - id: second person plural
+        values:
+          - velātumet
+      - id: third person plural
+        values:
+          - velātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juovelej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - velejūšs
+          - velejūši
+          - velejūša
+          - "velejūšys, velejūšas"
+      - id: partly declinable
+        values:
+          - velādams
+          - velādami
+          - velādama
+          - velādamys
+      - id: past active
+        values:
+          - veliejs
+          - veliejuši
+          - veliejuse
+          - "veliejušys, veliejušas"
+      - id: present passive
+        values:
+          - velejams
+          - velejami
+          - velejama
+          - "velejamys, velejamas"
+      - id: past passive
+        values:
+          - velāts
+          - velāti
+          - velāta
+          - "velātys, velātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - velēt
+      - id: supine
+        values:
+          - velātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

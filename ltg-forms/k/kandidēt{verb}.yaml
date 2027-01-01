@@ -1,0 +1,159 @@
+entry: kandidēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kandideju
+          - kandidieju
+          - kandidiešu
+      - id: second person singular
+        values:
+          - kandidej
+          - kandidieji
+          - kandidiesi
+      - id: third person singular
+        values:
+          - kandidej
+          - kandidēja
+          - kandidēs
+      - id: first person plural
+        values:
+          - kandidejam
+          - kandidiejom
+          - kandidēsim
+      - id: second person plural
+        values:
+          - kandidejat
+          - kandidiejot
+          - kandidēsit
+      - id: third person plural
+        values:
+          - kandidej
+          - kandidēja
+          - kandidēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kandidej
+      - id: second person plural
+        values:
+          - kandidejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kandidejūt
+          - kandidejs
+          - "kandidejūts, kandidejūši"
+          - kandidejūte
+          - "kandidejūts, kandidejūšys"
+      - id: future
+        values:
+          - kandidiešūt
+          - kandidieškys
+          - "kandidieškūts, kandidieškūši"
+          - kandidieškūte
+          - "kandidieškūts, kandidieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - kandidātum
+      - id: second person singular
+        values:
+          - kandidētim
+      - id: third person singular
+        values:
+          - kandidātu
+      - id: first person plural
+        values:
+          - kandidātumem
+      - id: second person plural
+        values:
+          - kandidātumet
+      - id: third person plural
+        values:
+          - kandidātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juokandidej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kandidejūšs
+          - kandidejūši
+          - kandidejūša
+          - "kandidejūšys, kandidejūšas"
+      - id: partly declinable
+        values:
+          - kandidādams
+          - kandidādami
+          - kandidādama
+          - kandidādamys
+      - id: past active
+        values:
+          - kandidiejs
+          - kandidiejuši
+          - kandidiejuse
+          - "kandidiejušys, kandidiejušas"
+      - id: present passive
+        values:
+          - kandidejams
+          - kandidejami
+          - kandidejama
+          - "kandidejamys, kandidejamas"
+      - id: past passive
+        values:
+          - kandidāts
+          - kandidāti
+          - kandidāta
+          - "kandidātys, kandidātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - kandidēt
+      - id: supine
+        values:
+          - kandidātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

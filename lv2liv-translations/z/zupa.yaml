@@ -1,0 +1,27 @@
+# not checked by a person; see README.md
+#   rok = "soup" in Wiktionary
+#   rok: together in 8 sentence pairs of liv4ever, score 0.62
+#   līem = "soup" in Wiktionary
+#   zup = "soup" in Wiktionary
+entry: "zupa"
+liv:
+  - "rok"
+  - "līem"
+  - "zup"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/rok#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["rok"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/l%C4%ABem#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["līem"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/zup#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["zup"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["rok"]

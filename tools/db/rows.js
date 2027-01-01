@@ -1,13 +1,15 @@
 /**
- * Turns the YAML files of lv-words and lv-forms into the rows of the data model in
- * ../../data-model-sql.md.
+ * Turns the YAML files of lv-words and lv-forms, and of the folders beside them (<language>-forms,
+ * lv2<language>-translations), into the rows of the data model in ../../data-model-sql.md.
  */
 import { readdirSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { basename, dirname, join, resolve } from 'node:path';
 import { parse } from 'yaml';
 import { formValues, withoutAuxiliary } from './form_values.js';
 import { exactKey, isVulgar, searchKey, spaced } from './normalize.js';
+import { FORMS, TRANSLATIONS } from './folders.js';
 import { fold } from './fold.js';
+import { Sources } from './sources.js';
 
 const PHRASES = ['examples', 'collocations', 'idioms'];
 
@@ -46,12 +48,70 @@ function languagesOf(sources) {
  * model changes (tables, columns, indexes or what a column means); release.js of the data repository
  * puts it into the names of the released files.
  */
-export const MODEL_VERSION = 4;
+export const MODEL_VERSION = 5;
 
 const two = (number) => String(number).padStart(2, '0');
 /** The revision of the data (ModelVersion.data_revision) made at a time: "2026-12-29_04-15", local time. */
 export const dataRevision = (d = new Date()) =>
   `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}_${two(d.getHours())}-${two(d.getMinutes())}`;
+
+/** The folders beside lv-words whose names fit: [language, path]. */
+function besides(wordsDir, pattern) {
+  const root = dirname(resolve(wordsDir));
+  return readdirSync(root, { withFileTypes: true })
+    .flatMap((item) => {
+      const language = item.isDirectory() && item.name.match(pattern)?.[1];
+      return language && language !== CENTRAL ? [[language, join(root, item.name)]] : [];
+    })
+    .sort(([a], [b]) => a.localeCompare(b));
+}
+
+/**
+ * Adds what a lv2<language>-translations folder has to the words, as if it were written in them,
+ * and notes in `from` which sources each added text is from.
+ */
+function addTranslations(words, language, folder, registry, warnings) {
+  const byId = new Map(words.map((word) => [word.id, word]));
+  for (const [file, path] of yamlFiles(folder)) {
+    const added = load(path);
+    const id = file.slice(0, -'.yaml'.length);
+    const word = byId.get(id);
+    if (!word) {
+      warnings.push(`${path}: there is no word "${id}" to translate`);
+      continue;
+    }
+    const { data, from } = word;
+    const note = (place, text) => {
+      const ids = registry.of(added, text, path);
+      if (ids) from.set(`${place}|${language}`, [...new Set([...(from.get(`${place}|${language}`) ?? []), ...ids])]);
+    };
+    const own = list(data[language]).map(String);
+    for (const text of list(added[language]).map(String)) {
+      if (own.includes(text)) continue;
+      own.push(text);
+      note(`name:${text}`, text);
+    }
+    if (own.length) data[language] = own;
+    for (const key of ['description', 'extra_info']) {
+      const text = added[key]?.[language];
+      if (!text || data[key]?.[language]) continue;
+      data[key] = { ...data[key], [language]: text };
+      note(`${key}:0`, String(text));
+    }
+    for (const kind of PHRASES) {
+      for (const phrase of list(added[kind])) {
+        const at = list(data[kind]).findIndex((other) => other[CENTRAL] === phrase[CENTRAL]);
+        if (at < 0) {
+          warnings.push(`${path}: "${id}" has no ${kind} "${phrase[CENTRAL]}"`);
+          continue;
+        }
+        if (!phrase[language] || data[kind][at][language]) continue;
+        data[kind][at] = { ...data[kind][at], [language]: phrase[language] };
+        note(`${kind}:${at}`, String(phrase[CENTRAL]));
+      }
+    }
+  }
+}
 
 /** name in NFC without ".yaml" or with it -> path, of every .yaml file below a folder. */
 function yamlFiles(folder, files = new Map()) {
@@ -176,25 +236,36 @@ function findSimilar(sources, words, formFiles) {
  * Reads the words at once and the forms files while their rows are taken, so that the millions of
  * rows are never all in memory.
  *
+ * `sources()` is to be read last: the rows are those that the others name.
+ *
  * @returns {{
  *   words: object[], tags: object[], references: object[], warnings: string[],
  *   counts: { words: number, forms: number },
  *   inflections: () => Iterable<{ row: object, forms: string[] }>,
  *   translations: () => Iterable<object>, extraInfo: () => Iterable<object>,
- *   phrases: () => Iterable<object>,
+ *   phrases: () => Iterable<object>, sources: () => object[],
  * }}  Rows have the column names of the model. `id`s of the integer tables are not given, except
  *   for Tag and EntryReference, which words refer to; `see` and `see_also` are arrays or null.
  */
-export function readData(wordsDir, formsDir) {
+export function readData(wordsDir, formsDir, include = null) {
   const warnings = [];
-  const formFiles = yamlFiles(formsDir);
+  const wanted = (folder) => !include || include.includes(folder);
+  const withForms = wanted('lv-forms');
+  const formFiles = withForms ? yamlFiles(formsDir) : new Map();
   const sources = [...yamlFiles(wordsDir)]
     .sort(([a], [b]) => a.localeCompare(b, 'lv'))
     .map(([file, path]) => {
       const data = load(path);
-      return { id: file.slice(0, -'.yaml'.length), data, vulgar: isVulgar({ tags: list(data.tags) }) };
+      return { id: file.slice(0, -'.yaml'.length), data, vulgar: isVulgar({ tags: list(data.tags) }), from: new Map() };
     });
   if (!sources.length) throw new Error(`No .yaml files in ${wordsDir}`);
+  const registry = new Sources(join(dirname(resolve(wordsDir)), 'source-links.yaml'));
+  for (const [language, folder] of besides(wordsDir, TRANSLATIONS)) {
+    if (wanted(basename(folder))) addTranslations(sources, language, folder, registry, warnings);
+  }
+  const otherForms = besides(wordsDir, FORMS)
+    .filter(([, folder]) => wanted(basename(folder)))
+    .map(([language, folder]) => [language, yamlFiles(folder)]);
   const ids = new Set(sources.map((source) => source.id));
 
   const tagValues = [...new Set(sources.flatMap(({ data }) => list(data.tags).map(String)))].sort();
@@ -221,7 +292,7 @@ export function readData(wordsDir, formsDir) {
     if (files.length > 1) throw new Error(`${id} names ${files.length} forms files; a word may have at most one`);
     let inflection = files[0] ?? null;
     if (inflection && !formFiles.has(inflection)) {
-      warnings.push(`${id}: there is no forms file "${inflection}"`);
+      if (withForms) warnings.push(`${id}: there is no forms file "${inflection}"`);
       inflection = null;
     }
     const own = [...new Set(list(data.tags).map((tag) => tagIds.get(String(tag))))];
@@ -260,7 +331,7 @@ export function readData(wordsDir, formsDir) {
   }
 
   function* translations() {
-    for (const { id, data } of sources) {
+    for (const { id, data, from } of sources) {
       for (const language of languages) {
         for (const [position, text] of namesOf(data, language).entries()) {
           yield {
@@ -271,6 +342,7 @@ export function readData(wordsDir, formsDir) {
             exact_word: exactKey(text, language),
             search_word: searchKey(text, language),
             all_senses_vulgar: allVulgar.get(`${language}|${text}`) ? 1 : 0,
+            source_ids: from.get(`name:${text}|${language}`) ?? null,
           };
         }
       }
@@ -287,7 +359,7 @@ export function readData(wordsDir, formsDir) {
 
   /** The Mention rows of descriptions and phrases. */
   function* phrases() {
-    for (const { id, data, vulgar } of sources) {
+    for (const { id, data, vulgar, from } of sources) {
       const row = (language, kind, position, text) => ({
         word_id: id,
         inflection_id: null,
@@ -297,6 +369,7 @@ export function readData(wordsDir, formsDir) {
         text: String(text),
         search_text: spaced(String(text)),
         is_vulgar: vulgar ? 1 : 0,
+        source_ids: from.get(`${kind}:${position}|${language}`) ?? null,
       });
       for (const [language, text] of Object.entries(data.description ?? {})) {
         if (text) yield row(language, 'description', 0, text);
@@ -311,11 +384,22 @@ export function readData(wordsDir, formsDir) {
     }
   }
 
-  /** Each forms file: its InflectionData row and its single forms. */
+  /** Each forms file of every language: its InflectionData row and, in Latvian, its single forms. */
   function* inflections() {
-    for (const [id, path] of formFiles) {
-      const json = JSON.stringify(load(path)); // the whole file, as the page receives it
-      yield { row: { id, json }, forms: [...formValues(readFileSync(path, 'utf8'))] };
+    for (const [language, files] of [[CENTRAL, formFiles], ...otherForms]) {
+      for (const [file, path] of files) {
+        const data = load(path);
+        const row = {
+          id: language === CENTRAL ? file : `${language}/${file}`,
+          language,
+          headword: exactKey(String(data.entry), language),
+          part_of_speech: String(data['part-of-speech']),
+          source_ids: registry.ofFile(data, path),
+          json: JSON.stringify(data), // the whole file, as the page receives it
+        };
+        // only Latvian words are found by their forms
+        yield { row, forms: language === CENTRAL ? [...formValues(readFileSync(path, 'utf8'))] : [] };
+      }
     }
   }
 
@@ -324,11 +408,12 @@ export function readData(wordsDir, formsDir) {
     tags,
     references,
     warnings,
-    counts: { words: words.length, forms: formFiles.size },
+    counts: { words: words.length, forms: otherForms.reduce((sum, [, files]) => sum + files.size, formFiles.size) },
     inflections,
     translations,
     extraInfo,
     phrases,
+    sources: () => registry.rows,
   };
 }
 
@@ -342,4 +427,5 @@ export const formMention = (inflectionId, form) => ({
   text: form,
   search_text: fold(form),
   is_vulgar: null,
+  source_ids: null,
 });

@@ -1,0 +1,159 @@
+entry: raudzeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - raugu
+          - raudzeju
+          - raudzeišu
+      - id: second person singular
+        values:
+          - raugi
+          - raudzeji
+          - raudzeisi
+      - id: third person singular
+        values:
+          - rauga
+          - raudzeja
+          - raudzeis
+      - id: first person plural
+        values:
+          - raugom
+          - raudzejom
+          - raudzeisim
+      - id: second person plural
+        values:
+          - raugot
+          - raudzejot
+          - raudzeisit
+      - id: third person plural
+        values:
+          - rauga
+          - raudzeja
+          - raudzeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - raugi
+      - id: second person plural
+        values:
+          - raugit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - raugūt
+          - raugs
+          - "raugūts, raugūši"
+          - raugūte
+          - "raugūts, raugūšys"
+      - id: future
+        values:
+          - raudzeišūt
+          - raudzeiškys
+          - "raudzeiškūts, raudzeiškūši"
+          - raudzeiškūte
+          - "raudzeiškūts, raudzeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - raudzeitum
+      - id: second person singular
+        values:
+          - raudzeitim
+      - id: third person singular
+        values:
+          - raudzeitu
+      - id: first person plural
+        values:
+          - raudzeitumem
+      - id: second person plural
+        values:
+          - raudzeitumet
+      - id: third person plural
+        values:
+          - raudzeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juorauga
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - raugūšs
+          - raugūši
+          - raugūša
+          - "raugūšys, raugūšas"
+      - id: partly declinable
+        values:
+          - raudzeidams
+          - raudzeidami
+          - raudzeidama
+          - raudzeidamys
+      - id: past active
+        values:
+          - raudzejs
+          - raudzejuši
+          - raudzejuse
+          - "raudzejušys, raudzejušas"
+      - id: present passive
+        values:
+          - raugoms
+          - raugomi
+          - raugoma
+          - "raugomys, raugomas"
+      - id: past passive
+        values:
+          - raudzeits
+          - raudzeiti
+          - raudzeita
+          - "raudzeitys, raudzeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - raudzeit
+      - id: supine
+        values:
+          - raudzeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

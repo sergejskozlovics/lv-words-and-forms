@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   lum = "snow" in Wiktionary
+#   lum: together in 32 sentence pairs of liv4ever, score 0.79
+#   sad = "snow" in Wiktionary
+entry: "sniegs"
+liv:
+  - "lum"
+  - "sad"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/lum#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["lum"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/sad#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["sad"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["lum"]

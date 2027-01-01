@@ -1,0 +1,39 @@
+entry: parole
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - parole
+          - "parolis, paroles"
+      - id: genitive
+        values:
+          - "parolis, paroles"
+          - paroļu
+      - id: dative
+        values:
+          - parolei
+          - parolem
+      - id: accusative
+        values:
+          - paroli
+          - "parolis, paroles"
+      - id: locative
+        values:
+          - parolē
+          - parolēs
+      - id: vocative
+        values:
+          - "parole, parol"
+          - parolis
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

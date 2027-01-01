@@ -1,0 +1,159 @@
+entry: paslavēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - paslaveju
+          - paslavieju
+          - paslaviešu
+      - id: second person singular
+        values:
+          - paslavej
+          - paslavieji
+          - paslaviesi
+      - id: third person singular
+        values:
+          - paslavej
+          - paslavēja
+          - paslavēs
+      - id: first person plural
+        values:
+          - paslavejam
+          - paslaviejom
+          - paslavēsim
+      - id: second person plural
+        values:
+          - paslavejat
+          - paslaviejot
+          - paslavēsit
+      - id: third person plural
+        values:
+          - paslavej
+          - paslavēja
+          - paslavēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - paslavej
+      - id: second person plural
+        values:
+          - paslavejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - paslavejūt
+          - paslavejs
+          - "paslavejūts, paslavejūši"
+          - paslavejūte
+          - "paslavejūts, paslavejūšys"
+      - id: future
+        values:
+          - paslaviešūt
+          - paslavieškys
+          - "paslavieškūts, paslavieškūši"
+          - paslavieškūte
+          - "paslavieškūts, paslavieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - paslavātum
+      - id: second person singular
+        values:
+          - paslavētim
+      - id: third person singular
+        values:
+          - paslavātu
+      - id: first person plural
+        values:
+          - paslavātumem
+      - id: second person plural
+        values:
+          - paslavātumet
+      - id: third person plural
+        values:
+          - paslavātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juopaslavej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - paslavejūšs
+          - paslavejūši
+          - paslavejūša
+          - "paslavejūšys, paslavejūšas"
+      - id: partly declinable
+        values:
+          - paslavādams
+          - paslavādami
+          - paslavādama
+          - paslavādamys
+      - id: past active
+        values:
+          - paslaviejs
+          - paslaviejuši
+          - paslaviejuse
+          - "paslaviejušys, paslaviejušas"
+      - id: present passive
+        values:
+          - paslavejams
+          - paslavejami
+          - paslavejama
+          - "paslavejamys, paslavejamas"
+      - id: past passive
+        values:
+          - paslavāts
+          - paslavāti
+          - paslavāta
+          - "paslavātys, paslavātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - paslavēt
+      - id: supine
+        values:
+          - paslavātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

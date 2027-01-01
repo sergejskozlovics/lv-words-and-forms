@@ -8,7 +8,12 @@ import { formMention, MODEL_VERSION } from './rows.js';
 
 const SCHEMA = `
 CREATE TABLE ModelVersion (id INTEGER PRIMARY KEY CHECK (id = 1), model_version INTEGER NOT NULL, data_revision TEXT NOT NULL);
-CREATE TABLE InflectionData (id TEXT NOT NULL PRIMARY KEY, json TEXT NOT NULL);
+CREATE TABLE InflectionData (
+  id TEXT NOT NULL PRIMARY KEY, language TEXT NOT NULL, headword TEXT NOT NULL,
+  part_of_speech TEXT NOT NULL, source_ids TEXT, json TEXT NOT NULL);
+CREATE TABLE Source (
+  id INTEGER PRIMARY KEY, name TEXT NOT NULL, label TEXT NOT NULL, url TEXT, licence TEXT NOT NULL,
+  licence_url TEXT);
 CREATE TABLE Tag (id INTEGER PRIMARY KEY, value TEXT NOT NULL UNIQUE);
 CREATE TABLE WordEntry (
   id TEXT NOT NULL PRIMARY KEY, part_of_speech TEXT NOT NULL, gender TEXT, declension TEXT,
@@ -19,14 +24,14 @@ CREATE TABLE EntryReference (id INTEGER PRIMARY KEY, target_id TEXT NOT NULL REF
 CREATE TABLE TranslationText (
   id INTEGER PRIMARY KEY, word_id TEXT NOT NULL REFERENCES WordEntry(id), language TEXT NOT NULL,
   position INTEGER NOT NULL, text TEXT NOT NULL, exact_word TEXT NOT NULL,
-  search_word TEXT NOT NULL, all_senses_vulgar INTEGER NOT NULL);
+  search_word TEXT NOT NULL, all_senses_vulgar INTEGER NOT NULL, source_ids TEXT);
 CREATE TABLE ExtraInfo (
   id INTEGER PRIMARY KEY, word_id TEXT NOT NULL REFERENCES WordEntry(id), language TEXT NOT NULL,
   text TEXT NOT NULL);
 CREATE TABLE Mention (
   id INTEGER PRIMARY KEY, word_id TEXT REFERENCES WordEntry(id),
   inflection_id TEXT REFERENCES InflectionData(id), language TEXT NOT NULL, kind TEXT NOT NULL,
-  position INTEGER, text TEXT NOT NULL, search_text TEXT NOT NULL, is_vulgar INTEGER);
+  position INTEGER, text TEXT NOT NULL, search_text TEXT NOT NULL, is_vulgar INTEGER, source_ids TEXT);
 `;
 
 const INDEXES = `
@@ -37,6 +42,7 @@ CREATE INDEX i4_mention_form ON Mention(search_text, inflection_id) WHERE kind =
 CREATE INDEX i5_mention_word ON Mention(word_id, kind, position, language);
 CREATE INDEX i6_words_of_inflection ON WordEntry(inflection_id);
 CREATE INDEX i7_extra_info ON ExtraInfo(word_id, language);
+CREATE INDEX i8_forms_of_word ON InflectionData(language, headword);
 CREATE VIRTUAL TABLE MentionFullSearch USING fts5(
   search_text, tags, content='', prefix='1 2 3', tokenize='unicode61 remove_diacritics 0');
 -- language, kind and vulgarity are words of the index, so that a search does not read what it drops
@@ -109,6 +115,7 @@ export function writeSqlite(file, data, revision, log = () => {}) {
       for (const form of forms) insert('Mention', formMention(row.id, form));
       if (counts.InflectionData % 5000 === 0) log(`  ${counts.InflectionData} of ${data.counts.forms}`);
     }
+    for (const source of data.sources()) insert('Source', source);
     db.exec('COMMIT');
 
     log('indexes ...');

@@ -1,0 +1,39 @@
+entry: temps
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - temps
+          - tempi
+      - id: genitive
+        values:
+          - tempa
+          - tempu
+      - id: dative
+        values:
+          - tempam
+          - tempim
+      - id: accusative
+        values:
+          - tempu
+          - tempus
+      - id: locative
+        values:
+          - tempā
+          - tempūs
+      - id: vocative
+        values:
+          - "temp, temps"
+          - tempi
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

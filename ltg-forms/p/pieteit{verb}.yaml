@@ -1,0 +1,159 @@
+entry: pieteit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pieteju
+          - pieteju
+          - pieteišu
+      - id: second person singular
+        values:
+          - pietej
+          - pieteji
+          - pieteisi
+      - id: third person singular
+        values:
+          - pietej
+          - pieteja
+          - pieteis
+      - id: first person plural
+        values:
+          - pietejam
+          - pietejom
+          - pieteisim
+      - id: second person plural
+        values:
+          - pietejat
+          - pietejot
+          - pieteisit
+      - id: third person plural
+        values:
+          - pietej
+          - pieteja
+          - pieteis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pietej
+      - id: second person plural
+        values:
+          - pietejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pietejūt
+          - pietejs
+          - "pietejūts, pietejūši"
+          - pietejūte
+          - "pietejūts, pietejūšys"
+      - id: future
+        values:
+          - pieteišūt
+          - pieteiškys
+          - "pieteiškūts, pieteiškūši"
+          - pieteiškūte
+          - "pieteiškūts, pieteiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - pieteitum
+      - id: second person singular
+        values:
+          - pieteitim
+      - id: third person singular
+        values:
+          - pieteitu
+      - id: first person plural
+        values:
+          - pieteitumem
+      - id: second person plural
+        values:
+          - pieteitumet
+      - id: third person plural
+        values:
+          - pieteitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juopietej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pietejūšs
+          - pietejūši
+          - pietejūša
+          - "pietejūšys, pietejūšas"
+      - id: partly declinable
+        values:
+          - pieteidams
+          - pieteidami
+          - pieteidama
+          - pieteidamys
+      - id: past active
+        values:
+          - pietejs
+          - pietejuši
+          - pietejuse
+          - "pietejušys, pietejušas"
+      - id: present passive
+        values:
+          - pietejams
+          - pietejami
+          - pietejama
+          - "pietejamys, pietejamas"
+      - id: past passive
+        values:
+          - pieteits
+          - pieteiti
+          - pieteita
+          - "pieteitys, pieteitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - pieteit
+      - id: supine
+        values:
+          - pieteitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

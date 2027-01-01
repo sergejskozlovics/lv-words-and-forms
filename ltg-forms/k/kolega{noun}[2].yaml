@@ -1,0 +1,40 @@
+entry: kolega
+part-of-speech: noun
+variant: "2"
+tables:
+  - type: base table
+    gender: masculine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - kolega
+          - "kolegys, kolegas"
+      - id: genitive
+        values:
+          - "kolegys, kolegas"
+          - kolegu
+      - id: dative
+        values:
+          - "kolegai, kolegam"
+          - kolegom
+      - id: accusative
+        values:
+          - kolegu
+          - "kolegys, kolegas"
+      - id: locative
+        values:
+          - kolegā
+          - koleguos
+      - id: vocative
+        values:
+          - koleg
+          - kolegys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

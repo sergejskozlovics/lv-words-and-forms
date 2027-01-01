@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * Makes dictionary_m<data model version>.sqlite from lv-words/ and lv-forms/ and publishes it as a release on GitHub,
- * with the date and time (to the minute) as the version.
+ * Makes dictionary_m<data model version>.sqlite from lv-words/ and the folders of forms and translations beside it,
+ * and publishes it as a release on GitHub, with the date and time (to the minute) as the version.
  *
  * It may be run from any folder. The released database and its diff are kept in previous-release/ at
  * the root of this repository (not in the current folder). The released database is there The next release also has the SQL that turns
@@ -14,6 +14,9 @@
  *   tools/release.js --release=diff    publish only the diff; "latest" stays at the last release with a database
  *   tools/release.js --release=both    the same as without --release
  *   tools/release.js --dry-run         build only; nothing is sent
+ *   tools/release.js --include=all     do not ask which folders to take; also "none", or names separated by commas
+ *
+ * lv-words is always taken; the script lists lv-forms, <language>-forms and lv2* folders and asks which to add.
  *
  * Needs Node.js 22.13 or newer, curl and "npm install". The database is made by db/import-db.js.
  * The GitHub token is taken from GITHUB_TOKEN, or else from what git uses to push.
@@ -23,9 +26,11 @@ import { once } from 'node:events';
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, rmSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { createInterface } from 'node:readline/promises';
 import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+import { chosenFolders, optionalFolders, WORDS } from './db/folders.js';
 import { dataRevision } from './db/rows.js';
 import { writeDiff } from './db-diff.js';
 
@@ -36,12 +41,13 @@ const kept = join(root, 'previous-release');
 const KEPT_NAME = /^dictionary_(\d{4}-\d\d-\d\d_\d\d-\d\d)_m(\d+)\.sqlite$/;
 // an unknown argument is an error: a mistyped --dry-run must not publish
 const { values: options } = parseArgs({
-  options: { 'dry-run': { type: 'boolean', default: false }, release: { type: 'string', default: 'both' } },
+  options: { 'dry-run': { type: 'boolean', default: false }, release: { type: 'string', default: 'both' }, include: { type: 'string' } },
 });
 const dryRun = options['dry-run'];
 const what = options.release;
 
-const git = (...args) => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8' }).trim();
+// a status of tens of thousands of changed files is longer than the default buffer of 1 MB
+const git = (...args) => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 }).trim();
 
 /** "owner/name" of the origin on GitHub. */
 function repository() {
@@ -50,10 +56,36 @@ function repository() {
   return found[1];
 }
 
+/** The folders to put into the database beside lv-words: those of --include, or those the user picks. */
+async function chooseFolders() {
+  const folders = optionalFolders(root);
+  if (options.include !== undefined) return chosenFolders(options.include, folders);
+  if (!process.stdin.isTTY) throw new Error('there is no terminal to ask which folders to include; use --include');
+  console.log(`\n${WORDS} is always included. The other folders:`);
+  folders.forEach((folder, i) => console.log(`  ${i + 1}. ${folder}`));
+  const reader = createInterface({ input: process.stdin, output: process.stdout });
+  try {
+    for (;;) {
+      const answer = await reader.question('Which to include? (numbers or names; Enter for all; "none"): ');
+      try {
+        const chosen = chosenFolders(answer, folders);
+        console.log(`included: ${[WORDS, ...chosen].join(', ')}\n`);
+        return chosen;
+      } catch (error) {
+        console.log(error.message);
+      }
+    }
+  } finally {
+    reader.close();
+  }
+}
+
 /** The release is tagged at the last commit, so the data must be what that commit has. */
-function checkCommitted() {
-  if (git('status', '--porcelain', '--', 'lv-words', 'lv-forms')) {
-    throw new Error('there are uncommitted changes in lv-words/ or lv-forms/; commit and push them first');
+function checkCommitted(included) {
+  const changed = git('status', '--porcelain', '--untracked-files=all', '--', WORDS, ...included, 'source-links.yaml');
+  if (changed) {
+    const count = changed.split('\n').length;
+    throw new Error(`${count} files of the words, forms or translations have uncommitted changes; commit and push them first`);
   }
   git('fetch', '--quiet', 'origin');
   if (!git('branch', '--remotes', '--contains', 'HEAD')) throw new Error('the last commit is not pushed; run "git push" first');
@@ -105,9 +137,9 @@ async function upload(key, url, file) {
   if (status !== 0) throw new Error(`the upload failed: ${answer.slice(0, 300)}`);
 }
 
-function build(file, revision) {
+function build(file, revision, included) {
   const script = join(tools, 'db', 'import-db.js');
-  const args = [script, join(root, 'lv-words'), join(root, 'lv-forms'), '--sqlite', file, '--revision', revision, '--yes'];
+  const args = [script, join(root, 'lv-words'), join(root, 'lv-forms'), '--sqlite', file, '--revision', revision, '--include', included.join(',') || 'none', '--yes'];
   if (spawnSync(process.execPath, args, { stdio: 'inherit' }).status !== 0) throw new Error('the database was not made');
 }
 
@@ -158,27 +190,29 @@ function about(repo, commit) {
   return section.trim().replace(/\]\((?!https?:|#)/g, `](https://github.com/${repo}/blob/${commit}/`);
 }
 
-const notes = (repo, commit, name, diff) =>
-  `${what === 'diff' ? (diff?.name ?? 'The diff') : name} made from lv-words and lv-forms of commit ${commit.slice(0, 9)}.\n\n` +
+const notes = (repo, commit, name, diff, included) =>
+  `${what === 'diff' ? (diff?.name ?? 'The diff') : name} made from ${[WORDS, ...included].join(', ')} of commit ${commit.slice(0, 9)}.\n\n` +
   (diff ? `${diff.name} turns the ${name} of revision ${diff.from} into revision ${diff.to}:\n\n    sqlite3 -bail ${name} < ${diff.name}\n\n` : '') +
   `${about(repo, commit)}\n\n` +
-  'Many inflected forms are from Tēzaurs.lv (CC BY-SA 4.0); see lv-forms/NOTICE.md. ' +
-  'Who shares this file must credit the source and use the same licence.';
+  'The file joins data under several licences; its table Source says which, and source_ids say what is from where. ' +
+  'Many forms are from Tēzaurs.lv and Wiktionary (CC BY-SA 4.0); some Livonian translations are CC BY-NC-SA 4.0, ' +
+  'not for commercial use. Who shares this file must credit the sources and follow their licences.';
 
 async function main() {
   if (!['db', 'diff', 'both'].includes(what)) throw new Error('--release must be db, diff or both');
   const repo = repository();
-  const commit = dryRun ? git('rev-parse', 'HEAD') : checkCommitted();
+  const included = await chooseFolders();
+  const commit = dryRun ? git('rev-parse', 'HEAD') : checkCommitted(included);
   const key = dryRun ? '' : token();
   const tag = dataRevision(); // the name of the release and the revision of the data
   const previous = previousRelease();
   if (previous?.version === tag) throw new Error(`there already is a release ${tag}; wait a minute`);
   if (what === 'diff' && !previous) throw new Error(`there is no previous database in ${kept}, so there is no diff to release`);
-  notes(repo, commit, ''); // before the long build, so that a fault in README.md shows at once
+  notes(repo, commit, '', null, included); // before the long build, so that a fault in README.md shows at once
   const folder = mkdtempSync(join(tmpdir(), 'dictionary-'));
   try {
     const file = join(folder, 'dictionary.sqlite');
-    build(file, tag);
+    build(file, tag, included);
     const model = modelVersion(file);
     const NAME = databaseName(model);
     // a diff changes rows only, so there is none between two versions of the data model
@@ -198,7 +232,7 @@ async function main() {
       console.log(`no previous database with data model m${model} is kept here, so there is no diff this time`);
     }
     const assets = [...(what === 'diff' ? [] : [{ name: NAME, file }]), ...(diff ? [diff] : [])];
-    const body = notes(repo, commit, NAME, diff);
+    const body = notes(repo, commit, NAME, diff, included);
     if (dryRun) {
       const list = assets.map((asset) => `${asset.name} (${megabytes(asset.file)})`).join(' and ');
       return console.log(`\n${body}\n\ndry run: ${list} would be released as ${tag} on ${repo}`);

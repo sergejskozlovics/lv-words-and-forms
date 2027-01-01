@@ -1,0 +1,39 @@
+entry: grupa
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - grupa
+          - "grupys, grupas"
+      - id: genitive
+        values:
+          - "grupys, grupas"
+          - grupu
+      - id: dative
+        values:
+          - grupai
+          - grupom
+      - id: accusative
+        values:
+          - grupu
+          - "grupys, grupas"
+      - id: locative
+        values:
+          - grupā
+          - grupuos
+      - id: vocative
+        values:
+          - grup
+          - grupys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

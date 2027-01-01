@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   jag = "part" in Wiktionary
+#   jag: together in 27 sentence pairs of liv4ever, score 0.85
+#   vȯzā = "part" in Wiktionary
+entry: "daļa"
+liv:
+  - "jag"
+  - "vȯzā"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/jag#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["jag"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/v%C8%AFz%C4%81#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["vȯzā"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["jag"]

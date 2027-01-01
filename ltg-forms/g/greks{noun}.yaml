@@ -1,0 +1,39 @@
+entry: greks
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - greks
+          - greki
+      - id: genitive
+        values:
+          - greka
+          - greku
+      - id: dative
+        values:
+          - grekam
+          - grekim
+      - id: accusative
+        values:
+          - greku
+          - grekus
+      - id: locative
+        values:
+          - grekā
+          - grekūs
+      - id: vocative
+        values:
+          - "grek, greks"
+          - greki
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

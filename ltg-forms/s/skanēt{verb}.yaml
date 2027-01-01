@@ -1,0 +1,159 @@
+entry: skanēt
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - skaņu
+          - skanieju
+          - skaniešu
+      - id: second person singular
+        values:
+          - skani
+          - skanieji
+          - skaniesi
+      - id: third person singular
+        values:
+          - skaņ
+          - skanēja
+          - skanēs
+      - id: first person plural
+        values:
+          - skanim
+          - skaniejom
+          - skanēsim
+      - id: second person plural
+        values:
+          - skanit
+          - skaniejot
+          - skanēsit
+      - id: third person plural
+        values:
+          - skaņ
+          - skanēja
+          - skanēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - skani
+      - id: second person plural
+        values:
+          - skanit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - skaņūt
+          - skaņs
+          - "skaņūts, skaņūši"
+          - skaņūte
+          - "skaņūts, skaņūšys"
+      - id: future
+        values:
+          - skaniešūt
+          - skanieškys
+          - "skanieškūts, skanieškūši"
+          - skanieškūte
+          - "skanieškūts, skanieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - skanātum
+      - id: second person singular
+        values:
+          - skanētim
+      - id: third person singular
+        values:
+          - skanātu
+      - id: first person plural
+        values:
+          - skanātumem
+      - id: second person plural
+        values:
+          - skanātumet
+      - id: third person plural
+        values:
+          - skanātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoskaņ
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - skaņūšs
+          - skaņūši
+          - skaņūša
+          - "skaņūšys, skaņūšas"
+      - id: partly declinable
+        values:
+          - skanādams
+          - skanādami
+          - skanādama
+          - skanādamys
+      - id: past active
+        values:
+          - skaniejs
+          - skaniejuši
+          - skaniejuse
+          - "skaniejušys, skaniejušas"
+      - id: present passive
+        values:
+          - skaņams
+          - skaņami
+          - skaņama
+          - "skaņamys, skaņamas"
+      - id: past passive
+        values:
+          - skanāts
+          - skanāti
+          - skanāta
+          - "skanātys, skanātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - skanēt
+      - id: supine
+        values:
+          - skanātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

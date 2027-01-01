@@ -1,0 +1,27 @@
+# not checked by a person; see README.md
+#   jedmõl = "before" in Wiktionary
+#   jedmõl: together in 26 sentence pairs of liv4ever, score 0.69
+#   jeds = "before" in Wiktionary
+#   jedsõ = "before" in Wiktionary
+entry: "pirms"
+liv:
+  - "jedmõl"
+  - "jeds"
+  - "jedsõ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/jedm%C3%B5l#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["jedmõl"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/jeds#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["jeds"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/jeds%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["jedsõ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["jedmõl"]

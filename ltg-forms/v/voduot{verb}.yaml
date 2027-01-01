@@ -1,0 +1,159 @@
+entry: voduot
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vodoju
+          - "voduoju, vodovu"
+          - voduošu
+      - id: second person singular
+        values:
+          - vodoj
+          - "voduoji, vodovi"
+          - voduosi
+      - id: third person singular
+        values:
+          - vodoj
+          - "voduoja, vodova"
+          - voduos
+      - id: first person plural
+        values:
+          - vodojam
+          - "voduojom, vodovom"
+          - voduosim
+      - id: second person plural
+        values:
+          - vodojat
+          - "voduojot, vodovot"
+          - voduosit
+      - id: third person plural
+        values:
+          - vodoj
+          - "voduoja, vodova"
+          - voduos
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vodoj
+      - id: second person plural
+        values:
+          - vodojit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vodojūt
+          - vodojs
+          - "vodojūts, vodojūši"
+          - vodojūte
+          - "vodojūts, vodojūšys"
+      - id: future
+        values:
+          - voduošūt
+          - voduoškys
+          - "voduoškūts, voduoškūši"
+          - voduoškūte
+          - "voduoškūts, voduoškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - voduotum
+      - id: second person singular
+        values:
+          - voduotim
+      - id: third person singular
+        values:
+          - voduotu
+      - id: first person plural
+        values:
+          - voduotumem
+      - id: second person plural
+        values:
+          - voduotumet
+      - id: third person plural
+        values:
+          - voduotu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juovodoj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vodojūšs
+          - vodojūši
+          - vodojūša
+          - "vodojūšys, vodojūšas"
+      - id: partly declinable
+        values:
+          - voduodams
+          - voduodami
+          - voduodama
+          - voduodamys
+      - id: past active
+        values:
+          - voduojs
+          - voduojuši
+          - voduojuse
+          - "voduojušys, voduojušas"
+      - id: present passive
+        values:
+          - vodojams
+          - vodojami
+          - vodojama
+          - "vodojamys, vodojamas"
+      - id: past passive
+        values:
+          - voduots
+          - voduoti
+          - voduota
+          - "voduotys, voduotas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - voduot
+      - id: supine
+        values:
+          - voduotu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

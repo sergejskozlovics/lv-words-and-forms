@@ -1,0 +1,159 @@
+entry: gaļdeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - goldu
+          - gaļdeju
+          - gaļdeišu
+      - id: second person singular
+        values:
+          - goldi
+          - gaļdeji
+          - gaļdeisi
+      - id: third person singular
+        values:
+          - golda
+          - gaļdeja
+          - gaļdeis
+      - id: first person plural
+        values:
+          - goldom
+          - gaļdejom
+          - gaļdeisim
+      - id: second person plural
+        values:
+          - goldot
+          - gaļdejot
+          - gaļdeisit
+      - id: third person plural
+        values:
+          - golda
+          - gaļdeja
+          - gaļdeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - goldi
+      - id: second person plural
+        values:
+          - goldit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - goldūt
+          - golds
+          - "goldūts, goldūši"
+          - goldūte
+          - "goldūts, goldūšys"
+      - id: future
+        values:
+          - gaļdeišūt
+          - gaļdeiškys
+          - "gaļdeiškūts, gaļdeiškūši"
+          - gaļdeiškūte
+          - "gaļdeiškūts, gaļdeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - gaļdeitum
+      - id: second person singular
+        values:
+          - gaļdeitim
+      - id: third person singular
+        values:
+          - gaļdeitu
+      - id: first person plural
+        values:
+          - gaļdeitumem
+      - id: second person plural
+        values:
+          - gaļdeitumet
+      - id: third person plural
+        values:
+          - gaļdeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juogolda
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - goldūšs
+          - goldūši
+          - goldūša
+          - "goldūšys, goldūšas"
+      - id: partly declinable
+        values:
+          - gaļdeidams
+          - gaļdeidami
+          - gaļdeidama
+          - gaļdeidamys
+      - id: past active
+        values:
+          - gaļdejs
+          - gaļdejuši
+          - gaļdejuse
+          - "gaļdejušys, gaļdejušas"
+      - id: present passive
+        values:
+          - goldoms
+          - goldomi
+          - goldoma
+          - "goldomys, goldomas"
+      - id: past passive
+        values:
+          - gaļdeits
+          - gaļdeiti
+          - gaļdeita
+          - "gaļdeitys, gaļdeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - gaļdeit
+      - id: supine
+        values:
+          - gaļdeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

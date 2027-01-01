@@ -57,7 +57,9 @@ Tags: `common-gender compound plural-only singular-only ai unsure sk proscribed 
 * `python3 agent-skills/dict_tools.py format|clean-refs|rebuild` – maintenance.
 * `python3 agent-skills/find_refs.py WORD` – where a word lives and what points at it.
 
-Translations into other languages go to `lv2<target>-translations/`. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE`, inside it: whoever adds translations puts there the licence under which they are shared.
+`lv-words/` **must remain public domain** (CC0 1.0): nothing copied from licensed sources, no `sources:` key; see [`sources:` and `references:`](yaml-format-for-agents.md#sources-and-references).
+
+Translations into other languages go to `lv2<target>-translations/`. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE` (or `LICENSE-<licence>` files), inside it: whoever adds translations puts there the licence under which they are shared.
 See section 9 of [yaml-format-for-agents.md](yaml-format-for-agents.md).
 
 After any change: run the checker. `dict_tools.py rebuild` is needed only when you want the generated lists.

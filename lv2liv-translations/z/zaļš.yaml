@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   ǭļaz = "green" in Wiktionary
+#   ǭļaz: together in 8 sentence pairs of liv4ever, score 0.55
+#   mõltsi = "green" in Wiktionary
+entry: "zaļš"
+liv:
+  - "ǭļaz"
+  - "mõltsi"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/%C5%8D%C4%BCaz#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["ǭļaz"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/m%C3%B5ltsi#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["mõltsi"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["ǭļaz"]

@@ -1,0 +1,159 @@
+entry: taurēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - taureju
+          - taurieju
+          - tauriešu
+      - id: second person singular
+        values:
+          - taurej
+          - taurieji
+          - tauriesi
+      - id: third person singular
+        values:
+          - taurej
+          - taurēja
+          - taurēs
+      - id: first person plural
+        values:
+          - taurejam
+          - tauriejom
+          - taurēsim
+      - id: second person plural
+        values:
+          - taurejat
+          - tauriejot
+          - taurēsit
+      - id: third person plural
+        values:
+          - taurej
+          - taurēja
+          - taurēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - taurej
+      - id: second person plural
+        values:
+          - taurejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - taurejūt
+          - taurejs
+          - "taurejūts, taurejūši"
+          - taurejūte
+          - "taurejūts, taurejūšys"
+      - id: future
+        values:
+          - tauriešūt
+          - taurieškys
+          - "taurieškūts, taurieškūši"
+          - taurieškūte
+          - "taurieškūts, taurieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - taurātum
+      - id: second person singular
+        values:
+          - taurētim
+      - id: third person singular
+        values:
+          - taurātu
+      - id: first person plural
+        values:
+          - taurātumem
+      - id: second person plural
+        values:
+          - taurātumet
+      - id: third person plural
+        values:
+          - taurātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juotaurej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - taurejūšs
+          - taurejūši
+          - taurejūša
+          - "taurejūšys, taurejūšas"
+      - id: partly declinable
+        values:
+          - taurādams
+          - taurādami
+          - taurādama
+          - taurādamys
+      - id: past active
+        values:
+          - tauriejs
+          - tauriejuši
+          - tauriejuse
+          - "tauriejušys, tauriejušas"
+      - id: present passive
+        values:
+          - taurejams
+          - taurejami
+          - taurejama
+          - "taurejamys, taurejamas"
+      - id: past passive
+        values:
+          - taurāts
+          - taurāti
+          - taurāta
+          - "taurātys, taurātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - taurēt
+      - id: supine
+        values:
+          - taurātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

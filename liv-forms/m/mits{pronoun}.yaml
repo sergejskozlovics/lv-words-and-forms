@@ -1,0 +1,46 @@
+entry: mits
+part-of-speech: pronoun
+tables:
+  - type: base table
+    declension: 11
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - mits
+          - mitsmõd
+      - id: genitive
+        values:
+          - mits
+          - mitsmõd
+      - id: partitive
+        values:
+          - mits
+          - mitsmidi
+      - id: dative
+        values:
+          - mitsõn
+          - mitsmõdõn
+      - id: instrumental
+        values:
+          - mitsõks
+          - mitsmõdõks
+      - id: illative
+        values:
+          - "mitsõ, mitsõz"
+          - mitsmiž
+      - id: inessive
+        values:
+          - mitsõs
+          - mitsmis
+      - id: elative
+        values:
+          - mitsõs
+          - mitsmist
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/mits#Livonian"
+    licence: "CC BY-SA 4.0"

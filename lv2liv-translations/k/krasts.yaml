@@ -1,0 +1,22 @@
+# not checked by a person; see README.md
+#   rānda: together in 30 sentence pairs of liv4ever, score 0.63
+#   aigā = "shore" in Wiktionary
+#   kūolta = "shore" in Wiktionary
+entry: "krasts"
+liv:
+  - "rānda"
+  - "aigā"
+  - "kūolta"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/aig%C4%81#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["aigā"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/k%C5%ABolta#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kūolta"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["rānda"]

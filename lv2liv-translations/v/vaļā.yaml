@@ -1,0 +1,24 @@
+# not checked by a person; see README.md
+#   vāldiņ = "open" in Wiktionary
+#   (of result) vāldiņ: together in 39 sentence pairs of liv4ever, score 0.72
+#   vāldiž = "open" in Wiktionary
+entry: "vaļā"
+liv:
+  - "(of result) vāldiņ"
+  - "(of state, predicative) vāldiž"
+collocations:
+  - lv: "palaist vaļā"
+    liv: "vāldiņ laskõ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/v%C4%81ldi%C5%86#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["(of result) vāldiņ"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/v%C4%81ldi%C5%BE#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["(of state, predicative) vāldiž"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["(of result) vāldiņ", "palaist vaļā"]

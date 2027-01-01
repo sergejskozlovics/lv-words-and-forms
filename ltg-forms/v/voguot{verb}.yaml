@@ -1,0 +1,159 @@
+entry: voguot
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vogoju
+          - "voguoju, vogovu"
+          - voguošu
+      - id: second person singular
+        values:
+          - vogoj
+          - "voguoji, vogovi"
+          - voguosi
+      - id: third person singular
+        values:
+          - vogoj
+          - "voguoja, vogova"
+          - voguos
+      - id: first person plural
+        values:
+          - vogojam
+          - "voguojom, vogovom"
+          - voguosim
+      - id: second person plural
+        values:
+          - vogojat
+          - "voguojot, vogovot"
+          - voguosit
+      - id: third person plural
+        values:
+          - vogoj
+          - "voguoja, vogova"
+          - voguos
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vogoj
+      - id: second person plural
+        values:
+          - vogojit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vogojūt
+          - vogojs
+          - "vogojūts, vogojūši"
+          - vogojūte
+          - "vogojūts, vogojūšys"
+      - id: future
+        values:
+          - voguošūt
+          - voguoškys
+          - "voguoškūts, voguoškūši"
+          - voguoškūte
+          - "voguoškūts, voguoškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - voguotum
+      - id: second person singular
+        values:
+          - voguotim
+      - id: third person singular
+        values:
+          - voguotu
+      - id: first person plural
+        values:
+          - voguotumem
+      - id: second person plural
+        values:
+          - voguotumet
+      - id: third person plural
+        values:
+          - voguotu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juovogoj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vogojūšs
+          - vogojūši
+          - vogojūša
+          - "vogojūšys, vogojūšas"
+      - id: partly declinable
+        values:
+          - voguodams
+          - voguodami
+          - voguodama
+          - voguodamys
+      - id: past active
+        values:
+          - voguojs
+          - voguojuši
+          - voguojuse
+          - "voguojušys, voguojušas"
+      - id: present passive
+        values:
+          - vogojams
+          - vogojami
+          - vogojama
+          - "vogojamys, vogojamas"
+      - id: past passive
+        values:
+          - voguots
+          - voguoti
+          - voguota
+          - "voguotys, voguotas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - voguot
+      - id: supine
+        values:
+          - voguotu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

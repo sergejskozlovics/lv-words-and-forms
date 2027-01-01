@@ -1,0 +1,159 @@
+entry: laseit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - losu
+          - laseju
+          - laseišu
+      - id: second person singular
+        values:
+          - losi
+          - laseji
+          - laseisi
+      - id: third person singular
+        values:
+          - losa
+          - laseja
+          - laseis
+      - id: first person plural
+        values:
+          - losom
+          - lasejom
+          - laseisim
+      - id: second person plural
+        values:
+          - losot
+          - lasejot
+          - laseisit
+      - id: third person plural
+        values:
+          - losa
+          - laseja
+          - laseis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - losi
+      - id: second person plural
+        values:
+          - losit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - losūt
+          - loss
+          - "losūts, losūši"
+          - losūte
+          - "losūts, losūšys"
+      - id: future
+        values:
+          - laseišūt
+          - laseiškys
+          - "laseiškūts, laseiškūši"
+          - laseiškūte
+          - "laseiškūts, laseiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - laseitum
+      - id: second person singular
+        values:
+          - laseitim
+      - id: third person singular
+        values:
+          - laseitu
+      - id: first person plural
+        values:
+          - laseitumem
+      - id: second person plural
+        values:
+          - laseitumet
+      - id: third person plural
+        values:
+          - laseitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juolosa
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - losūšs
+          - losūši
+          - losūša
+          - "losūšys, losūšas"
+      - id: partly declinable
+        values:
+          - laseidams
+          - laseidami
+          - laseidama
+          - laseidamys
+      - id: past active
+        values:
+          - lasejs
+          - lasejuši
+          - lasejuse
+          - "lasejušys, lasejušas"
+      - id: present passive
+        values:
+          - losoms
+          - losomi
+          - losoma
+          - "losomys, losomas"
+      - id: past passive
+        values:
+          - laseits
+          - laseiti
+          - laseita
+          - "laseitys, laseitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - laseit
+      - id: supine
+        values:
+          - laseitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

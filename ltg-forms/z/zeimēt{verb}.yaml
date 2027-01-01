@@ -1,0 +1,159 @@
+entry: zeimēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - zeimeju
+          - zeimieju
+          - zeimiešu
+      - id: second person singular
+        values:
+          - zeimej
+          - zeimieji
+          - zeimiesi
+      - id: third person singular
+        values:
+          - zeimej
+          - zeimēja
+          - zeimēs
+      - id: first person plural
+        values:
+          - zeimejam
+          - zeimiejom
+          - zeimēsim
+      - id: second person plural
+        values:
+          - zeimejat
+          - zeimiejot
+          - zeimēsit
+      - id: third person plural
+        values:
+          - zeimej
+          - zeimēja
+          - zeimēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - zeimej
+      - id: second person plural
+        values:
+          - zeimejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - zeimejūt
+          - zeimejs
+          - "zeimejūts, zeimejūši"
+          - zeimejūte
+          - "zeimejūts, zeimejūšys"
+      - id: future
+        values:
+          - zeimiešūt
+          - zeimieškys
+          - "zeimieškūts, zeimieškūši"
+          - zeimieškūte
+          - "zeimieškūts, zeimieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - zeimātum
+      - id: second person singular
+        values:
+          - zeimētim
+      - id: third person singular
+        values:
+          - zeimātu
+      - id: first person plural
+        values:
+          - zeimātumem
+      - id: second person plural
+        values:
+          - zeimātumet
+      - id: third person plural
+        values:
+          - zeimātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juozeimej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - zeimejūšs
+          - zeimejūši
+          - zeimejūša
+          - "zeimejūšys, zeimejūšas"
+      - id: partly declinable
+        values:
+          - zeimādams
+          - zeimādami
+          - zeimādama
+          - zeimādamys
+      - id: past active
+        values:
+          - zeimiejs
+          - zeimiejuši
+          - zeimiejuse
+          - "zeimiejušys, zeimiejušas"
+      - id: present passive
+        values:
+          - zeimejams
+          - zeimejami
+          - zeimejama
+          - "zeimejamys, zeimejamas"
+      - id: past passive
+        values:
+          - zeimāts
+          - zeimāti
+          - zeimāta
+          - "zeimātys, zeimātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - zeimēt
+      - id: supine
+        values:
+          - zeimātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

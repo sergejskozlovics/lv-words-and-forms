@@ -1,0 +1,159 @@
+entry: teireit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - teireju
+          - teireju
+          - teireišu
+      - id: second person singular
+        values:
+          - teirej
+          - teireji
+          - teireisi
+      - id: third person singular
+        values:
+          - teirej
+          - teireja
+          - teireis
+      - id: first person plural
+        values:
+          - teirejam
+          - teirejom
+          - teireisim
+      - id: second person plural
+        values:
+          - teirejat
+          - teirejot
+          - teireisit
+      - id: third person plural
+        values:
+          - teirej
+          - teireja
+          - teireis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - teirej
+      - id: second person plural
+        values:
+          - teirejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - teirejūt
+          - teirejs
+          - "teirejūts, teirejūši"
+          - teirejūte
+          - "teirejūts, teirejūšys"
+      - id: future
+        values:
+          - teireišūt
+          - teireiškys
+          - "teireiškūts, teireiškūši"
+          - teireiškūte
+          - "teireiškūts, teireiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - teireitum
+      - id: second person singular
+        values:
+          - teireitim
+      - id: third person singular
+        values:
+          - teireitu
+      - id: first person plural
+        values:
+          - teireitumem
+      - id: second person plural
+        values:
+          - teireitumet
+      - id: third person plural
+        values:
+          - teireitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoteirej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - teirejūšs
+          - teirejūši
+          - teirejūša
+          - "teirejūšys, teirejūšas"
+      - id: partly declinable
+        values:
+          - teireidams
+          - teireidami
+          - teireidama
+          - teireidamys
+      - id: past active
+        values:
+          - teirejs
+          - teirejuši
+          - teirejuse
+          - "teirejušys, teirejušas"
+      - id: present passive
+        values:
+          - teirejams
+          - teirejami
+          - teirejama
+          - "teirejamys, teirejamas"
+      - id: past passive
+        values:
+          - teireits
+          - teireiti
+          - teireita
+          - "teireitys, teireitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - teireit
+      - id: supine
+        values:
+          - teireitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

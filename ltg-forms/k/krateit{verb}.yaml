@@ -1,0 +1,159 @@
+entry: krateit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - krotu
+          - krateju
+          - krateišu
+      - id: second person singular
+        values:
+          - kroti
+          - krateji
+          - krateisi
+      - id: third person singular
+        values:
+          - krota
+          - krateja
+          - krateis
+      - id: first person plural
+        values:
+          - krotom
+          - kratejom
+          - krateisim
+      - id: second person plural
+        values:
+          - krotot
+          - kratejot
+          - krateisit
+      - id: third person plural
+        values:
+          - krota
+          - krateja
+          - krateis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kroti
+      - id: second person plural
+        values:
+          - krotit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - krotūt
+          - krots
+          - "krotūts, krotūši"
+          - krotūte
+          - "krotūts, krotūšys"
+      - id: future
+        values:
+          - krateišūt
+          - krateiškys
+          - "krateiškūts, krateiškūši"
+          - krateiškūte
+          - "krateiškūts, krateiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - krateitum
+      - id: second person singular
+        values:
+          - krateitim
+      - id: third person singular
+        values:
+          - krateitu
+      - id: first person plural
+        values:
+          - krateitumem
+      - id: second person plural
+        values:
+          - krateitumet
+      - id: third person plural
+        values:
+          - krateitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juokrota
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - krotūšs
+          - krotūši
+          - krotūša
+          - "krotūšys, krotūšas"
+      - id: partly declinable
+        values:
+          - krateidams
+          - krateidami
+          - krateidama
+          - krateidamys
+      - id: past active
+        values:
+          - kratejs
+          - kratejuši
+          - kratejuse
+          - "kratejušys, kratejušas"
+      - id: present passive
+        values:
+          - krotoms
+          - krotomi
+          - krotoma
+          - "krotomys, krotomas"
+      - id: past passive
+        values:
+          - krateits
+          - krateiti
+          - krateita
+          - "krateitys, krateitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - krateit
+      - id: supine
+        values:
+          - krateitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

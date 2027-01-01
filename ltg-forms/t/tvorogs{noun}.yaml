@@ -1,0 +1,39 @@
+entry: tvorogs
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - tvorogs
+          - tvorogi
+      - id: genitive
+        values:
+          - tvoroga
+          - tvorogu
+      - id: dative
+        values:
+          - tvorogam
+          - tvorogim
+      - id: accusative
+        values:
+          - tvorogu
+          - tvorogus
+      - id: locative
+        values:
+          - tvorogā
+          - tvorogūs
+      - id: vocative
+        values:
+          - "tvorog, tvorogs"
+          - tvorogi
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

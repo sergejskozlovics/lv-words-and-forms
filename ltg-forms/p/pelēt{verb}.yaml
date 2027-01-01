@@ -1,0 +1,159 @@
+entry: pelēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - peleju
+          - pelieju
+          - peliešu
+      - id: second person singular
+        values:
+          - pelej
+          - pelieji
+          - peliesi
+      - id: third person singular
+        values:
+          - pelej
+          - pelēja
+          - pelēs
+      - id: first person plural
+        values:
+          - pelejam
+          - peliejom
+          - pelēsim
+      - id: second person plural
+        values:
+          - pelejat
+          - peliejot
+          - pelēsit
+      - id: third person plural
+        values:
+          - pelej
+          - pelēja
+          - pelēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pelej
+      - id: second person plural
+        values:
+          - pelejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pelejūt
+          - pelejs
+          - "pelejūts, pelejūši"
+          - pelejūte
+          - "pelejūts, pelejūšys"
+      - id: future
+        values:
+          - peliešūt
+          - pelieškys
+          - "pelieškūts, pelieškūši"
+          - pelieškūte
+          - "pelieškūts, pelieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - pelātum
+      - id: second person singular
+        values:
+          - pelētim
+      - id: third person singular
+        values:
+          - pelātu
+      - id: first person plural
+        values:
+          - pelātumem
+      - id: second person plural
+        values:
+          - pelātumet
+      - id: third person plural
+        values:
+          - pelātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juopelej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pelejūšs
+          - pelejūši
+          - pelejūša
+          - "pelejūšys, pelejūšas"
+      - id: partly declinable
+        values:
+          - pelādams
+          - pelādami
+          - pelādama
+          - pelādamys
+      - id: past active
+        values:
+          - peliejs
+          - peliejuši
+          - peliejuse
+          - "peliejušys, peliejušas"
+      - id: present passive
+        values:
+          - pelejams
+          - pelejami
+          - pelejama
+          - "pelejamys, pelejamas"
+      - id: past passive
+        values:
+          - pelāts
+          - pelāti
+          - pelāta
+          - "pelātys, pelātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - pelēt
+      - id: supine
+        values:
+          - pelātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

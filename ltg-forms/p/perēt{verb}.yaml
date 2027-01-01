@@ -1,0 +1,159 @@
+entry: perēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pereju
+          - perieju
+          - periešu
+      - id: second person singular
+        values:
+          - perej
+          - perieji
+          - periesi
+      - id: third person singular
+        values:
+          - perej
+          - perēja
+          - perēs
+      - id: first person plural
+        values:
+          - perejam
+          - periejom
+          - perēsim
+      - id: second person plural
+        values:
+          - perejat
+          - periejot
+          - perēsit
+      - id: third person plural
+        values:
+          - perej
+          - perēja
+          - perēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - perej
+      - id: second person plural
+        values:
+          - perejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - perejūt
+          - perejs
+          - "perejūts, perejūši"
+          - perejūte
+          - "perejūts, perejūšys"
+      - id: future
+        values:
+          - periešūt
+          - perieškys
+          - "perieškūts, perieškūši"
+          - perieškūte
+          - "perieškūts, perieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - perātum
+      - id: second person singular
+        values:
+          - perētim
+      - id: third person singular
+        values:
+          - perātu
+      - id: first person plural
+        values:
+          - perātumem
+      - id: second person plural
+        values:
+          - perātumet
+      - id: third person plural
+        values:
+          - perātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoperej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - perejūšs
+          - perejūši
+          - perejūša
+          - "perejūšys, perejūšas"
+      - id: partly declinable
+        values:
+          - perādams
+          - perādami
+          - perādama
+          - perādamys
+      - id: past active
+        values:
+          - periejs
+          - periejuši
+          - periejuse
+          - "periejušys, periejušas"
+      - id: present passive
+        values:
+          - perejams
+          - perejami
+          - perejama
+          - "perejamys, perejamas"
+      - id: past passive
+        values:
+          - perāts
+          - perāti
+          - perāta
+          - "perātys, perātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - perēt
+      - id: supine
+        values:
+          - perātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

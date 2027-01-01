@@ -1,0 +1,159 @@
+entry: laupeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - laupu
+          - laupeju
+          - laupeišu
+      - id: second person singular
+        values:
+          - laupi
+          - laupeji
+          - laupeisi
+      - id: third person singular
+        values:
+          - laupa
+          - laupeja
+          - laupeis
+      - id: first person plural
+        values:
+          - laupom
+          - laupejom
+          - laupeisim
+      - id: second person plural
+        values:
+          - laupot
+          - laupejot
+          - laupeisit
+      - id: third person plural
+        values:
+          - laupa
+          - laupeja
+          - laupeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - laupi
+      - id: second person plural
+        values:
+          - laupit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - laupūt
+          - laups
+          - "laupūts, laupūši"
+          - laupūte
+          - "laupūts, laupūšys"
+      - id: future
+        values:
+          - laupeišūt
+          - laupeiškys
+          - "laupeiškūts, laupeiškūši"
+          - laupeiškūte
+          - "laupeiškūts, laupeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - laupeitum
+      - id: second person singular
+        values:
+          - laupeitim
+      - id: third person singular
+        values:
+          - laupeitu
+      - id: first person plural
+        values:
+          - laupeitumem
+      - id: second person plural
+        values:
+          - laupeitumet
+      - id: third person plural
+        values:
+          - laupeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juolaupa
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - laupūšs
+          - laupūši
+          - laupūša
+          - "laupūšys, laupūšas"
+      - id: partly declinable
+        values:
+          - laupeidams
+          - laupeidami
+          - laupeidama
+          - laupeidamys
+      - id: past active
+        values:
+          - laupejs
+          - laupejuši
+          - laupejuse
+          - "laupejušys, laupejušas"
+      - id: present passive
+        values:
+          - laupoms
+          - laupomi
+          - laupoma
+          - "laupomys, laupomas"
+      - id: past passive
+        values:
+          - laupeits
+          - laupeiti
+          - laupeita
+          - "laupeitys, laupeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - laupeit
+      - id: supine
+        values:
+          - laupeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

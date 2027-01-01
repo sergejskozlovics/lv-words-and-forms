@@ -1,0 +1,159 @@
+entry: vuoreit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vuoreju
+          - vuoreju
+          - vuoreišu
+      - id: second person singular
+        values:
+          - vuorej
+          - vuoreji
+          - vuoreisi
+      - id: third person singular
+        values:
+          - vuorej
+          - vuoreja
+          - vuoreis
+      - id: first person plural
+        values:
+          - vuorejam
+          - vuorejom
+          - vuoreisim
+      - id: second person plural
+        values:
+          - vuorejat
+          - vuorejot
+          - vuoreisit
+      - id: third person plural
+        values:
+          - vuorej
+          - vuoreja
+          - vuoreis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vuorej
+      - id: second person plural
+        values:
+          - vuorejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vuorejūt
+          - vuorejs
+          - "vuorejūts, vuorejūši"
+          - vuorejūte
+          - "vuorejūts, vuorejūšys"
+      - id: future
+        values:
+          - vuoreišūt
+          - vuoreiškys
+          - "vuoreiškūts, vuoreiškūši"
+          - vuoreiškūte
+          - "vuoreiškūts, vuoreiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - vuoreitum
+      - id: second person singular
+        values:
+          - vuoreitim
+      - id: third person singular
+        values:
+          - vuoreitu
+      - id: first person plural
+        values:
+          - vuoreitumem
+      - id: second person plural
+        values:
+          - vuoreitumet
+      - id: third person plural
+        values:
+          - vuoreitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juovuorej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vuorejūšs
+          - vuorejūši
+          - vuorejūša
+          - "vuorejūšys, vuorejūšas"
+      - id: partly declinable
+        values:
+          - vuoreidams
+          - vuoreidami
+          - vuoreidama
+          - vuoreidamys
+      - id: past active
+        values:
+          - vuorejs
+          - vuorejuši
+          - vuorejuse
+          - "vuorejušys, vuorejušas"
+      - id: present passive
+        values:
+          - vuorejams
+          - vuorejami
+          - vuorejama
+          - "vuorejamys, vuorejamas"
+      - id: past passive
+        values:
+          - vuoreits
+          - vuoreiti
+          - vuoreita
+          - "vuoreitys, vuoreitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - vuoreit
+      - id: supine
+        values:
+          - vuoreitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

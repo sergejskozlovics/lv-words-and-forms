@@ -1,0 +1,159 @@
+entry: struopēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - struopeju
+          - struopieju
+          - struopiešu
+      - id: second person singular
+        values:
+          - struopej
+          - struopieji
+          - struopiesi
+      - id: third person singular
+        values:
+          - struopej
+          - struopēja
+          - struopēs
+      - id: first person plural
+        values:
+          - struopejam
+          - struopiejom
+          - struopēsim
+      - id: second person plural
+        values:
+          - struopejat
+          - struopiejot
+          - struopēsit
+      - id: third person plural
+        values:
+          - struopej
+          - struopēja
+          - struopēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - struopej
+      - id: second person plural
+        values:
+          - struopejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - struopejūt
+          - struopejs
+          - "struopejūts, struopejūši"
+          - struopejūte
+          - "struopejūts, struopejūšys"
+      - id: future
+        values:
+          - struopiešūt
+          - struopieškys
+          - "struopieškūts, struopieškūši"
+          - struopieškūte
+          - "struopieškūts, struopieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - struopātum
+      - id: second person singular
+        values:
+          - struopētim
+      - id: third person singular
+        values:
+          - struopātu
+      - id: first person plural
+        values:
+          - struopātumem
+      - id: second person plural
+        values:
+          - struopātumet
+      - id: third person plural
+        values:
+          - struopātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juostruopej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - struopejūšs
+          - struopejūši
+          - struopejūša
+          - "struopejūšys, struopejūšas"
+      - id: partly declinable
+        values:
+          - struopādams
+          - struopādami
+          - struopādama
+          - struopādamys
+      - id: past active
+        values:
+          - struopiejs
+          - struopiejuši
+          - struopiejuse
+          - "struopiejušys, struopiejušas"
+      - id: present passive
+        values:
+          - struopejams
+          - struopejami
+          - struopejama
+          - "struopejamys, struopejamas"
+      - id: past passive
+        values:
+          - struopāts
+          - struopāti
+          - struopāta
+          - "struopātys, struopātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - struopēt
+      - id: supine
+        values:
+          - struopātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

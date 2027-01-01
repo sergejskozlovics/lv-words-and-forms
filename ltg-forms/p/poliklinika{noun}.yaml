@@ -1,0 +1,39 @@
+entry: poliklinika
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - poliklinika
+          - "poliklinikys, poliklinikas"
+      - id: genitive
+        values:
+          - "poliklinikys, poliklinikas"
+          - polikliniku
+      - id: dative
+        values:
+          - poliklinikai
+          - poliklinikom
+      - id: accusative
+        values:
+          - polikliniku
+          - "poliklinikys, poliklinikas"
+      - id: locative
+        values:
+          - poliklinikā
+          - poliklinikuos
+      - id: vocative
+        values:
+          - poliklinik
+          - poliklinikys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

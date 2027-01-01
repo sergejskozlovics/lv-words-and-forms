@@ -1,0 +1,159 @@
+entry: pamiereit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pamiereju
+          - pamiereju
+          - pamiereišu
+      - id: second person singular
+        values:
+          - pamierej
+          - pamiereji
+          - pamiereisi
+      - id: third person singular
+        values:
+          - pamierej
+          - pamiereja
+          - pamiereis
+      - id: first person plural
+        values:
+          - pamierejam
+          - pamierejom
+          - pamiereisim
+      - id: second person plural
+        values:
+          - pamierejat
+          - pamierejot
+          - pamiereisit
+      - id: third person plural
+        values:
+          - pamierej
+          - pamiereja
+          - pamiereis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pamierej
+      - id: second person plural
+        values:
+          - pamierejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pamierejūt
+          - pamierejs
+          - "pamierejūts, pamierejūši"
+          - pamierejūte
+          - "pamierejūts, pamierejūšys"
+      - id: future
+        values:
+          - pamiereišūt
+          - pamiereiškys
+          - "pamiereiškūts, pamiereiškūši"
+          - pamiereiškūte
+          - "pamiereiškūts, pamiereiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - pamiereitum
+      - id: second person singular
+        values:
+          - pamiereitim
+      - id: third person singular
+        values:
+          - pamiereitu
+      - id: first person plural
+        values:
+          - pamiereitumem
+      - id: second person plural
+        values:
+          - pamiereitumet
+      - id: third person plural
+        values:
+          - pamiereitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juopamierej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pamierejūšs
+          - pamierejūši
+          - pamierejūša
+          - "pamierejūšys, pamierejūšas"
+      - id: partly declinable
+        values:
+          - pamiereidams
+          - pamiereidami
+          - pamiereidama
+          - pamiereidamys
+      - id: past active
+        values:
+          - pamierejs
+          - pamierejuši
+          - pamierejuse
+          - "pamierejušys, pamierejušas"
+      - id: present passive
+        values:
+          - pamierejams
+          - pamierejami
+          - pamierejama
+          - "pamierejamys, pamierejamas"
+      - id: past passive
+        values:
+          - pamiereits
+          - pamiereiti
+          - pamiereita
+          - "pamiereitys, pamiereitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - pamiereit
+      - id: supine
+        values:
+          - pamiereitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

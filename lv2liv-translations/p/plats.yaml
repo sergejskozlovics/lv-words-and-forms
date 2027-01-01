@@ -1,0 +1,27 @@
+# not checked by a person; see README.md
+#   laigā = "wide" in Wiktionary
+#   laigā: together in 8 sentence pairs of liv4ever, score 0.90
+#   sūr = "wide" in Wiktionary
+#   laigit = "wide" in Wiktionary
+entry: "plats"
+liv:
+  - "laigā"
+  - "sūr"
+  - "(with quantity) laigit"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/laig%C4%81#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["laigā"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/s%C5%ABr#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["sūr"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/laigit#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["(with quantity) laigit"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["laigā"]

@@ -48,6 +48,7 @@ classDiagram
         exact_word : TEXT
         search_word : TEXT, index I1 I2
         all_senses_vulgar : INTEGER, index I2
+        source_ids : TEXT ?, JSON array of Source.id
     }
 
     class ExtraInfo {
@@ -69,7 +70,20 @@ classDiagram
 
     class InflectionData {
         id : TEXT PK, index automatic
+        language : TEXT, index I8
+        headword : TEXT, index I8
+        part_of_speech : TEXT
+        source_ids : TEXT ?, JSON array of Source.id
         json : TEXT
+    }
+
+    class Source {
+        id : INTEGER PK, rowid
+        name : TEXT
+        label : TEXT
+        url : TEXT ?
+        licence : TEXT
+        licence_url : TEXT ?
     }
 
     class Mention {
@@ -82,6 +96,7 @@ classDiagram
         text : TEXT
         search_text : TEXT, index I4
         is_vulgar : INTEGER ?
+        source_ids : TEXT ?, JSON array of Source.id
     }
 
     class MentionFullSearch {
@@ -95,6 +110,10 @@ classDiagram
     ExtraInfo "0..*" --> "1" WordEntry : word_id
 
     WordEntry "0..*" ..> "0..*" Tag : tag_ids
+
+    TranslationText "0..*" ..> "0..*" Source : source_ids
+    Mention "0..*" ..> "0..*" Source : source_ids
+    InflectionData "0..*" ..> "0..*" Source : source_ids
 
     WordEntry "1" --> "0..*" EntryReference : see
     WordEntry "1" --> "0..*" EntryReference : see_also
@@ -111,7 +130,7 @@ classDiagram
 
 - **`ModelVersion` has exactly one row**. `model_version` is the version of this data model: whenever
   the model changes, increment `MODEL_VERSION` in `tools/db/rows.js`. The names of the released files
-  end with it: `dictionary_m4.sqlite`.
+  end with it: `dictionary_m5.sqlite`.
 - **`ModelVersion.data_revision`** says which data the file has, as `2026-12-29_04-15`: the name of the
   release, or the time of a local import. A diff changes it from its `<from>` to its `<to>`.
 - **Arrows** point from the table that holds a key to the table that the key refers to.
@@ -140,6 +159,18 @@ classDiagram
 - **`see` and `see_also`** are two lists of `EntryReference` ids in `WordEntry`, in the order they are
   shown. `EntryReference.target_id` is the word referred to. SQLite cannot check the ids in the lists,
   so the import script has to.
+- **`Source`** is one item of the `sources` of a file, once for all files that name it alike. `label`,
+  `url` and `licence_url` are how it is shown: from `source-links.yaml`, else the name, the url of
+  the file and the Creative Commons page of the licence. A `source_ids` column is NULL where nothing
+  has to be credited.
+- **Folders beside `lv-words`** are imported too, those chosen with `--include` (all by default).
+  `lv2<language>-translations/` add translations, descriptions and phrases to the words, as if written
+  in them; a phrase is matched by its Latvian text. A text gets the sources whose `for` names it (a
+  word by itself, a phrase by its Latvian), else those without `for`.
+- **`InflectionData` has the tables of several languages** (`lv-forms`, `<language>-forms`). Outside
+  Latvian the `id` is `<language>/<file name>`, no `WordEntry` names it and no `Mention` row lists
+  its forms. A reader finds the tables of a word's translation by `language`, `headword` (the key of
+  `entry`, as `TranslationText.exact_word`) and `part_of_speech`.
 - **`similar`** lists the words shown as "Did you mean?": those of `confused_with` and those spelled
   differently where a form of one is the headword of the other (*malka* is a form of *malks*), both
   ways. Other meanings of the same headword are left out. The import script computes it. Each item
@@ -179,7 +210,7 @@ Each data endpoint calls one method of `server/dictionary/Dictionary.js`.
 | `GET /dict/search` | `searchWords` | the same, and `TranslationText` again for words that contain the text | I1, I4, FTS5 |
 | `GET /dict/articles` | `lookupWords` | `WordEntry`, `TranslationText`, `Mention`, `ExtraInfo`, `EntryReference`, `Tag` | I1, I3, I5, I7 |
 | `GET /dict/samples` | `sampleWords` | `WordEntry`, `TranslationText` | I3 |
-| `GET /dict/inflections` | `getInflections` | `WordEntry`, `InflectionData` | primary keys |
+| `GET /dict/inflections` | `getInflections` | `WordEntry`, `InflectionData`, `Source` | primary keys, I8 |
 
 ## Indexes
 
@@ -192,6 +223,7 @@ Each data endpoint calls one method of `server/dictionary/Dictionary.js`.
 | I5 | `Mention(word_id, kind, position, language)` | a word's description and phrases |
 | I6 | `WordEntry(inflection_id)` | form → words |
 | I7 | `ExtraInfo(word_id, language)` | showing a word |
+| I8 | `InflectionData(language, headword)` | the tables of a translation |
 
 ```sql
 CREATE INDEX i1_text_search ON TranslationText(language, search_word);
@@ -201,6 +233,7 @@ CREATE INDEX i4_mention_form ON Mention(search_text, inflection_id) WHERE kind =
 CREATE INDEX i5_mention_word ON Mention(word_id, kind, position, language);
 CREATE INDEX i6_words_of_inflection ON WordEntry(inflection_id);
 CREATE INDEX i7_extra_info ON ExtraInfo(word_id, language);
+CREATE INDEX i8_forms_of_word ON InflectionData(language, headword);
 
 -- words inside descriptions and phrases; fill it with the rows whose kind is not 'form'
 CREATE VIRTUAL TABLE MentionFullSearch USING fts5(
@@ -236,6 +269,6 @@ They are left out of the diagram.
 | `lv-words` | `base_form` | never read |
 
 `InflectionData.json` is the whole forms file converted to JSON, unchanged. `GET /dict/inflections`
-sends it as it is, and the page draws the tables from it: `entry`, `part-of-speech`, `variant` and
+sends it with `sources` replaced by the `Source` rows of `source_ids`, and the page draws the tables from it: `entry`, `part-of-speech`, `variant` and
 `tables`, each with `type`, `gender`, `declension`, `conjugation` and `rows`; the row with the id
 `head` names the columns. A word that does not change its form has a file without `tables`.

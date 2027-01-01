@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   tīera = "whole" in Wiktionary
+#   tīera: together in 23 sentence pairs of liv4ever, score 0.98
+#   amā = "whole" in Wiktionary
+entry: "vesels"
+liv:
+  - "tīera"
+  - "(predicative) amā"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/t%C4%ABera#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["tīera"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/am%C4%81#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["(predicative) amā"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["tīera"]

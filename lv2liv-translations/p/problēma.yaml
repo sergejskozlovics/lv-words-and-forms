@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   problēm = "problem" in Wiktionary
+#   problēm: together in 4 sentence pairs of liv4ever, score 0.88
+#   ažā = "problem" in Wiktionary
+entry: "problēma"
+liv:
+  - "problēm"
+  - "ažā"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/probl%C4%93m#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["problēm"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/a%C5%BE%C4%81#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["ažā"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["problēm"]

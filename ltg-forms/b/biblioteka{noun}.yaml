@@ -1,0 +1,39 @@
+entry: biblioteka
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - biblioteka
+          - "bibliotekys, bibliotekas"
+      - id: genitive
+        values:
+          - "bibliotekys, bibliotekas"
+          - biblioteku
+      - id: dative
+        values:
+          - bibliotekai
+          - bibliotekom
+      - id: accusative
+        values:
+          - biblioteku
+          - "bibliotekys, bibliotekas"
+      - id: locative
+        values:
+          - bibliotekā
+          - bibliotekuos
+      - id: vocative
+        values:
+          - bibliotek
+          - bibliotekys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

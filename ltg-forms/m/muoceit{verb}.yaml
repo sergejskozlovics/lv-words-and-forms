@@ -1,0 +1,159 @@
+entry: muoceit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - muocu
+          - muoceju
+          - muoceišu
+      - id: second person singular
+        values:
+          - muoci
+          - muoceji
+          - muoceisi
+      - id: third person singular
+        values:
+          - muoca
+          - muoceja
+          - muoceis
+      - id: first person plural
+        values:
+          - muocom
+          - muocejom
+          - muoceisim
+      - id: second person plural
+        values:
+          - muocot
+          - muocejot
+          - muoceisit
+      - id: third person plural
+        values:
+          - muoca
+          - muoceja
+          - muoceis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - muoci
+      - id: second person plural
+        values:
+          - muocit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - muocūt
+          - muocs
+          - "muocūts, muocūši"
+          - muocūte
+          - "muocūts, muocūšys"
+      - id: future
+        values:
+          - muoceišūt
+          - muoceiškys
+          - "muoceiškūts, muoceiškūši"
+          - muoceiškūte
+          - "muoceiškūts, muoceiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - muoceitum
+      - id: second person singular
+        values:
+          - muoceitim
+      - id: third person singular
+        values:
+          - muoceitu
+      - id: first person plural
+        values:
+          - muoceitumem
+      - id: second person plural
+        values:
+          - muoceitumet
+      - id: third person plural
+        values:
+          - muoceitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juomuoca
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - muocūšs
+          - muocūši
+          - muocūša
+          - "muocūšys, muocūšas"
+      - id: partly declinable
+        values:
+          - muoceidams
+          - muoceidami
+          - muoceidama
+          - muoceidamys
+      - id: past active
+        values:
+          - muocejs
+          - muocejuši
+          - muocejuse
+          - "muocejušys, muocejušas"
+      - id: present passive
+        values:
+          - muocoms
+          - muocomi
+          - muocoma
+          - "muocomys, muocomas"
+      - id: past passive
+        values:
+          - muoceits
+          - muoceiti
+          - muoceita
+          - "muoceitys, muoceitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - muoceit
+      - id: supine
+        values:
+          - muoceitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

@@ -1,0 +1,159 @@
+entry: auklēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - aukleju
+          - auklieju
+          - aukliešu
+      - id: second person singular
+        values:
+          - auklej
+          - auklieji
+          - aukliesi
+      - id: third person singular
+        values:
+          - auklej
+          - auklēja
+          - auklēs
+      - id: first person plural
+        values:
+          - auklejam
+          - aukliejom
+          - auklēsim
+      - id: second person plural
+        values:
+          - auklejat
+          - aukliejot
+          - auklēsit
+      - id: third person plural
+        values:
+          - auklej
+          - auklēja
+          - auklēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - auklej
+      - id: second person plural
+        values:
+          - auklejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - auklejūt
+          - auklejs
+          - "auklejūts, auklejūši"
+          - auklejūte
+          - "auklejūts, auklejūšys"
+      - id: future
+        values:
+          - aukliešūt
+          - auklieškys
+          - "auklieškūts, auklieškūši"
+          - auklieškūte
+          - "auklieškūts, auklieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - auklātum
+      - id: second person singular
+        values:
+          - auklētim
+      - id: third person singular
+        values:
+          - auklātu
+      - id: first person plural
+        values:
+          - auklātumem
+      - id: second person plural
+        values:
+          - auklātumet
+      - id: third person plural
+        values:
+          - auklātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoauklej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - auklejūšs
+          - auklejūši
+          - auklejūša
+          - "auklejūšys, auklejūšas"
+      - id: partly declinable
+        values:
+          - auklādams
+          - auklādami
+          - auklādama
+          - auklādamys
+      - id: past active
+        values:
+          - aukliejs
+          - aukliejuši
+          - aukliejuse
+          - "aukliejušys, aukliejušas"
+      - id: present passive
+        values:
+          - auklejams
+          - auklejami
+          - auklejama
+          - "auklejamys, auklejamas"
+      - id: past passive
+        values:
+          - auklāts
+          - auklāti
+          - auklāta
+          - "auklātys, auklātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - auklēt
+      - id: supine
+        values:
+          - auklātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

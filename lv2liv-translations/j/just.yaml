@@ -1,0 +1,30 @@
+# not checked by a person; see README.md
+#   tundõ = "feel" in Wiktionary
+#   (transitive) tundõ: together in 12 sentence pairs of liv4ever, score 0.68
+#   maņņõ = "feel" in Wiktionary
+#   mȯjjõ = "feel" in Wiktionary
+entry: "just"
+liv:
+  - "(transitive) tundõ"
+  - "maņņõ"
+  - "(transitive) mȯjjõ"
+collocations:
+  - lv: "just līdzi"
+    liv: "īņõ tundõ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/tund%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["(transitive) tundõ"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/ma%C5%86%C5%86%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["maņņõ"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/m%C8%AFjj%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["(transitive) mȯjjõ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["(transitive) tundõ", "just līdzi"]

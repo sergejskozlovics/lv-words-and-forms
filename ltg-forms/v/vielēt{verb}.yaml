@@ -1,0 +1,159 @@
+entry: vielēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - vieleju
+          - vielieju
+          - vieliešu
+      - id: second person singular
+        values:
+          - vielej
+          - vielieji
+          - vieliesi
+      - id: third person singular
+        values:
+          - vielej
+          - vielēja
+          - vielēs
+      - id: first person plural
+        values:
+          - vielejam
+          - vieliejom
+          - vielēsim
+      - id: second person plural
+        values:
+          - vielejat
+          - vieliejot
+          - vielēsit
+      - id: third person plural
+        values:
+          - vielej
+          - vielēja
+          - vielēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - vielej
+      - id: second person plural
+        values:
+          - vielejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - vielejūt
+          - vielejs
+          - "vielejūts, vielejūši"
+          - vielejūte
+          - "vielejūts, vielejūšys"
+      - id: future
+        values:
+          - vieliešūt
+          - vielieškys
+          - "vielieškūts, vielieškūši"
+          - vielieškūte
+          - "vielieškūts, vielieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - vielātum
+      - id: second person singular
+        values:
+          - vielētim
+      - id: third person singular
+        values:
+          - vielātu
+      - id: first person plural
+        values:
+          - vielātumem
+      - id: second person plural
+        values:
+          - vielātumet
+      - id: third person plural
+        values:
+          - vielātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juovielej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - vielejūšs
+          - vielejūši
+          - vielejūša
+          - "vielejūšys, vielejūšas"
+      - id: partly declinable
+        values:
+          - vielādams
+          - vielādami
+          - vielādama
+          - vielādamys
+      - id: past active
+        values:
+          - vieliejs
+          - vieliejuši
+          - vieliejuse
+          - "vieliejušys, vieliejušas"
+      - id: present passive
+        values:
+          - vielejams
+          - vielejami
+          - vielejama
+          - "vielejamys, vielejamas"
+      - id: past passive
+        values:
+          - vielāts
+          - vielāti
+          - vielāta
+          - "vielātys, vielātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - vielēt
+      - id: supine
+        values:
+          - vielātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

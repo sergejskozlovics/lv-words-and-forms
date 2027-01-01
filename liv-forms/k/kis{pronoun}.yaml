@@ -1,0 +1,46 @@
+entry: kis
+part-of-speech: pronoun
+tables:
+  - type: base table
+    declension: 8
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - kis
+          - "kis, kīend"
+      - id: genitive
+        values:
+          - "kīen, kīnga"
+          - kīend
+      - id: partitive
+        values:
+          - "kīenta, kīenda"
+          - kīendi
+      - id: dative
+        values:
+          - "kīen, kīngan"
+          - kīendõn
+      - id: instrumental
+        values:
+          - "kīenkõks, kīngaks"
+          - kīendõks
+      - id: illative
+        values:
+          - kīenõ
+          - kīeniž
+      - id: inessive
+        values:
+          - kīensõ
+          - kīenši
+      - id: elative
+        values:
+          - kīenstõ
+          - kīenšti
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/kis#Livonian"
+    licence: "CC BY-SA 4.0"

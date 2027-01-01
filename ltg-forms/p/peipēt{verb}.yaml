@@ -1,0 +1,159 @@
+entry: peipēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - peipeju
+          - peipieju
+          - peipiešu
+      - id: second person singular
+        values:
+          - peipej
+          - peipieji
+          - peipiesi
+      - id: third person singular
+        values:
+          - peipej
+          - peipēja
+          - peipēs
+      - id: first person plural
+        values:
+          - peipejam
+          - peipiejom
+          - peipēsim
+      - id: second person plural
+        values:
+          - peipejat
+          - peipiejot
+          - peipēsit
+      - id: third person plural
+        values:
+          - peipej
+          - peipēja
+          - peipēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - peipej
+      - id: second person plural
+        values:
+          - peipejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - peipejūt
+          - peipejs
+          - "peipejūts, peipejūši"
+          - peipejūte
+          - "peipejūts, peipejūšys"
+      - id: future
+        values:
+          - peipiešūt
+          - peipieškys
+          - "peipieškūts, peipieškūši"
+          - peipieškūte
+          - "peipieškūts, peipieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - peipātum
+      - id: second person singular
+        values:
+          - peipētim
+      - id: third person singular
+        values:
+          - peipātu
+      - id: first person plural
+        values:
+          - peipātumem
+      - id: second person plural
+        values:
+          - peipātumet
+      - id: third person plural
+        values:
+          - peipātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juopeipej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - peipejūšs
+          - peipejūši
+          - peipejūša
+          - "peipejūšys, peipejūšas"
+      - id: partly declinable
+        values:
+          - peipādams
+          - peipādami
+          - peipādama
+          - peipādamys
+      - id: past active
+        values:
+          - peipiejs
+          - peipiejuši
+          - peipiejuse
+          - "peipiejušys, peipiejušas"
+      - id: present passive
+        values:
+          - peipejams
+          - peipejami
+          - peipejama
+          - "peipejamys, peipejamas"
+      - id: past passive
+        values:
+          - peipāts
+          - peipāti
+          - peipāta
+          - "peipātys, peipātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - peipēt
+      - id: supine
+        values:
+          - peipātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

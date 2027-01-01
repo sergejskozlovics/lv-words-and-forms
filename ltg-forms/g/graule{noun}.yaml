@@ -1,0 +1,39 @@
+entry: graule
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - graule
+          - "graulis, graules"
+      - id: genitive
+        values:
+          - "graulis, graules"
+          - grauļu
+      - id: dative
+        values:
+          - graulei
+          - graulem
+      - id: accusative
+        values:
+          - grauli
+          - "graulis, graules"
+      - id: locative
+        values:
+          - graulē
+          - graulēs
+      - id: vocative
+        values:
+          - "graule, graul"
+          - graulis
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

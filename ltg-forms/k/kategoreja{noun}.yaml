@@ -1,0 +1,39 @@
+entry: kategoreja
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - kategoreja
+          - "kategorejis, kategorejas"
+      - id: genitive
+        values:
+          - "kategorejis, kategorejas"
+          - kategoreju
+      - id: dative
+        values:
+          - kategorejai
+          - kategorejom
+      - id: accusative
+        values:
+          - kategoreju
+          - "kategorejis, kategorejas"
+      - id: locative
+        values:
+          - kategorejā
+          - kategorejuos
+      - id: vocative
+        values:
+          - kategoreja
+          - kategorejis
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

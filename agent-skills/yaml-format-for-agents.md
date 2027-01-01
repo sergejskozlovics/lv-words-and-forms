@@ -49,7 +49,7 @@ Short guide for human contributors: [yaml-format-for-people.md](../yaml-format-f
 | `idioms` | list of text blocks | fixed expressions and proverbs; give the equivalent idiom, not a word-for-word translation, where there is one. |
 | `see` | list of stems | **the same word**: spelling variant, discouraged/proscribed form, inflected or plural/feminine form pointing at the main entry. |
 | `confused_with` | list of stems | entries that are **often mistaken** for this one (similar spelling or sound), written as in `see`: `confused_with: ["aizkars"]`, `["pluss[1]"]`. Targets must exist. Do not write "do not confuse with …" in `extra_info`. |
-| `references` | list of URLs | sources that settle a question about the entry. A verb with a reference for its conjugation keeps it, whatever other dictionaries say. |
+| `references` | list of URLs | pages that settle a question about the entry; no obligation to cite or to follow a licence (see "`sources:` and `references:`" below). A verb with a reference for its conjugation keeps it, whatever other dictionaries say. |
 | `inflections` | string | **at most one** file name in `lv-forms/<first letter>/`, without the path, such as `"vēlēt{verb}[vēlē].yaml"`; never a list. Every word should have one. Wanting a second file means the word has meanings that inflect differently: split it into senses (see [06-inflections.md](06-inflections.md#one-file-per-meaning)). Several senses may name the same file. |
 | `see_also` | list of stems | **related words**: synonyms, antonyms, word family, other meanings of the same word, back references. |
 
@@ -60,6 +60,20 @@ The application does not read `sense`, `gloss`, `proper_noun`, `base_form` or `r
 * **Text blocks** (`description`, each item of `examples`, `collocations`, `idioms`) have the keys `lv en ru` (required) and `lt et uk be de fr pl sv` (where translated; `ltg` is allowed but rare), in that order. `extra_info` has `lv en ru`.
 * All string values double-quoted; lists as `  - "value"`; `description` and `extra_info` as indented mappings; `examples` as a list of block mappings; `collocations` and `idioms` as one-line flow maps `  - {lv: "…", en: "…", ru: "…"}`.
 * Do not add keys outside the list (checker ERROR). Do not store sources, dictionary names or reasons in entries; a URL goes only into `references`.
+
+### `sources:` and `references:`
+Two attributes that look alike and mean different things.
+
+| | `sources:` | `references:` |
+|---|---|---|
+| says | data in this file was **taken from there** | a page one can look at about this word |
+| obligation | **yes**: credit the source and comply with its licence | **none**: no credit or licence terms to follow |
+| value | list of `{name, url (if any), licence}`; `for` only in translations | list of URLs |
+| where | `lv-forms/`, `ltg-forms/`, `liv-forms/`, `lv2liv-translations/` | `lv-words/` |
+
+* **`sources:`** is a legal statement. Do not remove or change it while the data taken from there is still in the file, and add one when you bring in data from elsewhere. Comply with the `licence` named: attribution (BY), the same licence for what you share (SA), no commercial use (NC); say what you changed. The folder keeps the licence text (`LICENSE-<licence>`) and, where it has one, `NOTICE.md`. Inflection tables (`lv-forms/`, `ltg-forms/`, `liv-forms/`) do not need `for`: list only the sources. In `lv2liv-translations/`, `for` names the words and phrases that came from a source.
+* **`references:`** only points to a page, for example one that settles a question about a conjugation. Nothing is copied from it. As soon as text or forms are copied from a page, a reference is not enough: the data needs `sources:` and a licence that allows the copying.
+* **`lv-words/` must remain public domain** ([CC0 1.0](../lv-words/LICENSE)). So it takes nothing that brings an obligation: it has **no `sources:`**, and no text is copied or closely paraphrased into it from a dictionary or another licensed work, CC BY and CC BY-SA included. Write descriptions, translations and examples in your own words; a page you looked at may go into `references`.
 
 ## 3. Vocabularies
 **`usage`** – one English key from [usage-types.yaml](usage-types.yaml), e.g. `usage: "botany"`. That file holds the translations of every key; entries do not repeat them.
@@ -171,7 +185,7 @@ no key, no empty list, no guess.
 `lv2<target>-translations/<first letter>/<same file name as in lv-words>.yaml`, where `<target>` is the
 language code, e.g. `lv2es-translations/s/sveiki.yaml`. A meaning file keeps its number (`aust[2].yaml`).
 
-**Licence:** Each `lv2<target>-translations/` directory has its own licence file, `LICENSE`, inside it: whoever adds translations
+**Licence:** Each `lv2<target>-translations/` directory has its own licence file, `LICENSE` (or `LICENSE-<licence>` files), inside it: whoever adds translations
 puts there the licence under which they are shared.
 
 Such a file holds **only additions** to the entry in `lv-words/`:
@@ -196,4 +210,9 @@ examples:
     es: "Hola, ¿cómo está usted?"
 ```
 
-The application and `release.js` do not read these directories yet, and `check_dictionary.py` does not check them.
+A file may have `sources` (see [`sources:` and `references:`](#sources-and-references)); here `for` names the
+translations, and the Latvian of the phrases, that are from a source. The web page shows them beside the texts.
+
+`tools/release.js` asks which of these directories, and of the forms directories, go into the database;
+`tools/db/import-db.js` takes all unless told with `--include`. `source-links.yaml` says how a source is shown.
+`check_dictionary.py` does not check these directories.

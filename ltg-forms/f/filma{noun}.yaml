@@ -1,0 +1,39 @@
+entry: filma
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - filma
+          - "filmys, filmas"
+      - id: genitive
+        values:
+          - "filmys, filmas"
+          - filmu
+      - id: dative
+        values:
+          - filmai
+          - filmom
+      - id: accusative
+        values:
+          - filmu
+          - "filmys, filmas"
+      - id: locative
+        values:
+          - filmā
+          - filmuos
+      - id: vocative
+        values:
+          - film
+          - filmys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

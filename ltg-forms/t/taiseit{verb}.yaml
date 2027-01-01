@@ -1,0 +1,159 @@
+entry: taiseit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - taisu
+          - taiseju
+          - taiseišu
+      - id: second person singular
+        values:
+          - taisi
+          - taiseji
+          - taiseisi
+      - id: third person singular
+        values:
+          - taisa
+          - taiseja
+          - taiseis
+      - id: first person plural
+        values:
+          - taisom
+          - taisejom
+          - taiseisim
+      - id: second person plural
+        values:
+          - taisot
+          - taisejot
+          - taiseisit
+      - id: third person plural
+        values:
+          - taisa
+          - taiseja
+          - taiseis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - taisi
+      - id: second person plural
+        values:
+          - taisit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - taisūt
+          - taiss
+          - "taisūts, taisūši"
+          - taisūte
+          - "taisūts, taisūšys"
+      - id: future
+        values:
+          - taiseišūt
+          - taiseiškys
+          - "taiseiškūts, taiseiškūši"
+          - taiseiškūte
+          - "taiseiškūts, taiseiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - taiseitum
+      - id: second person singular
+        values:
+          - taiseitim
+      - id: third person singular
+        values:
+          - taiseitu
+      - id: first person plural
+        values:
+          - taiseitumem
+      - id: second person plural
+        values:
+          - taiseitumet
+      - id: third person plural
+        values:
+          - taiseitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juotaisa
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - taisūšs
+          - taisūši
+          - taisūša
+          - "taisūšys, taisūšas"
+      - id: partly declinable
+        values:
+          - taiseidams
+          - taiseidami
+          - taiseidama
+          - taiseidamys
+      - id: past active
+        values:
+          - taisejs
+          - taisejuši
+          - taisejuse
+          - "taisejušys, taisejušas"
+      - id: present passive
+        values:
+          - taisoms
+          - taisomi
+          - taisoma
+          - "taisomys, taisomas"
+      - id: past passive
+        values:
+          - taiseits
+          - taiseiti
+          - taiseita
+          - "taiseitys, taiseitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - taiseit
+      - id: supine
+        values:
+          - taiseitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

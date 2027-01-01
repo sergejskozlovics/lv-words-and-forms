@@ -1,0 +1,159 @@
+entry: kaitēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kaiteju
+          - kaitieju
+          - kaitiešu
+      - id: second person singular
+        values:
+          - kaitej
+          - kaitieji
+          - kaitiesi
+      - id: third person singular
+        values:
+          - kaitej
+          - kaitēja
+          - kaitēs
+      - id: first person plural
+        values:
+          - kaitejam
+          - kaitiejom
+          - kaitēsim
+      - id: second person plural
+        values:
+          - kaitejat
+          - kaitiejot
+          - kaitēsit
+      - id: third person plural
+        values:
+          - kaitej
+          - kaitēja
+          - kaitēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kaitej
+      - id: second person plural
+        values:
+          - kaitejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kaitejūt
+          - kaitejs
+          - "kaitejūts, kaitejūši"
+          - kaitejūte
+          - "kaitejūts, kaitejūšys"
+      - id: future
+        values:
+          - kaitiešūt
+          - kaitieškys
+          - "kaitieškūts, kaitieškūši"
+          - kaitieškūte
+          - "kaitieškūts, kaitieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - kaitātum
+      - id: second person singular
+        values:
+          - kaitētim
+      - id: third person singular
+        values:
+          - kaitātu
+      - id: first person plural
+        values:
+          - kaitātumem
+      - id: second person plural
+        values:
+          - kaitātumet
+      - id: third person plural
+        values:
+          - kaitātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juokaitej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kaitejūšs
+          - kaitejūši
+          - kaitejūša
+          - "kaitejūšys, kaitejūšas"
+      - id: partly declinable
+        values:
+          - kaitādams
+          - kaitādami
+          - kaitādama
+          - kaitādamys
+      - id: past active
+        values:
+          - kaitiejs
+          - kaitiejuši
+          - kaitiejuse
+          - "kaitiejušys, kaitiejušas"
+      - id: present passive
+        values:
+          - kaitejams
+          - kaitejami
+          - kaitejama
+          - "kaitejamys, kaitejamas"
+      - id: past passive
+        values:
+          - kaitāts
+          - kaitāti
+          - kaitāta
+          - "kaitātys, kaitātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - kaitēt
+      - id: supine
+        values:
+          - kaitātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

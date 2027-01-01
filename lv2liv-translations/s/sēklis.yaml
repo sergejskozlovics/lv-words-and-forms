@@ -1,0 +1,31 @@
+# not checked by a person; see README.md
+#   ǭŗa: together in 5 sentence pairs of liv4ever, score 0.60
+#   kǭla = "shoal" in Wiktionary
+#   laid = "shoal" in Wiktionary
+#   rīț = "shoal" in Wiktionary
+entry: "sēklis"
+liv:
+  - "ǭŗa"
+  - "kǭla"
+  - "laid"
+  - "rīț"
+collocations:
+  - lv: "smilšu sēklis"
+    liv: "jõugõ laid"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/k%C5%8Dla#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kǭla"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/laid#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["laid"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/r%C4%AB%C8%9B#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["rīț"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["ǭŗa", "smilšu sēklis"]

@@ -1,0 +1,159 @@
+entry: kecinēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kecineju
+          - kecinieju
+          - keciniešu
+      - id: second person singular
+        values:
+          - kecinej
+          - kecinieji
+          - keciniesi
+      - id: third person singular
+        values:
+          - kecinej
+          - kecinēja
+          - kecinēs
+      - id: first person plural
+        values:
+          - kecinejam
+          - keciniejom
+          - kecinēsim
+      - id: second person plural
+        values:
+          - kecinejat
+          - keciniejot
+          - kecinēsit
+      - id: third person plural
+        values:
+          - kecinej
+          - kecinēja
+          - kecinēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kecinej
+      - id: second person plural
+        values:
+          - kecinejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kecinejūt
+          - kecinejs
+          - "kecinejūts, kecinejūši"
+          - kecinejūte
+          - "kecinejūts, kecinejūšys"
+      - id: future
+        values:
+          - keciniešūt
+          - kecinieškys
+          - "kecinieškūts, kecinieškūši"
+          - kecinieškūte
+          - "kecinieškūts, kecinieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - kecinātum
+      - id: second person singular
+        values:
+          - kecinētim
+      - id: third person singular
+        values:
+          - kecinātu
+      - id: first person plural
+        values:
+          - kecinātumem
+      - id: second person plural
+        values:
+          - kecinātumet
+      - id: third person plural
+        values:
+          - kecinātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juokecinej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kecinejūšs
+          - kecinejūši
+          - kecinejūša
+          - "kecinejūšys, kecinejūšas"
+      - id: partly declinable
+        values:
+          - kecinādams
+          - kecinādami
+          - kecinādama
+          - kecinādamys
+      - id: past active
+        values:
+          - keciniejs
+          - keciniejuši
+          - keciniejuse
+          - "keciniejušys, keciniejušas"
+      - id: present passive
+        values:
+          - kecinejams
+          - kecinejami
+          - kecinejama
+          - "kecinejamys, kecinejamas"
+      - id: past passive
+        values:
+          - kecināts
+          - kecināti
+          - kecināta
+          - "kecinātys, kecinātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - kecinēt
+      - id: supine
+        values:
+          - kecinātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

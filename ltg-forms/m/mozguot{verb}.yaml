@@ -1,0 +1,159 @@
+entry: mozguot
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mozgoju
+          - "mozguoju, mozgovu"
+          - mozguošu
+      - id: second person singular
+        values:
+          - mozgoj
+          - "mozguoji, mozgovi"
+          - mozguosi
+      - id: third person singular
+        values:
+          - mozgoj
+          - "mozguoja, mozgova"
+          - mozguos
+      - id: first person plural
+        values:
+          - mozgojam
+          - "mozguojom, mozgovom"
+          - mozguosim
+      - id: second person plural
+        values:
+          - mozgojat
+          - "mozguojot, mozgovot"
+          - mozguosit
+      - id: third person plural
+        values:
+          - mozgoj
+          - "mozguoja, mozgova"
+          - mozguos
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - mozgoj
+      - id: second person plural
+        values:
+          - mozgojit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - mozgojūt
+          - mozgojs
+          - "mozgojūts, mozgojūši"
+          - mozgojūte
+          - "mozgojūts, mozgojūšys"
+      - id: future
+        values:
+          - mozguošūt
+          - mozguoškys
+          - "mozguoškūts, mozguoškūši"
+          - mozguoškūte
+          - "mozguoškūts, mozguoškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - mozguotum
+      - id: second person singular
+        values:
+          - mozguotim
+      - id: third person singular
+        values:
+          - mozguotu
+      - id: first person plural
+        values:
+          - mozguotumem
+      - id: second person plural
+        values:
+          - mozguotumet
+      - id: third person plural
+        values:
+          - mozguotu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juomozgoj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - mozgojūšs
+          - mozgojūši
+          - mozgojūša
+          - "mozgojūšys, mozgojūšas"
+      - id: partly declinable
+        values:
+          - mozguodams
+          - mozguodami
+          - mozguodama
+          - mozguodamys
+      - id: past active
+        values:
+          - mozguojs
+          - mozguojuši
+          - mozguojuse
+          - "mozguojušys, mozguojušas"
+      - id: present passive
+        values:
+          - mozgojams
+          - mozgojami
+          - mozgojama
+          - "mozgojamys, mozgojamas"
+      - id: past passive
+        values:
+          - mozguots
+          - mozguoti
+          - mozguota
+          - "mozguotys, mozguotas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - mozguot
+      - id: supine
+        values:
+          - mozguotu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

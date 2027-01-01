@@ -1,0 +1,39 @@
+entry: symts
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - symts
+          - symti
+      - id: genitive
+        values:
+          - symta
+          - symtu
+      - id: dative
+        values:
+          - symtam
+          - symtim
+      - id: accusative
+        values:
+          - symtu
+          - symtus
+      - id: locative
+        values:
+          - symtā
+          - symtūs
+      - id: vocative
+        values:
+          - "symt, symts"
+          - symti
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

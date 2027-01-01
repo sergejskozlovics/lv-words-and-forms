@@ -1,0 +1,39 @@
+entry: marle
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - marle
+          - "marlis, marles"
+      - id: genitive
+        values:
+          - "marlis, marles"
+          - marļu
+      - id: dative
+        values:
+          - marlei
+          - marlem
+      - id: accusative
+        values:
+          - marli
+          - "marlis, marles"
+      - id: locative
+        values:
+          - marlē
+          - marlēs
+      - id: vocative
+        values:
+          - "marle, marl"
+          - marlis
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

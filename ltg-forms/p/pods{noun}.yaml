@@ -1,0 +1,41 @@
+entry: pods
+part-of-speech: noun
+tables:
+  - type: base table
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - pods
+          - podi
+      - id: genitive
+        values:
+          - poda
+          - podu
+      - id: dative
+        values:
+          - podam
+          - podim
+      - id: accusative
+        values:
+          - podu
+          - podus
+      - id: instrumental
+        values:
+          - podu
+          - podim
+      - id: locative
+        values:
+          - podā
+          - podūs
+      - id: vocative
+        values:
+          - pod
+          - podi
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/pods#Latgalian"
+    licence: "CC BY-SA 4.0"

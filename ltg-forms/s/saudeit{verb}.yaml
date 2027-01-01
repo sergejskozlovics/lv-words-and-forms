@@ -1,0 +1,159 @@
+entry: saudeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - saudu
+          - saudeju
+          - saudeišu
+      - id: second person singular
+        values:
+          - saudi
+          - saudeji
+          - saudeisi
+      - id: third person singular
+        values:
+          - sauda
+          - saudeja
+          - saudeis
+      - id: first person plural
+        values:
+          - saudom
+          - saudejom
+          - saudeisim
+      - id: second person plural
+        values:
+          - saudot
+          - saudejot
+          - saudeisit
+      - id: third person plural
+        values:
+          - sauda
+          - saudeja
+          - saudeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - saudi
+      - id: second person plural
+        values:
+          - saudit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - saudūt
+          - sauds
+          - "saudūts, saudūši"
+          - saudūte
+          - "saudūts, saudūšys"
+      - id: future
+        values:
+          - saudeišūt
+          - saudeiškys
+          - "saudeiškūts, saudeiškūši"
+          - saudeiškūte
+          - "saudeiškūts, saudeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - saudeitum
+      - id: second person singular
+        values:
+          - saudeitim
+      - id: third person singular
+        values:
+          - saudeitu
+      - id: first person plural
+        values:
+          - saudeitumem
+      - id: second person plural
+        values:
+          - saudeitumet
+      - id: third person plural
+        values:
+          - saudeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juosauda
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - saudūšs
+          - saudūši
+          - saudūša
+          - "saudūšys, saudūšas"
+      - id: partly declinable
+        values:
+          - saudeidams
+          - saudeidami
+          - saudeidama
+          - saudeidamys
+      - id: past active
+        values:
+          - saudejs
+          - saudejuši
+          - saudejuse
+          - "saudejušys, saudejušas"
+      - id: present passive
+        values:
+          - saudoms
+          - saudomi
+          - saudoma
+          - "saudomys, saudomas"
+      - id: past passive
+        values:
+          - saudeits
+          - saudeiti
+          - saudeita
+          - "saudeitys, saudeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - saudeit
+      - id: supine
+        values:
+          - saudeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

@@ -1,0 +1,159 @@
+entry: medeit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - medeju
+          - medeju
+          - medeišu
+      - id: second person singular
+        values:
+          - medej
+          - medeji
+          - medeisi
+      - id: third person singular
+        values:
+          - medej
+          - medeja
+          - medeis
+      - id: first person plural
+        values:
+          - medejam
+          - medejom
+          - medeisim
+      - id: second person plural
+        values:
+          - medejat
+          - medejot
+          - medeisit
+      - id: third person plural
+        values:
+          - medej
+          - medeja
+          - medeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - medej
+      - id: second person plural
+        values:
+          - medejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - medejūt
+          - medejs
+          - "medejūts, medejūši"
+          - medejūte
+          - "medejūts, medejūšys"
+      - id: future
+        values:
+          - medeišūt
+          - medeiškys
+          - "medeiškūts, medeiškūši"
+          - medeiškūte
+          - "medeiškūts, medeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - medeitum
+      - id: second person singular
+        values:
+          - medeitim
+      - id: third person singular
+        values:
+          - medeitu
+      - id: first person plural
+        values:
+          - medeitumem
+      - id: second person plural
+        values:
+          - medeitumet
+      - id: third person plural
+        values:
+          - medeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juomedej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - medejūšs
+          - medejūši
+          - medejūša
+          - "medejūšys, medejūšas"
+      - id: partly declinable
+        values:
+          - medeidams
+          - medeidami
+          - medeidama
+          - medeidamys
+      - id: past active
+        values:
+          - medejs
+          - medejuši
+          - medejuse
+          - "medejušys, medejušas"
+      - id: present passive
+        values:
+          - medejams
+          - medejami
+          - medejama
+          - "medejamys, medejamas"
+      - id: past passive
+        values:
+          - medeits
+          - medeiti
+          - medeita
+          - "medeitys, medeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - medeit
+      - id: supine
+        values:
+          - medeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

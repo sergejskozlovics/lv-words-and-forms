@@ -1,0 +1,20 @@
+# not checked by a person; see README.md
+#   jovd = "flour" in Wiktionary
+#   jovd: together in 13 sentence pairs of liv4ever, score 0.97
+entry: "milti"
+liv:
+  - "jovd"
+collocations:
+  - lv: "rudzu milti"
+    liv: "riggizt jovd"
+  - lv: "kviešu milti"
+    liv: "nizzizt jovd"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/jovd#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["jovd"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["jovd", "rudzu milti", "kviešu milti"]

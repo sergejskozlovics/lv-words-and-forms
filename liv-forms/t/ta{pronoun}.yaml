@@ -1,0 +1,46 @@
+entry: ta
+part-of-speech: pronoun
+tables:
+  - type: base table
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - "tämā, ta"
+          - "ne, nämād"
+      - id: genitive
+        values:
+          - täm
+          - nänt
+      - id: partitive
+        values:
+          - tǟnda
+          - nēḑi
+      - id: dative
+        values:
+          - tämmõn
+          - näntõn
+      - id: instrumental
+        values:
+          - tämkõks
+          - näntkõks
+      - id: illative
+        values:
+          - "tämmõ, tämmõz"
+          - nēži
+      - id: inessive
+        values:
+          - tämsõ
+          - nēši
+      - id: elative
+        values:
+          - tämstõ
+          - nēšti
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/ta#Livonian"
+    licence: "CC BY-SA 4.0"

@@ -1,0 +1,39 @@
+entry: profeseja
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - profeseja
+          - "profesejis, profesejas"
+      - id: genitive
+        values:
+          - "profesejis, profesejas"
+          - profeseju
+      - id: dative
+        values:
+          - profesejai
+          - profesejom
+      - id: accusative
+        values:
+          - profeseju
+          - "profesejis, profesejas"
+      - id: locative
+        values:
+          - profesejā
+          - profesejuos
+      - id: vocative
+        values:
+          - profeseja
+          - profesejis
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

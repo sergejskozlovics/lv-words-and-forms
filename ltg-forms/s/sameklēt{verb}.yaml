@@ -1,0 +1,159 @@
+entry: sameklēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - samekleju
+          - sameklieju
+          - samekliešu
+      - id: second person singular
+        values:
+          - sameklej
+          - sameklieji
+          - samekliesi
+      - id: third person singular
+        values:
+          - sameklej
+          - sameklēja
+          - sameklēs
+      - id: first person plural
+        values:
+          - sameklejam
+          - samekliejom
+          - sameklēsim
+      - id: second person plural
+        values:
+          - sameklejat
+          - samekliejot
+          - sameklēsit
+      - id: third person plural
+        values:
+          - sameklej
+          - sameklēja
+          - sameklēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sameklej
+      - id: second person plural
+        values:
+          - sameklejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sameklejūt
+          - sameklejs
+          - "sameklejūts, sameklejūši"
+          - sameklejūte
+          - "sameklejūts, sameklejūšys"
+      - id: future
+        values:
+          - samekliešūt
+          - sameklieškys
+          - "sameklieškūts, sameklieškūši"
+          - sameklieškūte
+          - "sameklieškūts, sameklieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - sameklātum
+      - id: second person singular
+        values:
+          - sameklētim
+      - id: third person singular
+        values:
+          - sameklātu
+      - id: first person plural
+        values:
+          - sameklātumem
+      - id: second person plural
+        values:
+          - sameklātumet
+      - id: third person plural
+        values:
+          - sameklātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juosameklej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sameklejūšs
+          - sameklejūši
+          - sameklejūša
+          - "sameklejūšys, sameklejūšas"
+      - id: partly declinable
+        values:
+          - sameklādams
+          - sameklādami
+          - sameklādama
+          - sameklādamys
+      - id: past active
+        values:
+          - samekliejs
+          - samekliejuši
+          - samekliejuse
+          - "samekliejušys, samekliejušas"
+      - id: present passive
+        values:
+          - sameklejams
+          - sameklejami
+          - sameklejama
+          - "sameklejamys, sameklejamas"
+      - id: past passive
+        values:
+          - sameklāts
+          - sameklāti
+          - sameklāta
+          - "sameklātys, sameklātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - sameklēt
+      - id: supine
+        values:
+          - sameklātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

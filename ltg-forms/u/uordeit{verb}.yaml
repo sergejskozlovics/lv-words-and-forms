@@ -1,0 +1,159 @@
+entry: uordeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - uordu
+          - uordeju
+          - uordeišu
+      - id: second person singular
+        values:
+          - uordi
+          - uordeji
+          - uordeisi
+      - id: third person singular
+        values:
+          - uorda
+          - uordeja
+          - uordeis
+      - id: first person plural
+        values:
+          - uordom
+          - uordejom
+          - uordeisim
+      - id: second person plural
+        values:
+          - uordot
+          - uordejot
+          - uordeisit
+      - id: third person plural
+        values:
+          - uorda
+          - uordeja
+          - uordeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - uordi
+      - id: second person plural
+        values:
+          - uordit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - uordūt
+          - uords
+          - "uordūts, uordūši"
+          - uordūte
+          - "uordūts, uordūšys"
+      - id: future
+        values:
+          - uordeišūt
+          - uordeiškys
+          - "uordeiškūts, uordeiškūši"
+          - uordeiškūte
+          - "uordeiškūts, uordeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - uordeitum
+      - id: second person singular
+        values:
+          - uordeitim
+      - id: third person singular
+        values:
+          - uordeitu
+      - id: first person plural
+        values:
+          - uordeitumem
+      - id: second person plural
+        values:
+          - uordeitumet
+      - id: third person plural
+        values:
+          - uordeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juouorda
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - uordūšs
+          - uordūši
+          - uordūša
+          - "uordūšys, uordūšas"
+      - id: partly declinable
+        values:
+          - uordeidams
+          - uordeidami
+          - uordeidama
+          - uordeidamys
+      - id: past active
+        values:
+          - uordejs
+          - uordejuši
+          - uordejuse
+          - "uordejušys, uordejušas"
+      - id: present passive
+        values:
+          - uordoms
+          - uordomi
+          - uordoma
+          - "uordomys, uordomas"
+      - id: past passive
+        values:
+          - uordeits
+          - uordeiti
+          - uordeita
+          - "uordeitys, uordeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - uordeit
+      - id: supine
+        values:
+          - uordeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

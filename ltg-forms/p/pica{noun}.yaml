@@ -1,0 +1,39 @@
+entry: pica
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - pica
+          - "picys, picas"
+      - id: genitive
+        values:
+          - "picys, picas"
+          - picu
+      - id: dative
+        values:
+          - picai
+          - picom
+      - id: accusative
+        values:
+          - picu
+          - "picys, picas"
+      - id: locative
+        values:
+          - picā
+          - picuos
+      - id: vocative
+        values:
+          - pic
+          - picys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

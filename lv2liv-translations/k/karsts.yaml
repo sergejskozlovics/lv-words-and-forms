@@ -1,0 +1,27 @@
+# not checked by a person; see README.md
+#   kīebi = "hot" in Wiktionary
+#   kīebi: together in 7 sentence pairs of liv4ever, score 0.68
+#   kūmi = "hot" in Wiktionary
+#   tuļļi = "hot" in Wiktionary
+entry: "karsts"
+liv:
+  - "kīebi"
+  - "kūmi"
+  - "tuļļi"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/k%C4%ABebi#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kīebi"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/k%C5%ABmi#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kūmi"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/tu%C4%BC%C4%BCi#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["tuļļi"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["kīebi"]

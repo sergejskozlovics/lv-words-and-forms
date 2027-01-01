@@ -1,0 +1,159 @@
+entry: ganeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gonu
+          - ganeju
+          - ganeišu
+      - id: second person singular
+        values:
+          - goni
+          - ganeji
+          - ganeisi
+      - id: third person singular
+        values:
+          - gona
+          - ganeja
+          - ganeis
+      - id: first person plural
+        values:
+          - gonom
+          - ganejom
+          - ganeisim
+      - id: second person plural
+        values:
+          - gonot
+          - ganejot
+          - ganeisit
+      - id: third person plural
+        values:
+          - gona
+          - ganeja
+          - ganeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - goni
+      - id: second person plural
+        values:
+          - gonit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gonūt
+          - gons
+          - "gonūts, gonūši"
+          - gonūte
+          - "gonūts, gonūšys"
+      - id: future
+        values:
+          - ganeišūt
+          - ganeiškys
+          - "ganeiškūts, ganeiškūši"
+          - ganeiškūte
+          - "ganeiškūts, ganeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - ganeitum
+      - id: second person singular
+        values:
+          - ganeitim
+      - id: third person singular
+        values:
+          - ganeitu
+      - id: first person plural
+        values:
+          - ganeitumem
+      - id: second person plural
+        values:
+          - ganeitumet
+      - id: third person plural
+        values:
+          - ganeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juogona
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gonūšs
+          - gonūši
+          - gonūša
+          - "gonūšys, gonūšas"
+      - id: partly declinable
+        values:
+          - ganeidams
+          - ganeidami
+          - ganeidama
+          - ganeidamys
+      - id: past active
+        values:
+          - ganejs
+          - ganejuši
+          - ganejuse
+          - "ganejušys, ganejušas"
+      - id: present passive
+        values:
+          - gonoms
+          - gonomi
+          - gonoma
+          - "gonomys, gonomas"
+      - id: past passive
+        values:
+          - ganeits
+          - ganeiti
+          - ganeita
+          - "ganeitys, ganeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - ganeit
+      - id: supine
+        values:
+          - ganeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

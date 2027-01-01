@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   lebbõ = "through" in Wiktionary
+#   lebbõ: together in 42 sentence pairs of liv4ever, score 0.79
+#   immõr = "through" in Wiktionary
+entry: "cauri"
+liv:
+  - "lebbõ"
+  - "immõr"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/lebb%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["lebbõ"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/imm%C3%B5r#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["immõr"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["lebbõ"]

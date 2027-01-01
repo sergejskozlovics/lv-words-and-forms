@@ -1,0 +1,159 @@
+entry: kuosēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - kuoseju
+          - kuosieju
+          - kuosiešu
+      - id: second person singular
+        values:
+          - kuosej
+          - kuosieji
+          - kuosiesi
+      - id: third person singular
+        values:
+          - kuosej
+          - kuosēja
+          - kuosēs
+      - id: first person plural
+        values:
+          - kuosejam
+          - kuosiejom
+          - kuosēsim
+      - id: second person plural
+        values:
+          - kuosejat
+          - kuosiejot
+          - kuosēsit
+      - id: third person plural
+        values:
+          - kuosej
+          - kuosēja
+          - kuosēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - kuosej
+      - id: second person plural
+        values:
+          - kuosejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - kuosejūt
+          - kuosejs
+          - "kuosejūts, kuosejūši"
+          - kuosejūte
+          - "kuosejūts, kuosejūšys"
+      - id: future
+        values:
+          - kuosiešūt
+          - kuosieškys
+          - "kuosieškūts, kuosieškūši"
+          - kuosieškūte
+          - "kuosieškūts, kuosieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - kuosātum
+      - id: second person singular
+        values:
+          - kuosētim
+      - id: third person singular
+        values:
+          - kuosātu
+      - id: first person plural
+        values:
+          - kuosātumem
+      - id: second person plural
+        values:
+          - kuosātumet
+      - id: third person plural
+        values:
+          - kuosātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juokuosej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - kuosejūšs
+          - kuosejūši
+          - kuosejūša
+          - "kuosejūšys, kuosejūšas"
+      - id: partly declinable
+        values:
+          - kuosādams
+          - kuosādami
+          - kuosādama
+          - kuosādamys
+      - id: past active
+        values:
+          - kuosiejs
+          - kuosiejuši
+          - kuosiejuse
+          - "kuosiejušys, kuosiejušas"
+      - id: present passive
+        values:
+          - kuosejams
+          - kuosejami
+          - kuosejama
+          - "kuosejamys, kuosejamas"
+      - id: past passive
+        values:
+          - kuosāts
+          - kuosāti
+          - kuosāta
+          - "kuosātys, kuosātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - kuosēt
+      - id: supine
+        values:
+          - kuosātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

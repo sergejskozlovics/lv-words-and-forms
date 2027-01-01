@@ -1,0 +1,39 @@
+entry: serde
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - serde
+          - "serdis, serdes"
+      - id: genitive
+        values:
+          - "serdis, serdes"
+          - seržu
+      - id: dative
+        values:
+          - serdei
+          - serdem
+      - id: accusative
+        values:
+          - serdi
+          - "serdis, serdes"
+      - id: locative
+        values:
+          - serdē
+          - serdēs
+      - id: vocative
+        values:
+          - "serde, serd"
+          - serdis
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

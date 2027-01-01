@@ -1,0 +1,160 @@
+entry: luopeit
+part-of-speech: verb
+conjugation: "3"
+variant: luopu
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - luopu
+          - luopeju
+          - luopeišu
+      - id: second person singular
+        values:
+          - luopi
+          - luopeji
+          - luopeisi
+      - id: third person singular
+        values:
+          - luopa
+          - luopeja
+          - luopeis
+      - id: first person plural
+        values:
+          - luopom
+          - luopejom
+          - luopeisim
+      - id: second person plural
+        values:
+          - luopot
+          - luopejot
+          - luopeisit
+      - id: third person plural
+        values:
+          - luopa
+          - luopeja
+          - luopeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - luopi
+      - id: second person plural
+        values:
+          - luopit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - luopūt
+          - luops
+          - "luopūts, luopūši"
+          - luopūte
+          - "luopūts, luopūšys"
+      - id: future
+        values:
+          - luopeišūt
+          - luopeiškys
+          - "luopeiškūts, luopeiškūši"
+          - luopeiškūte
+          - "luopeiškūts, luopeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - luopeitum
+      - id: second person singular
+        values:
+          - luopeitim
+      - id: third person singular
+        values:
+          - luopeitu
+      - id: first person plural
+        values:
+          - luopeitumem
+      - id: second person plural
+        values:
+          - luopeitumet
+      - id: third person plural
+        values:
+          - luopeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoluopa
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - luopūšs
+          - luopūši
+          - luopūša
+          - "luopūšys, luopūšas"
+      - id: partly declinable
+        values:
+          - luopeidams
+          - luopeidami
+          - luopeidama
+          - luopeidamys
+      - id: past active
+        values:
+          - luopejs
+          - luopejuši
+          - luopejuse
+          - "luopejušys, luopejušas"
+      - id: present passive
+        values:
+          - luopoms
+          - luopomi
+          - luopoma
+          - "luopomys, luopomas"
+      - id: past passive
+        values:
+          - luopeits
+          - luopeiti
+          - luopeita
+          - "luopeitys, luopeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - luopeit
+      - id: supine
+        values:
+          - luopeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

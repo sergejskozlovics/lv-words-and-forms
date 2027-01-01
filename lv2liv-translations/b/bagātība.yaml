@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   rikūz = "wealth" in Wiktionary
+#   rikūz: together in 6 sentence pairs of liv4ever, score 0.92
+#   vīļa = "wealth" in Wiktionary
+entry: "bagātība"
+liv:
+  - "rikūz"
+  - "vīļa"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/rik%C5%ABz#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["rikūz"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/v%C4%AB%C4%BCa#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["vīļa"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["rikūz"]

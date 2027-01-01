@@ -1,0 +1,22 @@
+# not checked by a person; see README.md
+#   pīrgal: together in 3 sentence pairs of liv4ever, score 0.66
+#   kild = "splinter" in Wiktionary
+#   pīlpaz = "splinter" in Wiktionary
+entry: "skabarga"
+liv:
+  - "pīrgal"
+  - "kild"
+  - "pīlpaz"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/kild#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kild"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/p%C4%ABlpaz#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["pīlpaz"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["pīrgal"]

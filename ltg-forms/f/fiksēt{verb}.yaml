@@ -1,0 +1,159 @@
+entry: fiksēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - fikseju
+          - fiksieju
+          - fiksiešu
+      - id: second person singular
+        values:
+          - fiksej
+          - fiksieji
+          - fiksiesi
+      - id: third person singular
+        values:
+          - fiksej
+          - fiksēja
+          - fiksēs
+      - id: first person plural
+        values:
+          - fiksejam
+          - fiksiejom
+          - fiksēsim
+      - id: second person plural
+        values:
+          - fiksejat
+          - fiksiejot
+          - fiksēsit
+      - id: third person plural
+        values:
+          - fiksej
+          - fiksēja
+          - fiksēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - fiksej
+      - id: second person plural
+        values:
+          - fiksejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - fiksejūt
+          - fiksejs
+          - "fiksejūts, fiksejūši"
+          - fiksejūte
+          - "fiksejūts, fiksejūšys"
+      - id: future
+        values:
+          - fiksiešūt
+          - fiksieškys
+          - "fiksieškūts, fiksieškūši"
+          - fiksieškūte
+          - "fiksieškūts, fiksieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - fiksātum
+      - id: second person singular
+        values:
+          - fiksētim
+      - id: third person singular
+        values:
+          - fiksātu
+      - id: first person plural
+        values:
+          - fiksātumem
+      - id: second person plural
+        values:
+          - fiksātumet
+      - id: third person plural
+        values:
+          - fiksātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juofiksej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - fiksejūšs
+          - fiksejūši
+          - fiksejūša
+          - "fiksejūšys, fiksejūšas"
+      - id: partly declinable
+        values:
+          - fiksādams
+          - fiksādami
+          - fiksādama
+          - fiksādamys
+      - id: past active
+        values:
+          - fiksiejs
+          - fiksiejuši
+          - fiksiejuse
+          - "fiksiejušys, fiksiejušas"
+      - id: present passive
+        values:
+          - fiksejams
+          - fiksejami
+          - fiksejama
+          - "fiksejamys, fiksejamas"
+      - id: past passive
+        values:
+          - fiksāts
+          - fiksāti
+          - fiksāta
+          - "fiksātys, fiksātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - fiksēt
+      - id: supine
+        values:
+          - fiksātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

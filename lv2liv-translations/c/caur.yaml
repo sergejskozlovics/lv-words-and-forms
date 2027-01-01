@@ -1,0 +1,27 @@
+# not checked by a person; see README.md
+#   leb = "through" in Wiktionary
+#   leb: together in 34 sentence pairs of liv4ever, score 0.99
+#   kouți = "through" in Wiktionary
+#   lebbõ = "through" in Wiktionary
+entry: "caur"
+liv:
+  - "leb"
+  - "kouți"
+  - "lebbõ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/leb#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["leb"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/kou%C8%9Bi#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kouți"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/lebb%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["lebbõ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["leb"]

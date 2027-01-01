@@ -1,0 +1,27 @@
+# not checked by a person; see README.md
+#   kūož = "place" in Wiktionary
+#   kūož: together in 74 sentence pairs of liv4ever, score 0.96
+#   pāika = "place" in Wiktionary
+#   azūm = "place" in Wiktionary
+entry: "vieta"
+liv:
+  - "kūož"
+  - "pāika"
+  - "azūm"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/k%C5%ABo%C5%BE#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kūož"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/p%C4%81ika#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["pāika"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/az%C5%ABm#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["azūm"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["kūož"]

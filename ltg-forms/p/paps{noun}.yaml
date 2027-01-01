@@ -1,0 +1,39 @@
+entry: paps
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: masculine
+    declension: 1
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - paps
+          - papi
+      - id: genitive
+        values:
+          - papa
+          - papu
+      - id: dative
+        values:
+          - papam
+          - papim
+      - id: accusative
+        values:
+          - papu
+          - papus
+      - id: locative
+        values:
+          - papā
+          - papūs
+      - id: vocative
+        values:
+          - "pap, paps"
+          - papi
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

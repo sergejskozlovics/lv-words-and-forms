@@ -1,0 +1,46 @@
+entry: ne
+part-of-speech: pronoun
+tables:
+  - type: base table
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - "tämā, ta, se"
+          - "ne, nämād"
+      - id: genitive
+        values:
+          - "täm, sīe"
+          - nänt
+      - id: partitive
+        values:
+          - "tǟnda, siedā"
+          - nēḑi
+      - id: dative
+        values:
+          - "tämmõn, sīen"
+          - näntõn
+      - id: instrumental
+        values:
+          - "tämkõks, sīekõks"
+          - näntkõks
+      - id: illative
+        values:
+          - "tämmõ, tämmõz, sīezõ"
+          - nēži
+      - id: inessive
+        values:
+          - "tämsõ, sīesõ"
+          - nēši
+      - id: elative
+        values:
+          - "tämstõ, sīestõ"
+          - nēšti
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/ne#Livonian"
+    licence: "CC BY-SA 4.0"

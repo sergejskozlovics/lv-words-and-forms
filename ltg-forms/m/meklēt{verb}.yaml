@@ -1,0 +1,159 @@
+entry: meklēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - mekleju
+          - meklieju
+          - mekliešu
+      - id: second person singular
+        values:
+          - meklej
+          - meklieji
+          - mekliesi
+      - id: third person singular
+        values:
+          - meklej
+          - meklēja
+          - meklēs
+      - id: first person plural
+        values:
+          - meklejam
+          - mekliejom
+          - meklēsim
+      - id: second person plural
+        values:
+          - meklejat
+          - mekliejot
+          - meklēsit
+      - id: third person plural
+        values:
+          - meklej
+          - meklēja
+          - meklēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - meklej
+      - id: second person plural
+        values:
+          - meklejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - meklejūt
+          - meklejs
+          - "meklejūts, meklejūši"
+          - meklejūte
+          - "meklejūts, meklejūšys"
+      - id: future
+        values:
+          - mekliešūt
+          - meklieškys
+          - "meklieškūts, meklieškūši"
+          - meklieškūte
+          - "meklieškūts, meklieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - maklātum
+      - id: second person singular
+        values:
+          - meklētim
+      - id: third person singular
+        values:
+          - maklātu
+      - id: first person plural
+        values:
+          - maklātumem
+      - id: second person plural
+        values:
+          - maklātumet
+      - id: third person plural
+        values:
+          - maklātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juomeklej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - meklejūšs
+          - meklejūši
+          - meklejūša
+          - "meklejūšys, meklejūšas"
+      - id: partly declinable
+        values:
+          - maklādams
+          - maklādami
+          - maklādama
+          - maklādamys
+      - id: past active
+        values:
+          - mekliejs
+          - mekliejuši
+          - mekliejuse
+          - "mekliejušys, mekliejušas"
+      - id: present passive
+        values:
+          - meklejams
+          - meklejami
+          - meklejama
+          - "meklejamys, meklejamas"
+      - id: past passive
+        values:
+          - maklāts
+          - maklāti
+          - maklāta
+          - "maklātys, maklātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - meklēt
+      - id: supine
+        values:
+          - maklātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

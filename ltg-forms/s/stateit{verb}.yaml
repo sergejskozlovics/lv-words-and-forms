@@ -1,0 +1,159 @@
+entry: stateit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - stotu
+          - stateju
+          - stateišu
+      - id: second person singular
+        values:
+          - stoti
+          - stateji
+          - stateisi
+      - id: third person singular
+        values:
+          - stota
+          - stateja
+          - stateis
+      - id: first person plural
+        values:
+          - stotom
+          - statejom
+          - stateisim
+      - id: second person plural
+        values:
+          - stotot
+          - statejot
+          - stateisit
+      - id: third person plural
+        values:
+          - stota
+          - stateja
+          - stateis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - stoti
+      - id: second person plural
+        values:
+          - stotit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - stotūt
+          - stots
+          - "stotūts, stotūši"
+          - stotūte
+          - "stotūts, stotūšys"
+      - id: future
+        values:
+          - stateišūt
+          - stateiškys
+          - "stateiškūts, stateiškūši"
+          - stateiškūte
+          - "stateiškūts, stateiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - stateitum
+      - id: second person singular
+        values:
+          - stateitim
+      - id: third person singular
+        values:
+          - stateitu
+      - id: first person plural
+        values:
+          - stateitumem
+      - id: second person plural
+        values:
+          - stateitumet
+      - id: third person plural
+        values:
+          - stateitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juostota
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - stotūšs
+          - stotūši
+          - stotūša
+          - "stotūšys, stotūšas"
+      - id: partly declinable
+        values:
+          - stateidams
+          - stateidami
+          - stateidama
+          - stateidamys
+      - id: past active
+        values:
+          - statejs
+          - statejuši
+          - statejuse
+          - "statejušys, statejušas"
+      - id: present passive
+        values:
+          - stotoms
+          - stotomi
+          - stotoma
+          - "stotomys, stotomas"
+      - id: past passive
+        values:
+          - stateits
+          - stateiti
+          - stateita
+          - "stateitys, stateitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - stateit
+      - id: supine
+        values:
+          - stateitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

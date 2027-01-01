@@ -1,0 +1,159 @@
+entry: zuogēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - zuogeju
+          - zuogieju
+          - zuogiešu
+      - id: second person singular
+        values:
+          - zuogej
+          - zuogieji
+          - zuogiesi
+      - id: third person singular
+        values:
+          - zuogej
+          - zuogēja
+          - zuogēs
+      - id: first person plural
+        values:
+          - zuogejam
+          - zuogiejom
+          - zuogēsim
+      - id: second person plural
+        values:
+          - zuogejat
+          - zuogiejot
+          - zuogēsit
+      - id: third person plural
+        values:
+          - zuogej
+          - zuogēja
+          - zuogēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - zuogej
+      - id: second person plural
+        values:
+          - zuogejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - zuogejūt
+          - zuogejs
+          - "zuogejūts, zuogejūši"
+          - zuogejūte
+          - "zuogejūts, zuogejūšys"
+      - id: future
+        values:
+          - zuogiešūt
+          - zuogieškys
+          - "zuogieškūts, zuogieškūši"
+          - zuogieškūte
+          - "zuogieškūts, zuogieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - zuogātum
+      - id: second person singular
+        values:
+          - zuogētim
+      - id: third person singular
+        values:
+          - zuogātu
+      - id: first person plural
+        values:
+          - zuogātumem
+      - id: second person plural
+        values:
+          - zuogātumet
+      - id: third person plural
+        values:
+          - zuogātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juozuogej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - zuogejūšs
+          - zuogejūši
+          - zuogejūša
+          - "zuogejūšys, zuogejūšas"
+      - id: partly declinable
+        values:
+          - zuogādams
+          - zuogādami
+          - zuogādama
+          - zuogādamys
+      - id: past active
+        values:
+          - zuogiejs
+          - zuogiejuši
+          - zuogiejuse
+          - "zuogiejušys, zuogiejušas"
+      - id: present passive
+        values:
+          - zuogejams
+          - zuogejami
+          - zuogejama
+          - "zuogejamys, zuogejamas"
+      - id: past passive
+        values:
+          - zuogāts
+          - zuogāti
+          - zuogāta
+          - "zuogātys, zuogātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - zuogēt
+      - id: supine
+        values:
+          - zuogātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

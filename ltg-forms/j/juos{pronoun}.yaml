@@ -1,0 +1,33 @@
+entry: juos
+part-of-speech: pronoun
+tables:
+  - type: base table
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - jei
+          - juos
+      - id: genitive
+        values:
+          - juos
+          - jūs
+      - id: dative
+        values:
+          - jai
+          - jom
+      - id: accusative
+        values:
+          - jū
+          - juos
+      - id: locative
+        values:
+          - jimā
+          - jimuos
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/juos#Latgalian"
+    licence: "CC BY-SA 4.0"

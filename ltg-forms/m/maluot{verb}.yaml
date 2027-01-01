@@ -1,0 +1,159 @@
+entry: maluot
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - maloju
+          - "maluoju, malovu"
+          - maluošu
+      - id: second person singular
+        values:
+          - maloj
+          - "maluoji, malovi"
+          - maluosi
+      - id: third person singular
+        values:
+          - maloj
+          - "maluoja, malova"
+          - maluos
+      - id: first person plural
+        values:
+          - malojam
+          - "maluojom, malovom"
+          - maluosim
+      - id: second person plural
+        values:
+          - malojat
+          - "maluojot, malovot"
+          - maluosit
+      - id: third person plural
+        values:
+          - maloj
+          - "maluoja, malova"
+          - maluos
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - maloj
+      - id: second person plural
+        values:
+          - malojit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - malojūt
+          - malojs
+          - "malojūts, malojūši"
+          - malojūte
+          - "malojūts, malojūšys"
+      - id: future
+        values:
+          - maluošūt
+          - maluoškys
+          - "maluoškūts, maluoškūši"
+          - maluoškūte
+          - "maluoškūts, maluoškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - maluotum
+      - id: second person singular
+        values:
+          - maluotim
+      - id: third person singular
+        values:
+          - maluotu
+      - id: first person plural
+        values:
+          - maluotumem
+      - id: second person plural
+        values:
+          - maluotumet
+      - id: third person plural
+        values:
+          - maluotu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juomaloj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - malojūšs
+          - malojūši
+          - malojūša
+          - "malojūšys, malojūšas"
+      - id: partly declinable
+        values:
+          - maluodams
+          - maluodami
+          - maluodama
+          - maluodamys
+      - id: past active
+        values:
+          - maluojs
+          - maluojuši
+          - maluojuse
+          - "maluojušys, maluojušas"
+      - id: present passive
+        values:
+          - malojams
+          - malojami
+          - malojama
+          - "malojamys, malojamas"
+      - id: past passive
+        values:
+          - maluots
+          - maluoti
+          - maluota
+          - "maluotys, maluotas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - maluot
+      - id: supine
+        values:
+          - maluotu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

@@ -1,0 +1,159 @@
+entry: badeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bodu
+          - badeju
+          - badeišu
+      - id: second person singular
+        values:
+          - bodi
+          - badeji
+          - badeisi
+      - id: third person singular
+        values:
+          - boda
+          - badeja
+          - badeis
+      - id: first person plural
+        values:
+          - bodom
+          - badejom
+          - badeisim
+      - id: second person plural
+        values:
+          - bodot
+          - badejot
+          - badeisit
+      - id: third person plural
+        values:
+          - boda
+          - badeja
+          - badeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - bodi
+      - id: second person plural
+        values:
+          - bodit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bodūt
+          - bods
+          - "bodūts, bodūši"
+          - bodūte
+          - "bodūts, bodūšys"
+      - id: future
+        values:
+          - badeišūt
+          - badeiškys
+          - "badeiškūts, badeiškūši"
+          - badeiškūte
+          - "badeiškūts, badeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - badeitum
+      - id: second person singular
+        values:
+          - badeitim
+      - id: third person singular
+        values:
+          - badeitu
+      - id: first person plural
+        values:
+          - badeitumem
+      - id: second person plural
+        values:
+          - badeitumet
+      - id: third person plural
+        values:
+          - badeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoboda
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bodūšs
+          - bodūši
+          - bodūša
+          - "bodūšys, bodūšas"
+      - id: partly declinable
+        values:
+          - badeidams
+          - badeidami
+          - badeidama
+          - badeidamys
+      - id: past active
+        values:
+          - badejs
+          - badejuši
+          - badejuse
+          - "badejušys, badejušas"
+      - id: present passive
+        values:
+          - bodoms
+          - bodomi
+          - bodoma
+          - "bodomys, bodomas"
+      - id: past passive
+        values:
+          - badeits
+          - badeiti
+          - badeita
+          - "badeitys, badeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - badeit
+      - id: supine
+        values:
+          - badeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

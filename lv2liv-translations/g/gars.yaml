@@ -1,0 +1,27 @@
+# not checked by a person; see README.md
+#   vaim = "spirit" in Wiktionary
+#   vaim: together in 4 sentence pairs of liv4ever, score 0.72
+#   jeng = "spirit" in Wiktionary
+#   mēļ = "spirit" in Wiktionary
+entry: "gars"
+liv:
+  - "vaim"
+  - "jeng"
+  - "mēļ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/vaim#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["vaim"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/jeng#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["jeng"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/m%C4%93%C4%BC#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["mēļ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["vaim"]

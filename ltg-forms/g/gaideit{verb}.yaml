@@ -1,0 +1,159 @@
+entry: gaideit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gaidu
+          - gaideju
+          - gaideišu
+      - id: second person singular
+        values:
+          - gaidi
+          - gaideji
+          - gaideisi
+      - id: third person singular
+        values:
+          - gaida
+          - gaideja
+          - gaideis
+      - id: first person plural
+        values:
+          - gaidom
+          - gaidejom
+          - gaideisim
+      - id: second person plural
+        values:
+          - gaidot
+          - gaidejot
+          - gaideisit
+      - id: third person plural
+        values:
+          - gaida
+          - gaideja
+          - gaideis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - gaidi
+      - id: second person plural
+        values:
+          - gaidit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gaidūt
+          - gaids
+          - "gaidūts, gaidūši"
+          - gaidūte
+          - "gaidūts, gaidūšys"
+      - id: future
+        values:
+          - gaideišūt
+          - gaideiškys
+          - "gaideiškūts, gaideiškūši"
+          - gaideiškūte
+          - "gaideiškūts, gaideiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - gaideitum
+      - id: second person singular
+        values:
+          - gaideitim
+      - id: third person singular
+        values:
+          - gaideitu
+      - id: first person plural
+        values:
+          - gaideitumem
+      - id: second person plural
+        values:
+          - gaideitumet
+      - id: third person plural
+        values:
+          - gaideitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juogaida
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gaidūšs
+          - gaidūši
+          - gaidūša
+          - "gaidūšys, gaidūšas"
+      - id: partly declinable
+        values:
+          - gaideidams
+          - gaideidami
+          - gaideidama
+          - gaideidamys
+      - id: past active
+        values:
+          - gaidejs
+          - gaidejuši
+          - gaidejuse
+          - "gaidejušys, gaidejušas"
+      - id: present passive
+        values:
+          - gaidoms
+          - gaidomi
+          - gaidoma
+          - "gaidomys, gaidomas"
+      - id: past passive
+        values:
+          - gaideits
+          - gaideiti
+          - gaideita
+          - "gaideitys, gaideitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - gaideit
+      - id: supine
+        values:
+          - gaideitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

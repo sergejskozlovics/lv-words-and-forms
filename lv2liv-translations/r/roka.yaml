@@ -1,0 +1,27 @@
+# not checked by a person; see README.md
+#   kež = "hand" in Wiktionary
+#   kež: together in 56 sentence pairs of liv4ever, score 0.55
+#   kädlabā = "hand" in Wiktionary
+entry: "roka"
+liv:
+  - "kež"
+  - "(anatomy) kädlabā"
+collocations:
+  - lv: "no rokas rokā"
+    liv: "kädst käddõ"
+idioms:
+  - lv: "Mazgāt rokas nevainībā."
+    liv: "kežži pūdõks piezzõ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/ke%C5%BE#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kež"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/k%C3%A4dlab%C4%81#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["(anatomy) kädlabā"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["kež", "no rokas rokā", "Mazgāt rokas nevainībā."]

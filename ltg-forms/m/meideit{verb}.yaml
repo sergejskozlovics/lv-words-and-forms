@@ -1,0 +1,159 @@
+entry: meideit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - meideju
+          - meideju
+          - meideišu
+      - id: second person singular
+        values:
+          - meidej
+          - meideji
+          - meideisi
+      - id: third person singular
+        values:
+          - meidej
+          - meideja
+          - meideis
+      - id: first person plural
+        values:
+          - meidejam
+          - meidejom
+          - meideisim
+      - id: second person plural
+        values:
+          - meidejat
+          - meidejot
+          - meideisit
+      - id: third person plural
+        values:
+          - meidej
+          - meideja
+          - meideis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - meidej
+      - id: second person plural
+        values:
+          - meidejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - meidejūt
+          - meidejs
+          - "meidejūts, meidejūši"
+          - meidejūte
+          - "meidejūts, meidejūšys"
+      - id: future
+        values:
+          - meideišūt
+          - meideiškys
+          - "meideiškūts, meideiškūši"
+          - meideiškūte
+          - "meideiškūts, meideiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - meideitum
+      - id: second person singular
+        values:
+          - meideitim
+      - id: third person singular
+        values:
+          - meideitu
+      - id: first person plural
+        values:
+          - meideitumem
+      - id: second person plural
+        values:
+          - meideitumet
+      - id: third person plural
+        values:
+          - meideitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juomeidej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - meidejūšs
+          - meidejūši
+          - meidejūša
+          - "meidejūšys, meidejūšas"
+      - id: partly declinable
+        values:
+          - meideidams
+          - meideidami
+          - meideidama
+          - meideidamys
+      - id: past active
+        values:
+          - meidejs
+          - meidejuši
+          - meidejuse
+          - "meidejušys, meidejušas"
+      - id: present passive
+        values:
+          - meidejams
+          - meidejami
+          - meidejama
+          - "meidejamys, meidejamas"
+      - id: past passive
+        values:
+          - meideits
+          - meideiti
+          - meideita
+          - "meideitys, meideitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - meideit
+      - id: supine
+        values:
+          - meideitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

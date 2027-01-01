@@ -2,18 +2,21 @@
  * Stores lv-words and lv-forms in a SQLite file with the model of ../../data-model-sql.md. An existing
  * file is replaced as a whole.
  *
- *   node tools/db/import-db.js <lv-words> <lv-forms> [--sqlite <file>] [--revision <text>] [--yes]
+ *   node tools/db/import-db.js <lv-words> <lv-forms> [--sqlite <file>] [--revision <text>] [--include <folders>] [--yes]
  *
+ * The folders beside <lv-words> are read too: <language>-forms and lv2<language>-translations.
+ * --include names those to take, and lv-forms, separated by commas, or "none"; by default all.
  * --revision is stored as ModelVersion.data_revision; by default it is the time of the import.
  * The file is asked for if it is not given. --yes does not ask before removing tables.
  */
 import { statSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { dirname, resolve } from 'node:path';
 import { createInterface } from 'node:readline';
 import { parseArgs } from 'node:util';
+import { chosenFolders, optionalFolders } from './folders.js';
 import { dataRevision, readData } from './rows.js';
 
-const USAGE = 'Usage: node tools/db/import-db.js <lv-words> <lv-forms> [--sqlite <file>] [--revision <text>] [--yes]';
+const USAGE = 'Usage: node tools/db/import-db.js <lv-words> <lv-forms> [--sqlite <file>] [--revision <text>] [--include <folders>] [--yes]';
 
 /** One line typed by the user. */
 function ask(question) {
@@ -40,6 +43,7 @@ async function main() {
     options: {
       sqlite: { type: 'string' },
       revision: { type: 'string' },
+      include: { type: 'string' },
       yes: { type: 'boolean', default: false },
     },
   });
@@ -54,7 +58,8 @@ async function main() {
   const log = (message) => console.log(message);
   const read = () => {
     log('reading the words ...');
-    const data = readData(...positionals);
+    const include = values.include === undefined ? null : chosenFolders(values.include, optionalFolders(dirname(resolve(positionals[0]))));
+    const data = readData(...positionals, include);
     for (const warning of data.warnings) console.warn(`warning: ${warning}`);
     log(`${data.counts.words} words, ${data.counts.forms} forms files`);
     return data;

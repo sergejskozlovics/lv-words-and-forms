@@ -1,0 +1,159 @@
+entry: steberēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - stebereju
+          - steberieju
+          - steberiešu
+      - id: second person singular
+        values:
+          - steberej
+          - steberieji
+          - steberiesi
+      - id: third person singular
+        values:
+          - steberej
+          - steberēja
+          - steberēs
+      - id: first person plural
+        values:
+          - steberejam
+          - steberiejom
+          - steberēsim
+      - id: second person plural
+        values:
+          - steberejat
+          - steberiejot
+          - steberēsit
+      - id: third person plural
+        values:
+          - steberej
+          - steberēja
+          - steberēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - steberej
+      - id: second person plural
+        values:
+          - steberejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - steberejūt
+          - steberejs
+          - "steberejūts, steberejūši"
+          - steberejūte
+          - "steberejūts, steberejūšys"
+      - id: future
+        values:
+          - steberiešūt
+          - steberieškys
+          - "steberieškūts, steberieškūši"
+          - steberieškūte
+          - "steberieškūts, steberieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - steberātum
+      - id: second person singular
+        values:
+          - steberētim
+      - id: third person singular
+        values:
+          - steberātu
+      - id: first person plural
+        values:
+          - steberātumem
+      - id: second person plural
+        values:
+          - steberātumet
+      - id: third person plural
+        values:
+          - steberātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juosteberej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - steberejūšs
+          - steberejūši
+          - steberejūša
+          - "steberejūšys, steberejūšas"
+      - id: partly declinable
+        values:
+          - steberādams
+          - steberādami
+          - steberādama
+          - steberādamys
+      - id: past active
+        values:
+          - steberiejs
+          - steberiejuši
+          - steberiejuse
+          - "steberiejušys, steberiejušas"
+      - id: present passive
+        values:
+          - steberejams
+          - steberejami
+          - steberejama
+          - "steberejamys, steberejamas"
+      - id: past passive
+        values:
+          - steberāts
+          - steberāti
+          - steberāta
+          - "steberātys, steberātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - steberēt
+      - id: supine
+        values:
+          - steberātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

@@ -8,7 +8,10 @@ The main directories are:
   Licence: public domain, [CC0 1.0](lv-words/LICENSE). CC0 does not require
   attribution, but a mention of Sergejs' work is appreciated.
 - `tools/db/` — makes the database from them. Its model: [data-model-sql.md](data-model-sql.md).
-- `lv-forms/` — inflection tables. Licence: [CC BY-SA 4.0](lv-forms/LICENSE). Sources: [lv-forms/NOTICE.md](lv-forms/NOTICE.md).
+- `ltg-forms/`, `liv-forms/` — Latgalian and Livonian inflection tables, made by `tools/make_forms.py`.
+  Licence: CC BY-SA 4.0. Sources: the `NOTICE.md` of each.
+- `lv-forms/` — inflection tables. Licence: [CC BY-SA 4.0](lv-forms/LICENSE-CC-BY-SA-4.0), except the forms
+  whose source is `AI`, which are public domain (CC0 1.0). Sources: [lv-forms/NOTICE.md](lv-forms/NOTICE.md).
 
 > **DISCLAIMER:** Although I have tried my best to fix the entries, the data may be incorrect! Sergejs strongly believes that the data does not violate copyrights.
 >
@@ -26,7 +29,7 @@ simply left out.
 Translations into **other languages** go to `lv2<target>-translations/` (such as
 [`lv2es-translations/`](lv2es-translations/) for Spanish), with the same directory structure as `lv-words/`.
 Their files contain only additions to the existing entries. Base-language translations may be put there
-too. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE`, inside it: whoever adds translations
+too. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE` (or `LICENSE-<licence>` files), inside it: whoever adds translations
 puts there the licence under which they are shared.
 
 To write or correct an entry by hand, see the short guide: [yaml-format-for-people.md](yaml-format-for-people.md).
@@ -36,15 +39,15 @@ To write or correct an entry by hand, see the short guide: [yaml-format-for-peop
 The release is a database file in the SQLite format. The version is the date and time (to the minute). `m3` at the end of a file name is
 the version of the data model ([data-model-sql.md](data-model-sql.md)).
 
-A release may also (or only) have `dictionary_<previous>_to_<new>_m4.sql`, the changes since the revision before it. To update the
-previous `dictionary_m4.sqlite`:
+A release may also (or only) have `dictionary_<previous>_to_<new>_m5.sql`, the changes since the revision before it. To update the
+previous `dictionary_m5.sqlite`:
 
 ```sh
-sqlite3 -bail dictionary_m4.sqlite < dictionary_<previous>_to_<new>_m4.sql
+sqlite3 -bail dictionary_m5.sqlite < dictionary_<previous>_to_<new>_m5.sql
 ```
 
 The latest/newest file is always at
-`https://github.com/sergejskozlovics/lv-words-and-forms/releases/latest/download/dictionary_m4.sqlite`.
+`https://github.com/sergejskozlovics/lv-words-and-forms/releases/latest/download/dictionary_m5.sqlite`.
 
 ## Releasing the database
 
@@ -54,8 +57,12 @@ However, you may use pull requests to offer changes to data (or, you may use the
 
 The scripts are:
 
+The script lists `lv-forms/`, the other forms folders and the `lv2*-translations/` folders and asks which of
+them to put into the database (`lv-words/` always is; `--include=all` does not ask). The database then carries the
+sources and licences of what it took.
+
 ```sh
-tools/release.js             # makes dictionary_m4.sqlite and publishes it as a GitHub release
+tools/release.js             # makes dictionary_m5.sqlite and publishes it as a GitHub release
 tools/release.js --dry-run   # makes it, sends nothing
 tools/release.js --release=db     # publishes only the database
 tools/release.js --release=diff   # publishes only the diff (the "latest" link stays at the last database)

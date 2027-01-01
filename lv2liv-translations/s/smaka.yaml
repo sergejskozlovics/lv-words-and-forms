@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   kard = "smell" in Wiktionary
+#   kard: together in 7 sentence pairs of liv4ever, score 0.74
+#   vāina = "smell" in Wiktionary
+entry: "smaka"
+liv:
+  - "kard"
+  - "vāina"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/kard#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["kard"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/v%C4%81ina#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["vāina"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["kard"]

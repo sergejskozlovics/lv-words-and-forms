@@ -1,0 +1,37 @@
+entry: kura
+part-of-speech: pronoun
+tables:
+  - type: base table
+    rows:
+      - id: head
+        values:
+          - feminine singular
+          - feminine plural
+      - id: nominative
+        values:
+          - kura
+          - "kurys, kuras"
+      - id: genitive
+        values:
+          - "kurys, kuras"
+          - kuru
+      - id: dative
+        values:
+          - kurai
+          - kurom
+      - id: accusative
+        values:
+          - kuru
+          - "kurys, kuras"
+      - id: locative
+        values:
+          - kurā
+          - kuruos
+      - id: vocative
+        values:
+          - kur
+          - kurys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

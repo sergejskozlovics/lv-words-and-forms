@@ -1,0 +1,159 @@
+entry: pameklēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - pamekleju
+          - pameklieju
+          - pamekliešu
+      - id: second person singular
+        values:
+          - pameklej
+          - pameklieji
+          - pamekliesi
+      - id: third person singular
+        values:
+          - pameklej
+          - pameklēja
+          - pameklēs
+      - id: first person plural
+        values:
+          - pameklejam
+          - pamekliejom
+          - pameklēsim
+      - id: second person plural
+        values:
+          - pameklejat
+          - pamekliejot
+          - pameklēsit
+      - id: third person plural
+        values:
+          - pameklej
+          - pameklēja
+          - pameklēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - pameklej
+      - id: second person plural
+        values:
+          - pameklejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - pameklejūt
+          - pameklejs
+          - "pameklejūts, pameklejūši"
+          - pameklejūte
+          - "pameklejūts, pameklejūšys"
+      - id: future
+        values:
+          - pamekliešūt
+          - pameklieškys
+          - "pameklieškūts, pameklieškūši"
+          - pameklieškūte
+          - "pameklieškūts, pameklieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - pameklātum
+      - id: second person singular
+        values:
+          - pameklētim
+      - id: third person singular
+        values:
+          - pameklātu
+      - id: first person plural
+        values:
+          - pameklātumem
+      - id: second person plural
+        values:
+          - pameklātumet
+      - id: third person plural
+        values:
+          - pameklātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juopameklej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - pameklejūšs
+          - pameklejūši
+          - pameklejūša
+          - "pameklejūšys, pameklejūšas"
+      - id: partly declinable
+        values:
+          - pameklādams
+          - pameklādami
+          - pameklādama
+          - pameklādamys
+      - id: past active
+        values:
+          - pamekliejs
+          - pamekliejuši
+          - pamekliejuse
+          - "pamekliejušys, pamekliejušas"
+      - id: present passive
+        values:
+          - pameklejams
+          - pameklejami
+          - pameklejama
+          - "pameklejamys, pameklejamas"
+      - id: past passive
+        values:
+          - pameklāts
+          - pameklāti
+          - pameklāta
+          - "pameklātys, pameklātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - pameklēt
+      - id: supine
+        values:
+          - pameklātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

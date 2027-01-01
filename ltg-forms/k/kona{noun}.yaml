@@ -1,0 +1,39 @@
+entry: kona
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - kona
+          - "konys, konas"
+      - id: genitive
+        values:
+          - "konys, konas"
+          - konu
+      - id: dative
+        values:
+          - konai
+          - konom
+      - id: accusative
+        values:
+          - konu
+          - "konys, konas"
+      - id: locative
+        values:
+          - konā
+          - konuos
+      - id: vocative
+        values:
+          - kon
+          - konys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

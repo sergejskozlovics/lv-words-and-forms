@@ -1,0 +1,159 @@
+entry: precēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - preceju
+          - precieju
+          - preciešu
+      - id: second person singular
+        values:
+          - precej
+          - precieji
+          - preciesi
+      - id: third person singular
+        values:
+          - precej
+          - precēja
+          - precēs
+      - id: first person plural
+        values:
+          - precejam
+          - preciejom
+          - precēsim
+      - id: second person plural
+        values:
+          - precejat
+          - preciejot
+          - precēsit
+      - id: third person plural
+        values:
+          - precej
+          - precēja
+          - precēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - precej
+      - id: second person plural
+        values:
+          - precejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - precejūt
+          - precejs
+          - "precejūts, precejūši"
+          - precejūte
+          - "precejūts, precejūšys"
+      - id: future
+        values:
+          - preciešūt
+          - precieškys
+          - "precieškūts, precieškūši"
+          - precieškūte
+          - "precieškūts, precieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - precātum
+      - id: second person singular
+        values:
+          - precētim
+      - id: third person singular
+        values:
+          - precātu
+      - id: first person plural
+        values:
+          - precātumem
+      - id: second person plural
+        values:
+          - precātumet
+      - id: third person plural
+        values:
+          - precātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoprecej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - precejūšs
+          - precejūši
+          - precejūša
+          - "precejūšys, precejūšas"
+      - id: partly declinable
+        values:
+          - precādams
+          - precādami
+          - precādama
+          - precādamys
+      - id: past active
+        values:
+          - preciejs
+          - preciejuši
+          - preciejuse
+          - "preciejušys, preciejušas"
+      - id: present passive
+        values:
+          - precejams
+          - precejami
+          - precejama
+          - "precejamys, precejamas"
+      - id: past passive
+        values:
+          - precāts
+          - precāti
+          - precāta
+          - "precātys, precātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - precēt
+      - id: supine
+        values:
+          - precātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

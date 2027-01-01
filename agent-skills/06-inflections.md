@@ -37,8 +37,10 @@ its hint too, and update every `inflections:` line that named it.
 
 ## 2. File format
 
-Keys in this order: `entry`, `part-of-speech`, then `conjugation` (verbs), `variant`, `tags`, `tables`. `gender` and `declension` belong to each table, not to the file (only a `substantivized adjective` may have a root `declension`).
+Keys in this order: `entry`, `part-of-speech`, then `conjugation` (verbs), `variant`, `tags`, `tables`, `sources` (where the forms are from, see [lv-forms/NOTICE.md](../lv-forms/NOTICE.md); update it when you change forms). `gender` and `declension` belong to each table, not to the file (only a `substantivized adjective` may have a root `declension`).
 
+* `sources:` obliges: credit each source and comply with its licence. `references:` (in `lv-words/`) is only a pointer to a page, with no obligation to cite or to follow a licence. Details: [`sources:` and `references:`](yaml-format-for-agents.md#sources-and-references).
+* In inflection files `for` is not needed: list only the `sources`.
 * `entry` is the headword exactly as in the `lv-words/` entry, so a file can be referenced without its name.
 * Different words spelled alike get one file each: `word{part-of-speech}[hint].yaml`, with `variant: hint`.
   The hint is a form that differs (`līst{verb}[lien]`, `[līž]`; `balle{noun}[baļļu]`), or the root (`pariet{verb}[iet]`, `[riet]`).
@@ -125,16 +127,37 @@ get one column per conjugation. Perfect tenses of the indicative, and the condit
 ### Adverbs
 `base table`, columns `positive degree`, `comparative degree`, `superlative degree`, one row `form` (`maz, mazāk, vismazāk`).
 
-## 6. Names in all languages
+## 6. Latgalian and Livonian
+
+`ltg-forms/` and `liv-forms/` have the same format. They are made by `tools/make_forms.py` from dictionary data
+(see the `NOTICE.md` of each folder), so a correction made by hand in them is lost on the next run.
+
+These names are specific to the two languages; Latvian files do not use them:
+
+| name | kind | Latgalian | Livonian |
+|---|---|---|---|
+| `non-finite forms` | table | yes | yes |
+| `jussive mood` | table | | yes |
+| `partitive`, `illative`, `inessive`, `elative` | case rows | | yes |
+| `allative`, `adessive`, `ablative` | case rows (only some words) | | yes |
+| `infinitive`, `supine` | rows of `non-finite forms` | yes | yes |
+| `abessive supine`, `gerund`, `active participle`, `passive participle` | rows of `non-finite forms` | | yes |
+| `indeclinable` | column of `reported mood` | yes | |
+
+Livonian case rows come in this order: nominative, genitive, partitive, dative, instrumental, illative, inessive,
+elative, allative, adessive, ablative. Latgalian ones: nominative, genitive, dative, accusative, locative,
+vocative.
+
+## 7. Names in all languages
 
 [inflection-types.yaml](inflection-types.yaml) lists every table type, column id, row id and attribute value, keyed by the English id,
 in `lv en ru lt et ltg uk be de fr pl sv`. A new id is added there with all languages. No id may be left unnamed.
 
-## 7. Doubts
+## 8. Doubts
 
 Do not guess. Report to the owner when forms cannot be made for a word, when `declension` / `conjugation` differs from a consulted source, or when a tag looks wrong.
 
-## 8. Verifying forms
+## 9. Verifying forms
 
 Forms may be checked against published sources, within their licences.
 
@@ -151,11 +174,11 @@ Traps found so far:
 
 A consulted dictionary, then the rules. For declension and conjugation, the source has priority when its word **means the same** as ours.
 
-## 9. Tools
+## 10. Tools
 
 `check_dictionary.py` checks that every `inflections` name exists. To see a file as tables in the browser:
 `python3 tools/show_forms.py 'lv-forms/a/acs{noun}.yaml' --lang lv` (needs PyYAML).
 
-## 10. Licence
+## 11. Licence
 
 `lv-forms/` is shared under CC BY-SA 4.0; the source to credit is named in [NOTICE.md](../lv-forms/NOTICE.md).

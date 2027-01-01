@@ -1,0 +1,159 @@
+entry: maituot
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - maitoju
+          - "maituoju, maitovu"
+          - maituošu
+      - id: second person singular
+        values:
+          - maitoj
+          - "maituoji, maitovi"
+          - maituosi
+      - id: third person singular
+        values:
+          - maitoj
+          - "maituoja, maitova"
+          - maituos
+      - id: first person plural
+        values:
+          - maitojam
+          - "maituojom, maitovom"
+          - maituosim
+      - id: second person plural
+        values:
+          - maitojat
+          - "maituojot, maitovot"
+          - maituosit
+      - id: third person plural
+        values:
+          - maitoj
+          - "maituoja, maitova"
+          - maituos
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - maitoj
+      - id: second person plural
+        values:
+          - maitojit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - maitojūt
+          - maitojs
+          - "maitojūts, maitojūši"
+          - maitojūte
+          - "maitojūts, maitojūšys"
+      - id: future
+        values:
+          - maituošūt
+          - maituoškys
+          - "maituoškūts, maituoškūši"
+          - maituoškūte
+          - "maituoškūts, maituoškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - maituotum
+      - id: second person singular
+        values:
+          - maituotim
+      - id: third person singular
+        values:
+          - maituotu
+      - id: first person plural
+        values:
+          - maituotumem
+      - id: second person plural
+        values:
+          - maituotumet
+      - id: third person plural
+        values:
+          - maituotu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juomaitoj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - maitojūšs
+          - maitojūši
+          - maitojūša
+          - "maitojūšys, maitojūšas"
+      - id: partly declinable
+        values:
+          - maituodams
+          - maituodami
+          - maituodama
+          - maituodamys
+      - id: past active
+        values:
+          - maituojs
+          - maituojuši
+          - maituojuse
+          - "maituojušys, maituojušas"
+      - id: present passive
+        values:
+          - maitojams
+          - maitojami
+          - maitojama
+          - "maitojamys, maitojamas"
+      - id: past passive
+        values:
+          - maituots
+          - maituoti
+          - maituota
+          - "maituotys, maituotas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - maituot
+      - id: supine
+        values:
+          - maituotu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

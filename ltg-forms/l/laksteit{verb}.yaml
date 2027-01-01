@@ -1,0 +1,159 @@
+entry: laksteit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - lokstu
+          - laksteju
+          - laksteišu
+      - id: second person singular
+        values:
+          - loksti
+          - laksteji
+          - laksteisi
+      - id: third person singular
+        values:
+          - loksta
+          - laksteja
+          - laksteis
+      - id: first person plural
+        values:
+          - lokstom
+          - lakstejom
+          - laksteisim
+      - id: second person plural
+        values:
+          - lokstot
+          - lakstejot
+          - laksteisit
+      - id: third person plural
+        values:
+          - loksta
+          - laksteja
+          - laksteis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - loksti
+      - id: second person plural
+        values:
+          - lokstit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lokstūt
+          - loksts
+          - "lokstūts, lokstūši"
+          - lokstūte
+          - "lokstūts, lokstūšys"
+      - id: future
+        values:
+          - laksteišūt
+          - laksteiškys
+          - "laksteiškūts, laksteiškūši"
+          - laksteiškūte
+          - "laksteiškūts, laksteiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - laksteitum
+      - id: second person singular
+        values:
+          - laksteitim
+      - id: third person singular
+        values:
+          - laksteitu
+      - id: first person plural
+        values:
+          - laksteitumem
+      - id: second person plural
+        values:
+          - laksteitumet
+      - id: third person plural
+        values:
+          - laksteitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoloksta
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - lokstūšs
+          - lokstūši
+          - lokstūša
+          - "lokstūšys, lokstūšas"
+      - id: partly declinable
+        values:
+          - laksteidams
+          - laksteidami
+          - laksteidama
+          - laksteidamys
+      - id: past active
+        values:
+          - lakstejs
+          - lakstejuši
+          - lakstejuse
+          - "lakstejušys, lakstejušas"
+      - id: present passive
+        values:
+          - lokstoms
+          - lokstomi
+          - lokstoma
+          - "lokstomys, lokstomas"
+      - id: past passive
+        values:
+          - laksteits
+          - laksteiti
+          - laksteita
+          - "laksteitys, laksteitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - laksteit
+      - id: supine
+        values:
+          - laksteitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   mūndakõrd = "sometimes" in Wiktionary
+#   mūndakõrd: together in 13 sentence pairs of liv4ever, score 0.78
+#   āigiņ = "sometimes" in Wiktionary
+entry: "reizēm"
+liv:
+  - "mūndakõrd"
+  - "āigiņ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/m%C5%ABndak%C3%B5rd#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["mūndakõrd"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/%C4%81igi%C5%86#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["āigiņ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["mūndakõrd"]

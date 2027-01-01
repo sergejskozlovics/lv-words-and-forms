@@ -1,0 +1,159 @@
+entry: ruodeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - ruodu
+          - ruodeju
+          - ruodeišu
+      - id: second person singular
+        values:
+          - ruodi
+          - ruodeji
+          - ruodeisi
+      - id: third person singular
+        values:
+          - ruoda
+          - ruodeja
+          - ruodeis
+      - id: first person plural
+        values:
+          - ruodom
+          - ruodejom
+          - ruodeisim
+      - id: second person plural
+        values:
+          - ruodot
+          - ruodejot
+          - ruodeisit
+      - id: third person plural
+        values:
+          - ruoda
+          - ruodeja
+          - ruodeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - ruodi
+      - id: second person plural
+        values:
+          - ruodit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - ruodūt
+          - ruods
+          - "ruodūts, ruodūši"
+          - ruodūte
+          - "ruodūts, ruodūšys"
+      - id: future
+        values:
+          - ruodeišūt
+          - ruodeiškys
+          - "ruodeiškūts, ruodeiškūši"
+          - ruodeiškūte
+          - "ruodeiškūts, ruodeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - ruodeitum
+      - id: second person singular
+        values:
+          - ruodeitim
+      - id: third person singular
+        values:
+          - ruodeitu
+      - id: first person plural
+        values:
+          - ruodeitumem
+      - id: second person plural
+        values:
+          - ruodeitumet
+      - id: third person plural
+        values:
+          - ruodeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoruoda
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - ruodūšs
+          - ruodūši
+          - ruodūša
+          - "ruodūšys, ruodūšas"
+      - id: partly declinable
+        values:
+          - ruodeidams
+          - ruodeidami
+          - ruodeidama
+          - ruodeidamys
+      - id: past active
+        values:
+          - ruodejs
+          - ruodejuši
+          - ruodejuse
+          - "ruodejušys, ruodejušas"
+      - id: present passive
+        values:
+          - ruodoms
+          - ruodomi
+          - ruodoma
+          - "ruodomys, ruodomas"
+      - id: past passive
+        values:
+          - ruodeits
+          - ruodeiti
+          - ruodeita
+          - "ruodeitys, ruodeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - ruodeit
+      - id: supine
+        values:
+          - ruodeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

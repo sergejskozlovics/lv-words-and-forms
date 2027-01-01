@@ -1,0 +1,24 @@
+# not checked by a person; see README.md
+#   magḑi = "sweet" in Wiktionary
+#   magḑi: together in 6 sentence pairs of liv4ever, score 0.67
+#   magḑõ = "sweet" in Wiktionary
+entry: "salds"
+liv:
+  - "magḑi"
+  - "magḑõ"
+collocations:
+  - lv: "saldais ēdiens"
+    liv: "magḑi sīemnāiga"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/mag%E1%B8%91i#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["magḑi"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/mag%E1%B8%91%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["magḑõ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["magḑi", "saldais ēdiens"]

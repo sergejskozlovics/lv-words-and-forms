@@ -1,0 +1,159 @@
+entry: sagipsēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sagipseju
+          - sagipsieju
+          - sagipsiešu
+      - id: second person singular
+        values:
+          - sagipsej
+          - sagipsieji
+          - sagipsiesi
+      - id: third person singular
+        values:
+          - sagipsej
+          - sagipsēja
+          - sagipsēs
+      - id: first person plural
+        values:
+          - sagipsejam
+          - sagipsiejom
+          - sagipsēsim
+      - id: second person plural
+        values:
+          - sagipsejat
+          - sagipsiejot
+          - sagipsēsit
+      - id: third person plural
+        values:
+          - sagipsej
+          - sagipsēja
+          - sagipsēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sagipsej
+      - id: second person plural
+        values:
+          - sagipsejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sagipsejūt
+          - sagipsejs
+          - "sagipsejūts, sagipsejūši"
+          - sagipsejūte
+          - "sagipsejūts, sagipsejūšys"
+      - id: future
+        values:
+          - sagipsiešūt
+          - sagipsieškys
+          - "sagipsieškūts, sagipsieškūši"
+          - sagipsieškūte
+          - "sagipsieškūts, sagipsieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - sagipsātum
+      - id: second person singular
+        values:
+          - sagipsētim
+      - id: third person singular
+        values:
+          - sagipsātu
+      - id: first person plural
+        values:
+          - sagipsātumem
+      - id: second person plural
+        values:
+          - sagipsātumet
+      - id: third person plural
+        values:
+          - sagipsātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juosagipsej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sagipsejūšs
+          - sagipsejūši
+          - sagipsejūša
+          - "sagipsejūšys, sagipsejūšas"
+      - id: partly declinable
+        values:
+          - sagipsādams
+          - sagipsādami
+          - sagipsādama
+          - sagipsādamys
+      - id: past active
+        values:
+          - sagipsiejs
+          - sagipsiejuši
+          - sagipsiejuse
+          - "sagipsiejušys, sagipsiejušas"
+      - id: present passive
+        values:
+          - sagipsejams
+          - sagipsejami
+          - sagipsejama
+          - "sagipsejamys, sagipsejamas"
+      - id: past passive
+        values:
+          - sagipsāts
+          - sagipsāti
+          - sagipsāta
+          - "sagipsātys, sagipsātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - sagipsēt
+      - id: supine
+        values:
+          - sagipsātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

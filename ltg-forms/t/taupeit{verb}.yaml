@@ -1,0 +1,159 @@
+entry: taupeit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - taupeju
+          - taupeju
+          - taupeišu
+      - id: second person singular
+        values:
+          - taupej
+          - taupeji
+          - taupeisi
+      - id: third person singular
+        values:
+          - taupej
+          - taupeja
+          - taupeis
+      - id: first person plural
+        values:
+          - taupejam
+          - taupejom
+          - taupeisim
+      - id: second person plural
+        values:
+          - taupejat
+          - taupejot
+          - taupeisit
+      - id: third person plural
+        values:
+          - taupej
+          - taupeja
+          - taupeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - taupej
+      - id: second person plural
+        values:
+          - taupejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - taupejūt
+          - taupejs
+          - "taupejūts, taupejūši"
+          - taupejūte
+          - "taupejūts, taupejūšys"
+      - id: future
+        values:
+          - taupeišūt
+          - taupeiškys
+          - "taupeiškūts, taupeiškūši"
+          - taupeiškūte
+          - "taupeiškūts, taupeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - taupeitum
+      - id: second person singular
+        values:
+          - taupeitim
+      - id: third person singular
+        values:
+          - taupeitu
+      - id: first person plural
+        values:
+          - taupeitumem
+      - id: second person plural
+        values:
+          - taupeitumet
+      - id: third person plural
+        values:
+          - taupeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juotaupej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - taupejūšs
+          - taupejūši
+          - taupejūša
+          - "taupejūšys, taupejūšas"
+      - id: partly declinable
+        values:
+          - taupeidams
+          - taupeidami
+          - taupeidama
+          - taupeidamys
+      - id: past active
+        values:
+          - taupejs
+          - taupejuši
+          - taupejuse
+          - "taupejušys, taupejušas"
+      - id: present passive
+        values:
+          - taupejams
+          - taupejami
+          - taupejama
+          - "taupejamys, taupejamas"
+      - id: past passive
+        values:
+          - taupeits
+          - taupeiti
+          - taupeita
+          - "taupeitys, taupeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - taupeit
+      - id: supine
+        values:
+          - taupeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

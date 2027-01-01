@@ -1,0 +1,33 @@
+entry: mes
+part-of-speech: pronoun
+tables:
+  - type: base table
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - es
+          - mes
+      - id: genitive
+        values:
+          - "mane, mani"
+          - myusu
+      - id: dative
+        values:
+          - maņ
+          - mums
+      - id: accusative
+        values:
+          - mani
+          - myus
+      - id: locative
+        values:
+          - manī
+          - myusūs
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/mes#Latgalian"
+    licence: "CC BY-SA 4.0"

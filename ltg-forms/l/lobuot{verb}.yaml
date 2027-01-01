@@ -1,0 +1,159 @@
+entry: lobuot
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - loboju
+          - "lobuoju, lobovu"
+          - lobuošu
+      - id: second person singular
+        values:
+          - loboj
+          - "lobuoji, lobovi"
+          - lobuosi
+      - id: third person singular
+        values:
+          - loboj
+          - "lobuoja, lobova"
+          - lobuos
+      - id: first person plural
+        values:
+          - lobojam
+          - "lobuojom, lobovom"
+          - lobuosim
+      - id: second person plural
+        values:
+          - lobojat
+          - "lobuojot, lobovot"
+          - lobuosit
+      - id: third person plural
+        values:
+          - loboj
+          - "lobuoja, lobova"
+          - lobuos
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - loboj
+      - id: second person plural
+        values:
+          - lobojit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - lobojūt
+          - lobojs
+          - "lobojūts, lobojūši"
+          - lobojūte
+          - "lobojūts, lobojūšys"
+      - id: future
+        values:
+          - lobuošūt
+          - lobuoškys
+          - "lobuoškūts, lobuoškūši"
+          - lobuoškūte
+          - "lobuoškūts, lobuoškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - lobuotum
+      - id: second person singular
+        values:
+          - lobuotim
+      - id: third person singular
+        values:
+          - lobuotu
+      - id: first person plural
+        values:
+          - lobuotumem
+      - id: second person plural
+        values:
+          - lobuotumet
+      - id: third person plural
+        values:
+          - lobuotu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoloboj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - lobojūšs
+          - lobojūši
+          - lobojūša
+          - "lobojūšys, lobojūšas"
+      - id: partly declinable
+        values:
+          - lobuodams
+          - lobuodami
+          - lobuodama
+          - lobuodamys
+      - id: past active
+        values:
+          - lobuojs
+          - lobuojuši
+          - lobuojuse
+          - "lobuojušys, lobuojušas"
+      - id: present passive
+        values:
+          - lobojams
+          - lobojami
+          - lobojama
+          - "lobojamys, lobojamas"
+      - id: past passive
+        values:
+          - lobuots
+          - lobuoti
+          - lobuota
+          - "lobuotys, lobuotas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - lobuot
+      - id: supine
+        values:
+          - lobuotu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

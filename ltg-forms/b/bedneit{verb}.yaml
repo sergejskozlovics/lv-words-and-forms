@@ -1,0 +1,159 @@
+entry: bedneit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - bedneju
+          - bedneju
+          - bedneišu
+      - id: second person singular
+        values:
+          - bednej
+          - bedneji
+          - bedneisi
+      - id: third person singular
+        values:
+          - bednej
+          - bedneja
+          - bedneis
+      - id: first person plural
+        values:
+          - bednejam
+          - bednejom
+          - bedneisim
+      - id: second person plural
+        values:
+          - bednejat
+          - bednejot
+          - bedneisit
+      - id: third person plural
+        values:
+          - bednej
+          - bedneja
+          - bedneis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - bednej
+      - id: second person plural
+        values:
+          - bednejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - bednejūt
+          - bednejs
+          - "bednejūts, bednejūši"
+          - bednejūte
+          - "bednejūts, bednejūšys"
+      - id: future
+        values:
+          - bedneišūt
+          - bedneiškys
+          - "bedneiškūts, bedneiškūši"
+          - bedneiškūte
+          - "bedneiškūts, bedneiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - bedneitum
+      - id: second person singular
+        values:
+          - bedneitim
+      - id: third person singular
+        values:
+          - bedneitu
+      - id: first person plural
+        values:
+          - bedneitumem
+      - id: second person plural
+        values:
+          - bedneitumet
+      - id: third person plural
+        values:
+          - bedneitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juobednej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - bednejūšs
+          - bednejūši
+          - bednejūša
+          - "bednejūšys, bednejūšas"
+      - id: partly declinable
+        values:
+          - bedneidams
+          - bedneidami
+          - bedneidama
+          - bedneidamys
+      - id: past active
+        values:
+          - bednejs
+          - bednejuši
+          - bednejuse
+          - "bednejušys, bednejušas"
+      - id: present passive
+        values:
+          - bednejams
+          - bednejami
+          - bednejama
+          - "bednejamys, bednejamas"
+      - id: past passive
+        values:
+          - bedneits
+          - bedneiti
+          - bedneita
+          - "bedneitys, bedneitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - bedneit
+      - id: supine
+        values:
+          - bedneitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

@@ -1,0 +1,37 @@
+entry: tuoda
+part-of-speech: pronoun
+tables:
+  - type: base table
+    rows:
+      - id: head
+        values:
+          - feminine singular
+          - feminine plural
+      - id: nominative
+        values:
+          - tuoda
+          - "tuodys, tuodas"
+      - id: genitive
+        values:
+          - "tuodys, tuodas"
+          - tuodu
+      - id: dative
+        values:
+          - tuodai
+          - tuodom
+      - id: accusative
+        values:
+          - tuodu
+          - "tuodys, tuodas"
+      - id: locative
+        values:
+          - tuodā
+          - tuoduos
+      - id: vocative
+        values:
+          - tuod
+          - tuodys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

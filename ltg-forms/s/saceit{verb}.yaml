@@ -1,0 +1,159 @@
+entry: saceit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - soku
+          - saceju
+          - saceišu
+      - id: second person singular
+        values:
+          - soki
+          - saceji
+          - saceisi
+      - id: third person singular
+        values:
+          - soka
+          - saceja
+          - saceis
+      - id: first person plural
+        values:
+          - sokom
+          - sacejom
+          - saceisim
+      - id: second person plural
+        values:
+          - sokot
+          - sacejot
+          - saceisit
+      - id: third person plural
+        values:
+          - soka
+          - saceja
+          - saceis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - soki
+      - id: second person plural
+        values:
+          - sokit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sokūt
+          - soks
+          - "sokūts, sokūši"
+          - sokūte
+          - "sokūts, sokūšys"
+      - id: future
+        values:
+          - saceišūt
+          - saceiškys
+          - "saceiškūts, saceiškūši"
+          - saceiškūte
+          - "saceiškūts, saceiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - saceitum
+      - id: second person singular
+        values:
+          - saceitim
+      - id: third person singular
+        values:
+          - saceitu
+      - id: first person plural
+        values:
+          - saceitumem
+      - id: second person plural
+        values:
+          - saceitumet
+      - id: third person plural
+        values:
+          - saceitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juosoka
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sokūšs
+          - sokūši
+          - sokūša
+          - "sokūšys, sokūšas"
+      - id: partly declinable
+        values:
+          - saceidams
+          - saceidami
+          - saceidama
+          - saceidamys
+      - id: past active
+        values:
+          - sacejs
+          - sacejuši
+          - sacejuse
+          - "sacejušys, sacejušas"
+      - id: present passive
+        values:
+          - sokoms
+          - sokomi
+          - sokoma
+          - "sokomys, sokomas"
+      - id: past passive
+        values:
+          - saceits
+          - saceiti
+          - saceita
+          - "saceitys, saceitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - saceit
+      - id: supine
+        values:
+          - saceitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

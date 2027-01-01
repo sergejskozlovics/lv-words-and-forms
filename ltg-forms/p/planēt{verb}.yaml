@@ -1,0 +1,159 @@
+entry: planēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - planeju
+          - planieju
+          - planiešu
+      - id: second person singular
+        values:
+          - planej
+          - planieji
+          - planiesi
+      - id: third person singular
+        values:
+          - planej
+          - planēja
+          - planēs
+      - id: first person plural
+        values:
+          - planejam
+          - planiejom
+          - planēsim
+      - id: second person plural
+        values:
+          - planejat
+          - planiejot
+          - planēsit
+      - id: third person plural
+        values:
+          - planej
+          - planēja
+          - planēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - planej
+      - id: second person plural
+        values:
+          - planejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - planejūt
+          - planejs
+          - "planejūts, planejūši"
+          - planejūte
+          - "planejūts, planejūšys"
+      - id: future
+        values:
+          - planiešūt
+          - planieškys
+          - "planieškūts, planieškūši"
+          - planieškūte
+          - "planieškūts, planieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - planātum
+      - id: second person singular
+        values:
+          - planētim
+      - id: third person singular
+        values:
+          - planātu
+      - id: first person plural
+        values:
+          - planātumem
+      - id: second person plural
+        values:
+          - planātumet
+      - id: third person plural
+        values:
+          - planātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoplanej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - planejūšs
+          - planejūši
+          - planejūša
+          - "planejūšys, planejūšas"
+      - id: partly declinable
+        values:
+          - planādams
+          - planādami
+          - planādama
+          - planādamys
+      - id: past active
+        values:
+          - planiejs
+          - planiejuši
+          - planiejuse
+          - "planiejušys, planiejušas"
+      - id: present passive
+        values:
+          - planejams
+          - planejami
+          - planejama
+          - "planejamys, planejamas"
+      - id: past passive
+        values:
+          - planāts
+          - planāti
+          - planāta
+          - "planātys, planātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - planēt
+      - id: supine
+        values:
+          - planātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

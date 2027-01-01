@@ -3,6 +3,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, test } from 'node:test';
+import { chosenFolders } from './folders.js';
 import { readData } from './rows.js';
 
 const folder = mkdtempSync(join(tmpdir(), 'rows-'));
@@ -30,4 +31,32 @@ test('similar: a form that is another headword, and confused words, both ways', 
 test('the languages are those written in the files', () => {
   const found = new Set([...data.translations()].map((row) => row.language));
   assert.deepEqual([...found].sort(), ['en', 'ltg', 'lv']);
+});
+
+test('translations and forms of the folders beside, with their sources', () => {
+  for (const name of ['lv2liv-translations', 'liv-forms']) mkdirSync(join(folder, name), { recursive: true });
+  writeFileSync(
+    join(folder, 'lv2liv-translations', 'malka.yaml'),
+    'entry: malka\nliv: ["puud"]\nsources:\n  - name: "A"\n    licence: "CC BY-SA 4.0"\n    for: ["puud"]\n  - name: "B"\n    url: "https://example.org/"\n    licence: "CC BY-NC-SA 4.0"\n',
+  );
+  writeFileSync(join(folder, 'liv-forms', 'puud{noun}.yaml'), 'entry: puud\npart-of-speech: noun\ntags: [undeclinable]\nsources:\n  - name: "A"\n    licence: "CC BY-SA 4.0"\n');
+  const more = readData(join(folder, 'lv-words'), join(folder, 'lv-forms'));
+  const text = [...more.translations()].find((row) => row.language === 'liv');
+  assert.deepEqual([text.text, text.source_ids], ['puud', [1]]);
+  const forms = [...more.inflections()].find(({ row }) => row.language === 'liv');
+  assert.deepEqual([forms.row.id, forms.row.headword, forms.row.source_ids, forms.forms], ['liv/puud{noun}.yaml', 'puud', [1], []]);
+  assert.deepEqual(more.sources(), [
+    { id: 1, name: 'A', label: 'A', url: null, licence: 'CC BY-SA 4.0', licence_url: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  ]);
+});
+
+test('the folders to include may be named by number or name', () => {
+  const folders = ['lv-forms', 'liv-forms', 'lv2liv-translations'];
+  assert.deepEqual(chosenFolders('', folders), folders);
+  assert.deepEqual(chosenFolders('none', folders), []);
+  assert.deepEqual(chosenFolders('3, lv-forms', folders), ['lv-forms', 'lv2liv-translations']);
+  assert.throws(() => chosenFolders('4', folders), /no folder "4"/);
+  const bare = readData(join(folder, 'lv-words'), join(folder, 'lv-forms'), []);
+  assert.deepEqual([...bare.inflections()], []);
+  assert.deepEqual(bare.warnings, []);
 });

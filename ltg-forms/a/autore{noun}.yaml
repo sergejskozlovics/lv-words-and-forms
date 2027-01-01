@@ -1,0 +1,39 @@
+entry: autore
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 5
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - autore
+          - "autoris, autores"
+      - id: genitive
+        values:
+          - "autoris, autores"
+          - autoru
+      - id: dative
+        values:
+          - autorei
+          - autorem
+      - id: accusative
+        values:
+          - autori
+          - "autoris, autores"
+      - id: locative
+        values:
+          - "autorē, autorie"
+          - autorēs
+      - id: vocative
+        values:
+          - "autore, autor"
+          - autoris
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

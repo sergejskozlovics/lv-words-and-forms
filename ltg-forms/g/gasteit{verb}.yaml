@@ -1,0 +1,159 @@
+entry: gasteit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - gasteju
+          - gasteju
+          - gasteišu
+      - id: second person singular
+        values:
+          - gastej
+          - gasteji
+          - gasteisi
+      - id: third person singular
+        values:
+          - gastej
+          - gasteja
+          - gasteis
+      - id: first person plural
+        values:
+          - gastejam
+          - gastejom
+          - gasteisim
+      - id: second person plural
+        values:
+          - gastejat
+          - gastejot
+          - gasteisit
+      - id: third person plural
+        values:
+          - gastej
+          - gasteja
+          - gasteis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - gastej
+      - id: second person plural
+        values:
+          - gastejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - gastejūt
+          - gastejs
+          - "gastejūts, gastejūši"
+          - gastejūte
+          - "gastejūts, gastejūšys"
+      - id: future
+        values:
+          - gasteišūt
+          - gasteiškys
+          - "gasteiškūts, gasteiškūši"
+          - gasteiškūte
+          - "gasteiškūts, gasteiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - gasteitum
+      - id: second person singular
+        values:
+          - gasteitim
+      - id: third person singular
+        values:
+          - gasteitu
+      - id: first person plural
+        values:
+          - gasteitumem
+      - id: second person plural
+        values:
+          - gasteitumet
+      - id: third person plural
+        values:
+          - gasteitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juogastej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - gastejūšs
+          - gastejūši
+          - gastejūša
+          - "gastejūšys, gastejūšas"
+      - id: partly declinable
+        values:
+          - gasteidams
+          - gasteidami
+          - gasteidama
+          - gasteidamys
+      - id: past active
+        values:
+          - gastejs
+          - gastejuši
+          - gastejuse
+          - "gastejušys, gastejušas"
+      - id: present passive
+        values:
+          - gastejams
+          - gastejami
+          - gastejama
+          - "gastejamys, gastejamas"
+      - id: past passive
+        values:
+          - gasteits
+          - gasteiti
+          - gasteita
+          - "gasteitys, gasteitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - gasteit
+      - id: supine
+        values:
+          - gasteitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

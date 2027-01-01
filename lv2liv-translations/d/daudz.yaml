@@ -1,0 +1,24 @@
+# not checked by a person; see README.md
+#   pǟgiņ = "much" in Wiktionary
+#   pǟgiņ: together in 94 sentence pairs of liv4ever, score 0.89
+#   jennõ = "much" in Wiktionary
+entry: "daudz"
+liv:
+  - "pǟgiņ"
+  - "jennõ"
+collocations:
+  - lv: "daudz laimes!"
+    liv: "Pǟgiņ vȯnnõ!"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/p%C7%9Fgi%C5%86#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["pǟgiņ"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/jenn%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["jennõ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["pǟgiņ", "daudz laimes!"]

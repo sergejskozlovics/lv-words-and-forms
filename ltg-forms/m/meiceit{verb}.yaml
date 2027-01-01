@@ -1,0 +1,159 @@
+entry: meiceit
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - meiceju
+          - meiceju
+          - meiceišu
+      - id: second person singular
+        values:
+          - meicej
+          - meiceji
+          - meiceisi
+      - id: third person singular
+        values:
+          - meicej
+          - meiceja
+          - meiceis
+      - id: first person plural
+        values:
+          - meicejam
+          - meicejom
+          - meiceisim
+      - id: second person plural
+        values:
+          - meicejat
+          - meicejot
+          - meiceisit
+      - id: third person plural
+        values:
+          - meicej
+          - meiceja
+          - meiceis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - meicej
+      - id: second person plural
+        values:
+          - meicejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - meicejūt
+          - meicejs
+          - "meicejūts, meicejūši"
+          - meicejūte
+          - "meicejūts, meicejūšys"
+      - id: future
+        values:
+          - meiceišūt
+          - meiceiškys
+          - "meiceiškūts, meiceiškūši"
+          - meiceiškūte
+          - "meiceiškūts, meiceiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - meiceitum
+      - id: second person singular
+        values:
+          - meiceitim
+      - id: third person singular
+        values:
+          - meiceitu
+      - id: first person plural
+        values:
+          - meiceitumem
+      - id: second person plural
+        values:
+          - meiceitumet
+      - id: third person plural
+        values:
+          - meiceitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juomeicej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - meicejūšs
+          - meicejūši
+          - meicejūša
+          - "meicejūšys, meicejūšas"
+      - id: partly declinable
+        values:
+          - meiceidams
+          - meiceidami
+          - meiceidama
+          - meiceidamys
+      - id: past active
+        values:
+          - meicejs
+          - meicejuši
+          - meicejuse
+          - "meicejušys, meicejušas"
+      - id: present passive
+        values:
+          - meicejams
+          - meicejami
+          - meicejama
+          - "meicejamys, meicejamas"
+      - id: past passive
+        values:
+          - meiceits
+          - meiceiti
+          - meiceita
+          - "meiceitys, meiceitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - meiceit
+      - id: supine
+        values:
+          - meiceitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

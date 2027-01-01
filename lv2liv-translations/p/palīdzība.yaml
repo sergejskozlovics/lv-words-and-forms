@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   ab = "help" in Wiktionary
+#   ab: together in 16 sentence pairs of liv4ever, score 0.72
+#   pȯis = "help" in Wiktionary
+entry: "palīdzība"
+liv:
+  - "ab"
+  - "pȯis"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/ab#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["ab"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/p%C8%AFis#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["pȯis"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["ab"]

@@ -1,0 +1,159 @@
+entry: dareit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - doru
+          - dareju
+          - dareišu
+      - id: second person singular
+        values:
+          - dori
+          - dareji
+          - dareisi
+      - id: third person singular
+        values:
+          - dora
+          - dareja
+          - dareis
+      - id: first person plural
+        values:
+          - dorom
+          - darejom
+          - dareisim
+      - id: second person plural
+        values:
+          - dorot
+          - darejot
+          - dareisit
+      - id: third person plural
+        values:
+          - dora
+          - dareja
+          - dareis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - dori
+      - id: second person plural
+        values:
+          - dorit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dorūt
+          - dors
+          - "dorūts, dorūši"
+          - dorūte
+          - "dorūts, dorūšys"
+      - id: future
+        values:
+          - dareišūt
+          - dareiškys
+          - "dareiškūts, dareiškūši"
+          - dareiškūte
+          - "dareiškūts, dareiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - dareitum
+      - id: second person singular
+        values:
+          - dareitim
+      - id: third person singular
+        values:
+          - dareitu
+      - id: first person plural
+        values:
+          - dareitumem
+      - id: second person plural
+        values:
+          - dareitumet
+      - id: third person plural
+        values:
+          - dareitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juodora
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dorūšs
+          - dorūši
+          - dorūša
+          - "dorūšys, dorūšas"
+      - id: partly declinable
+        values:
+          - dareidams
+          - dareidami
+          - dareidama
+          - dareidamys
+      - id: past active
+        values:
+          - darejs
+          - darejuši
+          - darejuse
+          - "darejušys, darejušas"
+      - id: present passive
+        values:
+          - doroms
+          - doromi
+          - doroma
+          - "doromys, doromas"
+      - id: past passive
+        values:
+          - dareits
+          - dareiti
+          - dareita
+          - "dareitys, dareitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - dareit
+      - id: supine
+        values:
+          - dareitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

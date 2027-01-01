@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   tegīž = "again" in Wiktionary
+#   tegīž: together in 48 sentence pairs of liv4ever, score 0.98
+#   ūdstõ = "again" in Wiktionary
+entry: "atkal"
+liv:
+  - "tegīž"
+  - "ūdstõ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/teg%C4%AB%C5%BE#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["tegīž"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/%C5%ABdst%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["ūdstõ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["tegīž"]

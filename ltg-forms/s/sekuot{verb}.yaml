@@ -1,0 +1,159 @@
+entry: sekuot
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - sekoju
+          - "sekuoju, sekovu"
+          - sekuošu
+      - id: second person singular
+        values:
+          - sekoj
+          - "sekuoji, sekovi"
+          - sekuosi
+      - id: third person singular
+        values:
+          - sekoj
+          - "sekuoja, sekova"
+          - sekuos
+      - id: first person plural
+        values:
+          - sekojam
+          - "sekuojom, sekovom"
+          - sekuosim
+      - id: second person plural
+        values:
+          - sekojat
+          - "sekuojot, sekovot"
+          - sekuosit
+      - id: third person plural
+        values:
+          - sekoj
+          - "sekuoja, sekova"
+          - sekuos
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - sekoj
+      - id: second person plural
+        values:
+          - sekojit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - sekojūt
+          - sekojs
+          - "sekojūts, sekojūši"
+          - sekojūte
+          - "sekojūts, sekojūšys"
+      - id: future
+        values:
+          - sekuošūt
+          - sekuoškys
+          - "sekuoškūts, sekuoškūši"
+          - sekuoškūte
+          - "sekuoškūts, sekuoškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - sekuotum
+      - id: second person singular
+        values:
+          - sekuotim
+      - id: third person singular
+        values:
+          - sekuotu
+      - id: first person plural
+        values:
+          - sekuotumem
+      - id: second person plural
+        values:
+          - sekuotumet
+      - id: third person plural
+        values:
+          - sekuotu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juosekoj
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - sekojūšs
+          - sekojūši
+          - sekojūša
+          - "sekojūšys, sekojūšas"
+      - id: partly declinable
+        values:
+          - sekuodams
+          - sekuodami
+          - sekuodama
+          - sekuodamys
+      - id: past active
+        values:
+          - sekuojs
+          - sekuojuši
+          - sekuojuse
+          - "sekuojušys, sekuojušas"
+      - id: present passive
+        values:
+          - sekojams
+          - sekojami
+          - sekojama
+          - "sekojamys, sekojamas"
+      - id: past passive
+        values:
+          - sekuots
+          - sekuoti
+          - sekuota
+          - "sekuotys, sekuotas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - sekuot
+      - id: supine
+        values:
+          - sekuotu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

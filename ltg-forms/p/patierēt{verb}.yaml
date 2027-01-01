@@ -1,0 +1,159 @@
+entry: patierēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - patiereju
+          - patierieju
+          - patieriešu
+      - id: second person singular
+        values:
+          - patierej
+          - patierieji
+          - patieriesi
+      - id: third person singular
+        values:
+          - patierej
+          - patierēja
+          - patierēs
+      - id: first person plural
+        values:
+          - patierejam
+          - patieriejom
+          - patierēsim
+      - id: second person plural
+        values:
+          - patierejat
+          - patieriejot
+          - patierēsit
+      - id: third person plural
+        values:
+          - patierej
+          - patierēja
+          - patierēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - patierej
+      - id: second person plural
+        values:
+          - patierejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - patierejūt
+          - patierejs
+          - "patierejūts, patierejūši"
+          - patierejūte
+          - "patierejūts, patierejūšys"
+      - id: future
+        values:
+          - patieriešūt
+          - patierieškys
+          - "patierieškūts, patierieškūši"
+          - patierieškūte
+          - "patierieškūts, patierieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - patierātum
+      - id: second person singular
+        values:
+          - patierētim
+      - id: third person singular
+        values:
+          - patierātu
+      - id: first person plural
+        values:
+          - patierātumem
+      - id: second person plural
+        values:
+          - patierātumet
+      - id: third person plural
+        values:
+          - patierātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juopatierej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - patierejūšs
+          - patierejūši
+          - patierejūša
+          - "patierejūšys, patierejūšas"
+      - id: partly declinable
+        values:
+          - patierādams
+          - patierādami
+          - patierādama
+          - patierādamys
+      - id: past active
+        values:
+          - patieriejs
+          - patieriejuši
+          - patieriejuse
+          - "patieriejušys, patieriejušas"
+      - id: present passive
+        values:
+          - patierejams
+          - patierejami
+          - patierejama
+          - "patierejamys, patierejamas"
+      - id: past passive
+        values:
+          - patierāts
+          - patierāti
+          - patierāta
+          - "patierātys, patierātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - patierēt
+      - id: supine
+        values:
+          - patierātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

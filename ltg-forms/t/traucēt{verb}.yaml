@@ -1,0 +1,159 @@
+entry: traucēt
+part-of-speech: verb
+conjugation: "2"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - trauceju
+          - traucieju
+          - trauciešu
+      - id: second person singular
+        values:
+          - traucej
+          - traucieji
+          - trauciesi
+      - id: third person singular
+        values:
+          - traucej
+          - traucēja
+          - traucēs
+      - id: first person plural
+        values:
+          - traucejam
+          - trauciejom
+          - traucēsim
+      - id: second person plural
+        values:
+          - traucejat
+          - trauciejot
+          - traucēsit
+      - id: third person plural
+        values:
+          - traucej
+          - traucēja
+          - traucēs
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - traucej
+      - id: second person plural
+        values:
+          - traucejit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - traucejūt
+          - traucejs
+          - "traucejūts, traucejūši"
+          - traucejūte
+          - "traucejūts, traucejūšys"
+      - id: future
+        values:
+          - trauciešūt
+          - traucieškys
+          - "traucieškūts, traucieškūši"
+          - traucieškūte
+          - "traucieškūts, traucieškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - traucātum
+      - id: second person singular
+        values:
+          - traucētim
+      - id: third person singular
+        values:
+          - traucātu
+      - id: first person plural
+        values:
+          - traucātumem
+      - id: second person plural
+        values:
+          - traucātumet
+      - id: third person plural
+        values:
+          - traucātu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juotraucej
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - traucejūšs
+          - traucejūši
+          - traucejūša
+          - "traucejūšys, traucejūšas"
+      - id: partly declinable
+        values:
+          - traucādams
+          - traucādami
+          - traucādama
+          - traucādamys
+      - id: past active
+        values:
+          - trauciejs
+          - trauciejuši
+          - trauciejuse
+          - "trauciejušys, trauciejušas"
+      - id: present passive
+        values:
+          - traucejams
+          - traucejami
+          - traucejama
+          - "traucejamys, traucejamas"
+      - id: past passive
+        values:
+          - traucāts
+          - traucāti
+          - traucāta
+          - "traucātys, traucātas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - traucēt
+      - id: supine
+        values:
+          - traucātu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

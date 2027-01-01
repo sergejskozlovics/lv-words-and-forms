@@ -1,0 +1,21 @@
+# not checked by a person; see README.md
+#   neiku = "as" in Wiktionary
+#   neiku: together in 223 sentence pairs of liv4ever, score 0.63
+#   nemē = "as" in Wiktionary
+entry: "kā"
+liv:
+  - "neiku"
+  - "nemē"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/neiku#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["neiku"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/nem%C4%93#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["nemē"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["neiku"]

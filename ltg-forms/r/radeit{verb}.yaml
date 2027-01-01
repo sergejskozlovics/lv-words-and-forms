@@ -1,0 +1,159 @@
+entry: radeit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - rodu
+          - radeju
+          - radeišu
+      - id: second person singular
+        values:
+          - rodi
+          - radeji
+          - radeisi
+      - id: third person singular
+        values:
+          - roda
+          - radeja
+          - radeis
+      - id: first person plural
+        values:
+          - rodom
+          - radejom
+          - radeisim
+      - id: second person plural
+        values:
+          - rodot
+          - radejot
+          - radeisit
+      - id: third person plural
+        values:
+          - roda
+          - radeja
+          - radeis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - rodi
+      - id: second person plural
+        values:
+          - rodit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - rodūt
+          - rods
+          - "rodūts, rodūši"
+          - rodūte
+          - "rodūts, rodūšys"
+      - id: future
+        values:
+          - radeišūt
+          - radeiškys
+          - "radeiškūts, radeiškūši"
+          - radeiškūte
+          - "radeiškūts, radeiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - radeitum
+      - id: second person singular
+        values:
+          - radeitim
+      - id: third person singular
+        values:
+          - radeitu
+      - id: first person plural
+        values:
+          - radeitumem
+      - id: second person plural
+        values:
+          - radeitumet
+      - id: third person plural
+        values:
+          - radeitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoroda
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - rodūšs
+          - rodūši
+          - rodūša
+          - "rodūšys, rodūšas"
+      - id: partly declinable
+        values:
+          - radeidams
+          - radeidami
+          - radeidama
+          - radeidamys
+      - id: past active
+        values:
+          - radejs
+          - radejuši
+          - radejuse
+          - "radejušys, radejušas"
+      - id: present passive
+        values:
+          - rodoms
+          - rodomi
+          - rodoma
+          - "rodomys, rodomas"
+      - id: past passive
+        values:
+          - radeits
+          - radeiti
+          - radeita
+          - "radeitys, radeitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - radeit
+      - id: supine
+        values:
+          - radeitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

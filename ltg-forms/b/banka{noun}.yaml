@@ -1,0 +1,39 @@
+entry: banka
+part-of-speech: noun
+tables:
+  - type: base table
+    gender: feminine
+    declension: 4
+    rows:
+      - id: head
+        values:
+          - singular
+          - plural
+      - id: nominative
+        values:
+          - banka
+          - "bankys, bankas"
+      - id: genitive
+        values:
+          - "bankys, bankas"
+          - banku
+      - id: dative
+        values:
+          - bankai
+          - bankom
+      - id: accusative
+        values:
+          - banku
+          - "bankys, bankas"
+      - id: locative
+        values:
+          - bankā
+          - bankuos
+      - id: vocative
+        values:
+          - bank
+          - bankys
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

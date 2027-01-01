@@ -1,0 +1,159 @@
+entry: daleit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - dolu
+          - daleju
+          - daleišu
+      - id: second person singular
+        values:
+          - doli
+          - daleji
+          - daleisi
+      - id: third person singular
+        values:
+          - dola
+          - daleja
+          - daleis
+      - id: first person plural
+        values:
+          - dolom
+          - dalejom
+          - daleisim
+      - id: second person plural
+        values:
+          - dolot
+          - dalejot
+          - daleisit
+      - id: third person plural
+        values:
+          - dola
+          - daleja
+          - daleis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - doli
+      - id: second person plural
+        values:
+          - dolit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - dolūt
+          - dols
+          - "dolūts, dolūši"
+          - dolūte
+          - "dolūts, dolūšys"
+      - id: future
+        values:
+          - daleišūt
+          - daleiškys
+          - "daleiškūts, daleiškūši"
+          - daleiškūte
+          - "daleiškūts, daleiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - daleitum
+      - id: second person singular
+        values:
+          - daleitim
+      - id: third person singular
+        values:
+          - daleitu
+      - id: first person plural
+        values:
+          - daleitumem
+      - id: second person plural
+        values:
+          - daleitumet
+      - id: third person plural
+        values:
+          - daleitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juodola
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - dolūšs
+          - dolūši
+          - dolūša
+          - "dolūšys, dolūšas"
+      - id: partly declinable
+        values:
+          - daleidams
+          - daleidami
+          - daleidama
+          - daleidamys
+      - id: past active
+        values:
+          - dalejs
+          - dalejuši
+          - dalejuse
+          - "dalejušys, dalejušas"
+      - id: present passive
+        values:
+          - doloms
+          - dolomi
+          - doloma
+          - "dolomys, dolomas"
+      - id: past passive
+        values:
+          - daleits
+          - daleiti
+          - daleita
+          - "daleitys, daleitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - daleit
+      - id: supine
+        values:
+          - daleitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

@@ -2,6 +2,8 @@
 
 One word = one text file in **YAML** format. Save it as **UTF-8** (plain text editor, no Word).
 
+**`lv-words/` must remain public domain** (CC0 1.0): write entries in your own words and copy nothing from dictionaries or other licensed works.
+
 ## Where to put the file
 * `lv-words/<first letter>/<word>.yaml` – the subfolder is the word's **first letter**, including Latvian letters: `lv-words/ā/ābols.yaml`, `lv-words/š/šalle.yaml`, `lv-words/r/Rīga.yaml`.
 * Its forms go to `lv-forms/<first letter>/<word>{<part of speech>}.yaml`, named in the `inflections:` line.
@@ -60,7 +62,7 @@ In the order they are written. Only `entry` and `part_of_speech` are in every fi
 | `see` | the word to look at instead (this one is only another form or spelling of it) | variants and discouraged forms |
 | `see_also` | related words | where useful |
 | `confused_with` | entries often mistaken for this one, written as in `see`, e.g. `aizkars` in `auskars` | where useful |
-| `references` | web addresses that settle a question about the word | rare |
+| `references` | web addresses that settle a question about the word. Just pointers: using the entry brings no obligation to cite them or to follow their licence. Entries have no `sources` key, which in the other folders does oblige to credit the source and comply with its licence | rare |
 | `inflections` | at most one file in `lv-forms/<first letter>/` with this word's forms, e.g. "malka{noun}.yaml". Meanings that inflect differently are separate word files, such as `vēlēt[1]` and `vēlēt[2]` ([more](agent-skills/inflections-format-for-people.md#meanings-that-inflect-differently)) | every word |
 
 In `description`, `examples`, `collocations` and `idioms`, each text is given under its language code:
@@ -132,6 +134,6 @@ Not sure the word is real or what it means? Do not guess: leave it out, or ask i
 
 ## Languages
 Base target languages, written in the entry itself: `en ru lt et ltg uk be de fr pl sv`; leave out what cannot be
-translated. Other languages go to `lv2<target>-translations/` with only the additions. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE`, inside it: whoever adds translations
+translated. Other languages go to `lv2<target>-translations/` with only the additions. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE` (or `LICENSE-<licence>` files), inside it: whoever adds translations
 puts there the licence under which they are shared. See
 [section 9 of the full format](agent-skills/yaml-format-for-agents.md#9-languages-and-lv2target-translations).

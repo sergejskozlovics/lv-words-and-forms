@@ -1,0 +1,159 @@
+entry: slauceit
+part-of-speech: verb
+conjugation: "3"
+tables:
+  - type: indicative mood
+    rows:
+      - id: head
+        values:
+          - present
+          - past
+          - future
+      - id: first person singular
+        values:
+          - slauku
+          - slauceju
+          - slauceišu
+      - id: second person singular
+        values:
+          - slauki
+          - slauceji
+          - slauceisi
+      - id: third person singular
+        values:
+          - slauka
+          - slauceja
+          - slauceis
+      - id: first person plural
+        values:
+          - slaukom
+          - slaucejom
+          - slauceisim
+      - id: second person plural
+        values:
+          - slaukot
+          - slaucejot
+          - slauceisit
+      - id: third person plural
+        values:
+          - slauka
+          - slauceja
+          - slauceis
+  - type: imperative mood
+    rows:
+      - id: head
+        values:
+          - imperative
+      - id: second person singular
+        values:
+          - slauki
+      - id: second person plural
+        values:
+          - slaukit
+  - type: reported mood
+    rows:
+      - id: head
+        values:
+          - indeclinable
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present
+        values:
+          - slaukūt
+          - slauks
+          - "slaukūts, slaukūši"
+          - slaukūte
+          - "slaukūts, slaukūšys"
+      - id: future
+        values:
+          - slauceišūt
+          - slauceiškys
+          - "slauceiškūts, slauceiškūši"
+          - slauceiškūte
+          - "slauceiškūts, slauceiškūšys"
+  - type: conditional mood
+    rows:
+      - id: head
+        values:
+          - present
+      - id: first person singular
+        values:
+          - slauceitum
+      - id: second person singular
+        values:
+          - slauceitim
+      - id: third person singular
+        values:
+          - slauceitu
+      - id: first person plural
+        values:
+          - slauceitumem
+      - id: second person plural
+        values:
+          - slauceitumet
+      - id: third person plural
+        values:
+          - slauceitu
+  - type: debitive mood
+    rows:
+      - id: head
+        values:
+          - form
+      - id: present
+        values:
+          - juoslauka
+  - type: participles
+    rows:
+      - id: head
+        values:
+          - masculine singular
+          - masculine plural
+          - feminine singular
+          - feminine plural
+      - id: present active
+        values:
+          - slaukūšs
+          - slaukūši
+          - slaukūša
+          - "slaukūšys, slaukūšas"
+      - id: partly declinable
+        values:
+          - slauceidams
+          - slauceidami
+          - slauceidama
+          - slauceidamys
+      - id: past active
+        values:
+          - slaucejs
+          - slaucejuši
+          - slaucejuse
+          - "slaucejušys, slaucejušas"
+      - id: present passive
+        values:
+          - slaukoms
+          - slaukomi
+          - slaukoma
+          - "slaukomys, slaukomas"
+      - id: past passive
+        values:
+          - slauceits
+          - slauceiti
+          - slauceita
+          - "slauceitys, slauceitas"
+  - type: non-finite forms
+    rows:
+      - id: head
+        values:
+          - form
+      - id: infinitive
+        values:
+          - slauceit
+      - id: supine
+        values:
+          - slauceitu
+sources:
+  - name: "Latgalian Tēzaurs 2026 (Winter Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/144"
+    licence: "CC BY-SA 4.0"

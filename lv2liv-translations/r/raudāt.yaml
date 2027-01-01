@@ -1,0 +1,24 @@
+# not checked by a person; see README.md
+#   itkõ = "cry" in Wiktionary
+#   itkõ: together in 17 sentence pairs of liv4ever, score 0.82
+#   räukõ = "cry" in Wiktionary
+entry: "raudāt"
+liv:
+  - "itkõ"
+  - "räukõ"
+examples:
+  - lv: "Bērns raud."
+    liv: "läpš itkūb"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/itk%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["itkõ"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/r%C3%A4uk%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["räukõ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["itkõ", "Bērns raud."]

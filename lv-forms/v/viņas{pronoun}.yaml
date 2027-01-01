@@ -11,43 +11,47 @@ tables:
           - feminine plural
       - id: nominative
         values:
+          - viņš
+          - viņi
+          - viņa
           - viņas
-          - viņai
-          - viņaa
-          - viņaas
       - id: genitive
         values:
-          - viņaa
-          - viņau
-          - viņaas
-          - viņau
+          - viņa
+          - viņu
+          - viņas
+          - viņu
       - id: dative
         values:
-          - viņaam
-          - viņaiem
-          - viņaai
-          - viņaām
+          - viņam
+          - viņiem
+          - viņai
+          - viņām
       - id: accusative
         values:
-          - viņau
-          - viņaus
-          - viņau
-          - viņaas
+          - viņu
+          - viņus
+          - viņu
+          - viņas
       - id: instrumental
         values:
-          - ar viņau
-          - ar viņaiem
-          - ar viņau
-          - ar viņaām
+          - ar viņu
+          - ar viņiem
+          - ar viņu
+          - ar viņām
       - id: locative
         values:
-          - viņaā
-          - viņaos
-          - viņaā
-          - viņaās
+          - viņā
+          - viņos
+          - viņā
+          - viņās
       - id: vocative
         values:
+          - "viņš, viņ"
+          - viņi
+          - viņa
           - viņas
-          - viņai
-          - viņaa
-          - viņaas
+sources:
+  - name: "Tēzaurs.lv 2026 (Autumn Edition), word forms"
+    url: "http://hdl.handle.net/20.500.12574/162"
+    licence: "CC BY-SA 4.0"

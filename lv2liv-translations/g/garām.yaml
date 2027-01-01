@@ -1,0 +1,24 @@
+# not checked by a person; see README.md
+#   piddõz = "past" in Wiktionary
+#   piddõz: together in 16 sentence pairs of liv4ever, score 0.79
+#   mīedõ = "past" in Wiktionary
+entry: "garām"
+liv:
+  - "piddõz"
+  - "mīedõ"
+collocations:
+  - lv: "palaist garām"
+    liv: "piddõz laskõ"
+sources:
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/pidd%C3%B5z#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["piddõz"]
+  - name: "English Wiktionary"
+    url: "https://en.wiktionary.org/wiki/m%C4%ABed%C3%B5#Livonian"
+    licence: "CC BY-SA 4.0"
+    for: ["mīedõ"]
+  - name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    for: ["piddõz", "palaist garām"]
