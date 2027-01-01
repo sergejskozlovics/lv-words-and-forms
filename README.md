@@ -4,9 +4,9 @@ The data of the dictionary [Vārdnīca.eu](https://vardnica.eu).
 
 The main directories are:
 
-- `lv-words/` — one YAML file for each sense of a word. Source: Sergejs' prompts, AI, Sergejs' knowledge, and Sergejs' hard work to define word senses, fix inflections, etc.
+- `lv-words/` — one YAML file for each sense of a word. Source: Sergejs' prompts, AI, Sergejs' knowledge, and Sergejs' hard work to define word senses, etc.
   Licence: public domain, [CC0 1.0](lv-words/LICENSE). CC0 does not require
-  attribution, but a mention of Sergejs' work is appreciated.
+  attribution.
 - `tools/db/` — makes the database from them. Its model: [data-model-sql.md](data-model-sql.md).
 - `ltg-forms/`, `liv-forms/` — Latgalian and Livonian inflection tables, made by `tools/make_forms.py`.
   Licence: CC BY-SA 4.0. Sources: the `NOTICE.md` of each.
