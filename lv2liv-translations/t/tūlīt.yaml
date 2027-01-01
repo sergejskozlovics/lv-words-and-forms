@@ -8,11 +8,15 @@ examples:
   - lv: "Es tūlīt nākšu."
     liv: "Ma tulāb ildīņ."
 sources:
-  - name: "English Wiktionary"
+  - long_name: "English Wiktionary"
+    short_name: "Wiktionary"
     url: "https://en.wiktionary.org/wiki/ild%C4%AB%C5%86#Livonian"
     licence: "CC BY-SA 4.0"
+    licence_url: "https://en.wiktionary.org/wiki/Wiktionary:Copyrights"
     for: ["ildīņ"]
-  - name: "liv4ever"
+  - long_name: "liv4ever"
+    short_name: "liv4ever"
     url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
     licence: "CC BY-NC-SA 4.0"
-    for: ["ildīņ", "Es tūlīt nākšu."]
+    licence_url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    for: ["Es tūlīt nākšu."]

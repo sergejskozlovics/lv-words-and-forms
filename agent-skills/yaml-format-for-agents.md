@@ -68,10 +68,10 @@ Two attributes that look alike and mean different things.
 |---|---|---|
 | says | data in this file was **taken from there** | a page one can look at about this word |
 | obligation | **yes**: credit the source and comply with its licence | **none**: no credit or licence terms to follow |
-| value | list of `{name, url (if any), licence}`; `for` only in translations | list of URLs |
+| value | list of `{long_name, short_name, url (if any), licence, licence_url}`; `for` only in translations | list of URLs |
 | where | `lv-forms/`, `ltg-forms/`, `liv-forms/`, `lv2liv-translations/` | `lv-words/` |
 
-* **`sources:`** is a legal statement. Do not remove or change it while the data taken from there is still in the file, and add one when you bring in data from elsewhere. Comply with the `licence` named: attribution (BY), the same licence for what you share (SA), no commercial use (NC); say what you changed. The folder keeps the licence text (`LICENSE-<licence>`) and, where it has one, `NOTICE.md`. Inflection tables (`lv-forms/`, `ltg-forms/`, `liv-forms/`) do not need `for`: list only the sources. In `lv2liv-translations/`, `for` names the words and phrases that came from a source.
+* **`sources:`** is a legal statement. Do not remove or change it while the data taken from there is still in the file, and add one when you bring in data from elsewhere. Comply with the `licence` named: attribution (BY), the same licence for what you share (SA), no commercial use (NC); say what you changed. `licence_url` is the page where that source states its licence (the page of the licence itself if the source has none). The folder keeps the licence text (`LICENSE-<licence>`) and, where it has one, `NOTICE.md`. Inflection tables (`lv-forms/`, `ltg-forms/`, `liv-forms/`) do not need `for`: list only the sources. In `lv2liv-translations/`, `for` names the words and phrases that came from a source.
 * **`references:`** only points to a page, for example one that settles a question about a conjugation. Nothing is copied from it. As soon as text or forms are copied from a page, a reference is not enough: the data needs `sources:` and a licence that allows the copying.
 * **`lv-words/` must remain public domain** ([CC0 1.0](../lv-words/LICENSE)). So it takes nothing that brings an obligation: it has **no `sources:`**, and no text is copied or closely paraphrased into it from a dictionary or another licensed work, CC BY and CC BY-SA included. Write descriptions, translations and examples in your own words; a page you looked at may go into `references`.
 
@@ -183,7 +183,7 @@ no key, no empty list, no guess.
 
 **Other languages** (and, if you wish, base languages too) go to a directory of their own:
 `lv2<target>-translations/<first letter>/<same file name as in lv-words>.yaml`, where `<target>` is the
-language code, e.g. `lv2es-translations/s/sveiki.yaml`. A meaning file keeps its number (`aust[2].yaml`).
+language code, e.g. `lv2liv-translations/a/advokāts.yaml`. A meaning file keeps its number (`aust[2].yaml`).
 
 **Licence:** Each `lv2<target>-translations/` directory has its own licence file, `LICENSE` (or `LICENSE-<licence>` files), inside it: whoever adds translations
 puts there the licence under which they are shared.
@@ -199,15 +199,20 @@ Such a file holds **only additions** to the entry in `lv-words/`:
 Do not repeat grammar, tags, references or other languages.
 
 ```yaml
-# lv2es-translations/s/sveiki.yaml
-entry: sveiki
-description:
-  es: "palabra amistosa para saludar o despedirse"
-es:
-  - "hola"
-examples:
-  - lv: "Sveiki, kā jums klājas?"
-    es: "Hola, ¿cómo está usted?"
+# lv2liv-translations/a/advokāts.yaml
+entry: "advokāts"
+liv:
+  - "advokāt"
+collocations:
+  - lv: "zvērināts advokāts"
+    liv: "vandõd advokāt"
+sources:
+  - long_name: "liv4ever"
+    short_name: "liv4ever"
+    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    licence: "CC BY-NC-SA 4.0"
+    licence_url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    for: ["advokāt", "zvērināts advokāts"]
 ```
 
 A file may have `sources` (see [`sources:` and `references:`](#sources-and-references)); here `for` names the

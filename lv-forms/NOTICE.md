@@ -13,11 +13,15 @@ Every file that has forms ends with where they are from:
 
 ```yaml
 sources:
-  - name: "Tēzaurs.lv 2026 (Autumn Edition), word forms"
+  - long_name: "Tēzaurs.lv 2026 (Autumn Edition), word forms"
+    short_name: "Tēzaurs.lv"
     url: "http://hdl.handle.net/20.500.12574/162"
     licence: "CC BY-SA 4.0"
-  - name: "AI"
+    licence_url: "https://repository.clarin.lv/repository/xmlui/handle/20.500.12574/162"
+  - long_name: "AI"
+    short_name: "AI"
     licence: "CC0 1.0"                    # public domain
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ```
 
 In inflection files `for` is not needed: list only the `sources`. Some files with two sources still have a `for` on one of them from earlier: it has the forms listed there,

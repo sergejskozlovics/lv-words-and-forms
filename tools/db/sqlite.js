@@ -12,7 +12,7 @@ CREATE TABLE InflectionData (
   id TEXT NOT NULL PRIMARY KEY, language TEXT NOT NULL, headword TEXT NOT NULL,
   part_of_speech TEXT NOT NULL, source_ids TEXT, json TEXT NOT NULL);
 CREATE TABLE Source (
-  id INTEGER PRIMARY KEY, name TEXT NOT NULL, label TEXT NOT NULL, url TEXT, licence TEXT NOT NULL,
+  id INTEGER PRIMARY KEY, long_name TEXT NOT NULL, short_name TEXT NOT NULL, url TEXT, licence TEXT NOT NULL,
   licence_url TEXT);
 CREATE TABLE Tag (id INTEGER PRIMARY KEY, value TEXT NOT NULL UNIQUE);
 CREATE TABLE WordEntry (

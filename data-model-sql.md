@@ -79,8 +79,8 @@ classDiagram
 
     class Source {
         id : INTEGER PK, rowid
-        name : TEXT
-        label : TEXT
+        long_name : TEXT
+        short_name : TEXT
         url : TEXT ?
         licence : TEXT
         licence_url : TEXT ?
@@ -159,9 +159,9 @@ classDiagram
 - **`see` and `see_also`** are two lists of `EntryReference` ids in `WordEntry`, in the order they are
   shown. `EntryReference.target_id` is the word referred to. SQLite cannot check the ids in the lists,
   so the import script has to.
-- **`Source`** is one item of the `sources` of a file, once for all files that name it alike. `label`,
-  `url` and `licence_url` are how it is shown: from `source-links.yaml`, else the name, the url of
-  the file and the Creative Commons page of the licence. A `source_ids` column is NULL where nothing
+- **`Source`** is one item of the `sources` of a file, once for all files that name it alike.
+  `short_name` is what is shown (the `long_name` if the file has none); `url` is that of
+  `source-links.yaml`, else of the file; `licence_url` is that of the file, else the Creative Commons page of the licence. A `source_ids` column is NULL where nothing
   has to be credited.
 - **Folders beside `lv-words`** are imported too, those chosen with `--include` (all by default).
   `lv2<language>-translations/` add translations, descriptions and phrases to the words, as if written

@@ -10,15 +10,21 @@ examples:
   - lv: "Bērns raud."
     liv: "läpš itkūb"
 sources:
-  - name: "English Wiktionary"
+  - long_name: "English Wiktionary"
+    short_name: "Wiktionary"
     url: "https://en.wiktionary.org/wiki/itk%C3%B5#Livonian"
     licence: "CC BY-SA 4.0"
+    licence_url: "https://en.wiktionary.org/wiki/Wiktionary:Copyrights"
     for: ["itkõ"]
-  - name: "English Wiktionary"
+  - long_name: "English Wiktionary"
+    short_name: "Wiktionary"
     url: "https://en.wiktionary.org/wiki/r%C3%A4uk%C3%B5#Livonian"
     licence: "CC BY-SA 4.0"
+    licence_url: "https://en.wiktionary.org/wiki/Wiktionary:Copyrights"
     for: ["räukõ"]
-  - name: "liv4ever"
+  - long_name: "liv4ever"
+    short_name: "liv4ever"
     url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
     licence: "CC BY-NC-SA 4.0"
-    for: ["itkõ", "Bērns raud."]
+    licence_url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    for: ["Bērns raud."]

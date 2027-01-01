@@ -27,16 +27,17 @@ project. They are written in the `lv-words/` files. If a translation into one of
 simply left out.
 
 Translations into **other languages** go to `lv2<target>-translations/` (such as
-[`lv2es-translations/`](lv2es-translations/) for Spanish), with the same directory structure as `lv-words/`.
+[`lv2liv-translations/`](lv2liv-translations/) for Livonian), with the same directory structure as `lv-words/`.
 Their files contain only additions to the existing entries. Base-language translations may be put there
 too. Each `lv2<target>-translations/` directory has its own licence file, `LICENSE` (or `LICENSE-<licence>` files), inside it: whoever adds translations
-puts there the licence under which they are shared.
+puts there the licence under which they are shared. The Livonian ones are under CC BY-SA 4.0 and, where only
+liv4ever has them, CC BY-NC-SA 4.0 (not for commercial use): see [lv2liv-translations/README.md](lv2liv-translations/README.md).
 
 To write or correct an entry by hand, see the short guide: [yaml-format-for-people.md](yaml-format-for-people.md).
 
 ## Releases
 
-The release is a database file in the SQLite format. The version is the date and time (to the minute). `m3` at the end of a file name is
+The release is a database file in the SQLite format. The version is the date and time (to the minute). `m5` at the end of a file name is
 the version of the data model ([data-model-sql.md](data-model-sql.md)).
 
 A release may also (or only) have `dictionary_<previous>_to_<new>_m5.sql`, the changes since the revision before it. To update the

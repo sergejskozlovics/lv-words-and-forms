@@ -26,14 +26,16 @@ Livonian is written here without the apostrophe that marks the broken tone: `tu�
 
 ```yaml
 sources:
-  - name: "liv4ever"
+  - long_name: "liv4ever"
+    short_name: "liv4ever"
     url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
     licence: "CC BY-NC-SA 4.0"
+    licence_url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
     for: ["vež", "ar ūdeni"]    # its words, and the Latvian of its phrases, that are from it
 ```
 
-* What a file takes from a [CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0) source may be used under that licence, also when
-  liv4ever has it too.
+* What a file takes from a [CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0) source may be used under that licence. A word that
+  both Wiktionary and liv4ever have is credited to Wiktionary only.
 * What is **only** from liv4ever, `picked.tsv` and `candidates.tsv`, is
   [CC BY-NC-SA 4.0](LICENSE-CC-BY-NC-SA-4.0): **not for commercial use**.
 

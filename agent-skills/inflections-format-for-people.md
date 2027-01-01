@@ -49,7 +49,7 @@ part-of-speech: other
 tags: [undeclinable]
 ```
 
-**Where the forms are from.** The `sources` key of a file names them, each with `name`, `url` (if any) and `licence`. In inflection files `for` is not needed: list only the `sources`. `sources:` obliges: credit each source and comply with its licence. `references:` (in `lv-words/`) is only a pointer to a page, with no obligation to cite or to follow a licence. Details: [`sources:` and `references:`](yaml-format-for-agents.md#sources-and-references).
+**Where the forms are from.** The `sources` key of a file names them, each with `long_name`, `short_name` (what is shown, such as `Tēzaurs.lv`), `url` (if any), `licence` and `licence_url` (the page that states the licence). In inflection files `for` is not needed: list only the `sources`. `sources:` obliges: credit each source and comply with its licence. `references:` (in `lv-words/`) is only a pointer to a page, with no obligation to cite or to follow a licence. Details: [`sources:` and `references:`](yaml-format-for-agents.md#sources-and-references).
 
 ## How a table is written
 

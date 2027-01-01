@@ -24,6 +24,10 @@ CASES = ['nominative', 'genitive', 'partitive', 'dative', 'accusative', 'instrum
 PERSONS = [f'{p} person {n}' for n in ('singular', 'plural') for p in ('first', 'second', 'third')]
 GENDERS = ['masculine singular', 'masculine plural', 'feminine singular', 'feminine plural']
 LTG_SOURCE = ('Latgalian Tēzaurs 2026 (Winter Edition), word forms', 'http://hdl.handle.net/20.500.12574/144')
+SHORT_NAMES = {LTG_SOURCE[0]: 'LTG Tēzaurs', 'English Wiktionary': 'Wiktionary'}
+# the page that states the licence of each source
+LICENCE_URLS = {LTG_SOURCE[0]: 'https://repository.clarin.lv/repository/xmlui/handle/20.500.12574/144',
+                'English Wiktionary': 'https://en.wiktionary.org/wiki/Wiktionary:Copyrights'}
 LTG_POS = {'Lietvārds': 'noun', 'Darbības vārds': 'verb', 'Īpašības vārds': 'adjective', 'Apstākļa vārds': 'adverb',
            'Skaitļa vārds': 'numeral', 'Vietniekvārds': 'pronoun', 'Izsauksmes vārds': 'interjection',
            'Partikula': 'particle', 'Prievārds': 'preposition', 'Saiklis': 'conjunction'}
@@ -104,8 +108,9 @@ def render(entry):
         for row, values in rows:
             lines += [f'      - id: {row}', '        values:'] + [f'          - {scalar(v or "—")}' for v in values]
     name, url = entry['source']
-    lines += ['sources:', f'  - name: {json.dumps(name, ensure_ascii=False)}', f'    url: {json.dumps(url)}',
-              '    licence: "CC BY-SA 4.0"']
+    lines += ['sources:', f'  - long_name: {json.dumps(name, ensure_ascii=False)}',
+              f'    short_name: {json.dumps(SHORT_NAMES[name], ensure_ascii=False)}', f'    url: {json.dumps(url)}',
+              '    licence: "CC BY-SA 4.0"', f'    licence_url: {json.dumps(LICENCE_URLS[name])}']
     return '\n'.join(lines) + '\n'
 
 

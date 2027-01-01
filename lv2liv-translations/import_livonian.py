@@ -37,9 +37,14 @@ def bare(word):
     return plain(re.sub(r'^\([^()]*\) ', '', word)).lower()
 
 
+SHORT_NAMES = {'English Wiktionary': 'Wiktionary', 'liv4ever': 'liv4ever'}
+# the page that states the licence of each source
+LICENCE_URLS = {'English Wiktionary': 'https://en.wiktionary.org/wiki/Wiktionary:Copyrights', 'liv4ever': LIV4EVER[1]}
+
+
 def source(name, url, licence, what):
-    return [f'  - name: {quote(name)}', f'    url: {quote(url)}', f'    licence: {quote(licence)}',
-            f'    for: {quote(what)}']
+    return [f'  - long_name: {quote(name)}', f'    short_name: {quote(SHORT_NAMES[name])}', f'    url: {quote(url)}', f'    licence: {quote(licence)}',
+            f'    licence_url: {quote(LICENCE_URLS[name])}', f'    for: {quote(what)}']
 
 
 def lines_of(headword, wiktionary, aligned, phrases, picked):
@@ -64,7 +69,8 @@ def lines_of(headword, wiktionary, aligned, phrases, picked):
         if key in texts:
             value, n, _ = texts[key]
             notes.append(f'#   {word}: together in {n} sentence pairs of liv4ever, score {value:.2f}')
-            from_texts.append(word)
+            if key not in english:  # what Wiktionary has too is credited to Wiktionary only
+                from_texts.append(word)
         words.append(word)
     if picked and not words:
         notes.append(f'#   {picked}: chosen by reading the phrases below')

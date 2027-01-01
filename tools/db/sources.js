@@ -21,16 +21,16 @@ export class Sources {
 
   /** The id of one item of `sources`. */
   id(source, path) {
-    const name = String(source?.name ?? '');
+    const name = String(source?.long_name ?? '');
     const licence = String(source?.licence ?? '');
-    if (!name || !licence) throw new Error(`${path}: a source needs a "name" and a "licence"`);
+    if (!name || !licence) throw new Error(`${path}: a source needs a "long_name" and a "licence"`);
     const shown = this.links[name] ?? {};
     const row = {
-      name,
-      label: shown.label ?? name,
+      long_name: name,
+      short_name: String(source.short_name ?? name),
       url: shown.url ?? source.url ?? null,
       licence,
-      licence_url: shown.licence_url ?? licenceUrl(licence),
+      licence_url: source.licence_url ?? shown.licence_url ?? licenceUrl(licence),
     };
     const key = JSON.stringify(row);
     if (!this.ids.has(key)) {
