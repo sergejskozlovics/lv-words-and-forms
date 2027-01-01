@@ -1,9 +1,6 @@
 /**
  * The `sources` of files become rows of Source, and the ids of those rows go where the data is.
  */
-import { existsSync, readFileSync } from 'node:fs';
-import { parse } from 'yaml';
-
 /** "CC BY-SA 4.0" -> the page of the licence at Creative Commons, or null. */
 export function licenceUrl(licence) {
   if (/^CC0\b/.test(licence)) return 'https://creativecommons.org/publicdomain/zero/1.0/';
@@ -12,9 +9,7 @@ export function licenceUrl(licence) {
 }
 
 export class Sources {
-  /** @param {string} links  source-links.yaml; it need not exist */
-  constructor(links) {
-    this.links = existsSync(links) ? parse(readFileSync(links, 'utf8')) : {};
+  constructor() {
     this.rows = [];
     this.ids = new Map();
   }
@@ -24,13 +19,13 @@ export class Sources {
     const name = String(source?.long_name ?? '');
     const licence = String(source?.licence ?? '');
     if (!name || !licence) throw new Error(`${path}: a source needs a "long_name" and a "licence"`);
-    const shown = this.links[name] ?? {};
     const row = {
       long_name: name,
       short_name: String(source.short_name ?? name),
-      url: shown.url ?? source.url ?? null,
+      short_url: source.short_url ?? null,
+      long_url: source.long_url ?? null,
       licence,
-      licence_url: source.licence_url ?? shown.licence_url ?? licenceUrl(licence),
+      licence_url: source.licence_url ?? licenceUrl(licence),
     };
     const key = JSON.stringify(row);
     if (!this.ids.has(key)) {

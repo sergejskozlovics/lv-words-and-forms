@@ -43,7 +43,7 @@ LICENCE_URLS = {'English Wiktionary': 'https://en.wiktionary.org/wiki/Wiktionary
 
 
 def source(name, url, licence, what):
-    return [f'  - long_name: {quote(name)}', f'    short_name: {quote(SHORT_NAMES[name])}', f'    url: {quote(url)}', f'    licence: {quote(licence)}',
+    return [f'  - long_name: {quote(name)}', f'    short_name: {quote(SHORT_NAMES[name])}', f'    long_url: {quote(url)}', f'    licence: {quote(licence)}',
             f'    licence_url: {quote(LICENCE_URLS[name])}', f'    for: {quote(what)}']
 
 

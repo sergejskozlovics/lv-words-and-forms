@@ -28,7 +28,7 @@ Livonian is written here without the apostrophe that marks the broken tone: `tu�
 sources:
   - long_name: "liv4ever"
     short_name: "liv4ever"
-    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    long_url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
     licence: "CC BY-NC-SA 4.0"
     licence_url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
     for: ["vež", "ar ūdeni"]    # its words, and the Latvian of its phrases, that are from it

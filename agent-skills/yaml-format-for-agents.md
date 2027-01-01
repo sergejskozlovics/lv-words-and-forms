@@ -68,10 +68,10 @@ Two attributes that look alike and mean different things.
 |---|---|---|
 | says | data in this file was **taken from there** | a page one can look at about this word |
 | obligation | **yes**: credit the source and comply with its licence | **none**: no credit or licence terms to follow |
-| value | list of `{long_name, short_name, url (if any), licence, licence_url}`; `for` only in translations | list of URLs |
+| value | list of `{long_name, short_name, short_url, long_url, licence, licence_url}`; `for` only in translations | list of URLs |
 | where | `lv-forms/`, `ltg-forms/`, `liv-forms/`, `lv2liv-translations/` | `lv-words/` |
 
-* **`sources:`** is a legal statement. Do not remove or change it while the data taken from there is still in the file, and add one when you bring in data from elsewhere. Comply with the `licence` named: attribution (BY), the same licence for what you share (SA), no commercial use (NC); say what you changed. `licence_url` is the page where that source states its licence (the page of the licence itself if the source has none). The folder keeps the licence text (`LICENSE-<licence>`) and, where it has one, `NOTICE.md`. Inflection tables (`lv-forms/`, `ltg-forms/`, `liv-forms/`) do not need `for`: list only the sources. In `lv2liv-translations/`, `for` names the words and phrases that came from a source.
+* **`sources:`** is a legal statement. Do not remove or change it while the data taken from there is still in the file, and add one when you bring in data from elsewhere. Comply with the `licence` named: attribution (BY), the same licence for what you share (SA), no commercial use (NC); say what you changed. `long_url` is the record or page the data was taken from, and `short_url` the page of the source itself, where its short name leads (leave either out if there is none; without `short_url` the short name leads to `long_url`). `licence_url` is the page where that source states its licence (the page of the licence itself if the source has none). The folder keeps the licence text (`LICENSE-<licence>`) and, where it has one, `NOTICE.md`. Inflection tables (`lv-forms/`, `ltg-forms/`, `liv-forms/`) do not need `for`: list only the sources. In `lv2liv-translations/`, `for` names the words and phrases that came from a source.
 * **`references:`** only points to a page, for example one that settles a question about a conjugation. Nothing is copied from it. As soon as text or forms are copied from a page, a reference is not enough: the data needs `sources:` and a licence that allows the copying.
 * **`lv-words/` must remain public domain** ([CC0 1.0](../lv-words/LICENSE)). So it takes nothing that brings an obligation: it has **no `sources:`**, and no text is copied or closely paraphrased into it from a dictionary or another licensed work, CC BY and CC BY-SA included. Write descriptions, translations and examples in your own words; a page you looked at may go into `references`.
 
@@ -209,7 +209,7 @@ collocations:
 sources:
   - long_name: "liv4ever"
     short_name: "liv4ever"
-    url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
+    long_url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
     licence: "CC BY-NC-SA 4.0"
     licence_url: "https://huggingface.co/datasets/tartuNLP/liv4ever"
     for: ["advokāt", "zvērināts advokāts"]
@@ -219,5 +219,5 @@ A file may have `sources` (see [`sources:` and `references:`](#sources-and-refer
 translations, and the Latvian of the phrases, that are from a source. The web page shows them beside the texts.
 
 `tools/release.js` asks which of these directories, and of the forms directories, go into the database;
-`tools/db/import-db.js` takes all unless told with `--include`. `source-links.yaml` says how a source is shown.
+`tools/db/import-db.js` takes all unless told with `--include`.
 `check_dictionary.py` does not check these directories.

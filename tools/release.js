@@ -82,7 +82,7 @@ async function chooseFolders() {
 
 /** The release is tagged at the last commit, so the data must be what that commit has. */
 function checkCommitted(included) {
-  const changed = git('status', '--porcelain', '--untracked-files=all', '--', WORDS, ...included, 'source-links.yaml');
+  const changed = git('status', '--porcelain', '--untracked-files=all', '--', WORDS, ...included);
   if (changed) {
     const count = changed.split('\n').length;
     throw new Error(`${count} files of the words, forms or translations have uncommitted changes; commit and push them first`);

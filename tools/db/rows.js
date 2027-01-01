@@ -48,7 +48,7 @@ function languagesOf(sources) {
  * model changes (tables, columns, indexes or what a column means); release.js of the data repository
  * puts it into the names of the released files.
  */
-export const MODEL_VERSION = 5;
+export const MODEL_VERSION = 6;
 
 const two = (number) => String(number).padStart(2, '0');
 /** The revision of the data (ModelVersion.data_revision) made at a time: "2026-12-29_04-15", local time. */
@@ -259,7 +259,7 @@ export function readData(wordsDir, formsDir, include = null) {
       return { id: file.slice(0, -'.yaml'.length), data, vulgar: isVulgar({ tags: list(data.tags) }), from: new Map() };
     });
   if (!sources.length) throw new Error(`No .yaml files in ${wordsDir}`);
-  const registry = new Sources(join(dirname(resolve(wordsDir)), 'source-links.yaml'));
+  const registry = new Sources();
   for (const [language, folder] of besides(wordsDir, TRANSLATIONS)) {
     if (wanted(basename(folder))) addTranslations(sources, language, folder, registry, warnings);
   }

@@ -37,7 +37,7 @@ test('translations and forms of the folders beside, with their sources', () => {
   for (const name of ['lv2liv-translations', 'liv-forms']) mkdirSync(join(folder, name), { recursive: true });
   writeFileSync(
     join(folder, 'lv2liv-translations', 'malka.yaml'),
-    'entry: malka\nliv: ["puud"]\nsources:\n  - long_name: "A"\n    licence: "CC BY-SA 4.0"\n    for: ["puud"]\n  - long_name: "B"\n    url: "https://example.org/"\n    licence: "CC BY-NC-SA 4.0"\n',
+    'entry: malka\nliv: ["puud"]\nsources:\n  - long_name: "A"\n    licence: "CC BY-SA 4.0"\n    for: ["puud"]\n  - long_name: "B"\n    long_url: "https://example.org/"\n    licence: "CC BY-NC-SA 4.0"\n',
   );
   writeFileSync(join(folder, 'liv-forms', 'puud{noun}.yaml'), 'entry: puud\npart-of-speech: noun\ntags: [undeclinable]\nsources:\n  - long_name: "A"\n    licence: "CC BY-SA 4.0"\n');
   const more = readData(join(folder, 'lv-words'), join(folder, 'lv-forms'));
@@ -46,7 +46,7 @@ test('translations and forms of the folders beside, with their sources', () => {
   const forms = [...more.inflections()].find(({ row }) => row.language === 'liv');
   assert.deepEqual([forms.row.id, forms.row.headword, forms.row.source_ids, forms.forms], ['liv/puud{noun}.yaml', 'puud', [1], []]);
   assert.deepEqual(more.sources(), [
-    { id: 1, long_name: 'A', short_name: 'A', url: null, licence: 'CC BY-SA 4.0', licence_url: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+    { id: 1, long_name: 'A', short_name: 'A', short_url: null, long_url: null, licence: 'CC BY-SA 4.0', licence_url: 'https://creativecommons.org/licenses/by-sa/4.0/' },
   ]);
 });
 
